@@ -1,4 +1,5 @@
 /* AGS uygulaması — durum (localStorage) + ekranlar. İçerik data.js'ten, tekrar kuralları srs.js'ten gelir. */
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
 (function () {
   'use strict';
   const S = window.AGS_SRS, D = window.AGS_DATA, Q = window.AGS_QUIZZES || { bankalar: [] }, P = window.AGS_PLAN;
