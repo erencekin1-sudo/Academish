@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AGS Tekrar</title>
+  <style>
+    :root { --bg: #111820; --panel: #1b2430; --line: #2a3542; --text: #e8edf2; --muted: #8b98a7; --accent: #4fd1b0; --warn: #f2b84b; --bad: #f07b6a; --purple: #8b95f6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font: 15px/1.5 system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+    header { position: sticky; top: 0; background: var(--panel); border-bottom: 1px solid var(--line); }
+    nav { display: flex; gap: 4px; max-width: 760px; margin: auto; padding: 8px; overflow-x: auto; }
+    nav button { background: none; color: var(--muted); border: 0; padding: 8px 12px; border-radius: 8px; white-space: nowrap; }
+    nav button.on { background: var(--line); color: var(--text); }
+    #badge { background: var(--bad); color: #fff; border-radius: 10px; padding: 0 6px; font-size: 12px; }
+    #badge:empty { display: none; }
+    main { max-width: 760px; margin: auto; padding: 16px; }
+    h2 small, h3 small { color: var(--muted); font-weight: normal; }
+    section, .card, .ders, .flash { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 12px 0; }
+    .row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+    .row:first-of-type { border-top: 0; }
+    .muted { color: var(--muted); }
+    .late { color: var(--warn); }
+    button { font: inherit; background: var(--accent); color: #0b1a16; border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
+    button.ghost { background: none; color: var(--muted); border: 1px solid var(--line); }
+    button.again { background: var(--bad); }
+    button.easy { background: var(--warn); }
+    input, select, textarea { font: inherit; width: 100%; margin: 4px 0; padding: 8px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; }
+    form.inline { display: flex; gap: 6px; align-items: center; margin: 8px 0; }
+    form.inline input { width: 70px; }
+    pre { white-space: pre-wrap; font: inherit; background: var(--bg); padding: 8px; border-radius: 8px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 6px; border-bottom: 1px solid var(--line); }
+    .flash .front { font-size: 20px; }
+    .rates { display: flex; gap: 8px; }
+    .rates button { flex: 1; }
+    .check { display: flex; gap: 8px; padding: 6px 0; }
+    .check input { width: auto; }
+    summary { cursor: pointer; }
+    footer { max-width: 760px; margin: auto; padding: 16px; display: flex; gap: 8px; color: var(--muted); }
+    footer label { cursor: pointer; border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; }
+    .q-img { width: 100%; max-width: 560px; display: block; margin: 10px auto; border-radius: 8px; background: #fff; padding: 8px; }
+    .opts { display: flex; gap: 8px; margin: 12px 0; }
+    .opts button { flex: 1; padding: 10px 0; font-weight: 600; background: var(--bg); color: var(--text); border: 1px solid var(--line); }
+    .opts button.sel { background: var(--accent); color: #0b1a16; border-color: var(--accent); }
+    .opts button.ok { background: var(--accent); color: #0b1a16; border-color: var(--accent); }
+    .opts button.no { background: var(--bad); color: #fff; border-color: var(--bad); }
+    .q-nav { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0; }
+    .q-nav button { padding: 4px 8px; font-size: 13px; background: var(--bg); color: var(--muted); border: 1px solid var(--line); min-width: 32px; }
+    .q-nav button.cur { border-color: var(--text); color: var(--text); font-weight: 600; }
+    .q-nav button.ans { background: var(--line); color: var(--text); }
+    .q-nav button.ok { background: var(--accent); color: #0b1a16; border-color: var(--accent); }
+    .q-nav button.no { background: var(--bad); color: #fff; border-color: var(--bad); }
+    .q-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
+    .lvl { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-right: 6px; vertical-align: middle; }
+    .lvl-kolay { background: rgba(79,209,176,.18); color: var(--accent); border: 1px solid rgba(79,209,176,.4); }
+    .lvl-orta { background: rgba(242,184,75,.18); color: var(--warn); border: 1px solid rgba(242,184,75,.4); }
+    .lvl-zor { background: rgba(240,123,106,.18); color: var(--bad); border: 1px solid rgba(240,123,106,.4); }
+    .lvl-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 12px; }
+    .lvl-tabs button.on { background: var(--accent); color: #0b1a16; border-color: var(--accent); }
+    .ders-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+    .ders-tabs button.on { background: var(--line); color: var(--text); border-color: var(--text); font-weight: 600; }
+    progress { appearance: none; border: 0 solid; overflow: clip; width: 100%; height: 8px; border-radius: 999px; background: var(--bg); display: block; margin: 8px 0; }
+    progress::-webkit-progress-bar { background: transparent; }
+    progress::-webkit-progress-value { background: var(--progress-bar-fill, var(--accent)); border-radius: 999px; transition: inline-size 0.3s; }
+    progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--accent)); border-radius: 999px; transition: inline-size 0.3s; }
+    .day-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .day-nav { display: flex; gap: 6px; align-items: center; }
+    .day-nav button { padding: 5px 10px; font-size: 13px; }
+    .mission { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
+    .mission.k-sari { border-left-color: var(--warn); --progress-bar-fill: var(--warn); }
+    .mission.k-kirmizi { border-left-color: var(--bad); --progress-bar-fill: var(--bad); }
+    .mission.k-yesil { border-left-color: var(--accent); --progress-bar-fill: var(--accent); }
+    .mission.k-mor { border-left-color: var(--purple); --progress-bar-fill: var(--purple); }
+    .mission.done { border-color: rgba(79,209,176,.45); background: rgba(79,209,176,.06); --progress-bar-fill: var(--accent); }
+    .m-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+    .m-badge { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
+    .mission.done .m-badge { background: rgba(79,209,176,.18); color: var(--accent); border-color: rgba(79,209,176,.4); }
+    .m-acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; align-items: center; }
+    .m-form { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
+    .m-form input { flex: 1; min-width: 180px; margin: 0; }
+    .cycle-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; margin-top: 10px; }
+    .cycle-step { background: var(--bg); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 10px; padding: 10px; font-size: 13px; }
+    .cycle-step.k-sari { border-top-color: var(--warn); }
+    .cycle-step.k-kirmizi { border-top-color: var(--bad); }
+    .cycle-step.k-yesil { border-top-color: var(--accent); }
+    .cycle-step.k-mor { border-top-color: var(--purple); }
+    .phase-tag { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: rgba(242,184,75,.18); color: var(--warn); border: 1px solid rgba(242,184,75,.4); margin-left: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <button data-view="bugun">Bugün <span id="badge"></span></button>
+      <button data-view="dersler">Dersler</button>
+      <button data-view="testler">Testler</button>
+      <button data-view="defter">Yanlış Defteri</button>
+      <button data-view="denemeler">Denemeler</button>
+      <button data-view="plan">Plan</button>
+    </nav>
+  </header>
+  <main id="main"></main>
+  <footer>
+    <button class="ghost" id="export">Yedeği indir</button>
+    <label>Yedek yükle <input type="file" id="import" accept="application/json" hidden></label>
+  </footer>
+  <script src="srs.js"></script>
+  <script src="data.js"></script>
+  <script src="quiz-data.js"></script>
+  <script src="quiz-mat.js"></script>
+  <script src="quiz-dilbilgisi.js"></script>
+  <script src="plan.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

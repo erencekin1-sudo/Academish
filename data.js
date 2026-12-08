@@ -1,0 +1,217 @@
+/* AGS içerik dosyası — bilgiler buraya eklenir.
+ *
+ * Yapı:
+ *   dersler: [{ id, ad, konular: [{ id, ad, notlar, kartlar: [{ on, arka }] }] }]
+ *   - konu.id tüm dosyada tekil olmalı (ilerleme bu id ile saklanır; değiştirirsen o konunun ilerlemesi sıfırlanır).
+ *   - notlar: tekrar günlerinde okunacak özet (düz metin, satır sonları korunur).
+ *   - kartlar: konu "Bugün çalıştım" ile başlatılınca Anki tekrarına girer. Kartın kimliği ön yüz metnidir:
+ *     ön yüzü değiştirilen kart yeni kart sayılır.
+ *   plan: aylık hedefler (Plan sekmesinde işaretlenir).
+ */
+window.AGS_DATA = {
+  dersler: [
+    {
+      id: 'turkce', ad: 'Türkçe (Sözel)', konular: [
+        {
+          id: 'tr-sozcukte-anlam',
+          ad: 'Sözcükte ve Söz Öbeklerinde Anlam',
+          notlar: [
+            '- Sınav Odağı: Sözcükte anlamdan doğrudan iki soru tipi gelir; bunlar 2-3 boşluklu boşluk doldurma ve altı çizili veya tırnak içi ifadenin kattığı anlam sorularıdır. Gerçek, yan, terim anlam, dolaylama ve ad aktarması tek başına sorulmaz; temel atmak için bilinir.',
+            '- Gerçek (Temel/Başat) Anlam: Sözcüğün akla ilk gelen, kişiye göre değişmeyen anlamıdır (örn. eldeki iğne, boş bardak).',
+            '- Yan Anlam ve Mecaz Anlam Ayrımı (Taktik): Sözcük gerçek anlamında değilse ve cümlede somut bir şeyi karşılıyorsa yan anlam (örn. arının iğnesi, tahtanın oynaması), soyut bir şeyi karşılıyorsa mecaz anlamdır (örn. iğneleyici konuşmalar).',
+            '- Terim Anlam: Sözcüğün içinde bulunduğu bilim, sanat vb. alanı hatırlatacak şekilde kullanılmasıdır (örn. "Dünyanın Güneş\'e uzaklığı" terimdir; "Sen benim güneşimsin" terim değildir).',
+            '- Eş Anlam ve Zıt Anlam (Karıştırmayın): Kelimenin tek başına sözlükteki karşılığına değil, cümledeki anlamına bakılır. "Kara göz"de kara=siyah iken "kara gün dostu"nda kara=kötü/zordur. "Açık" kelimesinin zıttı normalde "kapalı"dır ancak "açık renk" ifadesinde zıttı "koyu"dur.',
+            '- Zıt Anlam vs. Olumsuzluk (Tuzak): Bir sözcüğün olumsuzu onun zıttı değildir (örn. akıllı-akılsız, gitmek-gitmemek zıt değil olumsuzudur; zıtları akıllı-deli ve gitmek-gelmektir).',
+            '- Yakın Anlam ve Eş Sesli (Sesteş): Yakın anlamda kelimeler birbirini tam karşılamaz ama cümlede birbirinin yerine kullanılabilir (örn. üşümek-donmak). Eş seslide yazılış ve ses aynı, anlamlar farklıdır (örn. var, bin, gül, yüz).',
+            '- Somut - Soyut Anlam: En az bir duyu organıyla algılanabiliyorsa somut (örn. hissedildiği için hava), hiçbiriyle algılanamıyorsa soyuttur (örn. rüya). Soyut kavramın somuta benzetilmesi somutlama ("Zeka bir gül bahçesidir"), somut sözcüğün soyut anlamda kullanılması soyutlamadır ("konuyu anlamanın başka yolu").',
+            '- Nicel - Nitel Anlam: Ölçülebilen, sayılabilen somut özellikler nicel (çantanın ağırlığı, derin çukur); ölçülemeyen soyut özellikler niteldir (ağır kişilik, duyguları geniş adam, iyi huylu).',
+            '- Genel - Özel Anlam: Türün tamamını kapsıyorsa genel ("Kitap insanlar için önemlidir"), tek bir varlığı kastediyorsa özel anlamdır ("Şu kitabı verir misin?").',
+            '- Yansıma Sözcükler (Tuzak): Mutlaka kulakla duyulan bir ses olmalıdır (fokur fokur, tıkır tıkır, şırıl şırıl, hav, pat). "Kuşlar ötüştü", "pırıl pırıl" ve "cıvıl cıvıl" duyulan ses olmadığı için yansıma değildir.',
+            '- İkilemeler (İstisna): En az iki ayrı sözcükten oluşur ve ayrı yazılır; "gitgide" bitişik yazıldığı için ikileme değildir. Yakın anlamlı (eş dost), zıt anlamlı (iyi kötü), olumlu-olumsuz (olur olmaz), biri anlamlı biri anlamsız (tek tük), ikisi de anlamsız (ıvır zıvır), aynı kelime tekrarı (yavaş yavaş), yansıma tekrarı (fısıl fısıl) ve sayılarla (20-25 yaşlarında) kurulabilir.',
+            '- Ad Aktarması, Dolaylama, Güzel Adlandırma: Ad aktarmasında benzetme olmadan bir sözcük başka bir sözcük yerine kullanılır (Peyami Safa okudum, tabağını bitir). Dolaylama tek kelimelik kavramı birden fazla kelimeyle anlatmaktır (yavru vatan, Ege\'nin incisi). Güzel adlandırma olumsuz durumların üstünü örtmektir (amansız hastalık, ince hastalık).',
+            '- Deyim Aktarmaları: İnsandan doğaya aktarım (bulutlar şarkı söyledi, masa güldü), doğadan insana aktarım (içten içe köpürüyordu), doğadan doğaya aktarım (kükreyen ağaçlar).',
+            '- Soru Çözüm Taktikleri: Altı çizili veya tırnak içi ifadelerde önce metni okumadan kelimelerin gerçek anlamından mecazi yoruma ulaşıp şıkları deneyin (dilli düdük, demir leblebi, filigransız konuşmak, dama taşı gibi olmak); çıkmazsa içinde geçtiği cümleye, en son metne bakın. Boşluk doldurmada ilk boşluğa çoğu şık uyacağı için öncelikle ikinci (son) boşluktan eleme yapın.'
+          ].join('\n'),
+          kartlar: [
+            { on: 'KPSS ve AGS Türkçe testinde Sözcükte Anlam konusundan doğrudan hangi iki soru tipi çıkar?', arka: 'Boşluk doldurma (genellikle 2-3 boşluklu) ve altı çizili veya tırnak içi ifadenin kattığı anlam soruları çıkar.' },
+            { on: 'Bir sözcüğün gerçek anlamda kullanılmadığında yan anlam mı yoksa mecaz anlam mı olduğu pratik olarak nasıl ayırt edilir?', arka: 'Sözcük gerçek anlamı dışında somut bir şeyi ifade ediyorsa yan anlam, soyut bir şeyi ifade ediyorsa mecaz anlamdır.' },
+            { on: 'Bir sözcüğün terim anlamlı sayılabilmesi için temel şart nedir?', arka: 'Sözcüğün içinde bulunduğu bilim, sanat vb. alanı hatırlatacak şekilde kullanılması gerekir.' },
+            { on: '"Kara gün dostu" ifadesindeki "kara" sözcüğünün eş anlamlısı nedir ve neden "siyah" değildir?', arka: 'Cümledeki anlamına göre "kötü" veya "zor"dur; eş anlamlısı sözcüğün yerine cümlede koyulabilen kelime olmalıdır.' },
+            { on: 'Bir sözcüğün zıt anlamlısı ile olumsuz hali arasındaki fark nedir?', arka: 'Zıtlık tamamen karşıt durumu ifade ederken (gitmek-gelmek), olumsuzluk sadece eylemin veya durumun yokluğunu bildirir (gitmek-gitmemek) ve zıt anlam sayılmaz.' },
+            { on: '"Açık renkli" ifadesindeki "açık" sözcüğünün zıt anlamlısı nedir?', arka: 'Cümledeki anlamı gereği "kapalı" değil, "koyu"dur.' },
+            { on: 'Bir sözcüğün somut mu soyut mu olduğu nasıl belirlenir ve "hava" sözcüğü hangi gruptadır?', arka: 'Beş duyu organından en az biriyle algılanabiliyorsa somut, hiçbiriyle algılanamıyorsa soyuttur; hissedilebildiği için "hava" somuttur.' },
+            { on: 'Somutlama ve soyutlama arasındaki fark nedir?', arka: 'Soyut bir kavramın somut bir varlığa benzetilerek anlatılması somutlama, somut bir sözcüğün soyut anlamda kullanılması soyutlamadır.' },
+            { on: 'Nicel anlamlı ve nitel anlamlı sözcükler pratik olarak nasıl ayırt edilir?', arka: 'Ölçülebilen, sayılabilen somut özellikler nicel; ölçülemeyen soyut özellikler nitel anlamlıdır.' },
+            { on: 'Yakın anlamlı sözcükler ile eş anlamlı sözcükler arasındaki fark nedir?', arka: 'Yakın anlamlı sözcükler anlamsal olarak birbirini tam karşılamaz (örn. üşümek-donmak) ancak cümlede birbirinin yerine kullanılabilir.' },
+            { on: '"Kuşlar ötüştü" ve "cıvıl cıvıl" ifadeleri neden yansıma sözcük kabul edilmez?', arka: 'Yansıma olması için sözcüğün doğrudan kulakla duyulan bir sesin taklidi olması gerekir; bu ifadeler duyulan bir ses değildir.' },
+            { on: '"Gitgide" sözcüğü neden ikileme kabul edilmez?', arka: 'İkilemeler en az iki ayrı sözcükten oluşup ayrı yazılır; "gitgide" bitişik yazılan tek bir sözcüktür.' },
+            { on: 'Dolaylama ile güzel adlandırma arasındaki temel fark nedir?', arka: 'Dolaylama tek kelimelik kavramı birden fazla kelimeyle anlatmaktır (yavru vatan); güzel adlandırma ise olumsuz durumların üstünü örterek yumuşatmaktır (amansız hastalık).' },
+            { on: '"İçten içe köpürüyordu" cümlesinde hangi deyim aktarması türü vardır?', arka: 'Doğaya ait bir özellik (köpürmek) insana aktarıldığı için doğadan insana aktarım vardır.' },
+            { on: 'Anlamı bilinmeyen bir deyim veya altı çizili söz öbeği sorusunda ilk adım nasıl uygulanmalıdır?', arka: 'Önce sözcüklerin gerçek anlamları düşünülüp mecazi yoruma ulaşılmalı ve metni okumadan şıklar denenmelidir; çıkmazsa önce içinde geçtiği cümleye bakılmalıdır.' },
+            { on: 'İki boşluklu boşluk doldurma sorularında zaman kazanmak ve doğru cevaba ulaşmak için hangi boşluğa odaklanılmalıdır?', arka: 'İlk boşluğa çoğu şık uyabildiği için öncelikle ikinci (son) boşluğa en uygun ifadeyi bularak eleme yapılmalıdır.' }
+          ]
+        },
+        {
+          id: 'tr-cumlede-anlam',
+          ad: 'Cümlede Anlam',
+          notlar: [
+            '- Sınav Odağı ve Güncel Soru Tipleri: "Hangisi varsayım/amaç-sonuç cümlesidir?" şeklinde tekil başlık soruları sınavda beklenmez. Güncel sınavlarda iki cümleyi anlamca birleştirme, cümle sıralama/oluşturma, kesin yargı bulma, "hangisi kendisinden önceki yargının gerekçesidir?" sorusu ve özellikle iki cümle verip "2 numaralı cümleyle ilgili hangisi söylenebilir?" soruları gelir.',
+            '- İki Cümleli Sorularda Taktik: 2 numaralı cümle soruluyorsa 1 numaraya, 1 numaralı cümle soruluyorsa 2 numaraya odaklanılıp zıtlık mı kurduğu yoksa aynı düşünceyi farklı biçimde mi tekrar ettiği kontrol edilir.',
+            '- Neden-Sonuç ve Amaç-Sonuç Ayrımı (İstisnasız Taktik): "İçin" yerine "amacıyla" koymak yerine eylemlerin gerçekleşip gerçekleşmediğine bakılır. İki eylem de gerçekleşmişse (+ / +) neden-sonuç, bir eylem gerçekleşmiş diğerinin gerçekleşip gerçekleşmediği bilinmiyorsa (- / +) amaç-sonuç cümlesidir.',
+            '- Doğrudan ve Dolaylı Anlatım: Sözü hiç bozmadan aktarmak doğrudan anlatım ("... dedi"), küçük ekleme ve değiştirmelerle aktarmak dolaylı anlatımdır ("... -dığını söyledi").',
+            '- İçerik ve Üslup (Biçem) Cümlesi: İçerik "ne anlattığını", üslup ise "nasıl anlattığını" bildirir. Üslup için "biçim" değil "biçem" ifadesi kullanılır. Üslup cümlelerinde "dil, anlatım, tarz" kelimeleri geçer ve bir cümlede hem içerik hem üslup birlikte bulunabilir.',
+            '- Tanım ve Açıklama Cümlesi (Karıştırmayın): "Nedir?" veya "Kimdir?" sorularına cevap veren cümle tanım cümlesidir ve öznel ya da nesnel olabilir. Bilgi veren ancak bu sorulara cevap vermeyen cümleler açıklama cümlesidir.',
+            '- Öznel ve Nesnel Cümle (Sınav Tuzağı): Nesnel cümlede bilginin doğru ya da yanlış olması önemli değildir; önemli olan ispatlanabilir olmasıdır. Sınavda "kanıtlanabilirlik açısından hangisi farklıdır?" diye sorulur.',
+            '- Koşul-Şart, Karşılaştırma, Öneri, Kinaye, Aşamalı Durum: Koşul-şart cümlesinde "-sa/-se" eki zorunlu değildir ("baban gelsin gideceğiz"). İçinde "en" sözcüğü geçen cümle kesinlikle karşılaştırmadır; "daha, kadar, ise" de karşılaştırma kurar. Öneri "-malı/-meli" ile yapılır, kinayede laf sokma/ironi vardır, aşamalı durum ise giderek artan/azalan süreçleri anlatır.',
+            '- Yakınma (Şikayet) vs. Sitem (Çok Karıştırılır): Sorunu veya kırgınlığı doğrudan muhatabına (ikinci kişiye) söylemek sitem, üçüncü bir kişiye anlatmak yakınma (şikayet) cümlesidir.',
+            '- Pişmanlık vs. Hayıflanma (Çok Karıştırılır): Yapılan bir işten üzüntü duymak pişmanlık, yapılmayan bir işten üzüntü duymak hayıflanmadır.',
+            '- Küçümseme vs. Azımsama (Çok Karıştırılır): Küçümseme manevi durumlar ve kişiler için yapılan aşağılamadır; azımsama ise para, ekmek gibi maddi şeylerin miktarını az bulmaktır.',
+            '- Varsayım, Tahmin, Olasılık, Ön Yargı: Varsayım olmamış bir şeyi o an için olmuş kabul etmektir ("tut ki, diyelim ki, ola ki, farz et ki"). Olasılıkta "-ebilmek" ve "belki" anlamı vardır. Tahmin gerçekleşen bir durumu önceden bilmiş olmayı ifade ederken, ön yargı (peşin hüküm) olumlu veya olumsuz fark etmeksizin ileriye dönük ("-acak/-ecek") kesin hüküm vermektir.',
+            '- Değerlendirme ve Çıkarım (Yıldızlı Başlıklar): Değerlendirme bir eser/yapıt incelenerek hakkında bilgi ve tespit verilmesidir. Çıkarım ise nesnel bir durumdan öznel bir yoruma ulaşmaktır.',
+            '- Yadsıma ve Kanıksama: Yadsıma inkar etmek; kanıksama ise genellikle olumsuz bir duruma alışmak, kabullenmektir.',
+            '- Olumlu ve Olumsuz Cümle: Eylem gerçekleşmişse, gerçekleşiyorsa veya gerçekleşecekse cümle anlamca olumludur. Cümlede "yok, değil, -ma/-me, -maz/-mez" bulunuyorsa cümle biçimce olumsuzdur.'
+          ].join('\n'),
+          kartlar: [
+            { on: 'KPSS ve AGS Türkçe testinde cümlede anlamdan gelen en güncel iki cümleli soru tipinde nereye odaklanılmalıdır?', arka: '2 numaralı cümle soruluyorsa 1\'e, 1 numaralı cümle soruluyorsa 2\'ye odaklanılıp zıtlık mı yoksa aynı düşüncenin farklı ifadesi mi olduğu belirlenmelidir.' },
+            { on: 'Neden-sonuç ve amaç-sonuç cümleleri artı-eksi taktiğiyle nasıl ayırt edilir?', arka: 'İki eylem de gerçekleşmişse (+ / +) neden-sonuç, bir eylem gerçekleşip diğerinin gerçekleşip gerçekleşmediği bilinmiyorsa (- / +) amaç-sonuçtur.' },
+            { on: 'Doğrudan anlatım ile dolaylı anlatım arasındaki temel fark nedir?', arka: 'Söz hiç bozulmadan aktarılırsa doğrudan anlatım ("... dedi"), küçük ekleme ve değişikliklerle aktarılırsa dolaylı anlatım ("... -dığını söyledi") olur.' },
+            { on: 'Üslup cümlesinin diğer adı nedir ve cümlede hangi anahtar kelimelerle tanınır?', arka: 'Üslubun diğer adı biçemdir ("biçim" değildir) ve cümlede "dil, anlatım, tarz" gibi kelimelerle tanınır.' },
+            { on: 'Tanım cümlesi ile açıklama cümlesi nasıl ayırt edilir?', arka: '"Nedir?" veya "Kimdir?" sorularına cevap verenler tanım (öznel veya nesnel olabilir), bilgi verip bu sorulara cevap vermeyenler açıklama cümlesidir.' },
+            { on: 'Nesnel bir cümlede bilginin yanlış olması o cümleyi öznel yapar mı?', arka: 'Hayır, yanlış olsa bile doğruluğu veya yanlışlığı ispatlanabildiği için cümle nesneldir.' },
+            { on: 'Sınavda öznel ve nesnel cümle ayrımı hangi soru kalıbıyla sorulur?', arka: '"Aşağıdakilerden hangisi kanıtlanabilirlik açısından farklıdır?" şeklinde sorulur.' },
+            { on: 'Bir cümlenin koşul-şart cümlesi olması için "-sa/-se" eki şart mıdır?', arka: 'Hayır, bir eylemin gerçekleşmesi başka bir eyleme bağlıysa "-sa/-se" eki olmadan da koşul-şart cümlesi kurulur.' },
+            { on: 'Karşılaştırma cümlelerinde kesinlik sağlayan sözcük hangisidir?', arka: 'İçinde "en" sözcüğü bulunan bir cümle kesinlikle karşılaştırma cümlesidir.' },
+            { on: 'Yakınma (şikayet) ile sitem cümlesi arasındaki fark nedir?', arka: 'Sorunu veya kırgınlığı doğrudan muhatabına söylemek sitem, üçüncü bir kişiye anlatmak yakınmadır.' },
+            { on: 'Pişmanlık ve hayıflanma cümleleri nasıl ayırt edilir?', arka: 'Yapılan bir şeyden üzüntü duymak pişmanlık, yapılmayan bir şeyden üzüntü duymak hayıflanmadır.' },
+            { on: 'Küçümseme ile azımsama arasındaki fark nedir?', arka: 'Küçümseme manevi özellikler veya kişiler için yapılan aşağılama, azımsama ise para gibi maddi şeylerin miktarını az bulmadır.' },
+            { on: 'Ön yargı (peşin hüküm) cümlesi yalnızca olumsuz durumlar için mi kullanılır?', arka: 'Hayır, bir durumla ilgili hükmü önceden söylemek şartıyla olumlu da olabilir olumsuz da olabilir.' },
+            { on: 'Değerlendirme cümlesinin temel özelliği nedir?', arka: 'Genellikle bir eser veya yapıt incelenerek hakkında tespit ve bilgi verilmesidir.' },
+            { on: 'Çıkarım cümlesi nasıl kurulur?', arka: 'Nesnel, gözlemlenen bir durumdan öznel bir sonuca veya yoruma ulaşılarak kurulur.' },
+            { on: 'Yadsıma ve kanıksama ne demektir?', arka: 'Yadsıma inkar etmek, kanıksama ise genellikle olumsuz bir duruma alışmak ve kabullenmektir.' },
+            { on: 'Bir cümlenin biçimce olumsuz sayılabilmesi için hangi ögeleri içermesi gerekir?', arka: 'Cümlede "yok, değil, -ma/-me" veya "-maz/-mez" bulunuyorsa cümle biçimce olumsuzdur.' }
+          ]
+        },
+        {
+          id: 'tr-alti-cizili-ifade',
+          ad: 'Sözcükte ve Söz Öbeklerinde Anlam (Altı Çizili İfade)',
+          notlar: [
+            '- Sınav Odağı: Sözcükte ve söz öbeklerinde anlam konusunda "altı çizili sözün cümleye kattığı anlam" soru tarzı mutlaka sorulur; gerçek anlam veya mecaz anlam gibi doğrudan kavram soruları beklenmez.',
+            '- Temel Çözüm Taktiği (Tekli Altı Çizili İfade): Metnin tamamını veya içinde bulunduğu cümleyi en baştan okumak zaman kaybıdır ve metni fazla sorgulamak her şıkkın yakın görünmesine yol açar. Önce sadece altı çizili ifadeyi okuyup anlamını çıkararak seçenekler denenmeli, çok arada kalınırsa içinde bulunduğu cümleye en son bakılmalıdır.',
+            '- Çoklu Altı Çizili İfade ("Hangisi yoktur?") Taktiği: Üstteki altı çizili ifadeleri tek tek okuyup her biri için tüm şıkları taramak yerine, önce seçeneklerde verilen anlamların anahtar kavramları belirlenmeli ve metindeki altı çizili ifadelerle eşleştirilerek eleme yapılmalıdır.',
+            '- "Beşiği" İfadesi ve Tuzaklar: Bir alanın "beşiği" olmak, her şeyin toplandığı merkez, doğup gelişilen ve en yetkin örneklerin verildiği yer anlamını taşır. "En eski" veya "antik" ifadeleri sadece eskiliğe gönderme yaptığı için beşik anlamını karşılamaz; "köken" ise temel, çıkış noktası veya kaynak anlamında olduğundan beşik kavramıyla örtüşmez.',
+            '- "Perde Arkası" ve "Kulis" Ayrımı (Sınav Tuzağı): "Perde arkası" ifadesi gizli kalanı, bilinmeyeni ifade eder. "Örtük" (gizil/gizli), "gizli", "sansür" (gizlemek, saklamak) ve "olayın karanlık yönü" ifadeleri perde arkası anlamını karşılar. Buna karşın "kulis", arka tarafta hazırlık yapılan yer olsa da varlığından haberdar olunan ve bilinen bir yer olduğu için tam anlamıyla gizliyi/bilinmeyeni karşılamaz.',
+            '- Diğer Önemli Söz Öbeği ve Kavram Eşleştirmeleri:',
+            '  • "Yolun başında el fenerini vermek": Okuru kurguyu çözmeye ortak etmek.',
+            '  • "Yürek, gönül, kalp" geçen ifadeler: Okurun algılarında duyguları etkili kılmaya işaret eder.',
+            '  • "Dikkatin fikir ile köşe kapmaca oyunu": Metne algılanması çaba gerektiren fikirler sindirmek (dikkat, çaba göstermeyi gerektirir).',
+            '  • "Ayrı ayrı inşa ettiği köprülerle": Metin ile düşünce arasında bağlar kurmak.',
+            '  • "Aktüel": Güncel.',
+            '  • "Hem bireysel hem de toplumsal anlatılar": Kişisel ve sosyal içerikte hikayeler barındırmak.',
+            '  • "Belleğinde ve bedensel olarak yaptığı yolculuklar": Hayali (bellek) ve gerçek (bedensel) yolculuklardan yararlanmak.',
+            '  • "Hem içeriden hem dışarıdan bir gözle": İçinde bulunulan duruma dışarıdan bir bakışla yaklaşabilmek.'
+          ].join('\n'),
+          kartlar: [
+            { on: 'Sözcükte ve söz öbeklerinde anlam konusunda doğrudan hangi soru tarzının gelmesi beklenir?', arka: 'Altı çizili sözün cümleye kattığı anlam sorusu beklenir; gerçek veya mecaz anlam doğrudan sorulmaz.' },
+            { on: 'Tekli altı çizili ifade sorularında ilk olarak ne yapılmalıdır?', arka: 'Metnin tamamını okumadan sadece altı çizili ifade okunup anlamı çıkarılmalı ve deneme yanılma ile şıklar elenmelidir.' },
+            { on: 'Altı çizili ifade sorularında içinde bulunulan cümleye ve metne ne zaman bakılmalıdır?', arka: 'Seçenekler arasında çok kararsız kalındığında en son aşamada bakılmalıdır.' },
+            { on: 'Altı çizili ifadelerde metni baştan sona okuyup fazla sorgulamanın sakıncası nedir?', arka: 'Zaman kaybettirir ve metinden her türlü yorum çıkarılabildiği için tüm şıkların yakın görünmesine yol açar.' },
+            { on: 'Birden fazla altı çizili ifadenin verildiği "hangisi yoktur?" sorularında nasıl bir sıra izlenmelidir?', arka: 'Önce seçeneklerdeki anlamların anahtar kavramları belirlenmeli, ardından metindeki altı çizili ifadelerle eşleştirilerek eleme yapılmalıdır.' },
+            { on: 'Bir alanın "beşiği" olmak ifadesi cümleye hangi anlamı katar?', arka: 'Her şeyin toplandığı merkez, bir şeyin doğup geliştiği ve en yetkin örneklerinin verildiği yer anlamını katar.' },
+            { on: '"En eski" ve "köken" kavramları neden "beşiği" ifadesinin anlamını tam olarak karşılamaz?', arka: '"En eski" sadece eskiliğe gönderme yapar, "köken" ise başlangıç ve çıkış noktasını ifade eder.' },
+            { on: '"Yolun başında el fenerini vermek" söz öbeği hangi anlamı karşılar?', arka: 'Kurguyu çözmeye okuru ortak etmek anlamına gelir.' },
+            { on: 'Bir söz öbeğinde "yürek, gönül, kalp" kelimeleri geçiyorsa bu genellikle neye işaret eder?', arka: 'Okurun algılarında duyguların etkili kılındığına işaret eder.' },
+            { on: '"Köprü kurmak / ayrı ayrı inşa ettiği köprülerle" ifadesi cümleye nasıl bir anlam katar?', arka: 'Metin ile düşünce arasında bağlar kurmak anlamını taşır.' },
+            { on: '"Aktüel" sözcüğünün anlamı nedir?', arka: 'Güncel anlamına gelir.' },
+            { on: '"Belleğinde ve bedensel olarak yaptığı yolculuklar" ifadesi neyi karşılar?', arka: 'Hayali (bellekte) ve gerçek (bedensel) yolculuklardan yararlanmayı ifade eder.' },
+            { on: '"Perde arkası" ifadesinin cümleye kattığı temel anlam nedir?', arka: 'Gizli kalanı, bilinmeyen yönleri anlatmak anlamına gelir.' },
+            { on: '"Kulis" sözcüğü neden "perde arkası" (gizli kalan) anlamını tam olarak karşılamaz?', arka: 'Arka tarafta hazırlık yapılan bir yer olsa da kulisin varlığından haberdar olunduğu ve bilindiği için tam anlamıyla gizli sayılmaz.' }
+          ]
+        },
+        {
+          id: 'tr-bosluk-doldurma',
+          ad: 'Sözcükte Anlam - Boşluk Doldurma',
+          notlar: [
+            '- Sınav Odağı: Gerçek anlam, yan anlam ve mecaz anlam gibi kavramlarla vakit kaybedilmemeli, doğrudan soru tarzlarına odaklanılmalıdır. Boşluk doldurma soruları sözcükte anlam kapsamında gelir ancak zaman zaman cümlede anlam boyutuna da kayabilir.',
+            '- Temel Çözüm Taktiği (Son Boşluk Kuralı): İki veya üç boşluklu sorularda cevabı tayin eden en kritik kısım son boşluktur (ikinci veya üçüncü boşluk). İlk boşluğa genellikle dört seçenekten iki veya üçü rahatlıkla uyduğu için ilk boşluktan deneme yanılma yapmak 35-40 saniye ile 1,5 dakika arasında vakit kaybına yol açar.',
+            '- İstisna Durum (İki Şıkka Düşme): Çok nadir durumlarda son boşluktan eleme yapıldığında iki şık arasında kalınırsa ilk boşluğa dönülerek kesin cevap bulunur; ancak iki şıkka düşürmeyi sağlayan yine son boşluktur.',
+            '- Boşluklar Arası İlişki ve Bağlam Vurgusu: Üç boşluklu sorularda son iki boşluk arasındaki anlamsal ilişki (örneğin bir işi "en basit" görüp kısa sürede yazma ile "senden hikayeci olmaz" denilerek umudun kırılması) doğrudan doğru cevabı verir. Cümledeki diğer kelimelerin neye vurgu yaptığına dikkat edilmelidir; örneğin asker, bilim adamı ve diplomatların seyahati anlatılıyorsa "coğrafi bir geçit" yerine "bir geçiş güzergahı" ve "sahne olmak" ifadeleri bağlamla örtüşür.',
+            '- Zıtlık ve Bağlantı İpuçları: "Gerçeklerin dünyasından ayrılsa da..." gibi bağlaç ve ifadeler, boşluğa gelecek sözün önceki yargıyla nasıl bir ilişki kuracağını (örneğin kendi içinde bir gerçeklik kurduğunu) belirler.',
+            '- "Sırasıyla" İfadesi (Sınav Tuzağı): Soru kökündeki "sırasıyla" ifadesi yalnızca seçeneklerde aynı sözcükler farklı sıralamayla verildiğinde anlam taşır; seçeneklerdeki sözcükler birbirinden tamamen farklıysa bu ifadenin bir önemi yoktur.',
+            '- "En Uygundur" Vurgusu: Boşluk doldurma sorularında "hangisinin getirilmesi en uygundur" ifadesinin altı çizilir; çünkü diğer seçenekler de kısmen mantıklı olabilir ancak doğru cevap parçanın geneline anlamsal ve yapısal açıdan bir tık daha uygun olan seçenektir.',
+            '- Süre Yönetimi ve Sınav Stratejisi: Boşluk doldurma sorularına ayrılması gereken süre 35-40 saniyedir; Türkçede bir dakikayı aşan her soru zaman kaybıdır. Bu taktik ALES, DGS ve KPSS\'de de geçerlidir. Paragraf ve sözel mantıkta hata payı anlaşılabilir olsa da sözcükte ve cümlede anlamdan soru kaçırma lüksü yoktur; bu sorular hızla çözülüp asıl odak paragrafa ve sözel mantığa verilmelidir.'
+          ].join('\n'),
+          kartlar: [
+            { on: 'Sözcükte anlamda gerçek, yan ve mecaz anlam çalışmak yerine neye odaklanılmalıdır?', arka: 'Doğrudan sınavda çıkan soru tarzlarına ve çözüm tekniklerine odaklanılmalıdır.' },
+            { on: 'İki boşluklu sorularda cevaba en hızlı şekilde ulaşmak için hangi boşluğa odaklanılmalıdır?', arka: 'Sorunun cevabını tayin eden en önemli nokta olduğu için son (ikinci) boşluğa odaklanılmalıdır.' },
+            { on: 'Boşluk doldurma sorularında ilk boşluktan deneme yanılma yapmanın temel sakıncası nedir?', arka: 'Seçeneklerin çoğu ilk boşluğa uyumlu göründüğü için ciddi vakit kaybına (35 saniyeden 1,5 dakikaya kadar) yol açar.' },
+            { on: 'Üç boşluklu sorularda eleme yaparken hangi boşluklara öncelik verilmelidir?', arka: 'Son iki boşluğa, özellikle de üçüncü (son) boşluğa ve bu iki boşluk arasındaki anlamsal ilişkiye odaklanılmalıdır.' },
+            { on: 'Son boşluktan gidildiğinde iki seçenek arasında kalınırsa nasıl bir yol izlenmelidir?', arka: 'İkinci boşlukla iki şıkka düşürüldükten sonra ilk boşluğa dönülerek kesin cevaba ulaşılmalıdır.' },
+            { on: 'Soru kökündeki "sırasıyla" ifadesi hangi durumda belirleyici bir önem taşır?', arka: 'Yalnızca seçeneklerde aynı kelimeler farklı sırayla verildiğinde değer taşır; şıklar tamamen farklıysa önemi yoktur.' },
+            { on: 'Soru kökünde "en uygundur" ifadesinin altının çizilmesi ne anlama gelir?', arka: 'Birden fazla şık mantıklı görünebilir ancak doğru cevabın parçanın geneline anlamsal ve yapısal açıdan bir tık daha uygun olması gerekir.' },
+            { on: 'İlk boşlukta günlük dil veya argo kaçan ifadelerle karşılaşıldığında ne yapılabilir?', arka: 'Metnin diline uymadığı için rastgele bir ön eleme yapılabilir ancak kalan şıklar da uyumlu olacağından vakit kaybetmeden son boşluğa geçilmelidir.' },
+            { on: 'Cümlede "asker, bilim adamı ve diplomatların seyahati" vurgulanıyorsa "coğrafi bir geçit" yerine neden "bir geçiş güzergahı" tercih edilmelidir?', arka: 'Devamındaki ifadeler coğrafyaya değil insanların geçişine vurgu yaptığı ve "sahne olmak" ifadesiyle bütünleştiği için geçiş güzergahı bağlama daha uygundur.' },
+            { on: '"Masalların... hayalleri yok sayan..." ifadesi neden ilk boşlukta kolayca elenebilir?', arka: 'Masal türünün doğası gereği hayal ürünü olması nedeniyle hayalleri yok sayması mantıksızdır.' },
+            { on: 'Bir boşluk doldurma sorusuna ayrılması gereken ideal süre ne kadardır?', arka: 'İdeal süre 35-40 saniyedir; Türkçede bir dakikayı geçen her soru zaman kaybıdır.' },
+            { on: 'AGS Türkçe sınav stratejisinde sözcük ve cümlede anlamın yeri nedir?', arka: 'Paragraf ve sözel mantıkta şıklar yakın olabileceği için asıl odak oraya verilmeli, sözcük ve cümlede anlamdan ise kesinlikle soru kaçırılmamalıdır.' }
+          ]
+        }
+      ]
+    },
+    { id: 'matematik', ad: 'Matematik (Sayısal)', konular: [] },
+    { id: 'tarih', ad: 'Tarih', konular: [] },
+    { id: 'cografya', ad: 'Coğrafya', konular: [] },
+    { id: 'mevzuat', ad: 'Mevzuat', konular: [] },
+    { id: 'egitim-bilimleri', ad: 'Eğitim Bilimleri', konular: [] }
+  ],
+
+  plan: [
+    {
+      ay: 'Aralık', hedefler: [
+        'Ay boyunca rutin çalışmalara her zaman mutlaka yer vereceğim ve bu şekilde paragraf, mantık seviyemi geliştireceğim.',
+        'Tarih videolarımın tamamını Aralık ayı içerisinde stratejik tekrar metodunu uygulayarak bitireceğim.',
+        'Matematik için başlangıç seviyesi kaynağımı Aralık ayı içerisinde bitireceğim.',
+        'Öğrenme, Gelişim ve Rehberlik derslerinin tamamının videolarını not tutarak ve stratejik tekrarlar yaparak izleyeceğim. Mutlaka 1 soru bankası çözeceğim.'
+      ]
+    },
+    {
+      ay: 'Ocak', hedefler: [
+        'Ay boyunca rutin çalışmalara her zaman mutlaka yer vereceğim ve bu şekilde paragraf, mantık seviyemi geliştireceğim.',
+        'Coğrafya videolarımın tamamını Ocak ayı içerisinde stratejik tekrar metodunu uygulayarak bitireceğim.',
+        'Matematik için orta seviye 1. soru bankamı baştan sona İlyas Güneş\'i dinleyerek çözeceğim.',
+        'ÖYT, Sınıf Yönetimi, Program Okuryazarlığı, Ölçme ve Değerlendirme derslerini Ocak ayı içinde bitireceğim.'
+      ]
+    },
+    {
+      ay: 'Şubat', hedefler: [
+        'Rutin soru çözümlerinin yerine Türkçe ve Matematik branş denemelerini dahil edip süre tutarak branş denemesi pratiği yapacağım.',
+        'Mevzuat videolarımın tamamını Şubat ayı içerisinde stratejik tekrar metodunu uygulayarak bitireceğim.',
+        'Matematik için orta seviye 2. soru bankamı hiçbir hoca dinlemeden sadece günde 4 test çözerek bu ay bitireceğim.',
+        'Kalan tüm eğitim bilimleri derslerimi Şubat ayı içerisinde mutlaka bitirip testlerini çözeceğim.'
+      ]
+    },
+    {
+      ay: 'Mart', hedefler: [
+        'Geçmiş yıllarda yapılmış sınavların Türkçe ve Matematik bölümlerini branş denemesi olarak çözeceğim.',
+        'Tarih, Coğrafya ve Mevzuat için her gün mutlaka analiz ederek bir tane branş denemesi çözeceğim.',
+        'Matematikte Eyüp Hocanın soru çözüm videolarını izleyip hocadan önce ben çözmeye çalışacağım, tüm soru çözümlerini bitireceğim.',
+        'Yusuf Hoca\'nın eğitim bilimleri analiz taktiğini kullanarak tüm 2016 sonrasındaki eğitim bilimleri sorularını analiz edeceğim.'
+      ]
+    },
+    {
+      ay: 'Nisan', hedefler: [
+        'Rutin olarak deneme çözmeye başlayacağım. Her gün mutlaka 1 adet genel deneme çözeceğim.',
+        'Tarih, Coğrafya ve Mevzuat için her gün mutlaka analiz ederek bir tane branş denemesi çözeceğim.',
+        'Matematik çıkmış soruların tamamını bu ay içinde konu konu çözerek bitireceğim.',
+        'Eğitim Bilimleri derslerinin tamamını 1 defa mutlaka tekrar edeceğim ve ardından 2016 sonrası çıkmış soruları tekrar analiz edeceğim.'
+      ]
+    },
+    {
+      ay: 'Mayıs', hedefler: [
+        'Rutin olarak deneme çözmeye başlayacağım. Her gün mutlaka 1 adet genel deneme çözeceğim.',
+        'Tarih, Coğrafya ve Mevzuat dersleri için genel tekrar videolarını izleyip her konu için 2 test çözeceğim.',
+        'Hocaların matematik için hazırladığı son genel tekrar videolarını izleyeceğim.',
+        'Eğitim Bilimleri için genel tekrar videolarının tamamını izleyeceğim ve çıkmış soruları son bir kez daha çözeceğim.'
+      ]
+    }
+  ]
+};

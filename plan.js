@@ -1,0 +1,363 @@
+/* AGS 6 Aylık Yol Haritası ve Günlük Görev Motoru (saf fonksiyonlar — Node testinden de yüklenir).
+ * Ekran görüntülerindeki 3 şemaya göre kuruludur:
+ *  1) 6 Aylık 4 Kulvarlı Yol Haritası (Aralık -> Mayıs)
+ *  2) Stratejik Tekrar Döngüsü (Gün 0 -> +1 -> +3 -> +7 -> Branş -> Genel Deneme -> Final)
+ *  3) 50+ Genel Deneme + Konu Tablosu + Tek Cümlelik Yanlış Defteri
+ */
+(function (root) {
+  'use strict';
+
+  const DEFAULT_START = '2026-12-09'; // Yarın (9 Aralık)
+  const EXAM_TARGET = 50; // Sınav öncesi 50+ AGS genel denemesi hedefi
+
+  // 6 Aylık Fazlar — her fazda 4 kulvar (sari: Rutin/Deneme, kirmizi: Matematik, yesil: GK, mor: Eğitim)
+  const PHASES = [
+    {
+      id: 'aralik', ay: 'Aralık', ayNo: 12, gunSayisi: 23,
+      ozet: 'Temel kurulum: Paragraf & Dil Bilgisi rutini, Matematik Başlangıç bitirme, Tarih + Eğitim 1-3-7.',
+      kulvarlar: [
+        {
+          id: 'rutin-tr', renk: 'sari', baslik: 'Paragraf & Dil Bilgisi Rutini',
+          aylikHedef: 'Ay boyunca rutin çalışmalara yer vererek paragraf ve dil bilgisi temelini oturt.',
+          tip: 'quiz-pair',
+          hedefler: [
+            { bankId: 'tonguc-paragrafik', etiket: 'Paragraf', gunluk: 1 },
+            { bankId: 'dilb-pegem', etiket: 'Dil Bilgisi', gunluk: 1 }
+          ]
+        },
+        {
+          id: 'mat', renk: 'kirmizi', baslik: 'Matematik · Başlangıç Kaynağı',
+          aylikHedef: 'Matematik başlangıç seviyesi kaynağını (Benim Hocam · 122 test) Aralık ayı içinde bitir.',
+          tip: 'quiz', bankId: 'mat-benim-hocam', gunluk: 5
+        },
+        {
+          id: 'gk', renk: 'yesil', baslik: 'Tarih · Video + Stratejik Tekrar',
+          aylikHedef: 'Tarih videolarının tamamını Aralık ayı içinde 1-3-7 stratejik tekrar metoduyla bitir.',
+          tip: 'topic', dersId: 'tarih', gunluk: 1,
+          placeholder: 'Örn: İslamiyet Öncesi Türk Tarihi'
+        },
+        {
+          id: 'egitim', renk: 'mor', baslik: 'Eğitim · Öğrenme, Gelişim, Rehberlik',
+          aylikHedef: 'Öğrenme, Gelişim ve Rehberlik videolarını not tutarak + 1-3-7 tekrar ve 1 soru bankasıyla bitir.',
+          tip: 'topic', dersId: 'egitim-bilimleri', gunluk: 1,
+          placeholder: 'Örn: Gelişim Psikolojisi · Temel Kavramlar'
+        }
+      ]
+    },
+    {
+      id: 'ocak', ay: 'Ocak', ayNo: 1, gunSayisi: 31,
+      ozet: 'Orta seviye geçiş: Paragraf/Dil Bilgisi rutini, Matematik Orta-1, Coğrafya + Eğitim 2. faz.',
+      kulvarlar: [
+        {
+          id: 'rutin-tr', renk: 'sari', baslik: 'Paragraf & Dil Bilgisi Rutini',
+          aylikHedef: 'Paragraf (Yediiklim Çıkmış) ve Dil Bilgisi (Kara Kutu) ile günlük rutini koru.',
+          tip: 'quiz-pair',
+          hedefler: [
+            { bankId: 'yediiklim-cikmis-1', etiket: 'Paragraf Çıkmış', gunluk: 1 },
+            { bankId: 'dilb-karakutu', etiket: 'Dil Bilgisi Çıkmış', gunluk: 1 }
+          ]
+        },
+        {
+          id: 'mat', renk: 'kirmizi', baslik: 'Matematik · Orta Seviye 1',
+          aylikHedef: 'Orta seviye 1. soru bankasını (Yediiklim Atölye · 115 test) baştan sona çözerek bitir.',
+          tip: 'quiz', bankId: 'mat-yediiklim', gunluk: 4
+        },
+        {
+          id: 'gk', renk: 'yesil', baslik: 'Coğrafya · Video + Stratejik Tekrar',
+          aylikHedef: 'Coğrafya videolarının tamamını Ocak ayı içinde 1-3-7 stratejik tekrar metoduyla bitir.',
+          tip: 'topic', dersId: 'cografya', gunluk: 1,
+          placeholder: 'Örn: Türkiye\'nin Coğrafi Konumu'
+        },
+        {
+          id: 'egitim', renk: 'mor', baslik: 'Eğitim · ÖYT, Sınıf, Program, Ölçme',
+          aylikHedef: 'ÖYT, Sınıf Yönetimi, Program Okuryazarlığı ve Ölçme-Değerlendirme derslerini bitir.',
+          tip: 'topic', dersId: 'egitim-bilimleri', gunluk: 1,
+          placeholder: 'Örn: Ölçme ve Değerlendirme · Güvenirlik'
+        }
+      ]
+    },
+    {
+      id: 'subat', ay: 'Şubat', ayNo: 2, gunSayisi: 28,
+      ozet: 'Hızlanma & branş geçişi: Süreli Türkçe denemesi, Matematik Zor günde 4 test, Mevzuat + kalan Eğitim.',
+      kulvarlar: [
+        {
+          id: 'rutin-tr', renk: 'sari', baslik: 'Türkçe · Süreli Branş Denemesi',
+          aylikHedef: 'Rutin yerine süre tutarak Türkçe branş denemesi (Limit Kronometre · 27 deneme) çöz.',
+          tip: 'quiz', bankId: 'limit-kronometre', gunluk: 1
+        },
+        {
+          id: 'mat', renk: 'kirmizi', baslik: 'Matematik · Orta/Zor 2. Banka',
+          aylikHedef: 'Pegem Ezberbozan Matematik (114 test) kaynağını hoca dinlemeden günde 4 test çözerek bitir.',
+          tip: 'quiz', bankId: 'mat-pegem', gunluk: 4
+        },
+        {
+          id: 'gk', renk: 'yesil', baslik: 'Mevzuat · Video + Stratejik Tekrar',
+          aylikHedef: 'Mevzuat videolarının tamamını Şubat ayı içinde 1-3-7 stratejik tekrar metoduyla bitir.',
+          tip: 'topic', dersId: 'mevzuat', gunluk: 1,
+          placeholder: 'Örn: 1739 Sayılı Milli Eğitim Temel Kanunu'
+        },
+        {
+          id: 'egitim', renk: 'mor', baslik: 'Eğitim · Kalan Dersler & Testler',
+          aylikHedef: 'Kalan tüm eğitim bilimleri derslerini Şubat ayı içinde bitirip testlerini çöz.',
+          tip: 'topic', dersId: 'egitim-bilimleri', gunluk: 1,
+          placeholder: 'Örn: Kalan Eğitim Konusu'
+        }
+      ]
+    },
+    {
+      id: 'mart', ay: 'Mart', ayNo: 3, gunSayisi: 31,
+      ozet: 'Branş denemesi & çıkmış analiz ayı: Tüm derslerde branş denemesi + Eyüp Hoca + 2016 sonrası analiz.',
+      kulvarlar: [
+        {
+          id: 'rutin-tr', renk: 'sari', baslik: 'Çıkmış Türkçe & Matematik Branş',
+          aylikHedef: 'Geçmiş yılların Türkçe ve Matematik bölümlerini branş denemesi olarak çöz.',
+          tip: 'exam', gunluk: 1, etiket: 'Branş denemesi'
+        },
+        {
+          id: 'gk', renk: 'yesil', baslik: 'Tarih · Coğrafya · Mevzuat Branş',
+          aylikHedef: 'Tarih, Coğrafya ve Mevzuat için her gün mutlaka analiz ederek 1 branş denemesi çöz.',
+          tip: 'topic', dersId: 'tarih', gunluk: 1,
+          placeholder: 'Örn: GK Branş Deneme Analizi #1'
+        },
+        {
+          id: 'mat', renk: 'kirmizi', baslik: 'Matematik · Soru Çözüm Videoları',
+          aylikHedef: 'Eyüp Hoca soru çözüm videolarını hocadan önce kendin çözmeye çalışarak bitir.',
+          tip: 'topic', dersId: 'matematik', gunluk: 1,
+          placeholder: 'Örn: Eyüp Hoca · Problemler Çözümü'
+        },
+        {
+          id: 'egitim', renk: 'mor', baslik: 'Eğitim · 2016+ Çıkmış Analizi',
+          aylikHedef: '2016 sonrasındaki tüm eğitim bilimleri sorularını analiz taktiğiyle çöz.',
+          tip: 'topic', dersId: 'egitim-bilimleri', gunluk: 1,
+          placeholder: 'Örn: 2018 Eğitim Bilimleri Analizi'
+        }
+      ]
+    },
+    {
+      id: 'nisan', ay: 'Nisan', ayNo: 4, gunSayisi: 30,
+      ozet: 'Genel deneme maratonu: Her gün 1 AGS genel denemesi + analiz + Matematik çıkmışlar + Eğitim tekrar.',
+      kulvarlar: [
+        {
+          id: 'rutin-tr', renk: 'sari', baslik: 'Günlük AGS Genel Denemesi',
+          aylikHedef: 'Rutin olarak her gün mutlaka 1 adet genel deneme çöz (50+ deneme hedefi).',
+          tip: 'exam', gunluk: 1, etiket: 'Genel deneme'
+        },
+        {
+          id: 'gk', renk: 'yesil', baslik: 'Tarih · Coğrafya · Mevzuat Branş',
+          aylikHedef: 'Her gün analiz ederek 1 Tarih/Coğrafya/Mevzuat branş denemesi çöz.',
+          tip: 'topic', dersId: 'cografya', gunluk: 1,
+          placeholder: 'Örn: GK Branş Analizi'
+        },
+        {
+          id: 'mat', renk: 'kirmizi', baslik: 'Matematik · Çıkmış Sorular',
+          aylikHedef: 'Matematik çıkmış sorularının tamamını konu konu çözerek bitir.',
+          tip: 'topic', dersId: 'matematik', gunluk: 1,
+          placeholder: 'Örn: Çıkmış Sayılar / Problemler'
+        },
+        {
+          id: 'egitim', renk: 'mor', baslik: 'Eğitim · Tam Tekrar + 2016+ Analiz',
+          aylikHedef: 'Eğitim Bilimleri derslerini 1 kez tekrar et ve 2016 sonrası çıkmışları tekrar analiz et.',
+          tip: 'topic', dersId: 'egitim-bilimleri', gunluk: 1,
+          placeholder: 'Örn: Eğitim Genel Tekrar'
+        }
+      ]
+    },
+    {
+      id: 'mayis', ay: 'Mayıs', ayNo: 5, gunSayisi: 31,
+      ozet: 'Final düzlüğü: Her gün 1 genel deneme + tüm derslerde genel tekrar videoları ve son hafta pekiştirme.',
+      kulvarlar: [
+        {
+          id: 'rutin-tr', renk: 'sari', baslik: 'Günlük AGS Genel Denemesi',
+          aylikHedef: 'Her gün mutlaka 1 adet genel deneme çözerek 50+ deneme hedefini tamamla.',
+          tip: 'exam', gunluk: 1, etiket: 'Genel deneme'
+        },
+        {
+          id: 'gk', renk: 'yesil', baslik: 'GK · Genel Tekrar + 2 Test',
+          aylikHedef: 'Tarih, Coğrafya ve Mevzuat genel tekrar videolarını izleyip her konu için 2 test çöz.',
+          tip: 'topic', dersId: 'mevzuat', gunluk: 1,
+          placeholder: 'Örn: GK Genel Tekrar + 2 Test'
+        },
+        {
+          id: 'mat', renk: 'kirmizi', baslik: 'Matematik · Son Genel Tekrar',
+          aylikHedef: 'Hocaların matematik için hazırladığı son genel tekrar videolarını izle.',
+          tip: 'topic', dersId: 'matematik', gunluk: 1,
+          placeholder: 'Örn: Matematik Son Genel Tekrar'
+        },
+        {
+          id: 'egitim', renk: 'mor', baslik: 'Eğitim · Genel Tekrar & Çıkmışlar',
+          aylikHedef: 'Eğitim Bilimleri genel tekrar videolarını izle ve çıkmış soruları son kez çöz.',
+          tip: 'topic', dersId: 'egitim-bilimleri', gunluk: 1,
+          placeholder: 'Örn: Eğitim Son Genel Tekrar'
+        }
+      ]
+    }
+  ];
+
+  // Ekran görüntüsü 2: Stratejik tekrar 8 adımı
+  const CYCLE_STEPS = [
+    { no: 1, renk: 'sari', metin: 'Konuyu detaylıca çalış ve ilk testlerini çöz (Gün 0)' },
+    { no: 2, renk: 'yesil', metin: '1 gün sonra notları oku + birkaç test daha çöz' },
+    { no: 3, renk: 'yesil', metin: '3 gün sonra notları oku + birkaç test daha çöz' },
+    { no: 4, renk: 'yesil', metin: '7 gün sonra notları oku + birkaç test daha çöz' },
+    { no: 5, renk: 'kirmizi', metin: 'Dersin tüm konuları bitince branş denemelerini devreye sok' },
+    { no: 6, renk: 'kirmizi', metin: 'Derslerin çoğu bitince genel denemelerle konuları güncel tut' },
+    { no: 7, renk: 'mor', metin: 'Genel denemelere eşlik eden yoğun tekrarlar yap' },
+    { no: 8, renk: 'mor', metin: 'Son hafta tekrarlarıyla tüm dersleri finale ulaştır' }
+  ];
+
+  function dayDiff(fromDay, toDay) {
+    const a = fromDay.split('-').map(Number);
+    const b = toDay.split('-').map(Number);
+    const utcA = Date.UTC(a[0], a[1] - 1, a[2]);
+    const utcB = Date.UTC(b[0], b[1] - 1, b[2]);
+    return Math.round((utcB - utcA) / 86400000);
+  }
+
+  function phaseForDay(day) {
+    const month = Number((day || DEFAULT_START).split('-')[1]);
+    return PHASES.find(p => p.ayNo === month) || PHASES[0];
+  }
+
+  function findBank(quizzes, bankId) {
+    return (quizzes && quizzes.bankalar || []).find(b => b.id === bankId) || null;
+  }
+
+  function bankStats(bank, st, day) {
+    if (!bank) return { total: 0, doneAll: 0, doneToday: 0, nextTest: null };
+    const qState = (st && st.quizzes) || {};
+    let doneAll = 0, doneToday = 0, nextTest = null;
+    for (const t of bank.testler) {
+      const r = qState[t.id];
+      if (r && r.done) {
+        doneAll++;
+        if (r.date === day) doneToday++;
+      } else if (!nextTest) {
+        nextTest = t;
+      }
+    }
+    return { total: bank.testler.length, doneAll, doneToday, nextTest };
+  }
+
+  function studiedTopicsOnDay(st, allTopics, dersId, day) {
+    const tState = (st && st.topics) || {};
+    return allTopics.filter(t => t.ders.id === dersId && tState[t.konu.id] && tState[t.konu.id].studiedOn === day);
+  }
+
+  function examsOnDay(st, day) {
+    return ((st && st.exams) || []).filter(e => e.tarih === day);
+  }
+
+  // Belirli bir gün için otomatik doğrulanan görev listesini üretir
+  function dailyMissions(day, st, quizzes, allTopics) {
+    const phase = phaseForDay(day);
+    return phase.kulvarlar.map(k => {
+      if (k.tip === 'quiz') {
+        const bank = findBank(quizzes, k.bankId);
+        const bs = bankStats(bank, st, day);
+        const remaining = Math.max(0, bs.total - bs.doneAll);
+        const target = remaining === 0 ? 0 : Math.min(k.gunluk, remaining + bs.doneToday);
+        const done = Math.min(bs.doneToday, target);
+        const completed = remaining === 0 || done >= target;
+        return {
+          ...k,
+          target, done, completed,
+          bankAd: bank ? bank.ad : k.bankId,
+          bankDone: bs.doneAll, bankTotal: bs.total,
+          nextTest: bs.nextTest,
+          durumMetni: remaining === 0
+            ? `Kaynak tamamlandı (${bs.doneAll}/${bs.total} test)`
+            : `Bugün ${bs.doneToday}/${target} test · Toplam ${bs.doneAll}/${bs.total}`
+        };
+      }
+      if (k.tip === 'quiz-pair') {
+        const parts = k.hedefler.map(h => {
+          const bank = findBank(quizzes, h.bankId);
+          const bs = bankStats(bank, st, day);
+          const remaining = Math.max(0, bs.total - bs.doneAll);
+          const target = remaining === 0 ? 0 : Math.min(h.gunluk, remaining + bs.doneToday);
+          const done = Math.min(bs.doneToday, target);
+          return {
+            ...h,
+            bankAd: bank ? bank.ad : h.bankId,
+            done, target, doneToday: bs.doneToday,
+            bankDone: bs.doneAll, bankTotal: bs.total,
+            nextTest: bs.nextTest,
+            completed: remaining === 0 || done >= target
+          };
+        });
+        const target = parts.reduce((s, p) => s + p.target, 0);
+        const done = parts.reduce((s, p) => s + p.done, 0);
+        const completed = parts.every(p => p.completed);
+        return {
+          ...k,
+          parts, target, done, completed,
+          durumMetni: parts.map(p => `${p.etiket}: ${p.doneToday}/${p.target}`).join(' · ')
+        };
+      }
+      if (k.tip === 'topic') {
+        const list = studiedTopicsOnDay(st, allTopics, k.dersId, day);
+        const done = Math.min(list.length, k.gunluk);
+        return {
+          ...k,
+          target: k.gunluk, done, completed: list.length >= k.gunluk,
+          studiedList: list.map(x => x.konu.ad),
+          durumMetni: list.length
+            ? `Bugün işlendi: ${list.map(x => x.konu.ad).join(', ')} (1-3-7 takvimine eklendi)`
+            : `Bugün 0/${k.gunluk} konu · Konuyu kaydedince 1., 3., 7. gün tekrarı otomatik açılır`
+        };
+      }
+      if (k.tip === 'exam') {
+        const list = examsOnDay(st, day);
+        const done = Math.min(list.length, k.gunluk);
+        return {
+          ...k,
+          target: k.gunluk, done, completed: list.length >= k.gunluk,
+          durumMetni: list.length
+            ? `Bugün kaydedildi: ${list.map(e => e.ad).join(', ')}`
+            : `Bugün 0/${k.gunluk} ${k.etiket || 'deneme'} · Toplam ${(st.exams || []).length}/${EXAM_TARGET}`
+        };
+      }
+      return { ...k, target: 1, done: 0, completed: false, durumMetni: '' };
+    });
+  }
+
+  // Aylık faz kartları için gerçek ilerleme (basit tik yerine gerçek veriden hesaplanır)
+  function monthlyProgress(phase, st, quizzes, allTopics) {
+    return phase.kulvarlar.map(k => {
+      if (k.tip === 'quiz') {
+        const bank = findBank(quizzes, k.bankId);
+        const bs = bankStats(bank, st, '');
+        return { ...k, done: bs.doneAll, total: bs.total, birim: 'test', gunlukNot: `Günde ${k.gunluk} test` };
+      }
+      if (k.tip === 'quiz-pair') {
+        let done = 0, total = 0;
+        const det = k.hedefler.map(h => {
+          const bank = findBank(quizzes, h.bankId);
+          const bs = bankStats(bank, st, '');
+          done += bs.doneAll; total += bs.total;
+          return `${h.etiket} ${bs.doneAll}/${bs.total}`;
+        });
+        return { ...k, done, total, birim: 'test', gunlukNot: det.join(' · ') };
+      }
+      if (k.tip === 'topic') {
+        const tState = (st && st.topics) || {};
+        const inDers = allTopics.filter(t => t.ders.id === k.dersId);
+        const started = inDers.filter(t => tState[t.konu.id]).length;
+        const finished = inDers.filter(t => tState[t.konu.id] && tState[t.konu.id].done).length;
+        return { ...k, done: started, total: Math.max(started, phase.gunSayisi), birim: 'konu', gunlukNot: `${started} konu başlandı · ${finished} konu 1-3-7 bitti` };
+      }
+      if (k.tip === 'exam') {
+        const cnt = (st.exams || []).length;
+        return { ...k, done: cnt, total: EXAM_TARGET, birim: 'deneme', gunlukNot: `Toplam ${cnt}/${EXAM_TARGET} deneme` };
+      }
+      return { ...k, done: 0, total: 1, birim: '', gunlukNot: '' };
+    });
+  }
+
+  const api = {
+    DEFAULT_START, EXAM_TARGET, PHASES, CYCLE_STEPS,
+    dayDiff, phaseForDay, bankStats, dailyMissions, monthlyProgress
+  };
+  root.AGS_PLAN = api;
+  if (typeof module !== 'undefined') module.exports = api;
+})(typeof window !== 'undefined' ? window : globalThis);

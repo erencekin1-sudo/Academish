@@ -1,0 +1,633 @@
+/* AGS uygulaması — durum (localStorage) + ekranlar. İçerik data.js'ten, tekrar kuralları srs.js'ten gelir. */
+(function () {
+  'use strict';
+  const S = window.AGS_SRS, D = window.AGS_DATA, Q = window.AGS_QUIZZES || { bankalar: [] }, P = window.AGS_PLAN;
+  const KEY = 'ags_v1';
+  const blank = () => ({ topics: {}, cards: {}, notes: [], exams: [], plan: {}, quizzes: {}, customTopics: [], settings: { startDate: P ? P.DEFAULT_START : '2026-12-09' } });
+
+  let st = load();
+  let view = 'bugun';
+  let activeDay = null; // null = bugün; kullanıcı yarını/geçmişi inceleyebilir
+  let session = null; // { queue: [kart], shown: bool }
+  let quiz = null; // { bankId, testId, idx, startedAt, mode: 'solve' | 'review', filterWrong: false }
+  let quizDers = ''; // seçili dersId (boşsa ilk ders)
+  let quizLevel = 'hepsi'; // 'hepsi' | 'kolay' | 'orta' | 'zor'
+  let openExam = null; // kayıt eklenen deneme açık kalsın
+
+  function load() {
+    try {
+      const parsed = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {});
+      if (!Array.isArray(parsed.customTopics)) parsed.customTopics = [];
+      parsed.settings = Object.assign({ startDate: P ? P.DEFAULT_START : '2026-12-09' }, parsed.settings || {});
+      return parsed;
+    }
+    catch (e) { console.warn('[AGS] kayıt okunamadı, boş başlıyor', e); return blank(); }
+  }
+  function save() {
+    try { localStorage.setItem(KEY, JSON.stringify(st)); }
+    catch (e) { alert('Kayıt yapılamadı (depolama dolu olabilir). Yedeği indirip saklayın.'); }
+  }
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const today = () => S.today();
+  const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  const fmt = day => day ? new Date(day + 'T00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
+
+  // ---- içerik dizini (data.js + kullanıcının günlük plandan işlediği konular) ----
+  function dersListWithCustom() {
+    return D.dersler.map(d => ({
+      ...d,
+      konular: d.konular.concat((st.customTopics || []).filter(ct => ct.dersId === d.id))
+    }));
+  }
+  function allTopics() {
+    const out = [];
+    dersListWithCustom().forEach(ders => ders.konular.forEach(konu => out.push({ ders, konu })));
+    return out;
+  }
+  const topicById = id => allTopics().find(t => t.konu.id === id);
+  const stepLabel = step => S.TOPIC_STEPS[step] + '. gün tekrarı';
+
+  function findQuiz(testId) {
+    for (const b of Q.bankalar) {
+      const t = b.testler.find(x => x.id === testId);
+      if (t) return { bank: b, test: t };
+    }
+    return null;
+  }
+  const fmtDur = sec => {
+    const m = Math.floor((sec || 0) / 60), s = Math.floor((sec || 0) % 60);
+    return m ? `${m} dk ${s} sn` : `${s} sn`;
+  };
+
+  // Aktif kartlar: başlatılmış konuların kartları + yanlış defteri notları
+  function allCards() {
+    const out = [];
+    allTopics().forEach(({ ders, konu }) => {
+      if (!st.topics[konu.id]) return;
+      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, etiket: ders.ad + ' · ' + konu.ad }));
+    });
+    st.notes.forEach(n => out.push({ id: 'not|' + n.id, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
+    return out;
+  }
+  const dueCards = (day = today()) => allCards().filter(c => !st.cards[c.id] || S.isDue(st.cards[c.id], day));
+  const dueTopics = (day = today()) => allTopics().filter(t => S.isDue(st.topics[t.konu.id], day));
+
+  function renderMissionCard(m, viewDay, isFuture) {
+    const badge = m.completed ? '✓ Tamamlandı' : `${m.done}/${m.target}`;
+    let actHtml = '';
+    if (m.tip === 'quiz') {
+      if (m.nextTest) {
+        actHtml = `<div class="m-acts">
+          <button data-act="mission-quiz" data-id="${esc(m.nextTest.id)}">${m.completed ? 'Ekstra test çöz' : 'Sıradaki testi çöz'}: ${esc(m.nextTest.ad)} →</button>
+          <small class="muted">${esc(m.bankAd)}</small>
+        </div>`;
+      } else {
+        actHtml = `<p class="muted" style="margin:6px 0 0">Bu kaynaktaki tüm testler bitti!</p>`;
+      }
+    } else if (m.tip === 'quiz-pair') {
+      actHtml = `<div class="m-acts">${m.parts.map(p => p.nextTest
+        ? `<button class="${p.completed ? 'ghost' : ''}" data-act="mission-quiz" data-id="${esc(p.nextTest.id)}">${p.completed ? '✓ ' : ''}${esc(p.etiket)}: ${esc(p.nextTest.ad)} →</button>`
+        : `<span class="m-badge">✓ ${esc(p.etiket)} bitti</span>`).join('')}</div>`;
+    } else if (m.tip === 'topic') {
+      actHtml = `<form data-form="mission-topic" data-id="${esc(m.dersId)}" class="m-form">
+        <input type="hidden" name="day" value="${esc(viewDay)}">
+        <input name="ad" required placeholder="${esc(m.placeholder || 'Bugün işlediğin konu adı')}">
+        <button>${m.completed ? '+ Ek konu ekle' : 'Konuyu işledim (+1-3-7)'}</button>
+      </form>`;
+    } else if (m.tip === 'exam') {
+      actHtml = `<div class="m-acts"><button data-act="go-view" data-id="denemeler">Deneme kaydet & analiz et →</button></div>`;
+    }
+    return `<div class="mission k-${esc(m.renk)}${m.completed ? ' done' : ''}">
+      <div class="m-head"><b>${esc(m.baslik)}</b><span class="m-badge">${badge}</span></div>
+      <small class="muted">${esc(m.durumMetni)}</small>
+      <progress value="${m.done}" max="${Math.max(1, m.target)}" aria-label="${esc(m.baslik)}"></progress>
+      ${isFuture ? '<small class="muted">Önizleme: bu gün geldiğinde çözülen testler otomatik sayılır.</small>' : actHtml}
+    </div>`;
+  }
+
+  // ---- ekranlar ----
+  const views = {
+    bugun() {
+      if (session) return cardSession();
+      const realToday = today();
+      const viewDay = activeDay || realToday;
+      const startDate = (st.settings && st.settings.startDate) || P.DEFAULT_START;
+      const diff = P.dayDiff(startDate, viewDay);
+      const phase = P.phaseForDay(viewDay);
+      const isBeforeStart = diff < 0;
+      const isFuture = viewDay > realToday;
+      const topicsNow = allTopics();
+      const missions = P.dailyMissions(viewDay, st, Q, topicsNow);
+      const mDone = missions.filter(m => m.completed).length;
+      const dt = dueTopics(viewDay), dc = dueCards(viewDay);
+
+      const dayLabel = isBeforeStart
+        ? `Başlangıca ${-diff} gün · ${fmt(startDate)}`
+        : `Gün ${diff + 1} · ${phase.ay} Fazı`;
+
+      const startBanner = isBeforeStart
+        ? `<section style="border-color:var(--warn)"><b>Program ${fmt(startDate)} tarihinde başlıyor.</b>
+            <p class="muted" style="margin:6px 0">Yarından itibaren günlük görevler çözdüğün testler ve işlediğin konularla otomatik tamamlanacak. Şimdiden yarının şemasını görebilirsin.</p>
+            <button data-act="day-set" data-id="${esc(startDate)}">Yarının görevlerini gör (${fmt(startDate)}) →</button></section>`
+        : '';
+
+      return `<div class="day-bar">
+          <h2 style="margin:0">${viewDay === realToday ? 'Bugün' : fmt(viewDay)} <small>· ${dayLabel}</small></h2>
+          <div class="day-nav">
+            <button class="ghost" data-act="day-step" data-d="-1" title="Önceki gün">‹</button>
+            ${viewDay !== realToday ? `<button class="ghost" data-act="day-set" data-id="">Bugün</button>` : `<button class="ghost" data-act="day-set" data-id="${esc(S.addDays(realToday, 1))}">Yarın</button>`}
+            <button class="ghost" data-act="day-step" data-d="1" title="Sonraki gün">›</button>
+          </div>
+        </div>
+        ${startBanner}
+        <section>
+          <div class="m-head">
+            <h3 style="margin:0">Günlük Plan <small>· ${esc(phase.ay)} (${mDone}/${missions.length} kulvar tamam)</small></h3>
+            <small class="muted">${st.exams.length}/${P.EXAM_TARGET} genel deneme</small>
+          </div>
+          <p class="muted" style="margin:4px 0 8px">${esc(phase.ozet)}</p>
+          <progress value="${mDone}" max="${missions.length}" aria-label="Günlük plan ilerlemesi"></progress>
+          ${missions.map(m => renderMissionCard(m, viewDay, isFuture && viewDay !== startDate)).join('')}
+        </section>
+        <section><h3>Stratejik Konu Tekrarları · 1-3-7 (${dt.length})</h3>
+          ${dt.length ? dt.map(({ ders, konu }) => {
+            const r = st.topics[konu.id];
+            const late = r.nextReview < viewDay ? ` <span class="late">(${fmt(r.nextReview)} idi)</span>` : '';
+            return `<div class="row"><div><b>${esc(ders.ad)} · ${esc(konu.ad)}</b><br><small>${stepLabel(r.step)}: notları oku + birkaç test çöz${late}</small>
+              ${konu.notlar ? `<details><summary>Notlar</summary><pre>${esc(konu.notlar)}</pre></details>` : ''}</div>
+              <button data-act="topic-done" data-id="${esc(konu.id)}">Tekrarı yaptım</button></div>`;
+          }).join('') : '<p class="muted">Bugün vadesi gelen 1-3-7 konu tekrarı yok. Yeni konu işlediğinde +1, +3, +7. günlerde burada belirir.</p>'}
+        </section>
+        <section><h3>Kart & Yanlış Defteri Tekrarı</h3>
+          ${dc.length ? `<p>${dc.length} kart bekliyor.</p><button data-act="session-start">Tekrara başla</button>` : '<p class="muted">Bugünlük kart kalmadı.</p>'}
+        </section>
+        <section><h3>Yaklaşan (7 gün)</h3>${upcoming(viewDay)}</section>`;
+    },
+
+    dersler() {
+      return `<h2>Dersler</h2>` + dersListWithCustom().map(ders => `<details class="ders" open><summary>${esc(ders.ad)} <small>(${ders.konular.length} konu)</small></summary>
+        ${ders.konular.length ? ders.konular.map(konu => {
+          const r = st.topics[konu.id];
+          const durum = !r ? 'Başlanmadı' : r.done ? '✓ 1-3-7 tekrarlar tamam' : `${stepLabel(r.step)} → ${fmt(r.nextReview)}`;
+          return `<div class="row"><div><b>${esc(konu.ad)}</b> <small>${(konu.kartlar || []).length ? (konu.kartlar || []).length + ' kart' : 'video/not konusu'}</small><br><small class="muted">${durum}</small></div>
+            ${r ? `<button class="ghost" data-act="topic-reset" data-id="${esc(konu.id)}">Yeniden çalıştım</button>`
+                : `<button data-act="topic-start" data-id="${esc(konu.id)}">Bugün çalıştım</button>`}</div>`;
+        }).join('') : '<p class="muted">Henüz konu eklenmedi. Bugün sekmesinden konu işledikçe otomatik eklenir.</p>'}</details>`).join('');
+    },
+
+    testler() {
+      if (quiz) return quizScreen();
+      if (!Q.bankalar.length) return `<h2>Testler</h2><p class="muted">Henüz soru bankası eklenmedi.</p>`;
+      // Ders listesi (her ders kendi modülü)
+      const dersList = [];
+      const seenD = {};
+      Q.bankalar.forEach(b => {
+        if (!seenD[b.dersId]) { seenD[b.dersId] = true; dersList.push([b.dersId, b.dersAd]); }
+      });
+      if (!quizDers || !seenD[quizDers]) quizDers = dersList[0][0];
+      const dersBar = `<div class="ders-tabs">${dersList.map(([did, dad]) => {
+        const bCnt = Q.bankalar.filter(b => b.dersId === did).length;
+        return `<button class="ghost${quizDers === did ? ' on' : ''}" data-act="quiz-ders" data-id="${esc(did)}">${esc(dad)} (${bCnt})</button>`;
+      }).join('')}</div>`;
+      const inDers = Q.bankalar.filter(b => b.dersId === quizDers);
+      const levels = [
+        ['hepsi', 'Tümü'],
+        ['kolay', 'Kolay (Başlangıç)'],
+        ['orta', 'Orta'],
+        ['zor', 'Zor']
+      ];
+      const filtered = quizLevel === 'hepsi' ? inDers : inDers.filter(b => (b.seviyeKod || 'kolay') === quizLevel);
+      const bar = `<div class="lvl-tabs">${levels.map(([k, lbl]) => {
+        const cnt = k === 'hepsi' ? inDers.length : inDers.filter(b => (b.seviyeKod || 'kolay') === k).length;
+        return `<button class="ghost${quizLevel === k ? ' on' : ''}" data-act="quiz-lvl" data-id="${k}">${lbl} (${cnt})</button>`;
+      }).join('')}</div>`;
+      return `<h2>Testler</h2>${dersBar}${bar}` + (filtered.length ? filtered.map(b => {
+        const doneAll = b.testler.filter(t => st.quizzes[t.id] && st.quizzes[t.id].done).length;
+        const totQ = b.testler.reduce((s, t) => s + t.sorular.length, 0);
+        const groups = [];
+        const byG = {};
+        b.testler.forEach(t => {
+          const g = t.grup || 'Genel';
+          if (!byG[g]) { byG[g] = []; groups.push([g, byG[g]]); }
+          byG[g].push(t);
+        });
+        const lvlCls = 'lvl lvl-' + esc(b.seviyeKod || 'kolay');
+        const lvlTxt = b.seviye ? `<span class="${lvlCls}">${esc(b.seviye)}</span>` : '';
+        return `<section><h3>${lvlTxt}${esc(b.ad)} <small>· ${esc(b.dersAd)} · ${totQ} soru (${doneAll}/${b.testler.length} tamam)</small></h3>` +
+          groups.map(([gName, list], gi) => {
+            const gDone = list.filter(t => st.quizzes[t.id] && st.quizzes[t.id].done).length;
+            return `<details class="ders"${gi === 0 && filtered.length === 1 ? ' open' : ''}><summary>${esc(gName)} <small>(${gDone}/${list.length})</small></summary>` +
+              list.map(t => {
+                const r = st.quizzes[t.id];
+                const ansCount = r && r.answers ? Object.keys(r.answers).length : 0;
+                const durum = r && r.done
+                  ? `✓ ${r.dogru}D ${r.yanlis}Y ${r.bos}B · <b>${r.net} net</b>${r.sure ? ' · ' + fmtDur(r.sure) : ''} (${fmt(r.date)})`
+                  : ansCount ? `Devam ediyor (${ansCount}/${t.sorular.length})` : 'Çözülmedi';
+                return `<div class="row"><div><b>${esc(t.ad)}</b> <small>(${t.sorular.length} soru)</small><br><small class="muted">${durum}</small></div>
+                  <div style="display:flex;gap:6px">${r && r.done
+                    ? `<button data-act="quiz-review" data-id="${esc(t.id)}">İncele</button><button class="ghost" data-act="quiz-restart" data-id="${esc(t.id)}">Tekrar</button>`
+                    : `<button data-act="quiz-open" data-id="${esc(t.id)}">${ansCount ? 'Devam et' : 'Çöz'}</button>`}</div></div>`;
+              }).join('') + `</details>`;
+          }).join('') + `</section>`;
+      }).join('') : '<p class="muted">Bu seviyede henüz soru bankası eklenmedi.</p>');
+    },
+
+    defter() {
+      return `<h2>Yanlış Defteri</h2>
+        <p class="muted">Soruyu kesip yapıştırma — eksik bilgiyi tek cümleyle yaz. Her not karta dönüşür ve tekrar takvimine girer.</p>
+        <form data-form="note" class="card">
+          <select name="ders">${D.dersler.map(d => `<option>${esc(d.ad)}</option>`).join('')}</select>
+          <input name="soru" placeholder="Soru / ipucu (isteğe bağlı)">
+          <textarea name="bilgi" required placeholder="Eksik bilgi (tek cümle)"></textarea>
+          <button>Deftere ekle</button>
+        </form>
+        ${st.notes.slice().reverse().map(n => `<div class="row"><div><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br>
+          ${n.soru ? `<b>${esc(n.soru)}</b><br>` : ''}${esc(n.bilgi)}</div>
+          <button class="ghost" data-act="note-del" data-id="${esc(n.id)}">Sil</button></div>`).join('')}`;
+    },
+
+    denemeler() {
+      const dList = dersListWithCustom();
+      const tList = allTopics();
+      const opts = dList.map(d => `<optgroup label="${esc(d.ad)}">${d.konular.map(k => `<option value="${esc(k.id)}">${esc(k.ad)}</option>`).join('')}</optgroup>`).join('');
+      // Konu tablosu: tüm denemelerdeki yanlış/boş toplamı, en çok yanlış en üstte
+      const sum = {};
+      st.exams.forEach(e => e.items.forEach(i => {
+        const s = sum[i.konu] || (sum[i.konu] = { yanlis: 0, bos: 0 });
+        s.yanlis += i.yanlis; s.bos += i.bos;
+      }));
+      const rows = Object.entries(sum).sort((a, b) => (b[1].yanlis + b[1].bos) - (a[1].yanlis + a[1].bos));
+      return `<h2>Denemeler <small>· ${st.exams.length}/${P.EXAM_TARGET} hedef</small></h2>
+        <form data-form="exam" class="card">
+          <input name="ad" required placeholder="Deneme adı">
+          <input name="tarih" type="date" value="${today()}">
+          <input name="net" type="number" step="0.25" placeholder="Net">
+          <button>Deneme ekle</button>
+        </form>
+        <h3>Konu tablosu</h3>
+        ${rows.length ? `<table><tr><th>Konu</th><th>Yanlış</th><th>Boş</th></tr>${rows.map(([id, s]) => {
+          const t = topicById(id);
+          return `<tr><td>${t ? esc(t.ders.ad + ' · ' + t.konu.ad) : esc(id)}</td><td>${s.yanlis}</td><td>${s.bos}</td></tr>`;
+        }).join('')}</table><p class="muted">Sık yanlış yapılan konuyu Dersler'den "Yeniden çalıştım" ile tekrar takvimine sok.</p>`
+          : '<p class="muted">Denemelere yanlış/boş konu ekledikçe tablo oluşur.</p>'}
+        <h3>Geçmiş</h3>
+        ${st.exams.slice().reverse().map(e => `<details class="card"${e.id === openExam ? ' open' : ''}><summary><b>${esc(e.ad)}</b> · ${fmt(e.tarih)}${e.net !== '' ? ' · ' + esc(e.net) + ' net' : ''}
+            <small>(${e.items.length} konu kaydı)</small></summary>
+          ${e.items.map(i => { const t = topicById(i.konu); return `<div><small>${t ? esc(t.konu.ad) : esc(i.konu)}: ${i.yanlis} yanlış, ${i.bos} boş</small></div>`; }).join('')}
+          ${tList.length ? `<form data-form="exam-item" data-id="${esc(e.id)}" class="inline">
+            <select name="konu">${opts}</select>
+            <input name="yanlis" type="number" min="0" value="0" title="Yanlış">
+            <input name="bos" type="number" min="0" value="0" title="Boş">
+            <button>Ekle</button></form>` : '<p class="muted">Konu eklenince yanlış/boş işlenebilir.</p>'}
+          <button class="ghost" data-act="exam-del" data-id="${esc(e.id)}">Denemeyi sil</button>
+        </details>`).join('')}`;
+    },
+
+    plan() {
+      const startDate = (st.settings && st.settings.startDate) || P.DEFAULT_START;
+      const curPhase = P.phaseForDay(today() < startDate ? startDate : today());
+      const topicsNow = allTopics();
+      const examDone = st.exams.length;
+
+      const boundaries = `<section>
+        <h3>Program Sınırları <small>· 6 Aylık Çerçeve (${fmt(startDate)} → 31 Mayıs)</small></h3>
+        <ul style="margin:6px 0 10px;padding-left:18px">
+          <li><b>4 Paralel Kulvar:</b> Sarı (Paragraf/Dil Bilgisi Rutini → Deneme), Kırmızı (Matematik 3 kaynak), Yeşil (Tarih → Coğrafya → Mevzuat), Mor (Eğitim Bilimleri).</li>
+          <li><b>Gerçek Tamamlama:</b> Tik atıp geçme yok — testler <i>Testler</i>'de bitirildikçe, video konuları ise <i>Konuyu işledim</i> ile kaydedilip <b>1-3-7</b> takvimine girince görev tamamlanır.</li>
+          <li><b>Deneme Hedefi:</b> Sınav öncesi <b>${P.EXAM_TARGET}+ genel deneme</b> (optik + tek oturuşta süre + Konu Tablosu + tek cümlelik Yanlış Defteri).</li>
+        </ul>
+        <div class="m-head"><small><b>Genel Deneme Hedefi</b></small><small class="muted">${examDone}/${P.EXAM_TARGET}</small></div>
+        <progress value="${Math.min(examDone, P.EXAM_TARGET)}" max="${P.EXAM_TARGET}" aria-label="Genel deneme hedefi"></progress>
+        <form data-form="plan-start" class="m-form" style="align-items:center">
+          <label for="start-date" style="font-size:13px;color:var(--muted)">Başlangıç tarihi:</label>
+          <input id="start-date" name="startDate" type="date" value="${esc(startDate)}" style="max-width:170px">
+          <button class="ghost">Güncelle</button>
+        </form>
+      </section>`;
+
+      const phasesHtml = P.PHASES.map(p => {
+        const isCur = p.id === curPhase.id;
+        const rows = P.monthlyProgress(p, st, Q, topicsNow);
+        return `<details class="ders"${isCur ? ' open' : ''}>
+          <summary><b>${esc(p.ay)}</b> <small>· ${p.gunSayisi} gün</small>${isCur ? '<span class="phase-tag">Aktif Faz</span>' : ''}</summary>
+          <p class="muted" style="margin:6px 0">${esc(p.ozet)}</p>
+          ${rows.map(r => `<div class="mission k-${esc(r.renk)}" style="margin:8px 0;padding:10px 12px">
+            <div class="m-head"><b>${esc(r.baslik)}</b><span class="m-badge">${r.done}/${r.total} ${esc(r.birim)}</span></div>
+            <small class="muted">${esc(r.aylikHedef)}</small>
+            <progress value="${Math.min(r.done, r.total)}" max="${Math.max(1, r.total)}" aria-label="${esc(r.baslik)}"></progress>
+            <small class="muted">${esc(r.gunlukNot)}</small>
+          </div>`).join('')}
+        </details>`;
+      }).join('');
+
+      const cycleHtml = `<details class="ders">
+        <summary><b>Stratejik Tekrar Döngüsü (1-3-7) & Deneme Analizi</b></summary>
+        <div class="cycle-grid">${P.CYCLE_STEPS.map(s => `<div class="cycle-step k-${esc(s.renk)}"><b>${s.no}.</b> ${esc(s.metin)}</div>`).join('')}</div>
+        <p class="muted" style="margin:10px 0 0">Analiz kuralı: Yanlış/boş konuları <b>Denemeler → Konu Tablosu</b>'na işle, eksik bilgiyi kesip yapıştırmadan tek cümleyle <b>Yanlış Defteri</b>'ne yaz.</p>
+      </details>`;
+
+      return `<h2>6 Aylık Yol Haritası</h2>${boundaries}${phasesHtml}${cycleHtml}`;
+    }
+  };
+
+  function upcoming(baseDay = today()) {
+    const days = [];
+    const tList = allTopics();
+    for (let i = 1; i <= 7; i++) {
+      const d = S.addDays(baseDay, i);
+      const nt = tList.filter(t => st.topics[t.konu.id] && st.topics[t.konu.id].nextReview === d).length;
+      const nc = Object.values(st.cards).filter(r => r.nextReview === d).length;
+      if (nt || nc) days.push(`<li>${fmt(d)}: ${nt ? nt + ' konu' : ''}${nt && nc ? ', ' : ''}${nc ? nc + ' kart' : ''}</li>`);
+    }
+    return days.length ? `<ul>${days.join('')}</ul>` : '<p class="muted">Planlı tekrar yok.</p>';
+  }
+
+  function cardSession() {
+    const c = session.queue[0];
+    if (!c) { session = null; return views.bugun(); }
+    const showBack = session.shown || !c.arka;
+    return `<h2>Kart tekrarı <small>(${session.queue.length} kaldı)</small></h2>
+      <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${esc(c.on)}</p>
+        ${showBack && c.arka ? `<hr><p>${esc(c.arka)}</p>` : ''}</div>
+      ${showBack ? `<div class="rates">
+          <button class="again" data-act="rate" data-q="1">Tekrar</button>
+          <button data-act="rate" data-q="4">İyi</button>
+          <button class="easy" data-act="rate" data-q="5">Kolay</button></div>`
+        : `<button data-act="reveal">Cevabı göster</button>`}
+      <p><button class="ghost" data-act="session-end">Bitir</button></p>`;
+  }
+
+  function quizScreen() {
+    const found = findQuiz(quiz.testId);
+    if (!found) { quiz = null; return views.testler(); }
+    const { bank, test } = found;
+    const rec = st.quizzes[test.id] || (st.quizzes[test.id] = { answers: {}, done: false });
+    const total = test.sorular.length;
+    const isRev = quiz.mode === 'review';
+    const isSelf = bank.mod === 'cozumlu';
+
+    // İncelemede sadece yanlış/boş filtresi açıksa uygun indisleri listele
+    const isCorrect = i => isSelf ? rec.answers[i] === 'D' : rec.answers[i] === test.sorular[i].cevap;
+    const indices = [];
+    for (let i = 0; i < total; i++) {
+      if (!isRev || !quiz.filterWrong || !isCorrect(i)) indices.push(i);
+    }
+    if (isRev && quiz.filterWrong && !indices.length) {
+      return `<div class="q-bar"><h2>${esc(test.ad)} <small>· Sonuç</small></h2><button class="ghost" data-act="quiz-close">Listeye dön</button></div>
+        <section><p>Tüm sorular doğru! (${rec.dogru}/${total} · ${rec.net} net)</p>
+        <button data-act="quiz-filter">Tüm soruları göster</button> <button class="ghost" data-act="quiz-restart" data-id="${esc(test.id)}">Tekrar çöz</button></section>`;
+    }
+    if (!indices.includes(quiz.idx)) quiz.idx = indices[0];
+    const pos = indices.indexOf(quiz.idx);
+    const q = test.sorular[quiz.idx];
+    const chosen = rec.answers[quiz.idx] || '';
+
+    const nav = `<div class="q-nav">${indices.map(i => {
+      const a = rec.answers[i];
+      let cls = i === quiz.idx ? 'cur' : '';
+      if (isRev) cls += isCorrect(i) ? ' ok' : (a ? ' no' : '');
+      else if (a) cls += ' ans';
+      return `<button class="${cls.trim()}" data-act="quiz-jump" data-idx="${i}">${i + 1}</button>`;
+    }).join('')}</div>`;
+
+    let bodyCtrl = '';
+    if (isSelf) {
+      const solOpen = isRev || (quiz.shownSol && quiz.shownSol[quiz.idx]);
+      bodyCtrl = `${!isRev && q.cozum ? `<p><button class="ghost" data-act="quiz-showsol">${solOpen ? 'Çözümü gizle' : 'Çözümü gör & kontrol et'}</button></p>` : ''}
+        ${solOpen && q.cozum ? `<img class="q-img" src="${esc(q.cozum)}" alt="Çözüm ${quiz.idx + 1}">` : ''}
+        ${!isRev ? `<div class="opts">
+          <button class="${chosen === 'D' ? 'ok' : ''}" data-act="quiz-ans" data-opt="D">✓ Doğru</button>
+          <button class="${chosen === 'Y' ? 'no' : ''}" data-act="quiz-ans" data-opt="Y">✗ Yanlış</button>
+          <button class="${!chosen ? 'sel' : ''}" data-act="quiz-clear">Boş</button>
+        </div>` : ''}`;
+    } else {
+      const opts = ['A', 'B', 'C', 'D', 'E'].map(lettr => {
+        let cls = '';
+        if (isRev) {
+          if (lettr === q.cevap) cls = 'ok';
+          else if (lettr === chosen) cls = 'no';
+        } else if (lettr === chosen) cls = 'sel';
+        return `<button class="${cls}" ${isRev ? 'disabled' : `data-act="quiz-ans" data-opt="${lettr}"`}>${lettr}</button>`;
+      }).join('');
+      bodyCtrl = `<div class="opts">${opts}</div>`;
+    }
+
+    const header = isRev
+      ? `<section><div class="q-bar"><div><b>${rec.dogru} Doğru · ${rec.yanlis} Yanlış · ${rec.bos} Boş · ${rec.net} Net</b>${rec.sure ? ` <small class="muted">(${fmtDur(rec.sure)})</small>` : ''}</div>
+          <div style="display:flex;gap:6px"><button class="ghost" data-act="quiz-filter">${quiz.filterWrong ? 'Tüm sorular' : 'Sadece yanlış/boş'}</button>
+          <button class="ghost" data-act="quiz-restart" data-id="${esc(test.id)}">Tekrar çöz</button></div></div></section>`
+      : '';
+
+    const revInfo = isRev
+      ? `<p>${isCorrect(quiz.idx)
+          ? `<b style="color:var(--accent)">✓ Doğru${q.cevap ? ' (' + q.cevap + ')' : ''}</b>`
+          : `<b style="color:var(--bad)">✗ ${isSelf ? (chosen === 'Y' ? 'Yanlış' : 'Boş') : (chosen ? 'Senin cevabın: ' + chosen : 'Boş')}</b>${q.cevap ? ` · <b>Doğru cevap: ${q.cevap}</b>` : ''}`}</p>
+        ${!isSelf && q.cozum ? `<details style="margin:8px 0"><summary>Çözümü gör</summary><img class="q-img" src="${esc(q.cozum)}" alt="Çözüm"></details>` : ''}
+        ${!isCorrect(quiz.idx) ? `<form data-form="quiz-note" class="inline">
+          <input name="bilgi" required placeholder="Bu sorudan çıkan eksik bilgi / dikkat notu (tek cümle)" style="flex:1;width:auto">
+          <button>Yanlış defterine ekle</button></form>` : ''}`
+      : '';
+
+    return `<div class="q-bar">
+        <h2>${esc(test.ad)} <small>(Soru ${quiz.idx + 1}/${total})</small></h2>
+        <button class="ghost" data-act="quiz-close">Listeye dön</button>
+      </div>
+      ${header}
+      ${nav}
+      <div class="card">
+        ${q.parca ? `<img class="q-img" src="${esc(q.parca)}" alt="Ortak parça">` : ''}
+        <img class="q-img" src="${esc(q.img)}" alt="Soru ${quiz.idx + 1}">
+        ${bodyCtrl}
+        ${revInfo}
+        <div class="q-bar">
+          <button class="ghost" data-act="quiz-step" data-d="-1" ${pos <= 0 ? 'disabled' : ''}>← Önceki</button>
+          ${!isRev ? `<button class="easy" data-act="quiz-finish">Testi bitir (${Object.keys(rec.answers).length}/${total})</button>` : ''}
+          <button data-act="quiz-step" data-d="1" ${pos >= indices.length - 1 ? 'disabled' : ''}>Sonraki →</button>
+        </div>
+      </div>`;
+  }
+
+  // ---- olaylar ----
+  const actions = {
+    'topic-start': id => { st.topics[id] = S.startTopic(today()); },
+    'topic-reset': id => { if (confirm('Konu bugün yeniden çalışılmış sayılsın ve 1-3-7 tekrarı baştan başlasın mı?')) st.topics[id] = S.startTopic(today()); },
+    'topic-done': id => { st.topics[id] = S.reviewTopic(st.topics[id], today()); },
+    'session-start': () => { session = { queue: dueCards(), shown: false }; },
+    'session-end': () => { session = null; },
+    'reveal': () => { session.shown = true; },
+    'rate': (_, el) => {
+      const q = +el.dataset.q, c = session.queue.shift();
+      st.cards[c.id] = S.rateCard(st.cards[c.id], q, today());
+      if (q === 1) session.queue.push(c); // Anki gibi: bilemediğin kart oturum sonunda yine gelir
+      session.shown = false;
+    },
+    'note-del': id => { if (confirm('Not silinsin mi?')) { st.notes = st.notes.filter(n => n.id !== id); delete st.cards['not|' + id]; } },
+    'exam-del': id => { if (confirm('Deneme silinsin mi?')) st.exams = st.exams.filter(e => e.id !== id); },
+    'plan': (id, el) => { if (el.checked) st.plan[id] = true; else delete st.plan[id]; },
+    'day-step': (_, el) => { activeDay = S.addDays(activeDay || today(), +el.dataset.d); },
+    'day-set': id => { activeDay = id || null; },
+    'go-view': id => { view = id; },
+    'mission-quiz': id => {
+      const found = findQuiz(id);
+      if (!found) return;
+      quizDers = found.bank.dersId;
+      view = 'testler';
+      if (!st.quizzes[id]) st.quizzes[id] = { answers: {}, done: false };
+      quiz = { testId: id, idx: 0, startedAt: Date.now(), mode: 'solve', filterWrong: false, shownSol: {} };
+    },
+    'quiz-ders': id => { quizDers = id; quizLevel = 'hepsi'; },
+    'quiz-lvl': id => { quizLevel = id; },
+    'quiz-open': id => {
+      if (!st.quizzes[id]) st.quizzes[id] = { answers: {}, done: false };
+      quiz = { testId: id, idx: 0, startedAt: Date.now(), mode: 'solve', filterWrong: false, shownSol: {} };
+    },
+    'quiz-review': id => {
+      quiz = { testId: id, idx: 0, startedAt: 0, mode: 'review', filterWrong: false, shownSol: {} };
+    },
+    'quiz-restart': id => {
+      if (st.quizzes[id] && st.quizzes[id].done && !confirm('Bu testi baştan çözmek istiyor musun? (Önceki sonuç sıfırlanır)')) return;
+      st.quizzes[id] = { answers: {}, done: false };
+      quiz = { testId: id, idx: 0, startedAt: Date.now(), mode: 'solve', filterWrong: false, shownSol: {} };
+    },
+    'quiz-close': () => { quiz = null; },
+    'quiz-showsol': () => { quiz.shownSol = quiz.shownSol || {}; quiz.shownSol[quiz.idx] = !quiz.shownSol[quiz.idx]; },
+    'quiz-clear': () => { delete st.quizzes[quiz.testId].answers[quiz.idx]; },
+    'quiz-jump': (_, el) => { quiz.idx = +el.dataset.idx; },
+    'quiz-step': (_, el) => {
+      const found = findQuiz(quiz.testId);
+      if (!found) return;
+      const rec = st.quizzes[quiz.testId];
+      const total = found.test.sorular.length;
+      const isSelf = found.bank.mod === 'cozumlu';
+      const indices = [];
+      for (let i = 0; i < total; i++) {
+        const ok = isSelf ? rec.answers[i] === 'D' : rec.answers[i] === found.test.sorular[i].cevap;
+        if (quiz.mode !== 'review' || !quiz.filterWrong || !ok) indices.push(i);
+      }
+      const nextPos = indices.indexOf(quiz.idx) + (+el.dataset.d);
+      if (nextPos >= 0 && nextPos < indices.length) quiz.idx = indices[nextPos];
+    },
+    'quiz-ans': (_, el) => {
+      const rec = st.quizzes[quiz.testId];
+      const opt = el.dataset.opt;
+      if (rec.answers[quiz.idx] === opt) delete rec.answers[quiz.idx];
+      else rec.answers[quiz.idx] = opt;
+    },
+    'quiz-finish': () => {
+      const found = findQuiz(quiz.testId);
+      if (!found) return;
+      const rec = st.quizzes[quiz.testId];
+      const total = found.test.sorular.length;
+      const bos = total - Object.keys(rec.answers).length;
+      if (bos > 0 && !confirm(`${bos} soru boş kaldı. Testi bitirip sonucu kaydedelim mi?`)) return;
+      const isSelf = found.bank.mod === 'cozumlu';
+      let dogru = 0, yanlis = 0;
+      found.test.sorular.forEach((s, i) => {
+        const a = rec.answers[i];
+        if (!a) return;
+        if (isSelf) { if (a === 'D') dogru++; else if (a === 'Y') yanlis++; }
+        else { if (a === s.cevap) dogru++; else yanlis++; }
+      });
+      rec.done = true;
+      rec.dogru = dogru;
+      rec.yanlis = yanlis;
+      rec.bos = total - dogru - yanlis;
+      rec.net = +(dogru - yanlis * 0.25).toFixed(2);
+      rec.sure = quiz.startedAt ? Math.round((Date.now() - quiz.startedAt) / 1000) : 0;
+      rec.date = today();
+      quiz.mode = 'review';
+      quiz.idx = 0;
+    },
+    'quiz-filter': () => { quiz.filterWrong = !quiz.filterWrong; quiz.idx = 0; }
+  };
+
+  const forms = {
+    note: f => { st.notes.push({ id: uid(), ders: f.ders, soru: f.soru.trim(), bilgi: f.bilgi.trim(), created: today() }); },
+    exam: f => { st.exams.push({ id: uid(), ad: f.ad.trim(), tarih: f.tarih || today(), net: f.net, items: [] }); },
+    'exam-item': (f, id) => {
+      const e = st.exams.find(x => x.id === id);
+      openExam = id;
+      const yanlis = Math.max(0, +f.yanlis || 0), bos = Math.max(0, +f.bos || 0);
+      if (e && (yanlis || bos)) e.items.push({ konu: f.konu, yanlis, bos });
+    },
+    'quiz-note': f => {
+      const found = quiz && findQuiz(quiz.testId);
+      if (!found || !f.bilgi.trim()) return;
+      st.notes.push({
+        id: uid(),
+        ders: found.bank.dersAd,
+        soru: `${found.test.ad} · Soru ${quiz.idx + 1}`,
+        bilgi: f.bilgi.trim(),
+        created: today()
+      });
+      alert('Yanlış defterine eklendi (kart olarak tekrar takvimine girdi).');
+    },
+    'mission-topic': (f, dersId) => {
+      const ad = (f.ad || '').trim();
+      if (!ad) return;
+      const day = f.day || today();
+      const id = 'ct-' + dersId + '-' + uid();
+      st.customTopics.push({ id, dersId, ad, notlar: '', kartlar: [] });
+      st.topics[id] = S.startTopic(day);
+    },
+    'plan-start': f => {
+      if (f.startDate) st.settings.startDate = f.startDate;
+    }
+  };
+
+  const main = document.getElementById('main');
+  function render() {
+    main.innerHTML = views[view]();
+    document.querySelectorAll('nav [data-view]').forEach(b => b.classList.toggle('on', b.dataset.view === view));
+    const startDate = (st.settings && st.settings.startDate) || P.DEFAULT_START;
+    const remMissions = today() >= startDate
+      ? P.dailyMissions(today(), st, Q, allTopics()).filter(m => !m.completed).length
+      : 0;
+    const n = dueTopics().length + dueCards().length + remMissions;
+    document.getElementById('badge').textContent = n ? n : '';
+  }
+
+  document.querySelector('nav').addEventListener('click', e => {
+    const b = e.target.closest('[data-view]');
+    if (b) { view = b.dataset.view; render(); }
+  });
+  main.addEventListener('click', e => {
+    const el = e.target.closest('[data-act]');
+    if (!el || el.type === 'checkbox') return;
+    actions[el.dataset.act](el.dataset.id, el);
+    save(); render();
+  });
+  main.addEventListener('change', e => {
+    if (e.target.dataset.act === 'plan') { actions.plan(e.target.dataset.id, e.target); save(); render(); }
+  });
+  main.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target;
+    forms[f.dataset.form](Object.fromEntries(new FormData(f)), f.dataset.id);
+    save(); render();
+  });
+
+  // ---- yedek ----
+  document.getElementById('export').onclick = () => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(st, null, 2)], { type: 'application/json' }));
+    a.download = 'ags-yedek-' + today() + '.json';
+    a.click();
+  };
+  document.getElementById('import').onchange = async e => {
+    const file = e.target.files[0];
+    e.target.value = '';
+    if (!file) return;
+    try {
+      const data = JSON.parse(await file.text());
+      if (!data || typeof data !== 'object' || !data.topics || !data.cards) throw new Error('AGS yedeği değil');
+      if (!confirm('Mevcut ilerlemenin yerine bu yedek yüklensin mi?')) return;
+      st = Object.assign(blank(), data); session = null; save(); render();
+    } catch (err) { alert('Yedek okunamadı: ' + err.message); }
+  };
+
+  // Gün değişince (uygulama açık kalmışsa) bugünkü tekrarlar güncellensin
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !session) render(); });
+
+  render();
+})();
