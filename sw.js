@@ -2,6 +2,7 @@ const CACHE = 'academish-v1';
 const ASSETS = [
   '/',
   '/index.html',
+  '/manifest.json',
   '/app.js',
   '/data.js',
   '/plan.js',

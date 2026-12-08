@@ -215,7 +215,10 @@
 
   function phaseForDay(day) {
     const month = Number((day || DEFAULT_START).split('-')[1]);
-    return PHASES.find(p => p.ayNo === month) || PHASES[0];
+    const found = PHASES.find(p => p.ayNo === month);
+    if (found) return found;
+    // Aylar 6-9 (Haz-Eyl): program bitti → son faz; 10-11 (Eki-Kas): henüz başlamadı → ilk faz
+    return month >= 6 && month <= 9 ? PHASES[PHASES.length - 1] : PHASES[0];
   }
 
   function findBank(quizzes, bankId) {
