@@ -1,5 +1,5 @@
 /* AGS uygulaması — durum (localStorage) + ekranlar. İçerik data.js'ten, tekrar kuralları srs.js'ten gelir. */
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 (function () {
   'use strict';
   const S = window.AGS_SRS, D = window.AGS_DATA, Q = window.AGS_QUIZZES || { bankalar: [] }, P = window.AGS_PLAN;
@@ -595,7 +595,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
   main.addEventListener('click', e => {
     const el = e.target.closest('[data-act]');
     if (!el || el.type === 'checkbox') return;
-    actions[el.dataset.act](el.dataset.id, el);
+    const act = actions[el.dataset.act];
+    if (!act) return;
+    act(el.dataset.id, el);
     save(); render();
   });
   main.addEventListener('change', e => {
@@ -604,7 +606,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
   main.addEventListener('submit', e => {
     e.preventDefault();
     const f = e.target;
-    forms[f.dataset.form](Object.fromEntries(new FormData(f)), f.dataset.id);
+    const fn = forms[f.dataset.form];
+    if (!fn) return;
+    fn(Object.fromEntries(new FormData(f)), f.dataset.id);
     save(); render();
   });
 
@@ -614,6 +618,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
     a.href = URL.createObjectURL(new Blob([JSON.stringify(st, null, 2)], { type: 'application/json' }));
     a.download = 'ags-yedek-' + today() + '.json';
     a.click();
+    URL.revokeObjectURL(a.href);
   };
   document.getElementById('import').onchange = async e => {
     const file = e.target.files[0];
