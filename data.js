@@ -789,6 +789,41 @@ window.AGS_DATA = {
             { on: 'Osmanlı Devleti\'nde kurulan ilk beylerbeyliği hangisidir ve ilk beylerbeyi kimdir?', arka: 'I. Murat döneminde Manastır merkezli kurulan Rumeli Beylerbeyliği\'dir; ilk beylerbeyi Lala Şahin Paşa\'dır.' },
             { on: 'Osmanlı Devleti\'nde ilk kapsamlı ve sistemli şehzade isyanı hangi padişah döneminde ve kim tarafından çıkarılmıştır?', arka: 'I. Murat döneminde oğlu Savcı Bey tarafından (Bizans veliahdı IV. Andronikos ile anlaşarak) çıkarılmıştır.' }
           ]
+        },
+        {
+          id: 'tar-osmanli-kurulus-2',
+          ad: 'Osmanlı Devleti Kuruluş Dönemi (1299-1453) II',
+          notlar: [
+            '- Yıldırım Bayezid Dönemi (1389-1402): Fransız tarihçilerin "Şimşek" dediği I. Bayezid "Yıldırım" unvanını Frenk Yazısı Savaşı\'nda (Karamanoğulları) hızından aldı. ATSB\'yi geniş ölçüde ilk sağlayan padişahtır (Saruhanoğulları, Candaroğulları, Menteşe, Aydın beylikleri). Bursa\'da ilk hastane (darüşşifa) açıldı.',
+            '- İstanbul Kuşatmaları (1391-1401): İstanbul\'u kuşatan ilk Osmanlı padişahı Yıldırım Bayezid; 1391-1401 arası 4 kez kuşattı. Boğaz kontrolü için Anadolu Hisarı (Güzelce Hisar) yaptırıldı. Başarısızlık nedenleri: Karamanoğulları 2 kez isyan, 1396 Niğbolu Savaşı, 1401\'de Timur\'un Sivas işgali. Bizans anlaşması: vergi verecek, Türk mahallesi kurulacak, kadı atanacak (Timur nedeniyle uygulanamadı).',
+            '- 1396 Niğbolu Savaşı: Macar Kralı Sigismund önderliğindeki Haçlı ordusu, Doğan Bey savunduğu Niğbolu Kalesi\'ni kuşattı. Yıldırım Bayezid yendi; Memlüklerdeki Abbasi Halifesi\'ne 1000 esir gönderildi; Halife "Sultan-ı İklim-i Rum" unvanını verdi.',
+            '- 1402 Ankara Savaşı Nedenleri ve Sonuçları: Nedenler: Celiloğlu Ahmet ve Karayülük Osman\'a amanname, tahrik edici mektuplaşmalar, Türk dünyasının liderlik rekabeti, Timur\'un Sivas işgali. Savaşta Germiyan askerleri ve Kara Tatarlar Timur\'a geçti. Sonuçlar: ATSB bozuldu, Karesioğulları hariç beylikler yeniden kuruldu (beyleri kalmadığı için Karesi hariç), Akkoyunlular güçlendi, İstanbul\'un alınması 50 yıl gecikti, Yıldırım Bayezid düşmana esir düşen ilk ve tek Osmanlı padişahı oldu. Mustafa Çelebi, eşi Maria ve Yıldırım Semerkant\'a götürüldü. Balkanlar\'da büyük kopuş yaşanmadı (istimalet/iskan politikası sayesinde).',
+            '- Fetret Devri (1402-1413): Ankara Savaşı sonrası Musa, İsa, Süleyman ve Mehmet arasında 11 yıllık taht kavgası (Orhan yoktur).',
+            '- Çelebi Mehmet (I. Mehmet) Dönemi (1413-1421): Fetret Devri\'ni bitirdiği için "Osmanlı\'nın İkinci Kurucusu" (II. Osman ile karıştırma; "Çelebi" = bilgili şehzade). Menteşe ve Saruhan beyliklerine son verdi. Venedik ile ilk deniz savaşı: Çalı Bey Savaşı (Çalı Bey şehit). İlk dini nitelikli toplumsal ayaklanma: Şeyh Bedreddin İsyanı (Torlak Kemal ve Börklüce Mustafa ile). Düzmece Mustafa İsyanı\'nı bastırdı.',
+            '- II. Murat Dönemi (1421-1451): Lakabı Ebu\'l-Hayrat ve Sofu. Düzmece Mustafa\'yı Edirne\'de idam ettirdi. Aydınoğullarına (Cüneyt ve Umur Bey) son verdi. 1437-1444: Macar Kralı Ladislas ve Hünyadi Yanoş ile savaş. 1444 Edirne-Segedin Antlaşması (10 yıl barış, Tuna sınır, Bulgaristan Osmanlı\'da, Eflak vergi verir). Papa antlaşmayı bozunca II. Mehmet babasını Serdar-ı Ekrem unvanıyla orduya çekti → 1444 Varna Savaşı kazanıldı. 1446 Buçuktepe İsyanı (düşük ayarlı akçe nedeniyle ilk yeniçeri isyanı; II. Murat yeniden tahta). 1448 II. Kosova Savaşı (Balkanlar kesin Türk yurdu; Miryokefalon\'a benzer). 1683 II. Viyana\'ya kadar 235 yıl Osmanlı taarruzda. Enderun Mektebi ilk defa II. Murat döneminde Edirne Sarayı\'nda açıldı.',
+            '- Kuruluş Dönemi Haçlı Savaşları (SINAV II): 1364 Sırpsındığı (Layoş), 1389 I. Kosova (Lazar), 1396 Niğbolu (Sigismund), 1402 Ankara (Haçlı değil; Timur ile), 1444 Varna ve 1448 II. Kosova (Hünyadi Yanoş ve Ladislas).'
+          ].join('\n'),
+          kartlar: [
+            { on: 'I. Bayezid "Yıldırım" unvanını hangi savaşta almıştır?', arka: 'Karamanoğulları ile yapılan Frenk Yazısı Savaşı\'nda hızından dolayı almıştır.' },
+            { on: 'Anadolu Türk Siyasi Birliği\'ni (ATSB) geniş ölçüde ilk sağlayan Osmanlı hükümdarı kimdir?', arka: 'Yıldırım Bayezid\'dir.' },
+            { on: 'İstanbul\'u kuşatan ilk Osmanlı padişahı kimdir ve kuşatmaya yardımcı olması için yaptırdığı hisarın adı nedir?', arka: 'İstanbul\'u 4 defa kuşatan ilk padişah Yıldırım Bayezid\'dir; yaptırdığı hisar ise Anadolu Hisarı\'dır (Güzelce Hisar).' },
+            { on: 'Yıldırım Bayezid\'in 4 İstanbul kuşatmasının başarısız olma nedenleri nelerdir?', arka: 'Karamanoğullarının iki kez isyan etmesi, 1396 Niğbolu Savaşı\'nın çıkması ve 1401\'de Timur\'un Sivas\'ı işgal edip Ankara\'ya ilerlemesidir.' },
+            { on: 'Yıldırım Bayezid\'in İstanbul kuşatmaları sonucunda Bizans ile yaptığı anlaşmanın başlıca kararları nelerdir?', arka: 'Bizans vergi verecek, İstanbul\'da bir Türk mahallesi kurulacak ve İstanbul\'a kadı atanacaktı.' },
+            { on: '1396 Niğbolu Savaşı sonunda Abbasi Halifesi tarafından Yıldırım Bayezid\'e verilen unvan nedir?', arka: '"Anadolu memleketlerinin sultanı" anlamına gelen Sultan-ı İklim-i Rum unvanı verilmiştir.' },
+            { on: '1402 Ankara Savaşı\'ndan sonra Anadolu beylikleri tekrar kurulmasına rağmen hangi beylik yeniden kurulamamıştır ve nedeni nedir?', arka: 'Beyleri kalmadığı için Karesioğulları yeniden kurulamamıştır.' },
+            { on: '1402 Ankara Savaşı\'nın İstanbul\'un fethi üzerindeki doğrudan sonucu nedir?', arka: 'İstanbul\'un alınması 50 yıl (yarım yüzyıl) gecikmiştir.' },
+            { on: 'Fetret Devri\'ndeki 11 yıllık taht boşluğuna rağmen Balkanlarda büyük bir toprak kopuşu yaşanmamasının temel sebebi nedir?', arka: 'Osmanlı Devleti\'nin Balkanlarda uyguladığı istimalet ve iskan politikalarıdır.' },
+            { on: '1402-1413 Fetret Devri\'nde taht mücadelesine girişen dört şehzade kimlerdir?', arka: 'Musa, İsa, Süleyman ve Mehmet\'tir (Orhan yoktur).' },
+            { on: '"Osmanlı\'nın İkinci Kurucusu" unvanı kime ve hangi başarısı nedeniyle verilmiştir?', arka: '1402-1413 Fetret Devri\'ni sona erdirip devleti dağılmaktan kurtaran I. Mehmet\'e (Çelebi Mehmet) verilmiştir.' },
+            { on: 'Osmanlı Devleti\'nin Venedik ile yaptığı ilk deniz savaşı hangisidir ve hangi padişah döneminde gerçekleşmiştir?', arka: 'Çelebi Mehmet döneminde yapılan Çalı Bey Savaşı\'dır.' },
+            { on: 'Osmanlı Devleti\'nde çıkan ilk dini nitelikli toplumsal ayaklanma hangisidir?', arka: 'Çelebi Mehmet döneminde çıkan Şeyh Bedreddin İsyanı\'dır.' },
+            { on: 'Hem Çelebi Mehmet hem de II. Murat dönemlerinde isyan eden şehzade kimdir?', arka: 'Düzmece Mustafa\'dır (II. Murat döneminde Edirne\'de yakalanarak idam edilmiştir).' },
+            { on: 'II. Murat döneminde Macarlarla imzalanan ve 10 yıl savaşılmamasını öngören antlaşma hangisidir?', arka: '1444 Edirne-Segedin Antlaşması\'dır.' },
+            { on: 'Osmanlı Devleti\'nde çıkan ilk yeniçeri isyanı hangisidir ve ne zaman çıkmıştır?', arka: '1446 yılında II. Mehmet\'in tahtta olduğu dönemde çıkan ve II. Murat\'ın tahta geri dönmesine yol açan Buçuktepe İsyanı\'dır.' },
+            { on: '1448 II. Kosova Savaşı sonuçları bakımından hangi savaşa benzer ve ortak özellikleri nedir?', arka: '1176 Miryokefalon Savaşı\'na benzer; Miryokefalon ile Anadolu, II. Kosova ile de Balkanlar kesin Türk yurdu haline gelmiştir.' },
+            { on: 'Enderun Mektebi ilk defa hangi padişah döneminde ve nerede açılmıştır?', arka: 'II. Murat döneminde Edirne Sarayı\'nda açılmıştır.' },
+            { on: 'Kuruluş Dönemi Haçlı savaşlarını kronolojik olarak sıralayan kodlamada yer alan ancak Haçlılarla yapılmadığı için hariç tutulan savaş hangisidir?', arka: 'Timur ile yapılan 1402 Ankara Savaşı\'dır.' }
+          ]
         }
       ] },
     { id: 'cografya', ad: 'Coğrafya', konular: [] },
