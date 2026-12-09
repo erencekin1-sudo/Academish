@@ -165,6 +165,7 @@ window.AGS_DATA = {
           id: 'tar-islamiyet-oncesi-1',
           ad: 'İslamiyet Öncesi Türk Tarihi (I)',
           youtubeId: 'l51qG1kx9cY',
+          startSec: 1573,
           notlar: [
             '- Türk Adının Anlamları: Vambery "türemek", Dörfer "devlete bağlı halk", İran kaynakları "güzel insan", Kaşgarlı Mahmut "olgunluk çağı", Çin kaynakları "miğfer", Ziya Gökalp "kanun nizam sahibi, töreli" demiştir. Sınavda özellikle Kaşgarlı Mahmut, Çin kaynakları ve Ziya Gökalp vurgulanır.',
             '- Türk ve Türkiye Adı (Karıştırmayın): Türk adı ilk kez Çin kaynaklarında geçer. İlk defa devlet ismi olarak Göktürkler kullanmıştır. Türkiye adı ise ilk defa Bizans kaynaklarında (önce Orta Asya, sonra Anadolu için) kullanılmıştır.',
@@ -207,6 +208,7 @@ window.AGS_DATA = {
           id: 'tar-islamiyet-oncesi-2',
           ad: 'İslamiyet Öncesi Türk Tarihi (II)',
           youtubeId: '6YZLGNmqvQY',
+          startSec: 72,
           notlar: [
             '- I. Göktürk Devleti (552): Türk adıyla kurulan ilk Türk devletidir. Kurucusu, "kurt" anlamına gelen ve demircilikle uğraşan Aşina boyundan Bumin Kağan\'dır; devleti kuran anlamında İl Kağan unvanını almıştır. 546\'da Avarlar içindeki Töles isyanını bastırmış, Avar hakanının kızını istemesi reddedilince Avarları yenerek Ötüken merkezli devleti kurmuştur.',
             '- İkili Teşkilat: Yönetimi kolaylaştırmak için doğuda kağan (Bumin Kağan), batıda ise aynı sülaleden yabgu (İstemi Yabgu) bulunmuştur; batı iç işlerinde serbest, dış işlerinde doğuya bağlıdır. Çin kışkırtmasıyla batının doğuya ayaklanması ikili teşkilatın devletin yıkılışına zemin hazırlayan yönüdür.',
@@ -250,6 +252,7 @@ window.AGS_DATA = {
           id: 'tar-kultur-medeniyet-1',
           ad: 'İslamiyet Öncesi Türk Devletleri Kültür ve Medeniyeti (I)',
           youtubeId: 'zY2YTXNP0i4',
+          startSec: 58,
           notlar: [
             '- Sınav Odağı: AGS adayları için siyasi tarihten çok kültür ve medeniyet ünitesi önem taşır.',
             '- Devletin (İl/El) Dört Unsuru: Oksızlık (bağımsızlık), kün (halk), ülke ve teşkilattır. Sınavda doğrudan kavram adı yerine bir metin verilip bağımsızlık vurgusundan oksızlığı bulmak istenebilir. Uygurlarda Maniheizm unvanı olan Kün ile halk anlamındaki kün karıştırılmamalıdır.',
@@ -290,6 +293,7 @@ window.AGS_DATA = {
           id: 'tar-ilk-turk-islam-1',
           ad: 'İlk Türk İslam Devletleri (I)',
           youtubeId: 'EfNsV4SFc-w',
+          startSec: 121,
           notlar: [
             '- İslamiyet ve Orta Asya (Karıştırmayın): İslamiyet doğduğunda Orta Asya\'da Göktürk Devleti vardı; 751 Talas Savaşı sırasında ise Orta Asya\'daki en güçlü Türk devleti (744\'te kurulan) Uygurlardır.',
             '- Türklerin İslamiyet\'i Kabulü: Emeviler (Kuteybe bin Müslim) dönemindeki baskı sonucu zorla geçiş ve 751 Talas Savaşı sonrası Karlukların hoşgörüyle geçişi olmak üzere iki temel görüş vardır. Emevilerin Arap olmayan Müslümanları ikinci sınıf sayıp vergi/cizye almasına Mevali politikası denir; Abbasilerin bu politikayı terk etmesi ve Gök Tanrı inancıyla İslam arasındaki benzerlikler (tek tanrı, ahiret, temizlik, ahlak) geçişi hızlandırmıştır.',
@@ -332,6 +336,7 @@ window.AGS_DATA = {
           id: 'tar-ilk-turk-islam-2',
           ad: 'İlk Türk İslam Devletleri (II)',
           youtubeId: 'rFHM0H3Gy_8',
+          startSec: 84,
           notlar: [
             '- Mısır\'da Kurulan Türk İslam Devletleri (Kuruluş Sırası): Sıralama Tolunoğulları, İhşidiler (Akşitler), Eyyubiler ve Memlükler şeklindedir. "TEMA" kodlaması kuruluş sırasını vermez, karıştırmayın.',
             '- Tolunoğulları (868-905): Mısır\'da kurulan ilk Türk İslam devletidir ve bir Tevaif-i Mülk (Abbasilerin zayıflamasıyla kendi topraklarında kurulan küçük devletçikler) devletidir. Kurucusu vali Tolunoğlu Ahmet (Tolun = dolunay), en parlak dönemi Humareveyh zamanıdır. Bentler, barajlar, sulama kanalları ve Müslüman-gayrimüslim ayrımı yapmadan ücretsiz sağlık/ilaç hizmeti veren Maristan adlı hastaneler inşa etmişlerdir. 905\'te Abbasiler tarafından yıkılmıştır.',
@@ -379,6 +384,7 @@ window.AGS_DATA = {
           id: 'tar-turk-islam-kultur-1',
           ad: 'İlk Türk İslam Devletleri Kültür ve Medeniyeti (I)',
           youtubeId: 'Sas1RebtIGw',
+          startSec: 79,
           notlar: [
             '- Genel Çerçeve: İlk Müslüman Türk devletlerinin kuruluş sırası Karahanlılar, Gazneliler ve Büyük Selçuklu Devleti\'dir; sınav soruları genellikle en gelişmiş yapıya sahip Büyük Selçuklu Devleti esas alınarak hazırlanır.',
             '- Devlet Anlayışı ve Değişim: İslam öncesi kut anlayışı devam etmiş ve taht kavgaları ile merkezi otoritenin bozulmasına yol açmıştır; ancak Gök Tanrı yerine Allah\'ın nasibi ve takdiri ifadesi kullanılmaya başlanmıştır. Türk Cihan Hakimiyeti anlayışı ise Cihat, Gaza ve İlay-ı Kelimetullah (Allah\'ın adını her yerde yüceltmek) anlayışına dönüşmüştür.',
@@ -422,6 +428,7 @@ window.AGS_DATA = {
           id: 'tar-turk-islam-kultur-2',
           ad: 'İlk Türk İslam Devletleri Kültür ve Medeniyeti (II)',
           youtubeId: 'poRqUfp_1Uw',
+          startSec: 68,
           notlar: [
             '- Mimari Türleri (Sınavda Çıkar): Dini mimari cami, mescit, türbe, kümbet, tekke, zaviye ve medresedir; medresenin içinde mescit ve şadırvan yer alıp yapısı buna uygun olduğu için dini mimariye girer. Cami ve mescit aslında aynı anlamdadır (secde edilen yer). Sivil mimari ev, sebil, ribat, kervansaray, han, hamam, saray, köşk, yalı ve kütüphanedir. Askeri mimari ise kışla, tersane, kale, burç, sur, garnizon ve nizamiyedir.',
             '- Devletlere Göre Önemli Mimari Eserler: Karahanlılarda Arap Ata Türbesi ve Ayşe Bibi Türbesi (sınavlarda en çok bu iki türbe sorulur), Degaron Camii ve Talhatan Baba Camii bulunur. Gaznelilerde Zafer Kuleleri, Ribat-ı Mahi, III. Mesut Minaresi ve özellikle sınavda sorulan Leşkeri Pazar Camii yer alır. Büyük Selçuklu Devleti eserleri Anadolu\'da değil İran\'da (Rey, Nişabur, İsfahan, Tahran) bulunur; Diyarbakır Ulu Camii bir kilise üzerine Emevilerce yapılmış, Melikşah döneminde ise sadece eklemeler yapılmıştır.',
@@ -465,6 +472,7 @@ window.AGS_DATA = {
           id: 'tar-anadolu-selcuklu',
           ad: 'Anadolu Selçuklu Devleti (1075-1308)',
           youtubeId: 'qrRusWkpcdI',
+          startSec: 26,
           notlar: [
             '- Devletin Keşfi ve Kuruluşu (1075): 1932 yılında Türk Tarih Kurumu ve Fuat Köprülü\'nün çalışmalarıyla müstakil bir devlet olduğu ortaya çıkarıldığı için Cumhurbaşkanlığı forsunda yer almaz. Sultan Melikşah\'ın akrabası Kutalmışoğlu Süleyman Şah, Bizans\'taki taht kavgalarından yararlanarak 1075\'te İznik merkezli devleti kurmuştur.',
             '- Tahtsız Dönem (1086-1092): Türkiye Selçuklu şehzadeleri Sultan Melikşah tarafından tutsak edildiği için 6 yıl tahtsız geçmiştir.',
@@ -506,6 +514,7 @@ window.AGS_DATA = {
           id: 'tar-genel-tekrar-1',
           ad: '99 Soruda Genel Tekrar (İslam Öncesi, İlk Türk İslam, Anadolu Selçuklu)',
           youtubeId: 'XWleqm0my0M',
+          startSec: 225,
           notlar: [
             '- İslamiyet Öncesi Siyasi Tarih ve Tuzaklar: Asya Hun Devleti\'nde Mete Han 26 kavmi toplayarak ilk Türk siyasi birliğini, onlu sistemi ve ikili teşkilatı kurdu; Çiçi ise Hohanyeh\'in Çin\'e bağlanma teklifini reddederek ilk milliyetçi kabul edildi. Cermenleri itaat altına alıp Roma\'yı Margos ve Anatolius barışlarıyla vergiye bağlayan Attila\'dır (Mete Han ile karıştırmayın). I. Göktürk\'te Tapo Kağan Budizm\'i kabul edince halkıyla arası açıldı; II. Göktürk kurucusu Kutluk Kağan\'a İlteriş unvanı, Vezir Tonyukuk\'a Apa Tarkan ve Türklerin Bismark\'ı unvanları verildi. Uygurlar Moyen Çor döneminde en parlak devrini yaşadı, Bögü Kağan Maniheizm\'i resmi din yaptı; 840\'ta yıkılmalarıyla aynı yıl Karahanlılar kurulduğu için Orta Asya\'daki son Türk devleti değildir.',
             '- İslam Öncesi Boylar ve Devletler: Hazarlar Museviliği kabul eden, ordusunda ücretli asker bulunduran ve Kafkaslarda Emevileri durduran devlettir. Türgişler ise Baga Tarkan döneminde kendi adına para bastırmış ve Orta Asya\'da Emevileri durdurmuştur (ikisinin ortak özelliği Emevilere karşı İslamiyet\'in yayılmasını engellemektir). Peçenekler Malazgirt\'te taraf değiştirdi, Uzlar Dobruca ve Moldova\'da yaşar, Sibirler Sibirya\'ya adını verdi, Avarlar İstanbul\'u ilk kez kuşattı, Kıpçaklar Codex Cumanicus\'u yazıp Dede Korkut ve İgor Destanı\'na konu oldu, Tabgaçlar Kuzey Çin\'e 200 yıl egemen oldu, Karluklar 751 Talas\'ta İslamiyet\'i seçen ilk Türk boyu oldu, Bulgarlarda İtil Müslüman Tuna Hristiyan oldu.',
@@ -541,6 +550,7 @@ window.AGS_DATA = {
           id: 'tar-osmanli-kultur-1',
           ad: 'Osmanlı Devleti Kültür ve Medeniyeti I (Devlet Yönetimi - Merkez Teşkilatı)',
           youtubeId: 'WWDf3rpyppo',
+          startSec: 60,
           notlar: [
             '- Kültür ve Medeniyetin Kaynakları: Orta Asya Türk gelenekleri, İslam\'ın getirdiği şeri kurallar ve fethedilen bölgelerdeki uygulamalar (Bizans, İlhanlı, Abbasi ve Selçuklu kurumları) temel oluşturur. Fuat Köprülü\'nün "Bizans Müessesesinin Osmanlıya Etkisi" eseriyle de vurgulandığı gibi Osmanlı, Bizans kurumlarından da etkilenmiş ve Batı\'da "Müslüman Roma İmparatorluğu" olarak nitelenmiştir.',
             '- İsimlendirme ve Üç Temel Anlayış: Batılılar "Ottoman" derken resmi kayıtlardaki adı Devlet-i Aliyye\'dir. Üç temel yönetim anlayışı: Devlet-i Ebed Müddet (devletin sonsuza kadar yaşama felsefesi), Nizam-ı Alem (dünyayı adaletle yönetme; Kanunname-i Ali Osman\'da kardeş katlinin gerekçesi) ve Kanun-i Kadim (atalardan gelen gelenek ve kanunları sürdürme; Osmanlı\'da "ata" Fatih ve Kanuni kabul edilir).',
@@ -581,6 +591,7 @@ window.AGS_DATA = {
           id: 'tar-osmanli-kultur-2',
           ad: 'Osmanlı Devleti Kültür ve Medeniyeti II (Taşra Teşkilatı, Hukuk, Sosyal Hayat, Yönetici Sınıflar)',
           youtubeId: '8yzG121TtqY',
+          startSec: 381,
           notlar: [
             '- Eyalet Sistemi Genel Yapı: Osmanlı Devleti\'nde bilinen en yüksek eyalet sayısı 36 olup bunlar İmtiyazlı, Yurtluk-Ocaklık, Salyaneli ve Salyanesiz olmak üzere dört gruba ayrılır.',
             '- İmtiyazlı (Ayrıcalıklı) Eyaletler (5 Adet): Hicaz (Mekke, Medine, Taif, Hayber) ne vergi verir ne de asker gönderir (en imtiyazlı eyalettir; yöneticilerine emir veya şerif denir). Kırım asker verir ancak vergi vermez (yöneticilerine han veya giray denir). Eflak, Boğdan ve Erdel vergi verir ancak asker vermez (yöneticilerine voyvoda denir). Eflak ve Boğdan\'a "Memleketeyn", Batı\'daki Tunus, Cezayir ve Trablusgarp\'a ise Garp Ocakları denir.',
@@ -621,6 +632,7 @@ window.AGS_DATA = {
           id: 'tar-osmanli-kultur-3',
           ad: 'Osmanlı Devleti Kültür ve Medeniyeti III (Ordu ve Toprak Sistemi)',
           youtubeId: 'DdZiNnjkvzI',
+          startSec: 67,
           notlar: [
             '- Ordunun Kuruluşu: Osman Bey döneminde düzenli ordu yoktu; Konur Alp, Turgut Alp ve Aykut Alp gibi arkadaşları (Alpler) ile gaza yapılıyordu. İlk düzenli ordu Orhan Bey döneminde Vezir Alaaddin Paşa ile Çandarlı Kara Halil Paşa\'nın kararıyla Yaya ve Müsellem (yaya ve atlı, vergiden muaf) adıyla kuruldu. Bu birlikler sonradan geri hizmete (lojistik) alındı.',
             '- Kapıkulu Ocağı (Merkez Ordusu): I. Murat döneminde 1363\'te Edirne\'de kuruldu. İlk kurulduğunda Acemi Oğlanlar Ocağı (ilk olarak Gelibolu\'da) ve Yeniçeri Ocağı olmak üzere iki ana temelden oluşuyordu; sonradan Topçu, Top Arabacıları, Lağımcı, Bostancı, Cebeci ve Humbaracı ocakları eklendi.',
@@ -661,6 +673,7 @@ window.AGS_DATA = {
           id: 'tar-osmanli-kultur-4',
           ad: 'Osmanlı Devleti Kültür ve Medeniyeti IV (Eğitim ve Bilim İnsanları)',
           youtubeId: 'lVulU-z6KFE',
+          startSec: 60,
           notlar: [
             '- Eğitim Sistemi Genel Yapısı: Osmanlı Devleti\'nde eğitim örgün, yaygın, askeri ve mesleki eğitim olmak üzere dört kısma ayrılır. Örgün eğitim: Sıbyan Mektebi, Medrese ve Saray okulları; mesleki eğitim: Ahilik/Lonca; askeri eğitim: Acemi Oğlanlar Ocağı, Yeniçeri Ocağı ve Donanma. Tekke ve zaviyeler örgün eğitim kurumu değildir.',
             '- Saray İçi Eğitim: Enderun (devşirme erkek çocukları; devlet memuru ve sadrazam/vezir yetiştirilir). Harem (devşirme kız çocukları; sadece padişah eşi değil üst düzey ümera eşleri de olurlar). Şehzadegan Mektebi (7-12 yaş; Hace-i Sultani adlı saray hocaları: Akşemseddin, Molla Gürani; ilk derse Amin Alayı/Bed-i Besmele denir).',
@@ -700,6 +713,7 @@ window.AGS_DATA = {
           id: 'tar-osmanli-kultur-5',
           ad: 'Osmanlı Devleti Kültür ve Medeniyeti V (Ekonomi, Vergiler, Mimari, Sanat ve Spor)',
           youtubeId: 'gM-0U8VVEYI',
+          startSec: 124,
           notlar: [
             '- Temel Ekonomi İlkeleri: İaşecilik (Provizyonizm; halkın refahı için piyasada kaliteli, ucuz, arz-talep dengesinde mal bulundurma), Gelenekçilik (üretimin nasıl/ne kadar yapılacağı), Fiskalizm (devlet gelirlerini maksimize, giderleri minimize etme; yükselme döneminde saray yapılmaması bunun örneğidir). Merkantilizm 15-16. yüzyılda Avrupa\'da çıkmış, zenginliği altın-gümüşle ölçen ve Osmanlı toprağa dayalı ekonomisine zarar veren sistemdir.',
             '- Narh ve Standardizasyon: Eksik rekabet koşullarında devletin fiyatlara müdahale edip alt-üst sınır belirlemesine Narh denir (fiyatı Ehl-i Hibre sunar, Kadı belirler). Standardizasyon, ürünlerin aynı kalitede tüketiciye ulaştırılmasıdır. Tek cins mal satılan toptancı hallerine Kapan, her türlü ticari malın depolanıp satıldığı yerlere Bedesten denir.',
@@ -738,6 +752,7 @@ window.AGS_DATA = {
           id: 'tar-osmanli-genel-tekrar',
           ad: '59 Soruda Genel Tekrar (Osmanlı Devleti Kültür ve Medeniyeti)',
           youtubeId: 'LmVbrpMSg9o',
+          startSec: 131,
           notlar: [
             '- Merkez Teşkilatı ve Başkentler: Sırasıyla Karacahisar, Bilecik, İznik, Bursa, Edirne, İstanbul (İzmit başkent olmamıştır). İstanbul\'un diğer adları: Konstantiniyye, Konstantinopolis, Dersaadet, Asitane. Bitinya İstanbul değil Osmanlı\'nın kurulduğu bölgedir (Söğüt, Domaniç, İznik, İzmit). Nizam-ı Alem dünyaya düzen verme, Kızılelma hedefe ulaşınca yeni hedef koyma, Cihanşümul evrensel olaylardır.',
             '- Veraset ve Saraylar: Ekber ve Erşed (en yaşlı ve aklı başında) kuralı taht kavgalarını önlemek içindir; ancak şehzadelerin dışarı çıkışının yasaklanması tecrübesiz devlet adamlarına yol açmıştır. Şehzade Osmanlı\'da, Melik Selçuklu\'dadır. Topkapı (Fatih; Birun-Enderun-Harem), Edirne Sarayı (I. Murat), Dolmabahçe (Abdülmecid), Beylerbeyi (Abdülaziz), Yıldız (II. Abdülhamit). Divan toplantıları Enderun\'da değil Birun\'da yapılır.',
@@ -775,6 +790,7 @@ window.AGS_DATA = {
           id: 'tar-osmanli-kurulus-1',
           ad: 'Osmanlı Devleti Kuruluş Dönemi (1299-1453) I',
           youtubeId: 'Jw17M0NS9FE',
+          startSec: 60,
           notlar: [
             '- Kaynaklar ve Çağdaş Devletler: Günümüze ulaşan en eski Osmanlı eseri Ahmedi\'nin İskendernamesi (Yahşi Fakih Menakıpnamesi daha eski ama orijinali yok). Halil İnalcık 1302 kabul eder, genel kabul 1299. Çağdaş devletler: İlhanlılar, Altın Orda, Memlükler, Türkiye Selçuklu, Bizans (Kantakuzen-Paleologos taht kavgası; valilere tekfur denir), Trabzon Rum İmparatorluğu (IV. Haçlı\'dan kaçanlar 1204\'te kurdu, Fatih 1461\'de son verdi), Beni Ahmer, Sırp, Eflak, Boğdan, İngiltere, Fransa. Büyük Selçuklu (1157) ve Eyyubiler (1250) çağdaş değildir.',
             '- Kuruluş Coğrafyası ve Büyüme Nedenleri: Kayı Boyu: İran Mahan → Halep → Ankara Kulu-Haymana → Bilecik Söğüt ve Domaniç. Büyüme nedenleri: Coğrafi konum, Bizans\'taki taht kavgaları ve tekfurların halka zulmü, gaza/cihat ruhu, 116 yıllık Yüzyıl Savaşları (1337-1453; İngiltere-Fransa), Balkanların siyasi ve dini (Ortodoks-Katolik) bölünmüşlüğü, güçlü merkezi otorite, Anadolu beylikleriyle başlarda iyi geçinme, ASD\'nin zayıflığıyla oluşan siyasi boşluk ve üç temel politika (İskan, İstimalet, Tımar). Klasik döneme Batı\'da "Osmanlı Barışı" denir.',
@@ -812,6 +828,7 @@ window.AGS_DATA = {
           id: 'tar-osmanli-kurulus-2',
           ad: 'Osmanlı Devleti Kuruluş Dönemi (1299-1453) II',
           youtubeId: 'CTzwGy59yn8',
+          startSec: 17,
           notlar: [
             '- Yıldırım Bayezid Dönemi (1389-1402): Fransız tarihçilerin "Şimşek" dediği I. Bayezid "Yıldırım" unvanını Frenk Yazısı Savaşı\'nda (Karamanoğulları) hızından aldı. ATSB\'yi geniş ölçüde ilk sağlayan padişahtır (Saruhanoğulları, Candaroğulları, Menteşe, Aydın beylikleri). Bursa\'da ilk hastane (darüşşifa) açıldı.',
             '- İstanbul Kuşatmaları (1391-1401): İstanbul\'u kuşatan ilk Osmanlı padişahı Yıldırım Bayezid; 1391-1401 arası 4 kez kuşattı. Boğaz kontrolü için Anadolu Hisarı (Güzelce Hisar) yaptırıldı. Başarısızlık nedenleri: Karamanoğulları 2 kez isyan, 1396 Niğbolu Savaşı, 1401\'de Timur\'un Sivas işgali. Bizans anlaşması: vergi verecek, Türk mahallesi kurulacak, kadı atanacak (Timur nedeniyle uygulanamadı).',
@@ -848,6 +865,7 @@ window.AGS_DATA = {
           id: 'tar-yukselme-1',
           ad: 'Osmanlı Devleti Yükselme Dönemi (1453-1595) I',
           youtubeId: 'OeySF8RnWlI',
+          startSec: 60,
           notlar: [
             '- Genel Bakış ve II. Mehmet (Fatih): 15-16. yüzyıllar; sınavlarda "16. yüzyıl" = olumlu gelişmeler. Fatih 1444 ve 1446\'da kısa süre tahtta; 1451\'de 19 yaşında tahta, 2 yıl hazırlık → 21 yaşında İstanbul. 7 dil bilir, "Avni" mahlasıyla şiir yazar, "Kanun Hükümdarı". Öldüğünde Venedik "Büyük Kartal öldü" manşeti, lakabı "Grand Turco".',
             '- İstanbul\'un Fethi Nedenleri: Anadolu-Rumeli toprak bütünlüğü, boğazlar ve İpek Yolu kontrolü, Bizans\'ın şehzadeleri (Orhan, Düzmece Mustafa) ve Anadolu beyliklerini (Karamanoğulları) kışkırtmasını önlemek, Haçlı Seferlerine engel olmak, bilim/kültür merkezi yapmak, Hz. Muhammed\'in hadis-i şerifine nail olmak.',
