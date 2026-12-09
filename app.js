@@ -65,7 +65,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const out = [];
     allTopics().forEach(({ ders, konu }) => {
       if (!st.topics[konu.id]) return;
-      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, etiket: ders.ad + ' · ' + konu.ad }));
+      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: konu.startSec }));
     });
     st.notes.forEach(n => out.push({ id: 'not|' + n.id, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
     return out;
@@ -347,6 +347,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const c = session.queue[0];
     if (!c) { session = null; return views.bugun(); }
     const showBack = session.shown || !c.arka;
+    const ytUrl = c.youtubeId
+      ? `https://www.youtube.com/watch?v=${esc(c.youtubeId)}${c.startSec ? '&t=' + Math.floor(c.startSec) + 's' : ''}`
+      : null;
     return `<h2>Kart tekrarı <small>(${session.queue.length} kaldı)</small></h2>
       <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${esc(c.on)}</p>
         ${showBack && c.arka ? `<hr><p>${esc(c.arka)}</p>` : ''}</div>
@@ -355,6 +358,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           <button data-act="rate" data-q="4">İyi</button>
           <button class="easy" data-act="rate" data-q="5">Kolay</button></div>`
         : `<button data-act="reveal">Cevabı göster</button>`}
+      ${ytUrl ? `<p><a class="yt-link" href="${ytUrl}" target="_blank" rel="noopener">▶ Videoyu aç${c.startSec ? ' (' + Math.floor(c.startSec / 60) + '. dk)' : ''}</a></p>` : ''}
       <p><button class="ghost" data-act="session-end">Bitir</button></p>`;
   }
 
