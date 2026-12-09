@@ -564,6 +564,45 @@ window.AGS_DATA = {
             { on: 'Osmanlı Devleti\'nde divana sonradan üye olan üç makam ve yüzyılları sırasıyla nelerdir?', arka: '16. yüzyılda Kaptan-ı Derya, 17. yüzyılda Reisülküttab ve 18. yüzyılda Şeyhülislam\'dır.' },
             { on: 'Osmanlı Devleti\'nin ilk Şeyhülislamı kimdir ve verdiği kararlara ne ad verilir?', arka: 'İlk Şeyhülislam Molla Fenari\'dir; verdiği kararlara ifta veya fetva adı verilir.' }
           ]
+        },
+        {
+          id: 'tar-osmanli-kultur-2',
+          ad: 'Osmanlı Devleti Kültür ve Medeniyeti II (Taşra Teşkilatı, Hukuk, Sosyal Hayat, Yönetici Sınıflar)',
+          notlar: [
+            '- Eyalet Sistemi Genel Yapı: Osmanlı Devleti\'nde bilinen en yüksek eyalet sayısı 36 olup bunlar İmtiyazlı, Yurtluk-Ocaklık, Salyaneli ve Salyanesiz olmak üzere dört gruba ayrılır.',
+            '- İmtiyazlı (Ayrıcalıklı) Eyaletler (5 Adet): Hicaz (Mekke, Medine, Taif, Hayber) ne vergi verir ne de asker gönderir (en imtiyazlı eyalettir; yöneticilerine emir veya şerif denir). Kırım asker verir ancak vergi vermez (yöneticilerine han veya giray denir). Eflak, Boğdan ve Erdel vergi verir ancak asker vermez (yöneticilerine voyvoda denir). Eflak ve Boğdan\'a "Memleketeyn", Batı\'daki Tunus, Cezayir ve Trablusgarp\'a ise Garp Ocakları denir.',
+            '- Yurtluk-Ocaklık Eyaletler: Aşiretlerin yoğun olduğu, aşiret liderlerine yönetimsel haklar verilen ve kendi iç işlerinde serbest olan bölgelerdir (örn. Dersim ve Çölemerik).',
+            '- Salyaneli ve Salyanesiz Ayrımı (Sınav Tuzağı): Eyaletlerin salyaneli ve salyanesiz olarak ayrılmasının temel sebebi merkeze uzaklık veya yakınlık değil, tımar sisteminin uygulanıp uygulanmamasıdır.',
+            '- Salyanesiz (22 Adet): Memurlara doğrudan hazineden maaş verilmez; maaş yerine toprak geliri (dirlik/tımar) bırakılır. Genellikle merkeze yakın, toprağı verimli yerlerdir (Halep, Sivas, Musul, Şam, Kıbrıs, Erzurum, Urfa, Kars, Diyarbakır, Trabzon, Anadolu, Karaman, Rumeli, Bosna, Silistre, Mora, Girit, Van...).',
+            '- Salyaneli (Yıllıklı): Salyane "yıllık maaş" demektir; memurlara yıllık maaş verilir, toprak verilmez, tımar uygulanmaz, mukataa topraklarıdır (Mısır, Bağdat, Tunus, Cezayir, Habeşistan, Yemen, Trablusgarp). Vergilerin ihale yoluyla satışına iltizam (emanet), ihaleyi kazanana mültezim, ömür boyu verilmesine malikane, girerken alınan peşin paraya muacele bedeli denir.',
+            '- Hukuk Sistemi ve Mahkemeler: Tanzimat öncesinde 3 mahkeme: Şeri (Müslim-gayrimüslim arası tüm davalar), Cemaat (gayrimüslimlerin kendi aralarındaki davalar) ve Konsolosluk (kapitülasyon verilen devletlerin kendi aralarındaki davalar). Tanzimat döneminde Ticaret ve Nizamiye mahkemeleri eklenince yetki kargaşası çıktı. 1926 Medeni Kanun ile tüm ikillikler sona erdi.',
+            '- Kadı ve Görevleri: Doğuştan Müslüman ve medrese çıkışlıdır, 2 yıl görev yapar, harçlarla geçinir. Bölgenin noteridir; nikah kıyar, vakıf-esnaf-loncaları denetler, narh (fiyat) denetimi yapar, temel gıdaların teminini sağlar ve kazalarda yöneticilik yapar. Başkentlik yapmış şehirlerin kadılarına Taht Kadısı (Bursa, Edirne, İstanbul), diğerlerine Mevleviyet Kadısı denir. Mahkeme kararı öncesi bölge ileri gelenlerine danışmaya Şuhudül Hal, mirasçılık kayıtlarının tutulduğu deftere Tereke Defteri denir.',
+            '- Sosyal Hayat Kavramları: Millet sistemi toplumun din ve mezhebe göre örgütlenip yönetilmesidir. Düğün-şenlik-ziyafet konulu eserlere Surname denir. Padişahlar hacca gidemeyince hacca gidenleri uğurlamak için Surre (kese) Alayları düzenlendi. Hakkaniyet Çemberi devletin adalet sağlama döngüsüdür.',
+            '- Vakıflar ve Sosyal Kurumlar: İlk vakıf teşkilatını Orhan Bey kurmuştur. Malını vakfedene vakıf, vakfedilen mala mevkuf, irade beyanına sıyga denir. Kurumlar: Darülaceze (kimsesiz/yaşlı/engelli), Darüşşafaka (çocuk eğitimi), Darüleytam (yetimler), Darülbedayi (tiyatro), Darülelhan (konservatuar), Hamidiye Etfal (ilk çocuk hastanesi), Hilal-i Ahdar (Yeşilay), Hilal-i Ahmer (Kızılay), Himaye-i Etfal (Çocuk Esirgeme Kurumu).',
+            '- Yönetici Sınıflar: Yöneten Beraya, yönetilen Reaya (Tebaa). Seyfiye (kılıç ehli): padişah, sadrazam, vezirler, yeniçeri ağası, kaptan-ı derya, beylerbeyi, sancak beyi. İlmiye (ulema): Şeyhülislam (ilk Molla Fenari), kazasker, kadı, naip, müderris, nakibüleşraf. Kalemiye: defterdar, reisülküttab, nişancı, katipler. Sınav Tuzağı: Kazasker isminde asker geçmesine rağmen ilmiye sınıfındandır.'
+          ].join('\n'),
+          kartlar: [
+            { on: 'Osmanlı Devleti\'nde eyaletlerin salyaneli ve salyanesiz olarak ikiye ayrılmasının temel sebebi nedir?', arka: 'Merkeze uzaklık veya yakınlık değil, eyaletlerde tımar sisteminin uygulanıp uygulanmamasıdır.' },
+            { on: 'Osmanlı Devleti\'nde imtiyazlı eyaletlerden hangisi ne vergi verir ne de asker gönderir ve yöneticilerine hangi unvanlar verilir?', arka: 'Hicaz eyaletidir (Mekke, Medine, Taif, Hayber); yöneticilerine emir veya şerif unvanı verilir.' },
+            { on: 'İmtiyazlı eyaletlerden Kırım ile Eflak-Boğdan-Erdel arasındaki vergi ve asker yükümlülüğü farkı nedir?', arka: 'Kırım asker verir vergi vermez (yöneticisi han/giray), Eflak-Boğdan-Erdel ise vergi verir asker vermez (yöneticisi voyvoda).' },
+            { on: 'Osmanlı Devleti\'nde "Memleketeyn" ve "Garp Ocakları" ifadeleri hangi bölgeleri kapsar?', arka: 'Memleketeyn Eflak ve Boğdan\'ı, Garp Ocakları ise Tunus, Cezayir ve Trablusgarp\'ı kapsar.' },
+            { on: 'Osmanlı Devleti\'nde vergilerin ihale yoluyla satılmasına, ihaleyi kazanana ve ömür boyu verilmesine sırasıyla ne ad verilir?', arka: 'İhale yöntemine iltizam (emanet), kazanana mültezim, ömür boyu (kayd-ı hayat şartıyla) verilmesine ise malikane denir.' },
+            { on: 'Salyaneli eyaletlerde iltizam ihalesine girerken devlete ödenen peşin bedele ne ad verilir?', arka: 'Muacele bedeli adı verilir.' },
+            { on: 'Salyaneli ve salyanesiz eyaletlerdeki toprak türleri sırasıyla hangi isimlerle anılır?', arka: 'Salyaneli eyaletlerdeki topraklar mukataa, salyanesiz eyaletlerdeki topraklar ise dirlik (tımar) topraklarıdır.' },
+            { on: 'Osmanlı Devleti\'nde Tanzimat öncesindeki üç mahkeme türü hangileridir ve hangisi kapitülasyonlarla ilgilidir?', arka: 'Şeri, Cemaat ve Konsolosluk mahkemeleridir; kapitülasyon verilen devletlerin kendi aralarındaki davalarına Konsolosluk Mahkemeleri bakar.' },
+            { on: 'Osmanlı Devleti\'nde Tanzimat döneminde eklenen hangi iki mahkeme hukukta yetki kargaşasına ve ikiliklere yol açmıştır?', arka: 'Ticaret Mahkemeleri ve Nizamiye Mahkemeleri ikiliklere yol açmıştır.' },
+            { on: 'Osmanlı Devleti\'nden gelen mahkeme ve hukuk ikilikleri hangi kanunla ortadan kaldırılmıştır?', arka: '1926 yılında çıkarılan Medeni Kanun ile tüm mahkemeler kaldırılarak hukuktaki ikilikler sona erdirilmiştir.' },
+            { on: 'Osmanlı Devleti\'nde Taht Kadısı hangi üç şehrin kadılarına verilen isimdir?', arka: 'Başkentlik yapmış olan Bursa, Edirne ve İstanbul kadılarına Taht Kadısı denir.' },
+            { on: 'Kadıların çift evliliklerden doğan çocukların mirasçılık durumlarını kaydettiği deftere ne ad verilir?', arka: 'Tereke Defteri adı verilir (bu defterde kişinin fiziksel özellikleri yer almaz).' },
+            { on: 'Kadının bir karar vermeden önce bölgenin ileri gelenlerinden ve olayın şahitlerinden oluşan heyete danışmasına ne ad verilir?', arka: 'Şuhudül Hal adı verilir.' },
+            { on: 'Osmanlı Devleti\'nde uygulanan Millet Sistemi\'nde toplumun ayrım ve örgütlenme esası nedir?', arka: 'Irka veya sosyal statüye değil, din ve mezhep esasına göre örgütlenip yönetilmesidir.' },
+            { on: 'Osmanlı Devleti\'nde hacca gidenleri İstanbul\'dan uğurlamak ve bölgeye hediye götürmek için düzenlenen kafilelere ne ad verilir?', arka: 'Surre (kese) Alayları adı verilir.' },
+            { on: 'Vakıf sisteminde malını vakfeden kişiye, vakfedilen mala ve kişinin irade beyanına verilen isimler sırasıyla nelerdir?', arka: 'Malını vakfedene vakıf, vakfedilen mala mevkuf, irade beyanına ise sıyga denir.' },
+            { on: 'Osmanlı sosyal kurumlarından Darülaceze, Darülbedayi ve Darülelhan sırasıyla hangi alanlarda hizmet vermiştir?', arka: 'Darülaceze kimsesiz-yaşlı-engelli barınağı, Darülbedayi tiyatro, Darülelhan ise müzik okulu (konservatuar) olarak hizmet vermiştir.' },
+            { on: 'Osmanlı Devleti\'nde yöneten sınıfa ve yönetilen sınıfa verilen isimler nelerdir?', arka: 'Yönetici sınıfa Beraya, yönetilen sınıfa ise Reaya (Tebaa) adı verilir.' },
+            { on: 'İlmiye sınıfında Peygamber soyundan gelen seyit ve şeriflerin kayıtlarını tutan görevli kimdir?', arka: 'Nakibüleşraf\'tır.' },
+            { on: 'Osmanlı yönetici sınıflarında Şeyhülislam, Kazasker ve Kadı hangi zümrede; Nişancı, Defterdar ve Reisülküttab hangi zümrede yer alır?', arka: 'Şeyhülislam, Kazasker ve Kadı İlmiye (Ulema) sınıfında; Nişancı, Defterdar ve Reisülküttab ise Kalemiye sınıfında yer alır.' }
+          ]
         }
       ] },
     { id: 'cografya', ad: 'Coğrafya', konular: [] },
