@@ -65,7 +65,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const out = [];
     allTopics().forEach(({ ders, konu }) => {
       if (!st.topics[konu.id]) return;
-      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: konu.startSec }));
+      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: k.startSec != null ? k.startSec : konu.startSec }));
     });
     st.notes.forEach(n => out.push({ id: 'not|' + n.id, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
     return out;
