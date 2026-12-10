@@ -12880,6 +12880,783 @@ window.AGS_DATA = {
               ]
             }
           ]
+        },
+        {
+          "id": "tar-cagdas-ii-dunya-turkiye",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - II. Dünya Savaşı'nda Türkiye (1939-1945)",
+          "youtubeId": "d77fbiafGKI",
+          "startSec": 61,
+          "notlar": "- II. Dünya Savaşı Sırasında Türkiye'nin Yönetimi (1939-1945)\n  • Cumhurbaşkanı: İsmet İnönü (1950 yılında Celal Bayar'a devredene kadar görevde kaldı).\n  • Başbakanlar: Refik Saydam ve Şükrü Saracoğlu.\n  • Dışişleri Bakanları: Şükrü Saracoğlu (hem başbakanlık hem dışişleri bakanlığı yaptı), Numan Menemencioğlu (konferanslara katılan en etkin isim) ve Hasan Saka.\n  • Genelkurmay Başkanları: 1944'e kadar Mareşal Fevzi Çakmak (Türkiye'de en uzun süre Genelkurmay Başkanlığı yapan isim) ve 1944'ten savaşın sonuna kadar Kazım Orbay.\n- II. Dünya Savaşı'nda Türk Dış Politikası ve Güvenlik Önlemleri\n  • Türkiye savaşa girmemek için hem Müttefiklerle hem de Mihverlerle denge siyaseti izledi.\n  • İngiltere ve Fransa ile Karşılıklı Yardım Antlaşması imzalandı; İngiltere Türkiye'nin kendi yanında savaşa katılması durumunda her türlü yardımı yapacağını taahhüt etse de bu sözler fiiliyatta kağıt üzerinde kaldı.\n  • Almanya'nın Yunanistan'ı işgal etmesi ve Bulgaristan'ın Mihver devletler yanında savaşa girmesiyle savaş Türkiye sınırına (60 km mesafeye) dayandı; Türkiye batı (Trakya) sınırını korumak için Fevzi Çakmak öncülüğünde Çakmak Hattı'nı kurdu (Fransa'nın Maginot Hattı'na benzer).\n  • Almanya'nın Türkiye-İngiltere yakınlaşmasını önlemek istemesi ve savunma sanayisi ihtiyacı doğrultusunda Türkiye 1944'e kadar Almanya'ya krom ihraç etti; 1941'de Almanya ile Türkiye arasında Saldırmazlık Paktı imzalandı.\n  • 1941 sonunda Alman ordularının Barbarossa Harekatı ile SSCB üzerine saldırması Türkiye üzerindeki baskıyı azalttı.\n  • Polonya Sendromu: Polonya'nın hem Almanya hem SSCB ile saldırmazlık anlaşması bulunmasına rağmen işgal edilmesi gibi, Türkiye'nin de saldırmazlık paktlarına rağmen Almanya veya SSCB'nin saldırısına uğrama ihtimaline karşı yaşadığı yaklaşık 2,5 yıllık bunalımdır.\n- Türkiye'nin Savaşa Sokulmasının Görüşüldüğü Konferanslar (1943)\n  • Adana Görüşmeleri (30 Ocak 1943): İngiltere Başbakanı Winston Churchill ile Cumhurbaşkanı İsmet İnönü Adana Yenice istasyonunda beyaz vagonda görüştü; iki taraf da birbirinin isteklerine kulak tıkadığı için tarihte Sağırlar Diyaloğu olarak anıldı.\n  • Moskova Konferansı (Ekim 1943): ABD, SSCB ve İngiltere Türkiye'nin yer almadığı bu konferansta Türkiye'nin savaşa sokulmasına karar verdi.\n  • 1. Kahire Konferansı (22-26 Kasım 1943): Türkiye adına Dışişleri Bakanı Numan Menemencioğlu katıldı ve kimsenin Türkiye'yi zorla savaşa sokamayacağını belirterek talebi reddetti.\n  • Tahran Konferansı (28 Kasım 1943): Müttefikler Türkiye olmadan tekrar toplanarak doğrudan Cumhurbaşkanı İsmet İnönü'nün çağrılmasına karar verdi.\n  • 2. Kahire Konferansı (4-6 Aralık 1943): Cumhurbaşkanı İsmet İnönü katıldı ve Türkiye'nin ihtiyacı olan silah ile askeri malzemenin karşılanması şartıyla savaşa prensipte katılmayı kabul etti; ancak 1944 başındaki Türk-İngiliz askeri heyet görüşmeleri sonuçsuz kalınca Türkiye zaman kazanarak savaşa fiilen girmedi.\n  • San Francisco Konferansı'na (Birleşmiş Milletler kurucu/asil üyeliği) katılabilmek için Türkiye, Yalta Konferansı kararları uyarınca 1945'te Almanya ve Japonya'ya kağıt üzerinde savaş ilan etti (sadece Almanya değil, Japonya da dahildir).\n- Savaş Yıllarında Ekonomik ve Sosyal Önlemler\n  • Ülke genelinde seferberlik ilan edildi ve savaşın sonuna kadar kısım kısım yaklaşık 4 milyon erkek silah altına alındı; savaşa girilmemesine rağmen nöbet, soğuk, ikmal ve hastalık nedeniyle 22.000'in üzerinde asker kaybedildi.\n  • Tarımsal üretimin düşmesiyle tahıl ve bakliyatta mal darlığı, fiyat artışları, karaborsa ve stokçuluk başladı; 1940-1945 arasında nüfus artışı azaldı ve II. Beş Yıllık Kalkınma (Sanayi) Planı uygulanamadı.\n  • 1940 Milli Korunma Kanunu (koruma değil korunma): Devletin ekonomiye doğrudan müdahale ederek üretim, dağıtım ve tüketim ilişkilerini kontrol altına aldığı, fiyat saptama, ürünlere el koyma ve zorunlu çalışma yükümlülüğü getirdiği kanundur; bu kanunla Petrol Ofisi, Et ve Balık Kurumu (bugün Et ve Süt Kurumu), Ticaret Ofisi ve İaşe Müsteşarlığı kuruldu.\n  • Temel ürünlerde fiyat sabitleme anlamına gelen narh koyma uygulamasına, büyük kentlerde ekmek karnesi uygulamasına ve olası hava saldırılarına karşı Ankara, İstanbul, İzmir ve Adana gibi şehirlerde karartma ve elektrik kesintilerine gidildi.\n  • Varlık Vergisi Kanunu (11 Kasım 1942 - 15 Mart 1944): Savaşı fırsata çeviren varlıklı işletmelerin haksız kazançlarını önlemek için çıkarıldı; vergiyi ödemeyenler Erzurum Aşkale başta olmak üzere maden ocaklarında ve demiryolu inşaatlarında angarya işlerde çalıştırıldı, yurt içi ve yurt dışı tepkiler üzerine 1944'te kaldırıldı.\n  • Toprak Mahsulleri Vergisi (1944 - 1946): Varlık vergisi alınmayan çiftçilerden 1944'te ayni olarak alınmaya başlandı ve 1946'da kaldırıldı (sınav tuzağı: Emlak Vergisi II. Dünya Savaşı vergileri arasında değildir).\n- Eğitim, Kültür, Bilim ve Deniz Faciaları\n  • 1940 yılında çıkarılan kanunla köylülerin kendi yörelerinde pratik ve bilimsel tarım bilgileriyle eğitilmesini öngören Köy Enstitüleri kuruldu (imece kültürüyle çalıştı, Adnan Menderes döneminde kapatıldı).\n  • Orhan Veli Kanık (İstanbul'u Dinliyorum), Oktay Rıfat Horozcu ve Melih Cevdet Anday Garip Akımı'nı ortaya koydu; Peyami Safa, Ahmet Hamdi Tanpınar, Bedri Rahmi Eyüpoğlu, Behçet Necatigil ve Sait Faik Abasıyanık dönemin önemli şair ve yazarları oldu.\n  • Ankara Radyosu deneme yayınlarının ardından 1943'te sürekli yayına geçti.\n  • Saadettin Kaynak başta olmak üzere bestekarlar halk türküsü tarzında şarkılar besteledi; Safiye Ayla, Müzeyyen Senar, Hamiyet Yüceses ve Perihan Altındağ dönemin önde gelen ses sanatçıları oldu.\n  • Albert Einstein'ın önerisiyle Nazi zulmünden kaçan 40'a yakın bilim insanı Türkiye'ye geldi.\n  • Deniz faciaları: Atılay denizaltı faciası, Refah şilebi faciası ve 24 Şubat 1942'de Nazilerden kaçan Yahudileri Filistin'e götürmek üzere Romanya'dan yola çıkan Struma gemisinin İstanbul açıklarında Ruslar tarafından batırılması (Struma Faciası) yaşandı.\n- Dönemin Önemli Türk Girişimcileri (Savunma Sanayi ve Havacılık)\n  • Nuri Demirağ: İlk Türk sigara kağıdını üretti; Ankara'nın doğusuna ilk demiryolunu yaptı; Bursa'da Merinos, İzmit'te Selüloz, Karabük'te Demir-Çelik ve Sivas'ta Çimento fabrikalarını kurdu; 1936'da ilk Türk seri üretim uçağını yaptı; Sivas Divriği'de pilot yetiştirmek amacıyla Gök Okulu'nu açtı (Vecihi Hürkuş ile karıştırmayın); 1945'te Milli Kalkınma Partisi'ni (MKP) kurdu ve 1954'te Demokrat Parti'den Sivas milletvekili seçildi.\n  • Vecihi Hürkuş: Askeri pilot, uçak imalatçısı ve uçak mühendisidir; I. Dünya Savaşı ve Kurtuluş Savaşı'nda astsubay pilot olarak görev yaptı (esir düşüp Nargin Adası'ndan Azerbaycan Türklerince kurtarıldı); 1932'de İstanbul Kadıköy'de Türkiye'nin ilk sivil uçuş okulunu açtı; TOMTAŞ'ta şef pilotluk yaptı; K-6, V-14 ve V-15 uçaklarını üretti ve Türkiye'nin ilk sivil/özel havayolu şirketi olan Hürkuş Hava Yolları'nı kurdu.\n  • Şakir Zümre: Mustafa Kemal'in Sofya askeri ataşemiliterliği döneminden yakın dostudur; Kurtuluş Savaşı'nda yurt dışından silah ve cephane gönderdiği için İstiklal Madalyası aldı; 1925'te İstanbul Haliç'te Türkiye savunma sanayisinin ilk özel sektör fabrikasını (Türkiye Sanayi Harbiye ve Madeniye Fabrikası) kurarak ilk yerli uçak bombaları ile ilk Türk denizaltı su bombalarını üretti ve Yunanistan'a 1,5 milyon liralık bomba ihraç etti; savaş sonrası Amerikan yardımları nedeniyle fabrikası kapanınca soba üretimine geçti.\n  • Nuri Killigil (Nuri Paşa): Enver Paşa'nın kardeşi ve Kafkas İslam Ordusu komutanı olarak Azerbaycan'ı Ermeni işgalinden kurtardığı için Bakü Fatihi unvanını aldı; 1938'de İstanbul Sütlüce'de fabrika satın alarak Killigil tabancaları, gaz maskesi, mermi ve 1946'da havan üretti; 2 Mart 1949'da Sütlüce'deki fabrikasında art arda meydana gelen üç patlamada 27 kişiyle birlikte şehit oldu.",
+          "kartlar": [
+            {
+              "on": "II. Dünya Savaşı yıllarında (1939-1945) Türkiye'de başbakanlık görevinde bulunan iki devlet adamı kimlerdir?",
+              "arka": "Refik Saydam ve Şükrü Saracoğlu'dur. Cumhurbaşkanlığı görevini ise dönemin tamamında İsmet İnönü yürütmüştür.",
+              "startSec": 107,
+              "distractors": [
+                "İsmet İnönü ve Celal Bayar",
+                "Hasan Saka ve Numan Menemencioğlu",
+                "Adnan Menderes ve Fevzi Çakmak"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sırasında Türkiye'nin Dışişleri Bakanlığı görevini yürüten üç devlet adamı kimlerdir?",
+              "arka": "Şükrü Saracoğlu, Numan Menemencioğlu ve Hasan Saka'dır. Özellikle Numan Menemencioğlu konferanslara katılan en etkin Dışişleri Bakanı olarak öne çıkmıştır.",
+              "startSec": 141,
+              "distractors": [
+                "Refik Saydam, Kazım Orbay ve Tevfik Rüştü Aras",
+                "İsmet İnönü, Fevzi Çakmak ve Celal Bayar",
+                "Şakir Zümre, Nuri Demirağ ve Yusuf Kemal Tengirşenk"
+              ]
+            },
+            {
+              "on": "Türkiye'de en uzun süre Genelkurmay Başkanlığı yapan ve 1944 yılında yerini Kazım Orbay'a bırakan komutan kimdir?",
+              "arka": "Mareşal Fevzi Çakmak'tır. Batı sınırını korumak için kurulan Çakmak Hattı da adını kendisinden almıştır.",
+              "startSec": 213,
+              "distractors": [
+                "İsmet İnönü",
+                "Ali Fuat Cebesoy",
+                "Kazım Karabekir"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sırasında Almanya'nın Türkiye'ye saldırmasını engellemek ve savunma sanayisi ihtiyacını karşılamak amacıyla Türkiye'nin Almanya'ya ihraç ettiği kritik maden hangisidir?",
+              "arka": "Kromdur. Türkiye, Müttefiklerin baskısıyla ihracatı durdurana kadar 1944 yılına değin Almanya'ya krom satmıştır.",
+              "startSec": 454,
+              "distractors": [
+                "Bor",
+                "Bakır",
+                "Kömür"
+              ]
+            },
+            {
+              "on": "Türkiye'nin hem Almanya hem SSCB ile saldırmazlık paktı olmasına rağmen, Polonya'nın iki ülke tarafından işgaline benzer şekilde her an saldırıya uğrama endişesiyle yaşadığı bunalıma ne ad verilir?",
+              "arka": "Polonya Sendromu adı verilir. Türkiye bu sendromu Alman ilerleyişinin durdurulmasına kadar yaklaşık 2,5 yıl boyunca yaşamıştır.",
+              "startSec": 1205,
+              "distractors": [
+                "Yatıştırma Politikası",
+                "Stokholm Sendromu",
+                "Mekik Diplomasisi"
+              ]
+            },
+            {
+              "on": "30 Ocak 1943 tarihinde Winston Churchill ile İsmet İnönü arasında gerçekleştirilen ve iki tarafın da birbirinin isteklerine kulak tıkaması nedeniyle \"Sağırlar Diyaloğu\" olarak anılan görüşme hangisidir?",
+              "arka": "Adana Görüşmeleri'dir (Adana Konferansı). Görüşme Adana'nın Yenice tren istasyonundaki beyaz vagonda yapılmıştır.",
+              "startSec": 1439,
+              "distractors": [
+                "1. Kahire Konferansı",
+                "2. Kahire Konferansı",
+                "Tahran Konferansı"
+              ]
+            },
+            {
+              "on": "Türkiye'nin yer almadığı halde Müttefik devletlerin Türkiye'nin savaşa sokulmasına karar verdiği ilk konferans hangisidir?",
+              "arka": "Ekim 1943'te toplanan Moskova Konferansı'dır. Türkiye'nin katılmadığı diğer bir konferans ise Kasım 1943'teki Tahran Konferansı'dır.",
+              "startSec": 1748,
+              "distractors": [
+                "Adana Görüşmeleri",
+                "1. Kahire Konferansı",
+                "2. Kahire Konferansı"
+              ]
+            },
+            {
+              "on": "22-26 Kasım 1943 tarihli 1. Kahire Konferansı'na Türkiye adına katılarak zorla savaşa sokulma talebini reddeden Dışişleri Bakanı kimdir?",
+              "arka": "Numan Menemencioğlu'dur. Bu reddin ardından Müttefikler Tahran'da toplanıp doğrudan İsmet İnönü'yü 2. Kahire Konferansı'na çağırmıştır.",
+              "startSec": 1795,
+              "distractors": [
+                "Şükrü Saracoğlu",
+                "Hasan Saka",
+                "Refik Saydam"
+              ]
+            },
+            {
+              "on": "Türkiye'nin 1945 yılında San Francisco Konferansı'na katılıp Birleşmiş Milletler'in kurucu üyesi olabilmek için Yalta Konferansı kararları gereği kağıt üzerinde savaş ilan ettiği iki devlet hangileridir?",
+              "arka": "Almanya ve Japonya'dır. Bazı kaynaklarda yalnızca Almanya geçse de Japonya'ya da kağıt üzerinde savaş ilan edilmiştir.",
+              "startSec": 2358,
+              "distractors": [
+                "İtalya ve Bulgaristan",
+                "Almanya ve İtalya",
+                "SSCB ve Japonya"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sırasında Türkiye'nin Trakya (batı) sınırını olası bir Alman işgaline karşı korumak amacıyla kurduğu savunma hattının adı nedir?",
+              "arka": "Çakmak Hattı'dır. Fransa'nın Almanlara karşı kurduğu Maginot Hattı ile karıştırılmamalıdır.",
+              "startSec": 3486,
+              "distractors": [
+                "Maginot Hattı",
+                "Brüksel Hattı",
+                "Siegfried Hattı"
+              ]
+            },
+            {
+              "on": "1940 yılında çıkarılan ve devletin ekonomiye doğrudan müdahale ederek üretim, dağıtım, tüketim ile fiyatlara el koyma yetkisi aldığı kanun hangisidir?",
+              "arka": "Milli Korunma Kanunu'dur. Bu kanun kapsamında Petrol Ofisi ile Et ve Balık Kurumu gibi kuruluşlar oluşturulmuştur.",
+              "startSec": 3822,
+              "distractors": [
+                "Teşvik-i Sanayi Kanunu",
+                "Varlık Vergisi Kanunu",
+                "Türk Parasını Koruma Kanunu"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sırasında çıkarılan Varlık Vergisi'ni ödemeyen mükellefler nereye ve hangi amaçla gönderilmiştir?",
+              "arka": "Başta Erzurum Aşkale olmak üzere maden ocakları ve demiryolu inşaatlarında angarya işlerde çalıştırılmak üzere gönderilmiştir. Bu uygulama yurt içi ve yurt dışı tepkiler üzerine 15 Mart 1944'te kaldırılmıştır.",
+              "startSec": 3241,
+              "distractors": [
+                "Sürgün olarak Nargin Adası'na",
+                "İstiklal Mahkemelerine",
+                "Zorunlu göçle Trakya sınırına"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı yıllarında Varlık Vergisi kapsamı dışında tutulan çiftçilerden 1944-1946 yılları arasında ayni olarak alınan vergi hangisidir?",
+              "arka": "Toprak Mahsulleri Vergisi'dir. Emlak Vergisi ise II. Dünya Savaşı sırasında çıkarılan vergilerden biri değildir.",
+              "startSec": 4045,
+              "distractors": [
+                "Aşar Vergisi",
+                "Emlak Vergisi",
+                "Ağnam Vergisi"
+              ]
+            },
+            {
+              "on": "24 Şubat 1942 tarihinde Nazilerden kaçan Yahudileri Filistin'e götürmek üzere Romanya'dan yola çıkan ancak İstanbul açıklarında Ruslar tarafından batırılan gemi hangisidir?",
+              "arka": "Struma gemisidir. Bu olay tarihe Struma Faciası olarak geçmiştir.",
+              "startSec": 4497,
+              "distractors": [
+                "Refah Şilebi",
+                "Atılay Denizaltısı",
+                "Malaya Zırhlısı"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı yıllarında Türkiye'de deneme yayınlarının ardından 1943 yılında sürekli yayına geçen kurum hangisidir?",
+              "arka": "Ankara Radyosu'dur. Aynı dönemde Saadettin Kaynak, Safiye Ayla, Müzeyyen Senar ve Hamiyet Yüceses gibi isimler öne çıkmıştır.",
+              "startSec": 4304,
+              "distractors": [
+                "İstanbul Şehir Tiyatroları",
+                "Türkiye Radyo Televizyon Kurumu",
+                "Devlet Konservatuvarı"
+              ]
+            },
+            {
+              "on": "\"Madem ki bir millet tayyaresiz yaşayamaz; öyleyse bu yaşama vasıtasını başkalarının lütfundan beklememeliyiz\" diyerek Sivas'ın Divriği ilçesinde pilot yetiştirmek amacıyla Gök Okulu'nu açan girişimci kimdir?",
+              "arka": "Nuri Demirağ'dır. Vecihi Hürkuş ile sıkça karıştırılsa da Gök Okulu'nu açan, Ankara'nın doğusuna ilk demiryolunu yapan ve 1945'te Milli Kalkınma Partisi'ni kuran isim Nuri Demirağ'dır.",
+              "startSec": 6612,
+              "distractors": [
+                "Vecihi Hürkuş",
+                "Şakir Zümre",
+                "Nuri Killigil"
+              ]
+            },
+            {
+              "on": "1932 yılında İstanbul Kadıköy'de Türkiye'nin ilk sivil uçuş okulunu açan ve Türkiye'nin ilk sivil havayolu şirketini kuran askeri pilot ve uçak mühendisi kimdir?",
+              "arka": "Vecihi Hürkuş'tur. Kurduğu şirketin adı Hürkuş Hava Yolları'dır ve ayrıca TOMTAŞ'ta şef pilotluk yapmıştır.",
+              "startSec": 5227,
+              "distractors": [
+                "Nuri Demirağ",
+                "Nuri Killigil",
+                "Şakir Zümre"
+              ]
+            },
+            {
+              "on": "Mustafa Kemal'in Sofya'dan yakın dostu olan, 1925'te İstanbul Haliç'te savunma sanayisinin ilk özel sektör fabrikasını kurup ilk yerli uçak ve denizaltı su bombalarını üreten sanayici kimdir?",
+              "arka": "Şakir Zümre'dir. Kurtuluş Savaşı'na yurt dışından silah gönderdiği için İstiklal Madalyası almış, savaş sonrası Amerikan yardımları yüzünden fabrikası kapanınca soba üretimine geçmiştir.",
+              "startSec": 5567,
+              "distractors": [
+                "Nuri Killigil",
+                "Nuri Demirağ",
+                "Vecihi Hürkuş"
+              ]
+            },
+            {
+              "on": "Enver Paşa'nın kardeşi olan, Kafkas İslam Ordusu komutanı olarak \"Bakü Fatihi\" unvanını alan ve 1949'da Sütlüce'deki silah fabrikasında meydana gelen patlamalarda şehit olan sanayici kimdir?",
+              "arka": "Nuri Killigil'dir (Nuri Paşa). Fabrikasında Killigil tabancaları, gaz maskesi, mermi ve havan üretimi yapmıştır.",
+              "startSec": 5836,
+              "distractors": [
+                "Şakir Zümre",
+                "Halil Kut",
+                "Nuri Demirağ"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tar-cagdas-soguk-savas",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - Soğuk Savaş Dönemi (1947-1990)",
+          "youtubeId": "M8xJ_JuNxhg",
+          "startSec": 137,
+          "notlar": "- Soğuk Savaş Döneminin Genel Özellikleri ve Sınırları\n  • Soğuk Savaş dönemi 1947 yılında Truman Doktrini ile başlar ve 1990 yılında SSCB'nin dağılmasıyla sona erer.\n  • Sınav uyarısı: MEB 1947-1961 arasını Soğuk Savaş, 1961-1990 arasını Yumuşama Dönemi olarak ayırır; ancak genel tarih literatüründe Yumuşama Dönemi de Soğuk Savaş'ın içindedir. Soruda \"Soğuk Savaş\" deniyorsa 1947-1990 arası, \"Yumuşama\" deniyorsa 1961-1990 arası dikkate alınmalıdır.\n  • Soğuk Savaş kavramını ilk kez Bernard Baruch kullanmıştır.\n  • II. Dünya Savaşı sonrasında İngiltere dünya siyasetindeki egemenliğini ABD'ye bırakmış, ABD ve SSCB iki süper güç olarak ortaya çıkmıştır.\n  • İki süper güç doğrudan sıcak savaşa girmeden (çatışsalardı III. Dünya Savaşı çıkacaktı) uydu devletler, bilim, teknoloji ve uzay yarışı üzerinden mücadele etmiştir.\n  • Dünyanın iki kutba ayrıldığının en somut fiziki göstergesi Berlin Buhranı ve Berlin Duvarı'nın inşasıdır (doğudan batıya, düşük ücretten yüksek ücrete kaçışları önlemek için yapılmıştır).\n  • İkiye ayrılan ülkelerde genel kural: Doğu Almanya, Kuzey Kore ve Kuzey Vietnam SSCB tarafından; Batı Almanya, Güney Kore ve Güney Vietnam ABD tarafından desteklenmiştir.\n  • Bağlantısızlar Hareketi (Tarafsızlar / 3. Dünya Ülkeleri): 1955 yılında Mısır, Hindistan ve Yugoslavya önderliğinde kurulmuştur. Türkiye 1952'de NATO'ya girdiği için hiçbir zaman Bağlantısızlar içinde yer almamıştır.\n- Batı ve Doğu Bloklarının Oluşumu\n  • Batı Bloğu (ABD Önderliği):\n  • Truman Doktrini (1947): ABD Başkanı Harry Truman, 1823 Monroe Doktrini'ne (yalnızlık politikası) son verildiğini ve dünyanın doğu-batı olarak ikiye ayrıldığını açıklamıştır. Savaşta zarar gören 16 Avrupa ülkesine yardım edeceğini duyurduğu için hem siyasi hem ekonomik yönü vardır. Türkiye'nin II. Dünya Savaşı'ndaki Ödünç Verme ve Kiralama yasasından doğan 100 milyon dolarlık borcunun 4,5 milyonu ödetilip 95,5 milyonu silinmiş, Missouri zırhlısı Türkiye'ye gelmiştir. SSCB'nin 1944 sonrasında Kars, Ardahan, Artvin, Van, Muş, Bitlis, Tunceli, Sivas ve Boğazları istemesi Türkiye'yi ABD'ye yaklaştırmıştır.\n  • Marshall Planı (1947-1948): ABD Dışişleri Bakanı George Marshall'ın 16 Avrupa ülkesine yönelik hazırladığı ekonomik yardım planıdır; Türkiye de yararlanmıştır.\n  • NATO (Kuzey Atlantik Savunma Örgütü - 1949): Batı Avrupa Birliği'nin ABD'nin katılımıyla dönüştüğü askeri ittifaktır. 5. Madde gereği bir üyeye yapılan saldırı tüm üyelere yapılmış sayılır. Türkiye 1952 yılında Yunanistan ile aynı yıl NATO'ya üye olmuştur.\n  • Doğu Bloğu (SSCB Önderliği):\n  • Demir Perde Ülkeleri: Winston Churchill'in, kendini dış dünyaya kapatan SSCB uydu devletleri için kullandığı deyimdir.\n  • Cominform (1947): Dünyadaki komünist partilerin ve ülkelerin bir araya geldiği siyasi teşkilattır.\n  • Molotov Planı: Rus Dışişleri Bakanı Molotov'un Marshall Planı'na karşılık komünist ülkelere ekonomik yardım planıdır.\n  • Comecon (1949): Komünist ülkeler arasındaki ekonomik işbirliği teşkilatıdır.\n  • Varşova Paktı (1955): NATO'ya karşılık komünist ülkelerin kurduğu askeri ittifaktır (sınavlarda en çok sorulan Doğu bloğu askeri paktıdır).\n  • Doğu Bloğu İçi Krizler: Yugoslavya lideri Tito'nun ABD ile ticaret anlaşması yapması üzerine Yugoslavya, Cominform'dan çıkarılan ilk ülke olmuştur. Macaristan'da İmre Nagy önderliğindeki isyan üzerine SSCB Budapeşte'yi işgal etmiştir. Çekoslovakya'da Alexander Dubček'in \"İnsancıl Komünizm\" başlatması üzerine SSCB Prag'ı işgal etmiştir. Çin (1949 Mao Zedong - Çin Halk Cumhuriyeti; öncesinde Afyon Savaşları ve Boxer Ayaklanması) ile Küba (Fidel Castro ve Che Guevara) komünist olmalarına rağmen SSCB'ye bağlı klasik uydu devlet değildir.\n- Avrupa Konseyi ve Avrupa Birliği Süreci\n  • Avrupa Konseyi (1949): İnsan hakları, hukuk, medya, sağlık, eğitim, kültür, sanat ve spor alanlarında işbirliği amacıyla kurulmuştur; Türkiye kurulduğu günden beri üyedir.\n  • Avrupa Birliği Süreci (Türkiye bu kurumlardan hiçbirine üye değildir):\n  • AKÇT (Avrupa Kömür ve Çelik Topluluğu - 1951): Fransa ve Almanya arasındaki Alsas-Loren kömür-çelik çekişmesini bitirmek amacıyla Fransız Dışişleri Bakanı Robert Schuman'ın önerisiyle Federal Almanya, Fransa, Belçika, Hollanda ve İtalya arasında kurulmuştur.\n  • AET (Avrupa Ekonomik Topluluğu - 1957): Roma Antlaşması ile AKÇT'nin genişleyip isim değiştirmesiyle kurulmuştur ve günümüz AB'sinin temelidir. Daha sonra AT (Avrupa Topluluğu) ve AB (Avrupa Birliği) adını almıştır.\n- Orta Doğu: İsrail'in Kurulması ve Arap-İsrail Savaşları\n  • Tarihsel Arka Plan: 1917 Balfour Deklarasyonu ile İngiltere Dışişleri Bakanı Arthur Balfour Filistin'e Yahudi göçüne izin vermiştir. 1947'de BM'de Çoğunluk ve Azınlık planları gündeme gelmiş ancak uygulanmamıştır.\n  • İsrail'in Kurulması (1948): Filistinliler bu güne \"felaket günü\" anlamında El-Nakba adını vermiştir. İsrail-Filistin meselesine ait kavramlar: Balfour Deklarasyonu, El-Nakba, İntifada (uyanış), Azınlık/Çoğunluk planları, El-Fetih, Hamas, FKÖ, Kral Fahd Planı ve Reagan Planı (EOKA, Enosis, Akritas Planı, ASALA ve Kardak Kayalıkları bu sorunla ilgili değildir).\n  • İsrail'i Tanıyan İlk Devletler: İlk tanıyan ülke ABD, ilk tanıyan Arap ülkesi Mısır, toplumun çoğunluğunu Müslümanların oluşturduğu ilk ülke ise Türkiye'dir.\n  • 1948-1949 Arap-İsrail Savaşı: Temel sebebi İsrail devletinin kurulmasıdır. Mısır, Ürdün, Suriye, Lübnan ve Irak saldırmış; İsrail kazanmış ve Filistin mülteci sorunu ortaya çıkmıştır. Başta ABD, SSCB ve İngiltere İsrail'i desteklerken sonradan SSCB Arapların yanında yer almış ve Arap sosyalizmi (Suriye, Irak ve Libya'da Baas Partisi) yayılmıştır.\n  • 1956 Mısır-İsrail Savaşı (Süveyş Krizi): Temel sebebi Panarabizmin öncüsü Mısır Devlet Başkanı Cemal Abdülnasır'ın (%94 İngiliz, %6 Fransız hissesine sahip) Süveyş Kanalı'nı millileştirmesidir. İngiltere ve Fransa'nın kışkırtmasıyla saldıran İsrail savaşı kazanmıştır; SSCB ise Mısır'ın yanında yer almıştır.\n  • Eisenhower Doktrini (1957): 1956 savaşı sonrası ABD Başkanı Dwight David Eisenhower tarafından Orta Doğu ülkelerinin SSCB etkisine girmesini önlemek için ekonomik ve askeri yardım amacıyla yayımlanmıştır; Türkiye de bu yardımdan yararlanmıştır.\n  • 1967 Arap-İsrail Savaşı (6 Gün Savaşları): Mısır, Suriye ve Ürdün'e karşı savaşı 6 günde kazanan İsrail topraklarını 4 katına çıkarmıştır (Suriye'den su havzası olan Golan Tepeleri'ni, Mısır'dan Sina Yarımadası ve Gazze'yi, ayrıca Doğu Kudüs'ü almıştır). Günümüzde İslam ülkelerinin temel talebi 1967 sınırlarına geri dönülmesidir. Bu süreçte Yaser Arafat El-Fetih hareketini kurmuştur.\n  • 1973 Yom Kippur (Ramazan) Savaşı ve Petrol Krizi: Mısır ve Suriye, 1967'de kaybettikleri toprakları geri almak için Yahudilerin kutsal oruç gününde (Ramazan ayında) saldırmıştır. Savaşı İsrail kazanmasına rağmen Mısır Sina Yarımadası'nı geri almıştır. İsrail'e destek veren ABD'yi cezalandırmak isteyen Arap ülkeleri 1973 Petrol Krizi'ni başlatmıştır; petrolü olmayan Türkiye bu krizden ağır etkilenmiştir.\n  • Mekik Diplomasisi ve Camp David Antlaşması (1978): ABD Dışişleri Bakanı Henry Kissinger 5 yıl boyunca Kahire ile Tel Aviv arasında Mekik Diplomasisi yürütmüş, ilk Arap-İsrail antlaşması olan 101. Kilometre Antlaşması imzalanmıştır. Sonunda İsrail Başbakanı Menachem Begin ile Mısır Devlet Başkanı Enver Sedat arasında Camp David Antlaşması imzalanmıştır. Bu antlaşma ile Mısır İsrail'i tanıyan ilk Arap ülkesi olmuş, İsrail işgal ettiği Mısır topraklarından çekilmiş ve Süveyş Kanalı'ndan yararlanma hakkı elde etmiştir. Enver Sedat daha sonra askeri geçit töreninde suikastla öldürülmüştür.\n- Uzak Doğu: Kore Savaşı (1950-1953) ve Türkiye'nin NATO'ya Girişi\n  • Kore, II. Dünya Savaşı sonrasında 38. enlemden (paralelden) Kuzey Kore (SSCB) ve Güney Kore (ABD) olarak ikiye ayrılmıştır. Kuzey'in Güney'e saldırmasıyla savaş başlamıştır.\n  • ABD doğrudan SSCB ve Çin ile çatışmamak için Birleşmiş Milletler'i (NATO'yu değil) harekete geçirmiştir.\n  • Türkiye (Cumhurbaşkanı Celal Bayar, Başbakan Adnan Menderes dönemi) BM çatısı altında ABD'den sonra ilk asker gönderen ülke olmuştur. Tuğgeneral Tahsin Yazıcı komutasındaki \"Şimal Yıldızı\" birliği (başlangıçta 4500, toplam 5090 asker; 741 şehit, 2147 gazi) İskenderun'dan gönderilmiş ve Kunuri Muharebeleri'nde büyük başarı göstermiştir.\n  • Önemi: Türkiye Cumhuriyeti'nin kendi sınırları dışında BM çatısı altında ilk kez asker gönderdiği ülke Kore'dir. Bu durum Türkiye'nin 1952'de Yunanistan ile birlikte NATO'ya girişini kolaylaştırmıştır.\n  • NATO Yatırımları ve Çevreleme Politikası: ABD'nin SSCB'yi kuşattığı Çevreleme Politikası içinde Türkiye tampon ülke olmuş; Adana İncirlik, İzmir NATO Güney Komutanlığı, Çiğli, Trabzon, Diyarbakır, Ankara Gölbaşı, Samsun, Karamürsel askeri üsleri ile Malatya Kürecik radar sistemi kurulmuştur. Türkiye'de süt tozu, Amerikan bezi, Amerikan salatası/bilardosu gibi etkiler ve askeriye içinde Gladio oluşumları ortaya çıkmıştır.\n- Asya ve Afrika'nın Kurtuluşu\n  • SEATO (Güneydoğu Asya Antlaşma Teşkilatı): ABD'nin Uzak Doğu'da kurduğu teşkilattır (ABD, İngiltere, Fransa, Filipinler, Tayland, Yeni Zelanda, Avustralya).\n  • ASEAN (Güneydoğu Asya Milletleri Birliği): Bölge ülkelerinin (Filipinler, Tayland, Malezya, Endonezya, Singapur) kurduğu birliktir.\n  • Hindistan ve Pakistan (1947): İngiliz sömürgesine karşı Hinduların lideri Mahatma Gandhi (Tuz Yürüyüşü) ve Müslümanların lideri Muhammed Ali Cinnah öncülüğünde 1947'de Hindistan ve Pakistan kurulmuştur. İki ülke arasındaki Keşmir sorunu 1948'de savaşa neden olmuş, 1966 Taşkent Deklarasyonu ile geçici çözüm sağlanmıştır. 1971'de Pakistan'dan ayrılarak Bangladeş kurulmuştur.\n  • Güney Afrika Cumhuriyeti: Özgürlük savaşçısı anlamına gelen \"Madiba\" lakaplı Nelson Mandela ırkçılığa karşı mücadele etmiş ve 1994'te ülkenin ilk siyahi cumhurbaşkanı olmuştur.\n  • Cezayir'in Bağımsızlığı: Osmanlı'nın Kuzey Afrika'da kaybettiği ilk toprak olan Cezayir 1830'da Fransa tarafından işgal edilmiştir. Muhammed el-Mukrani isyanı ve 1931'de Abdülhamit bin Badis önderliğinde Cezayir Müslüman Alimler Cemiyeti'nin \"Dinimiz İslam, dilimiz Arapça, vatanımız Cezayir\" parolasıyla mücadelesi sürmüştür. 5 Ağustos 1945'te 40.000 Cezayirlinin öldürüldüğü Setif Katliamı yaşanmıştır. Ulusal Kurtuluş Cephesi'ne katılan Cemile Buhayra 1957'de idama mahkum edilse de uluslararası baskılarla affedilmiştir. 1962 Evian Antlaşması ile Fransa Cezayir'in bağımsızlığını tanımıştır.",
+          "kartlar": [
+            {
+              "on": "Soğuk Savaş kavramını dünya siyasetinde ilk kez kullanan kişi kimdir?",
+              "arka": "Bernard Baruch'tur. Soğuk Savaş dönemi 1947 Truman Doktrini ile başlayıp 1990'da SSCB'nin dağılmasıyla sona ermiştir.",
+              "startSec": 160,
+              "distractors": [
+                "Harry Truman",
+                "Winston Churchill",
+                "George Marshall"
+              ]
+            },
+            {
+              "on": "Soğuk Savaş döneminde dünyanın iki kutba ayrıldığının en somut fiziki göstergesi olarak kabul edilen gelişme nedir?",
+              "arka": "Berlin Duvarı'nın inşasıdır. Bu duvar Doğu Almanya'dan Batı Almanya'ya yapılan kaçışları önlemek amacıyla inşa edilmiştir.",
+              "startSec": 348,
+              "distractors": [
+                "Kore'nin 38. enlemden bölünmesi",
+                "Varşova Paktı'nın kurulması",
+                "Süveyş Kanalı'nın millileştirilmesi"
+              ]
+            },
+            {
+              "on": "ABD'nin 1823'ten beri uyguladığı Monroe (Yalnızlık) Doktrini'ne resmen son vererek dünyanın doğu ve batı olarak ikiye ayrıldığını ilan eden belge hangisidir?",
+              "arka": "1947 tarihli Truman Doktrini'dir. ABD Başkanı Harry Truman, savaşta zarar gören 16 Avrupa ülkesine yardım yapılacağını açıklayarak hem siyasi hem ekonomik bir adım atmıştır.",
+              "startSec": 471,
+              "distractors": [
+                "Eisenhower Doktrini",
+                "Atlantik Bildirisi",
+                "Schuman Planı"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sonrası kurulan ve kendilerini dış dünyaya kapatan SSCB uydu devletleri için Winston Churchill'in kullandığı deyim nedir?",
+              "arka": "Demir Perde Ülkeleri'dir. Doğu Almanya, Macaristan, Çekoslovakya ve Polonya gibi komünist blok ülkelerini ifade eder.",
+              "startSec": 1046,
+              "distractors": [
+                "Bağlantısızlar Hareketi",
+                "3. Dünya Ülkeleri",
+                "Manda Devletleri"
+              ]
+            },
+            {
+              "on": "Soğuk Savaş döneminde Doğu Bloğu ülkelerinin NATO'ya karşılık olarak 1955 yılında kurduğu askeri ittifak hangisidir?",
+              "arka": "Varşova Paktı'dır. Cominform siyasi, Molotov Planı ve Comecon ise ekonomik işbirliği için kurulmuştur.",
+              "startSec": 1264,
+              "distractors": [
+                "Cominform",
+                "Comecon",
+                "SEATO"
+              ]
+            },
+            {
+              "on": "Soğuk Savaş döneminde lideri Tito'nun ABD ile ticaret anlaşması yapması üzerine Cominform'dan çıkarılan ilk ülke hangisidir?",
+              "arka": "Yugoslavya'dır. Yugoslavya daha sonra Mısır ve Hindistan ile birlikte Bağlantısızlar Hareketi'ne öncülük etmiştir.",
+              "startSec": 1776,
+              "distractors": [
+                "Macaristan",
+                "Çekoslovakya",
+                "Küba"
+              ]
+            },
+            {
+              "on": "Çekoslovakya'da \"İnsancıl Komünizm\" akımını başlatması üzerine SSCB'nin Prag'ı işgal etmesine yol açan lider kimdir?",
+              "arka": "Alexander Dubček'tir. Macaristan'da yaşanan benzer bir ayaklanmanın başında ise İmre Nagy bulunmaktaydı.",
+              "startSec": 2255,
+              "distractors": [
+                "İmre Nagy",
+                "Josip Broz Tito",
+                "Mao Zedong"
+              ]
+            },
+            {
+              "on": "Mısır, Hindistan ve Yugoslavya önderliğinde 1955 yılında kurulan ve Soğuk Savaş bloklarının dışında kalan hareketin adı nedir?",
+              "arka": "Bağlantısızlar Hareketi'dir (Tarafsızlar / 3. Dünya Ülkeleri). Türkiye 1952'de NATO'ya üye olduğu için bu hareketin içinde yer almamıştır.",
+              "startSec": 1434,
+              "distractors": [
+                "Avrupa Konseyi",
+                "ASEAN",
+                "Balkan Antantı"
+              ]
+            },
+            {
+              "on": "Türkiye'nin kurulduğu 1949 yılından beri üyesi olduğu ancak Avrupa Birliği ile karıştırılmaması gereken kuruluş hangisidir?",
+              "arka": "Avrupa Konseyi'dir. İnsan hakları, hukuk, kültür, eğitim ve sanat alanlarında işbirliği yapmak amacıyla kurulmuştur.",
+              "startSec": 2355,
+              "distractors": [
+                "Avrupa Ekonomik Topluluğu (AET)",
+                "Avrupa Kömür ve Çelik Topluluğu (AKÇT)",
+                "Avrupa Birliği (AB)"
+              ]
+            },
+            {
+              "on": "Fransa ve Almanya arasındaki Alsas-Loren kömür-çelik çekişmesini bitirmek amacıyla 1951'de Avrupa Kömür ve Çelik Topluluğu'nun (AKÇT) kurulmasını öneren Fransız Dışişleri Bakanı kimdir?",
+              "arka": "Robert Schuman'dır. Bu girişimin başarısı üzerine 1957 Roma Antlaşması ile Avrupa Ekonomik Topluluğu (AET) kurulmuştur.",
+              "startSec": 2819,
+              "distractors": [
+                "Arthur Balfour",
+                "Henry Kissinger",
+                "George Marshall"
+              ]
+            },
+            {
+              "on": "1951'de kurulan Avrupa Kömür ve Çelik Topluluğu'nun (AKÇT) 1957 Roma Antlaşması ile genişleyerek aldığı yeni isim nedir?",
+              "arka": "Avrupa Ekonomik Topluluğu (AET)'dir. Günümüz Avrupa Birliği'nin kurumsal temeli bu antlaşmayla atılmıştır.",
+              "startSec": 2902,
+              "distractors": [
+                "Avrupa Konseyi",
+                "Avrupa Serbest Ticaret Birliği",
+                "Batı Avrupa Birliği"
+              ]
+            },
+            {
+              "on": "1948 yılında İsrail Devleti'nin kurulmasının ardından Filistinlilerin bu güne verdiği isim nedir?",
+              "arka": "\"Felaket Günü\" anlamına gelen El-Nakba'dır. İlk savaştan sonra Filistinlilerin İsrail'e karşı başlattığı taşlı direnişe ise İntifada denmiştir.",
+              "startSec": 4077,
+              "distractors": [
+                "İntifada",
+                "Yom Kippur",
+                "Enosis"
+              ]
+            },
+            {
+              "on": "1948'de kurulan İsrail'i tanıyan ilk devlet, ilk Arap devleti ve toplumun çoğunluğu Müslüman olan ilk devlet sırasıyla hangileridir?",
+              "arka": "İlk tanıyan devlet ABD, ilk Arap devleti Mısır ve toplumun çoğunluğu Müslüman olan ilk devlet Türkiye'dir. Mısır İsrail'i 1978 Camp David Antlaşması ile tanımıştır.",
+              "startSec": 4152,
+              "distractors": [
+                "İlk İngiltere, ilk Arap Ürdün, ilk Müslüman Pakistan",
+                "İlk Fransa, ilk Arap Suriye, ilk Müslüman İran",
+                "İlk SSCB, ilk Arap Irak, ilk Müslüman Mısır"
+              ]
+            },
+            {
+              "on": "1956 Mısır-İsrail Savaşı'nın (Süveyş Krizi) çıkmasının temel sebebi nedir?",
+              "arka": "Mısır Devlet Başkanı Cemal Abdülnasır'ın Süveyş Kanalı'nı millileştirmesidir. İngiltere ve Fransa'nın kışkırtmasıyla İsrail Mısır'a saldırmış, SSCB ise Mısır'ı desteklemiştir.",
+              "startSec": 4629,
+              "distractors": [
+                "İsrail'in Sina Yarımadası'nı işgal etmesi",
+                "Mısır'ın İsrail'i resmen tanıması",
+                "Arap ülkelerinin petrol ambargosu başlatması"
+              ]
+            },
+            {
+              "on": "1957 yılında ABD Başkanı Dwight David Eisenhower'ın Orta Doğu ülkelerinin SSCB etkisine girmesini önlemek için yayımladığı yardım politikası hangisidir?",
+              "arka": "Eisenhower Doktrini'dir. Türkiye de bu doktrin kapsamında ABD'den ekonomik ve askeri yardım almıştır.",
+              "startSec": 4971,
+              "distractors": [
+                "Truman Doktrini",
+                "Monroe Doktrini",
+                "Marshall Planı"
+              ]
+            },
+            {
+              "on": "İsrail'in Suriye'den Golan Tepeleri'ni, Mısır'dan Sina Yarımadası ile Gazze'yi ve ayrıca Doğu Kudüs'ü ele geçirerek topraklarını 4 katına çıkardığı savaş hangisidir?",
+              "arka": "1967 Arap-İsrail Savaşı (6 Gün Savaşları)'dır. İslam ülkeleri günümüzde hala İsrail'in 1967 öncesi sınırlarına dönmesini talep etmektedir.",
+              "startSec": 5940,
+              "distractors": [
+                "1948-1949 Arap-İsrail Savaşı",
+                "1956 Süveyş Krizi",
+                "1973 Yom Kippur Savaşı"
+              ]
+            },
+            {
+              "on": "Filistin davasında 1960'larda El-Fetih hareketini kurarak Filistinlileri örgütleyen lider kimdir?",
+              "arka": "Yaser Arafat'tır. İlerleyen süreçte El-Fetih'in karşısında Hamas ortaya çıkmıştır.",
+              "startSec": 6011,
+              "distractors": [
+                "Cemal Abdülnasır",
+                "Enver Sedat",
+                "Menachem Begin"
+              ]
+            },
+            {
+              "on": "1973 yılında Mısır ve Suriye'nin Yahudilerin kutsal oruç gününde başlattığı ve sonucunda 1973 Petrol Krizi'nin çıktığı savaş hangisidir?",
+              "arka": "Yom Kippur (Ramazan) Savaşı'dır. Arap ülkeleri İsrail'i destekleyen ABD'yi cezalandırmak için petrol fiyatlarını yükselterek krizi başlatmıştır.",
+              "startSec": 6597,
+              "distractors": [
+                "6 Gün Savaşları",
+                "Süveyş Krizi",
+                "1948 Arap-İsrail Savaşı"
+              ]
+            },
+            {
+              "on": "1973-1978 yılları arasında Mısır ile İsrail'i barıştırmak için Kahire ve Tel Aviv arasında \"Mekik Diplomasisi\" yürüten ABD Dışişleri Bakanı kimdir?",
+              "arka": "Henry Kissinger'dır. Bu sürecin sonunda ilk Arap-İsrail antlaşması olan 101. Kilometre Antlaşması ve ardından Camp David Antlaşması imzalanmıştır.",
+              "startSec": 7103,
+              "distractors": [
+                "George Marshall",
+                "Dwight Eisenhower",
+                "Arthur Balfour"
+              ]
+            },
+            {
+              "on": "1978 yılında İsrail Başbakanı Menachem Begin ile Mısır Devlet Başkanı Enver Sedat arasında imzalanarak Mısır'ın İsrail'i tanıdığı antlaşma hangisidir?",
+              "arka": "Camp David Antlaşması'dır. Antlaşma sonrasında Enver Sedat bir askeri geçit töreninde suikastla öldürülmüştür.",
+              "startSec": 7167,
+              "distractors": [
+                "Evian Antlaşması",
+                "Taşkent Deklarasyonu",
+                "Roma Antlaşması"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sonrasında Kore Yarımadası kaçıncı enlemden (paralelden) Kuzey ve Güney Kore olarak ikiye ayrılmıştır?",
+              "arka": "38. enlemden ikiye ayrılmıştır. Kuzey Kore SSCB, Güney Kore ise ABD himayesinde kalmıştır.",
+              "startSec": 8194,
+              "distractors": [
+                "17. enlemden",
+                "45. enlemden",
+                "24. enlemden"
+              ]
+            },
+            {
+              "on": "Türkiye Cumhuriyeti'nin kendi sınırları dışına, hangi uluslararası kuruluş çatısı altında ilk kez asker gönderdiği savaş Kore Savaşı'dır?",
+              "arka": "Birleşmiş Milletler (BM) çatısı altındadır. Türkiye bu savaşa NATO adına değil, BM çağrısı üzerine ABD'den sonra asker gönderen ülke olmuştur.",
+              "startSec": 8443,
+              "distractors": [
+                "NATO",
+                "SEATO",
+                "Avrupa Konseyi"
+              ]
+            },
+            {
+              "on": "Kore Savaşı'na katılan Türk tugayının (Şimal Yıldızı) komutanı kimdir?",
+              "arka": "Tuğgeneral Tahsin Yazıcı'dır. Birliklerimiz özellikle Kunuri Muharebeleri'nde Amerikalıları pusudan kurtararak büyük başarı elde etmiştir.",
+              "startSec": 8360,
+              "distractors": [
+                "Kazım Orbay",
+                "Fevzi Çakmak",
+                "Nuri Killigil"
+              ]
+            },
+            {
+              "on": "Türkiye'nin 1952 yılında Yunanistan ile aynı anda hangi askeri kuruluşa üye olmasını kolaylaştıran gelişme Kore Savaşı'na asker göndermesidir?",
+              "arka": "NATO'ya (Kuzey Atlantik Savunma Örgütü) üye olmasını kolaylaştırmıştır. Bu dönemde Türkiye'de Cumhurbaşkanı Celal Bayar, Başbakan ise Adnan Menderes'tir.",
+              "startSec": 8870,
+              "distractors": [
+                "Birleşmiş Milletler'e",
+                "Avrupa Konseyi'ne",
+                "Varşova Paktı'na"
+              ]
+            },
+            {
+              "on": "ABD'nin Soğuk Savaş döneminde SSCB'nin yayılmasını engellemek için Türkiye'yi de tampon ülke olarak kullandığı politikanın adı nedir?",
+              "arka": "Çevreleme Politikası'dır. Bu kapsamda İncirlik, Çiğli, Gölbaşı ve Kürecik gibi askeri üsler ve radar sistemleri kurulmuştur.",
+              "startSec": 10325,
+              "distractors": [
+                "Yatıştırma Politikası",
+                "Yalnızlık Politikası",
+                "Mare Nostrum Politikası"
+              ]
+            },
+            {
+              "on": "1947 yılında İngiltere sömürgesinden kurtularak kurulan Hindistan ve Pakistan'ın kurucu liderleri sırasıyla kimlerdir?",
+              "arka": "Hindistan'ın kurucusu Mahatma Gandhi, Pakistan'ın kurucusu Muhammed Ali Cinnah'tır. İki ülke arasında kuruluşlarından beri devam eden en büyük sorun Keşmir meselesidir.",
+              "startSec": 10927,
+              "distractors": [
+                "Jawaharlal Nehru ve Enver Sedat",
+                "Mahatma Gandhi ve Nelson Mandela",
+                "Muhammed Ali Cinnah ve Yaser Arafat"
+              ]
+            },
+            {
+              "on": "Güney Afrika Cumhuriyeti'nde ırkçılığa karşı mücadele ederek 1994'te ülkenin ilk siyahi cumhurbaşkanı olan \"Madiba\" lakaplı lider kimdir?",
+              "arka": "Nelson Mandela'dır. Yıllarca hapis yatmasına rağmen ırk ayrımcılığına karşı verdiği mücadeleyle dünya çapında sembol isim haline gelmiştir.",
+              "startSec": 11667,
+              "distractors": [
+                "Mahatma Gandhi",
+                "Muhammed Ali Cinnah",
+                "Cemal Abdülnasır"
+              ]
+            },
+            {
+              "on": "Osmanlı Devleti'nin Kuzey Afrika'da kaybettiği ilk toprak olan ve 1830'da Fransa tarafından işgal edilen Cezayir'in bağımsızlığını kazandığı 1962 tarihli antlaşma hangisidir?",
+              "arka": "Evian Antlaşması'dır. Bağımsızlık sürecinde 1945 Setif Katliamı yaşanmış ve Cemile Buhayra sembol isimlerden biri olmuştur.",
+              "startSec": 12375,
+              "distractors": [
+                "Taşkent Deklarasyonu",
+                "Camp David Antlaşması",
+                "Roma Antlaşması"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tar-cagdas-soguk-savas-turkiye",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - Soğuk Savaş Döneminde Türkiye",
+          "youtubeId": "2CnVwsYY2xE",
+          "startSec": 88,
+          "notlar": "- Soğuk Savaş Döneminin Başlaması ve Türkiye'nin Batı Bloğuna Yönelişi\n  • Soğuk Savaş 1947 yılında Truman Doktrini'nin yayınlanması ve II. Dünya Savaşı'nı bitiren Paris Antlaşması'nın imzalanmasıyla başlamıştır (Paris Antlaşması ile 12 Ada İtalya'dan alınıp Yunanistan'a verilmiştir).\n  • SSCB lideri Stalin'in Türkiye'den Kars, Ardahan, Artvin ve Doğu Anadolu'dan toprak ile Boğazları istemesi üzerine Türkiye Batı bloğuna ve ABD'ye yaklaşmıştır.\n  • Türkiye 1949'da NATO'ya başvurmuş ancak kabul edilmemiştir; Kore Savaşı'na asker gönderilmesinin ardından 15 Eylül 1951'de NATO Türkiye ve Yunanistan'ın üyeliğini onaylamış, TBMM ise 18 Şubat 1952'de Türkiye'nin NATO'ya girişini onaylamıştır.\n  • Türkiye ile Yunanistan 1952'de NATO'ya aynı anda üye olmuş, ancak iki yıl sonra (1954) Kıbrıs sorunu nedeniyle araları bozulmuştur.\n- İç ve Dış Tehdit Algısındaki Değişiklikler\n  • İç tehdit algısındaki değişimler:\n  • Demokrasi yönündeki demeçler yoğunlaştı; İsmet İnönü 1939-1945 sonrası süreçte İstiklal Mahkemelerinde yargılanan Kazım Karabekir, Refet Bele, Cafer Tayyar ve Rauf Orbay gibi isimleri CHP'ye geri aldı.\n  • Hasan Saka hükümeti kuruldu, Türk toplumunda ABD sempatizanlığı arttı ve Batı tarzı demokrasi anlayışı gelişti.\n  • İrtica yerine yeni tehdit algısı komünizm oldu; ülke anayasasında ve yasalarında komünizmden esinlenerek yapılan maddeler çıkarıldı.\n  • İrtica olarak görülen bazı dini hassasiyetler toplumsal yaşamda ön plana çıkmaya başladı; DP ve CHP birbirlerini komünizmle mücadele etmemekle suçladı.\n  • Dış tehdit algısındaki değişimler:\n  • ABD eksenli bir dış politika belirlendi, ABD karşıtı kuruluş ve devletlerden uzak duruldu ve dışa açılım sürecine girildi.\n  • İthalatın yönü ABD oldu, ABD menşeli ürünler kalitenin göstergesi sayıldı ve Marshall yardımlarından 400 milyon dolara yakın para alındı.\n  • Türk ordusu modernize edildi ancak yedek parça konusunda dışa bağımlılık sorunu ortaya çıktı.\n  • Türkiye kendisini Batılı ve Avrupalı kabul ettiği için 1949'da toplanan Asya Devletler Kongresi'ne katılmadı.\n- Türkiye'nin Soğuk Savaş Döneminde Katıldığı Paktlar (1950-1960 DP Dönemi)\n  • NATO (Kuzey Atlantik Savunma Örgütü - 1952): Yunanistan ile birlikte üye olundu.\n  • Balkan Paktı (1953): Türkiye, Yunanistan ve Yugoslavya tarafından ekonomik, kültürel işbirliği, sorunları barışçıl çözme ve ortak savunma amacıyla kuruldu (Sınav tuzağı: 1934 Balkan Antantı'nda olan Romanya bu paktta yoktur). 1954'te Kıbrıs sorunu yüzünden Türkiye ve Yunanistan pakttan ayrılınca 1960'ta resmen dağıldı.\n  • Bağdat Paktı / CENTO (1955-1959): Arap-İsrail gerginliği ve İngiliz-Mısır anlaşmazlığı üzerine önce Türkiye ve Irak arasında kuruldu; ardından İngiltere, Pakistan ve İran katıldı. 1958'de Irak'ta darbe olunca Irak 1959'da pakttan ayrıldı; bunun üzerine paktın merkezi Ankara'ya taşındı ve adı Merkezi Anlaşma Örgütü anlamına gelen CENTO olarak değiştirildi.\n  • Sınav Tuzağı: Sadabat Paktı (1937) Atatürk döneminde kurulmuştur; Adnan Menderes döneminde değildir.\n- Çok Partili Hayata Geçiş ve 1945-1960 İç Politikası\n  • Müstakil Grup: 1939-1944 (bazı kaynaklara göre 1946) arasında CHP içinde Ali Rana Tarhan başkanlığında, partiyi kendi içinde denetlemek amacıyla kurulan ancak etkili olamayan gruptur.\n  • 7 Haziran 1945 Dörtlü Takrir: Adnan Menderes, Celal Bayar, Refik Koraltan ve Fuat Köprülü adlı dört milletvekilinin CHP Yüksek Divan Kurulu'na verdiği önergedir; kabul edilmeyince istifa ve ihraçlar yaşanmıştır.\n  • 11 Haziran 1945: Çiftçiyi Topraklandırma Kanunu kabul edildi (toprak ağası olan milletvekillerinin tepkisi partideki kopuşu hızlandırdı).\n  • 18 Temmuz 1945: Nuri Demirağ başkanlığında Milli Kalkınma Partisi (MKP) kuruldu (halk arasında Kuzu Partisi olarak bilindi). II. Dünya Savaşı sonrasında kurulan ilk partidir ancak meclise milletvekili sokamadığı için ÖSYM tarafından ilk muhalefet partisi kabul edilmez.\n  • 1 Kasım 1945: İsmet İnönü meclis konuşmasında \"Bizim tek eksiğimiz hükümet partisinin karşısında bir partinin bulunmamasıdır\" dedi.\n  • 7 Ocak 1946: Celal Bayar başkanlığında Demokrat Parti (DP) kuruldu; meclise girdiği için ilk muhalefet partisi kabul edilir.\n  • 1946 Seçimleri: Türkiye'de ilk kez tek dereceli seçim sistemi uygulandı ancak açık oy gizli sayım yapıldığı için CHP kazandı ve protestolara yol açtı.\n  • 1947 Gelişmeleri: DP muhalefet şartlarının düzeltilmesi için Hürriyet Misakı'nı yayımladı. Cumhurbaşkanı İsmet İnönü ise 12 Temmuz 1947 Beyannamesi'ni yayımlayarak CHP ve DP'ye eşit mesafede duracağını ilan etti ve gerginliği geçici olarak azalttı.\n  • 1948 Gelişmeleri: Seçim kanununda değişiklik yapılarak siyasi parti temsilcilerinin seçim kurullarında yer alması, belediye başkanı ve meclis üyelerinin seçim komisyonlarında görev almaması ve kapalı oy verme kabul edildi. Aynı yıl DP'nin CHP'ye yeterince muhalefet etmediğini savunan Yusuf Hikmet Bayur başkanlığında (içinde Fevzi Çakmak'ın da yer aldığı) Millet Partisi kuruldu.\n  • 16 Şubat 1950 Milletvekili Seçim Kanunu: Seçimler yargı denetimine alındı, Yüksek Seçim Kurulu (YSK) kuruldu (Adnan Menderes YSK'nın kuruluşunu veya 1950 zaferini \"Demokrasinin Sakarya Zaferi\" olarak niteledi) ve ilk kez gizli oy açık sayım ilkesi getirildi.\n  • 1950 Seçimleri: Demokrat Parti kazandı; Celal Bayar 3. Cumhurbaşkanı, Adnan Menderes Başbakan, Refik Koraltan ise TBMM Başkanı oldu.\n- Demokrat Parti Dönemi (1950-1960) Gelişmeleri ve 1960 Darbesi\n  • Ezan tekrar Arapçaya çevrildi; Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun (5816) çıkarıldı.\n  • Prof. Dr. Emin Halit Onat ve Doç. Dr. Orhan Arda'nın projesiyle Rasattepe'de yapımı tamamlanan Anıtkabir'e Atatürk'ün naaşı 1953'te nakledildi.\n  • Halkevleri ve Köy Enstitüleri resmi olarak kapatıldı.\n  • Liberal ekonomik model benimsendi, Yabancı Sermayeyi Teşvik Kanunu çıkarıldı, Marshall yardımlarıyla modern tarım aletleri ve traktör sayısı arttı, çiftçiye ucuz krediler verildi.\n  • Hilts Raporu ile karayollarına önem verildi (demiryolları atıl kaldı); çarpık kentleşme (gecekondulaşma) ve altyapı sorunları ortaya çıktı.\n  • 17 Kamu İktisadi Teşebbüsü (KİT) kuruldu: Makine ve Kimya Endüstrisi (MKE), Et ve Balık Kurumu, Türkiye Çimento, Azot Sanayi, Türkiye Petrolleri (TP), Turizm Bankası, Yem Sanayi, Ereğli Demir Çelik (Zonguldak), Devlet Malzeme Ofisi (DMO).\n  • 1950-1954 arasında %11-%13 büyüme sağlandı; 1954 ve 1957 (1958'den öne alınan) seçimleri DP tarafından kazanıldı; 1958'de ilk kez IMF ile anlaşma yapıldı.\n  • 6-7 Eylül 1955 Olayları: Selanik'te Atatürk'ün evinin bombalandığı haberi üzerine İstanbul ve Marmara'da Rumların ev ve iş yerleri yağmalandı; dönemin İçişleri Bakanı Namık Gedik bu olay için \"Mozaik çatladı\" ifadesini kullandı.\n  • 1957 sonrasında DP tarafından Vatan Cephesi kurularak halk arasında kutuplaşmaya yol açıldı; 1960'ta Kıbrıs için Zürih ve Londra Antlaşmaları imzalandı.\n  • 1960 Darbesi: 38 alt rütbeli subayın oluşturduğu Milli Birlik Komitesi (MBK) darbeyi gerçekleştirdi. DP kapatıldı, 1924 Anayasası yürürlükten kalktı ve 1961 Anayasası hazırlandı. Yassıada yargılamaları sonucunda Adnan Menderes, Fatin Rüştü Zorlu ve Hasan Polatkan idam edildi; Celal Bayar yaşı ve Milli Mücadele'deki katkıları nedeniyle idam edilmedi. Türkiye'nin 4. Cumhurbaşkanı Cemal Gürsel oldu.\n- Bilim, Kültür, Sanat ve Teknoloji Gelişmeleri\n  • Yükseköğretim: ODTÜ, KTÜ (Karadeniz Teknik), Ege Üniversitesi ve Atatürk Üniversitesi (Erzurum) kuruldu.\n  • Necmettin Erbakan tarafından derin kuyu su pompaları üreten Gümüş Motor Projesi başlatıldı; ABD'nin düşük fiyatla aynı ürünü vermesi sonucu proje Pancar Motor adını aldı.\n  • 1961'de Cemal Gürsel'in isteğiyle Eskişehir TCDD atölyelerinde 4 adet ilk yerli otomobil Devrim üretildi; aracın benzinsiz kalıp 100 metre sonra durması üzerine Cemal Gürsel \"Batı kafasıyla otomobil yaptınız ancak Doğu kafasıyla benzin koymayı unuttunuz\" dedi.\n  • Harika Çocuklar Yasası çıkarıldı (İdil Biret ve Suna Kan yurt dışına gönderildi); İTÜ ilk televizyon yayınını yaptı; Verem Savaş Dispanserleri ve Ankara'da ebe-hemşirelik okulları açıldı.\n  • Kültür ve Sanat: Caz ve Elvis Presley öncülüğünde Rock and Roll yayıldı; Zeki Müren (Sanat Güneşi), Neşet Ertaş ve Müzeyyen Senar ünlendi. Edebiyatta İkinci Yeniciler, Maviciler ve Hisarcılar ortaya çıktı.\n  • Sinema: Safa Önal 395 senaryosu filme çevrilerek Guinness Rekorlar Kitabı'na girdi; Kanun Namına, Susuz Yaz ve Muhsin Ertuğrul'un çektiği ilk renkli Türk filmi Halıcı Kız öne çıktı.\n  • Dünyadaki Gelişmeler: New York, Paris'in yerine Batı'nın sanat başkenti oldu; ilk Akdeniz Oyunları 1951'de Mısır'ın İskenderiye kentinde yapıldı (Türkiye'de ilk 1974 İzmir); Şampiyon Kulüpler Kupası (Şampiyonlar Ligi) başlatıldı; 1957'de SSCB ilk uydu Sputnik 1'i uzaya gönderdi; 1958'de ABD NASA'yı kurdu; kalp pili, lazer ve çocuk felci aşısı geliştirildi; DNA'nın kimyasal yapısı çözüldü; 1960'ların başında savaş karşıtı ve aykırı giyim tarzlı Hippi hareketi başladı.",
+          "kartlar": [
+            {
+              "on": "Soğuk Savaş'ın 1947'de başlamasında Truman Doktrini'nin yayınlanması dışında etkili olan ve II. Dünya Savaşı'nı bitiren antlaşma hangisidir?",
+              "arka": "Paris Antlaşması'dır. Bu antlaşmayla 12 Ada da İtalya'dan alınıp Yunanistan'a verilmiştir.",
+              "startSec": 110,
+              "distractors": [
+                "Potsdam Antlaşması",
+                "San Francisco Antlaşması",
+                "Locarno Antlaşması"
+              ]
+            },
+            {
+              "on": "Türkiye 1949'da başvurduğu NATO'ya Kore Savaşı'na asker göndermesinin ardından hangi tarihte TBMM onayıyla resmen üye olmuştur?",
+              "arka": "18 Şubat 1952 tarihinde üye olmuştur. NATO Türkiye ve Yunanistan'ın üyeliğini 15 Eylül 1951'de onaylamış, TBMM onayı ise 18 Şubat 1952'de gerçekleşmiştir.",
+              "startSec": 358,
+              "distractors": [
+                "15 Eylül 1951",
+                "16 Şubat 1950",
+                "12 Temmuz 1947"
+              ]
+            },
+            {
+              "on": "Türkiye 1952 yılında hangi devletle aynı anda NATO'ya üye olmuştur?",
+              "arka": "Yunanistan ile aynı anda üye olmuştur. İki yıl sonra 1954'te iki ülke arasında Kıbrıs sorunu başlamıştır.",
+              "startSec": 298,
+              "distractors": [
+                "Yugoslavya",
+                "Irak",
+                "İtalya"
+              ]
+            },
+            {
+              "on": "Soğuk Savaş döneminde Türkiye'nin Batı bloğuna yaklaşmasıyla iç tehdit algısında irticanın yerini hangi ideoloji almıştır?",
+              "arka": "Komünizm almıştır. Bu doğrultuda anayasadan komünizmden esinlenen maddeler çıkarılmış ve DP ile CHP birbirini komünizmle mücadele etmemekle suçlamıştır.",
+              "startSec": 679,
+              "distractors": [
+                "Liberalizm",
+                "Faşizm",
+                "Siyonizm"
+              ]
+            },
+            {
+              "on": "Türkiye'nin kendisini Batılı ve Avrupalı kabul ettiği için 1949 yılında katılmama kararı aldığı uluslararası toplantı hangisidir?",
+              "arka": "Asya Devletler Kongresi'dir. Türkiye Soğuk Savaş başında tamamen ABD ve Batı eksenli bir dış politika izlemiştir.",
+              "startSec": 1447,
+              "distractors": [
+                "San Francisco Konferansı",
+                "Bağlantısızlar Konferansı",
+                "Balkan Paktı Zirvesi"
+              ]
+            },
+            {
+              "on": "Türkiye, Yunanistan ve Yugoslavya tarafından 1953 yılında kurulan Balkan Paktı hangi olay nedeniyle işlevini yitirip 1960'ta resmen dağılmıştır?",
+              "arka": "1954 yılında Kıbrıs sorununun ortaya çıkması nedeniyle dağılmıştır. Sorun üzerine Türkiye ve Yunanistan pakttan ayrılmıştır.",
+              "startSec": 1620,
+              "distractors": [
+                "Irak'ta darbe yaşanması",
+                "Süveyş Krizi'nin patlak vermesi",
+                "Kore Savaşı'nın başlaması"
+              ]
+            },
+            {
+              "on": "1955 yılında Türkiye ve Irak arasında kurulup İngiltere, Pakistan ve İran'ın da katıldığı Bağdat Paktı'nın 1959'daki yeni adı nedir?",
+              "arka": "CENTO'dur (Merkezi Anlaşma Örgütü). 1958 Irak darbesi sonrasında Irak pakttan ayrılınca merkez Ankara'ya taşınmış ve paktın adı değiştirilmiştir.",
+              "startSec": 1853,
+              "distractors": [
+                "SEATO",
+                "NATO",
+                "Varşova Paktı"
+              ]
+            },
+            {
+              "on": "1939-1944 yılları arasında CHP içinde partiyi kendi içinde denetlemek amacıyla kurulan ve başkanlığını Ali Rana Tarhan'ın yaptığı grubun adı nedir?",
+              "arka": "Müstakil Grup'tur. Kanun teklifi veremediği ve parti disiplinine bağlı olduğu için gerçek anlamda bir muhalefet işlevi görememiştir.",
+              "startSec": 2168,
+              "distractors": [
+                "Vatan Cephesi",
+                "Dörtlü Takrir",
+                "Milli Birlik Komitesi"
+              ]
+            },
+            {
+              "on": "7 Haziran 1945'te CHP Yüksek Divan Kurulu'na verilen Dörtlü Takrir önergesinde imzası bulunan dört milletvekili kimlerdir?",
+              "arka": "Celal Bayar, Adnan Menderes, Refik Koraltan ve Fuat Köprülü'dür. Önergenin reddedilmesi üzerine partiden ayrılan bu isimler Demokrat Parti'yi kurmuştur.",
+              "startSec": 3606,
+              "distractors": [
+                "İsmet İnönü, Fevzi Çakmak, Yusuf Hikmet Bayur ve Nuri Demirağ",
+                "Kazım Karabekir, Refet Bele, Rauf Orbay ve Ali Fuat Cebesoy",
+                "Hasan Saka, Şükrü Saracoğlu, Numan Menemencioğlu ve Refik Saydam"
+              ]
+            },
+            {
+              "on": "18 Temmuz 1945'te Nuri Demirağ başkanlığında kurulan ve II. Dünya Savaşı sonrası kurulan ilk parti olmasına rağmen meclise giremeyen parti hangisidir?",
+              "arka": "Milli Kalkınma Partisi'dir (MKP). Halk arasında Kuzu Partisi olarak da anılan bu parti, milletvekili çıkaramadığı için ÖSYM tarafından ilk muhalefet partisi sayılmaz.",
+              "startSec": 3683,
+              "distractors": [
+                "Demokrat Parti",
+                "Millet Partisi",
+                "Terakkiperver Cumhuriyet Fırkası"
+              ]
+            },
+            {
+              "on": "1946 genel seçimlerinin Türk demokrasi tarihi açısından getirdiği en önemli yenilik nedir?",
+              "arka": "İlk kez tek dereceli seçim sisteminin uygulanmasıdır. Ancak açık oy gizli sayım ilkesi uygulandığı için seçimi CHP kazanmış ve büyük tepkiler doğmuştur.",
+              "startSec": 3773,
+              "distractors": [
+                "İlk kez gizli oy açık sayım uygulanması",
+                "Yüksek Seçim Kurulu'nun kurulması",
+                "Seçimlerin yargı denetimine alınması"
+              ]
+            },
+            {
+              "on": "Cumhurbaşkanı İsmet İnönü'nün CHP ve DP'ye eşit mesafede duracağını ilan ederek iki parti arasındaki meclis gerginliğini azalttığı 1947 tarihli belge hangisidir?",
+              "arka": "12 Temmuz Beyannamesi'dir. Aynı yıl Demokrat Parti de muhalefet özgürlüğü talebiyle Hürriyet Misakı'nı yayımlamıştır.",
+              "startSec": 4993,
+              "distractors": [
+                "Hürriyet Misakı",
+                "Dörtlü Takrir",
+                "Truman Doktrini"
+              ]
+            },
+            {
+              "on": "1948 yılında Demokrat Parti'nin CHP'ye yeterince muhalefet etmediğini savunarak DP'den ayrılan Yusuf Hikmet Bayur başkanlığında kurulan parti hangisidir?",
+              "arka": "Millet Partisi'dir. Fevzi Çakmak da bu partinin kurucuları ve önde gelen isimleri arasında yer almıştır.",
+              "startSec": 4224,
+              "distractors": [
+                "Milli Kalkınma Partisi",
+                "Vatan Cephesi",
+                "Hürriyet Partisi"
+              ]
+            },
+            {
+              "on": "Adnan Menderes'in \"Demokrasinin Sakarya Zaferi\" ifadesiyle nitelendirdiği ve 16 Şubat 1950 Seçim Kanunu ile gerçekleştirilen gelişme hangisidir?",
+              "arka": "Yüksek Seçim Kurulu'nun (YSK) kurulmasıdır. Bu kanunla seçimler yargı denetimine alınmış ve gizli oy açık sayım ilkesine geçilmiştir.",
+              "startSec": 4271,
+              "distractors": [
+                "12 Temmuz Beyannamesi'nin yayımlanması",
+                "Tek dereceli seçim sistemine geçilmesi",
+                "Milli Kalkınma Partisi'nin kurulması"
+              ]
+            },
+            {
+              "on": "Türkiye'de ilk kez gizli oy açık sayım ilkesinin uygulandığı ve Demokrat Parti'nin iktidara geldiği seçim hangisidir?",
+              "arka": "1950 genel seçimleridir. Seçim sonucunda Celal Bayar 3. Cumhurbaşkanı, Adnan Menderes ise Başbakan olmuştur.",
+              "startSec": 4307,
+              "distractors": [
+                "1946 genel seçimleri",
+                "1954 genel seçimleri",
+                "1957 genel seçimleri"
+              ]
+            },
+            {
+              "on": "Demokrat Parti döneminde karayollarına ağırlık verilip demiryollarının ihmal edilmesine dayanak oluşturan rapor hangisidir?",
+              "arka": "Hilts Raporu'dur. Bu dönemde Marshall yardımlarıyla traktör ve modern tarım aletlerinin sayısı da hızla artmıştır.",
+              "startSec": 6000,
+              "distractors": [
+                "Albert Malche Raporu",
+                "Sandler Raporu",
+                "Elifba Raporu"
+              ]
+            },
+            {
+              "on": "Demokrat Parti döneminde Atatürk'ün naaşının Etnografya Müzesi'nden Rasattepe'deki Anıtkabir'e nakledildiği Anıtkabir projesinin mimarları kimlerdir?",
+              "arka": "Prof. Dr. Emin Halit Onat ve Doç. Dr. Orhan Arda'dır. Naaş 1953 yılında yapımı tamamlanan Anıtkabir'e nakledilmiştir.",
+              "startSec": 5754,
+              "distractors": [
+                "Mimar Kemalettin ve Vedat Tek",
+                "Ali Talat Bey ve Sedad Hakkı Eldem",
+                "Heinrich Krippel ve Pietro Canonica"
+              ]
+            },
+            {
+              "on": "6-7 Eylül 1955 Olayları sırasında İstanbul ve Marmara'daki Rumlara yönelik saldırılar üzerine dönemin İçişleri Bakanı Namık Gedik hangi ifadeyi kullanmıştır?",
+              "arka": "\"Mozaik çatladı\" ifadesini kullanmıştır. Olaylar Selanik'te Atatürk'ün evinin bombalandığı yönündeki haber üzerine çıkmış ve azınlıkların göçüne yol açmıştır.",
+              "startSec": 6251,
+              "distractors": [
+                "\"Demokrasinin Sakarya Zaferi\"",
+                "\"Yurtta sulh, cihanda sulh\"",
+                "\"Batı kafasıyla otomobil yaptınız\""
+              ]
+            },
+            {
+              "on": "Demokrat Parti döneminde 1957 sonrasında iktidar tarafından kurularak halk arasında siyasi kutuplaşmaya yol açan oluşumun adı nedir?",
+              "arka": "Vatan Cephesi'dir. Bu dönemde muhalefetle gerilim tırmanmış ve 1958'de ilk kez IMF ile anlaşma yapılmıştır.",
+              "startSec": 6382,
+              "distractors": [
+                "Müstakil Grup",
+                "Hürriyet Misakı",
+                "Milli Birlik Komitesi"
+              ]
+            },
+            {
+              "on": "1960 askeri darbesini gerçekleştiren, DP'yi kapatan ve 1961 Anayasası'nı hazırlatan 38 alt rütbeli subayın oluşturduğu yapının adı nedir?",
+              "arka": "Milli Birlik Komitesi'dir (MBK). Darbe sonucunda 1924 Anayasası yürürlükten kalkmış ve Celal Bayar yerine Cemal Gürsel 4. Cumhurbaşkanı olmuştur.",
+              "startSec": 6594,
+              "distractors": [
+                "Yüksek Seçim Kurulu",
+                "Vatan Cephesi",
+                "Müstakil Grup"
+              ]
+            },
+            {
+              "on": "1960 darbesi sonrasında Yassıada'da yargılanarak idam edilen üç Demokrat Partili devlet adamı kimlerdir?",
+              "arka": "Adnan Menderes, Fatin Rüştü Zorlu ve Hasan Polatkan'dır. Celal Bayar ise idam cezası almasına rağmen yaşı ve Milli Mücadele katkıları nedeniyle idam edilmemiştir.",
+              "startSec": 6567,
+              "distractors": [
+                "Celal Bayar, Refik Koraltan ve Fuat Köprülü",
+                "Hasan Saka, Namık Gedik ve Tahsin Yazıcı",
+                "Adnan Menderes, Celal Bayar ve Refik Koraltan"
+              ]
+            },
+            {
+              "on": "Demokrat Parti döneminde kurulan dört üniversite hangileridir?",
+              "arka": "ODTÜ, Karadeniz Teknik Üniversitesi (KTÜ), Ege Üniversitesi ve Erzurum Atatürk Üniversitesi'dir.",
+              "startSec": 7056,
+              "distractors": [
+                "İTÜ, Ankara Üniversitesi, Boğaziçi Üniversitesi ve Gazi Üniversitesi",
+                "İstanbul Üniversitesi, Ankara Hukuk Mektebi, Gazi Eğitim Enstitüsü ve Dil ve Tarih-Coğrafya Fakültesi",
+                "Hacettepe Üniversitesi, Anadolu Üniversitesi, Dokuz Eylül Üniversitesi ve Çukurova Üniversitesi"
+              ]
+            },
+            {
+              "on": "Necmettin Erbakan'ın Devlet Su İşleri için derin kuyu su pompaları üretmek üzere başlattığı ancak ABD rekabeti sonrası adı Pancar Motor'a dönüşen proje hangisidir?",
+              "arka": "Gümüş Motor Projesi'dir. Yerli üretim hedeflenen bu proje dış rekabet ve şirket devri sonucu orijinal amacından uzaklaşmıştır.",
+              "startSec": 6944,
+              "distractors": [
+                "Devrim Arabaları Projesi",
+                "Çakmak Hattı Projesi",
+                "Harika Çocuklar Projesi"
+              ]
+            },
+            {
+              "on": "1961'de Eskişehir'de üretilen ilk yerli otomobil Devrim'in benzin bittiği için 100 metre sonra durması üzerine Cemal Gürsel hangi sözü söylemiştir?",
+              "arka": "\"Batı kafasıyla otomobil yaptınız ancak Doğu kafasıyla benzin koymayı unuttunuz\" demiştir. Basında \"Devrim yolda kaldı\" manşetleri atılmış ve seri üretime geçilememiştir.",
+              "startSec": 7208,
+              "distractors": [
+                "\"İstikbal göklerdedir\"",
+                "\"Demokrasinin Sakarya Zaferi\"",
+                "\"Mozaik çatladı\""
+              ]
+            },
+            {
+              "on": "Soğuk Savaş döneminde Türkiye'de ilk televizyon yayını hangi üniversite tarafından yapılmıştır?",
+              "arka": "İstanbul Teknik Üniversitesi (İTÜ) tarafından yapılmıştır. Aynı dönemde Ankara'da ebe-hemşirelik okulları ve Verem Savaş Dispanserleri açılmıştır.",
+              "startSec": 7583,
+              "distractors": [
+                "Orta Doğu Teknik Üniversitesi (ODTÜ)",
+                "Ankara Üniversitesi",
+                "Ege Üniversitesi"
+              ]
+            },
+            {
+              "on": "İdil Biret ve Suna Kan gibi üstün yetenekli çocukların müzik eğitimi için yurt dışına gönderilmesini sağlayan kanun hangisidir?",
+              "arka": "Harika Çocuklar Yasası'dır. Aynı dönemde sinemada Safa Önal 395 senaryosu filme çevrilerek Guinness Rekorlar Kitabı'na girmiştir.",
+              "startSec": 7540,
+              "distractors": [
+                "Tevhid-i Tedrisat Kanunu",
+                "Maarif Teşkilatı Hakkında Kanun",
+                "5816 Sayılı Kanun"
+              ]
+            },
+            {
+              "on": "Muhsin Ertuğrul tarafından çekilen ilk renkli Türk filmi hangisidir?",
+              "arka": "Halıcı Kız'dır. Aynı dönemde Kanun Namına ve Susuz Yaz filmleri de Türk sinemasında öne çıkmıştır.",
+              "startSec": 7519,
+              "distractors": [
+                "Susuz Yaz",
+                "Kanun Namına",
+                "Turist Ömer Uzayda"
+              ]
+            },
+            {
+              "on": "1957 yılında SSCB'nin uzaya fırlatarak uzay yarışını başlattığı dünyanın ilk yapay uydusunun adı nedir?",
+              "arka": "Sputnik 1'dir. Bu gelişmeye karşılık ABD 1958 yılında NASA'yı kurmuştur.",
+              "startSec": 7872,
+              "distractors": [
+                "ENIAC",
+                "Apollo 11",
+                "Explorer 1"
+              ]
+            }
+          ]
         }
       ]
     },
