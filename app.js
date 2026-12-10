@@ -65,7 +65,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const out = [];
     allTopics().forEach(({ ders, konu }) => {
       if (!st.topics[konu.id]) return;
-      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: k.startSec != null ? k.startSec : konu.startSec }));
+      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, distractors: k.distractors, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: k.startSec != null ? k.startSec : konu.startSec }));
     });
     st.notes.forEach(n => out.push({ id: 'not|' + n.id, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
     return out;
@@ -350,8 +350,18 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 
   function firstSentence(text) {
     const clean = text.replace(/\s*\[\d+(?:[–\-,]\s*\d+)*\]/g, '').trim();
-    const m = clean.match(/^[^.!?]+[.!?]/);
-    return m ? m[0].trim() : (clean.length > 100 ? clean.slice(0, 100) + '…' : clean);
+    const abbr = /(?:^|[\s(])(?:[IVX]+|\d+|M\.Ö|M\.S|yy|vb|vd|Prof|Dr|bkz|mad|No|Hz|St)$/i;
+    for (let i = 0; i < clean.length; i++) {
+      const ch = clean[i];
+      if (ch === '!' || ch === '?') return clean.slice(0, i + 1).trim();
+      if (ch === '.') {
+        const before = clean.slice(0, i);
+        const next = clean[i + 1];
+        if (abbr.test(before)) continue;
+        if (!next || /\s/.test(next)) return clean.slice(0, i + 1).trim();
+      }
+    }
+    return clean.length > 140 ? clean.slice(0, 140) + '…' : clean;
   }
 
   function makeChoices(c) {
@@ -525,7 +535,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       if (!t) return;
       if (!st.topics[id]) st.topics[id] = S.startTopic(today());
       save();
-      const cards = (t.konu.kartlar || []).map(k => ({ id: id + '|' + k.on, on: k.on, arka: k.arka, etiket: t.ders.ad + ' · ' + t.konu.ad, youtubeId: t.konu.youtubeId, startSec: k.startSec != null ? k.startSec : t.konu.startSec }));
+      const cards = (t.konu.kartlar || []).map(k => ({ id: id + '|' + k.on, on: k.on, arka: k.arka, distractors: k.distractors, etiket: t.ders.ad + ' · ' + t.konu.ad, youtubeId: t.konu.youtubeId, startSec: k.startSec != null ? k.startSec : t.konu.startSec }));
       if (!cards.length) { alert('Bu konuda çalışılacak kart yok.'); return; }
       const firstCard = cards[0];
       session = { queue: cards, shown: false, choices: firstCard && firstCard.arka ? makeChoices(firstCard) : null, chosen: null };
