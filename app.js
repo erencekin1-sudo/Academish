@@ -511,7 +511,15 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   // ---- olaylar ----
   const actions = {
     'topic-start': id => { st.topics[id] = S.startTopic(today()); },
-    'topic-reset': id => { if (confirm('Konu bugün yeniden çalışılmış sayılsın ve 1-3-7 tekrarı baştan başlasın mı?')) st.topics[id] = S.startTopic(today()); },
+    'topic-reset': id => {
+      if (!confirm('Konu 1-3-7 takvimi ve kart tekrar ilerlemesi sıfırlansın mı?')) return;
+      st.topics[id] = S.startTopic(today());
+      // Konuya ait tüm kartların SM-2 verisini de temizle
+      const t = topicById(id);
+      if (t) {
+        (t.konu.kartlar || []).forEach(k => delete st.cards[id + '|' + k.on]);
+      }
+    },
     'topic-study': id => {
       const t = topicById(id);
       if (!t) return;
