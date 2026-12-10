@@ -13657,6 +13657,873 @@ window.AGS_DATA = {
               ]
             }
           ]
+        },
+        {
+          "id": "tar-cagdas-yumusama-1",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - Yumuşama Dönemi I (1961-1990)",
+          "youtubeId": "AyUPMUg36Ao",
+          "startSec": 405,
+          "notlar": "- Yumuşama Döneminin (Detant) Genel Çerçevesi ve Başlangıcı\n  • Yumuşama döneminin diğer adı Detant dönemidir ve 1961-1990 yıllarını kapsar (1947-1961 restleşme dönemi ile birlikte genel olarak 1947-1990 Soğuk Savaş sürecinin ikinci aşaması kabul edilir).\n  • Bu dönemde iki blok arasında yumuşama sinyalleri verilse de çatışmalar sürmüş ve dünya nükleer savaşın eşiğinden dönmüştür.\n  • 1961 yılında ABD Başkanı John F. Kennedy ile SSCB lideri Nikita Kruşçev'in Viyana'da bir araya gelmesi (Kennedy-Kruşçev Görüşmesi) Yumuşama döneminin başlangıcı kabul edilir.\n- Yumuşama Dönemine Geçişte Etkili Olan Gelişmeler\n  • Bağlantısızlar Hareketi (Tarafsızlar / 3. Dünya Ülkeleri): 1955 yılında Endonezya'nın Bandung kentinde (Bali değil) 24 ülkenin katılımıyla toplanan Bandung Konferansı ile kuruldu. Kurucu liderleri Yugoslavya'dan Tito, Hindistan'dan Nehru ve Mısır'dan Cemal Abdülnasır'dır. Başlangıcı Soğuk Savaş dönemine denk gelse de tüm faaliyetleri Yumuşama döneminde sürmüştür. Amaçları her iki bloğun dışında kalarak varlıklarını sürdürmekti ve Barış İçinde Bir Arada Yaşamanın 5 İlkesini (askeri ittifaklara katılmamak, kendi topraklarında doğu veya batı üsleri kurdurmamak, ticareti geliştirmek vb.) belirlediler.\n  • Ping-Pong Diplomasisi: Çin ile SSCB arasındaki komünizm anlaşmazlığı ve sınır sorunlarının yaşandığı dönemde, Japonya'da düzenlenen masa tenisi turnuvasında ABD ile Çin karşılaştı. Çin'in ABD'li sporcuları Pekin'e davet etmesiyle başlayan süreç, Çin ile ABD'yi birbirine yakınlaştırdı ve Çin'in Birleşmiş Milletler'e geri dönmesini sağladı.\n  • SALT 1 ve SALT 2 Antlaşmaları (Stratejik Silahların Azaltılması): 1972'de Moskova'da imzalanan SALT 1, bağımsız denetim kuruluşlarının silah azaltımını onaylamasıyla başarılı oldu. SALT 2 ise imzalanmasına rağmen SSCB'nin 1979'da Afganistan'ı işgal etmesi üzerine Amerikan Senatosu tarafından onaylanmadığı için uygulanamadı.\n  • Helsinki Konferansı ve Nihai Senedi (1975): Avrupa devletlerinin isteğiyle iki blok ülkeleri Finlandiya'nın başkenti Helsinki'de toplandı. Bağlayıcı hükümleri bulunmayan Helsinki Nihai Senedi ile taraflar birbirlerinin toprak bütünlüğüne ve egemenliğine saygı duyma, tehdit ve kuvvet kullanmama, sorunları barışçıl çözme, iç ve dış politikalara müdahale etmeme, ırk/dil/cinsiyet/din ayrımı yapmama ile temel hak ve özgürlüklere saygı konularında anlaştı. Günümüzdeki Avrupa Güvenlik ve İşbirliği Teşkilatı (AGİT) Helsinki Konferansı temeliyle kurulmuştur.\n- Yumuşama Dönemi Çatışmaları\n  • U2 Casus Uçak Krizi (1 Mayıs 1960): ABD'ye ait U2 casus uçağının Moskova yakınlarında SSCB tarafından düşürülmesi olayıdır.\n  • Domuzlar Körfezi Çıkarması (17 Nisan 1961): ABD'nin Küba'daki Fidel Castro rejimini devirmek için Castro muhalifleriyle yaptığı çıkarma girişimidir. İstihbaratla önceden öğrenen Castro çıkarmayı başarısızlığa uğrattı, rejimini güçlendirdi ve Küba SSCB'ye yanaştı.\n  • Küba (Ekim Füzeleri) Krizi (1962): SSCB'nin 1962'de Küba'ya füze yerleştirmesine karşılık ABD de Türkiye'ye (İzmir) Jüpiter füzeleri yerleştirdi (halk BRHM kodundan dolayı İbrahim füzeleri veya seyyar minare adını verdi). ABD'nin Küba'daki rampaları tespit etmesiyle gerginlik tırmandı ve 27 Ekim 1962 günü dünya nükleer savaşın eşiğinden döndü. 28 Ekim'de Kruşçev Küba'daki füzeleri sökeceğini açıkladı; ABD de deniz kuşatmasını kaldırıp Türkiye'deki Jüpiter füzelerini söktü. Sonucunda Çin ile SSCB arasında güven problemi başladı, Küba Çin'e yaklaştı ve Türkiye iki süper güç arasında feda edilebileceğini anladı.\n  • Vietnam Savaşı (1965-1975): Çin Hindi (Hindiçini: Kamboçya, Tayland, Vietnam, Laos, Malezya, Myanmar, Singapur) bölgesinde, Cenevre Sözleşmesi ile 17. enlemden (Kore 38. enlemden ayrılmıştı) Kuzey ve Güney Vietnam olarak ikiye ayrılan ülkede yaşandı. İki taraf referandumla birleşecekken ABD Güney'i referanduma sokmadı; Kuzey'in (Vietkong) Güney'e saldırması üzerine ABD 1965'te Kuzey Vietnam'ı bombalayarak savaşa girdi. BM çağrısı olmadığı için Türkiye bu savaşa asker göndermedi. Ağır siklet boks şampiyonu Cassius Clay (Müslüman olduktan sonra Muhammed Ali), \"Vietkonglar bana bir kötülük yapmadı ki ben onlarla neden savaşayım\" diyerek askere gitmeyi reddetti; madalyaları alındı ve 5 yıl hapse mahkum edildi. ABD çekilirken Napalm, mavi ve turuncu bombalarla tarım ve ormanlara zarar verdi. 1968'de barış görüşmeleri başladı; ABD Başkanı Nixon, Nixon Doktrini'ni yayımlayarak ABD'nin artık kendi askerini göndermeyeceğini, sadece para ve silah yardımı yapacağını duyurdu. 1973'te Vietnam barışı imzalandı, 1975'te Kuzey ve Güney birleşerek tek Vietnam Sosyalist Cumhuriyeti kuruldu.\n  • Afganistan'ın SSCB Tarafından İşgali (1979): 1973'te cumhuriyetin ilan edildiği Afganistan'da seçimleri oyları çalarak kazanan Afgan Komünist Partisi, muhaliflerin ayaklanması halinde SSCB'nin Kabil'e asker göndermesini öngören anlaşma yaptı. Muhalifler ayaklanınca SSCB 1979'da mevcut hükümeti korumak amacıyla Afganistan'ı işgal etti. Bu işgal üzerine ABD SALT 2 antlaşmasını onaylamaktan vazgeçti, Türkiye dahil birçok ülke 1980 Moskova Olimpiyatları'nı boykot etti ve ABD'nin desteklediği Afgan mücahitler karşısında SSCB yenilgiye uğradı.\n- Diğer Önemli Gelişmeler ve Bölgesel Krizler\n  • İslam İşbirliği Teşkilatı (1969): Michael Rohan adlı bir Hristiyanın 1969'da Mescid-i Aksa'yı kundaklama girişimi sonrası Türkiye'nin de bulunduğu 24 ülkenin dışişleri bakanı İslam Zirvesi'nde toplandı. İlk olarak İslam Konferansı Örgütü (İKÖ) adıyla kurulan örgüt, 2012'de İslam İşbirliği Teşkilatı adını aldı; 2005-2014 arası genel sekreterliğini Ekmeleddin İhsanoğlu yaptı.\n  • 1973 Petrol Krizi, OPEC ve OAPEC: Suudi Arabistan, Irak, Kuveyt, İran ve Venezuela tarafından petrol fiyatlarını yükseltmek amacıyla OPEC (Petrol İhraç Eden Ülkeler Teşkilatı) kuruldu. 1967 Arap-İsrail Savaşı sonrasında OAPEC (Petrol İhraç Eden Arap Ülkeleri Teşkilatı) kurulsa da etkili olamadı (Sınav Tuzağı: İran Fars, Venezuela Latin olduğu için OAPEC üyesi olamazlar). 1973 Petrol Krizi sonrasında petrol temini ve uluslararası işbirliği amacıyla Uluslararası Enerji Ajansı (IEA) kuruldu.\n  • İran-Irak Savaşı (1980-1988): Irak'ta 1958 darbesiyle monarşi yıkılıp cumhuriyet ilan edildi; 1968'de \"yeniden doğuş\" anlamına gelen Baas Partisi (Arap sosyalizmi / Panarabizm) yönetimi aldı ve 1979'da Saddam Hüseyin başa geçti. İran'da ise 1928'den beri yönetimde olan Pehlevi hanedanlığı protestolarla devrilince sürgündeki Ayetullah Humeyni dönerek İran İslam Cumhuriyeti'ni kurdu. Petrol, Basra Körfezi ve Şattülarap Su Yolu sorunları nedeniyle 8 yıl süren savaşta yaklaşık 1,5 milyon kişi öldü ve savaş Humeyni'nin ölümüyle (1989) bitti. Saddam Hüseyin İran'a yardım ettiği gerekçesiyle Halepçe Katliamı'nda yaklaşık 5.000 Kürt sivili kimyasal gazla öldürdü. ABD'nin savaşta Irak'ı desteklemesine rağmen İran'a da gizlice silah satması tarihe İran-Gate Skandalı olarak geçti (Yarbay Oliver North mahkum oldu, Başkan Reagan suçsuz bulundu). Saddam Hüseyin savaş zararlarını karşılamak için Kuveyt'e saldırınca 1. Körfez Krizi çıktı.\n  • İsrail-Filistin Sorunu Kavramları: 1964'te Yaser Arafat Filistin Kurtuluş Örgütü'nü (FKÖ) kurdu. 1982 Fez/Fas ve Reagan Planları, 1987'de \"uyanış\" anlamına gelen İntifada (halkın taş ve sapanlarla direnişi), 1991 Madrid Konferansı, Oslo Görüşmeleri (başarısız olunca İkinci İntifada), 2002 Kral Fahd Planı ve 2007 Annapolis Toplantıları bu sorunla ilgilidir.\n  • ABD'de Irkçılık Hareketleri (Afro-Amerikan Sivil Hareketi): 1955'e kadar siyahilerin beyazlarla yan yana yürümesi, evlenmesi, yargıç/avukat/memur olması yasaktı. Alabama'da Rosa Parks'ın otobüste beyazların oturduğu koltuğa oturup kalkmamasıyla başlayan süreçte, Hristiyan siyahilerin lideri Martin Luther King ve Müslüman siyahilerin lideri Malik el-Şahbaz (Malcolm X) Afro-Amerikan sivil hareketine öncülük etti; her iki lider de suikastle öldürüldü.\n- Bilimsel, Teknolojik ve Kültürel Gelişmeler\n  • 68 Kuşağı: Paris'te ortaya çıkan, Vietnam Savaşı ve ABD emperyalizmi karşıtı gençlik hareketidir; Türkiye'de 6. Filo'nun gelişini protesto eden Deniz Gezmiş, Mahir Çayan ve İbrahim Kaypakkaya bu kuşaktandır.\n  • Uzay ve İletişim İlkleri: Yuri Gagarin Vostok 1 ile uzaya çıkan ilk insan, Aleksey Leonov ilk uzay yürüyüşünü yapan kişi, Neil Armstrong ise Aya iniş yapan ilk insan oldu. Dünyada canlı yayınlanan ilk televizyon programı 1964 Tokyo Olimpiyatları'dır.\n  • Teknoloji, Kültür ve Spor: İlk kişisel bilgisayarlar üretildi ve günümüz internetinin temeli olan ARPANET bulundu. Rock and Roll ve Heavy Metal (Rolling Stones) yayıldı. Türkiye'de ilk Akdeniz Oyunları 1974'te İzmir'de (ikincisi 2013'te Mersin'de) düzenlendi.",
+          "kartlar": [
+            {
+              "on": "Yumuşama dönemini ifade etmek için kullanılan \"Detant\" döneminin başlangıcı sayılan ve 1961'de Viyana'da gerçekleşen görüşme hangi iki lider arasındadır?",
+              "arka": "John F. Kennedy ve Nikita Kruşçev arasındadır. Bu görüşme ile Soğuk Savaş'ın en sert yıllarının ardından iki blok arasında ilk üst düzey temas sağlanmıştır.",
+              "startSec": 882,
+              "distractors": [
+                "Richard Nixon ve Leonid Brejnev",
+                "Harry Truman ve Joseph Stalin",
+                "Dwight Eisenhower ve Mihail Gorbaçov"
+              ]
+            },
+            {
+              "on": "1955 yılında 24 ülkenin katılımıyla Endonezya'da toplanan ve Bağlantısızlar Hareketi'ni başlatan konferans hangisidir?",
+              "arka": "Bandung Konferansı'dır. Bu konferansta Barış İçinde Bir Arada Yaşamanın 5 İlkesi benimsenmiştir.",
+              "startSec": 593,
+              "distractors": [
+                "Bali Konferansı",
+                "Belgrad Konferansı",
+                "Kahire Konferansı"
+              ]
+            },
+            {
+              "on": "Bağlantısızlar Hareketi'nin üç kurucu ülkesi ve kurucu liderleri sırasıyla kimlerdir?",
+              "arka": "Yugoslavya (Tito), Hindistan (Nehru) ve Mısır (Cemal Abdülnasır)'dır. Bu üç devlet Doğu ve Batı bloklarının dışında kalarak 3. Dünya Ülkeleri olarak adlandırılmıştır.",
+              "startSec": 661,
+              "distractors": [
+                "Endonezya (Sukarno), Çin (Mao) ve Küba (Castro)",
+                "Türkiye (Menderes), Irak (Faysal) ve İran (Pehlevi)",
+                "Cezayir (Bin Bella), Pakistan (Cinnah) ve Suriye (Esad)"
+              ]
+            },
+            {
+              "on": "1970'lerin başında Japonya'daki bir masa tenisi turnuvası sonrasında Çin ile ABD'yi birbirine yakınlaştıran ve Çin'in BM'ye geri dönmesini sağlayan diplomasi türü nedir?",
+              "arka": "Ping-Pong Diplomasisi'dir. Çin'in ABD'li masa tenisi sporcularını Pekin'e davet etmesiyle iki ülke arasındaki buzlar erimiştir.",
+              "startSec": 1192,
+              "distractors": [
+                "Mekik Diplomasisi",
+                "Üçgen Diplomasi",
+                "Açık Kapı Politikası"
+              ]
+            },
+            {
+              "on": "1972'de Moskova'da imzalanan SALT 1 başarılı olmasına rağmen SALT 2 Antlaşması'nın Amerikan Senatosu tarafından onaylanmamasının temel nedeni nedir?",
+              "arka": "SSCB'nin 1979 yılında Afganistan'ı işgal etmesidir. ABD bu işgali dünyanın yeniden ateşe verilmesi olarak değerlendirip antlaşmayı onaylamamıştır.",
+              "startSec": 1435,
+              "distractors": [
+                "Küba'ya nükleer füze yerleştirilmesi",
+                "Berlin Duvarı'nın inşa edilmesi",
+                "Kore Savaşı'nın başlaması"
+              ]
+            },
+            {
+              "on": "1975 yılında iki blok ülkelerinin katılımıyla imzalanan ve günümüzdeki Avrupa Güvenlik ve İşbirliği Teşkilatı'nın (AGİT) temelini oluşturan belge hangisidir?",
+              "arka": "Helsinki Nihai Senedi'dir. Bağlayıcı hükümleri olmasa da toprak bütünlüğüne saygı, iç işlerine karışmama ve temel hakların korunması ilkelerini içermektedir.",
+              "startSec": 1569,
+              "distractors": [
+                "Atlantik Bildirisi",
+                "Paris Şartı",
+                "Maastricht Antlaşması"
+              ]
+            },
+            {
+              "on": "1 Mayıs 1960'ta ABD'ye ait bir casus uçağın Moskova yakınlarında SSCB tarafından düşürülmesi tarihe ne adla geçmiştir?",
+              "arka": "U2 Casus Uçak Krizi olarak geçmiştir. Bu olay Yumuşama dönemine geçiş arifesinde iki süper güç arasındaki güvensizliği artırmıştır.",
+              "startSec": 1803,
+              "distractors": [
+                "Pearl Harbor Baskını",
+                "Sputnik Krizi",
+                "Kartal Hücumu"
+              ]
+            },
+            {
+              "on": "ABD'nin Küba'daki Fidel Castro rejimini devirmek için 17 Nisan 1961'de başlattığı ancak Castro'nun istihbaratla önceden öğrenip başarısızlığa uğrattığı harekat hangisidir?",
+              "arka": "Domuzlar Körfezi Çıkarması'dır. Bu başarısız çıkarma sonrasında Castro güçlenmiş ve Küba SSCB'ye yaklaşmıştır.",
+              "startSec": 1856,
+              "distractors": [
+                "Normandiya Çıkarması",
+                "Barbarossa Harekatı",
+                "Yıldırım Harekatı"
+              ]
+            },
+            {
+              "on": "1962 Küba Krizi sırasında ABD'nin Türkiye'ye (İzmir'e) yerleştirdiği ve Türk halkının üzerindeki BRHM kodundan dolayı \"İbrahim füzeleri\" dediği füzelerin gerçek adı nedir?",
+              "arka": "Jüpiter füzeleridir. Krizin çözümünde SSCB Küba'daki füzelerini, ABD ise Türkiye'deki Jüpiter füzelerini sökmüştür.",
+              "startSec": 2057,
+              "distractors": [
+                "Patriot füzeleri",
+                "S400 füzeleri",
+                "Skud füzeleri"
+              ]
+            },
+            {
+              "on": "Küba Füze Krizi sırasında ABD ve SSCB'nin karşı karşıya gelmesiyle dünyada \"nükleer savaşın eşiğinden dönülen gün\" olarak kabul edilen tarih hangisidir?",
+              "arka": "27 Ekim 1962 tarihidir. 28 Ekim'de Kruşçev'in füzeleri sökeceğini açıklamasıyla nükleer savaş tehlikesi atlatılmıştır.",
+              "startSec": 2667,
+              "distractors": [
+                "1 Mayıs 1960",
+                "17 Nisan 1961",
+                "24 Ekim 1929"
+              ]
+            },
+            {
+              "on": "Küba Füze Krizi'nin Türkiye açısından doğurduğu en önemli siyasi sonuç nedir?",
+              "arka": "Türkiye'nin iki süper güç arasındaki pazarlıklarda ABD tarafından feda edilebileceğini anlamasıdır. ABD, Türkiye'ye danışmadan Jüpiter füzelerini sökme kararı almıştır.",
+              "startSec": 2646,
+              "distractors": [
+                "Türkiye'nin NATO üyeliğinden çıkarılması",
+                "Türkiye'nin Bağlantısızlar Hareketi'ne katılması",
+                "Türkiye'nin Varşova Paktı'na yaklaşması"
+              ]
+            },
+            {
+              "on": "Vietnam, Cenevre Sözleşmesi'ne göre kaçıncı enlemden Kuzey ve Güney Vietnam olarak ikiye ayrılmıştır?",
+              "arka": "17. enlemden ikiye ayrılmıştır. Kore ise 38. enlemden ikiye ayrılmıştır.",
+              "startSec": 2782,
+              "distractors": [
+                "38. enlemden",
+                "24. enlemden",
+                "45. enlemden"
+              ]
+            },
+            {
+              "on": "Vietnam Savaşı sırasında \"Vietkonglar bana bir kötülük yapmadı ki ben onlarla neden savaşayım\" diyerek askere gitmeyi reddeden ve madalyaları elinden alınan ünlü boksör kimdir?",
+              "arka": "Muhammed Ali'dir (gerçek adı Cassius Clay). Askerliği reddettiği için 5 yıl hapse mahkum edilmiş ve hapishanede Müslüman olmuştur.",
+              "startSec": 3333,
+              "distractors": [
+                "Nelson Mandela",
+                "Malcolm X",
+                "Martin Luther King"
+              ]
+            },
+            {
+              "on": "ABD Başkanı Richard Nixon'ın Vietnam Savaşı sırasında yayımladığı ve ABD'nin artık müttefiklerine kendi askerini göndermeyip yalnızca ekonomik ve askeri malzeme yardımı yapacağını açıkladığı doktrin hangisidir?",
+              "arka": "Nixon Doktrini'dir. 1973'te imzalanan barışın ardından 1975'te Kuzey ve Güney birleşerek tek Vietnam Sosyalist Cumhuriyeti kurulmuştur.",
+              "startSec": 4013,
+              "distractors": [
+                "Truman Doktrini",
+                "Eisenhower Doktrini",
+                "Monroe Doktrini"
+              ]
+            },
+            {
+              "on": "SSCB'nin 1979 yılında Afganistan'ı işgal etmesi üzerine Türkiye dahil birçok ülkenin boykot ederek katılmadığı uluslararası spor organizasyonu hangisidir?",
+              "arka": "1980 Moskova Olimpiyatları'dır. Aynı işgal ABD'nin SALT 2 Antlaşması'nı onaylamaktan vazgeçmesine de neden olmuştur.",
+              "startSec": 5329,
+              "distractors": [
+                "1964 Tokyo Olimpiyatları",
+                "1974 İzmir Akdeniz Oyunları",
+                "1976 Montreal Olimpiyatları"
+              ]
+            },
+            {
+              "on": "1969 yılında Michael Rohan adlı bir Hristiyanın Mescid-i Aksa'yı kundaklama girişimi üzerine İslam Zirvesi'nde İslam Konferansı Örgütü adıyla kurulan kuruluşun 2012'deki yeni adı nedir?",
+              "arka": "İslam İşbirliği Teşkilatı'dır (İİT). Kuruluşun 2005-2014 yılları arasındaki genel sekreterliğini Ekmeleddin İhsanoğlu yürütmüştür.",
+              "startSec": 5429,
+              "distractors": [
+                "Arap Birliği",
+                "Bağlantısızlar Hareketi",
+                "Avrupa Konseyi"
+              ]
+            },
+            {
+              "on": "1960 yılında petrol fiyatlarını yükseltmek amacıyla kurulan OPEC'in beş kurucu ülkesi hangileridir?",
+              "arka": "Suudi Arabistan, Irak, Kuveyt, İran ve Venezuela'dır. İran ve Venezuela Arap ülkesi olmadıkları için Arap ülkelerinin kurduğu OAPEC içinde yer almazlar.",
+              "startSec": 5618,
+              "distractors": [
+                "Suudi Arabistan, Mısır, Suriye, Ürdün ve Lübnan",
+                "Irak, Katar, Birleşik Arap Emirlikleri, Nijerya ve Libya",
+                "İran, Türkiye, Azerbaycan, Rusya ve Cezayir"
+              ]
+            },
+            {
+              "on": "1973 Petrol Krizi sonrasında petrol temini ve uluslararası kullanımda işbirliğini sağlamak amacıyla kurulan uluslararası kuruluş hangisidir?",
+              "arka": "Uluslararası Enerji Ajansı'dır (IEA). Kriz, 1973 Arap-İsrail Savaşı sırasında Arap ülkelerinin petrol fiyatlarını artırmasıyla ortaya çıkmıştır.",
+              "startSec": 5710,
+              "distractors": [
+                "OAPEC",
+                "AGİT",
+                "IMF"
+              ]
+            },
+            {
+              "on": "1968 yılında Irak'ta yönetimi ele geçiren ve kelime anlamı \"yeniden doğuş\" olan Arap sosyalizmi yanlısı siyasi parti hangisidir?",
+              "arka": "Baas Partisi'dir. Saddam Hüseyin 1979'da darbeyle bu partinin ve Irak yönetiminin başına geçmiştir.",
+              "startSec": 6372,
+              "distractors": [
+                "El-Fetih",
+                "Hamas",
+                "Enosis"
+              ]
+            },
+            {
+              "on": "1978-1979 yıllarında İran'da Pehlevi hanedanlığının yıkılmasının ardından sürgünden dönerek İran İslam Cumhuriyeti'ni kuran lider kimdir?",
+              "arka": "Ayetullah Humeyni'dir. Humeyni'nin vefat etmesi, 1980-1988 yılları arasında 8 yıl süren İran-Irak Savaşı'nın sona ermesinde etkili olmuştur.",
+              "startSec": 6514,
+              "distractors": [
+                "Saddam Hüseyin",
+                "Yaser Arafat",
+                "Cemal Abdülnasır"
+              ]
+            },
+            {
+              "on": "İran-Irak Savaşı sırasında Saddam Hüseyin'in İran'a yardım ettiği gerekçesiyle yaklaşık 5.000 Kürt sivili kimyasal gazla öldürdüğü olay tarihe ne adla geçmiştir?",
+              "arka": "Halepçe Katliamı olarak geçmiştir. Bu savaş sonucunda iki ülkeden toplam yaklaşık 1,5 milyon insan hayatını kaybetmiştir.",
+              "startSec": 6582,
+              "distractors": [
+                "Setif Katliamı",
+                "Hocalı Katliamı",
+                "Srebrenitsa Katliamı"
+              ]
+            },
+            {
+              "on": "İran-Irak Savaşı'nda ABD'nin görünüşte Irak'ı desteklemesine rağmen aynı anda İran'a da gizlice silah sattığının ortaya çıkmasıyla yaşanan skandalın adı nedir?",
+              "arka": "İran-Gate Skandalı'dır. Yargılamada sadece Yarbay Oliver North mahkum olmuş, ABD Başkanı Reagan suçsuz bulunmuştur.",
+              "startSec": 6800,
+              "distractors": [
+                "Watergate Skandalı",
+                "Domuzlar Körfezi Skandalı",
+                "Balfour Skandalı"
+              ]
+            },
+            {
+              "on": "İran-Irak Savaşı'nın yarattığı ekonomik zararları telafi etmek isteyen Saddam Hüseyin'in hangi ülkeye saldırması 1. Körfez Krizi'ni başlatmıştır?",
+              "arka": "Kuveyt'e saldırması 1. Körfez Krizi'ni başlatmıştır. Bunun üzerine ABD öncülüğündeki güçler Irak'ı Kuveyt'ten çıkarmış ve bölgeye yerleşmiştir.",
+              "startSec": 6769,
+              "distractors": [
+                "Suudi Arabistan'a",
+                "Suriye'ye",
+                "Ürdün'e"
+              ]
+            },
+            {
+              "on": "1987 yılında Filistinlilerin İsrail işgaline karşı taş ve sapanlarla başlattığı ve kelime anlamı \"uyanış\" olan direniş hareketine ne ad verilir?",
+              "arka": "İntifada adı verilir. Bu hareketin yanı sıra FKÖ, El-Nakba, Kral Fahd Planı, Reagan Planı, Madrid ve Annapolis toplantıları Filistin sorunu ile ilgilidir.",
+              "startSec": 6985,
+              "distractors": [
+                "Enosis",
+                "Akritas",
+                "Müridizm"
+              ]
+            },
+            {
+              "on": "ABD'nin Alabama eyaletinde bir otobüste beyazların oturduğu yere oturup yerinden kalkmayı reddederek Afro-Amerikan Sivil Hareketi'ni başlatan kadın kimdir?",
+              "arka": "Rosa Parks'tır. Bu olayın ardından Martin Luther King ve Malcolm X öncülüğünde siyahi hakları mücadelesi büyümüştür.",
+              "startSec": 7376,
+              "distractors": [
+                "Eleanor Roosevelt",
+                "Cemile Buhayra",
+                "Margaret Thatcher"
+              ]
+            },
+            {
+              "on": "Afro-Amerikan Sivil Hareketi'nin Müslüman siyahiler kanadının önderi olan ve suikast sonucu öldürülen \"Malik el-Şahbaz\" adıyla da bilinen lider kimdir?",
+              "arka": "Malcolm X'tir. Hristiyan siyahilerin önderi ise \"Bir hayalim var\" konuşmasıyla tanınan ve yine suikastle öldürülen Martin Luther King'tir.",
+              "startSec": 7835,
+              "distractors": [
+                "Nelson Mandela",
+                "Muhammed Ali",
+                "Barack Obama"
+              ]
+            },
+            {
+              "on": "Yumuşama döneminde dünyada canlı olarak yayınlanan ilk televizyon programı hangi organizasyondur?",
+              "arka": "1964 Tokyo Olimpiyatları'dır. Bu döneme kadar televizyon yayınları canlı değil banttan yapılmaktaydı.",
+              "startSec": 8459,
+              "distractors": [
+                "1974 İzmir Akdeniz Oyunları",
+                "1980 Moskova Olimpiyatları",
+                "1969 Ay'a İniş Yayını"
+              ]
+            },
+            {
+              "on": "Yumuşama döneminde uzaya çıkan ilk insan, ilk uzay yürüyüşünü yapan kişi ve Aya iniş yapan ilk insan sırasıyla kimlerdir?",
+              "arka": "Yuri Gagarin, Aleksey Leonov ve Neil Armstrong'dur. Aynı dönemde ilk kişisel bilgisayarlar üretilmiş ve günümüz internetinin temeli olan ARPANET bulunmuştur.",
+              "startSec": 8492,
+              "distractors": [
+                "Aleksey Leonov, Neil Armstrong ve Yuri Gagarin",
+                "Neil Armstrong, Yuri Gagarin ve Aleksey Leonov",
+                "Yuri Gagarin, Buzz Aldrin ve Michael Collins"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tar-cagdas-yumusama-2",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - Yumuşama Dönemi II",
+          "youtubeId": "tsczXLqz1ks",
+          "startSec": 64,
+          "notlar": "- Yumuşama Döneminde Türk Dış Politikası ve Kıbrıs Sorunu\n  • Türkiye ile Yunanistan arasındaki ilişkiler 1930'da çözülen ahali mübadelesi meselesinden 1954'e kadar iyiydi; 1952'de iki ülke NATO'ya birlikte girdi, 1953'te Balkan Paktı kuruldu ancak 1954'te Kıbrıs sorunuyla ilişkiler bozuldu.\n  • Kıbrıs'ın Tarihsel Süreci: 1571'de II. Selim döneminde Sokullu Mehmet Paşa zamanında Venedik'ten alınan ada 1878 Berlin Antlaşması sürecinde geçici olarak İngiltere'ye bırakıldı; İngiltere 1914'te I. Dünya Savaşı başlarken adayı ilhak ettiğini duyurdu.\n  • 1952'de Rum terör örgütü EOKA'nın temelleri atıldı (bazı kaynaklarda kuruluşu 1955 verilir). Önce İngilizleri adadan çıkarmak ve sonra Türkleri yok ederek adayı Yunanistan'a bağlamak (Enosis / eski adıyla Megali İdea) amacıyla kuruldu; ilerleyen süreçte İngiltere'den destek alınca EOKA-B adını aldı.\n  • 1954'te İngiltere adadan çekilme kararı aldı; Türkler ve Rumlar arasındaki çatışmalar üzerine konu Birleşmiş Milletler'e taşındı.\n  • Türklerin Örgütlenmesi: 1955'te \"Var olmak lazımsa kan akıtmamak niye\" sloganının kısaltması olan Volkan Teşkilatı kuruldu. 1956'da Başbakan Adnan Menderes Kıbrıs için ikiye bölünme anlamına gelen Taksim görüşünü ortaya attı. 1958'de İngiltere Macmillan Planı'nı sundu ancak iki taraf da kabul etmedi. 1958'de Türk devleti tarafından görevlendirilen ve takma isim kullanan Rıza Vuruşkan önderliğinde (Dr. Fazıl Küçük ve Rauf Denktaş'ın da kurucuları arasında yer aldığı) Türk Mukavemet Teşkilatı (TMT) kuruldu.\n  • 1959 Zürih ve Londra Antlaşmaları: Türkiye, Yunanistan ve İngiltere'nin katılımıyla Zürih'te maddeler belirlendi, Adnan Menderes'in uçağının düşmesine rağmen kurtulup katıldığı Londra Antlaşması imzalandı.\n  • 1960 Kıbrıs Cumhuriyeti: Zürih ve Londra antlaşmalarıyla tek bir Kıbrıs devleti kuruldu. İlk Cumhurbaşkanı Rum III. Makarios, ilk Cumhurbaşkanı Yardımcısı ise Dr. Fazıl Küçük oldu (sınavlarda sıkça Rauf Denktaş ile karıştırılır).\n  • 1963 Kanlı Noel ve Akritas Planı: Makarios'un anayasadaki 13 maddeyi değiştirip Türklerin mallarına el koymak istemesiyle gerginlik arttı. Akritasçılar adadaki tüm Türkleri bir gecede yok etmeyi amaçlayan Akritas Planı'nı hazırladı. 21-27 Aralık 1963'te başlayan Kanlı Noel olaylarında 103 Türk köyüne baskın yapıldı, yaklaşık 30-35 bin Türk göç etti ve Alay Tabip Binbaşı Nihat İlhan'ın eşi Mürvet Hanım ile 3 çocuğu küvette katledildi (bugün Barbarlık Müzesi olarak sergilenmektedir).\n  • Yeşil Hat: Kanlı Noel sonrası üç garantör ülke barış koruma kuvveti oluşturdu ve İngiliz generalin yeşil kalemle çizdiği Yeşil Hat ile Lefkoşa ikiye ayrıldı (Sınav tuzağı: Yeşil Hat Kıbrıs sorunuyla, Brüksel Hattı ise Musul / Türkiye-Irak sınır sorunuyla ilgilidir).\n  • 1964 Cengiz Topel ve Johnson Mektubu: Türkiye'nin uyarı uçuşu sırasında uçağı Rum uçaksavarlarınca vurulan pilot Cengiz Topel esir alınıp işkenceyle şehit edildi. Türkiye'nin adaya müdahale hazırlığı üzerine ABD Başkanı Lyndon B. Johnson, Başbakan İsmet İnönü'ye \"Sayın Bay Başbakan\" diye başlayan ve ABD silahlarının izinsiz kullanılamayacağını belirten Johnson Mektubu'nu gönderdi; bunun üzerine harekattan vazgeçildi.\n  • 1966 Akritas Planı'nın İfşası: Yunan Patris gazetesinde Türklerin imha edilmesini öngören Akritas Planı yayımlandı ve Türkiye'de büyük tepki doğdu.\n  • 1974 Kıbrıs Barış Harekatı: EOKA lideri Nikos Sampson'un darbeyle Makarios'u devirmesi üzerine garantör devlet Türkiye müdahale kararı aldı. Cumhurbaşkanı Fahri Korutürk, Başbakan Bülent Ecevit, Başbakan Yardımcısı ve hükümet ortağı Necmettin Erbakan döneminde, Dışişleri Bakanı Turan Güneş'in kızının adından esinlenen \"Ayşe tatile çıksın\" parolasıyla 1. Kıbrıs Barış Harekatı başladı. Cenevre Konferansı'ndan sonuç çıkmayınca 2. Kıbrıs Barış Harekatı düzenlendi; ABD ve SSCB'nin sert tehditleri üzerine harekat durduruldu.\n  • Harekat Sonrası: ABD 1975-1978 yılları arasında Türkiye'ye silah ve ekonomi ambargosu uyguladı (Türkiye'de 1975-1979 arası tüp ve gaz yağı kuyrukları ile yokluk dönemi yaşandı).\n  • 1975 ve 1983 Gelişmeleri: 1975'te Rauf Denktaş başkanlığında Kıbrıs Türk Federe Devleti, 1983'te ise yine Rauf Denktaş'ın ilk cumhurbaşkanlığında Kuzey Kıbrıs Türk Cumhuriyeti (KKTC) kuruldu.\n  • Sonraki Dönem: 1996'da Rum Solomos Solomou sınırda Türk bayrağını indirmeye çalışırken vuruldu. 2004'te BM Genel Sekreteri Kofi Annan tarafından iki tarafı birleştirmek için hazırlanan Annan Planı referandumunda Türk tarafı %74 evet derken Rum tarafı hayır oyu verdi ve plan reddedildi.\n- Yunanistan ile Diğer Sorunlar (1960-1980)\n  • Sınav Tuzağı: 1960-1980 (Yumuşama) döneminde Yunanistan ile yaşanan sorunlar Kıbrıs, Ege Adalarının silahlandırılması, Kıta Sahanlığı, Karasuları, FIR Hattı ve Batı Trakya Azınlıklar sorunudur; Nüfus Mübadelesi (1930'da çözüldü), Patrikhane, Kapitülasyonlar ve Kardak Kayalıkları (1996'da çıktı) bu döneme ait değildir.\n  • Ege Adalarının Silahlandırılması: Yunanistan, Lozan'a aykırı olarak NATO tatbikatları kapsamında Türkiye'ye yakın Ege adalarını, özellikle de Limni Adası'nı silahlandırmak istemiş ve Türkiye buna karşı çıkmıştır.\n  • Kıta Sahanlığı Sorunu (Deniz Altı): 200 deniz milini aşmayacak şekilde belirlenmiş kara devamındaki petrol ve doğal kaynaklarla ilgilidir. 1976'da Sismik 1 adlı Türk araştırma gemisinin petrol aramak istemesi üzerine Yunanistan itiraz etti; konu Lahey Adalet Divanı'na taşındı ve iki ülke arasında imzalanan Bern Deklarasyonu ile kıta sahanlığında girişimde bulunmama kararı alındı.\n  • Karasularının 12 Mile Çıkarılması (Deniz Üstü): Lozan'da 3 mil kabul edilen karasuları 1936'da Yunanistan ve Türkiye tarafından 6 mile çıkarıldı. Yunanistan'ın bunu 12 mile çıkarma girişimleri Türkiye tarafından savaş nedeni sayılmıştır.\n  • FIR Hattı (Uçuş Bilgi Bölgesi): 1974 Kıbrıs Barış Harekatı sonrasında Türkiye NOTAM ilan edip FIR hattını oluşturarak Türk kıyılarına 50 mil kala uçuş planının Türk yetkililere bildirilmesini zorunlu kıldı. Yunanistan ise harekat sırasında Ege Denizi'ni tehlikeli bölge ilan edip hava sahasını kapatarak Türkiye'nin havayolu geçişlerini olumsuz etkiledi.\n  • Azınlıklar Sorunu: 1965'te Yunanistan'ın Batı Trakya Türklerinin mallarına el koymasıyla başladı; Türk okullarından Türk ifadesi çıkarıldı, Türkçe basın-yayın, radyo ve sivil toplum örgütü isimleri yasaklandı, esnaf dükkanları yağmalanıp Türklere ağır cezalar verildi ve toplama kamplarına gönderildiler.\n- Türk-Ermeni İlişkileri ve ASALA Terörü\n  • Ermeniler tarafından kurulan Ermeni Kurtuluş Gizli Örgütü'nün kısaltması ASALA'dır (ambleminde Ararat / Ağrı Dağı bulunur).\n  • Türkiye'ye karşı ilk eylemlerini Los Angeles Başkonsolosu Mehmet Baydar ve Yardımcısı Bahadır Demir'i şehit ederek gerçekleştirdiler.\n  • Esenboğa ve Orly havalimanları saldırıları dahil dış temsilciliklere saldırdılar; 1994'e kadar 35 Türk diplomatı şehit ettiler. Türkiye'nin istihbarat faaliyetleri, MİT ve Abdullah Çatlı ile ekibinin operasyonlarıyla Avrupa'daki yapılanması bitirildi.\n  • Ermenilerin 4T Planı: 1. Sözde soykırımın dünya devletlerince tanınması, 2. Soykırımın Türkiye'ye tanıtılması, 3. Türkiye'den tazminat talep edilmesi, 4. Türkiye'den toprak talep edilmesi.\n- 1960-1980 Arası Türkiye'de Bunalımlı Yıllar ve İç Politika\n  • 27 Mayıs 1960 Darbesi: 38 alt rütbeli subaydan oluşan Milli Birlik Komitesi (MBK) tarafından yapıldı (darbe bildirisini okuyan Alparslan Türkeş daha sonra yargılamalara karşı çıktığı için sürgüne gönderildi). Başbakan Adnan Menderes, Dışişleri Bakanı Fatin Rüştü Zorlu ve Maliye Bakanı Hasan Polatkan idam edildi; Celal Bayar ise yaşı ve Milli Mücadele katkıları nedeniyle idam edilmedi.\n  • 1961 Darbesi Sonrası Kurulan Kurumlar (Sınavda Çok Çıkar): 1961 Anayasası ilan edildi; Anayasa Mahkemesi, Milli Güvenlik Kurulu (MGK), Devlet Planlama Teşkilatı (DPT), TRT, TÜBİTAK ve HSK (ilk adıyla HSYK / HSK) kuruldu.\n  • 1961 Seçimleri ve İlk Koalisyon: Kapatılan DP'nin devamı olarak Ragıp Gümüşpala kuruculuğunda Adalet Partisi (AP) kuruldu (kurucusu Süleyman Demirel değildir). İlk seçimlere CHP, AP, Cumhuriyetçi Köylü Millet Partisi (CKMP) ve Yeni Türkiye Partisi (YTP) katıldı. Hiçbir parti tek başına iktidar olamayınca İsmet İnönü başbakanlığında CHP-AP ilk koalisyon hükümeti kuruldu.\n  • 1965 Seçimleri: Süleyman Demirel başkanlığındaki Adalet Partisi tek başına iktidara geldi ve Demirel başbakan oldu. 1960'ların sonunda 68 Kuşağı ve sağ-sol çatışmaları arttı.\n  • 12 Mart 1971 Muhtırası: Askeri muhtıra üzerine Başbakan Süleyman Demirel istifa etti ve meclis dışından isimlerin yer aldığı Nihat Erim başkanlığında teknokratlar hükümeti kuruldu.\n  • 1973 Seçimleri: Tek başına iktidar çıkmayınca Bülent Ecevit (CHP) ile Necmettin Erbakan (MSP) koalisyon kurdu ve Kıbrıs Barış Harekatı'nı gerçekleştirdi; bu dönemde İsmet İnönü vefat ederek Anıtkabir'e nakledildi.\n  • 12 Eylül 1980 Darbesi: 1 Mayıs Kazancı Yokuşu, Maraş ve Çorum olayları ile sağ-sol çatışmalarının ardından Genelkurmay Başkanı Orgeneral Kenan Evren önderliğinde saat 04.00'te \"Bayrak Harekatı\" adıyla darbe yapıldı. Tüm siyasi partiler kapatıldı; 650.000 kişi gözaltına alındı, 14.000 kişi vatandaşlıktan çıkarıldı, 517 kişi idama mahkum edildi ve 30.000 kişi mülteci olarak ülkeyi terk etti. Kenan Evren başkanlığında Milli Güvenlik Konseyi kuruldu ve Bülent Ulusu başbakanlığında hükümet oluşturuldu. Prof. Dr. Orhan Aldıkaçtı önderliğinde hazırlanan 1982 Anayasası kabul edildi.\n  • 1983 Seçimleri: Eski liderlerin (Demirel, Ecevit, Erbakan, Türkeş) yasaklı olduğu seçimlerde Hazine Müsteşarı Turgut Özal liderliğindeki Anavatan Partisi (ANAP) tek başına iktidar oldu.\n- 1960-1980 Arası Türkiye'de Sosyal, Kültürel Hayat ve Sanat\n  • İstanbul, Ankara ve İzmir başta olmak üzere gecekondulaşma ve çarpık kentleşme devam etti.\n  • Edebiyat: Toplumculuk akımı ortaya çıktı; Necip Fazıl Kısakürek \"Çile\" kitabını yayımladı; Adalet Ağaoğlu, Vedat Türkali, Yusuf Ziya Ortaç, Nurullah Ataç ve Cemil Meriç öne çıktı.\n  • Tiyatro ve Sinema: Dormen Tiyatrosu, Birleşik Sanatçılar Topluluğu ve Devekuşu Kabare Tiyatrosu (Zeki Alasya, Metin Akpınar) ünlendi; Adile Naşit, Şener Şen, Kemal Sunal, Münir Özkul, Ediz Hun ve Fatma Girik öne çıktı. Metin Erksan'ın yönettiği ve Necati Cumalı'nın eserinden uyarlanan Susuz Yaz filmi Türkiye'de yasaklanmasına rağmen 1964 Berlin Film Festivali'nde Altın Ayı ödülünü aldı; 1964'te Antalya Film Festivali başladı.\n  • Müzik: Bunalımlı yılların etkisiyle arabesk müzik ortaya çıktı (Türkiye'de kurucusu Hakkı Bulut'tur; Müslüm Gürses, Ferdi Tayfur ve Yıldırım Gürses öne çıktı). Bülent Ersoy, Müzeyyen Senar ve Ajda Pekkan döneminin önemli isimleridir. Cem Karaca, Erkin Koray, Barış Manço ve Moğollar grubu Anadolu Rock akımını temsil etti. 1965'te Altın Mikrofon yarışması düzenlendi (Yıldırım Gürses kazandı).",
+          "kartlar": [
+            {
+              "on": "Kıbrıs adasının 1878'de yönetiminin geçici olarak İngiltere'ye bırakılmasının ve 1914'te İngiltere tarafından resmen ilhak edilmesinin ardından, 1952'de temelleri atılan Rum terör örgütünün adı nedir?",
+              "arka": "EOKA'dır. Önce İngilizleri adadan kovmak, ardından Türkleri yok ederek adayı Yunanistan'a bağlamak amacıyla kurulmuş ve daha sonra İngiltere'den destek alınca EOKA-B adını almıştır.",
+              "startSec": 493,
+              "distractors": [
+                "ASALA",
+                "Akritas",
+                "TMT"
+              ]
+            },
+            {
+              "on": "Rum terör örgütü EOKA'nın Kıbrıs'ı Yunanistan'a ilhak etme düşüncesine verilen isim nedir?",
+              "arka": "Enosis'tir. Eskiden Megali İdea olarak da adlandırılan bu fikir, adadaki Türk varlığını ortadan kaldırarak Yunanistan ile birleşmeyi hedefler.",
+              "startSec": 4592,
+              "distractors": [
+                "Taksim",
+                "NOTAM",
+                "4T Planı"
+              ]
+            },
+            {
+              "on": "Kıbrıs'ta EOKA'ya karşı 1955 yılında kurulan ve \"Var olmak lazımsa kan akıtmamak niye\" sloganının kısaltması olan Türk direniş teşkilatı hangisidir?",
+              "arka": "Volkan Teşkilatı'dır. Bu teşkilatın ardından 1958 yılında Türk Mukavemet Teşkilatı (TMT) kurulmuştur.",
+              "startSec": 562,
+              "distractors": [
+                "Türk Mukavemet Teşkilatı",
+                "Milli Birlik Komitesi",
+                "Devekuşu Kabare"
+              ]
+            },
+            {
+              "on": "1958 yılında Kıbrıs'ta Türkleri Rum terörüne karşı korumak amacıyla kurulan Türk Mukavemet Teşkilatı'nın (TMT) resmi kurucu başkanı kimdir?",
+              "arka": "Rıza Vuruşkan'dır. Türk devleti tarafından görevlendirilen ve takma isim kullanan Vuruşkan ile birlikte Dr. Fazıl Küçük ve Rauf Denktaş da kurucular arasındadır.",
+              "startSec": 691,
+              "distractors": [
+                "Cengiz Topel",
+                "Nihat İlhan",
+                "Nikos Sampson"
+              ]
+            },
+            {
+              "on": "1959 Zürih ve Londra Antlaşmaları sonrasında 1960 yılında kurulan Kıbrıs Cumhuriyeti'nin ilk Cumhurbaşkanı ve ilk Türk Cumhurbaşkanı Yardımcısı sırasıyla kimlerdir?",
+              "arka": "Cumhurbaşkanı III. Makarios, Cumhurbaşkanı Yardımcısı ise Dr. Fazıl Küçük'tür. Rauf Denktaş daha sonra 1975'te Kıbrıs Türk Federe Devleti ve 1983'te KKTC'nin başkanı olmuştur.",
+              "startSec": 925,
+              "distractors": [
+                "Nikos Sampson ve Rauf Denktaş",
+                "Kofi Annan ve Adnan Menderes",
+                "III. Makarios ve Turan Güneş"
+              ]
+            },
+            {
+              "on": "21-27 Aralık 1963 tarihlerinde Kıbrıs'ta 103 Türk köyünün basıldığı ve Alay Tabip Binbaşı Nihat İlhan'ın eşi ile üç çocuğunun küvette katledildiği olay tarihe ne adla geçmiştir?",
+              "arka": "Kanlı Noel olarak geçmiştir. Nihat İlhan'ın eşi Mürvet Hanım ve üç çocuğunun şehit edildiği ev bugün Barbarlık Müzesi olarak sergilenmektedir.",
+              "startSec": 1052,
+              "distractors": [
+                "Akritas Baskını",
+                "Kristal Gece",
+                "Kanlı Pazar"
+              ]
+            },
+            {
+              "on": "1963 Kanlı Noel olayları sonrasında İngiliz bir generalin Lefkoşa'yı ikiye ayırmak için çizdiği sınıra ne ad verilmiştir?",
+              "arka": "Yeşil Hat adı verilmiştir. Musul sorunuyla ilgili olan Brüksel Hattı ile karıştırılmamalıdır.",
+              "startSec": 1271,
+              "distractors": [
+                "Brüksel Hattı",
+                "Çakmak Hattı",
+                "FIR Hattı"
+              ]
+            },
+            {
+              "on": "1964 yılında Kıbrıs üzerinde uyarı uçuşu yaparken uçağı Rum uçaksavarları tarafından düşürülen ve esir alındıktan sonra işkenceyle şehit edilen Türk pilot kimdir?",
+              "arka": "Cengiz Topel'dir. Bu olay Türkiye'de büyük infial yaratmış ve Türkiye adaya müdahale hazırlığına girişmiştir.",
+              "startSec": 1312,
+              "distractors": [
+                "Vecihi Hürkuş",
+                "Bahadır Demir",
+                "Mehmet Baydar"
+              ]
+            },
+            {
+              "on": "Türkiye'nin 1964'te Kıbrıs'a müdahale etme kararı alması üzerine Başbakan İsmet İnönü'ye ABD silahlarının izinsiz kullanamayacağını bildiren mektubu gönderen ABD Başkanı kimdir?",
+              "arka": "Lyndon B. Johnson'dır. \"Sayın Bay Başbakan\" hitabıyla başlayan bu mektup tarihe Johnson Mektubu olarak geçmiş ve müdahalenin ertelenmesine yol açmıştır.",
+              "startSec": 1422,
+              "distractors": [
+                "Harry Truman",
+                "Dwight Eisenhower",
+                "Richard Nixon"
+              ]
+            },
+            {
+              "on": "1966 yılında Yunan Patris gazetesinde yayımlanan ve Kıbrıs'taki tüm Türklerin bir gecede imha edilmesini öngören gizli plan hangisidir?",
+              "arka": "Akritas Planı'dır. Akritasçılar bu planı hayata geçirebilmek için Makarios'a baskı yaparak anayasadaki 13 maddeyi değiştirmek istemiştir.",
+              "startSec": 1609,
+              "distractors": [
+                "Macmillan Planı",
+                "Annan Planı",
+                "4T Planı"
+              ]
+            },
+            {
+              "on": "1974 yılında Kıbrıs'ta Cumhurbaşkanı Makarios'u darbeyle devirerek Türkiye'nin Kıbrıs Barış Harekatı'nı başlatmasına neden olan EOKA lideri kimdir?",
+              "arka": "Nikos Sampson'dır. Bir terör örgütü liderinin yönetime el koyması üzerine garantör devlet Türkiye müdahale kararı almıştır.",
+              "startSec": 1692,
+              "distractors": [
+                "Solomos Solomou",
+                "III. Makarios",
+                "Kofi Annan"
+              ]
+            },
+            {
+              "on": "1974 Kıbrıs Barış Harekatı gerçekleştirildiği sırada Türkiye'nin Cumhurbaşkanı, Başbakanı ve Başbakan Yardımcısı sırasıyla kimlerdir?",
+              "arka": "Cumhurbaşkanı Fahri Korutürk, Başbakan Bülent Ecevit ve Başbakan Yardımcısı Necmettin Erbakan'dır. Harekat, CHP ve MSP koalisyon hükümeti döneminde yapılmıştır.",
+              "startSec": 1750,
+              "distractors": [
+                "Celal Bayar, Adnan Menderes ve Fatin Rüştü Zorlu",
+                "Cemal Gürsel, İsmet İnönü ve Süleyman Demirel",
+                "Kenan Evren, Bülent Ulusu ve Turgut Özal"
+              ]
+            },
+            {
+              "on": "1974 Kıbrıs Barış Harekatı'nın parolası olan \"Ayşe tatile çıksın\" ifadesindeki Ayşe kimin kızının adıdır?",
+              "arka": "Dönemin Dışişleri Bakanı Turan Güneş'in kızının adıdır. 1. ve 2. Kıbrıs Barış Harekatları arasındaki görüşmeler Cenevre Konferansı'nda yapılmıştır.",
+              "startSec": 3032,
+              "distractors": [
+                "Başbakan Bülent Ecevit",
+                "Başbakan Yardımcısı Necmettin Erbakan",
+                "Cumhurbaşkanı Fahri Korutürk"
+              ]
+            },
+            {
+              "on": "Kıbrıs Barış Harekatı'nın ardından 1975-1978 yılları arasında Türkiye'ye silah ve ekonomi ambargosu uygulayan devlet hangisidir?",
+              "arka": "ABD'dir. Bu ambargo Türkiye'de 1975-1979 yılları arasında ağır ekonomik sıkıntılara, tüp ve gaz yağı kuyruklarına yol açmıştır.",
+              "startSec": 3137,
+              "distractors": [
+                "İngiltere",
+                "Fransa",
+                "SSCB"
+              ]
+            },
+            {
+              "on": "1975 yılında kurulan Kıbrıs Türk Federe Devleti'nin başkanı ve 1983 yılında kurulan KKTC'nin ilk Cumhurbaşkanı olan lider kimdir?",
+              "arka": "Rauf Denktaş'tır. 1924 Kıbrıs doğumlu olan Denktaş, 1958'de TMT'nin kurucuları arasında da yer almıştır.",
+              "startSec": 2186,
+              "distractors": [
+                "Dr. Fazıl Küçük",
+                "Turan Güneş",
+                "Rıza Vuruşkan"
+              ]
+            },
+            {
+              "on": "2004 yılında Kıbrıs'taki iki yapıyı birleştirmek amacıyla referanduma sunulan, Türk tarafının %74 evet demesine karşın Rumların hayır oyu vermesiyle reddedilen plan hangisidir?",
+              "arka": "Annan Planı'dır. Plan dönemin Birleşmiş Milletler Genel Sekreteri Kofi Annan tarafından hazırlanmıştır.",
+              "startSec": 3342,
+              "distractors": [
+                "Macmillan Planı",
+                "Akritas Planı",
+                "Bern Deklarasyonu"
+              ]
+            },
+            {
+              "on": "Yunanistan'ın Lozan Antlaşması'na aykırı olarak NATO tatbikatları kapsamında silahlandırmak istediği ve Türkiye ile büyük sorun yaşadığı Ege adası hangisidir?",
+              "arka": "Limni Adası'dır. Türkiye, Lozan gereği silahsız olması gereken adaların silahlandırılmasına şiddetle karşı çıkmıştır.",
+              "startSec": 3507,
+              "distractors": [
+                "Rodos Adası",
+                "Girit Adası",
+                "İmroz Adası"
+              ]
+            },
+            {
+              "on": "1976 yılında Türkiye ile Yunanistan arasında Kıta Sahanlığı krizinin yaşanmasına neden olan Türk araştırma gemisi ve krizin ardından imzalanan deklarasyon sırasıyla hangileridir?",
+              "arka": "Sismik 1 araştırma gemisi ve Bern Deklarasyonu'dur. Konu Lahey Adalet Divanı'na gitmiş, Bern Deklarasyonu ile her iki devlet kıta sahanlığında girişimde bulunmama kararı almıştır.",
+              "startSec": 3686,
+              "distractors": [
+                "Struma gemisi ve Atlantik Bildirisi",
+                "Bandırma gemisi ve Cenevre Deklarasyonu",
+                "Savarona gemisi ve Helsinki Nihai Senedi"
+              ]
+            },
+            {
+              "on": "Lozan'da 3 mil olarak kabul edilen ve 1936'da 6 mile çıkarılan Ege'deki karasularını Yunanistan'ın kaç mile çıkarma talebi Türkiye tarafından savaş nedeni sayılmıştır?",
+              "arka": "12 mile çıkarma talebi savaş nedeni sayılmıştır. Türkiye ve Yunanistan arasında deniz altı sorunu kıta sahanlığı, deniz üstü sorunu ise karasularıdır.",
+              "startSec": 4024,
+              "distractors": [
+                "9 mile",
+                "15 mile",
+                "24 mile"
+              ]
+            },
+            {
+              "on": "1974 Kıbrıs Barış Harekatı sonrasında Türkiye'nin uçakların Türk kıyılarına 50 mil kala uçuş planlarını bildirmesini zorunlu kıldığı hava sahası düzenlemesi nedir?",
+              "arka": "NOTAM ilan ederek FIR Hattı'nı oluşturmasıdır. Bu tarihten önce Türkiye üzerindeki hava uçuşlarını Atina yönlendirmekteydi.",
+              "startSec": 4227,
+              "distractors": [
+                "Yeşil Hat",
+                "Maginot Hattı",
+                "Kıta Sahanlığı"
+              ]
+            },
+            {
+              "on": "Ermeni Kurtuluş Gizli Örgütü ASALA'nın Türkiye'ye karşı gerçekleştirdiği ilk suikast eyleminde şehit edilen diplomatlarımız kimlerdir?",
+              "arka": "Los Angeles Başkonsolosu Mehmet Baydar ve Yardımcısı Bahadır Demir'dir. ASALA 1994'e kadar toplam 35 Türk diplomatı şehit etmiştir.",
+              "startSec": 5492,
+              "distractors": [
+                "Fatin Rüştü Zorlu ve Hasan Polatkan",
+                "Cengiz Topel ve Nihat İlhan",
+                "Adnan Menderes ve Turgut Özal"
+              ]
+            },
+            {
+              "on": "Ermenilerin 4T Planı olarak adlandırılan stratejisinin dört aşaması sırasıyla nelerdir?",
+              "arka": "Tanıtma, Tanıma, Tazminat ve Toprak'tır. Önce dünya devletlerinin sözde soykırımı tanıması, ardından Türkiye'nin tanıması, sonra tazminat ve son aşamada toprak alınması hedeflenmiştir.",
+              "startSec": 5616,
+              "distractors": [
+                "Taksim, Tehcir, Tasfiye ve Tanıma",
+                "Tehdit, Terör, Ticaret ve Toprak",
+                "Toplanma, Tanıtma, Temsil ve Tasfiye"
+              ]
+            },
+            {
+              "on": "27 Mayıs 1960 Darbesi sonrasında kurulan en önemli devlet kurumları hangileridir?",
+              "arka": "Anayasa Mahkemesi, Milli Güvenlik Kurulu (MGK), Devlet Planlama Teşkilatı (DPT), TRT, TÜBİTAK ve HSK'dır. Bu kurumlar 1961 Anayasası ve darbe sonrası yeniden yapılanma sürecinde oluşturulmuştur.",
+              "startSec": 7062,
+              "distractors": [
+                "YSK, Petrol Ofisi, Et ve Balık Kurumu",
+                "MKE, DMO, Türkiye Petrolleri",
+                "Sanayi ve Maadin Bankası, Sümerbank, Etibank"
+              ]
+            },
+            {
+              "on": "1960 Darbesi sonrasında Demokrat Parti'nin devamı olarak kurulan Adalet Partisi'nin (AP) ilk kurucu başkanı kimdir?",
+              "arka": "Ragıp Gümüşpala'dır. Süleyman Demirel partinin kurucusu değil, daha sonra başına geçerek 1965 seçimlerini kazanan lideridir.",
+              "startSec": 6181,
+              "distractors": [
+                "Süleyman Demirel",
+                "İsmet İnönü",
+                "Alparslan Türkeş"
+              ]
+            },
+            {
+              "on": "Türkiye Cumhuriyeti tarihindeki ilk koalisyon hükümeti 1961 seçimleri sonrasında hangi iki parti arasında kurulmuştur?",
+              "arka": "Cumhuriyet Halk Partisi (CHP) ve Adalet Partisi (AP) arasında kurulmuştur. Bu ilk koalisyon hükümetinin başbakanlığını İsmet İnönü yapmıştır.",
+              "startSec": 6237,
+              "distractors": [
+                "CHP ve Milli Selamet Partisi",
+                "Demokrat Parti ve Millet Partisi",
+                "Adalet Partisi ve Anavatan Partisi"
+              ]
+            },
+            {
+              "on": "12 Mart 1971 Askeri Muhtırası üzerine Başbakan Süleyman Demirel'in istifa etmesiyle meclis dışından isimlerle kurulan teknokratlar hükümetinin başbakanı kimdir?",
+              "arka": "Nihat Erim'dir. 1973 seçimlerinden sonra ise Bülent Ecevit ve Necmettin Erbakan koalisyon hükümeti kurulmuştur.",
+              "startSec": 6313,
+              "distractors": [
+                "Bülent Ulusu",
+                "Turgut Özal",
+                "Hasan Saka"
+              ]
+            },
+            {
+              "on": "12 Eylül 1980 tarihinde Genelkurmay Başkanı Orgeneral Kenan Evren önderliğinde gerçekleştirilen darbenin harekat adı ve darbe sonrası kabul edilen anayasanın başındaki profesör kimdir?",
+              "arka": "Bayrak Harekatı ve Prof. Dr. Orhan Aldıkaçtı'dır. Darbe sonrasında Milli Güvenlik Konseyi kurulmuş ve Bülent Ulusu başbakanlığında bakanlar kurulu oluşturulmuştur.",
+              "startSec": 7487,
+              "distractors": [
+                "Yıldırım Harekatı ve Sıddık Sami Onar",
+                "Barbarossa Harekatı ve Ragıp Gümüşpala",
+                "Kartal Hücumu ve Nihat Erim"
+              ]
+            },
+            {
+              "on": "1960-1980 döneminde Türkiye'de yasaklanmasına rağmen 1964 Berlin Film Festivali'nde Altın Ayı ödülünü kazanan Metin Erksan filmi hangisidir?",
+              "arka": "Susuz Yaz'dır. Necati Cumalı'nın eserinden uyarlanan filmde Erol Taş ve Hülya Koçyiğit rol almıştır.",
+              "startSec": 8287,
+              "distractors": [
+                "Halıcı Kız",
+                "Kanun Namına",
+                "Hababam Sınıfı"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tar-cagdas-kuresellesen-dunya",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - Küreselleşen Dünya (1990-2026)",
+          "youtubeId": "6rIsBjKhwVM",
+          "startSec": 121,
+          "notlar": "- Küreselleşme ve SSCB'nin Dağılması (1990-1991)\n  • Küreselleşme; cep telefonu, internet ve sosyal medyanın gelişimiyle devletlerin, toplumların ve halkların birbirine yakınlaşması ve ortak paydalarda buluşması sürecidir (turizm 1990 sonrasında hızla yaygınlaşmıştır).\n  • Doğu ve Batı blokları arasındaki \"Dehşet Dengesi\", SSCB'nin uydu devletleri ekonomik olarak finanse edememesi ve dağılmasıyla 1990'da sona ermiştir.\n  • Letonya, Litvanya ve Estonya gibi Baltık ülkelerinde ayaklanmalar çıkınca SSCB dağılmayı önlemek için Egemen Devletler Birliği Antlaşması'nı gündeme getirmiş ancak başarılı olamamıştır.\n  • SSCB lideri Mihail Gorbaçov dağılmayı önlemek için iki politika uygulamıştır: Glasnost (demokratikleşme) ve Perestroyka (ekonomik iyileşme).\n  • Gorbaçov'un taviz verdiğini düşünen askerler ve KGB darbe yaparak Kırım'daki yazlığında Gorbaçov'u derdest etmiş, ancak muhalif lider Boris Yeltsin tankların üzerine çıkarak darbeye karşı koyup halkın desteğini kazanmış ve Gorbaçov'un ardından başa geçmiştir (Yeltsin'den sonra Vladimir Putin gelmiştir).\n  • Stanislav Petrov: Rusya'nın Serpuhov-15 üssünde görev yaparken ABD'den füze geldiğine dair hatalı bir sinyali (gökkuşağı/ışık kırılması) fark edip karşı saldırı tuşuna basmayarak bir nükleer dünya savaşını engellemiş ve \"Dünya Vatandaşı\" unvanını almıştır.\n  • Kadife Devrim (1993): Çekoslovakya hiçbir savaş ve çatışma yaşanmadan medeni bir şekilde Çek Cumhuriyeti (günümüzde Çekya) ve Slovakya olarak ikiye ayrılmıştır.\n  • Şanghay İşbirliği Örgütü: Rusya, Çin, Kazakistan, Kırgızistan ve Tacikistan tarafından Şanghay Beşlisi olarak kurulmuş, daha sonra Özbekistan'ın katılımıyla Şanghay İşbirliği Örgütü adını almıştır (Türkiye gözlemci/diyalog ortağı statüsündedir).\n  • Bağımsız Devletler Topluluğu (BDT): SSCB dağıldıktan sonra Almatı Zirvesi ile ekonomik işbirliğini sürdürmek amacıyla kurulmuştur; Gürcistan, 2008'deki Güney Osetya Savaşı sonrasında birlikten ayrılmıştır.\n- Bağımsız Türk Cumhuriyetleri ve Türkiye'nin Rolü\n  • SSCB'nin dağılmasıyla bağımsız olan tüm Türk cumhuriyetlerini tanıyan ilk devlet Türkiye olmuştur.\n  • Azerbaycan: 1918'de Mehmet Emin Resulzade tarafından kurulmuş (resmen tanıyan ilk devlet Osmanlı Devleti'dir; Resulzade Bahtiyar Vahapzade gibi önemli isimler yetiştirmiştir), 1991'de Ebulfez Elçibey'in Halk Cephesi'ni kurmasıyla Rusya'dan ayrılmıştır. İlk cumhurbaşkanı Ayaz Muttalibov, ikinci cumhurbaşkanı Haydar Aliyev (ünlü sözü: \"Bir millet, iki devlet\"), 2003'ten bu yana cumhurbaşkanı ise İlham Aliyev'dir. Türkiye ile Bakü-Tiflis-Ceyhan (BTC), Bakü-Tiflis-Erzurum (BTE) ve TANAP enerji projeleri yürütülmektedir.\n  • Dağlık Karabağ (Yukarı Karabağ) Sorunu: Ermenistan'ın Karabağ'ı kendisine bağlamak istemesi ve Azerbaycan Türklerinin silahlarının toplanmasıyla başlamıştır; Hocalı Katliamı'nda 613 sivil öldürülmüş veya göçe zorlanmıştır. 2020 yılında yapılan askeri operasyonla Karabağ Ermenilerin elinden kurtarılmıştır.\n  • Kazakistan: Kurucusu ve ilk devlet başkanı Nursultan Nazarbayev'dir; Semey nükleer tesislerinden gönüllü olarak vazgeçen ilk ülkedir. Günümüzdeki devlet başkanı Kasım Cömert Tokayev'dir.\n  • Kırgızistan: 31 Ağustos 1991'de bağımsız olmuştur; kurucusu Askar Akayev, başkenti eski adı Frunze olan Bişkek'tir. Ünlü yazarı Cengiz Aytmatov'dur (Cemile, Selvi Boylum Al Yazmalım). 2005 Lale Devrimi sonucunda Askar Akayev indirilmiştir; günümüzde devlet başkanı Sadır Caparov'dur.\n  • Özbekistan: Kurucusu İslam Kerimov'dur; Şanghay İşbirliği Örgütü'ne 6. üye olarak katılmıştır. Günümüzdeki devlet başkanı Şevket Mirziyoyev'dir.\n  • Türkmenistan: Kurucusu \"Türkmenbaşı\" lakaplı Saparmurat Niyazov'dur; 1991'de bağımsız olmuş ve Türkmenceyi resmi dil yapmıştır. Günümüzdeki devlet başkanı Serdar Berdimuhammedov'dur.\n  • TİKA (Türk İşbirliği ve Koordinasyon Ajansı): Türkçe konuşan ülkeler ve Türkiye'ye komşu ülkelerle ekonomik, teknik, sosyal, kültürel ve eğitim alanlarında işbirliği yapmak için kurulmuştur (merkezi Ankara Ulus'tadır; Orhun Abidelerinin korunması ve Afrika'da su kuyuları açılması gibi faaliyetler yürütür).\n- İki Almanya'nın Birleşmesi, Avrupa Birliği ve NATO\n  • İki Almanya'nın Birleşmesi: Doğu Almanya'nın Batı'ya geçişe izin vermesiyle on binlerce kişi Batılı ülkelerin büyükelçiliklerine sığınmış, Berlin Duvarı yıkılarak Doğu ve Batı Almanya birleşmiştir.\n  • Avrupa Birliği (AB) Süreci: 1951'de Robert Schuman'ın önerisiyle AKÇT kuruldu; 1957 Roma Antlaşması ile Avrupa Ekonomik Topluluğu'na (AET), 1965 Brüksel Antlaşması ile Avrupa Topluluğu'na (AT), Maastricht Antlaşması ile Avrupa Birliği'ne (AB) dönüştü. Amsterdam Antlaşması ile Avrupa Parlamentosunun hakları genişletildi, Lizbon Antlaşması ile AB temel anayasası onaylandı.\n  • Maastricht Kriterleri ve Kopenhag Kriterleri: Maastricht kriterleri enflasyon, bütçe açığı, kamu borcu, gayri safi milli hasıla ve döviz gibi doğrudan rakam/yüzde belirten ekonomik kriterlerdir. Kopenhag kriterleri ise demokrasi, hukukun üstünlüğü, insan hakları, azınlık hakları, çocuk-kadın-hayvan hakları ve rakam belirtmeden \"işleyen bir piyasa ekonomisi\" öngören siyasi/toplumsal kriterlerdir.\n  • Türkiye-AB İlişkileri: 1959'da Adnan Menderes döneminde ilk resmi başvuru yapıldı; 1963 Ankara Antlaşması ile ilk resmi süreç başladı; 1973'te Katma Protokol imzalandı; 1983'te başvuru geri çekilip 1987'de Turgut Özal döneminde tam üyelik için yeniden başvuruldu; 1996'da Gümrük Birliği Antlaşması imzalandı; 1999 Helsinki Zirvesi ile Türkiye aday ülke oldu. AB fon programları: Sokrates, Leonardo da Vinci, Hayat Boyu Öğrenme, Gençlik, Erasmus ve Ulusal Ajans.\n  • NATO'nun Genişlemesi: Barış için Ortaklık (BİO) projesi geliştirildi. Güney Kıbrıs Rum Yönetimi'nin NATO üyeliği Türkiye tarafından veto edilmektedir. Yunanistan'ın veto ettiği Makedonya adını Kuzey Makedonya olarak değiştirince NATO'ya üye oldu; İsveç ve Finlandiya ise Türkiye ile yapılan iade/terörle mücadele anlaşması sonrası Türkiye'nin onayıyla NATO'ya katıldı.\n- Yugoslavya'nın Dağılması ve Balkanlar\n  • Tito sonrası dönüşümlü başkanlığın Sırplara geçmesi ve Sırpların orduyu ele geçirmesi üzerine 6 devletli yapı dağılmaya başladı.\n  • İlk ayrılan ülke Slovenya'dır; ardından Hırvatistan ve Makedonya bağımsızlığını ilan etti; Sırbistan ve Karadağ birleşti; tek Müslüman ülke olan Bosna da ayrılmak isteyince Sırplar ve Hırvatlar Bosna'ya saldırdı.\n  • Srebrenitsa Katliamı: Birleşmiş Milletler koruması altındaki bölgeye giren Sırp kasapları (emri veren Slobodan Miloşeviç, uygulayan Ratko Mladiç) 8.000 Boşnak Müslümanı şehit etti. Toplu mezarlar, mezarlıklardaki lotus çiçeklerine konan kelebeklerin takibiyle bulundu (Mavi Kelebekler belgeseli).\n  • NATO'nun müdahalesi sonrası imzalanan Dayton Barış Antlaşması ile Bosna bağımsızlığını kazandı; \"Bilge Lider\" lakaplı Bosna lideri Aliya İzzetbegoviç (\"Unutturulan soykırım tekrarlanır\") anlaşmayı imzaladı.\n  • Sınav Tuzağı: Arnavutluk Yugoslavya'yı oluşturan devletlerden biri değildir; Enver Hoca döneminde neredeyse dünyanın ilk ateist devleti haline gelmiş, ardından Ramiz Alia başa geçmiştir.\n- Orta Doğu, Arap Baharı ve Türkiye'nin Dış Politikası\n  • Orta Doğu'da Su Sorunu: Su sorununa yol açan 5 nehir Fırat, Dicle, Asi, Şeria ve Nil'dir (Amazon, Mississippi, Kızılırmak, Yeşilırmak bu kapsama girmez); Türkiye Suriye ve Irak ile su sorunu yaşamıştır.\n  • Türk Ordusunun Yurt Dışına Asker Gönderdiği Yerler: İlk olarak Kore (BM kararıyla, NATO öncesi), ardından Somali, Bosna, Arnavutluk, Kosova, Afganistan, Libya, Lübnan, Sudan ve Katar (Vietnam'a asker gönderilmemiştir).\n  • Arap Baharı: Tunus'ta Muhammed Buazizi isimli gencin kendisini yakmasıyla başladı; canlı yayınlar ve sosyal medya nedeniyle \"Twitter veya Facebook Baharı\" olarak da anıldı. Tunus, Yemen, Suriye (Esad rejimiyle iç savaş), Libya (Muammer Kaddafi öldürüldü) ve Mısır'da etkili oldu; Mısır'da Hüsnü Mübarek devrildi, yerine Muhammed Mursi geldi, ardından ABD destekli darbeyle Abdülfettah Sisi başa geçti. Türkiye'de Arap Baharı yaşanmamıştır.\n  • Türkiye'nin Bölgesel İlişkileri: Rusya ile Mavi Akım doğalgaz boru hattı ve Mersin Akkuyu Nükleer Santrali projeleri; İsrail ile One Minute krizi ve Mavi Marmara baskını; Yunanistan ile Batı Trakya Türkleri (Sadık Ahmet'in yargılanması), Ege Adaları ve Tansu Çiller döneminde yaşanan Kardak Kayalıkları krizi; Bulgaristan'da ise Todor Jivkov'un asimilasyon politikasına karşı 320-350 bin soydaşın Türkiye'ye göç etmesi (halterci Naim Süleymanoğlu'nun kaçışı).\n- 1990 Sonrası Türkiye İç Politikası, Bilim, Kültür ve Spor\n  • Siyasi Gelişmeler: Turgut Özal'ın vefatı üzerine Süleyman Demirel, ardından Ahmet Necdet Sezer cumhurbaşkanı oldu. Tansu Çiller Türkiye'nin ilk kadın başbakanı oldu. DYP ve Refah Partisi (Necmettin Erbakan) tarafından kurulan Refahyol hükümeti, 28 Şubat postmodern darbesi (MGK toplantısı sonrası Erbakan'ın istifaya zorlanması) ile sona erdi. Gezi Parkı olayları ve 15 Temmuz 2016 darbe girişimi bu dönemde yaşandı.\n  • Sosyal ve Kültürel Hayat: Köyden kente göç ve gecekondulaşma arttı. Müzikte Orhan Gencebay, Ferdi Tayfur, Müslüm Gürses, Sezen Aksu, Erol Evgin, Barış Manço ve 2003 Eurovision'da birinci olan Sertab Erener öne çıktı.\n  • Medya ve Edebiyat: İlk renkli televizyon yayını 1984'te yapıldı. Nuri Bilge Ceylan Üç Maymun filmiyle Cannes Film Festivali'nde ödül aldı. Orhan Pamuk Nobel Edebiyat Ödülü'nü aldı. Haydi Kızlar Okula ve Ana Kız Okuldayız kampanyaları düzenlendi; Yaykur kuruldu.\n  • Teknoloji ve İletişim İlkleri: Türkiye'de ilk internet bağlantısı ODTÜ'den yapıldı. Türkiye'de ilk cep telefonu görüşmesi Cumhurbaşkanı Süleyman Demirel ile Başbakan Tansu Çiller arasında gerçekleşti (ilk söylenen kelime \"Alo\").\n  • Sporda Başarılar: Naim Süleymanoğlu (Cep Herkülü, 1988 Seul Olimpiyatları), Halil Mutlu, Mete Gazoz (okçuluk), Yusuf Dikeç (havalı tabanca), Hamza Yerlikaya (asrın güreşçisi), Rıza Kayaalp, Taha Akgül, Mehmet Akif Pirim, 2002 Dünya Kupası üçüncülüğü, Filenin Sultanları, İbrahim Çolak (aletli jimnastik), Ayşe Begüm Onbaşı (jimnastik), Sinan Şamil Sam (boks) ve UEFA Kupası'nı alan tek Türk takımı Galatasaray.\n- Bilim ve Teknolojiye Hizmet Eden Önemli İsimler ve Savunma Sanayii\n  • Gazi Yaşargil: Diyarbakır Lice doğumlu, 2025 yılında 100 yaşında vefat eden \"Yüzyılın Beyin Cerrahı\" ve dünya tıp tarihine geçen 50 hekimden biridir.\n  • Fuat Sezgin: 17 ciltlik Arap-İslam Bilim Tarihi kitabını yazmış, Frankfurt ve İstanbul'da (Gülhane) İslam Bilim Tarihi Müzesi ve bilim merkezlerini kurmuş İslam bilimcisidir.\n  • Aziz Sancar: Mardinli moleküler biyologdur; Nobel Kimya Ödülü'nü kazanmıştır.\n  • Oktay Sinanoğlu: Kaliforniya Üniversitesi mezunudur, Yale Üniversitesi'nde yardımcı profesör olmuş, 1966'da TÜBİTAK Bilim Ödülü'nü alan ilk kişi olmuş ve atom fiziği üzerine çalışmıştır.\n  • Savunma Sanayii: Altay tankı, İHA/SİHA'lar, Kaan savaş uçağı, Atak helikopteri, Hürkuş, Türksat ve Göktürk uyduları, İmece, Anka, Som ve Cirit füzeleri, Tayfun füzesi ve Gazap.\n  • Dünyadaki Bilimsel Gelişmeler ve Küresel Sorunlar: Nanoteknoloji gelişti (dünyanın en küçük mikrofonunu Bilkent Üniversitesi öğrencileri yaptı); insandan insana organ ve yüz nakli yapıldı; ilk kopyalanan hayvan Dolly adlı koyun oldu (Türkiye'deki ilk kopyalanan koyun Oyalı'dır). Küresel ısınmaya karşı Japonya'da Kyoto Protokolü imzalandı (Türkiye taraftır); AIDS, hepatit, Kırım Kongo Kanamalı Ateşi (keneden geçer), sıtma, kuş gribi, SARS ve koronavirüs salgın hastalıkları yaşandı.",
+          "kartlar": [
+            {
+              "on": "SSCB'nin dağılma sürecinde lider Mihail Gorbaçov'un demokratikleşme ve ekonomik iyileşme amacıyla başlattığı iki politikanın adı nedir?",
+              "arka": "Glasnost ve Perestroyka'dır. Glasnost demokratikleşmeyi, Perestroyka ise ekonomik yeniden yapılanmayı ve iyileşmeyi ifade eder.",
+              "startSec": 211,
+              "distractors": [
+                "Monroe ve Truman",
+                "Detant ve SALT",
+                "Kadife ve Lale"
+              ]
+            },
+            {
+              "on": "Rusya'nın Serpuhov-15 üssünde görev yaparken hatalı bir füze saldırısı sinyalini fark edip karşı saldırı tuşuna basmayarak nükleer dünya savaşını önleyen ve \"Dünya Vatandaşı\" unvanını alan kişi kimdir?",
+              "arka": "Stanislav Petrov'dur. Gökyüzündeki ışık kırılmasından kaynaklanan sinyalin yanlış olduğunu öngörerek büyük bir felaketi engellemiştir.",
+              "startSec": 546,
+              "distractors": [
+                "Boris Yeltsin",
+                "Mihail Gorbaçov",
+                "Aleksey Leonov"
+              ]
+            },
+            {
+              "on": "SSCB'de Gorbaçov'a karşı yapılan darbe girişimi sırasında tankların üzerine çıkarak darbeyi engelleyen ve sonrasında Rusya'nın başına geçen lider kimdir?",
+              "arka": "Boris Yeltsin'dir. Yeltsin'in halk egemenliğini savunan duruşu darbenin başarısız olmasını sağlamış, kendisinden sonra ise Vladimir Putin başa geçmiştir.",
+              "startSec": 631,
+              "distractors": [
+                "Vladimir Putin",
+                "Stanislav Petrov",
+                "Askar Akayev"
+              ]
+            },
+            {
+              "on": "1993 yılında hiçbir kan dökülmeden Çek Cumhuriyeti ve Slovakya olarak ikiye ayrılan Çekoslovakya'daki bu barışçıl bölünme sürecine ne ad verilmiştir?",
+              "arka": "Kadife Devrim adı verilmiştir. Yugoslavya'daki kanlı bölünmenin aksine iki halk anlaşarak ayrılmıştır.",
+              "startSec": 840,
+              "distractors": [
+                "Lale Devrimi",
+                "Arap Baharı",
+                "Ekim Devrimi"
+              ]
+            },
+            {
+              "on": "Şanghay Beşlisi olarak kurulan yapı hangi ülkenin altıncı üye olarak katılmasıyla Şanghay İşbirliği Örgütü adını almıştır?",
+              "arka": "Özbekistan'ın katılmasıyla adını almıştır. Kurucu beşli ise Rusya, Çin, Kazakistan, Kırgızistan ve Tacikistan'dır.",
+              "startSec": 887,
+              "distractors": [
+                "Türkiye",
+                "Türkmenistan",
+                "Azerbaycan"
+              ]
+            },
+            {
+              "on": "SSCB dağıldıktan sonra Almatı Zirvesi ile kurulan Bağımsız Devletler Topluluğu'ndan (BDT) 2008 Güney Osetya Savaşı sonrasında ayrılan ülke hangisidir?",
+              "arka": "Gürcistan'dır. Topluluk, eski Sovyet cumhuriyetleri arasında ekonomik işbirliğini sürdürmek amacıyla kurulmuştu.",
+              "startSec": 2248,
+              "distractors": [
+                "Ukrayna",
+                "Azerbaycan",
+                "Kazakistan"
+              ]
+            },
+            {
+              "on": "1991'de Azerbaycan'ın Rusya'dan ayrılması için Halk Cephesi'ni kuran lider ile \"Bir millet, iki devlet\" sözünü söyleyen Azerbaycan Cumhurbaşkanı sırasıyla kimlerdir?",
+              "arka": "Ebulfez Elçibey ve Haydar Aliyev'dir. Azerbaycan'ın ilk cumhurbaşkanı Ayaz Muttalibov, 2003'ten bu yana görevde olan cumhurbaşkanı ise İlham Aliyev'dir.",
+              "startSec": 1277,
+              "distractors": [
+                "Mehmet Emin Resulzade ve İlham Aliyev",
+                "Ayaz Muttalibov ve Bahtiyar Vahapzade",
+                "Nursultan Nazarbayev ve Haydar Aliyev"
+              ]
+            },
+            {
+              "on": "SSCB'nin dağılmasının ardından bağımsızlığını ilan eden tüm Türk cumhuriyetlerini tanıyan ilk devlet hangisidir?",
+              "arka": "Türkiye'dir. Türkiye bu devletlerin dünyaya entegrasyonu için TİKA'yı da kurmuştur.",
+              "startSec": 1246,
+              "distractors": [
+                "ABD",
+                "Rusya",
+                "İran"
+              ]
+            },
+            {
+              "on": "Kurucusu Nursultan Nazarbayev olan ve tarihte kendi gönüllü rızasıyla Semey nükleer silah tesislerinden vazgeçen ilk ülke hangisidir?",
+              "arka": "Kazakistan'dır. Kazakistan'ın günümüzdeki devlet başkanı Kasım Cömert Tokayev'dir.",
+              "startSec": 1613,
+              "distractors": [
+                "Özbekistan",
+                "Kırgızistan",
+                "Türkmenistan"
+              ]
+            },
+            {
+              "on": "2005 yılında yaşanan Lale Devrimi sonucunda kurucu devlet başkanı Askar Akayev'in indirildiği ve eski başkent adı Frunze olan Türk cumhuriyeti hangisidir?",
+              "arka": "Kırgızistan'dır. Günümüzdeki başkenti Bişkek, ünlü yazarı Cengiz Aytmatov, mevcut devlet başkanı ise Sadır Caparov'dur.",
+              "startSec": 1904,
+              "distractors": [
+                "Özbekistan",
+                "Türkmenistan",
+                "Kazakistan"
+              ]
+            },
+            {
+              "on": "\"Türkmenbaşı\" lakabıyla tanınan ve 1991'de bağımsız olan Türkmenistan'ın kurucu devlet başkanı kimdir?",
+              "arka": "Saparmurat Niyazov'dur. Günümüzde Türkmenistan'ın devlet başkanlığını Serdar Berdimuhammedov yürütmektedir.",
+              "startSec": 2124,
+              "distractors": [
+                "İslam Kerimov",
+                "Askar Akayev",
+                "Haydar Aliyev"
+              ]
+            },
+            {
+              "on": "Avrupa Ekonomik Topluluğu'nun (AET) adını Avrupa Birliği (AB) olarak değiştiren ve birliğe giriş için enflasyon, bütçe açığı ve kamu borcu gibi ekonomik şartlar getiren antlaşma hangisidir?",
+              "arka": "Maastricht Antlaşması'dır. Buna karşılık demokrasi, insan hakları, azınlık hakları ve hukuk üstünlüğünü içeren kriterler Kopenhag Kriterleri olarak adlandırılır.",
+              "startSec": 2530,
+              "distractors": [
+                "Roma Antlaşması",
+                "Brüksel Antlaşması",
+                "Lizbon Antlaşması"
+              ]
+            },
+            {
+              "on": "Türkiye ile Avrupa Birliği arasındaki ilk resmi süreci başlatan 1963 tarihli antlaşma ve Türkiye'nin aday ülke ilan edildiği 1999 tarihli zirve sırasıyla hangileridir?",
+              "arka": "Ankara Antlaşması ve Helsinki Zirvesi'dir. 1959'daki ilk başvurunun ardından 1963 Ankara Antlaşması, 1973 Katma Protokol ve 1996 Gümrük Birliği imzalanmıştır.",
+              "startSec": 3610,
+              "distractors": [
+                "Roma Antlaşması ve Maastricht Zirvesi",
+                "Lozan Antlaşması ve Brüksel Zirvesi",
+                "Gümrük Birliği ve Amsterdam Zirvesi"
+              ]
+            },
+            {
+              "on": "Yunanistan'ın isim engeli nedeniyle uzun süre NATO'ya giremeyen ancak adını değiştirdikten sonra NATO üyesi olan Balkan ülkesi hangisidir?",
+              "arka": "Kuzey Makedonya'dır. Öte yandan Güney Kıbrıs Rum Yönetimi'nin NATO üyeliği Türkiye tarafından veto edilmektedir.",
+              "startSec": 3250,
+              "distractors": [
+                "Arnavutluk",
+                "Karadağ",
+                "Bosna-Hersek"
+              ]
+            },
+            {
+              "on": "6 farklı etnik gruptan oluşan Yugoslavya'nın dağılma sürecinde bağımsızlığını ilan ederek birlikten ilk ayrılan ülke hangisidir?",
+              "arka": "Slovenya'dır. Ardından Hırvatistan ve Makedonya ayrılmış, Sırbistan ve Karadağ birleşmiş, Bosna'nın ayrılma isteği üzerine ise savaş çıkmıştır.",
+              "startSec": 4115,
+              "distractors": [
+                "Hırvatistan",
+                "Bosna-Hersek",
+                "Makedonya"
+              ]
+            },
+            {
+              "on": "1995 Srebrenitsa Katliamı'nda 8.000 Boşnak Müslümanın katledilmesi emrini veren Sırp lider ile katliamı sahada uygulayan komutan sırasıyla kimlerdir?",
+              "arka": "Slobodan Miloşeviç ve Ratko Mladiç'tir. Toplu mezarlar, mezarlıklardaki lotus çiçeklerine konan kelebeklerin takip edilmesiyle bulunmuştur.",
+              "startSec": 4198,
+              "distractors": [
+                "Josip Broz Tito ve Ramiz Alia",
+                "Enver Hoca ve Boris Yeltsin",
+                "Todor Jivkov ve Nikos Sampson"
+              ]
+            },
+            {
+              "on": "Bosna Savaşı'nı sona erdirerek Bosna'nın bağımsızlığını sağlayan Dayton Barış Antlaşması'nı imzalayan \"Bilge Lider\" lakaplı devlet adamı kimdir?",
+              "arka": "Aliya İzzetbegoviç'tir. Kendisi \"Unutturulan soykırım tekrarlanır\" sözüyle hafızalara kazınmıştır.",
+              "startSec": 4343,
+              "distractors": [
+                "Ebulfez Elçibey",
+                "Sadık Ahmet",
+                "Cengiz Aytmatov"
+              ]
+            },
+            {
+              "on": "Orta Doğu'da devletler arası su sorununa yol açan beş temel nehir hangileridir?",
+              "arka": "Fırat, Dicle, Asi, Şeria ve Nil'dir. Türkiye bu kapsamda Suriye ve Irak ile su sorunu yaşamıştır.",
+              "startSec": 4487,
+              "distractors": [
+                "Kızılırmak, Yeşilırmak, Fırat, Dicle ve Sakarya",
+                "Amazon, Mississippi, Nil, Şeria ve Asi",
+                "Meriç, Aras, Kura, Fırat ve Dicle"
+              ]
+            },
+            {
+              "on": "1990 sonrasında dünyada klonlanan ilk hayvan ve Türkiye'de klonlanan ilk koyun sırasıyla hangi isimleri taşır?",
+              "arka": "Dünyada Dolly, Türkiye'de Oyalı'dır. Bu gelişmeler biyoteknoloji ve genetik alanındaki en önemli adımlar arasında yer almıştır.",
+              "startSec": 4694,
+              "distractors": [
+                "Dünyada Sputnik, Türkiye'de Devrim",
+                "Dünyada Oyalı, Türkiye'de Dolly",
+                "Dünyada ENIAC, Türkiye'de Asya"
+              ]
+            },
+            {
+              "on": "Tunus'ta Muhammed Buazizi adlı gencin kendisini yakmasıyla başlayan ve canlı yayınlar nedeniyle \"Twitter veya Facebook Baharı\" olarak da anılan olaylar dizisine ne ad verilir?",
+              "arka": "Arap Baharı adı verilir. Tunus, Yemen, Suriye, Libya ve Mısır'da etkili olmuş ancak Türkiye'de yaşanmamıştır.",
+              "startSec": 4848,
+              "distractors": [
+                "Lale Devrimi",
+                "Kadife Devrim",
+                "68 Kuşağı Hareketi"
+              ]
+            },
+            {
+              "on": "Arap Baharı sürecinde Mısır'da Hüsnü Mübarek'in devrilmesinin ardından seçilen ve daha sonra darbeyle görevden alınıp yerine Abdülfettah Sisi'nin getirildiği cumhurbaşkanı kimdir?",
+              "arka": "Muhammed Mursi'dir. Darbe sürecinde Rabia hareketi ortaya çıkmış ve Esma Biltaci hayatını kaybetmiştir.",
+              "startSec": 4997,
+              "distractors": [
+                "Muammer Kaddafi",
+                "Enver Sedat",
+                "Cemal Abdülnasır"
+              ]
+            },
+            {
+              "on": "Türkiye'nin 1996 yılında Başbakan Tansu Çiller döneminde Yunanistan ile savaşın eşiğine geldiği Ege'deki egemenlik krizi hangisidir?",
+              "arka": "Kardak Kayalıkları Krizi'dir. Tansu Çiller bu krizde \"O bayrak inecek, o asker gidecek\" sözleriyle kararlılık göstermiştir.",
+              "startSec": 5244,
+              "distractors": [
+                "Kıta Sahanlığı Krizi",
+                "FIR Hattı Krizi",
+                "Limni Adası Krizi"
+              ]
+            },
+            {
+              "on": "Bulgaristan'da 1980'li yıllarda Türklere yönelik ağır asimilasyon politikası uygulayarak 320-350 bin soydaşımızın Türkiye'ye göç etmesine yol açan devlet başkanı kimdir?",
+              "arka": "Todor Jivkov'dur. Bu baskılar sırasında dünyaca ünlü halterci Naim Süleymanoğlu da Türkiye'ye iltica etmiştir.",
+              "startSec": 5376,
+              "distractors": [
+                "Slobodan Miloşeviç",
+                "Enver Hoca",
+                "Ramiz Alia"
+              ]
+            },
+            {
+              "on": "Türkiye Cumhuriyeti tarihinin ilk kadın başbakanı olan ve Refah Partisi lideri Necmettin Erbakan ile Refahyol hükümetini kuran siyasetçi kimdir?",
+              "arka": "Tansu Çiller'dir. Refahyol hükümeti, 28 Şubat postmodern darbesi sürecinde Necmettin Erbakan'ın istifaya zorlanmasıyla sona ermiştir.",
+              "startSec": 5513,
+              "distractors": [
+                "Rahşan Ecevit",
+                "İdil Biret",
+                "Ayşe Begüm Onbaşı"
+              ]
+            },
+            {
+              "on": "Türkiye'de ilk internet bağlantısı hangi üniversiteden yapılmıştır ve ilk cep telefonu görüşmesi hangi iki devlet adamı arasında gerçekleşmiştir?",
+              "arka": "İlk internet bağlantısı ODTÜ'den yapılmış, ilk cep telefonu görüşmesi ise Süleyman Demirel ile Tansu Çiller arasında gerçekleşmiştir. Görüşmede söylenen ilk kelime \"Alo\" olmuştur.",
+              "startSec": 5844,
+              "distractors": [
+                "İTÜ'den yapılmış, Turgut Özal ile Necmettin Erbakan arasında gerçekleşmiştir",
+                "Bilkent'ten yapılmış, Ahmet Necdet Sezer ile Bülent Ecevit arasında gerçekleşmiştir",
+                "Boğaziçi'nden yapılmış, Kenan Evren ile Turgut Özal arasında gerçekleşmiştir"
+              ]
+            },
+            {
+              "on": "2025 yılında 100 yaşında vefat eden, Diyarbakır Lice doğumlu \"Yüzyılın Beyin Cerrahı\" unvanlı ve dünya tıp tarihine geçen 50 hekimden biri olan Türk bilim insanı kimdir?",
+              "arka": "Gazi Yaşargil'dir. Beyine giden kapalı damarların açılması ve mikrocerrahi alanındaki çalışmalarıyla dünya tıp tarihine geçmiştir.",
+              "startSec": 6223,
+              "distractors": [
+                "Aziz Sancar",
+                "Fuat Sezgin",
+                "Oktay Sinanoğlu"
+              ]
+            },
+            {
+              "on": "17 ciltlik Arap-İslam Bilim Tarihi kitabını yazan ve Frankfurt ile İstanbul Gülhane'de İslam Bilim Tarihi müzelerini kuran Türk bilim tarihçisi kimdir?",
+              "arka": "Fuat Sezgin'dir. Cezeri ve İbn Firnas gibi İslam alimlerinin eserlerinin maketlerinin günümüze kazandırılmasını sağlamıştır.",
+              "startSec": 6333,
+              "distractors": [
+                "Oktay Sinanoğlu",
+                "Gazi Yaşargil",
+                "Halil İnalcık"
+              ]
+            },
+            {
+              "on": "Moleküler biyoloji ve kimya alanındaki çalışmalarıyla Türkiye'ye Nobel Kimya Ödülü'nü kazandıran Mardinli bilim insanı kimdir?",
+              "arka": "Aziz Sancar'dır. Aynı dönemde Yale Üniversitesi'nde profesörlük yapan Oktay Sinanoğlu ise 1966'da TÜBİTAK Bilim Ödülü'nü alan ilk kişi olmuştur.",
+              "startSec": 6374,
+              "distractors": [
+                "Oktay Sinanoğlu",
+                "Gazi Yaşargil",
+                "Orhan Pamuk"
+              ]
+            }
+          ]
         }
       ]
     },
