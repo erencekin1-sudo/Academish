@@ -355,6 +355,12 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   }
 
   function makeChoices(c) {
+    // Explicit distractors defined in data take priority
+    if (c.distractors && c.distractors.length >= 3) {
+      const opts = c.distractors.slice(0, 3).map(t => ({ text: t, correct: false }));
+      return [...opts, { text: firstSentence(c.arka), correct: true }].sort(() => Math.random() - 0.5);
+    }
+    // Fallback: smart same-konu selection
     const all = allCards().filter(x => x.id !== c.id && x.arka);
     const sameKonu = all.filter(x => x.etiket === c.etiket);
     const dersAd = c.etiket.split(' · ')[0];
