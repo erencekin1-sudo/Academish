@@ -41,6 +41,15 @@
     a.yt-link:hover { color: var(--fg); }
     .rates { display: flex; gap: 8px; }
     .rates button { flex: 1; }
+    .mc-opts { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
+    .mc-btn { display: flex; align-items: flex-start; gap: 10px; text-align: left; padding: 10px 14px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font: inherit; font-size: 14px; }
+    .mc-btn:hover:not([disabled]) { border-color: var(--accent); }
+    .mc-letter { font-weight: 700; color: var(--accent); font-size: 15px; min-width: 20px; flex-shrink: 0; font-family: monospace; }
+    .mc-text { line-height: 1.5; }
+    .mc-btn.mc-ok { background: rgba(79,209,176,0.12); border-color: var(--accent); }
+    .mc-btn.mc-no { background: rgba(240,123,106,0.12); border-color: var(--bad); }
+    .mc-btn.mc-no .mc-letter { color: var(--bad); }
+    .mc-answer { background: var(--bg); border-left: 3px solid var(--accent); padding: 10px 16px; margin: 8px 0 4px; border-radius: 0 8px 8px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.65; color: var(--text); }
     .check { display: flex; gap: 8px; padding: 6px 0; }
     .check input { width: auto; }
     summary { cursor: pointer; }

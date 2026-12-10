@@ -348,21 +348,56 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     return days.length ? `<ul>${days.join('')}</ul>` : '<p class="muted">Planlı tekrar yok.</p>';
   }
 
+  function makeChoices(c) {
+    const all = allCards().filter(x => x.id !== c.id && x.arka);
+    const same = all.filter(x => x.etiket === c.etiket);
+    const pool = same.length >= 3 ? same : all;
+    const shuffled = pool.slice().sort(() => Math.random() - 0.5);
+    const distractors = shuffled.slice(0, 3).map(x => ({ text: x.arka, correct: false }));
+    while (distractors.length < 3) distractors.push({ text: '—', correct: false });
+    return [...distractors, { text: c.arka, correct: true }].sort(() => Math.random() - 0.5);
+  }
+
   function cardSession() {
     const c = session.queue[0];
     if (!c) { session = null; return views.bugun(); }
-    const showBack = session.shown || !c.arka;
+    const letters = ['A', 'B', 'C', 'D'];
+    const choices = session.choices;
+    const chosen = session.chosen;
+    const trim = t => t.length > 140 ? t.slice(0, 140) + '…' : t;
     const ytUrl = c.youtubeId
       ? `https://www.youtube.com/watch?v=${esc(c.youtubeId)}${c.startSec ? '&t=' + Math.floor(c.startSec) + 's' : ''}`
       : null;
+
+    let choicesHTML = '';
+    if (choices) {
+      if (chosen === null) {
+        choicesHTML = `<div class="mc-opts">${choices.map((ch, i) =>
+          `<button class="mc-btn" data-act="choose" data-id="${i}"><span class="mc-letter">${letters[i]}</span><span class="mc-text">${esc(trim(ch.text))}</span></button>`
+        ).join('')}</div>`;
+      } else {
+        const result = choices[chosen].correct
+          ? `<b style="color:var(--accent)">✓ Doğru!</b>`
+          : `<b style="color:var(--bad)">✗ Yanlış</b>`;
+        choicesHTML = `<div class="mc-opts">${choices.map((ch, i) => {
+          let cls = 'mc-btn';
+          if (ch.correct) cls += ' mc-ok';
+          else if (i === chosen) cls += ' mc-no';
+          return `<button class="${cls}" disabled><span class="mc-letter">${letters[i]}</span><span class="mc-text">${esc(trim(ch.text))}</span></button>`;
+        }).join('')}</div>
+        <p style="margin:4px 0 0">${result}</p>
+        <div class="mc-answer">${esc(c.arka)}</div>`;
+      }
+    }
+
+    const showRating = !choices || chosen !== null;
     return `<h2>Kart tekrarı <small>(${session.queue.length} kaldı)</small></h2>
-      <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${esc(c.on)}</p>
-        ${showBack && c.arka ? `<hr><p>${esc(c.arka)}</p>` : ''}</div>
-      ${showBack ? `<div class="rates">
+      <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${esc(c.on)}</p></div>
+      ${choicesHTML}
+      ${showRating ? `<div class="rates">
           <button class="again" data-act="rate" data-q="1">Tekrar</button>
           <button data-act="rate" data-q="4">İyi</button>
-          <button class="easy" data-act="rate" data-q="5">Kolay</button></div>`
-        : `<button data-act="reveal">Cevabı göster</button>`}
+          <button class="easy" data-act="rate" data-q="5">Kolay</button></div>` : ''}
       ${ytUrl ? `<p><a class="yt-link" href="${ytUrl}" target="_blank" rel="noopener">▶ Videoyu aç${c.startSec ? ' (' + Math.floor(c.startSec / 60) + '. dk)' : ''}</a></p>` : ''}
       <p><button class="ghost" data-act="session-end">Bitir</button></p>`;
   }
@@ -472,14 +507,22 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       view = 'bugun';
     },
     'topic-done': id => { st.topics[id] = S.reviewTopic(st.topics[id], today()); },
-    'session-start': () => { session = { queue: dueCards(), shown: false }; },
+    'session-start': () => {
+      const q = dueCards();
+      const first = q[0];
+      session = { queue: q, shown: false, choices: first && first.arka ? makeChoices(first) : null, chosen: null };
+    },
     'session-end': () => { session = null; },
     'reveal': () => { session.shown = true; },
+    'choose': id => { session.chosen = +id; },
     'rate': (_, el) => {
       const q = +el.dataset.q, c = session.queue.shift();
       st.cards[c.id] = S.rateCard(st.cards[c.id], q, today());
-      if (q === 1) session.queue.push(c); // Anki gibi: bilemediğin kart oturum sonunda yine gelir
+      if (q === 1) session.queue.push(c);
       session.shown = false;
+      session.chosen = null;
+      const next = session.queue[0];
+      session.choices = next && next.arka ? makeChoices(next) : null;
     },
     'note-del': id => { if (confirm('Not silinsin mi?')) { st.notes = st.notes.filter(n => n.id !== id); delete st.cards['not|' + id]; } },
     'exam-del': id => { if (confirm('Deneme silinsin mi?')) st.exams = st.exams.filter(e => e.id !== id); },
