@@ -395,9 +395,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${esc(c.on)}</p></div>
       ${choicesHTML}
       ${showRating ? `<div class="rates">
-          <button class="again" data-act="rate" data-q="1">Tekrar</button>
-          <button data-act="rate" data-q="4">İyi</button>
-          <button class="easy" data-act="rate" data-q="5">Kolay</button></div>` : ''}
+          <button class="easy" data-act="rate" data-q="5">Kolay</button>
+          <button data-act="rate" data-q="4">Orta</button>
+          <button class="again" data-act="rate" data-q="1">Zor</button></div>` : ''}
       ${ytUrl ? `<p><a class="yt-link" href="${ytUrl}" target="_blank" rel="noopener">▶ Videoyu aç${c.startSec ? ' (' + Math.floor(c.startSec / 60) + '. dk)' : ''}</a></p>` : ''}
       <p><button class="ghost" data-act="session-end">Bitir</button></p>`;
   }
@@ -503,7 +503,8 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       save();
       const cards = (t.konu.kartlar || []).map(k => ({ id: id + '|' + k.on, on: k.on, arka: k.arka, etiket: t.ders.ad + ' · ' + t.konu.ad, youtubeId: t.konu.youtubeId, startSec: k.startSec != null ? k.startSec : t.konu.startSec }));
       if (!cards.length) { alert('Bu konuda çalışılacak kart yok.'); return; }
-      session = { queue: cards, shown: false };
+      const firstCard = cards[0];
+      session = { queue: cards, shown: false, choices: firstCard && firstCard.arka ? makeChoices(firstCard) : null, chosen: null };
       view = 'bugun';
     },
     'topic-done': id => { st.topics[id] = S.reviewTopic(st.topics[id], today()); },
