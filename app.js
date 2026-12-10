@@ -348,14 +348,25 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     return days.length ? `<ul>${days.join('')}</ul>` : '<p class="muted">Planlı tekrar yok.</p>';
   }
 
+  function firstSentence(text) {
+    const clean = text.replace(/\s*\[\d+(?:[–\-,]\s*\d+)*\]/g, '').trim();
+    const m = clean.match(/^[^.!?]+[.!?]/);
+    return m ? m[0].trim() : (clean.length > 100 ? clean.slice(0, 100) + '…' : clean);
+  }
+
   function makeChoices(c) {
     const all = allCards().filter(x => x.id !== c.id && x.arka);
-    const same = all.filter(x => x.etiket === c.etiket);
-    const pool = same.length >= 3 ? same : all;
+    const sameKonu = all.filter(x => x.etiket === c.etiket);
+    const dersAd = c.etiket.split(' · ')[0];
+    const sameDers = all.filter(x => x.etiket !== c.etiket && x.etiket.startsWith(dersAd));
+    let pool;
+    if (sameKonu.length >= 3) pool = sameKonu;
+    else if (sameKonu.length + sameDers.length >= 3) pool = [...sameKonu, ...sameDers];
+    else pool = all;
     const shuffled = pool.slice().sort(() => Math.random() - 0.5);
-    const distractors = shuffled.slice(0, 3).map(x => ({ text: x.arka, correct: false }));
+    const distractors = shuffled.slice(0, 3).map(x => ({ text: firstSentence(x.arka), correct: false }));
     while (distractors.length < 3) distractors.push({ text: '—', correct: false });
-    return [...distractors, { text: c.arka, correct: true }].sort(() => Math.random() - 0.5);
+    return [...distractors, { text: firstSentence(c.arka), correct: true }].sort(() => Math.random() - 0.5);
   }
 
   function cardSession() {
@@ -364,7 +375,6 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const letters = ['A', 'B', 'C', 'D'];
     const choices = session.choices;
     const chosen = session.chosen;
-    const trim = t => t.length > 140 ? t.slice(0, 140) + '…' : t;
     const ytUrl = c.youtubeId
       ? `https://www.youtube.com/watch?v=${esc(c.youtubeId)}${c.startSec ? '&t=' + Math.floor(c.startSec) + 's' : ''}`
       : null;
@@ -373,7 +383,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     if (choices) {
       if (chosen === null) {
         choicesHTML = `<div class="mc-opts">${choices.map((ch, i) =>
-          `<button class="mc-btn" data-act="choose" data-id="${i}"><span class="mc-letter">${letters[i]}</span><span class="mc-text">${esc(trim(ch.text))}</span></button>`
+          `<button class="mc-btn" data-act="choose" data-id="${i}"><span class="mc-letter">${letters[i]}</span><span class="mc-text">${esc(ch.text)}</span></button>`
         ).join('')}</div>`;
       } else {
         const result = choices[chosen].correct
@@ -383,10 +393,10 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           let cls = 'mc-btn';
           if (ch.correct) cls += ' mc-ok';
           else if (i === chosen) cls += ' mc-no';
-          return `<button class="${cls}" disabled><span class="mc-letter">${letters[i]}</span><span class="mc-text">${esc(trim(ch.text))}</span></button>`;
+          return `<button class="${cls}" disabled><span class="mc-letter">${letters[i]}</span><span class="mc-text">${esc(ch.text)}</span></button>`;
         }).join('')}</div>
         <p style="margin:4px 0 0">${result}</p>
-        <div class="mc-answer">${esc(c.arka)}</div>`;
+        <div class="mc-answer">${esc(c.arka.replace(/\s*\[\d+(?:[–\-,]\s*\d+)*\]/g, '').trim())}</div>`;
       }
     }
 
