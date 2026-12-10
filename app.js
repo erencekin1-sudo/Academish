@@ -65,7 +65,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const out = [];
     allTopics().forEach(({ ders, konu }) => {
       if (!st.topics[konu.id]) return;
-      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, etiket: ders.ad + ' · ' + konu.ad }));
+      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: k.startSec != null ? k.startSec : konu.startSec }));
     });
     st.notes.forEach(n => out.push({ id: 'not|' + n.id, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
     return out;
@@ -171,8 +171,13 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           const r = st.topics[konu.id];
           const durum = !r ? 'Başlanmadı' : r.done ? '✓ 1-3-7 tekrarlar tamam' : `${stepLabel(r.step)} → ${fmt(r.nextReview)}`;
           return `<div class="row"><div><b>${esc(konu.ad)}</b> <small>${(konu.kartlar || []).length ? (konu.kartlar || []).length + ' kart' : 'video/not konusu'}</small><br><small class="muted">${durum}</small></div>
-            ${r ? `<button class="ghost" data-act="topic-reset" data-id="${esc(konu.id)}">Yeniden çalıştım</button>`
-                : `<button data-act="topic-start" data-id="${esc(konu.id)}">Bugün çalıştım</button>`}</div>`;
+            ${(konu.kartlar || []).length
+                ? (r
+                    ? `<button data-act="topic-study" data-id="${esc(konu.id)}">Kartları çöz</button><button class="ghost" data-act="topic-reset" data-id="${esc(konu.id)}">Sıfırla</button>`
+                    : `<button data-act="topic-study" data-id="${esc(konu.id)}">Çalış</button>`)
+                : (r
+                    ? `<button class="ghost" data-act="topic-reset" data-id="${esc(konu.id)}">Yeniden çalıştım</button>`
+                    : `<button data-act="topic-start" data-id="${esc(konu.id)}">Bugün çalıştım</button>`)}</div>`;
         }).join('') : '<p class="muted">Henüz konu eklenmedi. Bugün sekmesinden konu işledikçe otomatik eklenir.</p>'}</details>`).join('');
     },
 
@@ -360,6 +365,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const choices = session.choices;
     const chosen = session.chosen;
     const trim = t => t.length > 140 ? t.slice(0, 140) + '…' : t;
+    const ytUrl = c.youtubeId
+      ? `https://www.youtube.com/watch?v=${esc(c.youtubeId)}${c.startSec ? '&t=' + Math.floor(c.startSec) + 's' : ''}`
+      : null;
 
     let choicesHTML = '';
     if (choices) {
@@ -390,6 +398,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           <button class="again" data-act="rate" data-q="1">Tekrar</button>
           <button data-act="rate" data-q="4">İyi</button>
           <button class="easy" data-act="rate" data-q="5">Kolay</button></div>` : ''}
+      ${ytUrl ? `<p><a class="yt-link" href="${ytUrl}" target="_blank" rel="noopener">▶ Videoyu aç${c.startSec ? ' (' + Math.floor(c.startSec / 60) + '. dk)' : ''}</a></p>` : ''}
       <p><button class="ghost" data-act="session-end">Bitir</button></p>`;
   }
 
@@ -487,6 +496,16 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   const actions = {
     'topic-start': id => { st.topics[id] = S.startTopic(today()); },
     'topic-reset': id => { if (confirm('Konu bugün yeniden çalışılmış sayılsın ve 1-3-7 tekrarı baştan başlasın mı?')) st.topics[id] = S.startTopic(today()); },
+    'topic-study': id => {
+      const t = topicById(id);
+      if (!t) return;
+      if (!st.topics[id]) st.topics[id] = S.startTopic(today());
+      save();
+      const cards = (t.konu.kartlar || []).map(k => ({ id: id + '|' + k.on, on: k.on, arka: k.arka, etiket: t.ders.ad + ' · ' + t.konu.ad, youtubeId: t.konu.youtubeId, startSec: k.startSec != null ? k.startSec : t.konu.startSec }));
+      if (!cards.length) { alert('Bu konuda çalışılacak kart yok.'); return; }
+      session = { queue: cards, shown: false };
+      view = 'bugun';
+    },
     'topic-done': id => { st.topics[id] = S.reviewTopic(st.topics[id], today()); },
     'session-start': () => {
       const q = dueCards();
