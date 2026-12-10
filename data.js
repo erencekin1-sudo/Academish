@@ -11904,6 +11904,982 @@ window.AGS_DATA = {
               ]
             }
           ]
+        },
+        {
+          "id": "tar-cumhuriyet-kultur-medeniyet",
+          "ad": "Cumhuriyet Dönemi Kültür ve Medeniyeti",
+          "youtubeId": "5L_hoIPIk78",
+          "startSec": 94,
+          "notlar": "- Vatandaşlık Tanımı ve Demokratik Temsil\n  • Mustafa Kemal, genelge ve kongrelerden itibaren demokratik temsil, meşruiyet ve hukuki kurallara saygılı olunmasına dikkat etmiştir.\n  • İlk defa vatandaşlık tanımı 1924 Anayasası'nda yapılmıştır.\n  • Mustafa Kemal'e göre vatandaş; kalkınma yolunda birlikte ilerleyen, hür bakış açısına sahip olan ve çağa uygun davranışlar gösteren kişidir.\n- 1926 Medeni Kanunu ve İlk Kadınlar\n  • 1926 Medeni Kanunu ile kadınlara çocuğun velayeti, mirastan pay alma ve mahkemelerde tanıklıkta eşitlik gibi haklar verilmiş; ancak belediye, muhtarlık ve milletvekilliği gibi siyasi haklar bu kanun dışında tutulmuştur.\n  • İlk kadın belediye başkanı: Sadiye Hanım (Artvin'in Yusufeli ilçesi Ersis / Kılıçkaya beldesi).\n  • İlk kadın muhtar: Gül Esin (Aydın Çine).\n  • İlk köylü kadın milletvekili (köylü mebus): Satı Hanım / Satı Çırpan (1935'te 17'si genel, 1'i ara seçim olmak üzere seçilen 18 kadın vekil arasında Ankara Kazan'dan gelmiştir).\n  • İlk kadın inşaat mühendisi: Sabiha Güreyman (Çubuk Barajı ve Beypazarı köprülerinde çalışmıştır).\n  • Mesleği ilk icra eden kadın avukat: Beyhan Hanım (diplomayı alan ile mesleği icra eden farklı olduğu için tartışmalı bir konudur).\n  • İlk kadın savaş pilotu: Sabiha Gökçen (ilk kadın pilot ile karıştırılmamalıdır).\n  • İlk Müslüman kadın tiyatrocu: Afife Jale (KPSS sınav sorusu olarak gelmiştir).\n  • 1932 Dünya Güzeli (Belçika): Keriman Halis (Mustafa Kemal tarafından kraliçe anlamına gelen Ece soyadı verilmiştir).\n  • İlk kadın doğum uzmanı: Pakize İzzet Tarzi.\n  • İlk kadın başbakan: Tansu Çiller (Türkiye'de kadın cumhurbaşkanı henüz olmamıştır).\n  • İlk kadın hemşire: Safiye Hüseyin Elbi (Çanakkale Savaşları'nda öne çıkmıştır).\n  • İlk kadın doktor: Safiye Ali.\n- Cumhuriyet Dönemi Mimarisi\n  • Mimar Kemalettin: Birinci Ulusal Mimarlık Akımı'nın öncülerindendir; 20 TL'nin arkasında resmi bulunur ve Gazi Eğitim Enstitüsü (Gazi Üniversitesi Rektörlük) binasını yapmıştır.\n  • Vedat Tek: Ankara Ulus'taki II. TBMM binasını ve karşısındaki Ankara Palas'ı yapmıştır.\n  • Prof. Dr. Emin Halit Onat ve Doç. Dr. Orhan Arda: Anıtkabir'in yapım ihalesini kazanmışlardır (1947'de İsmet İnönü döneminde başlanıp 1953'te Adnan Menderes döneminde tamamlanmıştır).\n  • Ali Talat Bey: Beşiktaş ve Kuzguncuk iskelelerini yapmıştır.\n- Resim ve Heykel Sanatı\n  • Osmanlı'da resim sanatı hat, tezhip ve minyatürün gölgesinde kalmış; II. Mahmut'un Tasvir-i Hümayun uygulaması, Tanzimat dönemi ve Osman Hamdi Bey'in çalışmalarıyla gelişmiştir.\n  • İbrahim Çallı: Sakarya Meydan Muharebesi'ni anlatan Zeybekler tablosunu (Mustafa Kemal'in müdahalesiyle atlar cılız çizilmiştir), Hatay'ın Anavatana Özlemi ve Emirgan tablolarını yapmıştır.\n  • Mehmet Ruhi: Atatürk Köylülerle ve Türk Ordusunun İstanbul'a Girişi tablolarını yapmıştır.\n  • Cemal Tollu: Manisa Yangını tablosunu yapmıştır.\n  • Ali Çelebi: Kelebek Yakalayanlar ve Cumhuriyetin İlanı tablolarını yapmıştır.\n  • Mihri Müşfik: Türkiye'de Atatürk portresini (Mareşal üniformalı) çizen ilk kadın ressamdır.\n  • Heykel: Osmanlı'da heykelini yaptıran ilk padişah Sultan Abdülaziz'dir. 1917'de Şanlıurfa'da Çanakkale şehitleri anısına Mustafa Kemal'e ithafen anıt yapılmıştır; canlı gibi ilk Atatürk heykeli ise İstanbul Sarayburnu Parkı'nda açılmıştır.\n  • Önemli Heykeltıraşlar: Heinrich Krippel (Ulus Zafer Anıtı ve Samsun Atatürk Anıtı), Pietro Canonica (Taksim Cumhuriyet Anıtı) ve Kenan Yontuç (Tekirdağ, Amasya, Çorum ve Edirne heykelleri).\n- Müzik, Tiyatro ve Kurum Dönüşümleri\n  • Prof. Dr. Paul Hindemith: Müzik alanında rapor hazırlamıştır; Musiki Muallim Mektebi daha sonra Milli Musiki ve Temsil Akademisi'ne, ardından Ankara Devlet Konservatuvarı'na dönüştürülmüştür.\n  • Kurum Dönüşümleri: Osmanlı'dan kalan Darülelhan konservatuvara, Darülbedayi ise İstanbul Şehir Tiyatroları'na dönüştürülmüştür (1927'de Muhsin Ertuğrul Türk Tiyatroları Genel Müdürü olmuştur).\n  • Türk Beşleri: Cemal Reşit Rey (10. Yıl Marşı ve Lüküs Hayat operetinin bestecisi, Batı müziğini getiren isim), Adnan Saygun (Türkiye'nin ilk operası olan Özsoy Operası'nın bestecisi ve ilk devlet sanatçısı), Necil Kazım Akses, Ulvi Cemal Erkin ve Hasan Ferit Alnar'dır (Müzeyyen Senar yaşı küçük olduğu için gönderilememiştir).\n- Edebiyat, Biyografiler ve Dergiler\n  • Yakup Kadri Karaosmanoğlu: Ankara, Yaban ve Düşmanın Yaktığı Köyler Ahalisine.\n  • Halide Edip Adıvar: Ateşten Gömlek (Milli Mücadele üzerine yazılmış ilk romandır) ve Türk'ün Ateşle İmtihanı (onbaşı ve çavuş rütbeleriyle katıldığı savaş izlenimleri).\n  • Falih Rıfkı Atay: Zeytindağı (I. Dünya Savaşı Suriye-Filistin cephesini anlatır, KPSS'de sorulmuştur) ve Çankaya (1961).\n  • Kazım Karabekir: İstiklal Harbimiz (KPSS'de sorulmuştur), Paşaların Kavgası, Çocuk Davamız, Hayatım ve Şarkılı İbret (yetim şehit çocukları için doğuda oynanan tiyatro piyesleri).\n  • Diğer Önemli Eserler: Kemal Arıburnu (Atatürk'ten Anılar), Samim Kocagöz (Kalpaklılar), Kemal Tahir (Yorgun Savaşçı), Ali Fuat Cebesoy (Sınıf Arkadaşım Atatürk), Tarık Buğra (Milli Mücadele'yi anlatan Küçük Ağa ve Osmanlı'nın kuruluşunu anlatan Osmancık), Şevket Süreyya Aydemir (3 ciltlik Tek Adam ve İsmet İnönü'yü anlatan İkinci Adam).\n  • Fahrettin Türkkan (Fahrettin Paşa): Kendi yazdığı bir eseri yoktur; Medine'de yaşadıkları Medine Müdafaası adıyla kitaplaştırılmıştır.\n  • Biyografi Eserleri: H. C. Armstrong'un yazdığı Bozkurt, Mustafa Kemal'in sağlığında yazılan ilk biyografisidir ve Mustafa Kemal tarafından eleştirilmiştir.\n  • Kadro Dergisi (1932-1935): Yakup Kadri Karaosmanoğlu, Şevket Süreyya Aydemir, Vedat Nedim Tör ve Burhan Asaf Belge tarafından Türk inkılabının ideolojisinin sistemleştirilmeye çalışıldığı dergidir (Belleten ve Ülkü ile birlikte bilinmesi gereken üç dergiden biridir).\n- Cumhuriyet Dönemi Bilim İnsanları\n  • Mehmet Fatih Gökmen: Astronomi (imsak ve Hicri takvim hesaplamaları).\n  • Cahit Arf: Matematik (Arf Teoremi).\n  • Behram Kurşunoğlu: Nükleer fizik.\n  • Orhan Asım Barut: Matematik, kuramsal fizik, yüksek enerji ve parçacık fiziği.\n  • Feza Gürsey: Fizik (Ankara Altınpark'ta Feza Gürsey Bilim Merkezi bulunur).\n  • Prof. Dr. Hulusi Behçet: Tıp (Behçet hastalığı çalışmaları).\n  • Prof. Dr. Mazhar Osman: Psikiyatri / Psikoloji.\n  • Halil İnalcık: Tarih (Tarihçilerin Kutbu olarak anılır).\n  • Prof. Dr. İsmail Hakkı Uzunçarşılı: Tarih (İbrahim Kafesoğlu ile karıştırılmamalıdır).",
+          "kartlar": [
+            {
+              "on": "İlk defa vatandaşlık tanımı hangi anayasamızda yapılmıştır?",
+              "arka": "1924 Anayasası'nda yapılmıştır. Mustafa Kemal'e göre vatandaş; kalkınma yolunda ilerleyen, hür bakış açısına sahip ve çağa uygun davranan kişidir.",
+              "startSec": 156,
+              "distractors": [
+                "1921 Teşkilat-ı Esasiye Kanunu",
+                "1876 Kanun-i Esasi",
+                "1961 Anayasası"
+              ]
+            },
+            {
+              "on": "Türkiye'nin ilk kadın belediye başkanı kimdir?",
+              "arka": "Sadiye Hanım'dır. Artvin'in Yusufeli ilçesine bağlı Ersis (Kılıçkaya) beldesinde belediye başkanı seçilmiştir.",
+              "startSec": 342,
+              "distractors": [
+                "Gül Esin",
+                "Satı Çırpan",
+                "Sabiha Güreyman"
+              ]
+            },
+            {
+              "on": "1935 genel seçimlerinde Ankara Kazan'dan seçilerek Meclis'e giren ilk köylü kadın milletvekili (köylü mebus) kimdir?",
+              "arka": "Satı Çırpan'dır (Satı Hanım). Aynı yasama döneminde 17'si genel, 1'i ara seçimle toplam 18 kadın vekil seçilmiştir.",
+              "startSec": 393,
+              "distractors": [
+                "Gül Esin",
+                "Sadiye Hanım",
+                "Pakize İzzet Tarzi"
+              ]
+            },
+            {
+              "on": "Türkiye'nin ilk kadın inşaat mühendisi olan ve Çubuk Barajı ile Beypazarı köprülerinin yapımında çalışan kişi kimdir?",
+              "arka": "Sabiha Güreyman'dır. İlk kadın savaş pilotu Sabiha Gökçen ile karıştırılmamalıdır.",
+              "startSec": 410,
+              "distractors": [
+                "Sabiha Gökçen",
+                "Safiye Ali",
+                "Beyhan Hanım"
+              ]
+            },
+            {
+              "on": "Türkiye'nin ilk kadın hemşiresi ile ilk kadın doktoru sırasıyla kimlerdir?",
+              "arka": "Safiye Hüseyin Elbi ve Safiye Ali'dir. Safiye Hüseyin Elbi Çanakkale Savaşları'nda öne çıkmıştır.",
+              "startSec": 608,
+              "distractors": [
+                "Pakize İzzet Tarzi ve Afife Jale",
+                "Sabiha Güreyman ve Beyhan Hanım",
+                "Keriman Halis ve Sadiye Hanım"
+              ]
+            },
+            {
+              "on": "Türkiye'de ilk Müslüman kadın tiyatrocu olarak KPSS sınavında da sorulan sanatçı kimdir?",
+              "arka": "Afife Jale'dir. Cumhuriyet öncesi ve erken dönem tiyatro tarihinde öncü bir isimdir.",
+              "startSec": 501,
+              "distractors": [
+                "Keriman Halis",
+                "Mihri Müşfik",
+                "Müzeyyen Senar"
+              ]
+            },
+            {
+              "on": "Ankara Ulus'taki II. TBMM binasını ve karşısındaki Ankara Palas'ı yapan mimar kimdir?",
+              "arka": "Vedat Tek'tir. Gazi Eğitim Enstitüsü binasını yapan Mimar Kemalettin ile karıştırılmamalıdır.",
+              "startSec": 716,
+              "distractors": [
+                "Mimar Kemalettin",
+                "Ali Talat Bey",
+                "Emin Halit Onat"
+              ]
+            },
+            {
+              "on": "Anıtkabir'in yapım ihalesini kazanan iki Türk mimar kimlerdir?",
+              "arka": "Prof. Dr. Emin Halit Onat ve Doç. Dr. Orhan Arda'dır. İnşaatına 1947'de başlanmış, 1953'te tamamlanmıştır.",
+              "startSec": 727,
+              "distractors": [
+                "Mimar Kemalettin ve Vedat Tek",
+                "Ali Talat Bey ve Sedad Hakkı Eldem",
+                "Heinrich Krippel ve Pietro Canonica"
+              ]
+            },
+            {
+              "on": "Sakarya Meydan Muharebesi'ni konu alan ve Mustafa Kemal'in müdahalesiyle atların cılız çizildiği ünlü Zeybekler tablosunun ressamı kimdir?",
+              "arka": "İbrahim Çallı'dır. Sanatçının ayrıca Hatay'ın Anavatana Özlemi ve Emirgan tabloları da vardır.",
+              "startSec": 841,
+              "distractors": [
+                "Cemal Tollu",
+                "Ali Çelebi",
+                "Mehmet Ruhi"
+              ]
+            },
+            {
+              "on": "Osmanlı Devleti'nde heykelini yaptıran ilk padişah kimdir?",
+              "arka": "Sultan Abdülaziz'dir. Cumhuriyet döneminde canlı gibi ilk Atatürk heykeli ise İstanbul Sarayburnu Parkı'nda açılmıştır.",
+              "startSec": 991,
+              "distractors": [
+                "II. Mahmut",
+                "Fatih Sultan Mehmet",
+                "III. Selim"
+              ]
+            },
+            {
+              "on": "Ankara'daki Ulus Zafer Anıtı ile Samsun Atatürk Anıtı'nı yapan yabancı heykeltıraş kimdir?",
+              "arka": "Heinrich Krippel'dir. Taksim Cumhuriyet Anıtı'nı yapan Pietro Canonica ile karıştırılmamalıdır.",
+              "startSec": 1078,
+              "distractors": [
+                "Pietro Canonica",
+                "Kenan Yontuç",
+                "Paul Hindemith"
+              ]
+            },
+            {
+              "on": "Osmanlı Devleti'nden kalan Darülelhan ve Darülbedayi kurumları Cumhuriyet döneminde sırasıyla hangi kurumlara dönüştürülmüştür?",
+              "arka": "Konservatuvar ve İstanbul Şehir Tiyatroları'na dönüştürülmüştür. 1927'de Muhsin Ertuğrul Türk Tiyatroları Genel Müdürü olmuştur.",
+              "startSec": 1260,
+              "distractors": [
+                "Güzel Sanatlar Fakültesi ve İstanbul Üniversitesi",
+                "Siyasal Bilgiler Fakültesi ve Devlet Opera ve Balesi",
+                "Halkevleri ve Millet Mektepleri"
+              ]
+            },
+            {
+              "on": "Türkiye'nin ilk operası olan Özsoy Operası'nın bestecisi ve Türkiye'nin ilk devlet sanatçısı unvanını alan Türk Beşleri üyesi kimdir?",
+              "arka": "Adnan Saygun'dur. 10. Yıl Marşı ve Lüküs Hayat'ın bestecisi ise Cemal Reşit Rey'dir.",
+              "startSec": 1564,
+              "distractors": [
+                "Cemal Reşit Rey",
+                "Necil Kazım Akses",
+                "Ulvi Cemal Erkin"
+              ]
+            },
+            {
+              "on": "Milli Mücadele üzerine yazılmış ilk roman olan Ateşten Gömlek hangi yazara aittir?",
+              "arka": "Halide Edip Adıvar'a aittir. Yazar ayrıca savaş yıllarındaki izlenimlerini Türk'ün Ateşle İmtihanı eserinde anlatmıştır.",
+              "startSec": 2329,
+              "distractors": [
+                "Yakup Kadri Karaosmanoğlu",
+                "Tarık Buğra",
+                "Kemal Tahir"
+              ]
+            },
+            {
+              "on": "I. Dünya Savaşı'ndaki Suriye-Filistin Cephesi'ni anlatan Zeytindağı ve Çankaya toplantılarını konu alan Çankaya eserlerinin yazarı kimdir?",
+              "arka": "Falih Rıfkı Atay'dır. Zeytindağı eseri daha önce KPSS sınavında sorulmuştur.",
+              "startSec": 2350,
+              "distractors": [
+                "Şevket Süreyya Aydemir",
+                "Ali Fuat Cebesoy",
+                "Kazım Karabekir"
+              ]
+            },
+            {
+              "on": "Yetim kalan şehit çocukları için doğuda sahnelenen tiyatro piyeslerini içeren Şarkılı İbret adlı eserin yazarı kimdir?",
+              "arka": "Kazım Karabekir'dir. İstiklal Harbimiz ve Paşaların Kavgası da yazarın diğer önemli eserleridir.",
+              "startSec": 2659,
+              "distractors": [
+                "Ali Fuat Cebesoy",
+                "Fahrettin Türkkan",
+                "Samim Kocagöz"
+              ]
+            },
+            {
+              "on": "1932-1935 yılları arasında Yakup Kadri Karaosmanoğlu, Şevket Süreyya Aydemir, Vedat Nedim Tör ve Burhan Asaf Belge tarafından Türk inkılabının ideolojisini sistemleştirmek amacıyla çıkarılan dergi hangisidir?",
+              "arka": "Kadro dergisidir. Belleten ve Ülkü dergileriyle birlikte dönemin en önemli üç dergisinden biridir.",
+              "startSec": 2745,
+              "distractors": [
+                "Belleten",
+                "Ülkü",
+                "Sebilürreşad"
+              ]
+            },
+            {
+              "on": "Mustafa Kemal'in sağlığında yazılan ilk biyografisi olan Bozkurt (Grey Wolf) kitabının yazarı kimdir?",
+              "arka": "H. C. Armstrong'dur. Mustafa Kemal bu eseri gerçeği yansıtmadığı gerekçesiyle eleştirmiştir.",
+              "startSec": 2462,
+              "distractors": [
+                "Lord Kinross",
+                "Andrew Mango",
+                "Şevket Süreyya Aydemir"
+              ]
+            },
+            {
+              "on": "Cumhuriyet döneminde kendi adıyla anılan teoremi geliştiren ünlü Türk matematikçi kimdir?",
+              "arka": "Cahit Arf'tır. Nükleer fizik alanında ise Behram Kurşunoğlu ve fizik alanında Feza Gürsey öne çıkar.",
+              "startSec": 2854,
+              "distractors": [
+                "Behram Kurşunoğlu",
+                "Mehmet Fatih Gökmen",
+                "Orhan Asım Barut"
+              ]
+            },
+            {
+              "on": "\"Tarihçilerin Kutbu\" unvanıyla tanınan ünlü Cumhuriyet dönemi tarihçisi kimdir?",
+              "arka": "Halil İnalcık'tır. Dönemin diğer önemli bir tarihçisi ise Prof. Dr. İsmail Hakkı Uzunçarşılı'dır.",
+              "startSec": 2945,
+              "distractors": [
+                "İsmail Hakkı Uzunçarşılı",
+                "Mehmet Tevfik Bıyıklıoğlu",
+                "İbrahim Kafesoğlu"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tar-cagdas-xx-yy-1",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - XX. Yüzyıl Başlarında Dünya I (1918-1939)",
+          "youtubeId": "T75Wjkc7E9w",
+          "startSec": 693,
+          "notlar": "- Çağdaş Türk ve Dünya Tarihi Genel Yapısı\n  • 5 üniteden oluşur: XX. Yüzyıl Başlarında Dünya (1918-1939), II. Dünya Savaşı (1939-1945), Soğuk Savaş Dönemi, Yumuşama Dönemi ve Küreselleşen Dünya.\n  • Bu derste her alt ünite başlığı birbirinden bağımsızdır; olaylar kronolojik neden-sonuç zinciri yerine bölge bölge ve ülke ülke değerlendirilmelidir.\n- ABD ve Monroe Doktrini (1823)\n  • ABD 1774-1776 Philadelphia Kongreleriyle George Washington önderliğinde kurulmuştur.\n  • 1823 yılında ABD Başkanı James Monroe tarafından ortaya konulan dış politikaya Monroe Doktrini (Yalnızlık / İnfirat Politikası) denir.\n  • Bu politikaya göre Avrupa'dan Amerika kıtasına saldırı gelmediği takdirde ABD de Avrupa'nın iç işlerine karışmayacaktır.\n  • Monroe Doktrini'nden tek taviz, 1917'de Almanların ABD denizaltı ve yolcu gemilerini batırması üzerine ABD'nin I. Dünya Savaşı'na katılmasıdır.\n  • I. Dünya Savaşı sonunda Paris Barış Konferansı'nda Wilson İlkeleri ve Milletler Cemiyeti'nin kurulmasını sağlamasına rağmen ABD Senatosu üyeliği reddetmiş ve ABD tekrar kıtasına (yalnızlık politikasına) geri dönmüştür.\n- Çarlık Rusya'nın Yıkılışı, Bolşevik İhtilali ve SSCB\n  • 1904-1905 Rus-Japon Savaşı'nı İmparator Mutsuhito önderliğinde \"Asya Asyalılarındır\" politikası izleyen Japonya kazanmıştır (ilk kamikaze vuruşları bu savaşta yapılmıştır; Mustafa Kemal Sakarya Meydan Muharebesi'ni bu savaştaki Mukden Muharebesi ile kıyaslamıştır).\n  • Uzakdoğu'dan (Çin ve Kore'den) uzaklaşan Rusya, politikasını tekrar Boğazlar üzerine yoğunlaştırmıştır.\n  • 1905 Kanlı Pazar ve Duma: Çalışma koşulları ve vergilere karşı Petersburg Kışlık Sarayı'na yürüyen halka Kazak süvarilerinin ateş açmasıyla Kanlı Pazar olayı ve Moskova ayaklanmaları yaşanmıştır.\n  • Son Çar II. Nikola zaman kazanmak için Rus Milli Meclisi Duma'yı açmıştır; Duma'ya Ufa Müslümanlarının temsilcisi olarak Ahmet Zeki Velidi Togan katılmıştır.\n  • 1917 Bolşevik İhtilali iki aşamalıdır: Mart Devrimi (Rus takvimine göre Şubat) ile I. Dünya Savaşı'nda Çanakkale ve Irak'tan yardım gelmemesi üzerine halk ayaklanmış, Çarlık rejimi sona ermiş ve geçici hükümet kurulmuştur; Ekim Devrimi (Rus takvimine göre Eylül) ile \"Barış, Ekmek, Toprak\" vaadiyle Lenin geçici hükümeti devirip başa geçmiştir.\n  • Lenin Çarlık Rusya'nın tüm borçlarını reddetmiş, 1918'de İttifak bloğuyla Brest-Litovsk Antlaşması'nı imzalayıp I. Dünya Savaşı'ndan çekilmiştir.\n  • 1918-1921 Rus İç Savaşı: Çar yanlısı Beyaz Ordu (İngiltere ve Fransa destekli) ile Lenin yanlısı Kızıl Ordu arasında 3 yıl sürmüş, savaşı Kızıl Ordu kazanmıştır.\n  • NEP (Novaya Ekonomiçeskaya Politika - Yeni Ekonomi Politikası / 1921-1924): Lenin'in bozulan ekonomiyi düzeltmek için uyguladığı politikadır. Tarım ürünlerine el konulmaktan vazgeçildi, özel mülkiyete dokunulmadı, ticari işletmeler \"Nepman\" adındaki kişilere bırakıldı, piyasa ekonomisi geri getirildi ve büyük işletmeler devlete bırakılarak kapitalist işletim mantığı sona erdirildi.\n  • Komünizm: Özel mülkiyete dayalı kapitalist sistem yerine sınıfsız, ortak mülkiyete dayalı ve servetin gereksinime göre bölünmesine dayalı toplumsal, ekonomik ve siyasi ideolojidir. Kurucuları Karl Marx ve Friedrich Engels'tir (SSCB, Çin, Küba, Vietnam, Afganistan, Yemen, Doğu Almanya ve Yugoslavya'da uygulanmıştır).\n  • 1923'te ülke federasyona dönüştürülerek SSCB (Sovyet Sosyalist Cumhuriyetler Birliği) adını almıştır (bayrağı orak ve çekiçli kızıl bayraktır).\n  • 1924'te Lenin'in ölümüyle yerine Joseph Stalin geçmiştir (1924-1953).\n  • Stalin Dönemi Politikaları: I. Beş Yıllık Kalkınma Planı hazırlanmış, öz kaynaklarla büyüme ve \"az ye çok çalış\" prensibi benimsenmiştir (Türkiye de kendi kalkınma planını buradan örnek almıştır).\n  • Kolektifleştirme Politikası ile Lenin'in köylülere dağıttığı küçük topraklar geri alınıp \"kolhoz\" adı verilen büyük devlet çiftliklerinde birleştirilmiş, özel mülkiyete son verilerek kamu mülkiyeti getirilmiştir.\n  • Köylülerle yaşanan çatışmalarda yaklaşık 4 milyon köylü hayatını kaybetmiş ve tarımsal üretim düşmüştür.\n  • Eski fabrikalar modernleştirilerek traktör imalatı ve demir-çelik alanında yeni fabrikalar kurulmuştur (bu dönemde alkol fiyatları çok ucuz tutulmuştur).\n- Rusya'nın Orta Asya İstilası ve Asimilasyon Politikası\n  • 1905'te Çarlığa karşı Türkler ve diğer uluslar ayaklanmış; Yusuf Akçura ve İsmail Gaspıralı'nın yer aldığı Rusya Müslümanları I. Kongresi düzenlenmiş, Duma'ya Ufa Müslümanlarının temsilcisi olarak Ahmet Zeki Velidi Togan gönderilmiştir.\n  • 1920'lerden itibaren Türk devletleri üzerindeki Rus baskısı artmış, bağımsız Türk devletlerine teker teker son verilip asimilasyon politikası uygulanmıştır.\n  • Türkler Hristiyanlaştırılmaya ve dini açıdan yozlaştırılmaya çalışılmıştır.\n  • Bölgede Rus okulları açılmış (başta rağbet görmemiş, sonra zorunlu hale getirilmiştir).\n  • Rus harita ve kitaplarından \"Türkistan\" ismi silinip yasaklanmıştır.\n  • Farklı lehçelerin kullanımı yaygınlaştırılmış ve \"asabiyet\" (sınav tuzağı: kızgınlık değil, boyculuk/kavimcilik) duygusu ortaya çıkarılarak Türk toplulukları birbirinden ayrıştırılmıştır.\n  • Tarih kitaplarında Türklerin milli duygularını anlatan eserlere yer verilmemiştir.\n  • Cami ve mescitler yıkılıp mal ve mülklerine el konulmuş, medreseler kapatılıp din adamları Sibirya'ya sürgüne gönderilmiştir.\n  • Yüz binlerce Türk Rusya'nın uzak bölgelerine (Yakutistan vb.) işçi olarak çalışmaya gönderilmiştir.\n  • Rus Kiril harfleri ve Latin harf sistemine geçilerek öz dil unutturulmaya çalışılmıştır.\n- Basmacı Hareketi (1916/1918 - 1936)\n  • Basmacı, Rusların taktığı isimle \"baskın yapan, hücum eden\" anlamına gelir; amacı Türkistan'ı Ruslardan kurtarmaktır.\n  • Bolşeviklerin otonom devlet vaadine rağmen Özbekistan'daki Hokant kentinde kurulan devleti Rusların yıkması üzerine başlamış ve zamanla tüm Türkistan'a yayılmıştır.\n  • Parolası: \"Çar ve Ruslar defolun, Müslümanlara hürriyet!\" veya \"Türkistan Türklerindir\".\n  • Liderlere \"korbaşı\" denilmiştir; 1921'de Enver Paşa'nın harekete katılmasıyla mücadele şiddetlenmiş ancak Enver Paşa 1922'de Tacikistan'da şehit olmuştur.\n  • 1936'ya kadar süren hareketin başarısız olmasının 3 temel nedeni: Enver Paşa'nın şehit olması, korbaşıların kendi aralarındaki liderlik mücadeleleri (Şir Muhammed Bey, Parpi vb.) ve askeri teçhizatın yetersiz olmasıdır.\n  • II. Dünya Savaşı sırasında Ruslar Türkleri ön birliklerde savaşta kullanmış; Ahıska, Kırım, Karaçay, Balkar, Çeçen ve İnguşları sürmüştür.\n  • 28 Mayıs 1918'de Mehmet Emin Resulzade tarafından Azerbaycan Halk Cumhuriyeti kurulmuştur (Türk tarihinin cumhuriyet rejimiyle yönetilen ilk devleti). Resmen tanıyan ilk devlet Osmanlı Devleti'dir (Türkiye henüz kurulmamıştı). Resulzade'nin mezarı Ankara Asri Mezarlığı'ndadır; Azerbaycan Latin alfabesine geçen ilk Türk devletidir.\n  • Basmacı hareketinden yıllar önce 17. yüzyılda Çarlık Rusya'nın Kafkasya istilasına karşı \"Kafkas Kartalı\" lakaplı Şeyh Şamil direnmiştir; bu direnişe Ruslar \"Müridizm\", Müslümanlar ise \"Gazavat\" adını vermiştir.\n  • Ufa Müslümanlarının temsilcisi olarak Duma'ya katılan ve Basmacı hareketinin fikri önderlerinden olan Ahmet Zeki Velidi Togan 1925'te Türkiye'ye gelmiş ve İstanbul Üniversitesi'nde görev yaptığı sırada vefat etmiştir.\n- Orta Doğu'da Mandaterliklerin Kurulması ve Filistin Sorunu\n  • İngiltere ve Fransa I. Dünya Savaşı'ndaki Sykes-Picot'nun devamı olarak San Remo Konferansı'nda Orta Doğu'yu paylaşmıştır: Fransa Suriye ve Lübnan'ı; İngiltere ise Irak, Filistin ve Ürdün'ü almıştır.\n  • Arabistan (Suudi Arabistan): Mekke Emiri Şerif Hüseyin kendini Arap ülkelerinin kralı (Hicaz Kralı) ilan edip Abdullah'ı Ürdün'e, Faysal'ı Irak'a tayin etti; 1924'te halifelik kaldırılınca kendini halife ilan etti. Necd Emiri Abdülaziz İbn Suud savaş açıp kazandı ve Suudi Arabistan Krallığı'nı kurdu. 1936'da Aramco şirketine petrol ayrıcalığı verilmesiyle bölgede ABD etkinliği arttı.\n  • Irak: İngiltere'nin atadığı Faysal'a karşı Iraklılar milli mücadeleye başladı; 1930'da Irak bağımsız oldu (İngiliz hakimiyeti II. Dünya Savaşı'na kadar sürdü).\n  • Suriye ve Lübnan: Fransa Şam merkezli Lübnan ve Filistin'i içine alan Suriye Krallığı'nı kurdu; 1921 Ankara Antlaşması ile Anadolu'nun güneyinden çekildi. 1926'da Lübnan'a, 1930'da Suriye'ye bağımsızlık verdi ancak manda yönetimi 1936'ya (Almanya'nın Ren bölgesini işgaline) kadar sürdü.\n  • Filistin Sorunu'nun Başlangıcı (Sınavda Çok Çıkar): 1917 yılında İngiltere Dışişleri Bakanı Arthur Balfour tarafından yayınlanan Balfour Deklarasyonu ile Filistin'e Yahudi göçüne izin verilmiş ve Filistin sorunu başlamıştır.",
+          "kartlar": [
+            {
+              "on": "1823 yılında ABD Başkanı James Monroe tarafından ortaya konulan ve ABD'nin Avrupa işlerine karışmamasını öngören dış politikanın diğer adı nedir?",
+              "arka": "Yalnızlık (İnfirat) Politikasıdır. Avrupa'dan Amerika kıtasına bir saldırı gelmedikçe ABD'nin de Avrupa sorunlarına karışmayacağını ifade eder.",
+              "startSec": 1515,
+              "distractors": [
+                "Açık Kapı Politikası",
+                "Çevreleme Politikası",
+                "Yatıştırma Politikası"
+              ]
+            },
+            {
+              "on": "ABD'nin Monroe Doktrini'nden ilk ve tek tavizi hangi gelişmeyle ortaya çıkmıştır?",
+              "arka": "1917 yılında I. Dünya Savaşı'na katılmasıyla ortaya çıkmıştır. Almanların ABD denizaltı ve yolcu gemilerini batırması üzerine bu politika bozulmuş, savaş bitiminde ise ABD tekrar kıtasına dönmüştür.",
+              "startSec": 1383,
+              "distractors": [
+                "1929 Dünya Ekonomik Krizi'nin çıkması",
+                "Paris Barış Konferansı'na katılması",
+                "Milletler Cemiyeti'ne üye olması"
+              ]
+            },
+            {
+              "on": "I. Dünya Savaşı sonunda Milletler Cemiyeti'nin kurulmasına öncülük eden ABD'nin bu cemiyete üye olamamasının temel nedeni nedir?",
+              "arka": "ABD Senatosunun Monroe Doktrini gerekçesiyle üyeliği reddetmesidir. Bu nedenle Başkan Wilson kıtaya geri dönmüştür.",
+              "startSec": 1411,
+              "distractors": [
+                "İngiltere ve Fransa'nın ABD'yi veto etmesi",
+                "Sovyet Rusya'nın üyeliğe karşı çıkması",
+                "ABD'nin II. Dünya Savaşı'na hazırlanması"
+              ]
+            },
+            {
+              "on": "Mustafa Kemal Atatürk'ün Sakarya Meydan Muharebesi'nin şiddetini kıyasladığı Mukden Muharebesi hangi savaşın içinde yer almıştır?",
+              "arka": "1904-1905 Rus-Japon Savaşı'nın içinde yer almıştır. Bu savaşı Japonya kazanarak Rusya'yı Çin ve Kore'den uzaklaştırmıştır.",
+              "startSec": 4575,
+              "distractors": [
+                "1917 Rus İç Savaşı",
+                "1897 Dömeke Meydan Muharebesi",
+                "1905 Kanlı Pazar Olayı"
+              ]
+            },
+            {
+              "on": "1905 yılında Petersburg Kışlık Sarayı'na yürüyen Rus işçilerinin üzerine ateş açılmasıyla başlayan olay tarihe ne adla geçmiştir?",
+              "arka": "Kanlı Pazar olarak geçmiştir. Bu olay ve ardından gelen Moskova ayaklanmaları üzerine Çar II. Nikola zaman kazanmak için Duma'yı açmıştır.",
+              "startSec": 1854,
+              "distractors": [
+                "Kara Perşembe",
+                "Mart Devrimi",
+                "Basmacı Hareketi"
+              ]
+            },
+            {
+              "on": "Çarlık Rusya'da 1905 olayları sonrasında açılan Rus Milli Meclisi'nin adı nedir?",
+              "arka": "Duma'dır. Bu meclise Ufa Müslümanlarının temsilcisi olarak Ahmet Zeki Velidi Togan da katılmıştır.",
+              "startSec": 1887,
+              "distractors": [
+                "Sovyet Meclisi",
+                "Kolhoz",
+                "Ayan Meclisi"
+              ]
+            },
+            {
+              "on": "1917 Bolşevik İhtilali'ni oluşturan iki devrim aşaması sırasıyla hangileridir?",
+              "arka": "Mart Devrimi ve Ekim Devrimi'dir. Mart Devrimi'nde Çarlık yıkılıp geçici hükümet kurulmuş, Ekim Devrimi'nde ise Lenin başa geçmiştir.",
+              "startSec": 1987,
+              "distractors": [
+                "Ocak Devrimi ve Temmuz Devrimi",
+                "Mayıs Devrimi ve Kasım Devrimi",
+                "Nisan Devrimi ve Aralık Devrimi"
+              ]
+            },
+            {
+              "on": "Lenin'in 1917 Ekim Devrimi ile geçici hükümeti devirip başa geçerken halka sunduğu üç temel vaat nedir?",
+              "arka": "Barış, ekmek ve topraktır. Lenin iktidara gelir gelmez I. Dünya Savaşı'ndan çekilmiş ve köylülere toprak dağıtmıştır.",
+              "startSec": 2268,
+              "distractors": [
+                "Özgürlük, eşitlik ve kardeşlik",
+                "Vatan, millet ve hürriyet",
+                "Sanayi, ticaret ve eğitim"
+              ]
+            },
+            {
+              "on": "Bolşevik İhtilali sonrasında 1918-1921 yılları arasında yaşanan Rus İç Savaşı hangi iki ordu arasında gerçekleşmiştir?",
+              "arka": "Çar yanlısı Beyaz Ordu ile Lenin yanlısı Kızıl Ordu arasında gerçekleşmiştir. İngiltere ve Fransa'nın desteklediği Beyaz Ordu yenilmiş, savaşı Kızıl Ordu kazanmıştır.",
+              "startSec": 2360,
+              "distractors": [
+                "Kızıl Ordu ile Yeşil Ordu",
+                "Kara Gömlekliler ile Kızıl Muhafızlar",
+                "Beyaz Ordu ile Mavi Ordu"
+              ]
+            },
+            {
+              "on": "Lenin tarafından 1921-1924 yılları arasında bozulan ekonomiyi düzeltmek amacıyla uygulanan Novaya Ekonomiçeskaya Politika'nın kısaltması nedir?",
+              "arka": "NEP politikasıdır. Bu politikayla tarım ürünlerine el konulmaktan vazgeçilmiş ve özel mülkiyete dokunulmamıştır.",
+              "startSec": 2508,
+              "distractors": [
+                "KOLHOZ",
+                "ARAMCO",
+                "KİT"
+              ]
+            },
+            {
+              "on": "Lenin'in uyguladığı NEP politikası kapsamında ticari işletmelerin devredildiği kişilere ne ad verilmiştir?",
+              "arka": "Nepman adı verilmiştir. Büyük işletmeler ise devlete bırakılarak kapitalist işletim mantığı sona erdirilmiştir.",
+              "startSec": 2556,
+              "distractors": [
+                "Bolşevik",
+                "Menşevik",
+                "Korbaşı"
+              ]
+            },
+            {
+              "on": "Çarlık Rusya'nın 1923 yılında federasyona dönüştürülmesiyle kurulan yeni devletin adı nedir?",
+              "arka": "Sovyet Sosyalist Cumhuriyetler Birliği (SSCB)'dir. Bayrağı komünizmi ve devrimi simgeleyen orak ve çekiçli kızıl bayraktır.",
+              "startSec": 2851,
+              "distractors": [
+                "Rusya Federasyonu",
+                "Bağımsız Devletler Topluluğu",
+                "Rus İmparatorluğu"
+              ]
+            },
+            {
+              "on": "Stalin döneminde Lenin'in köylülere dağıttığı küçük toprakların geri alınıp büyük devlet çiftliklerinde birleştirilmesi politikasına ne ad verilir?",
+              "arka": "Kolektifleştirme politikası adı verilir. Bu politika kapsamında yaklaşık 4 milyon köylü çatışmalarda hayatını kaybetmiştir.",
+              "startSec": 3178,
+              "distractors": [
+                "Kamulaştırma politikası",
+                "Asimilasyon politikası",
+                "İnfirat politikası"
+              ]
+            },
+            {
+              "on": "Stalin döneminde kolektifleştirme politikası doğrultusunda oluşturulan büyük devlet çiftliklerine ne ad verilmiştir?",
+              "arka": "Kolhoz adı verilmiştir. Bu uygulamayla özel mülkiyete son verilerek kamu mülkiyeti getirilmiştir.",
+              "startSec": 3172,
+              "distractors": [
+                "Duma",
+                "Nepman",
+                "Sovhoz"
+              ]
+            },
+            {
+              "on": "Stalin döneminde I. Beş Yıllık Kalkınma Planı'nın temel dayanağı olan çalışma prensibi nedir?",
+              "arka": "\"Az ye çok çalış\" prensibidir. Bu planla öz kaynaklarla büyüme hedeflenmiş ve traktör ile demir-çelik fabrikalarına ağırlık verilmiştir.",
+              "startSec": 3251,
+              "distractors": [
+                "Bırakınız yapsınlar, bırakınız geçsinler",
+                "Barış, ekmek, toprak",
+                "Yurtta sulh, cihanda sulh"
+              ]
+            },
+            {
+              "on": "Rusya'nın Orta Asya istilası sırasında Türk boylarını birbirinden ayırmak ve farklı lehçeleri yaygınlaştırmak için kullandığı \"asabiyet\" politikası ne anlama gelir?",
+              "arka": "Boyculuk ve kavimcilik anlamına gelir. Azerbaycan Türkü, Kazak, Kırgız, Özbek ve Türkmenlerin ortak Türk kimliğinden uzaklaştırılması için uygulanmıştır.",
+              "startSec": 4055,
+              "distractors": [
+                "Tarımda kolektifleştirme",
+                "Dini hoşgörü ve özerklik",
+                "Ekonomik devletçilik"
+              ]
+            },
+            {
+              "on": "Rusya'nın Orta Asya'daki asimilasyon politikaları kapsamında harita ve kitaplardan silerek yasakladığı coğrafi isim hangisidir?",
+              "arka": "Türkistan ismi yasaklanmıştır. Bunun yerine Orta Asya ifadesinin kullanımı yaygınlaştırılmıştır.",
+              "startSec": 4359,
+              "distractors": [
+                "Kafkasya",
+                "Maveraünnehir",
+                "Horasan"
+              ]
+            },
+            {
+              "on": "Orta Asya'da Türklerin Rus istilasına karşı başlattığı Basmacı Hareketi ilk olarak Özbekistan'ın hangi şehrindeki devletin yıkılmasıyla başlamıştır?",
+              "arka": "Hokant kentindeki devletin Ruslar tarafından yıkılmasıyla başlamıştır. Hareket kısa sürede tüm Türkistan'a yayılmıştır.",
+              "startSec": 5137,
+              "distractors": [
+                "Semerkant",
+                "Buhara",
+                "Taşkent"
+              ]
+            },
+            {
+              "on": "Basmacı Hareketi'nin Ruslara karşı kullandığı temel parola nedir?",
+              "arka": "\"Çar ve Ruslar defolun, Müslümanlara hürriyet\" veya \"Türkistan Türklerindir\" parolasıdır. Basmacı kelimesi ise Ruslar tarafından \"baskın yapan, hücum eden\" anlamında takılmıştır.",
+              "startSec": 5155,
+              "distractors": [
+                "Asya Asyalılarındır",
+                "Ya istiklal ya ölüm",
+                "Barış, ekmek, toprak"
+              ]
+            },
+            {
+              "on": "Basmacı Hareketi'nde her bir bölgedeki yerel direniş liderine verilen isim nedir?",
+              "arka": "Korbaşı adı verilmiştir. 1921 yılında Enver Paşa da Azerbaycan ve Türkistan korbaşılarının başına geçmiştir.",
+              "startSec": 4934,
+              "distractors": [
+                "Nepman",
+                "Başbuğ",
+                "Emir"
+              ]
+            },
+            {
+              "on": "Enver Paşa Basmacı Hareketi'ne katıldıktan sonra 1922 yılında hangi ülke sınırları içinde şehit olmuştur?",
+              "arka": "Tacikistan sınırları içinde şehit olmuştur. Enver Paşa'nın şehit olması, korbaşılar arası liderlik mücadelesi ve teçhizat yetersizliği hareketin 1936'da sona ermesine yol açmıştır.",
+              "startSec": 5270,
+              "distractors": [
+                "Özbekistan",
+                "Azerbaycan",
+                "Kırgızistan"
+              ]
+            },
+            {
+              "on": "28 Mayıs 1918'de Mehmet Emin Resulzade tarafından kurulan ve Türk tarihinin cumhuriyet rejimiyle yönetilen ilk devleti olan Azerbaycan Halk Cumhuriyeti'ni resmen tanıyan ilk devlet hangisidir?",
+              "arka": "Osmanlı Devleti'dir. Türkiye Cumhuriyeti henüz kurulmadığı için ilk resmi tanıma Osmanlı Devleti tarafından yapılmıştır.",
+              "startSec": 5527,
+              "distractors": [
+                "Türkiye Büyük Millet Meclisi",
+                "Sovyet Rusya",
+                "İngiltere"
+              ]
+            },
+            {
+              "on": "Basmacı Hareketi'nden yüzyıllar önce Çarlık Rusya'nın Kafkasya istilasına karşı çıkan \"Kafkas Kartalı\" lakaplı Şeyh Şamil direnişine Ruslar ve Müslümanlar sırasıyla hangi isimleri vermiştir?",
+              "arka": "Ruslar Müridizm, Müslümanlar ise Gazavat ismini vermiştir.",
+              "startSec": 5623,
+              "distractors": [
+                "Ruslar Basmacı, Müslümanlar Cihat",
+                "Ruslar Bolşevik, Müslümanlar İhtilal",
+                "Ruslar Asabiyet, Müslümanlar Kıyam"
+              ]
+            },
+            {
+              "on": "Ufa Müslümanlarının temsilcisi olarak Rus Meclisi Duma'ya katılan, Basmacı Hareketi'nin fikri önderlerinden olup 1925'te Türkiye'ye gelerek İstanbul Üniversitesi'nde görev yapan tarihçi kimdir?",
+              "arka": "Ahmet Zeki Velidi Togan'dır. Türkiye'de Türk inkılap tarihi ve tarih kürsülerinin gelişiminde önemli rol oynamıştır.",
+              "startSec": 5676,
+              "distractors": [
+                "İsmail Gaspıralı",
+                "Yusuf Akçura",
+                "Mehmet Emin Resulzade"
+              ]
+            },
+            {
+              "on": "İngiltere ve Fransa'nın I. Dünya Savaşı'ndan sonra Orta Doğu'da mandaterlikler kurarak bölgeyi paylaştığı konferans hangisidir?",
+              "arka": "San Remo Konferansı'dır. Bu konferansla Fransa Suriye ve Lübnan'ı; İngiltere ise Irak, Filistin ve Ürdün'ü mandası altına almıştır.",
+              "startSec": 6556,
+              "distractors": [
+                "Lozan Konferansı",
+                "Londra Konferansı",
+                "Paris Barış Konferansı"
+              ]
+            },
+            {
+              "on": "1936 yılında Suudi Arabistan'da petrol çıkarma ve işletme ayrıcalığı alarak ABD'nin bölgedeki etkinliğini artıran şirketin adı nedir?",
+              "arka": "Aramco şirketidir. Suudi Arabistan Krallığı ise 1924'te kendini halife ilan eden Şerif Hüseyin'i yenen Abdülaziz İbn Suud tarafından kurulmuştur.",
+              "startSec": 6717,
+              "distractors": [
+                "Standard Oil",
+                "Shell",
+                "British Petroleum"
+              ]
+            },
+            {
+              "on": "Günümüzde de devam eden Filistin sorununun başlangıcı olarak kabul edilen ve 1917 yılında Filistin'e Yahudi göçüne izin veren belge hangisidir?",
+              "arka": "Balfour Deklarasyonu'dur. Dönemin İngiltere Dışişleri Bakanı Arthur Balfour tarafından yayımlanmıştır.",
+              "startSec": 6976,
+              "distractors": [
+                "Sykes-Picot Antlaşması",
+                "San Remo Kararları",
+                "McMahon Antlaşması"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tar-cagdas-xx-yy-2",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - XX. Yüzyıl Başlarında Dünya II (1918-1939)",
+          "youtubeId": "1Ew0HqMQpyQ",
+          "startSec": 28,
+          "notlar": "- Uzak Doğu'da Yeni Bir Güç: Japonya ve Meiji Restorasyonu\n  • Japonya 1850'ye kadar (17. yüzyıldan itibaren) dış dünyaya kapalıydı ve yalnızca Nagazaki limanında Hollandalılara sınırlı ticaret imtiyazı tanınmıştı.\n  • Ülke derebeylik (feodalite) ile yönetiliyordu; adalardaki derebeylere Daimyo, aralarındaki en güçlü olan hem sivil idareci hem başkomutana Şogun, geleneksel Japon imparatoruna ise Mikado denirdi.\n  • 1840'larda ABD'nin ticari ve askeri baskısıyla Şogunluk taviz verince geleneksel kesim Mikado'yu destekledi.\n  • 1867'de tahta geçen İmparator Mutsuhito ülkedeki derebeylikleri kaldırarak merkezi bir devlet kurdu ve aydınların desteğiyle Batı tarzı yenilikleri içeren Meiji Restorasyonu'nu (Meiji = Aydınlanma Çağı) başlattı.\n  • Meiji Restorasyonu'nun temel hedefi güçlü ordusu olan zengin bir ülke yaratmaktı; sonrasında Japonya Çin ve Kore'yi hedef alarak Asya Asyalılarındır (Asya Japonlarındır) politikasını izledi ve 1904-1905'te Rusya'yı yendi.\n  • Yapılan başlıca yenilikler (Atatürk inkılaplarıyla paraleldir): Batı tarzı hükümet kuruldu, Prusya (Alman) tarzı anayasa yapıldı, Avrupa'ya öğrenciler gönderildi, 1871'de ilk gazete yayımlandı ve ilk demir yolu yapıldı, ilköğretim kız çocuklarını da kapsayacak şekilde zorunlu hale getirildi, kılık kıyafet inkılabı gerçekleştirildi, çağdaş bankacılık sistemi kuruldu, İngiltere donanması örnek alınarak Japon donanması kuruldu (bu dönemde Japonları en çok İngilizler destekledi), dışarıdan modern silahlar ve Prusya'dan askeri uzmanlar getirildi, ağır sanayi/demir-çelik/gemi yapımcılığı geliştirildi ve geleneksel Japon takvimi Şinto yerine Miladi takvime geçildi.\n  • Sınav Tuzağı ve İstisna: Japonya'da Atatürk inkılaplarından farklı olarak harf inkılabı (harf devrimi) yapılmamıştır; Japonlar kendi alfabelerini kullanmaya devam etmiştir.\n- 1929 Dünya Ekonomik Krizi (Kara Perşembe)\n  • I. Dünya Savaşı sonrası 1920'lerde ABD'de üretim ve istihdamın yükselmesiyle insanların kendilerini zengin hissettiği döneme Kükreyen 20'ler adı verildi.\n  • Krizin Nedenleri: I. Dünya Savaşı'nın getirdiği ekonomik zorluklar ve ABD'nin savaşta diğer devletlere verdiği kredileri geri alamaması, ABD ekonomisinin yaklaşık 200 holding tarafından idare edilmesi (birinin çöküşünün domino etkisi yaratması), savaş sonrası iyimser havanın ABD borsasını suni şekilde yükseltmesi ve borsa manipülasyonları, ABD'deki düzensiz bankacılık sistemi nedeniyle verilen kredilerin geri alınamaması, İngiltere para birimi poundun aşırı değer kazanmasıyla ihracatın düşmesi, Almanya'nın Versay Antlaşması gereği 33 milyar dolar savaş tazminatı ödemek için karşılıksız para basmasının hiperenflasyona yol açması ve ABD yönetiminin krizi önleyici tedbirler almaması.\n  • Krizin Başlangıcı: 3 Ekim 1929'da ABD borsasında şirket hisse senetlerinin düşmesiyle başladı; 24 Ekim 1929 Perşembe günü borsa dibe vurdu ve tarihe Kara Perşembe olarak geçti.\n  • Krizin Sonuçları: ABD borsasında 4.2 milyar dolar yok oldu, çok sayıda banka ile 200 holding battı ve binlerce insanın mal varlığı eridi, ülkelerde açlık ve kıtlık başladı, ticarette takas usulüne geri dönüldü, insanların ruh sağlıkları bozuldu (psikoloji bilimi önem kazandı), dünyadaki inşaat ve madencilik faaliyetleri durdu, dünya genelinde 50 milyon insan işsiz kaldı ve dünya ticaret hacmi %65 oranında azaldı.\n  • Kriz Karşısında ABD ve SSCB: Kriz başladığında ABD Başkanı Hoover idi ve Hoover Moratoryumu ilan edildi; 1932 seçimlerini kazanan Roosevelt ise New Deal adlı ekonomik politikayı hayata geçirdi. Kriz en çok sanayileşmiş ve özel sektörü olan devletleri vururken, komünizm nedeniyle özel sektörü bulunmayan Sovyet Rusya (SSCB) en az etkilenen devlet oldu.\n  • Türkiye'nin Krize Karşı Aldığı Önlemler: Karma ekonomi bırakılarak korumacı ve devletçi iktisat politikalarına (Devletçilik ilkesine) geçildi, ithalatta kısıtlamalar uygulanıp gümrük vergileri yükseltildi, yerli malı kullanımı devlet tarafından teşvik edildi (Yerli Malları Haftası kutlanmaya başlandı), Milli İktisat ve Tasarruf Cemiyeti kuruldu, malımı sattığım devletten mal alırım prensibi olan Clearing (kliring) sistemine geçildi ve Lozan'da çözülen Osmanlı dış borçları meselesi Fransa ile yeniden gündeme getirilip borç miktarı düşürüldü ve taksitler yayıldı.\n- İki Savaş Arası Dönemde Avrupa'da Barış Çabaları (1918-1939)\n  • Milletler Cemiyeti (Cemiyet-i Akvam): I. Dünya Savaşı sonrası barış çabaları ABD önderliğinde başlatıldı ve 32 devletin katılımıyla toplanan Paris Barış Konferansı'nda uluslararası bir teşkilat kurulmasına karar verildi. 10 Ocak 1920 tarihinde merkezi İsviçre'nin Cenevre kenti olmak üzere kuruldu. Fikrini ABD ortaya atmasına rağmen Monroe Doktrini nedeniyle ABD Senatosu üyeliği reddetti; Türkiye ise 12 yıl sonra İspanya'nın önerisiyle üye oldu.\n  • Locarno Antlaşması (1925): Uluslararası barışı korumak ve dışlanmış Almanya'yı yeniden uluslararası iş birliğine dahil etmek amacıyla Almanya, İtalya, İngiltere, Belçika, Polonya, Fransa ve Çekoslovakya arasında İsviçre'nin Locarno kentinde imzalandı. Almanya sınır komşularına saldırmama garantisi verdi ancak Polonya'ya garanti vermedi (II. Dünya Savaşı da Almanya'nın Polonya'ya saldırısıyla başladı); bu antlaşmadan kısa süre sonra Almanya Milletler Cemiyeti'ne üye oldu. Türkiye Almanya ile sınır komşusu olmadığı için Locarno Antlaşması'nda yer almamıştır.\n  • Briand-Kellogg Paktı (Kellogg Paktı - 1928): 1928 yılında Paris'te ABD, İngiltere, Fransa, İtalya, Japonya, Çekoslovakya, Belçika, Almanya ve Polonya tarafından imzalandı; aynı yıl SSCB (Litvinov Paktı sonrasında) ve Türkiye de pakta dahil oldu. Paktın en önemli kararı savunmaya dayanmayan savaşın kanun dışı sayılmasıdır. Türkiye Milletler Cemiyeti'nde ve Kellogg Paktı'nda vardır, Locarno Antlaşması'nda yoktur.\n- İki Savaş Arası Dönemde Bilimsel, Kültürel ve Sanatsal Gelişmeler (1918-1939)\n  • Bilim, Teknoloji ve Tıp: Petrol ve elektrik evlere girdi, taşıt üretimi arttı ve uluslararası yolcu uçakları faaliyete geçti; C vitamini keşfedildi, insülin elde edildi, elektron mikroskobu bulundu ve DDT adıyla ilk kez böcek ilaçlaması yapıldı; verem (tüberküloz) tedavisi için BCG aşısı, Alexander Fleming tarafından da penisilin bulundu; Albert Einstein izafiyet teorisiyle bilim dünyasında çığır açtı.\n  • Mimari, Basın, Sanat, Edebiyat ve Düşünce: Bauhaus şehir planlaması ortaya çıktı, ABD'de Empire State Building yapıldı ve gökdelenler arttı; konuşan basın olarak adlandırılan radyo kullanımı yaygınlaştı; çizgi film endüstrisi oluştu ve sinema sektörü gelişti (Charlie Chaplin Şarlo karakteriyle Modern Zamanlar ve Büyük Diktatör filmlerinde oynadı); psikoloji önem kazandı, varoluşçuluk ve fenomenoloji akımları ortaya çıktı; geleneksel tarih yazıcılığı yerine yerel, sosyal, ekonomik ve medeniyet tarihi gelişti; John Steinbeck 1929 Dünya Ekonomik Krizi'ni yansıtan Gazap Üzümleri eserini yazdı; sürrealizm, ekspresyonizm ve kübizm akımları ortaya çıktı, ABD'de başlayan caz müziği tüm Avrupa'ya yayıldı.\n  • Kübizmin kurucularından Pablo Picasso, 1937 yılında Alman hava kuvvetlerinin İspanya'nın Guernica kasabasını bombalamasını anlattığı Guernica tablosunu yaptı (Alman generalin sorusuna \"Hayır, bu resmi siz yaptınız\" cevabını vermiştir).\n  • Sınav Tuzağı (Bu Dönemde Olmayanlar): Uzay yarışları, uzaya uydu gönderilmesi, aya çıkma ve internet icadı iki savaş arası dönemde değil, Soğuk Savaş döneminde gerçekleşmiştir.",
+          "kartlar": [
+            {
+              "on": "Japonya'da 1867 yılında tahta geçerek derebeylikleri kaldıran ve Meiji Restorasyonu'nu başlatan imparator kimdir?",
+              "arka": "İmparator Mutsuhito'dur. Mikado lakabını taşıyan Mutsuhito, aydınların desteğiyle Batı tarzı yenilikler yaparak merkezi bir devlet kurmuştur.",
+              "startSec": 1350,
+              "distractors": [
+                "İmparator Hirohito",
+                "Şogun Tokugawa",
+                "Başkan James Monroe"
+              ]
+            },
+            {
+              "on": "Meiji Restorasyonu öncesinde Japonya'da adalardaki derebeylere ve bu derebeyler arasındaki en güçlü başkomutana sırasıyla hangi unvanlar verilirdi?",
+              "arka": "Derebeylere Daimyo, en güçlü başkomutana ise Şogun denirdi. Şogun hem sivil idareci hem başkomutan olarak imparator Mikado'dan bile daha güçlü konumdaydı.",
+              "startSec": 230,
+              "distractors": [
+                "Mikado ve Korbaşı",
+                "Samuray ve Nepman",
+                "Kolhoz ve Daimyo"
+              ]
+            },
+            {
+              "on": "Japonya'da gerçekleştirilen Meiji Restorasyonu yenilikleri ile Atatürk inkılapları karşılaştırıldığında Japonya'da yapılmayan temel inkılap hangisidir?",
+              "arka": "Harf inkılabı yapılmamıştır. Japonlar Batı tarzı anayasa, kılık kıyafet, Miladi takvim ve zorunlu ilköğretim gibi yenilikleri uygulamış ancak kendi alfabelerini korumuştur.",
+              "startSec": 1725,
+              "distractors": [
+                "Miladi takvime geçilmesi",
+                "Kılık kıyafet inkılabı yapılması",
+                "Zorunlu ilköğretim getirilmesi"
+              ]
+            },
+            {
+              "on": "Meiji Restorasyonu döneminde Japonya'da orduyu modernize etmek için uzman getirilen ve anayasası örnek alınan devlet hangisidir?",
+              "arka": "Prusya'dır (Almanya). Japon donanması kurulurken ise İngiltere donanması örnek alınmıştır.",
+              "startSec": 1539,
+              "distractors": [
+                "İtalya",
+                "Fransa",
+                "Sovyet Rusya"
+              ]
+            },
+            {
+              "on": "1920'li yıllarda ABD'de üretim ve istihdamın yükselmesiyle insanların kendilerini zengin hissettiği iyimser döneme ne ad verilmiştir?",
+              "arka": "Kükreyen 20'ler adı verilmiştir. Bu suni yükseliş 1929 yılında New York borsasının çökmesiyle sona ermiştir.",
+              "startSec": 3090,
+              "distractors": [
+                "New Deal Dönemi",
+                "Kara Perşembe",
+                "Takrir-i Sükun Dönemi"
+              ]
+            },
+            {
+              "on": "1929 Dünya Ekonomik Krizi hangi ülkede ve hangi olayla başlamıştır?",
+              "arka": "ABD'de borsadaki şirketlerin hisse senetlerinin düşmesiyle başlamıştır. 24 Ekim 1929 Perşembe günü borsanın dibe vurması tarihe Kara Perşembe olarak geçmiştir.",
+              "startSec": 3164,
+              "distractors": [
+                "İngiltere'de poundun değer kaybetmesiyle",
+                "Almanya'da karşılıksız para basılmasıyla",
+                "Fransa'da bankaların iflas etmesiyle"
+              ]
+            },
+            {
+              "on": "1929 Dünya Ekonomik Krizi sırasında ve sonrasında ABD'de New Deal adlı yeni ekonomik politikayı hayata geçiren başkan kimdir?",
+              "arka": "Franklin D. Roosevelt'tir. Krizin çıktığı 1929 yılında ise görevde önlem almayan Başkan Herbert Hoover bulunmaktaydı.",
+              "startSec": 3496,
+              "distractors": [
+                "Herbert Hoover",
+                "Woodrow Wilson",
+                "James Monroe"
+              ]
+            },
+            {
+              "on": "1929 Dünya Ekonomik Krizi en çok sanayileşmiş devletleri vururken bu krizden en az etkilenen devlet hangisi olmuştur?",
+              "arka": "Sovyet Rusya (SSCB) olmuştur. Komünizm nedeniyle özel sektörü ve borsası bulunmadığı için krizden en az etkilenen ülke olmuştur.",
+              "startSec": 3517,
+              "distractors": [
+                "Almanya",
+                "İngiltere",
+                "Fransa"
+              ]
+            },
+            {
+              "on": "Türkiye'nin 1929 Dünya Ekonomik Krizi sonrasında uygulamaya koyduğu \"malımı sattığım devletten mal alırım\" prensibine dayalı ticaret sisteminin adı nedir?",
+              "arka": "Clearing (kliring) sistemidir. Bu sistemle döviz çıkışı önlenerek ülkeler arası takas temelli ticaret hedeflenmiştir.",
+              "startSec": 3643,
+              "distractors": [
+                "Litvinov Paktı",
+                "Hoover Moratoryumu",
+                "NEP Politikası"
+              ]
+            },
+            {
+              "on": "Türkiye 1929 Dünya Ekonomik Krizi sonrasında karma ekonomiyi bırakarak Atatürk ilkelerinden hangisini tam anlamıyla uygulamaya başlamıştır?",
+              "arka": "Devletçilik ilkesini uygulamaya başlamıştır. Ayrıca tasarruf ve yerli malı kullanımını teşvik etmek amacıyla Milli İktisat ve Tasarruf Cemiyeti kurulmuştur.",
+              "startSec": 2563,
+              "distractors": [
+                "Liberalizm",
+                "Laiklik",
+                "Cumhuriyetçilik"
+              ]
+            },
+            {
+              "on": "1929 Dünya Ekonomik Krizi nedeniyle Türkiye'de tasarruf bilincini yaymak ve yerli malı kullanımını teşvik etmek amacıyla kurulan cemiyet hangisidir?",
+              "arka": "Milli İktisat ve Tasarruf Cemiyeti'dir. Bu dönemde Yerli Malları Haftası da kutlanmaya başlanmıştır.",
+              "startSec": 3619,
+              "distractors": [
+                "Türk Tarihi Tetkik Cemiyeti",
+                "Vatan ve Hürriyet Cemiyeti",
+                "Cemiyet-i Akvam"
+              ]
+            },
+            {
+              "on": "10 Ocak 1920 tarihinde merkezi Cenevre olmak üzere kurulan ve fikrini ABD ortaya atmasına rağmen ABD'nin üye olmadığı uluslararası kuruluş hangisidir?",
+              "arka": "Milletler Cemiyeti'dir (Cemiyet-i Akvam). Türkiye bu kuruluşa 12 yıl sonra İspanya'nın önerisiyle üye olmuştur.",
+              "startSec": 4443,
+              "distractors": [
+                "Locarno Paktı",
+                "Briand-Kellogg Paktı",
+                "Birleşmiş Milletler"
+              ]
+            },
+            {
+              "on": "Almanya'yı yeniden uluslararası iş birliğine dahil etmek amacıyla 1925 yılında imzalanan ve Türkiye'nin taraf olmadığı barış antlaşması hangisidir?",
+              "arka": "Locarno Antlaşması'dır. Türkiye'nin Almanya ile sınır komşuluğu olmadığı için bu antlaşmada yer almamıştır.",
+              "startSec": 4524,
+              "distractors": [
+                "Briand-Kellogg Paktı",
+                "Litvinov Paktı",
+                "Montrö Boğazlar Sözleşmesi"
+              ]
+            },
+            {
+              "on": "1925 Locarno Antlaşması'nda Almanya sınır komşularına saldırmama garantisi vermesine rağmen hangi komşusuna bu garantiyi vermemiştir?",
+              "arka": "Polonya'ya garanti vermemiştir. Almanya zaten II. Dünya Savaşı'nı da Polonya'ya saldırarak başlatmıştır.",
+              "startSec": 4285,
+              "distractors": [
+                "Fransa",
+                "Belçika",
+                "Çekoslovakya"
+              ]
+            },
+            {
+              "on": "1928 yılında Paris'te imzalanan ve Türkiye ile SSCB'nin de aynı yıl katıldığı hangi antlaşma ile savunmaya dayanmayan savaş kanun dışı sayılmıştır?",
+              "arka": "Briand-Kellogg Paktı'dır (Kellogg Paktı). Türkiye ve SSCB bu pakta katılmadan önce kendi aralarında Litvinov Paktı'nı imzalamıştır.",
+              "startSec": 4821,
+              "distractors": [
+                "Locarno Antlaşması",
+                "Paris Barış Konferansı",
+                "Sadabat Paktı"
+              ]
+            },
+            {
+              "on": "İki savaş arası dönemde (1918-1939) \"konuşan basın\" ifadesiyle adlandırılan ve kullanımı hızla yaygınlaşan iletişim aracı hangisidir?",
+              "arka": "Radyodur. İnternet ve uydu teknolojisi ise bu dönemde değil, Soğuk Savaş döneminde ortaya çıkmıştır.",
+              "startSec": 5242,
+              "distractors": [
+                "Televizyon",
+                "İnternet",
+                "Telgraf"
+              ]
+            },
+            {
+              "on": "İki savaş arası dönemde tıp alanında penisilini bularak çığır açan bilim insanı kimdir?",
+              "arka": "Alexander Fleming'dir. Aynı dönemde Albert Einstein izafiyet teorisini ortaya koymuş ve vereme karşı BCG aşısı bulunmuştur.",
+              "startSec": 5324,
+              "distractors": [
+                "Albert Einstein",
+                "John Steinbeck",
+                "Herbert Hoover"
+              ]
+            },
+            {
+              "on": "1929 Dünya Ekonomik Krizi'nin insanlar ve toplum üzerindeki etkilerini anlatan Gazap Üzümleri adlı eserin yazarı kimdir?",
+              "arka": "John Steinbeck'tir. Yazarın Türkiye'de daha çok bilinen eseri Fareler ve İnsanlar olmasına rağmen 1929 krizini anlatan ve sınavlarda sorulan eseri Gazap Üzümleri'dir.",
+              "startSec": 5382,
+              "distractors": [
+                "Pablo Picasso",
+                "Charlie Chaplin",
+                "Alexander Fleming"
+              ]
+            },
+            {
+              "on": "Kübizmin kurucularından olan ve 1937 yılında Alman hava kuvvetlerinin İspanya İç Savaşı'ndaki bombardımanını anlattığı Guernica tablosunu yapan ressam kimdir?",
+              "arka": "Pablo Picasso'dur. Tabloyu gören bir Alman generalin \"Bu resmi siz mi yaptınız?\" sorusuna \"Hayır, siz yaptınız\" cevabını vermiştir.",
+              "startSec": 5742,
+              "distractors": [
+                "Charlie Chaplin",
+                "İbrahim Çallı",
+                "Albert Einstein"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "tar-cagdas-ii-dunya-savasi",
+          "ad": "Çağdaş Türk ve Dünya Tarihi - II. Dünya Savaşı (1939-1945)",
+          "youtubeId": "aLc13KaWT9E",
+          "startSec": 462,
+          "notlar": "- Savaş Öncesi Totaliter Rejimler ve Yayılmacı Politikalar\n  • İtalya (Faşizm): Lideri Duçe lakaplı Benito Mussolini'dir. Faşist Parti'nin destekçilerine Kara Gömlekliler denir; işçi grevine destek için Napoli'den Roma'ya yürüyüşle hükümeti düşürüp başa geçmiştir.\n  • Mussolini'nin hedefleri ve sözleri: Roma İmparatorluğu'nu yeniden kurmak ve Akdeniz'i ele geçirmek amacıyla Mare Nostrum (Bizim Deniz) politikasını izlemiştir. Ünlü Scala Nutku'nda devleti öne çıkarmış, \"Sürekli barış ne mümkün ne faydalıdır, sadece savaş insan enerjisini en yüksek gerilimde tutar\" demiştir.\n  • İtalya'nın savaş öncesi hamleleri: Fiume'yi aldı, Yunanistan'dan Korfu Adası'nı aldı, Arnavutluk üzerinde nüfuz kurdu, Habeşistan'ı (Etiyopya) işgal etti (İngilizlerin Mısır'daki konumunu tehdit etti) ve Locarno Antlaşması'nı sarstı.\n  • Almanya (Nazizm): Nasyonal Sosyalist İşçi Partisi'nin (Nazi) lideri Führer unvanlı Adolf Hitler'dir; destekçilerine Kahverengi Gömlekliler denir. Gestapo adlı polis ve istihbarat teşkilatı kuruldu; çingeneler, komünistler, Yahudiler ve engelliler hedef alındı. 10-13 Kasım 1938'de Yahudilere yönelik Kristal Gece saldırıları yaşandı.\n  • Almanya'nın dış politikası: Versay Antlaşması'nı tanımadı; Locarno'dan, silahsızlanma konferansından ve Milletler Cemiyeti'nden çekildi. Temel politikası Hayat Sahası'dır (\"Bugünkü Nasyonal Sosyalist akım onu bugünkü dar yurdundan çıkarıp yeni topraklara doğru yürütmek cesaretini göstermek zorundadır\").\n  • Almanya'nın savaş öncesi aldığı yerler: Saar, Ren (1936), Avusturya'nın ilhakı (Almanca adı Anschluss), Çekoslovakya'nın Südetler bölgesi ve ardından Çekoslovakya'nın tamamı.\n  • Münih Konferansı (1938): İngiltere Başbakanı Neville Chamberlain'in önerisiyle Almanya, Fransa, İtalya ve İngiltere arasında toplandı. Amaç Almanya'yı yatıştırarak (Yatıştırma Politikası) ikinci bir dünya savaşını önlemekti; Südetler verildi ancak Hitler Çekoslovakya'nın tamamını işgal edince politika çöktü.\n  • İspanya İç Savaşı (1936-1939): 1923'te askeri darbe yaşanmıştı. 1936'da Cumhuriyetçiler ile Milliyetçiler arasında 3 yıl süren iç savaşı Almanya ve İtalya'nın desteklediği General Franco kazandı. Alman hava kuvvetlerinin Guernica kasabasını bombalaması üzerine Pablo Picasso Guernica tablosunu yaptı.\n  • Japonya: İmparator Hirohito döneminde \"Asya Asyalılarındır\" ve \"Yeni Düzen\" politikalarını izledi. Savaş öncesi Mançurya'yı, Kore'yi ve Orta/Doğu Çin'i işgal etti.\n  • Savaş Öncesi Paktlar: Berlin-Roma Mihveri (1936, Almanya-İtalya), Berlin-Tokyo Mihveri (1936, Almanya-Japonya), Anti-Komintern Pakt (Almanya-İtalya-Japonya, SSCB'ye karşı) ve Çelik Pakt (1939, Almanya-İtalya askeri ittifakı).\n- II. Dünya Savaşı'nın Nedenleri ve Tarafları\n  • Savaşın nedenleri: Versay Antlaşması'nın ağır koşullarından duyulan rahatsızlık, SSCB'nin Brest-Litovsk ile kaybettiği toprakları geri almak ve komünizmi yaymak istemesi, İtalya'nın Avrupa siyasetinde etkin rol alma isteği, Almanya ve İtalya'da totaliter rejimlerin kurulması, Japonya'nın Uzak Doğu ve Pasifik'te İngiltere-ABD baskısında olması, Fransa'nın Almanya kaynaklı güvenlik endişesi ve 1929 Dünya Ekonomik Krizi'nin yarattığı sorunlar.\n  • Sınav tuzağı: Alsas-Loren sorunu, Avusturya-Macaristan'ın Balkan politikası ve klasik hammadde-sömürge yarışı I. Dünya Savaşı'nın nedenleridir; II. Dünya Savaşı nedenleri arasında değildir.\n  • Taraflar: Mihver Devletler (Almanya, İtalya, Japonya) ve Müttefik Devletler (İngiltere, Fransa, SSCB, ABD). SSCB ve ABD savaşa sonradan dahil olmuştur.\n- Savaşın Başlaması ve Cepheler (1939-1945)\n  • Başlangıç: Almanya, Versay ile serbest statüde olan Polonya'nın Danzig limanını istedi; verilmeyince 23 Ağustos 1939'da SSCB ile Saldırmazlık Antlaşması imzaladı ve 1 Eylül 1939'da Polonya'ya saldırarak savaşı başlattı. Polonya Almanya ile SSCB arasında paylaşıldı; SSCB ayrıca Estonya, Letonya ve Litvanya'yı işgal etti.\n  • Genel seyir: 1939-1942 arası Mihverler, 1942'den 1945'e kadar Müttefikler üstündür. Savaş Avrupa, Kuzey Afrika ve Uzak Doğu (Pasifik) olmak üzere 3 cephede geçmiştir.\n  • Avrupa Cephesi - Yıldırım Harekatı: Almanya Yıldırım Harekatı ile Danimarka, Norveç, Belçika, Hollanda, Lüksemburg ve Fransa'yı işgal etti (Baltık ülkeleri Almanya değil SSCB işgalidir).\n  • Fransa'nın düşüşü: Fransa'nın Alman saldırısını durdurmak için yaptığı Maginot Hattı'nı Almanlar Belçika üzerinden arkadan dolaşarak boşa çıkardı. İşgal bölgesinde Almanya'ya bağlı Vichy Hükümeti kuruldu.\n  • İngiltere (Kartal Hücumu): Alman hava kuvvetleri Londra'yı bombaladı ancak olumsuz hava koşulları ve İngiliz hava savunması nedeniyle başarısız oldu.\n  • SSCB (Barbarossa Harekatı - 23 Haziran 1941): Saldırmazlık antlaşmasını bozan Almanya, Kafkaslar üzerinden İran'a geçip petrol kaynaklarını almak için SSCB'ye saldırdı. Kırım ve Maykop petrol bölgesi düştü, SSCB'nin kömür ve elektrik kaynaklarının yarısı ele geçirildi ancak Alman orduları Stalingrad'ta durduruldu.\n  • Kuzey Afrika Cephesi: İtalya ve Almanya, İngiltere kontrolündeki Mısır'a saldırdı ancak savaşı İngiltere kazandı.\n  • Uzak Doğu (Pasifik) Cephesi: ABD savaşa girmeden önce Ödünç Verme ve Kiralama Yasası'nı çıkardı ve 14 Ağustos 1941'de İngiltere ile Atlantik Bildirisi'ni yayımladı. Atlantik Bildirisi Wilson İlkelerine benzer; Birleşmiş Milletler'in kurulması fikri ilk defa burada ortaya çıkmıştır.\n  • Pearl Harbor Baskını (7 Aralık 1941): Japonya, Komutan Yamamoto liderliğinde Honolulu Adası'ndaki ABD Pasifik üssü Pearl Harbor'a baskın düzenledi. Bu saldırı üzerine ABD savaşa girdi (Monroe Doktrini son buldu). ABD ile Japonya arasındaki Midway, Leyte ve Mercan Deniz Savaşlarını ABD kazandı.\n- Konferanslar ve Savaşın Sona Ermesi\n  • Kazablanka Konferansı (1943): ABD, SSCB ve İngiltere arasında toplandı. Mihver devletlerin kayıtsız şartsız teslim alınması kararı alındı (savaşın süresini uzattı) ve Japonya ile mücadele ABD'ye bırakıldı.\n  • Quebec (Kebek) Konferansı (1944): Alman işgalindeki Fransa'yı kurtarmak için harekat kararı alındı. General Dwight Eisenhower komutasındaki Normandiya Çıkarması ile Fransa kurtarıldı. Önce İtalya saf dışı bırakıldı (Mussolini asıldı), ardından 4 müttefik Berlin'e girdi, Hitler intihar etti ve Avrupa'da savaş bitti.\n  • Yalta Konferansı (Şubat 1945): Roosevelt (ABD), Churchill (İngiltere) ve Stalin (SSCB) katıldı. Almanya'nın 4 işgal bölgesine ayrılması, Polonya'da özgür seçimler, savaş suçlularının yargılanması, Boğazlarda Rusya lehine değişiklikler ve Birleşmiş Milletler'in kurulması kararı alındı. BM'ye kurucu üye olmak için Almanya ve Japonya'ya savaş ilan etme şartı getirildi.\n  • San Francisco Konferansı (1945): Birleşmiş Milletler (BM) resmi olarak kuruldu (merkezi New York) ve Türkiye kurucu üye oldu. BM Güvenlik Konseyi veto hakkına sahip 5 üyeden (FIRÇA: Fransa, İngiltere, Rusya, Çin, ABD) oluşur. BM fikrini ilk ortaya atan Türk İslam filozofu Farabi, BM kavramını ilk kullanan ise ABD Başkanı Roosevelt'tir.\n  • Potsdam Konferansı (Temmuz 1945): ABD, SSCB ve İngiltere son kez bir araya geldi. Almanya ve Avusturya'nın 4 işgal bölgesine ayrılması, Nazi liderlerinin uluslararası savaş suçları mahkemesinde yargılanması, İtalya ile yapılacak barışa öncelik verilmesi (halk istemediği için hafif koşullar), Fransa'nın Alsas-Loren'i ve Çekoslovakya'nın Südetler bölgesini geri alması kararlaştırıldı.\n  • Savaşın Bitimi: ABD'nin Hiroşima ve Nagazaki kentlerine atom bombası atmasıyla Japonya teslim oldu ve II. Dünya Savaşı sona erdi.\n- Savaşın Sonuçları\n  • Yaklaşık 60 milyon insan hayatını kaybetti; en çok kaybı 22 milyonla SSCB verdi (ardından Çin ve Almanya).\n  • ABD ve SSCB süper güç oldu; aralarında Soğuk Savaş dönemi başladı.\n  • Faşizm ve Nazizm tasfiye edildi; Nazi liderleri Nürnberg Mahkemelerinde yargılandı.\n  • Almanya (Doğu/Demokratik Almanya ve Batı/Federal Almanya), Kore (Kuzey-Güney) ve Vietnam (Kuzey-Güney) ikiye ayrıldı; sonradan Berlin Duvarı inşa edildi.\n  • Asya, Afrika ve Orta Doğu'da sömürgecilik tasfiye olmaya başladı; Hindistan, Pakistan, Endonezya ve İsrail gibi yeni devletler kuruldu.\n  • Yıkılan ülkelerin imarı ve finansmanı için 45 ülkenin imzasıyla \"İkiz Kardeşler\" (Bretton Woods) olarak adlandırılan Dünya Bankası (Uluslararası İmar ve Kalkınma Bankası) ve IMF (Uluslararası Para Fonu, merkezi Washington) kuruldu.\n  • 1947'de dünyanın ilk bilgisayarı ENIAC bulundu; cep denizaltıları, bombardıman uçakları, radar sistemleri ve güdümlü füzeler gelişti.\n  • 9 Aralık 1948'de Soykırım Suçunun Önlenmesi Sözleşmesi kabul edildi; 10 Aralık 1948'de İnsan Hakları Evrensel Beyannamesi yayımlandı. ABD Başkanı Roosevelt'in eşi Eleanor Roosevelt bu beyannameyi \"tüm insanlığın Magna Carta'sı\" olarak nitelendirdi.",
+          "kartlar": [
+            {
+              "on": "İtalya'da Benito Mussolini liderliğindeki Faşist Parti'nin Napoli'den Roma'ya yürüyerek hükümeti düşüren destekçilerine ne ad verilir?",
+              "arka": "Kara Gömlekliler adı verilir. İşçi grevine destek vererek koalisyonun dağılmasını ve Mussolini'nin başbakanlığa getirilmesini sağlamışlardır.",
+              "startSec": 663,
+              "distractors": [
+                "Kahverengi Gömlekliler",
+                "Gestapo",
+                "Kızıl Ordu"
+              ]
+            },
+            {
+              "on": "İtalya'da Benito Mussolini'nin Akdeniz'in tamamını ele geçirerek Roma İmparatorluğu'nu yeniden kurma hedefine verdiği ad nedir?",
+              "arka": "Mare Nostrum (Bizim Deniz) politikasıdır. Bu politika kapsamında İtalya savaş öncesinde Korfu Adası ve Habeşistan gibi yerleri işgal etmiştir.",
+              "startSec": 856,
+              "distractors": [
+                "Hayat Sahası",
+                "Yatıştırma Politikası",
+                "Yeni Düzen"
+              ]
+            },
+            {
+              "on": "Mussolini'nin bireyi önemsizleştirip devleti öne çıkardığı ve \"Sürekli barış ne mümkün ne faydalıdır\" sözünü söylediği ünlü konuşması hangisidir?",
+              "arka": "Scala Nutku'dur. Bu konuşma İtalya'nın saldırgan bir dış politika izleyeceğinin açık göstergesi olmuştur.",
+              "startSec": 947,
+              "distractors": [
+                "Atlantik Bildirisi",
+                "Hohenzollern Nutku",
+                "Bursa Nutku"
+              ]
+            },
+            {
+              "on": "İtalya, Almanya ve Japonya'nın II. Dünya Savaşı öncesinde işgal ettikleri kritik bölgeler sırasıyla hangileridir?",
+              "arka": "İtalya Habeşistan'ı, Almanya Ren bölgesini, Japonya ise Mançurya'yı işgal etmiştir. Korfu Adası'nı işgal eden devlet ise Japonya değil İtalya'dır.",
+              "startSec": 3131,
+              "distractors": [
+                "İtalya Ren'i, Almanya Mançurya'yı, Japonya Habeşistan'ı",
+                "İtalya Mançurya'yı, Almanya Korfu'yu, Japonya Ren'i",
+                "İtalya Südetler'i, Almanya Habeşistan'ı, Japonya Avusturya'yı"
+              ]
+            },
+            {
+              "on": "Almanya'da Adolf Hitler döneminde kurulan ve muhalifleri, Yahudileri, komünistleri ve çingeneleri tespit edip kamplara gönderen polis ve istihbarat teşkilatı hangisidir?",
+              "arka": "Gestapo'dur. Nazi rejiminin iç disiplinini sağlamak ve azınlıkları tasfiye etmek amacıyla kullanılmıştır.",
+              "startSec": 2192,
+              "distractors": [
+                "Kara Gömlekliler",
+                "Vichy",
+                "ENIAC"
+              ]
+            },
+            {
+              "on": "Almanya'da 10-13 Kasım 1938 tarihlerinde Yahudilerin ev ve iş yerlerinin camlarının kırılıp yağmalandığı olay tarihe ne adla geçmiştir?",
+              "arka": "Kristal Gece olarak geçmiştir. Kırılan camların sabahın ilk ışıklarıyla parlaması nedeniyle bu isim verilmiştir.",
+              "startSec": 2286,
+              "distractors": [
+                "Kara Perşembe",
+                "Kanlı Pazar",
+                "Kartal Hücumu"
+              ]
+            },
+            {
+              "on": "Adolf Hitler'in \"Bugünkü Nasyonal Sosyalist akım onu bugünkü dar yurdundan çıkarıp yeni topraklara doğru yürütmek cesaretini göstermek zorundadır\" sözüyle ifade ettiği politika hangisidir?",
+              "arka": "Hayat Sahası (Lebensraum) politikasıdır. Almanya dışında yaşayan Almanların bulunduğu toprakların ilhak edilmesini amaçlar.",
+              "startSec": 2267,
+              "distractors": [
+                "Mare Nostrum",
+                "Asya Asyalılarındır",
+                "Yatıştırma Politikası"
+              ]
+            },
+            {
+              "on": "Almanya'nın II. Dünya Savaşı öncesinde Avusturya'yı ilhak ederek kendi topraklarına katmasına Almancada ne ad verilmiştir?",
+              "arka": "Anschluss adı verilmiştir. Almanya bunun dışında Saar, Ren ve Çekoslovakya'nın Südetler bölgesini de savaş öncesinde ele geçirmiştir.",
+              "startSec": 2557,
+              "distractors": [
+                "Blitzkrieg",
+                "Lebensraum",
+                "Brest-Litovsk"
+              ]
+            },
+            {
+              "on": "İngiltere Başbakanı Neville Chamberlain ile özdeşleşen ve 1938 Münih Konferansı'nda Almanya'ya Südetler bölgesinin verilmesiyle uygulanan politika hangisidir?",
+              "arka": "Yatıştırma Politikasıdır. Almanya'nın kısa süre sonra Çekoslovakya'nın tamamını işgal etmesiyle bu politika başarısız olmuştur.",
+              "startSec": 2510,
+              "distractors": [
+                "Yalnızlık Politikası",
+                "Çevreleme Politikası",
+                "Açık Kapı Politikası"
+              ]
+            },
+            {
+              "on": "1936-1939 İspanya İç Savaşı'nda Almanya ve İtalya'nın desteğini alarak Cumhuriyetçilere karşı savaşı kazanan milliyetçi lider kimdir?",
+              "arka": "General Franco'dur. Bu savaş sırasında Alman hava kuvvetlerinin Guernica kasabasını bombalaması Pablo Picasso'nun Guernica tablosuna konu olmuştur.",
+              "startSec": 2794,
+              "distractors": [
+                "Neville Chamberlain",
+                "İmparator Hirohito",
+                "Dwight Eisenhower"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı öncesinde Almanya ile İtalya'nın resmi olarak askeri ittifak kurduklarını açıkladıkları 1939 tarihli pakt hangisidir?",
+              "arka": "Çelik Pakt'tır. Bu pakta göre Almanya'ya yapılan her saldırı İtalya'ya, İtalya'ya yapılan her saldırı da Almanya'ya yapılmış sayılmıştır.",
+              "startSec": 3268,
+              "distractors": [
+                "Anti-Komintern Pakt",
+                "Locarno Antlaşması",
+                "Litvinov Paktı"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı hangi olayla ve hangi tarihte resmen başlamıştır?",
+              "arka": "Almanya'nın 1 Eylül 1939'da Polonya'ya saldırmasıyla başlamıştır. Almanya, Danzig limanının verilmemesi üzerine SSCB ile saldırmazlık antlaşması yapıp bu saldırıyı gerçekleştirmiştir.",
+              "startSec": 3634,
+              "distractors": [
+                "Almanya'nın 1938'de Südetler'i işgal etmesiyle",
+                "Japonya'nın 1941'de Pearl Harbor'a saldırmasıyla",
+                "Almanya'nın 1940'ta Fransa'yı işgal etmesiyle"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı'nın başlangıcında Polonya'yı kendi aralarında paylaşan iki devlet hangileridir?",
+              "arka": "Almanya ve SSCB'dir. SSCB aynı süreçte Baltık ülkeleri olan Estonya, Letonya ve Litvanya'yı da işgal etmiştir.",
+              "startSec": 4365,
+              "distractors": [
+                "Almanya ve İtalya",
+                "İngiltere ve Fransa",
+                "SSCB ve Japonya"
+              ]
+            },
+            {
+              "on": "Fransa'nın Alman saldırılarını engellemek amacıyla inşa ettiği ancak Almanların Belçika üzerinden arkadan dolaşarak boşa çıkardığı savunma hattının adı nedir?",
+              "arka": "Maginot Hattı'dır. Almanlar bu hattı Yıldırım Harekatı kapsamında aşarak Fransa'yı işgal etmiştir.",
+              "startSec": 4660,
+              "distractors": [
+                "Brüksel Hattı",
+                "Siegfried Hattı",
+                "Berlin Duvarı"
+              ]
+            },
+            {
+              "on": "Almanya'nın Fransa'yı işgal ettiği bölgelerde kendisine bağlı olarak kurduğu işbirlikçi hükümetin adı nedir?",
+              "arka": "Vichy Hükümeti'dir. Bu dönemde Fransa'nın savaştan çekilmesiyle İngiltere Avrupa'da bir süre tek başına kalmıştır.",
+              "startSec": 4490,
+              "distractors": [
+                "Weimar Hükümeti",
+                "Duma",
+                "Federal Almanya"
+              ]
+            },
+            {
+              "on": "Almanların İngiltere'ye karşı düzenledikleri ancak olumsuz hava koşulları ve İngiliz savunması nedeniyle başarısız oldukları hava harekatının adı nedir?",
+              "arka": "Kartal Hücumu'dur. Bu başarısızlığın ardından Hitler yönünü SSCB'ye çevirmiştir.",
+              "startSec": 5000,
+              "distractors": [
+                "Barbarossa Harekatı",
+                "Yıldırım Harekatı",
+                "Normandiya Çıkarması"
+              ]
+            },
+            {
+              "on": "Almanya'nın 23 Haziran 1941'de saldırmazlık antlaşmasını bozarak SSCB'ye karşı başlattığı büyük kara harekatının adı nedir ve Alman ilerleyişi nerede durdurulmuştur?",
+              "arka": "Barbarossa Harekatı'dır ve Alman orduları Stalingrad'ta durdurulmuştur. Stalingrad savunması savaşın kaderini müttefikler lehine değiştiren dönüm noktasıdır.",
+              "startSec": 5192,
+              "distractors": [
+                "Kartal Hücumu ve Moskova'da",
+                "Yıldırım Harekatı ve Leningrad'da",
+                "Normandiya Çıkarması ve Berlin'de"
+              ]
+            },
+            {
+              "on": "Japonya'nın 7 Aralık 1941'de ABD'nin Pasifik'teki üssüne düzenlediği ve ABD'nin II. Dünya Savaşı'na girmesine yol açan baskın hangisidir?",
+              "arka": "Pearl Harbor Baskını'dır. Komutan Yamamoto liderliğindeki bu kamikaze saldırısı ABD'nin Monroe Doktrini'ni terk etmesine neden olmuştur.",
+              "startSec": 5900,
+              "distractors": [
+                "Midway Deniz Savaşı",
+                "Leyte Deniz Savaşı",
+                "Mercan Deniz Savaşı"
+              ]
+            },
+            {
+              "on": "ABD ile İngiltere arasında 14 Ağustos 1941'de yayımlanan, Wilson İlkelerine benzeyen ve Birleşmiş Milletler'in kurulması fikrinin ilk kez ortaya çıktığı belge hangisidir?",
+              "arka": "Atlantik Bildirisi'dir. Bildiride savaştan sonra toprak kazanılmayacağı ve ulusların kendi geleceklerini tayin edeceği vurgulanmıştır.",
+              "startSec": 5850,
+              "distractors": [
+                "Yalta Bildirisi",
+                "San Francisco Şartı",
+                "İnsan Hakları Evrensel Beyannamesi"
+              ]
+            },
+            {
+              "on": "Birleşmiş Milletler'in kurulması fikri, kurulması kararı ve resmi olarak kurulması sırasıyla hangi gelişmelerde gerçekleşmiştir?",
+              "arka": "Fikri Atlantik Bildirisi'nde, kurulması kararı Yalta Konferansı'nda, resmi olarak kurulması ise San Francisco Konferansı'nda gerçekleşmiştir.",
+              "startSec": 7259,
+              "distractors": [
+                "Fikri Yalta'da, kararı Potsdam'da, kuruluşu San Francisco'da",
+                "Fikri Kazablanka'da, kararı Atlantik'te, kuruluşu Yalta'da",
+                "Fikri Münih'te, kararı Quebec'te, kuruluşu Potsdam'da"
+              ]
+            },
+            {
+              "on": "1943 yılında toplanan ve \"Mihver devletlerin kayıtsız şartsız teslim alınması\" kararının çıktığı konferans hangisidir?",
+              "arka": "Kazablanka Konferansı'dır. Bu karar savaşın uzamasına yol açmış ve Japonya ile mücadele ABD'ye bırakılmıştır.",
+              "startSec": 6457,
+              "distractors": [
+                "Quebec Konferansı",
+                "Yalta Konferansı",
+                "Potsdam Konferansı"
+              ]
+            },
+            {
+              "on": "Alman işgali altındaki Fransa'yı kurtarmak amacıyla harekat kararı alınan 1944 tarihli konferans hangisidir ve ardından yapılan çıkarmanın komutanı kimdir?",
+              "arka": "Quebec (Kebek) Konferansı'dır ve ardından yapılan Normandiya Çıkarması'nın komutanı Dwight Eisenhower'dır. Çıkarma sonucunda Fransa Alman işgalinden kurtarılmıştır.",
+              "startSec": 7057,
+              "distractors": [
+                "Yalta Konferansı ve Winston Churchill",
+                "Kazablanka Konferansı ve Douglas MacArthur",
+                "Potsdam Konferansı ve Harry Truman"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sonunda Müttefik liderlerin son kez bir araya geldiği ve Nazi liderlerinin uluslararası savaş suçları mahkemesinde yargılanmasına karar verilen konferans hangisidir?",
+              "arka": "Potsdam Konferansı'dır. Bu konferansta ayrıca Almanya ve Avusturya'nın dört işgal bölgesine ayrılması ve İtalya ile yapılacak barışa öncelik verilmesi kararlaştırılmıştır.",
+              "startSec": 7402,
+              "distractors": [
+                "Yalta Konferansı",
+                "San Francisco Konferansı",
+                "Kazablanka Konferansı"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sonunda Nazi partisi siyasi liderlerinin ve savaş suçlularının yargılandığı mahkemenin adı nedir?",
+              "arka": "Nürnberg Mahkemeleri'dir. Yargılanan Nazi suçlularının birçoğu idam edilmiştir.",
+              "startSec": 9233,
+              "distractors": [
+                "Lahey Adalet Divanı",
+                "İstiklal Mahkemeleri",
+                "Divan-ı Harp"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sırasında ve sonrasında insan kaybının en yüksek olduğu ülke hangisidir?",
+              "arka": "Yaklaşık 22 milyon vatandaşını kaybeden SSCB'dir. Toplamda yaklaşık 60 milyon insanın öldüğü savaşta SSCB'yi 13,5 milyonla Çin ve 7 milyonla Almanya izlemiştir.",
+              "startSec": 7969,
+              "distractors": [
+                "Almanya",
+                "Çin",
+                "Japonya"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı sonrasında dünya tarihindeki \"İkiz Kardeşler\" (Bretton Woods) olarak adlandırılan iki uluslararası mali kuruluş hangileridir?",
+              "arka": "Dünya Bankası (Uluslararası İmar ve Kalkınma Bankası) ve IMF'dir (Uluslararası Para Fonu). Savaş sonrası yıkılan ülkelerin imarı ve finansmanı için 45 ülkenin imzasıyla kurulmuşlardır.",
+              "startSec": 8115,
+              "distractors": [
+                "Birleşmiş Milletler ve NATO",
+                "Avrupa Birliği ve OECD",
+                "Merkez Bankası ve Sümerbank"
+              ]
+            },
+            {
+              "on": "II. Dünya Savaşı'nın hemen ardından 1947 yılında ABD'de geliştirilen dünyanın ilk elektronik bilgisayarının adı nedir?",
+              "arka": "ENIAC'tır. Oda büyüklüğünde olan bu bilgisayar savaş sonrası teknolojik dönüşümün en önemli simgelerinden biridir.",
+              "startSec": 8374,
+              "distractors": [
+                "ARPA",
+                "Sputnik",
+                "Radar"
+              ]
+            },
+            {
+              "on": "10 Aralık 1948'de yayımlanan İnsan Hakları Evrensel Beyannamesi'ni \"tüm insanlığın Magna Carta'sı\" olarak nitelendiren kişi kimdir?",
+              "arka": "ABD Başkanı Franklin Roosevelt'in eşi Eleanor Roosevelt'tir. Bundan bir gün önce, 9 Aralık 1948'de ise Soykırım Suçunun Önlenmesi Sözleşmesi kabul edilmiştir.",
+              "startSec": 9318,
+              "distractors": [
+                "Winston Churchill",
+                "Neville Chamberlain",
+                "Dwight Eisenhower"
+              ]
+            }
+          ]
         }
       ]
     },
