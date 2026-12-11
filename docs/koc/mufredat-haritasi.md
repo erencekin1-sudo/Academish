@@ -1,0 +1,60 @@
+# Matematik Koçu — müfredat ve ön koşul haritası (taslak)
+
+Bu belge, koçun öğreteceği konuların sırasını ve ön koşul ilişkilerini gösterir. Konu listesi kullanıcının verdiği KPSS Matematik ders notlarının
+içindekiler sayfasından alındı; kitabın anlatımı, örnekleri ve soruları bu depoya **kopyalanmaz**. Koçun içeriği (anlatım, ipucu, yanılgı hatırlatması,
+şablonlu sorular) özgün olarak yazılır. Matematiksel kurallar ve yöntemler telif konusu değildir.
+
+Durum: **taslak**. Her ünitenin ön koşulları, o ünite okunup içerik yazılırken kesinleştirilir. Şu ana kadar yalnızca Ünite 1 incelendi.
+
+| # | Ünite | Ön koşul (taslak) | Hesaplamalı soru şablonu uygun mu? |
+|---|-------|-------------------|------------------------------------|
+| 1 | Temel İşlemler | — | Evet (tam sayı işlemleri, işlem sırası, üs) |
+| 2 | Temel Kavramlar | 1 | Kısmen |
+| 3 | Sayıların Çözümlenmesi | 1, 2 | Evet |
+| 4 | Doğal Sayılarda Bölme ve Bölünebilme Kuralları | 2, 3 | Evet |
+| 5 | Asal Çarpanlara Ayırma, EBOB - EKOK | 4 | Evet |
+| 6 | Rasyonel Sayılar | 1, 5 | Evet (kesir aritmetiği motoru hazır) |
+| 7 | Birinci Dereceden Denklemler | 1, 6 | Evet |
+| 8 | Basit Eşitsizlikler | 7 | Evet |
+| 9 | Mutlak Değer | 1, 8 | Evet |
+| 10 | Üslü Sayılar | 1, 6 | Evet |
+| 11 | Köklü Sayılar | 10 | Evet |
+| 12 | Çarpanlara Ayırma | 1, 10 | Evet |
+| 13 | Oran - Orantı | 6, 7 | Evet |
+| 14 | Sayı - Kesir Problemleri | 6, 7 | Hayır (sözel) |
+| 15 | Yaş Problemleri | 7 | Hayır (sözel) |
+| 16 | İşçi Problemleri | 13 | Kısmen |
+| 17 | Hareket Problemleri | 13 | Kısmen |
+| 18 | Yüzde Problemleri | 6, 13 | Kısmen |
+| 19 | Karışım Problemleri | 13, 18 | Hayır (sözel) |
+| 20 | Grafik - Tablo Yorumlama Problemleri | 6, 18 | Hayır (görsel) |
+| 21 | Mantıksal Muhakeme Problemleri | — | Hayır (sözel) |
+| 22 | Kümeler | 2 | Kısmen |
+| 23 | Fonksiyonlar | 7, 22 | Evet |
+| 24 | İşlem - Modüler Aritmetik | 4, 23 | Evet |
+| 25 | Permütasyon - Kombinasyon - Olasılık | 1, 22 | Evet |
+| 26 | Açılar ve Üçgenler | 7 | Kısmen |
+| 27 | Çokgenler ve Dörtgenler | 26 | Kısmen |
+| 28 | Çember - Daire | 26, 27 | Kısmen |
+| 29 | Analitik Geometri | 7, 23 | Evet |
+
+## Önerilen işleme sırası
+
+1. **Ünite 1 (Temel İşlemler)**: ilk konu. Ön koşulu yok, şablonları net (tam sayı toplama/çıkarma, çarpma/bölme işaretleri, üs, işlem sırası),
+   ve konu ekranı ile ön koşul yönlendirmesini uçtan uca denemeye uygun.
+2. Ünite 2-6: sayı kuramı ve rasyonel sayılar. Kesir motoru hazır olduğu için hızlı ilerler.
+3. Ünite 7-12: denklem, eşitsizlik, mutlak değer, üs-kök, çarpanlara ayırma.
+4. Ünite 13-21: problemler. Sözel içerik, elle yazılmış sorularla ve yanılgıya bağlı şıklarla.
+5. Ünite 22-29: kümeler, fonksiyonlar, kombinatorik ve geometri.
+
+## Ünite 1'den çıkan öğrenme hedefleri (özgün ifadeyle)
+
+- Sayı doğrusunda pozitif ve negatif sayıların yeri.
+- Aynı işaretli sayıları toplama; zıt işaretlilerde büyük olandan küçüğü çıkarıp büyüğün işaretini verme.
+- Çarpma ve bölmede işaret kuralı (aynı işaret +, zıt işaret -).
+- Üslü ifade: tabanın kendisiyle çarpılması; negatif tabanda çift/tek üs farkı; `-2^4` ile `(-2)^4` farkı.
+- İşlem sırası: üs, parantez, çarpma/bölme, toplama/çıkarma.
+- Terim kavramı, eşitlikte karşıya geçirme (işaret değişir), çarpmanın parantez içine dağılımı, ardışık işaretlerin sadeleştirilmesi.
+
+Bilinen yanılgı adayları (koçta yanlış şıklara bağlanacak): işaret hatası (`-25 - 16` için `-9`), `-2^4` ile `(-2)^4` karıştırma,
+işlem sırasını soldan sağa körlemesine uygulama, karşıya geçirirken işareti değiştirmeme, dağılımda işareti eksik dağıtma.
