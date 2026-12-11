@@ -221,7 +221,7 @@
     const k = koc.konu;
     const mcAcik = k.evre === 'soru' && k.soru && !k.soru.cozuldu;
     const tplAcik = k.evre === 'soru' && !k.soru && koc.aktif && koc.aktif.konu === konu.id && !koc.aktif.cozuldu;
-    const sayac = mcAcik ? k.soru : k;
+    const sayac = mcAcik ? k.soru : tplAcik ? koc.aktif : k;
     const n = sayac.anlamadim + 1;
     const tur = COACH.nextMove({ olay: 'anlamadim', anlamadimSayisi: n, onkosulVar: dizi(konu.onkosullar).length > 0 });
     if (tur === 'onkosulaDon') {

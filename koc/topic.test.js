@@ -35,7 +35,15 @@ const C = konu('c', { sorular: [SORU(1), SORU(2)], soruTipleri: [{ sablon: 'tam-
 const P = konu('p', { onkosullar: ['a'], sorular: [SORU(1)] });
 const Z = konu('z', { onkosullar: ['yok'], sorular: [SORU(1)] });
 const BOSK = konu('e', { calisilmisOrnekler: [], sorular: [] });
-const KONULAR = [A, B, C, P, Z, BOSK];
+const A2 = Object.assign({}, A, { id: 'a2' });
+const Q = konu('q', { onkosullar: ['a', 'p'], soruTipleri: [{ sablon: 'tam-sayi-toplama', zorluk: [1, 3] }] });
+const TEK = konu('tek', { soruTipleri: [{ sablon: 'tam-sayi-toplama', zorluk: [1, 1] }] });
+const IKI = konu('iki', { soruTipleri: [{ sablon: 'iki-anahtar', zorluk: [1, 1] }] });
+require('./engine/generate.js').register({
+  id: 'iki-anahtar', ad: 'İki anahtar', zorlukAraligi: [1, 1],
+  uret(rng) { const a = rng.int(0, 1); return { anahtar: 'k' + a, adimlar: ['adım ' + a] }; }
+});
+const KONULAR = [A, B, C, P, Z, BOSK, A2, Q, TEK, IKI];
 const BOS = { ustalik: {}, aktif: null, sayac: 0 };
 
 const json = (x) => { assert.doesNotThrow(() => JSON.stringify(x)); return JSON.parse(JSON.stringify(x)); };
@@ -189,13 +197,14 @@ assert.ok(sonMesaj.metin.includes('Konu a'));
   const cq = (x) => (x.konu.soru ? x : act(x, 'sonraki'));
   q = act(q, 'alistirma'); q = cq(q);
   q = act(q, 'sonraki'); q = cq(q);
-  while (!q.konu.soru) q = act(q, 'sonraki');
+  for (let g = 0; g < 10 && !q.konu.soru; g++) q = act(q, 'sonraki');
+  assert.ok(q.konu.soru, 'çoktan seçmeli soruya ulaşıldı');
   const aynilar = JSON.parse(JSON.stringify(q));
   aynilar.konu.soru.yanlis = 3; aynilar.konu.soru.yardimli = false;
   const kc = KONULAR.find((x) => x.id === 'c').sorular[aynilar.konu.soru.index];
   const yp = aynilar.konu.soru.siralama.findIndex((v) => v === 3);
   const sonuc = act(aynilar, 'sec', { index: yp });
-  eq(sonuc.konu.mesaj.tur, 'ozet');
+  eq(sonuc.konu.mesaj, { tur: 'ozet', metin: 'Konuyu kısaca toparlayalım: ' + KONULAR.find((x) => x.id === 'c').ozet });
   assert.ok(kc);
 }
 
@@ -317,5 +326,115 @@ for (const kotu of [null, undefined, 5, 'x', [], {}, { id: 3 }, { index: 'x' }, 
 }
 // diğer alanlar korunur
 eq(act({ ustalik: {}, aktif: null, sayac: 2, ekstra: 'x' }, 'konuAc', { id: 'a' }).ekstra, 'x');
+
+// ===== düzeltme turu: ek kapsam =====
+const hist2 = (oks) => ({ son: oks.map((ok) => ({ ok, yanilgiId: null })) });
+const ilk = (id, ust) => act({ ustalik: ust || {}, aktif: null, sayac: 0 }, 'konuBasla', { id });
+
+// onkosulEksik sınırı: orta eksik değil, zayıf eksik
+eq(T.onkosulEksik({ ustalik: { 'k:a': hist2([true, true, true, false, false]) } }, P, KONULAR), [], 'orta eksik sayılmaz');
+eq(T.onkosulEksik({ ustalik: { 'k:a': hist2([true, false, false, false, false]) } }, P, KONULAR).map((x) => x.id), ['a'], 'zayıf eksik');
+
+// yardımlı iken yanlış şık ustalığa yazılmaz
+{
+  let y = act(ilk('a'), 'alistirma');
+  y = act(y, 'konuAnlamadim');
+  eq(y.konu.soru.yardimli, true);
+  const onceki = JSON.stringify(y.ustalik);
+  y = act(y, 'sec', { index: poz(y, 1) });
+  eq(JSON.stringify(y.ustalik), onceki, 'yardımlıyken yanlış yazılmaz');
+  eq(y.konu.soru.yanlis, 1);
+  eq(y.konu.soru.elenen, [poz(y, 1)]);
+}
+
+// yanilgiHatirlatma doğru girdiyi seçer (y2)
+{
+  let y = act(ilk('a'), 'alistirma');
+  y = act(y, 'sec', { index: poz(y, 2) });
+  y = act(y, 'sonraki');
+  y = act(y, 'sec', { index: poz(y, 2) });
+  eq(y.konu.mesaj.tur, 'yanilgiHatirlatma');
+  assert.ok(y.konu.mesaj.metin.startsWith('Hatırlatma y2.'), y.konu.mesaj.metin);
+  assert.ok(!y.konu.mesaj.metin.includes('y1'));
+}
+
+// yeni soru açılınca önceki mesaj temizlenir
+{
+  let y = act(ilk('a'), 'alistirma');
+  y = act(y, 'sec', { index: poz(y, 1) });
+  assert.ok(y.konu.mesaj);
+  eq(act(y, 'sonraki').konu.mesaj, null, 'ipucundan sonra');
+  y = act(y, 'sec', { index: dogruPoz(y) });
+  assert.ok(y.konu.mesaj);
+  eq(act(y, 'sonraki').konu.mesaj, null, 'doğrudan sonra');
+  let sb = act(ilk('b'), 'alistirma');
+  sb = act(sb, 'konuAnlamadim');
+  assert.ok(sb.konu.mesaj);
+  eq(act(sb, 'sonraki').konu.mesaj, null, 'şablonlu soruda');
+  const arada = JSON.parse(JSON.stringify(act(ilk('a'), 'ornekGoster')));
+  arada.konu.evre = 'anlatim';
+  assert.ok(arada.konu.mesaj);
+  eq(act(arada, 'alistirma').konu.mesaj, null, 'alıştırmaya geçişte');
+}
+
+// zorluk sınırı: min+1 > max ise max'a kenetlenir (soru açılır)
+for (const h of [[true, false, true, false, true], [true, true, true, true, true], [false, false, false, false, false]]) {
+  const y = act(ilk('tek', { 'k:tek': hist2(h) }), 'alistirma');
+  assert.ok(y.aktif, 'soru açıldı ' + h.join());
+  eq(y.aktif.zorluk, 1);
+  assert.ok(act(y, 'sonraki').aktif, 'sonraki de açılır');
+}
+
+// dislaAnahtar: arka arkaya aynı anahtar gelmez (yalnız iki anahtarlı şablon)
+{
+  let y = act(ilk('iki'), 'alistirma');
+  for (let i = 0; i < 40; i++) {
+    const n = act(y, 'sonraki');
+    assert.notStrictEqual(n.aktif.sonAnahtar, y.aktif.sonAnahtar, 'adım ' + i);
+    y = n;
+  }
+}
+
+// şablonlu soru tohumu: ilk üretimde tam olarak tohumUret(konu:sablon, no)
+eq(act(ilk('b'), 'alistirma').aktif.tohum, T.tohumUret('b:tam-sayi-toplama', 1));
+eq(act(act(ilk('b'), 'alistirma'), 'sonraki').aktif.tohum >= 0, true);
+
+// çoktan seçmeli tohum konu kimliğine bağlıdır
+{
+  let farkli = false;
+  for (let i = 0; i < 40 && !farkli; i++) {
+    const st = { ustalik: {}, aktif: null, sayac: i };
+    const x = act(act(st, 'konuBasla', { id: 'a' }), 'alistirma').konu.soru;
+    const z = act(act(st, 'konuBasla', { id: 'a2' }), 'alistirma').konu.soru;
+    if (x.index !== z.index || JSON.stringify(x.siralama) !== JSON.stringify(z.siralama)) farkli = true;
+  }
+  assert.ok(farkli, 'farklı konu kimliği farklı tohum verir');
+}
+
+// onkosulaDon: ilk ön koşul açılır, aktif temizlenir
+{
+  let y = act(ilk('q'), 'alistirma');
+  assert.ok(y.aktif);
+  y = act(y, 'konuAnlamadim'); y = act(y, 'konuAnlamadim');
+  assert.ok(y.aktif);
+  y = act(y, 'konuAnlamadim');
+  eq(y.konu.id, 'a'); eq(y.konu.evre, 'giris'); eq(y.aktif, null);
+  eq(y.konu.mesaj.tur, 'onkosulaDon');
+}
+
+// anlamadım sayacı: şablonlu soruda aktif.anlamadim sayılır, konu.anlamadim değil
+{
+  let y = act(ilk('b'), 'konuAnlamadim'); // anlatımda 1
+  eq(y.konu.anlamadim, 1);
+  y = act(y, 'alistirma');
+  eq(y.aktif.anlamadim, 0);
+  y = act(y, 'konuAnlamadim');
+  eq(y.konu.mesaj.tur, 'adim'); eq(y.aktif.yardimli, true); eq(y.aktif.anlamadim, 1); eq(y.konu.anlamadim, 1);
+  y = act(y, 'konuAnlamadim');
+  eq(y.konu.mesaj.tur, 'ozet'); eq(y.aktif.anlamadim, 2);
+  y = act(y, 'sonraki');
+  eq(y.aktif.anlamadim, 0, 'yeni soru kendi sayacıyla başlar');
+  eq(act(y, 'konuAnlamadim').konu.mesaj.tur, 'adim');
+}
 
 console.log('topic.test.js geçti');
