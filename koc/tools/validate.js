@@ -2,6 +2,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
+const M = require('../math.js');
 const G = require('../engine/generate.js');
 
 const sablonDizini = path.join(__dirname, '..', 'templates');
@@ -9,15 +10,34 @@ for (const f of fs.readdirSync(sablonDizini).sort()) {
   if (f.endsWith('.js') && !f.endsWith('.test.js')) require(path.join(sablonDizini, f));
 }
 
+let katex = null;
+try { katex = require('../vendor/katex/katex.min.js'); } catch (err) { katex = null; }
+if (katex && typeof katex.renderToString !== 'function') katex = null;
+
 const nesne = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 const dolu = (x) => typeof x === 'string' && x.trim() !== '';
 
 function konuDogrula(k, etiket, tumIdler, sablonlar, hata) {
   const e = (msg) => hata('[' + etiket + '] ' + msg);
 
+  // Düz metin alanlarında $…$ dengesi ve (varsa) KaTeX ayrıştırması.
+  const mat = (deger, yol) => {
+    if (typeof deger !== 'string') return;
+    const p = M.parts(deger);
+    if (!p) return e(yol + ' alanında dengesiz $ var (tek sayıda $ ya da boş $$).');
+    if (!katex) return;
+    for (const x of p) {
+      if (x.tur !== 'matematik') continue;
+      try { katex.renderToString(x.v, { throwOnError: true }); }
+      catch (err) { e(yol + ' içindeki matematik ifadesi KaTeX ile ayrıştırılamadı: ' + (err && err.message ? err.message : err)); }
+    }
+  };
+
   for (const alan of ['id', 'ad', 'ozet']) {
     if (!dolu(k[alan])) e('"' + alan + '" alanı boş veya eksik.');
   }
+
+  mat(k.ozet, 'ozet');
 
   // anlatim
   if (!Array.isArray(k.anlatim) || k.anlatim.length < 1) e('"anlatim" en az 1 adımlık bir dizi olmalı.');
@@ -26,6 +46,8 @@ function konuDogrula(k, etiket, tumIdler, sablonlar, hata) {
     if (!dolu(a.baslik)) e('anlatim[' + i + '].baslik boş veya eksik.');
     if (!dolu(a.metin)) e('anlatim[' + i + '].metin boş veya eksik.');
     if (a.ornek !== undefined && typeof a.ornek !== 'string') e('anlatim[' + i + '].ornek metin olmalı.');
+    mat(a.metin, 'anlatim[' + i + '].metin');
+    mat(a.ornek, 'anlatim[' + i + '].ornek');
   });
 
   // calisilmisOrnekler
@@ -35,13 +57,14 @@ function konuDogrula(k, etiket, tumIdler, sablonlar, hata) {
     if (!nesne(o)) return e(p + ' bir nesne olmalı.');
     if (!dolu(o.soru)) e(p + '.soru boş veya eksik.');
     if (!dolu(o.cevap)) e(p + '.cevap boş veya eksik.');
+    mat(o.soru, p + '.soru'); mat(o.cevap, p + '.cevap');
     if (!Array.isArray(o.adimlar) || o.adimlar.length < 1) e(p + '.adimlar en az 1 adımlık bir dizi olmalı.');
-    else o.adimlar.forEach((s, j) => { if (!dolu(s)) e(p + '.adimlar[' + j + '] boş veya metin değil.'); });
+    else o.adimlar.forEach((s, j) => { if (!dolu(s)) e(p + '.adimlar[' + j + '] boş veya metin değil.'); else mat(s, p + '.adimlar[' + j + ']'); });
   });
 
   // ipuclari
   if (!Array.isArray(k.ipuclari) || k.ipuclari.length < 2) e('"ipuclari" en az 2 ipucu içermeli.');
-  else k.ipuclari.forEach((s, i) => { if (!dolu(s)) e('ipuclari[' + i + '] boş veya metin değil.'); });
+  else k.ipuclari.forEach((s, i) => { if (!dolu(s)) e('ipuclari[' + i + '] boş veya metin değil.'); else mat(s, 'ipuclari[' + i + ']'); });
 
   // yanilgilar
   const yanilgiIdleri = new Set();
@@ -52,6 +75,7 @@ function konuDogrula(k, etiket, tumIdler, sablonlar, hata) {
     for (const alan of ['id', 'ad', 'neden', 'hatirlatma']) {
       if (!dolu(y[alan])) e(p + '.' + alan + ' boş veya eksik.');
     }
+    mat(y.neden, p + '.neden'); mat(y.hatirlatma, p + '.hatirlatma');
     if (dolu(y.id)) {
       if (yanilgiIdleri.has(y.id)) e(p + ': yanılgı id\'si "' + y.id + '" bu konuda tekrar ediyor.');
       yanilgiIdleri.add(y.id);
@@ -64,12 +88,14 @@ function konuDogrula(k, etiket, tumIdler, sablonlar, hata) {
     const p = 'sorular[' + i + ']';
     if (!nesne(s)) return e(p + ' bir nesne olmalı.');
     if (!dolu(s.soru)) e(p + '.soru boş veya eksik.');
+    mat(s.soru, p + '.soru');
     const secenekOk = Array.isArray(s.secenekler);
     if (!secenekOk || s.secenekler.length < 3) e(p + '.secenekler en az 3 seçenek içermeli.');
     if (secenekOk) s.secenekler.forEach((o, j) => {
       const q = p + '.secenekler[' + j + ']';
       if (!nesne(o)) return e(q + ' bir nesne olmalı.');
       if (!dolu(o.metin)) e(q + '.metin boş veya eksik.');
+      mat(o.metin, q + '.metin');
       if (o.yanilgi !== undefined) {
         if (j === s.dogru) e(q + ': doğru seçenekte "yanilgi" olamaz.');
         else if (!dolu(o.yanilgi) || !yanilgiIdleri.has(o.yanilgi)) {
@@ -81,7 +107,7 @@ function konuDogrula(k, etiket, tumIdler, sablonlar, hata) {
       e(p + '.dogru geçerli bir seçenek indeksi (tam sayı) olmalı.');
     }
     if (!Array.isArray(s.cozum) || s.cozum.length < 1) e(p + '.cozum en az 1 adımlık bir dizi olmalı.');
-    else s.cozum.forEach((c, j) => { if (!dolu(c)) e(p + '.cozum[' + j + '] boş veya metin değil.'); });
+    else s.cozum.forEach((c, j) => { if (!dolu(c)) e(p + '.cozum[' + j + '] boş veya metin değil.'); else mat(c, p + '.cozum[' + j + ']'); });
   });
 
   // soruTipleri

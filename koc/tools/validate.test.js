@@ -37,6 +37,28 @@ bozuk('az seçenek', (k) => { k.sorular[0].secenekler.pop(); });
 bozuk('dogru aralık dışı', (k) => { k.sorular[0].dogru = 3; });
 bozuk('pratik yok', (k) => { k.sorular = []; k.soruTipleri = []; });
 
+// $…$ kuralı.
+{
+  const k = kopya(); k.ipuclari[1] = 'Şunu dene: $\\frac{1}{2}+\\frac{1}{2}=1$ olur.';
+  assert.deepStrictEqual(validate([k]), []);
+}
+function mesajli(ad, degistir, parca) {
+  const k = kopya(); degistir(k);
+  const h = validate([k]);
+  assert(h.length > 0 && h.every((m) => m.startsWith('[' + ID + '] ')), ad + ': ' + JSON.stringify(h));
+  assert(h.some((m) => m.includes(parca)), ad + ': ' + JSON.stringify(h));
+}
+mesajli('ozet tek $', (k) => { k.ozet = 'Fiyat $5 olur.'; }, 'ozet alanında dengesiz $');
+mesajli('seçenek tek $', (k) => { k.sorular[0].secenekler[1].metin = '$\\frac{3}{8'; }, 'sorular[0].secenekler[1].metin alanında dengesiz $');
+mesajli('boş $$', (k) => { k.ipuclari[0] = 'a $$ b'; }, 'ipuclari[0]');
+mesajli('ipucu katex', (k) => { k.ipuclari[1] = 'Bak $\\frac{1$ bu'; }, 'ipuclari[1] içindeki matematik ifadesi KaTeX ile ayrıştırılamadı');
+mesajli('cozum katex', (k) => { k.sorular[0].cozum[0] = '$\\frac{1$'; }, 'sorular[0].cozum[0] içindeki matematik ifadesi KaTeX ile ayrıştırılamadı');
+// Ham şablon çıktısı alanları doğrulanmaz.
+{
+  const k = kopya(); k.soruTipleri[0].soruLatex = '\\frac{1'; k.soruTipleri[0].adimlar = ['$'];
+  assert.deepStrictEqual(validate([k]), []);
+}
+
 // Hatalı girdi asla fırlatmaz.
 for (const girdi of [null, undefined, 'x', 5, {}, [null], [{}], [[]], [{ id: 5 }], [{ id: 'a', anlatim: 'x', sorular: [null] }]]) {
   const h = validate(girdi);
