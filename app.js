@@ -350,8 +350,18 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 
   function firstSentence(text) {
     const clean = text.replace(/\s*\[\d+(?:[–\-,]\s*\d+)*\]/g, '').trim();
-    const m = clean.match(/^[^.!?]+[.!?]/);
-    return m ? m[0].trim() : (clean.length > 100 ? clean.slice(0, 100) + '…' : clean);
+    const abbr = /(?:^|[\s(])(?:[IVX]+|\d+|M\.Ö|M\.S|yy|vb|vd|Prof|Dr|bkz|mad|No|Hz|St)$/i;
+    for (let i = 0; i < clean.length; i++) {
+      const ch = clean[i];
+      if (ch === '!' || ch === '?') return clean.slice(0, i + 1).trim();
+      if (ch === '.') {
+        const before = clean.slice(0, i);
+        const next = clean[i + 1];
+        if (abbr.test(before)) continue;
+        if (!next || /\s/.test(next)) return clean.slice(0, i + 1).trim();
+      }
+    }
+    return clean.length > 140 ? clean.slice(0, 140) + '…' : clean;
   }
 
   function makeChoices(c) {
