@@ -28,4 +28,8 @@ for (const kotu of ['2', 2.5, NaN, 0, 4, undefined]) {
 }
 for (const iyi of [1, 2, 3]) assert.doesNotThrow(() => G.generate('kesir-toplama', 1, iyi));
 
+const sb = G.get('kesir-toplama');
+assert.ok(sb && typeof sb.ozet === 'string' && sb.ipuclari.length === 2 && sb.yanilgilar['payda-toplandi']);
+assert.strictEqual(G.get('yok-boyle-sablon'), null);
+
 console.log('generate.test.js geçti');

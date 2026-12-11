@@ -4,7 +4,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   'use strict';
   const S = window.AGS_SRS, D = window.AGS_DATA, Q = window.AGS_QUIZZES || { bankalar: [] }, P = window.AGS_PLAN;
   const KEY = 'ags_v1';
-  const blank = () => ({ topics: {}, cards: {}, notes: [], exams: [], plan: {}, quizzes: {}, customTopics: [], settings: { startDate: P ? P.DEFAULT_START : '2026-12-09' } });
+  const blank = () => ({ topics: {}, cards: {}, notes: [], exams: [], plan: {}, quizzes: {}, customTopics: [], koc: AGS_KOC_UI.normalize(null), settings: { startDate: P ? P.DEFAULT_START : '2026-12-09' } });
 
   let st = load();
   let view = 'bugun';
@@ -20,6 +20,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const parsed = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {});
       if (!Array.isArray(parsed.customTopics)) parsed.customTopics = [];
       parsed.settings = Object.assign({ startDate: P ? P.DEFAULT_START : '2026-12-09' }, parsed.settings || {});
+      parsed.koc = AGS_KOC_UI.normalize(parsed.koc);
       return parsed;
     }
     catch (e) { console.warn('[AGS] kayıt okunamadı, boş başlıyor', e); return blank(); }
@@ -108,6 +109,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 
   // ---- ekranlar ----
   const views = {
+    koc() { return AGS_KOC_UI.view(st.koc, esc); },
     bugun() {
       if (session) return cardSession();
       const realToday = today();
@@ -690,12 +692,28 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     if (b) { view = b.dataset.view; render(); }
   });
   main.addEventListener('click', e => {
+    const kocEl = e.target.closest('[data-koc]');
+    if (kocEl) {
+      const girdi = document.getElementById('koc-girdi');
+      st.koc = AGS_KOC_UI.act(st.koc, kocEl.dataset.koc, { sablon: kocEl.dataset.sablon, girdi: girdi ? girdi.value : '' });
+      save(); render();
+      const yeni = document.getElementById('koc-girdi');
+      if (yeni) yeni.focus();
+      return;
+    }
     const el = e.target.closest('[data-act]');
     if (!el || el.type === 'checkbox') return;
     const act = actions[el.dataset.act];
     if (!act) return;
     act(el.dataset.id, el);
     save(); render();
+  });
+  main.addEventListener('keydown', e => {
+    if (e.key === 'Enter' && e.target.id === 'koc-girdi') {
+      e.preventDefault();
+      const b = main.querySelector('[data-koc="cevapla"]');
+      if (b) b.click();
+    }
   });
   main.addEventListener('change', e => {
     if (e.target.dataset.act === 'plan') { actions.plan(e.target.dataset.id, e.target); save(); render(); }
@@ -725,7 +743,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const data = JSON.parse(await file.text());
       if (!data || typeof data !== 'object' || !data.topics || !data.cards) throw new Error('AGS yedeği değil');
       if (!confirm('Mevcut ilerlemenin yerine bu yedek yüklensin mi?')) return;
-      st = Object.assign(blank(), data); session = null; save(); render();
+      st = Object.assign(blank(), data); st.koc = AGS_KOC_UI.normalize(st.koc); session = null; save(); render();
     } catch (err) { alert('Yedek okunamadı: ' + err.message); }
   };
 

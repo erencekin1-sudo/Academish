@@ -28,7 +28,9 @@
     return soru;
   }
 
-  const api = { register, list, generate };
+  function get(templateId) { return sablonlar.get(templateId) || null; }
+
+  const api = { register, list, get, generate };
   root.AGS_KOC_GENERATE = api;
   if (typeof module !== 'undefined') module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);
