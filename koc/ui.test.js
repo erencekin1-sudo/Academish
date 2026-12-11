@@ -5,7 +5,7 @@ const M = require('./engine/mastery.js');
 const U = require('./ui.js');
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const BOS = { ustalik: {}, aktif: null, sayac: 0 };
+const BOS = { ustalik: {}, aktif: null, sayac: 0, konu: null };
 const GECERSIZ = 'Cevabı sayı ya da kesir olarak yaz (ör. 3/4 veya 0,75)';
 
 function json(k) { assert.doesNotThrow(() => JSON.stringify(k)); return JSON.parse(JSON.stringify(k)); }
@@ -335,4 +335,153 @@ assert.doesNotThrow(() => U.view({ aktif: { sablon: 'yok' } }, esc));
   } finally { MATH.html = orijinal; }
 }
 
+// --- konu entegrasyonu ---
+{
+  const SC = '<script>alert(1)</script>';
+  const sorular = [1, 2, 3].map((n) => ({
+    soru: 'Soru ' + n + ' $\\frac{1}{2}$?',
+    secenekler: [{ metin: 'doğru' }, { metin: 'yanlış1 ' + SC, yanilgi: 'y1' }, { metin: 'yanlış2' }, { metin: 'yanlış3' }],
+    dogru: 0, cozum: ['Çözüm 1', 'Çözüm 2']
+  }));
+  const taban = (id, ek) => Object.assign({
+    id, ad: 'Konu ' + id, onkosullar: [], ozet: 'Özet ' + id,
+    anlatim: [{ baslik: 'Bir', metin: 'Birinci' }, { baslik: 'İki', metin: 'İkinci' }],
+    calisilmisOrnekler: [], ipuclari: ['i1', 'i2'],
+    yanilgilar: [{ id: 'y1', ad: 'Y1', neden: 'n', hatirlatma: 'Hatırlatma.' }]
+  }, ek);
+  const KA = taban('ka', { sorular });
+  const KT = taban('kt', { soruTipleri: [{ sablon: 'tam-sayi-toplama', zorluk: [1, 3] }] });
+  const KP = taban('kp', { onkosullar: ['ka'], soruTipleri: [{ sablon: 'tam-sayi-toplama', zorluk: [1, 3] }] });
+  const KONULAR = [KA, KT, KP];
+  const verisiz = globalThis.AGS_KOC_DATA;
+  globalThis.AGS_KOC_DATA = { konular: KONULAR };
+  const J = (x) => JSON.parse(JSON.stringify(x));
+  const ac = (k, e, v) => U.normalize(J(U.act(J(k), e, v)));
+  const cevapMetin = (k) => String(soru(k).cevap.n);
+  const yanlisTpl = (k) => String(soru(k).cevap.n + 1n);
+  const gor = (k) => { const h = U.view(J(k), esc); assert.ok(!/<script/i.test(h), 'ham <script yok'); return h; };
+
+  // normalize: bozuk / artık olmayan konu
+  for (const kotu of [5, 'x', [], { id: 'yok', evre: 'anlatim' }, { id: 'ka', evre: 'uydurma' }, { id: 7, evre: 'giris' }]) {
+    const n = U.normalize({ ustalik: {}, aktif: null, sayac: 0, konu: kotu });
+    assert.strictEqual(n.konu, null, JSON.stringify(kotu));
+    assert.ok(gor(n).includes('data-koc="konuAc" data-konu="ka"'), 'konu listesi görünür');
+  }
+  assert.strictEqual(U.normalize(BOS).konu, null);
+
+  // liste görünümü: not yerine liste; alıştırma bölümü korunur
+  const liste = gor(BOS);
+  assert.ok(!liste.includes('Henüz kitaptan konu eklenmedi.'));
+  assert.ok(liste.includes('Konu ka') && liste.includes('Önce: Konu ka') && liste.includes('data-koc="basla"'));
+  assert.ok(liste.indexOf('data-koc="konuAc"') < liste.indexOf('data-koc="basla"'), 'liste Alıştırma üstünde');
+
+  // aktif.konu tutarlılığı
+  const tplAktif = (konuId) => ({ sablon: 'tam-sayi-toplama', tohum: 5, zorluk: 1, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: false, yardimli: false, sonAnahtar: '', konu: konuId });
+  const soruK = (id) => ({ id, evre: 'soru', adim: 0, ornek: 0, anlamadim: 0, mesaj: null, soru: null, son: null });
+  assert.strictEqual(U.normalize({ ustalik: {}, sayac: 1, aktif: tplAktif('olmayan'), konu: null }).aktif, null, 'olmayan konu id');
+  assert.strictEqual(U.normalize({ ustalik: {}, sayac: 1, aktif: tplAktif(5), konu: null }).aktif, null, 'string olmayan');
+  assert.strictEqual(U.normalize({ ustalik: {}, sayac: 1, aktif: tplAktif('kt'), konu: null }).aktif, null, 'konu null iken aktif.konu düşer');
+  assert.strictEqual(U.normalize({ ustalik: {}, sayac: 1, aktif: tplAktif('kt'), konu: soruK('ka') }).aktif, null, 'farklı konu id');
+  const tutarli = U.normalize({ ustalik: {}, sayac: 1, aktif: tplAktif('kt'), konu: soruK('kt') });
+  assert.strictEqual(tutarli.aktif.konu, 'kt');
+  assert.strictEqual(tutarli.konu.evre, 'soru');
+
+  // tam akış: konuAc -> konuBasla -> alistirma -> sec / sonraki
+  let c = ac(BOS, 'konuAc', { id: 'ka' });
+  assert.strictEqual(c.konu.evre, 'giris');
+  assert.ok(gor(c).includes('data-koc="konuBasla"'));
+  c = ac(c, 'konuBasla', { id: 'ka' });
+  assert.strictEqual(c.konu.evre, 'anlatim');
+  assert.ok(gor(c).includes('Adım 1/2'));
+  c = ac(c, 'anlatimGit', { yon: 1 });
+  assert.strictEqual(c.konu.adim, 1);
+  assert.ok(gor(c).includes('data-koc="alistirma"'));
+  c = ac(c, 'alistirma', {});
+  assert.strictEqual(c.konu.evre, 'soru');
+  assert.ok(c.konu.soru, 'sadece çoktan seçmeli konu');
+  assert.ok(gor(c).includes('data-koc="sec"'));
+  for (let i = 0; i < 4; i++) {
+    c = ac(c, 'sec', { index: c.konu.soru.siralama.indexOf(1) });
+    assert.ok(gor(c).includes('disabled'));
+    c = ac(c, 'sec', { index: c.konu.soru.siralama.indexOf(0) });
+    assert.strictEqual(c.konu.soru.cozuldu, true);
+    assert.ok(gor(c).includes('Sonraki soru'));
+    c = ac(c, 'sonraki', {});
+  }
+  assert.ok(Object.keys(c.ustalik).every((x) => x.startsWith('k:')), 'konu içi yalnız k: anahtarı');
+  assert.ok(c.ustalik['k:ka'] && c.ustalik['k:ka'].son.length > 0);
+  c = ac(c, 'konuKapat', {});
+  assert.strictEqual(c.konu, null);
+  assert.ok(gor(c).includes('data-koc="konuAc"'));
+
+  // şablonlu konu içi soru: k: anahtarı, s: değil
+  let t = ac(BOS, 'konuBasla', { id: 'kt' });
+  t = ac(t, 'alistirma', {});
+  assert.ok(t.aktif && t.aktif.konu === 'kt' && t.konu.soru === null);
+  let h = gor(t);
+  for (const s of ['id="koc-girdi"', 'data-koc="cevapla"', 'data-koc="konuAnlamadim"', 'data-koc="sonraki"', 'data-koc="konuKapat"']) assert.ok(h.includes(s), s);
+  assert.ok(h.includes('Başka soru') && h.includes('Bitir') && !h.includes('data-koc="yeniSoru"') && !h.includes('data-koc="bitir"'));
+  t = ac(t, 'cevapla', { girdi: yanlisTpl(t) });
+  assert.ok(t.ustalik['k:kt'] && !t.ustalik['s:tam-sayi-toplama'], 'yanlış k: altına yazılır');
+  assert.strictEqual(t.aktif.yanlis, 1);
+  assert.strictEqual(t.aktif.konu, 'kt');
+  assert.strictEqual(t.konu.id, 'kt');
+  t = ac(t, 'cevapla', { girdi: cevapMetin(t) });
+  assert.strictEqual(t.aktif.cozuldu, true);
+  assert.deepStrictEqual(Object.keys(t.ustalik), ['k:kt']);
+  h = gor(t);
+  assert.ok(h.includes('Sonraki soru') && h.includes('data-koc="konuKapat"') && !h.includes('data-koc="cevapla"') && h.includes('koc-cozum'));
+  t = ac(t, 'sonraki', {});
+  assert.strictEqual(t.aktif.cozuldu, false);
+  assert.strictEqual(t.aktif.konu, 'kt');
+  const gz = ac(t, 'cevapla', { girdi: 'abc' });
+  assert.strictEqual(gz.aktif.konu, 'kt');
+  assert.strictEqual(gz.aktif.mesaj.metin, GECERSIZ);
+  // Anlamadım topic.js tarafından işlenir; mesaj tek kutuda
+  const an = ac(t, 'konuAnlamadim', {});
+  assert.ok(an.konu.mesaj, 'konu mesajı yazıldı');
+  assert.strictEqual(an.aktif.mesaj, null, 'eski kart mesajı temizlenir');
+  gor(an);
+  // ön koşula dönüş aktif'i temizler (kp -> ka)
+  let p = ac(BOS, 'konuBasla', { id: 'kp' });
+  p = ac(p, 'alistirma', {});
+  for (let i = 0; i < 6 && p.konu && p.konu.id === 'kp'; i++) p = ac(p, 'konuAnlamadim', {});
+  assert.strictEqual(p.konu.id, 'ka', 'ön koşula dönüldü');
+  assert.strictEqual(p.aktif, null);
+  gor(p);
+  // konuTamam mesajı konunun adını kullanır
+  {
+    let u = ac({ ustalik: { 'k:kt': { son: Array.from({ length: 10 }, () => ({ ok: true, yanilgiId: null })) } }, aktif: null, sayac: 0, konu: null }, 'konuBasla', { id: 'kt' });
+    u = ac(u, 'alistirma', {});
+    assert.strictEqual(u.aktif.zorluk, 3, 'usta konu en üst zorluktan başlar');
+    u = ac(u, 'cevapla', { girdi: cevapMetin(u) });
+    assert.ok(u.aktif.mesaj.metin.includes('Konu kt'), u.aktif.mesaj.metin);
+  }
+
+  // konu dışı alıştırma hâlâ s: yazar ve konu null kalır
+  let s = ac(BOS, 'basla', { sablon: 'kesir-toplama' });
+  assert.strictEqual(s.konu, null);
+  assert.ok(!('konu' in s.aktif));
+  s = ac(s, 'cevapla', { girdi: dogruMetin(s) });
+  assert.deepStrictEqual(Object.keys(s.ustalik), ['s:kesir-toplama']);
+  // basla konuyu kapatır; diğer eylemler konuyu korur
+  const kb = ac(BOS, 'konuAc', { id: 'ka' });
+  assert.strictEqual(ac(kb, 'basla', { sablon: 'kesir-toplama' }).konu, null);
+  for (const e of ['cevapla', 'anlamadim', 'yeniSoru', 'bitir', 'bilinmeyen']) {
+    assert.deepStrictEqual(ac(kb, e, {}).konu, kb.konu, e);
+  }
+  assert.deepStrictEqual(ac(BOS, 'konuAc', { id: 'yok' }), BOS);
+  for (const e of ['anlamadim', 'yeniSoru', 'bitir']) {
+    const r = ac(t, e, {});
+    assert.ok(!r.aktif || r.aktif.konu === (r.konu && r.konu.id), e);
+    assert.deepStrictEqual(r, U.normalize(r));
+  }
+  // konu verisi yokken konu eylemleri etkisiz
+  globalThis.AGS_KOC_DATA = { konular: [] };
+  assert.deepStrictEqual(ac(BOS, 'konuAc', { id: 'ka' }), BOS);
+  assert.ok(U.view(BOS, esc).includes('Henüz kitaptan konu eklenmedi.'));
+  globalThis.AGS_KOC_DATA = verisiz;
+}
+
 console.log('ui.test.js tamam');
+
