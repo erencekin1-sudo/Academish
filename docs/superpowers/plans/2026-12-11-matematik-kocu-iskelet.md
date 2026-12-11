@@ -18,7 +18,7 @@
 - Kesir aritmetiği `BigInt` ile; hiçbir yerde `Number` ile yuvarlama kaynaklı sonuç üretilmez. `localStorage`'a yazılan durumda `BigInt` bulunmaz (`JSON.stringify` çöker).
 - Durum anahtarı `ags_v1` aynı kalır; koç verisi `st.koc` alanındadır ve bozuk/eksikse boş başlar.
 - Arayüz metni Türkçe. Kod tanımlayıcıları Türkçe/İngilizce karışık olabilir, mevcut kod stiline uyulur.
-- Service worker önbelleği `academish-v8` → `academish-v9` yapılır ve yeni dosyalar `ASSETS`'e eklenir.
+- Service worker önbelleği `academish-v8` → `academish-v9` yapılır ve yeni dosyalar `ASSETS`'e eklenir (yalnızca Task 9'da; önceki görevler `sw.js`'e dokunmaz, çünkü olmayan dosya `ASSETS`'te olursa SW kurulumu kırılır).
 - Her yeni şablon için Node testi geçmeden yayına girmez (yanlış cevap anahtarı anti-hedeftir).
 
 ## Review Focus
@@ -50,7 +50,7 @@
   - büyük sayı: `add(make(1n, 10n**12n), make(1n, 10n**12n))` toString `'1/500000000000'`
 - [ ] **Step 2: Run** `node koc/engine/rational.test.js` — Expected: FAIL (`Cannot find module './rational.js'`).
 - [ ] **Step 3: Implement** `koc/engine/rational.js` with the signatures above (Euclid gcd on bigint; `parse` ondalıkları `10^k` paydalı kesre çevirir, virgülü noktaya normalize eder).
-- [ ] **Step 4: Implement `koc/test-all.js`**: `koc/engine/`, `koc/templates/`, `koc/tools/` altındaki tüm `*.test.js` dosyalarını sırayla `child_process.spawnSync(process.execPath, [file])` ile çalıştırır, herhangi biri başarısızsa `process.exit(1)`, sonda `N test dosyası geçti` yazar.
+- [ ] **Step 4: Implement `koc/test-all.js`**: `koc/` altındaki (`koc/vendor/` hariç, özyinelemeli) tüm `*.test.js` dosyalarını sırayla `child_process.spawnSync(process.execPath, [file])` ile çalıştırır, herhangi biri başarısızsa `process.exit(1)`, sonda `N test dosyası geçti` yazar.
 - [ ] **Step 5: Run** `node koc/test-all.js` — Expected: `1 test dosyası geçti`, çıkış kodu 0.
 - [ ] **Step 6: Commit** `git add koc && git commit -m "feat(koc): tam sayılı kesir aritmetiği ve test koşucusu"`
 
@@ -98,7 +98,7 @@
 - Consumes: `AGS_KOC_RNG.create`, `AGS_KOC_RATIONAL` (`make`, `add`, `lcm`, `toString`, `toLatex`).
 - Produces (`AGS_KOC_GENERATE`): `register(template) -> void`; `list() -> {id, ad, zorlukAraligi}[]`; `generate(templateId: string, seed: number, zorluk: number, dislaAnahtar?: string) -> Soru`; bilinmeyen şablon `Error` fırlatır.
 - `Template`: `{ id, ad, zorlukAraligi: [min, max], ozet: string, ipuclari: string[2], yanilgilar: { [id]: { ad, hatirlatma } }, uret(rng, zorluk) -> { anahtar, soruLatex, cevap: Rational, adimlar: string[], yanilgiAyirt(girilen: Rational) -> string|null } }`.
-- `Soru`: `uret`'in döndürdüğü nesne + `{ sablonId, tohum, zorluk }`. `dislaAnahtar` verilirse üretilen `anahtar` ona eşitse tohum 1 artırılarak yeniden denenir (en çok 20 deneme).
+- `anahtar` biçimi: terimlerin `+` ile birleşimi, her terim `pay/payda` (negatifte `-1/2`), ör. `"1/2+-3/4"`; testler bundan terimleri ayrıştırır. `Soru`: `uret`'in döndürdüğü nesne + `{ sablonId, tohum, zorluk }`. `dislaAnahtar` verilirse üretilen `anahtar` ona eşitse tohum 1 artırılarak yeniden denenir (en çok 20 deneme).
 - `kesir-toplama` zorluk 1: aynı paydalar; 2: farklı paydalar (2-12 arası, ortak katlı olmayan); 3: negatif terimler ve payda 2-20. Yanılgılar: `payda-toplandi` (`(a+c)/(b+d)` verilen cevap) ve `payda-esitlenmedi` (paydalar farklıyken `(a+c)/ortakPaydaDegil`: payları toplayıp ilk paydada bırakan cevap).
 
 - [ ] **Step 1: Write the failing tests**:
@@ -170,8 +170,6 @@
 **Files:**
 - Create: `koc/vendor/katex/` (`katex.min.js`, `katex.min.css`, `fonts/*.woff2`)
 - Create: `koc/math.js`
-- Modify: `sw.js` (`CACHE`, `ASSETS`)
-- Modify: `index.html` (KaTeX css/js ve `koc/*` script etiketleri; Task 9 ile birlikte)
 
 **Interfaces:**
 - Produces (`AGS_KOC_MATH`): `html(latex: string) -> string` (`katex.renderToString(latex, { throwOnError: false })`; KaTeX yüklenemezse `esc`'lenmiş ham metin döner).
@@ -179,14 +177,14 @@
 
 - [ ] **Step 1: Fetch KaTeX**: geçici bir klasörde `npm pack katex@0.16` ve açma; yukarıdaki dosyaları `koc/vendor/katex/` altına kopyala; css'teki `url(fonts/...)` yolları göreli kalır.
 - [ ] **Step 2: Implement** `koc/math.js`.
-- [ ] **Step 3: Update `sw.js`**: `CACHE = 'academish-v9'`; `ASSETS`'e `koc/koc-data.js`, `koc/math.js`, `koc/ui.js`, `koc/engine/*.js`, `koc/templates/kesir-toplama.js`, `koc/vendor/katex/katex.min.js`, `koc/vendor/katex/katex.min.css` ve tüm `fonts/*.woff2` eklenir (service worker `fetch` işleyicisi çalışma anında diğer istekleri de önbelleğe alır, ama çevrimdışı ilk açılış için hepsi `ASSETS`'te olmalı).
-- [ ] **Step 4: Verify with Playwright** (geçici betik `/tmp` altında, repoya girmez): `python3 -m http.server` ile yayınla, `chromium.launch()` ile sayfayı aç, `AGS_KOC_MATH.html('\\frac{3}{4}')` çıktısını bir `div`'e koyup `.katex` öğesinin göründüğünü ve konsol hatası olmadığını doğrula. Expected: `.katex` bulundu, hata yok.
-- [ ] **Step 5: Commit** `git commit -m "feat(koc): çevrimdışı KaTeX ve matematik gösterimi"`
+- [ ] **Step 3: Verify with Playwright** (geçici betik `/tmp` altında, repoya girmez; `sw.js` ve `index.html` bu görevde değişmez): boş bir sayfaya `page.setContent` ile `div` koy, `addStyleTag({path: 'koc/vendor/katex/katex.min.css'})`, `addScriptTag({path: 'koc/vendor/katex/katex.min.js'})` ve `addScriptTag({path: 'koc/math.js'})` ekle, `AGS_KOC_MATH.html('\\frac{3}{4}')` çıktısını `div`'e koy ve `.katex` öğesinin göründüğünü, konsol hatası olmadığını doğrula. Expected: `.katex` bulundu, hata yok.
+- [ ] **Step 4: Commit** `git commit -m "feat(koc): çevrimdışı KaTeX ve matematik gösterimi"`
 
 ### Task 9: Koç ekranı (`ui.js`) ve `app.js` bağlantısı
 
 **Files:**
 - Create: `koc/ui.js`
+- Modify: `sw.js` (`CACHE = 'academish-v9'`; `ASSETS`'e `koc/koc-data.js`, `koc/math.js`, `koc/ui.js`, `koc/engine/*.js` (tek tek), `koc/templates/kesir-toplama.js`, `koc/vendor/katex/katex.min.js`, `koc/vendor/katex/katex.min.css` ve tüm `koc/vendor/katex/fonts/*.woff2`; çevrimdışı ilk açılış için hepsi `ASSETS`'te olmalı)
 - Modify: `index.html` (nav'a `data-view="koc"` düğmesi "Matematik Koçu"; `<script>` etiketleri: `koc/vendor/katex/katex.min.js`, `koc/engine/*.js`, `koc/templates/kesir-toplama.js`, `koc/koc-data.js`, `koc/math.js`, `koc/ui.js`; `app.js`'ten önce)
 - Modify: `app.js` (`views.koc`, tıklama yönlendirmesi, `blank()` içine `koc` alanı)
 - Test: `koc/ui.test.js` (saf kısım: `normalize`, `act`)
@@ -201,7 +199,7 @@
 - [ ] **Step 1: Write the failing test** `koc/ui.test.js`: `normalize(null)`, `normalize([])`, `normalize({ustalik: 5})` boş durum; `act(basla)` ile aktif soru oluşur; geçersiz `cevapla` (`''`, `'abc'`, `'1/0'`) durumu değiştirmez ve açıklayıcı `mesaj` verir; doğru cevapta `cozuldu === true` ve `ustalik` kaydı artar; aynı soruya 3 yanlış → mesaj türü `'adim'`; `JSON.stringify(koc)` her adımda `BigInt` hatası vermez.
 - [ ] **Step 2: Run** `node koc/ui.test.js` — Expected: FAIL.
 - [ ] **Step 3: Implement** `koc/ui.js` (saf durum işlemleri + HTML üretimi) ve `app.js` / `index.html` değişiklikleri.
-- [ ] **Step 4: Run** `node koc/test-all.js` — Expected: `10 test dosyası geçti`.
+- [ ] **Step 4: Run** `node koc/test-all.js` — Expected: `9 test dosyası geçti`.
 - [ ] **Step 5: Verify in browser with Playwright** (geçici betik, repoya girmez): sayfayı aç, "Matematik Koçu" sekmesine tıkla, "Kesir toplama"yı başlat, soru gövdesinde `.katex` gör; bir yanlış cevap yaz ve ipucu mesajı gör; sayfayı yenile ve `localStorage`'dan durumun korunduğunu gör; `context.setOffline(true)` ile yeniden yükle ve ekranın açıldığını gör; ekran görüntüsü al (`deviceScaleFactor: 1`). Expected: tüm adımlar geçer, konsol hatası yok.
 - [ ] **Step 6: Commit** `git commit -m "feat(koc): Matematik Koçu ekranı ve uygulama bağlantısı"`
 
