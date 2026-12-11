@@ -1,0 +1,26 @@
+'use strict';
+const assert = require('assert');
+const R = require('./rational.js');
+const { make, add, div, eq, parse, toString, toLatex } = R;
+
+assert.strictEqual(toString(make(2n, 4n)), '1/2');
+assert.strictEqual(toString(make(-2n, -4n)), '1/2');
+assert.strictEqual(toString(make(2n, -4n)), '-1/2');
+assert.throws(() => make(1n, 0n));
+assert(eq(add(make(1n, 2n), make(1n, 3n)), make(5n, 6n)));
+assert.throws(() => div(make(1n, 2n), make(0n)));
+assert(eq(parse('0,75'), make(3n, 4n)));
+assert(eq(parse('−1/2'), make(-1n, 2n)));
+assert(eq(parse(' 0.5 '), make(1n, 2n)));
+assert(eq(parse('-3/4'), make(-3n, 4n)));
+assert(eq(parse(' 2 '), make(2n)));
+assert.strictEqual(toString(parse('-2')), '-2');
+assert.strictEqual(parse('1/0'), null);
+assert.strictEqual(parse(''), null);
+assert.strictEqual(parse('abc'), null);
+assert.strictEqual(toLatex(make(3n, 4n)), '\\frac{3}{4}');
+assert.strictEqual(toLatex(make(-2n)), '-2');
+assert.strictEqual(toString(add(make(1n, 10n ** 12n), make(1n, 10n ** 12n))), '1/500000000000');
+assert.strictEqual(R.cmp(make(1n, 3n), make(1n, 2n)), -1);
+assert.strictEqual(R.lcm(4n, 6n), 12n);
+console.log('rational.test.js geçti');
