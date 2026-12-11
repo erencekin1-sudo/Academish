@@ -86,6 +86,7 @@
   const kopya = (koc) => ({ ustalik: Object.assign({}, koc.ustalik), aktif: koc.aktif, sayac: koc.sayac, konu: koc.konu });
   const mesajli = (koc, tur, metin) => {
     const y = kopya(koc);
+    if (koc.aktif && koc.aktif.konu !== undefined && y.konu) y.konu = Object.assign({}, y.konu, { mesaj: null });
     y.aktif = Object.assign({}, koc.aktif, { mesaj: { tur, metin } });
     return y;
   };
@@ -227,9 +228,10 @@
 
   const satirlar = (metin, esc) => String(metin).split('\n').map((l) => '<p>' + satir(l, esc) + '</p>').join('');
 
-  function kart(a, soru, esc, konuModu) {
+  function kart(a, soru, esc, konuModu, konuAd) {
     const t = G.get(a.sablon);
-    let html = '<section class="koc"><h3>' + esc(t.ad) + ' <small>zorluk ' + esc(a.zorluk) + '</small></h3>' +
+    const baslik = konuModu && konuAd ? esc(konuAd) + ' · ' + esc(t.ad) : esc(t.ad);
+    let html = '<section class="koc"><h3>' + baslik + ' <small>zorluk ' + esc(a.zorluk) + '</small></h3>' +
       '<div class="koc-soru">' + MATH.html(soru.soruLatex) + '</div>';
     if (!a.cozuldu) {
       html += '<input type="text" inputmode="text" autocomplete="off" id="koc-girdi" placeholder="Cevabın (ör. 3/4)" aria-label="Cevap">' +
@@ -256,7 +258,7 @@
       '<p class="muted">Soru çöz, takıldığında ipucu iste; koç seni adım adım yönlendirir.</p>';
 
     if (k.konu) {
-      const sablonHtml = a && soru && a.konu ? kart(a, soru, esc, true) : '';
+      const sablonHtml = a && soru && a.konu ? kart(a, soru, esc, true, (konular.find((x) => x.id === a.konu) || {}).ad) : '';
       return '<section class="koc">' + intro + '</section>' + TV.view(k, konular, esc, sablonHtml);
     }
 

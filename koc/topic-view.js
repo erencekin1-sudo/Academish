@@ -72,8 +72,11 @@
       return '<button data-koc="sec" data-index="' + pos + '"' + (kapali ? ' disabled' : '') + '><b>' +
         esc(HARFLER[pos] || pos + 1) + '</b> ' + metin(duz(sec) ? sec.metin : '', esc) + '</button>';
     }).join('') + '</div>' + kutu(koc.konu.mesaj, esc);
+    const m = koc.konu.mesaj;
+    const ilk = dizi(item.cozum)[0];
+    const cozumVar = duz(m) && typeof m.metin === 'string' && typeof ilk === 'string' && m.metin.includes(ilk);
     if (bitti) {
-      h += '<div class="koc-cozum"><b>Çözüm</b>' + satirlar(dizi(item.cozum).join('\n'), esc) + '</div>' +
+      h += (cozumVar ? '' : '<div class="koc-cozum"><b>Çözüm</b>' + satirlar(dizi(item.cozum).join('\n'), esc) + '</div>') +
         '<div class="koc-btns">' + btn('sonraki', 'Sonraki soru') + btn('konuKapat', 'Konulara dön', '', true) + '</div>';
     } else {
       h += '<div class="koc-btns">' + btn('konuAnlamadim', 'Anlamadım', '', true) +

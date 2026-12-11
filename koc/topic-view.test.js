@@ -143,4 +143,30 @@ assert.ok(V.view(KOC(durum('yok', 'anlatim')), KONULAR, esc).includes('data-koc=
   hazir(V.view(KOC(null), [kotu], esc));
 }
 
+// --- özel karakterli id: her data-konu özniteliğinde kaçışlı ---
+{
+  const ID = 'a"b\'c';
+  const X = konu(ID);
+  const Y = konu('y', { onkosullar: [ID] });
+  const dd = (h) => (h.match(/data-konu="[^"]*"/g) || []);
+  const liste = V.view(KOC(null), [X, Y], esc);
+  assert.ok(dd(liste).length === 2 && dd(liste).every((x) => x.includes('a&quot;b&#39;c') || x.includes('y')), liste);
+  assert.ok(!liste.includes('data-konu="a"b'));
+  const g = V.view(KOC(durum('y', 'giris')), [X, Y], esc);
+  assert.strictEqual(dd(g).length, 2);
+  assert.ok(dd(g).filter((x) => x.includes('a&quot;b&#39;c')).length === 1, 'önkoşul düğmesi kaçışlı');
+  assert.ok(!g.includes('data-konu="a"b') && !g.includes("b'c\""));
+  const g2 = V.view(KOC(durum(ID, 'giris')), [X, Y], esc);
+  assert.ok(dd(g2).every((x) => x === 'data-konu="a&quot;b&#39;c"'), 'konuBasla kaçışlı');
+}
+
+// --- çözüm kutusu mesajda zaten varsa tekrarlanmaz ---
+{
+  const soru = { index: 0, no: 1, siralama: [0, 1, 2, 3], elenen: [], yanlis: 0, anlamadim: 0, cozuldu: true, yardimli: false };
+  const mesajli = V.view(KOC(durum('a', 'soru', { soru, mesaj: { tur: 'yeniSoru', metin: 'Doğru!\nÇözüm satırı 1\nÇözüm $\\frac{1}{2}$ 2' } })), KONULAR, esc);
+  assert.ok(!mesajli.includes('koc-cozum') && mesajli.includes('Çözüm satırı 1') && mesajli.includes('Sonraki soru'));
+  const mesajsiz = V.view(KOC(durum('a', 'soru', { soru, mesaj: { tur: 'yeniSoru', metin: 'Çözümü gördün.' } })), KONULAR, esc);
+  assert.ok(mesajsiz.includes('koc-cozum'));
+}
+
 console.log('topic-view.test.js tamam');

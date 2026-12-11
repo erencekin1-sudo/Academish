@@ -471,10 +471,30 @@ assert.doesNotThrow(() => U.view({ aktif: { sablon: 'yok' } }, esc));
     assert.deepStrictEqual(ac(kb, e, {}).konu, kb.konu, e);
   }
   assert.deepStrictEqual(ac(BOS, 'konuAc', { id: 'yok' }), BOS);
-  for (const e of ['anlamadim', 'yeniSoru', 'bitir']) {
-    const r = ac(t, e, {});
-    assert.ok(!r.aktif || r.aktif.konu === (r.konu && r.konu.id), e);
-    assert.deepStrictEqual(r, U.normalize(r));
+  // konu içi aktif varken eski eylemler no-op; bitir aktif'i kapatır, konuyu korur
+  assert.ok(t.aktif && t.aktif.konu === 'kt');
+  assert.deepStrictEqual(ac(t, 'anlamadim', {}), t, 'eski anlamadim no-op');
+  assert.deepStrictEqual(ac(t, 'yeniSoru', {}), t, 'eski yeniSoru no-op');
+  {
+    const r = ac(t, 'bitir', {});
+    assert.strictEqual(r.aktif, null);
+    assert.strictEqual(r.konu.id, 'kt');
+    assert.deepStrictEqual(r.ustalik, t.ustalik);
+  }
+  // başlıkta konu adı: yalnız konu modunda
+  assert.ok(gor(t).includes('Konu kt · '), 'konu modunda başlık');
+  assert.ok(!gor(s).includes(' · '), 'konu dışında başlık değişmez');
+  // eski konu mesajı kart mesajıyla yan yana gösterilmez (gecersiz ve yardimli yolları)
+  {
+    const eski = (x) => { const y = J(x); y.konu.mesaj = { tur: 'ozet', metin: 'ESKI-MESAJ' }; return y; };
+    const g = ac(eski(t), 'cevapla', { girdi: 'abc' });
+    assert.strictEqual(g.konu.mesaj, null);
+    assert.ok(!gor(g).includes('ESKI-MESAJ') && (gor(g).match(/class="koc-mesaj"/g) || []).length === 1);
+    const yh = eski(t); yh.aktif.yardimli = true;
+    const g2 = ac(yh, 'cevapla', { girdi: cevapMetin(yh) });
+    assert.strictEqual(g2.konu.mesaj, null);
+    assert.ok(g2.aktif.mesaj.metin.includes('Çözümü gördün'));
+    assert.ok(!gor(g2).includes('ESKI-MESAJ') && (gor(g2).match(/class="koc-mesaj"/g) || []).length === 1);
   }
   // konu verisi yokken konu eylemleri etkisiz
   globalThis.AGS_KOC_DATA = { konular: [] };
