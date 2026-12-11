@@ -4,7 +4,8 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   'use strict';
   const S = window.AGS_SRS, D = window.AGS_DATA, Q = window.AGS_QUIZZES || { bankalar: [] }, P = window.AGS_PLAN;
   const KEY = 'ags_v1';
-  const blank = () => ({ topics: {}, cards: {}, notes: [], exams: [], plan: {}, quizzes: {}, customTopics: [], koc: AGS_KOC_UI.normalize(null), settings: { startDate: P ? P.DEFAULT_START : '2026-12-09' } });
+  const KOC = window.AGS_KOC_UI; // koc/*.js yüklenemezse null kalır; uygulamanın geri kalanı çalışmaya devam eder
+  const blank = () => ({ topics: {}, cards: {}, notes: [], exams: [], plan: {}, quizzes: {}, customTopics: [], koc: KOC ? KOC.normalize(null) : {}, settings: { startDate: P ? P.DEFAULT_START : '2026-12-09' } });
 
   let st = load();
   let view = 'bugun';
@@ -20,7 +21,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const parsed = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {});
       if (!Array.isArray(parsed.customTopics)) parsed.customTopics = [];
       parsed.settings = Object.assign({ startDate: P ? P.DEFAULT_START : '2026-12-09' }, parsed.settings || {});
-      parsed.koc = AGS_KOC_UI.normalize(parsed.koc);
+      if (KOC) parsed.koc = KOC.normalize(parsed.koc);
       return parsed;
     }
     catch (e) { console.warn('[AGS] kayıt okunamadı, boş başlıyor', e); return blank(); }
@@ -109,7 +110,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 
   // ---- ekranlar ----
   const views = {
-    koc() { return AGS_KOC_UI.view(st.koc, esc); },
+    koc() { return KOC ? KOC.view(st.koc, esc) : '<section><p class="muted">Matematik Koçu yüklenemedi, sayfayı yenile.</p></section>'; },
     bugun() {
       if (session) return cardSession();
       const realToday = today();
@@ -694,8 +695,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   main.addEventListener('click', e => {
     const kocEl = e.target.closest('[data-koc]');
     if (kocEl) {
+      if (!KOC) return;
       const girdi = document.getElementById('koc-girdi');
-      st.koc = AGS_KOC_UI.act(st.koc, kocEl.dataset.koc, { sablon: kocEl.dataset.sablon, girdi: girdi ? girdi.value : '' });
+      st.koc = KOC.act(st.koc, kocEl.dataset.koc, { sablon: kocEl.dataset.sablon, girdi: girdi ? girdi.value : '' });
       save(); render();
       const yeni = document.getElementById('koc-girdi');
       if (yeni) yeni.focus();
@@ -743,7 +745,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const data = JSON.parse(await file.text());
       if (!data || typeof data !== 'object' || !data.topics || !data.cards) throw new Error('AGS yedeği değil');
       if (!confirm('Mevcut ilerlemenin yerine bu yedek yüklensin mi?')) return;
-      st = Object.assign(blank(), data); st.koc = AGS_KOC_UI.normalize(st.koc); session = null; save(); render();
+      st = Object.assign(blank(), data); if (KOC) st.koc = KOC.normalize(st.koc); session = null; save(); render();
     } catch (err) { alert('Yedek okunamadı: ' + err.message); }
   };
 

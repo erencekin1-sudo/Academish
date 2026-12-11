@@ -1,6 +1,6 @@
 # Matematik Koçu — Tasarım
 
-Durum: onay bekliyor. Bu belge onaylanmadan kod ya da iskelet yazılmaz.
+Durum: tasarım kullanıcı tarafından onaylandı; iskelet (motor, şablon, koç ekranı) uygulandı. İçerik aşaması henüz başlamadı.
 
 ## Niyet ve neden
 
@@ -116,3 +116,22 @@ Veri küçüktür, IndexedDB gerekmez.
 - Tam sayılı (BigInt) kesir aritmetiği, tohumlu rastgelelik.
 - Koç ayrı bir modül, mevcut görsel soru bankalarının yerine geçmiyor.
 - İçerik klasörü (`koc/content`) dışında hiçbir şeye dokunmadan konu eklenebilmesi.
+
+## Uygulamada sapmalar
+
+- `generate.get(templateId)`: ek, salt okunur erişimci. Plan eksiğiydi; arayüzün şablonun ipucu, özet ve yanılgı metinlerine ihtiyacı vardı.
+- `onkosulVar: false`: konu içeriği gelene kadar ön koşul yok; `onkosulaDon` hamlesi özete düşer.
+- Ustalık şablon kimliğiyle tutulur ve anahtarlar önek alır: `s:<şablonId>` (şablonlar), `k:<konuId>` (gelecekteki konular için ayrılmış).
+- Plan kuralı "yanlış >= 4 -> `ozet`" ile spec'teki "yeni soru" farkı: takılan öğrenci Bitir demeden geçebilsin diye "Başka soru" düğmesi eklendi (ustalığa yazılmaz).
+- `yardimli` bayrağı: çözüm (adım adım) gösterildikten sonra verilen cevaplar ustalığa sayılmaz; öğrenciye yeni soru önerilir. Bu yüzden 3. yanlıştan sonra yanlış merdiveni `adim`da biter.
+- Ustalık kazanılmış ama zorluk üst sınırın altındaysa `konuTamam` yerine bir üst zorluğa geçilir (`coach.js` değiştirilmedi, karar `ui.js`'te); "ustalaştın" yalnızca en üst zorlukta gösterilir. Usta öğrenci en üst zorlukta, orta öğrenci 2. zorlukta başlar.
+
+### Henüz yapılmadı (içerik aşaması)
+
+- Konu ekranı.
+- `sorular[]` için çoktan seçmeli çözücü.
+- Konu bazlı alıştırma karıştırıcı.
+- Ön koşula yönlendirme.
+- Konu bazlı ustalık.
+- Düz metinde `$…$` matematik kuralı ve `validate.js` içinde KaTeX ayrıştırma denetimi.
+- Konu tamamlanınca 1-3-7 / SM-2 sistemine bağlama.

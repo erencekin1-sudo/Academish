@@ -16,6 +16,10 @@
   const tamSayi = (x, min) => typeof x === 'number' && Number.isInteger(x) && x >= min;
   const duz = (x) => x && typeof x === 'object' && !Array.isArray(x);
 
+  // Ustalık anahtarları: 's:<şablonId>' (alıştırma şablonları); 'k:<konuId>' gelecekteki kitap konuları için ayrılmıştır.
+  const sKey = (id) => 's:' + id;
+  const anahtarGecerli = (k) => /^[sk]:/.test(k) && k !== '__proto__';
+
   function bos() { return { ustalik: {}, aktif: null, sayac: 0 }; }
 
   function normalizeAktif(a) {
@@ -35,6 +39,7 @@
       anlamadim: tamSayi(a.anlamadim, 0) ? a.anlamadim : 0,
       mesaj,
       cozuldu: a.cozuldu === true,
+      yardimli: a.yardimli === true,
       sonAnahtar: typeof a.sonAnahtar === 'string' ? a.sonAnahtar : ''
     };
   }
@@ -44,7 +49,8 @@
     const ustalik = {};
     if (duz(koc.ustalik)) {
       Object.keys(koc.ustalik).forEach((k) => {
-        if (k !== '__proto__') ustalik[k] = M.normalize(koc.ustalik[k]);
+        const v = koc.ustalik[k];
+        if (anahtarGecerli(k) && duz(v) && Array.isArray(v.son)) ustalik[k] = M.normalize(v);
       });
     }
     return { ustalik, aktif: normalizeAktif(koc.aktif), sayac: tamSayi(koc.sayac, 0) ? koc.sayac : 0 };
@@ -61,7 +67,7 @@
     const s = G.generate(sablon, tohumUret(sablon, sayac), zorluk, dislaAnahtar);
     return {
       sayac,
-      aktif: { sablon, tohum: s.tohum, zorluk, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: false, sonAnahtar: s.anahtar }
+      aktif: { sablon, tohum: s.tohum, zorluk, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: false, yardimli: false, sonAnahtar: s.anahtar }
     };
   }
 
@@ -74,7 +80,7 @@
 
   function sorusu(aktif) { return G.generate(aktif.sablon, aktif.tohum, aktif.zorluk); }
 
-  function hamleMesaji(tur, aktif, t, soru, yanilgiId) {
+  function hamleMesaji(tur, aktif, t, soru, yanilgiId, usta) {
     switch (tur) {
       case 'ipucu1': return 'Tam olmadı, ama yaklaşıyorsun. İpucu: ' + t.ipuclari[0];
       case 'ipucu2': return 'Bir ipucu daha: ' + t.ipuclari[1];
@@ -83,7 +89,9 @@
         const y = t.yanilgilar && t.yanilgilar[yanilgiId];
         return (y ? y.hatirlatma + ' ' : '') + 'Bir de şuna bak: ' + t.ipuclari[1] + ' Şimdi tekrar dene.';
       }
-      case 'zorlukArttir': return 'Harika, üst üste üç doğru! Bir sonraki soru biraz daha zor olacak.';
+      case 'zorlukArttir': return usta
+        ? 'Bu seviyeyi ustalıkla geçtin; sıradaki soru bir kademe daha zor.'
+        : 'Harika, üst üste üç doğru! Bir sonraki soru biraz daha zor olacak.';
       case 'konuTamam': return 'Tebrikler, ' + t.ad + ' konusunda ustalaştın!';
       case 'yeniSoru': return 'Doğru, aferin! İstersen yeni bir soruya geçebiliriz.';
       default: return 'Konuyu kısaca toparlayalım: ' + t.ozet; // ozet, onkosulaDon (ön koşul içeriği yok)
@@ -91,13 +99,15 @@
   }
 
   function dogruHamlesi(ust, aktif, t) {
-    return COACH.nextMove({
+    const tur = COACH.nextMove({
       olay: 'dogru',
       ustalik: M.ustalik(ust),
       sonUcDogru: M.sonUcDogru(ust),
       zorluk: aktif.zorluk,
       zorlukMax: t.zorlukAraligi[1]
     });
+    // Usta ama henüz en üst seviyede değil: tebrik yerine bir kademe zorlaştır.
+    return tur === 'konuTamam' && aktif.zorluk < t.zorlukAraligi[1] ? 'zorlukArttir' : tur;
   }
 
   function cevapla(koc, veri) {
@@ -108,25 +118,31 @@
     const girdi = duz(veri) ? veri.girdi : undefined;
     const r = CHECK.checkAnswer(girdi, soru.cevap);
     if (!r.gecerli) return mesajli(koc, 'gecersiz', GECERSIZ_MESAJ);
+    if (a.yardimli) {
+      // Çözüm gösterildi: bu cevap ustalığa sayılmaz.
+      return mesajli(koc, 'yeniSoru', 'Çözümü gördün; şimdi aynı mantıkla yeni bir soru deneyelim.');
+    }
 
     const y = kopya(koc);
+    const key = sKey(a.sablon);
     if (r.dogru) {
-      const ust = M.record(koc.ustalik[a.sablon], { ok: true });
-      y.ustalik[a.sablon] = ust;
+      const ust = M.record(koc.ustalik[key], { ok: true });
+      y.ustalik[key] = ust;
       const tur = dogruHamlesi(ust, a, t);
-      y.aktif = Object.assign({}, a, { cozuldu: true, mesaj: { tur, metin: hamleMesaji(tur, a, t, soru, null) } });
+      const usta = M.ustalik(ust) === 'usta';
+      y.aktif = Object.assign({}, a, { cozuldu: true, mesaj: { tur, metin: hamleMesaji(tur, a, t, soru, null, usta) } });
       return y;
     }
     const yanilgiId = soru.yanilgiAyirt(r.girilen) || null;
-    const ust = M.record(koc.ustalik[a.sablon], { ok: false, yanilgiId });
-    y.ustalik[a.sablon] = ust;
+    const ust = M.record(koc.ustalik[key], { ok: false, yanilgiId });
+    y.ustalik[key] = ust;
     const yanlis = a.yanlis + 1;
     const tur = COACH.nextMove({
       olay: 'yanlis',
       yanlisSayisi: yanlis,
       yanilgiTekrar: yanilgiId ? M.yanilgiSayisi(ust, yanilgiId) : 0
     });
-    y.aktif = Object.assign({}, a, { yanlis, mesaj: { tur, metin: hamleMesaji(tur, a, t, soru, yanilgiId) } });
+    y.aktif = Object.assign({}, a, { yanlis, yardimli: a.yardimli || tur === 'adim', mesaj: { tur, metin: hamleMesaji(tur, a, t, soru, yanilgiId) } });
     return y;
   }
 
@@ -137,7 +153,7 @@
     const n = a.anlamadim + 1;
     const tur = COACH.nextMove({ olay: 'anlamadim', anlamadimSayisi: n, onkosulVar: false });
     const y = kopya(koc);
-    y.aktif = Object.assign({}, a, { anlamadim: n, mesaj: { tur, metin: hamleMesaji(tur, a, t, sorusu(a), null) } });
+    y.aktif = Object.assign({}, a, { anlamadim: n, yardimli: a.yardimli || tur === 'adim', mesaj: { tur, metin: hamleMesaji(tur, a, t, sorusu(a), null) } });
     return y;
   }
 
@@ -145,8 +161,9 @@
     const id = duz(veri) ? veri.sablon : undefined;
     const t = typeof id === 'string' ? G.get(id) : null;
     if (!t) return koc;
-    const m = M.ustalik(koc.ustalik[id]);
-    const zorluk = Math.min(t.zorlukAraligi[1], Math.max(t.zorlukAraligi[0], m === 'orta' || m === 'usta' ? 2 : 1));
+    const m = M.ustalik(koc.ustalik[sKey(id)]);
+    const hedef = m === 'usta' ? t.zorlukAraligi[1] : m === 'orta' ? 2 : 1;
+    const zorluk = Math.min(t.zorlukAraligi[1], Math.max(t.zorlukAraligi[0], hedef));
     const oncekiAnahtar = koc.aktif && koc.aktif.sablon === id ? koc.aktif.sonAnahtar : undefined;
     const n = yeniAktif(koc, id, zorluk, oncekiAnahtar || undefined);
     return { ustalik: Object.assign({}, koc.ustalik), aktif: n.aktif, sayac: n.sayac };
@@ -157,7 +174,7 @@
     if (!a) return koc;
     const t = G.get(a.sablon);
     let zorluk = a.zorluk;
-    if (a.cozuldu && dogruHamlesi(koc.ustalik[a.sablon], a, t) === 'zorlukArttir') zorluk += 1;
+    if (a.cozuldu && dogruHamlesi(koc.ustalik[sKey(a.sablon)], a, t) === 'zorlukArttir') zorluk += 1;
     const n = yeniAktif(koc, a.sablon, zorluk, a.sonAnahtar || undefined);
     return { ustalik: Object.assign({}, koc.ustalik), aktif: n.aktif, sayac: n.sayac };
   }
@@ -200,7 +217,7 @@
       (konular.length ? '' : '<p class="muted">Henüz kitaptan konu eklenmedi.</p>') + '</section>';
 
     html += '<section class="koc"><h3>Alıştırma</h3>' + G.list().map((t) => {
-      const durum = USTALIK_AD[M.ustalik(k.ustalik[t.id])];
+      const durum = USTALIK_AD[M.ustalik(k.ustalik[sKey(t.id)])];
       return '<div class="row"><button data-koc="basla" data-sablon="' + esc(t.id) + '">' + esc(t.ad) + '</button>' +
         '<small class="muted">' + esc(durum) + '</small></div>';
     }).join('') + '</section>';
@@ -213,6 +230,7 @@
         html += '<input type="text" inputmode="text" autocomplete="off" id="koc-girdi" placeholder="Cevabın (ör. 3/4)" aria-label="Cevap">' +
           '<div class="koc-btns"><button data-koc="cevapla">Cevapla</button>' +
           '<button class="ghost" data-koc="anlamadim">Anlamadım</button>' +
+          '<button class="ghost" data-koc="yeniSoru">' + (a.yardimli ? 'Yeni soru' : 'Başka soru') + '</button>' +
           '<button class="ghost" data-koc="bitir">Bitir</button></div>';
       }
       if (a.mesaj) html += '<div class="koc-mesaj" role="status">' + satirlar(a.mesaj.metin, esc) + '</div>';

@@ -23,17 +23,17 @@ for (const kotu of [null, undefined, [], 5, 'x', true, { ustalik: 5 }, { ustalik
   assert.deepStrictEqual(U.normalize(kotu), BOS, 'normalize ' + JSON.stringify(kotu));
 }
 const gar = U.normalize({
-  ustalik: { 'kesir-toplama': 'xx', a: [1], b: { son: [{ ok: true }, 3, null] }, __proto__: null },
+  ustalik: { 'kesir-toplama': { son: [] }, 's:a': 'xx', 's:b': [1], 's:c': { son: [{ ok: true }, 3, null] }, 'k:x': { son: [] }, 'z:y': { son: [] }, __proto__: null },
   aktif: { sablon: 'kesir-toplama', tohum: 'x', zorluk: 9, yanlis: -1, anlamadim: 'a', mesaj: { tur: 5, metin: {} }, cozuldu: 'evet', sonAnahtar: 4 },
   sayac: -3
 });
 assert.strictEqual(gar.aktif, null, 'bozuk aktif atılır');
 assert.strictEqual(gar.sayac, 0);
-assert.deepStrictEqual(gar.ustalik['kesir-toplama'], { son: [] });
-assert.deepStrictEqual(gar.ustalik.b.son, [{ ok: true, yanilgiId: null }]);
+assert.deepStrictEqual(Object.keys(gar.ustalik).sort(), ['k:x', 's:c'], 'yalnız s:/k: önekli ve geçerli değerler');
+assert.deepStrictEqual(gar.ustalik['s:c'].son, [{ ok: true, yanilgiId: null }]);
 assert.strictEqual(U.normalize({ aktif: { sablon: 'yok', tohum: 1, zorluk: 1, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: false, sonAnahtar: '' } }).aktif, null);
 const yari = U.normalize({ aktif: { sablon: 'kesir-toplama', tohum: 5, zorluk: 2, yanlis: 1.5, anlamadim: -2, mesaj: { tur: 'uydurma', metin: 'x' }, cozuldu: 1, sonAnahtar: null }, sayac: 4.5 });
-assert.deepStrictEqual(yari.aktif, { sablon: 'kesir-toplama', tohum: 5, zorluk: 2, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: false, sonAnahtar: '' });
+assert.deepStrictEqual(yari.aktif, { sablon: 'kesir-toplama', tohum: 5, zorluk: 2, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: false, yardimli: false, sonAnahtar: '' });
 assert.strictEqual(yari.sayac, 0);
 assert.ok(!Object.prototype.hasOwnProperty.call(U.normalize({ ustalik: JSON.parse('{"__proto__":{"son":[]}}') }).ustalik, '__proto__'));
 
@@ -57,9 +57,12 @@ assert.deepStrictEqual(U.act(BOS, 'bilinmeyen-eylem', {}), BOS);
 // ustalığa göre başlangıç zorluğu
 const usta = { son: Array.from({ length: 10 }, () => ({ ok: true, yanilgiId: null })) };
 assert.strictEqual(M.ustalik(usta), 'usta');
-assert.strictEqual(U.act({ ustalik: { 'kesir-toplama': usta }, aktif: null, sayac: 0 }, 'basla', { sablon: 'kesir-toplama' }).aktif.zorluk, 2);
+assert.strictEqual(U.act({ ustalik: { 's:kesir-toplama': usta }, aktif: null, sayac: 0 }, 'basla', { sablon: 'kesir-toplama' }).aktif.zorluk, 3, 'usta en üst seviyeden başlar');
+const orta = { son: [1, 1, 1, 1, 1, 1, 0, 0, 0, 0].map((o) => ({ ok: !!o, yanilgiId: null })) };
+assert.strictEqual(M.ustalik(orta), 'orta');
+assert.strictEqual(U.act({ ustalik: { 's:kesir-toplama': orta }, aktif: null, sayac: 0 }, 'basla', { sablon: 'kesir-toplama' }).aktif.zorluk, 2);
 const zayif = { son: Array.from({ length: 10 }, () => ({ ok: false, yanilgiId: null })) };
-assert.strictEqual(U.act({ ustalik: { 'kesir-toplama': zayif }, aktif: null, sayac: 0 }, 'basla', { sablon: 'kesir-toplama' }).aktif.zorluk, 1);
+assert.strictEqual(U.act({ ustalik: { 's:kesir-toplama': zayif }, aktif: null, sayac: 0 }, 'basla', { sablon: 'kesir-toplama' }).aktif.zorluk, 1);
 
 // --- geçersiz cevap ---
 for (const girdi of ['', 'abc', '1/0', '   ', null, undefined, 5]) {
@@ -77,8 +80,8 @@ assert.strictEqual(girdiK.aktif.yanlis, 0, 'girdi değişmez');
 assert.strictEqual(y.aktif.yanlis, 1);
 assert.strictEqual(y.aktif.mesaj.tur, 'ipucu1');
 assert.strictEqual(y.aktif.cozuldu, false);
-assert.strictEqual(y.ustalik['kesir-toplama'].son.length, 1);
-assert.strictEqual(y.ustalik['kesir-toplama'].son[0].ok, false);
+assert.strictEqual(y.ustalik['s:kesir-toplama'].son.length, 1);
+assert.strictEqual(y.ustalik['s:kesir-toplama'].son[0].ok, false);
 assert.ok(y.aktif.mesaj.metin.includes(G.get('kesir-toplama').ipuclari[0]));
 json(y);
 y = U.act(y, 'cevapla', { girdi: '999/1' });
@@ -88,19 +91,19 @@ y = U.act(y, 'cevapla', { girdi: '999/1' });
 assert.strictEqual(y.aktif.mesaj.tur, 'adim');
 assert.ok(y.aktif.mesaj.metin.includes(soru(y).adimlar[0]));
 y = U.act(y, 'cevapla', { girdi: '999/1' });
-assert.strictEqual(y.aktif.mesaj.tur, 'ozet');
-assert.ok(y.aktif.mesaj.metin.includes(G.get('kesir-toplama').ozet));
-assert.strictEqual(y.aktif.yanlis, 4);
+assert.strictEqual(y.aktif.mesaj.tur, 'yeniSoru', 'çözüm gösterildikten sonra cevaplar sayılmaz');
+assert.strictEqual(y.aktif.yanlis, 3);
+assert.strictEqual(y.ustalik['s:kesir-toplama'].son.length, 3);
 assert.strictEqual(y.aktif.cozuldu, false);
 
 // yanılgı kaydı + hatırlatma: payda toplama 2 kez -> yanilgiHatirlatma
 let yy = U.act(k, 'cevapla', { girdi: yanlisMetin(k) });
-assert.strictEqual(yy.ustalik['kesir-toplama'].son[0].yanilgiId, null, 'rastgele yanlış (cevap+1) yanılgı değil olabilir');
+assert.strictEqual(yy.ustalik['s:kesir-toplama'].son[0].yanilgiId, null, 'rastgele yanlış (cevap+1) yanılgı değil olabilir');
 const sq = soru(k); const r0 = bagimsiz(sq.anahtar);
 const [pa, pb] = sq.anahtar.split('+').map((t) => t.split('/').map(Number));
 const toplandi = (pa[0] + pb[0]) + '/' + (pa[1] + pb[1]);
 let yh = U.act(k, 'cevapla', { girdi: toplandi });
-assert.strictEqual(yh.ustalik['kesir-toplama'].son[0].yanilgiId, 'payda-toplandi');
+assert.strictEqual(yh.ustalik['s:kesir-toplama'].son[0].yanilgiId, 'payda-toplandi');
 assert.strictEqual(yh.aktif.mesaj.tur, 'ipucu1');
 yh = U.act(yh, 'cevapla', { girdi: toplandi });
 assert.strictEqual(yh.aktif.mesaj.tur, 'yanilgiHatirlatma');
@@ -116,14 +119,14 @@ a = U.act(a, 'anlamadim', {});
 assert.strictEqual(a.aktif.mesaj.tur, 'ozet');
 a = U.act(a, 'anlamadim', {});
 assert.strictEqual(a.aktif.mesaj.tur, 'ozet');
-assert.strictEqual(a.ustalik['kesir-toplama'], undefined, 'anlamadım ustalığı değiştirmez');
+assert.strictEqual(a.ustalik['s:kesir-toplama'], undefined, 'anlamadım ustalığı değiştirmez');
 assert.deepStrictEqual(U.act(BOS, 'anlamadim', {}), BOS);
 
 // --- doğru cevap (sadeleşmemiş kesir, ondalık) ---
 let d = U.act(k, 'cevapla', { girdi: dogruMetin(k) });
 assert.strictEqual(d.aktif.cozuldu, true);
-assert.strictEqual(d.ustalik['kesir-toplama'].son.length, 1);
-assert.strictEqual(d.ustalik['kesir-toplama'].son[0].ok, true);
+assert.strictEqual(d.ustalik['s:kesir-toplama'].son.length, 1);
+assert.strictEqual(d.ustalik['s:kesir-toplama'].son[0].ok, true);
 assert.strictEqual(d.aktif.mesaj.tur, 'yeniSoru');
 json(d);
 assert.deepStrictEqual(U.act(d, 'cevapla', { girdi: yanlisMetin(k) }), d, 'çözülmüşte cevapla no-op');
@@ -161,7 +164,7 @@ for (let i = 0; i < 40; i++) {
   assert.ok(zm.aktif.zorluk <= 3);
 }
 // konuTamam: usta olunca
-let ut = { ustalik: { 'kesir-toplama': { son: Array.from({ length: 9 }, () => ({ ok: true, yanilgiId: null })) } }, aktif: null, sayac: 0 };
+let ut = { ustalik: { 's:kesir-toplama': { son: Array.from({ length: 9 }, () => ({ ok: true, yanilgiId: null })) } }, aktif: null, sayac: 0 };
 ut = U.act(ut, 'basla', { sablon: 'kesir-toplama' });
 ut = U.act(ut, 'cevapla', { girdi: dogruMetin(ut) });
 assert.strictEqual(ut.aktif.mesaj.tur, 'konuTamam');
@@ -178,7 +181,7 @@ assert.strictEqual(m.aktif.anlamadim, 0);
 assert.strictEqual(m.aktif.mesaj, null);
 assert.strictEqual(m.aktif.cozuldu, false);
 assert.notStrictEqual(m.aktif.sonAnahtar, eskiAnahtar);
-assert.strictEqual(m.ustalik['kesir-toplama'].son.length, 1, 'mastery korunur');
+assert.strictEqual(m.ustalik['s:kesir-toplama'].son.length, 1, 'mastery korunur');
 assert.deepStrictEqual(U.act(BOS, 'yeniSoru', {}), BOS);
 let tekrar = U.act(BOS, 'basla', { sablon: 'kesir-toplama' });
 for (let i = 0; i < 30; i++) {
@@ -211,6 +214,78 @@ rt = U.act(rt, 'cevapla', { girdi: dogruMetin(rt) });
 rt = U.normalize(json(rt));
 assert.strictEqual(rt.aktif.cozuldu, true);
 
+
+// --- yardımlı soru: çözüm gösterildikten sonra verilen cevap sayılmaz ---
+{
+  const kayit = (x) => JSON.stringify(x.ustalik);
+  let h = U.act(BOS, 'basla', { sablon: 'kesir-toplama' });
+  for (let i = 0; i < 6; i++) {
+    h = U.act(h, 'anlamadim', {});
+    assert.strictEqual(h.aktif.yardimli, true);
+    const once = kayit(h);
+    h = U.act(h, 'cevapla', { girdi: dogruMetin(h) });
+    assert.strictEqual(kayit(h), once, 'ustalık değişmedi');
+    assert.strictEqual(h.aktif.mesaj.tur, 'yeniSoru');
+    assert.ok(h.aktif.mesaj.metin.startsWith('Çözümü gördün'));
+    assert.strictEqual(h.aktif.cozuldu, false);
+    const v = U.view(h, esc);
+    assert.ok(v.includes('data-koc="yeniSoru"') && v.includes('Yeni soru'));
+    assert.deepStrictEqual(U.normalize(json(h)), h);
+    h = U.act(h, 'yeniSoru', {});
+    assert.strictEqual(h.aktif.zorluk, 1);
+    assert.strictEqual(h.aktif.yardimli, false);
+  }
+  assert.strictEqual(h.ustalik['s:kesir-toplama'], undefined);
+  // 3 yanlıştan sonra (adim) da aynı
+  let w = U.act(BOS, 'basla', { sablon: 'kesir-toplama' });
+  for (let i = 0; i < 3; i++) w = U.act(w, 'cevapla', { girdi: '999/1' });
+  assert.strictEqual(w.aktif.mesaj.tur, 'adim');
+  assert.strictEqual(w.aktif.yardimli, true);
+  const once = kayit(w);
+  w = U.act(w, 'cevapla', { girdi: dogruMetin(w) });
+  assert.strictEqual(kayit(w), once);
+  assert.strictEqual(w.aktif.mesaj.tur, 'yeniSoru');
+  // geçersiz girdi hâlâ doğrulanır
+  assert.strictEqual(U.act(w, 'cevapla', { girdi: 'abc' }).aktif.mesaj.metin, GECERSIZ);
+}
+
+// --- Başka soru (atlama) ustalığı değiştirmez ---
+{
+  let b2 = U.act(BOS, 'basla', { sablon: 'kesir-toplama' });
+  b2 = U.act(b2, 'cevapla', { girdi: yanlisMetin(b2) });
+  const once = JSON.stringify(b2.ustalik);
+  const atla = U.act(b2, 'yeniSoru', {});
+  assert.strictEqual(JSON.stringify(atla.ustalik), once);
+  assert.strictEqual(atla.aktif.zorluk, b2.aktif.zorluk);
+  assert.strictEqual(atla.aktif.cozuldu, false);
+}
+
+// --- ustalık: seviye yükselir, tebrik yalnız en üst seviyede ---
+{
+  let r = U.act(BOS, 'basla', { sablon: 'kesir-toplama' });
+  const turler = [];
+  const seviyeler = [];
+  for (let i = 0; i < 14; i++) {
+    seviyeler.push(r.aktif.zorluk);
+    r = U.act(r, 'cevapla', { girdi: dogruMetin(r) });
+    turler.push(r.aktif.mesaj.tur);
+    if (r.aktif.zorluk < 3) assert.notStrictEqual(r.aktif.mesaj.tur, 'konuTamam', 'üst seviyeden önce tebrik yok');
+    r = U.act(r, 'yeniSoru', {});
+  }
+  assert.ok(seviyeler.includes(2) && seviyeler.includes(3), 'seviye 2 ve 3 görülmeli: ' + seviyeler);
+  assert.ok(Math.max.apply(null, seviyeler) === 3 && seviyeler.indexOf(2) < seviyeler.indexOf(3));
+  assert.strictEqual(turler[turler.length - 1], 'konuTamam');
+  assert.ok(turler.includes('zorlukArttir'));
+  // usta ama seviye 1: mesaj tebrik değil, sonraki seviye yükselir
+  let q = { ustalik: { 's:kesir-toplama': { son: Array.from({ length: 9 }, () => ({ ok: true, yanilgiId: null })) } }, aktif: null, sayac: 0 };
+  q = U.act(q, 'basla', { sablon: 'kesir-toplama' });
+  q = { ustalik: q.ustalik, sayac: q.sayac, aktif: Object.assign({}, q.aktif, { zorluk: 1, tohum: G.generate('kesir-toplama', 5, 1).tohum }) };
+  q = U.act(q, 'cevapla', { girdi: dogruMetin(q) });
+  assert.strictEqual(q.aktif.mesaj.tur, 'zorlukArttir');
+  assert.ok(q.aktif.mesaj.metin.includes('ustalıkla'));
+  assert.strictEqual(U.act(q, 'yeniSoru', {}).aktif.zorluk, 2);
+}
+
 // --- view ---
 const v0 = U.view(BOS, esc);
 assert.ok(v0.includes('Matematik Koçu'));
@@ -220,7 +295,7 @@ assert.ok(v0.includes('yeni'));
 assert.ok(!v0.includes('koc-girdi'));
 const v1 = U.view(k, esc);
 for (const s of ['id="koc-girdi"', 'data-koc="cevapla"', 'data-koc="anlamadim"', 'data-koc="bitir"']) assert.ok(v1.includes(s), s);
-assert.ok(!v1.includes('data-koc="yeniSoru"'));
+assert.ok(v1.includes('Başka soru') && v1.includes('data-koc="yeniSoru"'));
 const v2 = U.view(d, esc);
 assert.ok(v2.includes('data-koc="yeniSoru"'));
 assert.ok(!v2.includes('data-koc="cevapla"'));
@@ -247,7 +322,7 @@ assert.doesNotThrow(() => U.view({ aktif: { sablon: 'yok' } }, esc));
   try {
     let negatif = 0;
     for (let s = 1; s <= 150; s++) {
-      const base = { ustalik: {}, sayac: s, aktif: { sablon: 'kesir-toplama', tohum: s, zorluk: 3, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: true, sonAnahtar: '' } };
+      const base = { ustalik: {}, sayac: s, aktif: { sablon: 'kesir-toplama', tohum: s, zorluk: 3, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: true, yardimli: false, sonAnahtar: '' } };
       const cozum = U.view(base, esc);
       const adim = U.view(U.act(Object.assign({}, base, { aktif: Object.assign({}, base.aktif, { cozuldu: false }) }), 'anlamadim', {}), esc);
       for (const h of [cozum, adim]) {
