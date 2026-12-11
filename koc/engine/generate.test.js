@@ -23,4 +23,9 @@ assert.ok(G.list().some((t) => t.id === 'kesir-toplama'));
 const t = G.list().find((x) => x.id === 'kesir-toplama');
 assert.deepStrictEqual(t.zorlukAraligi, [1, 3]);
 
+for (const kotu of ['2', 2.5, NaN, 0, 4, undefined]) {
+  assert.throws(() => G.generate('kesir-toplama', 1, kotu), Error, 'zorluk ' + String(kotu));
+}
+for (const iyi of [1, 2, 3]) assert.doesNotThrow(() => G.generate('kesir-toplama', 1, iyi));
+
 console.log('generate.test.js geçti');

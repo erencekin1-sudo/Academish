@@ -15,6 +15,10 @@
   function generate(templateId, seed, zorluk, dislaAnahtar) {
     const t = sablonlar.get(templateId);
     if (!t) throw new Error('Bilinmeyen şablon: ' + templateId);
+    const [zMin, zMax] = t.zorlukAraligi;
+    if (!Number.isInteger(zorluk) || zorluk < zMin || zorluk > zMax) {
+      throw new Error('Geçersiz zorluk: ' + zorluk);
+    }
     let soru = null;
     for (let i = 0; i < EN_COK_DENEME; i++) {
       const tohum = seed + i;

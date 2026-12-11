@@ -40,7 +40,7 @@
   const frac = (p, q) => '\\frac{' + Math.abs(p) + '}{' + q + '}';
 
   function uret(rng, zorluk) {
-    if (zorluk < 1 || zorluk > 3) throw new Error('Geçersiz zorluk: ' + zorluk);
+    if (!Number.isInteger(zorluk) || zorluk < 1 || zorluk > 3) throw new Error('Geçersiz zorluk: ' + zorluk);
     const { a, b, c, d } = terimleriSec(rng, zorluk);
     const x = R.make(big(a), big(b)), y = R.make(big(c), big(d));
     const cevap = R.add(x, y);
