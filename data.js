@@ -13066,200 +13066,220 @@ window.AGS_DATA = {
               "arka": "1924 Anayasası'nda yapılmıştır. Mustafa Kemal'e göre vatandaş; kalkınma yolunda ilerleyen, hür bakış açısına sahip ve çağa uygun davranan kişidir.",
               "startSec": 156,
               "distractors": [
-                "1921 Teşkilat-ı Esasiye Kanunu",
-                "1876 Kanun-i Esasi",
-                "1961 Anayasası"
-              ]
+                "1921 Anayasası'nda yapılmıştır.",
+                "1876 Kanun-ı Esasi'de yapılmıştır.",
+                "1961 Anayasası'nda yapılmıştır."
+              ],
+              "dogru": "1924 Anayasası'nda yapılmıştır."
             },
             {
               "on": "Türkiye'nin ilk kadın belediye başkanı kimdir?",
               "arka": "Sadiye Hanım'dır. Artvin'in Yusufeli ilçesine bağlı Ersis (Kılıçkaya) beldesinde belediye başkanı seçilmiştir.",
               "startSec": 342,
               "distractors": [
-                "Gül Esin",
-                "Satı Çırpan",
-                "Sabiha Güreyman"
-              ]
+                "Halide Nusret Zorlutuna'dır.",
+                "Nezihe Muhiddin'dir.",
+                "Gül Esin'dir."
+              ],
+              "dogru": "Sadiye Hanım'dır."
             },
             {
               "on": "1935 genel seçimlerinde Ankara Kazan'dan seçilerek Meclis'e giren ilk köylü kadın milletvekili (köylü mebus) kimdir?",
               "arka": "Satı Çırpan'dır (Satı Hanım). Aynı yasama döneminde 17'si genel, 1'i ara seçimle toplam 18 kadın vekil seçilmiştir.",
               "startSec": 393,
               "distractors": [
-                "Gül Esin",
-                "Sadiye Hanım",
-                "Pakize İzzet Tarzi"
-              ]
+                "Belkıs Hanım'dır (Belkıs Evrensev).",
+                "Şükufe Nihal'dir.",
+                "Hatice Hanım'dır (Latife Uşşaki)."
+              ],
+              "dogru": "Satı Çırpan'dır (Satı Hanım)."
             },
             {
               "on": "Türkiye'nin ilk kadın inşaat mühendisi olan ve Çubuk Barajı ile Beypazarı köprülerinin yapımında çalışan kişi kimdir?",
               "arka": "Sabiha Güreyman'dır. İlk kadın savaş pilotu Sabiha Gökçen ile karıştırılmamalıdır.",
               "startSec": 410,
               "distractors": [
-                "Sabiha Gökçen",
-                "Safiye Ali",
-                "Beyhan Hanım"
-              ]
+                "Sabiha Gökçen'dir.",
+                "Sabiha Rıfat Gürayman'dır.",
+                "Müzeyyen Hanım'dır."
+              ],
+              "dogru": "Sabiha Güreyman'dır."
             },
             {
               "on": "Türkiye'nin ilk kadın hemşiresi ile ilk kadın doktoru sırasıyla kimlerdir?",
               "arka": "Safiye Hüseyin Elbi ve Safiye Ali'dir. Safiye Hüseyin Elbi Çanakkale Savaşları'nda öne çıkmıştır.",
               "startSec": 608,
               "distractors": [
-                "Pakize İzzet Tarzi ve Afife Jale",
-                "Sabiha Güreyman ve Beyhan Hanım",
-                "Keriman Halis ve Sadiye Hanım"
-              ]
+                "Safiye Ali ve Safiye Hüseyin Elbi'dir.",
+                "Safiye Hüseyin Elbi ve Hatice Semiha'dır.",
+                "Fatma Aliye ve Safiye Ali'dir."
+              ],
+              "dogru": "Safiye Hüseyin Elbi ve Safiye Ali'dir."
             },
             {
               "on": "Türkiye'de ilk Müslüman kadın tiyatrocu olarak KPSS sınavında da sorulan sanatçı kimdir?",
               "arka": "Afife Jale'dir. Cumhuriyet öncesi ve erken dönem tiyatro tarihinde öncü bir isimdir.",
               "startSec": 501,
               "distractors": [
-                "Keriman Halis",
-                "Mihri Müşfik",
-                "Müzeyyen Senar"
-              ]
+                "Bedia Muvahhit'tir.",
+                "Neyyire Neyir'dir.",
+                "Cahide Sonku'dur."
+              ],
+              "dogru": "Afife Jale'dir."
             },
             {
               "on": "Ankara Ulus'taki II. TBMM binasını ve karşısındaki Ankara Palas'ı yapan mimar kimdir?",
               "arka": "Vedat Tek'tir. Gazi Eğitim Enstitüsü binasını yapan Mimar Kemalettin ile karıştırılmamalıdır.",
               "startSec": 716,
               "distractors": [
-                "Mimar Kemalettin",
-                "Ali Talat Bey",
-                "Emin Halit Onat"
-              ]
+                "Mimar Kemalettin'dir.",
+                "Giulio Mongeri'dir.",
+                "Clemens Holzmeister'dir."
+              ],
+              "dogru": "Vedat Tek'tir."
             },
             {
               "on": "Anıtkabir'in yapım ihalesini kazanan iki Türk mimar kimlerdir?",
               "arka": "Prof. Dr. Emin Halit Onat ve Doç. Dr. Orhan Arda'dır. İnşaatına 1947'de başlanmış, 1953'te tamamlanmıştır.",
               "startSec": 727,
               "distractors": [
-                "Mimar Kemalettin ve Vedat Tek",
-                "Ali Talat Bey ve Sedad Hakkı Eldem",
-                "Heinrich Krippel ve Pietro Canonica"
-              ]
+                "Prof. Dr. Vedat Tek ve Doç. Dr. Orhan Arda'dır.",
+                "Prof. Dr. Sedad Hakkı Eldem ve Doç. Dr. Orhan Arda'dır.",
+                "Prof. Dr. Emin Halit Onat ve Doç. Dr. Seyfi Arkan'dır."
+              ],
+              "dogru": "Prof. Dr. Emin Halit Onat ve Doç. Dr. Orhan Arda'dır."
             },
             {
               "on": "Sakarya Meydan Muharebesi'ni konu alan ve Mustafa Kemal'in müdahalesiyle atların cılız çizildiği ünlü Zeybekler tablosunun ressamı kimdir?",
               "arka": "İbrahim Çallı'dır. Sanatçının ayrıca Hatay'ın Anavatana Özlemi ve Emirgan tabloları da vardır.",
               "startSec": 841,
               "distractors": [
-                "Cemal Tollu",
-                "Ali Çelebi",
-                "Mehmet Ruhi"
-              ]
+                "Hoca Ali Rıza'dır.",
+                "Osman Hamdi Bey'dir.",
+                "Namık İsmail'dir."
+              ],
+              "dogru": "İbrahim Çallı'dır."
             },
             {
               "on": "Osmanlı Devleti'nde heykelini yaptıran ilk padişah kimdir?",
               "arka": "Sultan Abdülaziz'dir. Cumhuriyet döneminde canlı gibi ilk Atatürk heykeli ise İstanbul Sarayburnu Parkı'nda açılmıştır.",
               "startSec": 991,
               "distractors": [
-                "II. Mahmut",
-                "Fatih Sultan Mehmet",
-                "III. Selim"
-              ]
+                "Sultan II. Mahmut'tur.",
+                "Sultan Abdülmecid'dir.",
+                "Sultan II. Abdülhamit'tir."
+              ],
+              "dogru": "Sultan Abdülaziz'dir."
             },
             {
               "on": "Ankara'daki Ulus Zafer Anıtı ile Samsun Atatürk Anıtı'nı yapan yabancı heykeltıraş kimdir?",
               "arka": "Heinrich Krippel'dir. Taksim Cumhuriyet Anıtı'nı yapan Pietro Canonica ile karıştırılmamalıdır.",
               "startSec": 1078,
               "distractors": [
-                "Pietro Canonica",
-                "Kenan Yontuç",
-                "Paul Hindemith"
-              ]
+                "Pietro Canonica'dır.",
+                "Hüseyin Gezer'dir.",
+                "Ismael Kuntz'dur."
+              ],
+              "dogru": "Heinrich Krippel'dir."
             },
             {
               "on": "Osmanlı Devleti'nden kalan Darülelhan ve Darülbedayi kurumları Cumhuriyet döneminde sırasıyla hangi kurumlara dönüştürülmüştür?",
               "arka": "Konservatuvar ve İstanbul Şehir Tiyatroları'na dönüştürülmüştür. 1927'de Muhsin Ertuğrul Türk Tiyatroları Genel Müdürü olmuştur.",
               "startSec": 1260,
               "distractors": [
-                "Güzel Sanatlar Fakültesi ve İstanbul Üniversitesi",
-                "Siyasal Bilgiler Fakültesi ve Devlet Opera ve Balesi",
-                "Halkevleri ve Millet Mektepleri"
-              ]
+                "Güzel Sanatlar Akademisi ve İstanbul Şehir Tiyatroları'na dönüştürülmüştür.",
+                "Konservatuvar ve Devlet Tiyatroları'na dönüştürülmüştür.",
+                "Musiki Muallim Mektebi ve Devlet Operası'na dönüştürülmüştür."
+              ],
+              "dogru": "Konservatuvar ve İstanbul Şehir Tiyatroları'na dönüştürülmüştür."
             },
             {
               "on": "Türkiye'nin ilk operası olan Özsoy Operası'nın bestecisi ve Türkiye'nin ilk devlet sanatçısı unvanını alan Türk Beşleri üyesi kimdir?",
               "arka": "Adnan Saygun'dur. 10. Yıl Marşı ve Lüküs Hayat'ın bestecisi ise Cemal Reşit Rey'dir.",
               "startSec": 1564,
               "distractors": [
-                "Cemal Reşit Rey",
-                "Necil Kazım Akses",
-                "Ulvi Cemal Erkin"
-              ]
+                "Hasan Ferit Alnar'dır.",
+                "Ulvi Cemal Erkin'dir.",
+                "Cemal Reşit Rey'dir."
+              ],
+              "dogru": "Adnan Saygun'dur."
             },
             {
               "on": "Milli Mücadele üzerine yazılmış ilk roman olan Ateşten Gömlek hangi yazara aittir?",
               "arka": "Halide Edip Adıvar'a aittir. Yazar ayrıca savaş yıllarındaki izlenimlerini Türk'ün Ateşle İmtihanı eserinde anlatmıştır.",
               "startSec": 2329,
               "distractors": [
-                "Yakup Kadri Karaosmanoğlu",
-                "Tarık Buğra",
-                "Kemal Tahir"
-              ]
+                "Yakup Kadri Karaosmanoğlu'na aittir.",
+                "Reşat Nuri Güntekin'e aittir.",
+                "Refik Halit Karay'a aittir."
+              ],
+              "dogru": "Halide Edip Adıvar'a aittir."
             },
             {
               "on": "I. Dünya Savaşı'ndaki Suriye-Filistin Cephesi'ni anlatan Zeytindağı ve Çankaya toplantılarını konu alan Çankaya eserlerinin yazarı kimdir?",
               "arka": "Falih Rıfkı Atay'dır. Zeytindağı eseri daha önce KPSS sınavında sorulmuştur.",
               "startSec": 2350,
               "distractors": [
-                "Şevket Süreyya Aydemir",
-                "Ali Fuat Cebesoy",
-                "Kazım Karabekir"
-              ]
+                "Yakup Kadri Karaosmanoğlu'dur.",
+                "Ruşen Eşref Ünaydın'dır.",
+                "Ahmet Emin Yalman'dır."
+              ],
+              "dogru": "Falih Rıfkı Atay'dır."
             },
             {
               "on": "Yetim kalan şehit çocukları için doğuda sahnelenen tiyatro piyeslerini içeren Şarkılı İbret adlı eserin yazarı kimdir?",
               "arka": "Kazım Karabekir'dir. İstiklal Harbimiz ve Paşaların Kavgası da yazarın diğer önemli eserleridir.",
               "startSec": 2659,
               "distractors": [
-                "Ali Fuat Cebesoy",
-                "Fahrettin Türkkan",
-                "Samim Kocagöz"
-              ]
+                "Mustafa Kemal Atatürk'tür.",
+                "İsmet İnönü'dür.",
+                "Ali Fuat Cebesoy'dur."
+              ],
+              "dogru": "Kazım Karabekir'dir."
             },
             {
               "on": "1932-1935 yılları arasında Yakup Kadri Karaosmanoğlu, Şevket Süreyya Aydemir, Vedat Nedim Tör ve Burhan Asaf Belge tarafından Türk inkılabının ideolojisini sistemleştirmek amacıyla çıkarılan dergi hangisidir?",
               "arka": "Kadro dergisidir. Belleten ve Ülkü dergileriyle birlikte dönemin en önemli üç dergisinden biridir.",
               "startSec": 2745,
               "distractors": [
-                "Belleten",
-                "Ülkü",
-                "Sebilürreşad"
-              ]
+                "Hakimiyet-i Milliye dergisidir.",
+                "Ülkü dergisidir.",
+                "Yeni Adam dergisidir."
+              ],
+              "dogru": "Kadro dergisidir."
             },
             {
               "on": "Mustafa Kemal'in sağlığında yazılan ilk biyografisi olan Bozkurt (Grey Wolf) kitabının yazarı kimdir?",
               "arka": "H. C. Armstrong'dur. Mustafa Kemal bu eseri gerçeği yansıtmadığı gerekçesiyle eleştirmiştir.",
               "startSec": 2462,
               "distractors": [
-                "Lord Kinross",
-                "Andrew Mango",
-                "Şevket Süreyya Aydemir"
-              ]
+                "Lord Kinross'tur.",
+                "Falih Rıfkı Atay'dır.",
+                "Şevket Süreyya Aydemir'dir."
+              ],
+              "dogru": "H. C. Armstrong'dur."
             },
             {
               "on": "Cumhuriyet döneminde kendi adıyla anılan teoremi geliştiren ünlü Türk matematikçi kimdir?",
               "arka": "Cahit Arf'tır. Nükleer fizik alanında ise Behram Kurşunoğlu ve fizik alanında Feza Gürsey öne çıkar.",
               "startSec": 2854,
               "distractors": [
-                "Behram Kurşunoğlu",
-                "Mehmet Fatih Gökmen",
-                "Orhan Asım Barut"
-              ]
+                "Feza Gürsey'dir.",
+                "Behram Kurşunoğlu'dur.",
+                "Aziz Sancar'dır."
+              ],
+              "dogru": "Cahit Arf'tır."
             },
             {
               "on": "\"Tarihçilerin Kutbu\" unvanıyla tanınan ünlü Cumhuriyet dönemi tarihçisi kimdir?",
               "arka": "Halil İnalcık'tır. Dönemin diğer önemli bir tarihçisi ise Prof. Dr. İsmail Hakkı Uzunçarşılı'dır.",
               "startSec": 2945,
               "distractors": [
-                "İsmail Hakkı Uzunçarşılı",
-                "Mehmet Tevfik Bıyıklıoğlu",
-                "İbrahim Kafesoğlu"
-              ]
+                "İsmail Hakkı Uzunçarşılı'dır.",
+                "Fuat Köprülü'dür.",
+                "Ahmet Refik Altınay'dır."
+              ],
+              "dogru": "Halil İnalcık'tır."
             }
           ]
         },
@@ -13275,270 +13295,297 @@ window.AGS_DATA = {
               "arka": "Yalnızlık (İnfirat) Politikasıdır. Avrupa'dan Amerika kıtasına bir saldırı gelmedikçe ABD'nin de Avrupa sorunlarına karışmayacağını ifade eder.",
               "startSec": 1515,
               "distractors": [
-                "Açık Kapı Politikası",
-                "Çevreleme Politikası",
-                "Yatıştırma Politikası"
-              ]
+                "Müdahale Politikasıdır.",
+                "Açık Kapı Politikasıdır.",
+                "Truman Doktrini'dir."
+              ],
+              "dogru": "Yalnızlık (İnfirat) Politikasıdır."
             },
             {
               "on": "ABD'nin Monroe Doktrini'nden ilk ve tek tavizi hangi gelişmeyle ortaya çıkmıştır?",
               "arka": "1917 yılında I. Dünya Savaşı'na katılmasıyla ortaya çıkmıştır. Almanların ABD denizaltı ve yolcu gemilerini batırması üzerine bu politika bozulmuş, savaş bitiminde ise ABD tekrar kıtasına dönmüştür.",
               "startSec": 1383,
               "distractors": [
-                "1929 Dünya Ekonomik Krizi'nin çıkması",
-                "Paris Barış Konferansı'na katılması",
-                "Milletler Cemiyeti'ne üye olması"
-              ]
+                "1914 yılında I. Dünya Savaşı'nın başlamasıyla ortaya çıkmıştır.",
+                "1941 yılında Japonya'nın Pearl Harbor'a saldırmasıyla ortaya çıkmıştır.",
+                "1898 yılında İspanya-Amerika Savaşı'na girmesiyle ortaya çıkmıştır."
+              ],
+              "dogru": "1917 yılında I. Dünya Savaşı'na katılmasıyla ortaya çıkmıştır."
             },
             {
               "on": "I. Dünya Savaşı sonunda Milletler Cemiyeti'nin kurulmasına öncülük eden ABD'nin bu cemiyete üye olamamasının temel nedeni nedir?",
               "arka": "ABD Senatosunun Monroe Doktrini gerekçesiyle üyeliği reddetmesidir. Bu nedenle Başkan Wilson kıtaya geri dönmüştür.",
               "startSec": 1411,
               "distractors": [
-                "İngiltere ve Fransa'nın ABD'yi veto etmesi",
-                "Sovyet Rusya'nın üyeliğe karşı çıkması",
-                "ABD'nin II. Dünya Savaşı'na hazırlanması"
-              ]
+                "ABD Başkanı Wilson'ın Milletler Cemiyeti'ne karşı çıkmasıdır.",
+                "ABD'nin savaş sonrası borçlarını ödeyememesidir.",
+                "ABD'nin Almanya ile ayrı bir barış yapmış olmasıdır."
+              ],
+              "dogru": "ABD Senatosunun Monroe Doktrini gerekçesiyle üyeliği reddetmesidir."
             },
             {
               "on": "Mustafa Kemal Atatürk'ün Sakarya Meydan Muharebesi'nin şiddetini kıyasladığı Mukden Muharebesi hangi savaşın içinde yer almıştır?",
               "arka": "1904-1905 Rus-Japon Savaşı'nın içinde yer almıştır. Bu savaşı Japonya kazanarak Rusya'yı Çin ve Kore'den uzaklaştırmıştır.",
               "startSec": 4575,
               "distractors": [
-                "1917 Rus İç Savaşı",
-                "1897 Dömeke Meydan Muharebesi",
-                "1905 Kanlı Pazar Olayı"
-              ]
+                "1914-1918 I. Dünya Savaşı'nın içinde yer almıştır.",
+                "1853-1856 Kırım Savaşı'nın içinde yer almıştır.",
+                "1894-1895 Çin-Japon Savaşı'nın içinde yer almıştır."
+              ],
+              "dogru": "1904-1905 Rus-Japon Savaşı'nın içinde yer almıştır."
             },
             {
               "on": "1905 yılında Petersburg Kışlık Sarayı'na yürüyen Rus işçilerinin üzerine ateş açılmasıyla başlayan olay tarihe ne adla geçmiştir?",
               "arka": "Kanlı Pazar olarak geçmiştir. Bu olay ve ardından gelen Moskova ayaklanmaları üzerine Çar II. Nikola zaman kazanmak için Duma'yı açmıştır.",
               "startSec": 1854,
               "distractors": [
-                "Kara Perşembe",
-                "Mart Devrimi",
-                "Basmacı Hareketi"
-              ]
+                "Kızıl Pazar olarak geçmiştir.",
+                "Kanlı Cuma olarak geçmiştir.",
+                "Ekim Devrimi olarak geçmiştir."
+              ],
+              "dogru": "Kanlı Pazar olarak geçmiştir."
             },
             {
               "on": "Çarlık Rusya'da 1905 olayları sonrasında açılan Rus Milli Meclisi'nin adı nedir?",
               "arka": "Duma'dır. Bu meclise Ufa Müslümanlarının temsilcisi olarak Ahmet Zeki Velidi Togan da katılmıştır.",
               "startSec": 1887,
               "distractors": [
-                "Sovyet Meclisi",
-                "Kolhoz",
-                "Ayan Meclisi"
-              ]
+                "Soviet'tir.",
+                "Reichstag'tır.",
+                "Kurultay'dır."
+              ],
+              "dogru": "Duma'dır."
             },
             {
               "on": "1917 Bolşevik İhtilali'ni oluşturan iki devrim aşaması sırasıyla hangileridir?",
               "arka": "Mart Devrimi ve Ekim Devrimi'dir. Mart Devrimi'nde Çarlık yıkılıp geçici hükümet kurulmuş, Ekim Devrimi'nde ise Lenin başa geçmiştir.",
               "startSec": 1987,
               "distractors": [
-                "Ocak Devrimi ve Temmuz Devrimi",
-                "Mayıs Devrimi ve Kasım Devrimi",
-                "Nisan Devrimi ve Aralık Devrimi"
-              ]
+                "Şubat Devrimi ve Ekim Devrimi'dir.",
+                "Mart Devrimi ve Kasım Devrimi'dir.",
+                "Şubat Devrimi ve Mart Devrimi'dir."
+              ],
+              "dogru": "Mart Devrimi ve Ekim Devrimi'dir."
             },
             {
               "on": "Lenin'in 1917 Ekim Devrimi ile geçici hükümeti devirip başa geçerken halka sunduğu üç temel vaat nedir?",
               "arka": "Barış, ekmek ve topraktır. Lenin iktidara gelir gelmez I. Dünya Savaşı'ndan çekilmiş ve köylülere toprak dağıtmıştır.",
               "startSec": 2268,
               "distractors": [
-                "Özgürlük, eşitlik ve kardeşlik",
-                "Vatan, millet ve hürriyet",
-                "Sanayi, ticaret ve eğitim"
-              ]
+                "Barış, iş ve özgürlüktür.",
+                "Ekmek, iş ve özgürlüktür.",
+                "Eşitlik, ekmek ve barıştır."
+              ],
+              "dogru": "Barış, ekmek ve topraktır."
             },
             {
               "on": "Bolşevik İhtilali sonrasında 1918-1921 yılları arasında yaşanan Rus İç Savaşı hangi iki ordu arasında gerçekleşmiştir?",
               "arka": "Çar yanlısı Beyaz Ordu ile Lenin yanlısı Kızıl Ordu arasında gerçekleşmiştir. İngiltere ve Fransa'nın desteklediği Beyaz Ordu yenilmiş, savaşı Kızıl Ordu kazanmıştır.",
               "startSec": 2360,
               "distractors": [
-                "Kızıl Ordu ile Yeşil Ordu",
-                "Kara Gömlekliler ile Kızıl Muhafızlar",
-                "Beyaz Ordu ile Mavi Ordu"
-              ]
+                "Çar yanlısı Kızıl Ordu ile Lenin yanlısı Beyaz Ordu arasında gerçekleşmiştir.",
+                "Lenin yanlısı Kızıl Ordu ile Alman yanlısı Beyaz Ordu arasında gerçekleşmiştir.",
+                "Menşevikler ile Bolşevikler arasında gerçekleşmiştir."
+              ],
+              "dogru": "Çar yanlısı Beyaz Ordu ile Lenin yanlısı Kızıl Ordu arasında gerçekleşmiştir."
             },
             {
               "on": "Lenin tarafından 1921-1924 yılları arasında bozulan ekonomiyi düzeltmek amacıyla uygulanan Novaya Ekonomiçeskaya Politika'nın kısaltması nedir?",
               "arka": "NEP politikasıdır. Bu politikayla tarım ürünlerine el konulmaktan vazgeçilmiş ve özel mülkiyete dokunulmamıştır.",
               "startSec": 2508,
               "distractors": [
-                "KOLHOZ",
-                "ARAMCO",
-                "KİT"
-              ]
+                "NKVD politikasıdır.",
+                "Kominform politikasıdır.",
+                "Perestroyka politikasıdır."
+              ],
+              "dogru": "NEP politikasıdır."
             },
             {
               "on": "Lenin'in uyguladığı NEP politikası kapsamında ticari işletmelerin devredildiği kişilere ne ad verilmiştir?",
               "arka": "Nepman adı verilmiştir. Büyük işletmeler ise devlete bırakılarak kapitalist işletim mantığı sona erdirilmiştir.",
               "startSec": 2556,
               "distractors": [
-                "Bolşevik",
-                "Menşevik",
-                "Korbaşı"
-              ]
+                "Kulak adı verilmiştir.",
+                "Narodnik adı verilmiştir.",
+                "Bolşevik adı verilmiştir."
+              ],
+              "dogru": "Nepman adı verilmiştir."
             },
             {
               "on": "Çarlık Rusya'nın 1923 yılında federasyona dönüştürülmesiyle kurulan yeni devletin adı nedir?",
               "arka": "Sovyet Sosyalist Cumhuriyetler Birliği (SSCB)'dir. Bayrağı komünizmi ve devrimi simgeleyen orak ve çekiçli kızıl bayraktır.",
               "startSec": 2851,
               "distractors": [
-                "Rusya Federasyonu",
-                "Bağımsız Devletler Topluluğu",
-                "Rus İmparatorluğu"
-              ]
+                "Rusya Federasyonu'dur.",
+                "Bağımsız Devletler Topluluğu'dur.",
+                "Demokratik Rusya Cumhuriyeti'dir."
+              ],
+              "dogru": "Sovyet Sosyalist Cumhuriyetler Birliği (SSCB)'dir."
             },
             {
               "on": "Stalin döneminde Lenin'in köylülere dağıttığı küçük toprakların geri alınıp büyük devlet çiftliklerinde birleştirilmesi politikasına ne ad verilir?",
               "arka": "Kolektifleştirme politikası adı verilir. Bu politika kapsamında yaklaşık 4 milyon köylü çatışmalarda hayatını kaybetmiştir.",
               "startSec": 3178,
               "distractors": [
-                "Kamulaştırma politikası",
-                "Asimilasyon politikası",
-                "İnfirat politikası"
-              ]
+                "Sovyetleştirme politikası adı verilir.",
+                "Ulusallaştırma politikası adı verilir.",
+                "Ruslaştırma politikası adı verilir."
+              ],
+              "dogru": "Kolektifleştirme politikası adı verilir."
             },
             {
               "on": "Stalin döneminde kolektifleştirme politikası doğrultusunda oluşturulan büyük devlet çiftliklerine ne ad verilmiştir?",
               "arka": "Kolhoz adı verilmiştir. Bu uygulamayla özel mülkiyete son verilerek kamu mülkiyeti getirilmiştir.",
               "startSec": 3172,
               "distractors": [
-                "Duma",
-                "Nepman",
-                "Sovhoz"
-              ]
+                "Sovhoz adı verilmiştir.",
+                "Kombinat adı verilmiştir.",
+                "Artel adı verilmiştir."
+              ],
+              "dogru": "Kolhoz adı verilmiştir."
             },
             {
               "on": "Stalin döneminde I. Beş Yıllık Kalkınma Planı'nın temel dayanağı olan çalışma prensibi nedir?",
               "arka": "\"Az ye çok çalış\" prensibidir. Bu planla öz kaynaklarla büyüme hedeflenmiş ve traktör ile demir-çelik fabrikalarına ağırlık verilmiştir.",
               "startSec": 3251,
               "distractors": [
-                "Bırakınız yapsınlar, bırakınız geçsinler",
-                "Barış, ekmek, toprak",
-                "Yurtta sulh, cihanda sulh"
-              ]
+                "\"Çalışmayan yemesin\" prensibidir.",
+                "\"Herkesten gücüne göre, herkese ihtiyacına göre\" prensibidir.",
+                "\"Önce ekmek sonra özgürlük\" prensibidir."
+              ],
+              "dogru": "\"Az ye çok çalış\" prensibidir."
             },
             {
               "on": "Rusya'nın Orta Asya istilası sırasında Türk boylarını birbirinden ayırmak ve farklı lehçeleri yaygınlaştırmak için kullandığı \"asabiyet\" politikası ne anlama gelir?",
               "arka": "Boyculuk ve kavimcilik anlamına gelir. Azerbaycan Türkü, Kazak, Kırgız, Özbek ve Türkmenlerin ortak Türk kimliğinden uzaklaştırılması için uygulanmıştır.",
               "startSec": 4055,
               "distractors": [
-                "Tarımda kolektifleştirme",
-                "Dini hoşgörü ve özerklik",
-                "Ekonomik devletçilik"
-              ]
+                "Ruslaştırma ve ortak dil anlamına gelir.",
+                "Birlik ve beraberlik anlamına gelir.",
+                "Göçebelik ve aşiret yaşamı anlamına gelir."
+              ],
+              "dogru": "Boyculuk ve kavimcilik anlamına gelir."
             },
             {
               "on": "Rusya'nın Orta Asya'daki asimilasyon politikaları kapsamında harita ve kitaplardan silerek yasakladığı coğrafi isim hangisidir?",
               "arka": "Türkistan ismi yasaklanmıştır. Bunun yerine Orta Asya ifadesinin kullanımı yaygınlaştırılmıştır.",
               "startSec": 4359,
               "distractors": [
-                "Kafkasya",
-                "Maveraünnehir",
-                "Horasan"
-              ]
+                "Kafkasya ismi yasaklanmıştır.",
+                "Azerbaycan ismi yasaklanmıştır.",
+                "Turan ismi yasaklanmıştır."
+              ],
+              "dogru": "Türkistan ismi yasaklanmıştır."
             },
             {
               "on": "Orta Asya'da Türklerin Rus istilasına karşı başlattığı Basmacı Hareketi ilk olarak Özbekistan'ın hangi şehrindeki devletin yıkılmasıyla başlamıştır?",
               "arka": "Hokant kentindeki devletin Ruslar tarafından yıkılmasıyla başlamıştır. Hareket kısa sürede tüm Türkistan'a yayılmıştır.",
               "startSec": 5137,
               "distractors": [
-                "Semerkant",
-                "Buhara",
-                "Taşkent"
-              ]
+                "Semerkant kentindeki devletin Ruslar tarafından yıkılmasıyla başlamıştır.",
+                "Hive kentindeki devletin Ruslar tarafından yıkılmasıyla başlamıştır.",
+                "Buhara kentindeki devletin Ruslar tarafından yıkılmasıyla başlamıştır."
+              ],
+              "dogru": "Hokant kentindeki devletin Ruslar tarafından yıkılmasıyla başlamıştır."
             },
             {
               "on": "Basmacı Hareketi'nin Ruslara karşı kullandığı temel parola nedir?",
               "arka": "\"Çar ve Ruslar defolun, Müslümanlara hürriyet\" veya \"Türkistan Türklerindir\" parolasıdır. Basmacı kelimesi ise Ruslar tarafından \"baskın yapan, hücum eden\" anlamında takılmıştır.",
               "startSec": 5155,
               "distractors": [
-                "Asya Asyalılarındır",
-                "Ya istiklal ya ölüm",
-                "Barış, ekmek, toprak"
-              ]
+                "\"Türkistan Türklerindir\" veya \"Basmacılar kardeştir\" parolasıdır.",
+                "\"Çar ve Ruslar defolun\" veya \"Rusya'ya ölüm\" parolasıdır.",
+                "\"Vatan ya da ölüm\" parolasıdır."
+              ],
+              "dogru": "\"Çar ve Ruslar defolun, Müslümanlara hürriyet\" veya \"Türkistan Türklerindir\" parolasıdır."
             },
             {
               "on": "Basmacı Hareketi'nde her bir bölgedeki yerel direniş liderine verilen isim nedir?",
               "arka": "Korbaşı adı verilmiştir. 1921 yılında Enver Paşa da Azerbaycan ve Türkistan korbaşılarının başına geçmiştir.",
               "startSec": 4934,
               "distractors": [
-                "Nepman",
-                "Başbuğ",
-                "Emir"
-              ]
+                "Bey adı verilmiştir.",
+                "Ağa adı verilmiştir.",
+                "Kağan adı verilmiştir."
+              ],
+              "dogru": "Korbaşı adı verilmiştir."
             },
             {
               "on": "Enver Paşa Basmacı Hareketi'ne katıldıktan sonra 1922 yılında hangi ülke sınırları içinde şehit olmuştur?",
               "arka": "Tacikistan sınırları içinde şehit olmuştur. Enver Paşa'nın şehit olması, korbaşılar arası liderlik mücadelesi ve teçhizat yetersizliği hareketin 1936'da sona ermesine yol açmıştır.",
               "startSec": 5270,
               "distractors": [
-                "Özbekistan",
-                "Azerbaycan",
-                "Kırgızistan"
-              ]
+                "Özbekistan sınırları içinde şehit olmuştur.",
+                "Afganistan sınırları içinde şehit olmuştur.",
+                "Türkmenistan sınırları içinde şehit olmuştur."
+              ],
+              "dogru": "Tacikistan sınırları içinde şehit olmuştur."
             },
             {
               "on": "28 Mayıs 1918'de Mehmet Emin Resulzade tarafından kurulan ve Türk tarihinin cumhuriyet rejimiyle yönetilen ilk devleti olan Azerbaycan Halk Cumhuriyeti'ni resmen tanıyan ilk devlet hangisidir?",
               "arka": "Osmanlı Devleti'dir. Türkiye Cumhuriyeti henüz kurulmadığı için ilk resmi tanıma Osmanlı Devleti tarafından yapılmıştır.",
               "startSec": 5527,
               "distractors": [
-                "Türkiye Büyük Millet Meclisi",
-                "Sovyet Rusya",
-                "İngiltere"
-              ]
+                "Rusya'dır.",
+                "Almanya'dır.",
+                "İngiltere'dir."
+              ],
+              "dogru": "Osmanlı Devleti'dir."
             },
             {
               "on": "Basmacı Hareketi'nden yüzyıllar önce Çarlık Rusya'nın Kafkasya istilasına karşı çıkan \"Kafkas Kartalı\" lakaplı Şeyh Şamil direnişine Ruslar ve Müslümanlar sırasıyla hangi isimleri vermiştir?",
               "arka": "Ruslar Müridizm, Müslümanlar ise Gazavat ismini vermiştir.",
               "startSec": 5623,
               "distractors": [
-                "Ruslar Basmacı, Müslümanlar Cihat",
-                "Ruslar Bolşevik, Müslümanlar İhtilal",
-                "Ruslar Asabiyet, Müslümanlar Kıyam"
-              ]
+                "Ruslar Gazavat, Müslümanlar ise Müridizm ismini vermiştir.",
+                "Ruslar Basmacılık, Müslümanlar ise Gazavat ismini vermiştir.",
+                "Ruslar Cihad, Müslümanlar ise Müridizm ismini vermiştir."
+              ],
+              "dogru": "Ruslar Müridizm, Müslümanlar ise Gazavat ismini vermiştir."
             },
             {
               "on": "Ufa Müslümanlarının temsilcisi olarak Rus Meclisi Duma'ya katılan, Basmacı Hareketi'nin fikri önderlerinden olup 1925'te Türkiye'ye gelerek İstanbul Üniversitesi'nde görev yapan tarihçi kimdir?",
               "arka": "Ahmet Zeki Velidi Togan'dır. Türkiye'de Türk inkılap tarihi ve tarih kürsülerinin gelişiminde önemli rol oynamıştır.",
               "startSec": 5676,
               "distractors": [
-                "İsmail Gaspıralı",
-                "Yusuf Akçura",
-                "Mehmet Emin Resulzade"
-              ]
+                "Sadri Maksudi Arsal'dır.",
+                "Yusuf Akçura'dır.",
+                "Ahmet Ağaoğlu'dur."
+              ],
+              "dogru": "Ahmet Zeki Velidi Togan'dır."
             },
             {
               "on": "İngiltere ve Fransa'nın I. Dünya Savaşı'ndan sonra Orta Doğu'da mandaterlikler kurarak bölgeyi paylaştığı konferans hangisidir?",
               "arka": "San Remo Konferansı'dır. Bu konferansla Fransa Suriye ve Lübnan'ı; İngiltere ise Irak, Filistin ve Ürdün'ü mandası altına almıştır.",
               "startSec": 6556,
               "distractors": [
-                "Lozan Konferansı",
-                "Londra Konferansı",
-                "Paris Barış Konferansı"
-              ]
+                "Sevr Konferansı'dır.",
+                "Paris Konferansı'dır.",
+                "Cenova Konferansı'dır."
+              ],
+              "dogru": "San Remo Konferansı'dır."
             },
             {
               "on": "1936 yılında Suudi Arabistan'da petrol çıkarma ve işletme ayrıcalığı alarak ABD'nin bölgedeki etkinliğini artıran şirketin adı nedir?",
               "arka": "Aramco şirketidir. Suudi Arabistan Krallığı ise 1924'te kendini halife ilan eden Şerif Hüseyin'i yenen Abdülaziz İbn Suud tarafından kurulmuştur.",
               "startSec": 6717,
               "distractors": [
-                "Standard Oil",
-                "Shell",
-                "British Petroleum"
-              ]
+                "Shell şirketidir.",
+                "Standard Oil şirketidir.",
+                "BP şirketidir."
+              ],
+              "dogru": "Aramco şirketidir."
             },
             {
               "on": "Günümüzde de devam eden Filistin sorununun başlangıcı olarak kabul edilen ve 1917 yılında Filistin'e Yahudi göçüne izin veren belge hangisidir?",
               "arka": "Balfour Deklarasyonu'dur. Dönemin İngiltere Dışişleri Bakanı Arthur Balfour tarafından yayımlanmıştır.",
               "startSec": 6976,
               "distractors": [
-                "Sykes-Picot Antlaşması",
-                "San Remo Kararları",
-                "McMahon Antlaşması"
-              ]
+                "Sykes-Picot Anlaşması'dır.",
+                "Hüseyin-McMahon Mektuplaşmaları'dır.",
+                "San Remo Kararı'dır."
+              ],
+              "dogru": "Balfour Deklarasyonu'dur."
             }
           ]
         },
@@ -13554,190 +13601,209 @@ window.AGS_DATA = {
               "arka": "İmparator Mutsuhito'dur. Mikado lakabını taşıyan Mutsuhito, aydınların desteğiyle Batı tarzı yenilikler yaparak merkezi bir devlet kurmuştur.",
               "startSec": 1350,
               "distractors": [
-                "İmparator Hirohito",
-                "Şogun Tokugawa",
-                "Başkan James Monroe"
-              ]
+                "İmparator Hirohito'dur.",
+                "İmparator Taişo'dur.",
+                "Şogun Tokugava'dır."
+              ],
+              "dogru": "İmparator Mutsuhito'dur."
             },
             {
               "on": "Meiji Restorasyonu öncesinde Japonya'da adalardaki derebeylere ve bu derebeyler arasındaki en güçlü başkomutana sırasıyla hangi unvanlar verilirdi?",
               "arka": "Derebeylere Daimyo, en güçlü başkomutana ise Şogun denirdi. Şogun hem sivil idareci hem başkomutan olarak imparator Mikado'dan bile daha güçlü konumdaydı.",
               "startSec": 230,
               "distractors": [
-                "Mikado ve Korbaşı",
-                "Samuray ve Nepman",
-                "Kolhoz ve Daimyo"
-              ]
+                "Derebeylere Şogun, en güçlü başkomutana ise Daimyo denirdi.",
+                "Derebeylere Samuray, en güçlü başkomutana ise Daimyo denirdi.",
+                "Derebeylere Daimyo, en güçlü başkomutana ise Mikado denirdi."
+              ],
+              "dogru": "Derebeylere Daimyo, en güçlü başkomutana ise Şogun denirdi."
             },
             {
               "on": "Japonya'da gerçekleştirilen Meiji Restorasyonu yenilikleri ile Atatürk inkılapları karşılaştırıldığında Japonya'da yapılmayan temel inkılap hangisidir?",
               "arka": "Harf inkılabı yapılmamıştır. Japonlar Batı tarzı anayasa, kılık kıyafet, Miladi takvim ve zorunlu ilköğretim gibi yenilikleri uygulamış ancak kendi alfabelerini korumuştur.",
               "startSec": 1725,
               "distractors": [
-                "Miladi takvime geçilmesi",
-                "Kılık kıyafet inkılabı yapılması",
-                "Zorunlu ilköğretim getirilmesi"
-              ]
+                "Kılık kıyafet inkılabı yapılmamıştır.",
+                "Takvim inkılabı yapılmamıştır.",
+                "Anayasa inkılabı yapılmamıştır."
+              ],
+              "dogru": "Harf inkılabı yapılmamıştır."
             },
             {
               "on": "Meiji Restorasyonu döneminde Japonya'da orduyu modernize etmek için uzman getirilen ve anayasası örnek alınan devlet hangisidir?",
               "arka": "Prusya'dır (Almanya). Japon donanması kurulurken ise İngiltere donanması örnek alınmıştır.",
               "startSec": 1539,
               "distractors": [
-                "İtalya",
-                "Fransa",
-                "Sovyet Rusya"
-              ]
+                "İngiltere'dir.",
+                "Fransa'dır.",
+                "Amerika Birleşik Devletleri'dir."
+              ],
+              "dogru": "Prusya'dır (Almanya)."
             },
             {
               "on": "1920'li yıllarda ABD'de üretim ve istihdamın yükselmesiyle insanların kendilerini zengin hissettiği iyimser döneme ne ad verilmiştir?",
               "arka": "Kükreyen 20'ler adı verilmiştir. Bu suni yükseliş 1929 yılında New York borsasının çökmesiyle sona ermiştir.",
               "startSec": 3090,
               "distractors": [
-                "New Deal Dönemi",
-                "Kara Perşembe",
-                "Takrir-i Sükun Dönemi"
-              ]
+                "Altın Çağ adı verilmiştir.",
+                "Büyük Sıçrama adı verilmiştir.",
+                "Yeni Dünya adı verilmiştir."
+              ],
+              "dogru": "Kükreyen 20'ler adı verilmiştir."
             },
             {
               "on": "1929 Dünya Ekonomik Krizi hangi ülkede ve hangi olayla başlamıştır?",
               "arka": "ABD'de borsadaki şirketlerin hisse senetlerinin düşmesiyle başlamıştır. 24 Ekim 1929 Perşembe günü borsanın dibe vurması tarihe Kara Perşembe olarak geçmiştir.",
               "startSec": 3164,
               "distractors": [
-                "İngiltere'de poundun değer kaybetmesiyle",
-                "Almanya'da karşılıksız para basılmasıyla",
-                "Fransa'da bankaların iflas etmesiyle"
-              ]
+                "İngiltere'de bankaların iflas etmesiyle başlamıştır.",
+                "ABD'de tarımsal üretimin düşmesiyle başlamıştır.",
+                "Almanya'da enflasyonun artmasıyla başlamıştır."
+              ],
+              "dogru": "ABD'de borsadaki şirketlerin hisse senetlerinin düşmesiyle başlamıştır."
             },
             {
               "on": "1929 Dünya Ekonomik Krizi sırasında ve sonrasında ABD'de New Deal adlı yeni ekonomik politikayı hayata geçiren başkan kimdir?",
               "arka": "Franklin D. Roosevelt'tir. Krizin çıktığı 1929 yılında ise görevde önlem almayan Başkan Herbert Hoover bulunmaktaydı.",
               "startSec": 3496,
               "distractors": [
-                "Herbert Hoover",
-                "Woodrow Wilson",
-                "James Monroe"
-              ]
+                "Herbert Hoover'dır.",
+                "Woodrow Wilson'dır.",
+                "Harry Truman'dır."
+              ],
+              "dogru": "Franklin D. Roosevelt'tir."
             },
             {
               "on": "1929 Dünya Ekonomik Krizi en çok sanayileşmiş devletleri vururken bu krizden en az etkilenen devlet hangisi olmuştur?",
               "arka": "Sovyet Rusya (SSCB) olmuştur. Komünizm nedeniyle özel sektörü ve borsası bulunmadığı için krizden en az etkilenen ülke olmuştur.",
               "startSec": 3517,
               "distractors": [
-                "Almanya",
-                "İngiltere",
-                "Fransa"
-              ]
+                "Almanya olmuştur.",
+                "Japonya olmuştur.",
+                "Türkiye olmuştur."
+              ],
+              "dogru": "Sovyet Rusya (SSCB) olmuştur."
             },
             {
               "on": "Türkiye'nin 1929 Dünya Ekonomik Krizi sonrasında uygulamaya koyduğu \"malımı sattığım devletten mal alırım\" prensibine dayalı ticaret sisteminin adı nedir?",
               "arka": "Clearing (kliring) sistemidir. Bu sistemle döviz çıkışı önlenerek ülkeler arası takas temelli ticaret hedeflenmiştir.",
               "startSec": 3643,
               "distractors": [
-                "Litvinov Paktı",
-                "Hoover Moratoryumu",
-                "NEP Politikası"
-              ]
+                "Altın standardı sistemidir.",
+                "Kapitülasyon sistemidir.",
+                "Kota sistemidir."
+              ],
+              "dogru": "Clearing (kliring) sistemidir."
             },
             {
               "on": "Türkiye 1929 Dünya Ekonomik Krizi sonrasında karma ekonomiyi bırakarak Atatürk ilkelerinden hangisini tam anlamıyla uygulamaya başlamıştır?",
               "arka": "Devletçilik ilkesini uygulamaya başlamıştır. Ayrıca tasarruf ve yerli malı kullanımını teşvik etmek amacıyla Milli İktisat ve Tasarruf Cemiyeti kurulmuştur.",
               "startSec": 2563,
               "distractors": [
-                "Liberalizm",
-                "Laiklik",
-                "Cumhuriyetçilik"
-              ]
+                "Liberalizm ilkesini uygulamaya başlamıştır.",
+                "Halkçılık ilkesini uygulamaya başlamıştır.",
+                "Milliyetçilik ilkesini uygulamaya başlamıştır."
+              ],
+              "dogru": "Devletçilik ilkesini uygulamaya başlamıştır."
             },
             {
               "on": "1929 Dünya Ekonomik Krizi nedeniyle Türkiye'de tasarruf bilincini yaymak ve yerli malı kullanımını teşvik etmek amacıyla kurulan cemiyet hangisidir?",
               "arka": "Milli İktisat ve Tasarruf Cemiyeti'dir. Bu dönemde Yerli Malları Haftası da kutlanmaya başlanmıştır.",
               "startSec": 3619,
               "distractors": [
-                "Türk Tarihi Tetkik Cemiyeti",
-                "Vatan ve Hürriyet Cemiyeti",
-                "Cemiyet-i Akvam"
-              ]
+                "Türk Ticaret Odası'dır.",
+                "Yerli Mallar Cemiyeti'dir.",
+                "Millî Tasarruf Birliği'dir."
+              ],
+              "dogru": "Milli İktisat ve Tasarruf Cemiyeti'dir."
             },
             {
               "on": "10 Ocak 1920 tarihinde merkezi Cenevre olmak üzere kurulan ve fikrini ABD ortaya atmasına rağmen ABD'nin üye olmadığı uluslararası kuruluş hangisidir?",
               "arka": "Milletler Cemiyeti'dir (Cemiyet-i Akvam). Türkiye bu kuruluşa 12 yıl sonra İspanya'nın önerisiyle üye olmuştur.",
               "startSec": 4443,
               "distractors": [
-                "Locarno Paktı",
-                "Briand-Kellogg Paktı",
-                "Birleşmiş Milletler"
-              ]
+                "Birleşmiş Milletler'dir.",
+                "Avrupa Konseyi'dir.",
+                "Uluslararası Çalışma Örgütü'dür."
+              ],
+              "dogru": "Milletler Cemiyeti'dir (Cemiyet-i Akvam)."
             },
             {
               "on": "Almanya'yı yeniden uluslararası iş birliğine dahil etmek amacıyla 1925 yılında imzalanan ve Türkiye'nin taraf olmadığı barış antlaşması hangisidir?",
               "arka": "Locarno Antlaşması'dır. Türkiye'nin Almanya ile sınır komşuluğu olmadığı için bu antlaşmada yer almamıştır.",
               "startSec": 4524,
               "distractors": [
-                "Briand-Kellogg Paktı",
-                "Litvinov Paktı",
-                "Montrö Boğazlar Sözleşmesi"
-              ]
+                "Lozan Antlaşması'dır.",
+                "Versay Antlaşması'dır.",
+                "Neuilly Antlaşması'dır."
+              ],
+              "dogru": "Locarno Antlaşması'dır."
             },
             {
               "on": "1925 Locarno Antlaşması'nda Almanya sınır komşularına saldırmama garantisi vermesine rağmen hangi komşusuna bu garantiyi vermemiştir?",
               "arka": "Polonya'ya garanti vermemiştir. Almanya zaten II. Dünya Savaşı'nı da Polonya'ya saldırarak başlatmıştır.",
               "startSec": 4285,
               "distractors": [
-                "Fransa",
-                "Belçika",
-                "Çekoslovakya"
-              ]
+                "Fransa'ya garanti vermemiştir.",
+                "Çekoslovakya'ya garanti vermemiştir.",
+                "Belçika'ya garanti vermemiştir."
+              ],
+              "dogru": "Polonya'ya garanti vermemiştir."
             },
             {
               "on": "1928 yılında Paris'te imzalanan ve Türkiye ile SSCB'nin de aynı yıl katıldığı hangi antlaşma ile savunmaya dayanmayan savaş kanun dışı sayılmıştır?",
               "arka": "Briand-Kellogg Paktı'dır (Kellogg Paktı). Türkiye ve SSCB bu pakta katılmadan önce kendi aralarında Litvinov Paktı'nı imzalamıştır.",
               "startSec": 4821,
               "distractors": [
-                "Locarno Antlaşması",
-                "Paris Barış Konferansı",
-                "Sadabat Paktı"
-              ]
+                "Locarno Paktı'dır.",
+                "Versay Paktı'dır.",
+                "Münih Paktı'dır."
+              ],
+              "dogru": "Briand-Kellogg Paktı'dır (Kellogg Paktı)."
             },
             {
               "on": "İki savaş arası dönemde (1918-1939) \"konuşan basın\" ifadesiyle adlandırılan ve kullanımı hızla yaygınlaşan iletişim aracı hangisidir?",
               "arka": "Radyodur. İnternet ve uydu teknolojisi ise bu dönemde değil, Soğuk Savaş döneminde ortaya çıkmıştır.",
               "startSec": 5242,
               "distractors": [
-                "Televizyon",
-                "İnternet",
-                "Telgraf"
-              ]
+                "Televizyondur.",
+                "Gazetedir.",
+                "Sinemadır."
+              ],
+              "dogru": "Radyodur."
             },
             {
               "on": "İki savaş arası dönemde tıp alanında penisilini bularak çığır açan bilim insanı kimdir?",
               "arka": "Alexander Fleming'dir. Aynı dönemde Albert Einstein izafiyet teorisini ortaya koymuş ve vereme karşı BCG aşısı bulunmuştur.",
               "startSec": 5324,
               "distractors": [
-                "Albert Einstein",
-                "John Steinbeck",
-                "Herbert Hoover"
-              ]
+                "Louis Pasteur'dür.",
+                "Robert Koch'tur.",
+                "Marie Curie'dir."
+              ],
+              "dogru": "Alexander Fleming'dir."
             },
             {
               "on": "1929 Dünya Ekonomik Krizi'nin insanlar ve toplum üzerindeki etkilerini anlatan Gazap Üzümleri adlı eserin yazarı kimdir?",
               "arka": "John Steinbeck'tir. Yazarın Türkiye'de daha çok bilinen eseri Fareler ve İnsanlar olmasına rağmen 1929 krizini anlatan ve sınavlarda sorulan eseri Gazap Üzümleri'dir.",
               "startSec": 5382,
               "distractors": [
-                "Pablo Picasso",
-                "Charlie Chaplin",
-                "Alexander Fleming"
-              ]
+                "Ernest Hemingway'dir.",
+                "Francis Scott Fitzgerald'dır.",
+                "Jack London'dır."
+              ],
+              "dogru": "John Steinbeck'tir."
             },
             {
               "on": "Kübizmin kurucularından olan ve 1937 yılında Alman hava kuvvetlerinin İspanya İç Savaşı'ndaki bombardımanını anlattığı Guernica tablosunu yapan ressam kimdir?",
               "arka": "Pablo Picasso'dur. Tabloyu gören bir Alman generalin \"Bu resmi siz mi yaptınız?\" sorusuna \"Hayır, siz yaptınız\" cevabını vermiştir.",
               "startSec": 5742,
               "distractors": [
-                "Charlie Chaplin",
-                "İbrahim Çallı",
-                "Albert Einstein"
-              ]
+                "Salvador Dalí'dir.",
+                "Henri Matisse'tir.",
+                "Claude Monet'dir."
+              ],
+              "dogru": "Pablo Picasso'dur."
             }
           ]
         },
@@ -13753,280 +13819,308 @@ window.AGS_DATA = {
               "arka": "Kara Gömlekliler adı verilir. İşçi grevine destek vererek koalisyonun dağılmasını ve Mussolini'nin başbakanlığa getirilmesini sağlamışlardır.",
               "startSec": 663,
               "distractors": [
-                "Kahverengi Gömlekliler",
-                "Gestapo",
-                "Kızıl Ordu"
-              ]
+                "Kızıl Gömlekliler adı verilir.",
+                "Nasyonal Sosyalistler adı verilir.",
+                "Kahverengi Gömlekliler adı verilir."
+              ],
+              "dogru": "Kara Gömlekliler adı verilir."
             },
             {
               "on": "İtalya'da Benito Mussolini'nin Akdeniz'in tamamını ele geçirerek Roma İmparatorluğu'nu yeniden kurma hedefine verdiği ad nedir?",
               "arka": "Mare Nostrum (Bizim Deniz) politikasıdır. Bu politika kapsamında İtalya savaş öncesinde Korfu Adası ve Habeşistan gibi yerleri işgal etmiştir.",
               "startSec": 856,
               "distractors": [
-                "Hayat Sahası",
-                "Yatıştırma Politikası",
-                "Yeni Düzen"
-              ]
+                "Lebensraum (Hayat Sahası) politikasıdır.",
+                "Anschluss (Birleşme) politikasıdır.",
+                "Pax Romana (Roma Barışı) politikasıdır."
+              ],
+              "dogru": "Mare Nostrum (Bizim Deniz) politikasıdır."
             },
             {
               "on": "Mussolini'nin bireyi önemsizleştirip devleti öne çıkardığı ve \"Sürekli barış ne mümkün ne faydalıdır\" sözünü söylediği ünlü konuşması hangisidir?",
               "arka": "Scala Nutku'dur. Bu konuşma İtalya'nın saldırgan bir dış politika izleyeceğinin açık göstergesi olmuştur.",
               "startSec": 947,
               "distractors": [
-                "Atlantik Bildirisi",
-                "Hohenzollern Nutku",
-                "Bursa Nutku"
-              ]
+                "Piazza Venezia Nutku'dur.",
+                "Napoli Nutku'dur.",
+                "Mein Kampf Nutku'dur."
+              ],
+              "dogru": "Scala Nutku'dur."
             },
             {
               "on": "İtalya, Almanya ve Japonya'nın II. Dünya Savaşı öncesinde işgal ettikleri kritik bölgeler sırasıyla hangileridir?",
               "arka": "İtalya Habeşistan'ı, Almanya Ren bölgesini, Japonya ise Mançurya'yı işgal etmiştir. Korfu Adası'nı işgal eden devlet ise Japonya değil İtalya'dır.",
               "startSec": 3131,
               "distractors": [
-                "İtalya Ren'i, Almanya Mançurya'yı, Japonya Habeşistan'ı",
-                "İtalya Mançurya'yı, Almanya Korfu'yu, Japonya Ren'i",
-                "İtalya Südetler'i, Almanya Habeşistan'ı, Japonya Avusturya'yı"
-              ]
+                "İtalya Arnavutluk'u, Almanya Südetler bölgesini, Japonya ise Kore'yi işgal etmiştir.",
+                "İtalya Libya'yı, Almanya Avusturya'yı, Japonya ise Mançurya'yı işgal etmiştir.",
+                "İtalya Libya'yı, Almanya Ren bölgesini, Japonya ise Tayvan'ı işgal etmiştir."
+              ],
+              "dogru": "İtalya Habeşistan'ı, Almanya Ren bölgesini, Japonya ise Mançurya'yı işgal etmiştir."
             },
             {
               "on": "Almanya'da Adolf Hitler döneminde kurulan ve muhalifleri, Yahudileri, komünistleri ve çingeneleri tespit edip kamplara gönderen polis ve istihbarat teşkilatı hangisidir?",
               "arka": "Gestapo'dur. Nazi rejiminin iç disiplinini sağlamak ve azınlıkları tasfiye etmek amacıyla kullanılmıştır.",
               "startSec": 2192,
               "distractors": [
-                "Kara Gömlekliler",
-                "Vichy",
-                "ENIAC"
-              ]
+                "SS'tir.",
+                "SA'dır.",
+                "Abwehr'dir."
+              ],
+              "dogru": "Gestapo'dur."
             },
             {
               "on": "Almanya'da 10-13 Kasım 1938 tarihlerinde Yahudilerin ev ve iş yerlerinin camlarının kırılıp yağmalandığı olay tarihe ne adla geçmiştir?",
               "arka": "Kristal Gece olarak geçmiştir. Kırılan camların sabahın ilk ışıklarıyla parlaması nedeniyle bu isim verilmiştir.",
               "startSec": 2286,
               "distractors": [
-                "Kara Perşembe",
-                "Kanlı Pazar",
-                "Kartal Hücumu"
-              ]
+                "Uzun Bıçaklar Gecesi olarak geçmiştir.",
+                "Reichstag Yangını olarak geçmiştir.",
+                "Bira Salonu Darbesi olarak geçmiştir."
+              ],
+              "dogru": "Kristal Gece olarak geçmiştir."
             },
             {
               "on": "Adolf Hitler'in \"Bugünkü Nasyonal Sosyalist akım onu bugünkü dar yurdundan çıkarıp yeni topraklara doğru yürütmek cesaretini göstermek zorundadır\" sözüyle ifade ettiği politika hangisidir?",
               "arka": "Hayat Sahası (Lebensraum) politikasıdır. Almanya dışında yaşayan Almanların bulunduğu toprakların ilhak edilmesini amaçlar.",
               "startSec": 2267,
               "distractors": [
-                "Mare Nostrum",
-                "Asya Asyalılarındır",
-                "Yatıştırma Politikası"
-              ]
+                "Anschluss politikasıdır.",
+                "Yatıştırma politikasıdır.",
+                "Mare Nostrum politikasıdır."
+              ],
+              "dogru": "Hayat Sahası (Lebensraum) politikasıdır."
             },
             {
               "on": "Almanya'nın II. Dünya Savaşı öncesinde Avusturya'yı ilhak ederek kendi topraklarına katmasına Almancada ne ad verilmiştir?",
               "arka": "Anschluss adı verilmiştir. Almanya bunun dışında Saar, Ren ve Çekoslovakya'nın Südetler bölgesini de savaş öncesinde ele geçirmiştir.",
               "startSec": 2557,
               "distractors": [
-                "Blitzkrieg",
-                "Lebensraum",
-                "Brest-Litovsk"
-              ]
+                "Lebensraum adı verilmiştir.",
+                "Blitzkrieg adı verilmiştir.",
+                "Gleichschaltung adı verilmiştir."
+              ],
+              "dogru": "Anschluss adı verilmiştir."
             },
             {
               "on": "İngiltere Başbakanı Neville Chamberlain ile özdeşleşen ve 1938 Münih Konferansı'nda Almanya'ya Südetler bölgesinin verilmesiyle uygulanan politika hangisidir?",
               "arka": "Yatıştırma Politikasıdır. Almanya'nın kısa süre sonra Çekoslovakya'nın tamamını işgal etmesiyle bu politika başarısız olmuştur.",
               "startSec": 2510,
               "distractors": [
-                "Yalnızlık Politikası",
-                "Çevreleme Politikası",
-                "Açık Kapı Politikası"
-              ]
+                "Kapalı Kapı Politikasıdır.",
+                "Müdahale Politikasıdır.",
+                "Çevreleme Politikasıdır."
+              ],
+              "dogru": "Yatıştırma Politikasıdır."
             },
             {
               "on": "1936-1939 İspanya İç Savaşı'nda Almanya ve İtalya'nın desteğini alarak Cumhuriyetçilere karşı savaşı kazanan milliyetçi lider kimdir?",
               "arka": "General Franco'dur. Bu savaş sırasında Alman hava kuvvetlerinin Guernica kasabasını bombalaması Pablo Picasso'nun Guernica tablosuna konu olmuştur.",
               "startSec": 2794,
               "distractors": [
-                "Neville Chamberlain",
-                "İmparator Hirohito",
-                "Dwight Eisenhower"
-              ]
+                "General Pétain'dir.",
+                "General Mola'dır.",
+                "Benito Mussolini'dir."
+              ],
+              "dogru": "General Franco'dur."
             },
             {
               "on": "II. Dünya Savaşı öncesinde Almanya ile İtalya'nın resmi olarak askeri ittifak kurduklarını açıkladıkları 1939 tarihli pakt hangisidir?",
               "arka": "Çelik Pakt'tır. Bu pakta göre Almanya'ya yapılan her saldırı İtalya'ya, İtalya'ya yapılan her saldırı da Almanya'ya yapılmış sayılmıştır.",
               "startSec": 3268,
               "distractors": [
-                "Anti-Komintern Pakt",
-                "Locarno Antlaşması",
-                "Litvinov Paktı"
-              ]
+                "Anti-Komintern Paktı'dır.",
+                "Üçlü Pakt'tır.",
+                "Münih Paktı'dır."
+              ],
+              "dogru": "Çelik Pakt'tır."
             },
             {
               "on": "II. Dünya Savaşı hangi olayla ve hangi tarihte resmen başlamıştır?",
               "arka": "Almanya'nın 1 Eylül 1939'da Polonya'ya saldırmasıyla başlamıştır. Almanya, Danzig limanının verilmemesi üzerine SSCB ile saldırmazlık antlaşması yapıp bu saldırıyı gerçekleştirmiştir.",
               "startSec": 3634,
               "distractors": [
-                "Almanya'nın 1938'de Südetler'i işgal etmesiyle",
-                "Japonya'nın 1941'de Pearl Harbor'a saldırmasıyla",
-                "Almanya'nın 1940'ta Fransa'yı işgal etmesiyle"
-              ]
+                "Almanya'nın 1 Eylül 1939'da Çekoslovakya'ya saldırmasıyla başlamıştır.",
+                "Almanya'nın 3 Eylül 1939'da Fransa'ya saldırmasıyla başlamıştır.",
+                "SSCB'nin 30 Kasım 1939'da Finlandiya'ya saldırmasıyla başlamıştır."
+              ],
+              "dogru": "Almanya'nın 1 Eylül 1939'da Polonya'ya saldırmasıyla başlamıştır."
             },
             {
               "on": "II. Dünya Savaşı'nın başlangıcında Polonya'yı kendi aralarında paylaşan iki devlet hangileridir?",
               "arka": "Almanya ve SSCB'dir. SSCB aynı süreçte Baltık ülkeleri olan Estonya, Letonya ve Litvanya'yı da işgal etmiştir.",
               "startSec": 4365,
               "distractors": [
-                "Almanya ve İtalya",
-                "İngiltere ve Fransa",
-                "SSCB ve Japonya"
-              ]
+                "Almanya ve İtalya'dır.",
+                "SSCB ve Macaristan'dır.",
+                "Almanya ve Romanya'dır."
+              ],
+              "dogru": "Almanya ve SSCB'dir."
             },
             {
               "on": "Fransa'nın Alman saldırılarını engellemek amacıyla inşa ettiği ancak Almanların Belçika üzerinden arkadan dolaşarak boşa çıkardığı savunma hattının adı nedir?",
               "arka": "Maginot Hattı'dır. Almanlar bu hattı Yıldırım Harekatı kapsamında aşarak Fransa'yı işgal etmiştir.",
               "startSec": 4660,
               "distractors": [
-                "Brüksel Hattı",
-                "Siegfried Hattı",
-                "Berlin Duvarı"
-              ]
+                "Siegfried Hattı'dır.",
+                "Mannerheim Hattı'dır.",
+                "Atlantik Duvarı'dır."
+              ],
+              "dogru": "Maginot Hattı'dır."
             },
             {
               "on": "Almanya'nın Fransa'yı işgal ettiği bölgelerde kendisine bağlı olarak kurduğu işbirlikçi hükümetin adı nedir?",
               "arka": "Vichy Hükümeti'dir. Bu dönemde Fransa'nın savaştan çekilmesiyle İngiltere Avrupa'da bir süre tek başına kalmıştır.",
               "startSec": 4490,
               "distractors": [
-                "Weimar Hükümeti",
-                "Duma",
-                "Federal Almanya"
-              ]
+                "Quisling Hükümeti'dir.",
+                "Weimar Hükümeti'dir.",
+                "Dünkirk Hükümeti'dir."
+              ],
+              "dogru": "Vichy Hükümeti'dir."
             },
             {
               "on": "Almanların İngiltere'ye karşı düzenledikleri ancak olumsuz hava koşulları ve İngiliz savunması nedeniyle başarısız oldukları hava harekatının adı nedir?",
               "arka": "Kartal Hücumu'dur. Bu başarısızlığın ardından Hitler yönünü SSCB'ye çevirmiştir.",
               "startSec": 5000,
               "distractors": [
-                "Barbarossa Harekatı",
-                "Yıldırım Harekatı",
-                "Normandiya Çıkarması"
-              ]
+                "Barbarossa Harekatı'dır.",
+                "Denizaslanı Harekatı'dır.",
+                "Fırtına Harekatı'dır."
+              ],
+              "dogru": "Kartal Hücumu'dur."
             },
             {
               "on": "Almanya'nın 23 Haziran 1941'de saldırmazlık antlaşmasını bozarak SSCB'ye karşı başlattığı büyük kara harekatının adı nedir ve Alman ilerleyişi nerede durdurulmuştur?",
               "arka": "Barbarossa Harekatı'dır ve Alman orduları Stalingrad'ta durdurulmuştur. Stalingrad savunması savaşın kaderini müttefikler lehine değiştiren dönüm noktasıdır.",
               "startSec": 5192,
               "distractors": [
-                "Kartal Hücumu ve Moskova'da",
-                "Yıldırım Harekatı ve Leningrad'da",
-                "Normandiya Çıkarması ve Berlin'de"
-              ]
+                "Kartal Hücumu'dur ve Alman orduları Moskova'da durdurulmuştur.",
+                "Barbarossa Harekatı'dır ve Alman orduları Kursk'ta durdurulmuştur.",
+                "Overlord Harekatı'dır ve Alman orduları Stalingrad'ta durdurulmuştur."
+              ],
+              "dogru": "Barbarossa Harekatı'dır ve Alman orduları Stalingrad'ta durdurulmuştur."
             },
             {
               "on": "Japonya'nın 7 Aralık 1941'de ABD'nin Pasifik'teki üssüne düzenlediği ve ABD'nin II. Dünya Savaşı'na girmesine yol açan baskın hangisidir?",
               "arka": "Pearl Harbor Baskını'dır. Komutan Yamamoto liderliğindeki bu kamikaze saldırısı ABD'nin Monroe Doktrini'ni terk etmesine neden olmuştur.",
               "startSec": 5900,
               "distractors": [
-                "Midway Deniz Savaşı",
-                "Leyte Deniz Savaşı",
-                "Mercan Deniz Savaşı"
-              ]
+                "Midway Baskını'dır.",
+                "Hiroşima Baskını'dır.",
+                "Manila Baskını'dır."
+              ],
+              "dogru": "Pearl Harbor Baskını'dır."
             },
             {
               "on": "ABD ile İngiltere arasında 14 Ağustos 1941'de yayımlanan, Wilson İlkelerine benzeyen ve Birleşmiş Milletler'in kurulması fikrinin ilk kez ortaya çıktığı belge hangisidir?",
               "arka": "Atlantik Bildirisi'dir. Bildiride savaştan sonra toprak kazanılmayacağı ve ulusların kendi geleceklerini tayin edeceği vurgulanmıştır.",
               "startSec": 5850,
               "distractors": [
-                "Yalta Bildirisi",
-                "San Francisco Şartı",
-                "İnsan Hakları Evrensel Beyannamesi"
-              ]
+                "Wilson İlkeleri'dir.",
+                "Yalta Bildirisi'dir.",
+                "Marshall Planı'dır."
+              ],
+              "dogru": "Atlantik Bildirisi'dir."
             },
             {
               "on": "Birleşmiş Milletler'in kurulması fikri, kurulması kararı ve resmi olarak kurulması sırasıyla hangi gelişmelerde gerçekleşmiştir?",
               "arka": "Fikri Atlantik Bildirisi'nde, kurulması kararı Yalta Konferansı'nda, resmi olarak kurulması ise San Francisco Konferansı'nda gerçekleşmiştir.",
               "startSec": 7259,
               "distractors": [
-                "Fikri Yalta'da, kararı Potsdam'da, kuruluşu San Francisco'da",
-                "Fikri Kazablanka'da, kararı Atlantik'te, kuruluşu Yalta'da",
-                "Fikri Münih'te, kararı Quebec'te, kuruluşu Potsdam'da"
-              ]
+                "Fikri Yalta Konferansı'nda, kurulması kararı Atlantik Bildirisi'nde, resmi olarak kurulması ise San Francisco Konferansı'nda gerçekleşmiştir.",
+                "Fikri Atlantik Bildirisi'nde, kurulması kararı Potsdam Konferansı'nda, resmi olarak kurulması ise Yalta Konferansı'nda gerçekleşmiştir.",
+                "Fikri Wilson İlkeleri'nde, kurulması kararı Yalta Konferansı'nda, resmi olarak kurulması ise Potsdam Konferansı'nda gerçekleşmiştir."
+              ],
+              "dogru": "Fikri Atlantik Bildirisi'nde, kurulması kararı Yalta Konferansı'nda, resmi olarak kurulması ise San Francisco Konferansı'nda gerçekleşmiştir."
             },
             {
               "on": "1943 yılında toplanan ve \"Mihver devletlerin kayıtsız şartsız teslim alınması\" kararının çıktığı konferans hangisidir?",
               "arka": "Kazablanka Konferansı'dır. Bu karar savaşın uzamasına yol açmış ve Japonya ile mücadele ABD'ye bırakılmıştır.",
               "startSec": 6457,
               "distractors": [
-                "Quebec Konferansı",
-                "Yalta Konferansı",
-                "Potsdam Konferansı"
-              ]
+                "Teheran Konferansı'dır.",
+                "Yalta Konferansı'dır.",
+                "Kahire Konferansı'dır."
+              ],
+              "dogru": "Kazablanka Konferansı'dır."
             },
             {
               "on": "Alman işgali altındaki Fransa'yı kurtarmak amacıyla harekat kararı alınan 1944 tarihli konferans hangisidir ve ardından yapılan çıkarmanın komutanı kimdir?",
               "arka": "Quebec (Kebek) Konferansı'dır ve ardından yapılan Normandiya Çıkarması'nın komutanı Dwight Eisenhower'dır. Çıkarma sonucunda Fransa Alman işgalinden kurtarılmıştır.",
               "startSec": 7057,
               "distractors": [
-                "Yalta Konferansı ve Winston Churchill",
-                "Kazablanka Konferansı ve Douglas MacArthur",
-                "Potsdam Konferansı ve Harry Truman"
-              ]
+                "Teheran Konferansı'dır ve ardından yapılan Normandiya Çıkarması'nın komutanı Bernard Montgomery'dir.",
+                "Yalta Konferansı'dır ve ardından yapılan Normandiya Çıkarması'nın komutanı Dwight Eisenhower'dır.",
+                "Quebec (Kebek) Konferansı'dır ve ardından yapılan Normandiya Çıkarması'nın komutanı George Patton'dır."
+              ],
+              "dogru": "Quebec (Kebek) Konferansı'dır ve ardından yapılan Normandiya Çıkarması'nın komutanı Dwight Eisenhower'dır."
             },
             {
               "on": "II. Dünya Savaşı sonunda Müttefik liderlerin son kez bir araya geldiği ve Nazi liderlerinin uluslararası savaş suçları mahkemesinde yargılanmasına karar verilen konferans hangisidir?",
               "arka": "Potsdam Konferansı'dır. Bu konferansta ayrıca Almanya ve Avusturya'nın dört işgal bölgesine ayrılması ve İtalya ile yapılacak barışa öncelik verilmesi kararlaştırılmıştır.",
               "startSec": 7402,
               "distractors": [
-                "Yalta Konferansı",
-                "San Francisco Konferansı",
-                "Kazablanka Konferansı"
-              ]
+                "Yalta Konferansı'dır.",
+                "Kazablanka Konferansı'dır.",
+                "Teheran Konferansı'dır."
+              ],
+              "dogru": "Potsdam Konferansı'dır."
             },
             {
               "on": "II. Dünya Savaşı sonunda Nazi partisi siyasi liderlerinin ve savaş suçlularının yargılandığı mahkemenin adı nedir?",
               "arka": "Nürnberg Mahkemeleri'dir. Yargılanan Nazi suçlularının birçoğu idam edilmiştir.",
               "startSec": 9233,
               "distractors": [
-                "Lahey Adalet Divanı",
-                "İstiklal Mahkemeleri",
-                "Divan-ı Harp"
-              ]
+                "Tokyo Mahkemeleri'dir.",
+                "Lahey Mahkemeleri'dir.",
+                "Versay Mahkemeleri'dir."
+              ],
+              "dogru": "Nürnberg Mahkemeleri'dir."
             },
             {
               "on": "II. Dünya Savaşı sırasında ve sonrasında insan kaybının en yüksek olduğu ülke hangisidir?",
               "arka": "Yaklaşık 22 milyon vatandaşını kaybeden SSCB'dir. Toplamda yaklaşık 60 milyon insanın öldüğü savaşta SSCB'yi 13,5 milyonla Çin ve 7 milyonla Almanya izlemiştir.",
               "startSec": 7969,
               "distractors": [
-                "Almanya",
-                "Çin",
-                "Japonya"
-              ]
+                "Yaklaşık 6 milyon vatandaşını kaybeden Almanya'dır.",
+                "Yaklaşık 22 milyon vatandaşını kaybeden Çin'dir.",
+                "Yaklaşık 6 milyon vatandaşını kaybeden Polonya'dır."
+              ],
+              "dogru": "Yaklaşık 22 milyon vatandaşını kaybeden SSCB'dir."
             },
             {
               "on": "II. Dünya Savaşı sonrasında dünya tarihindeki \"İkiz Kardeşler\" (Bretton Woods) olarak adlandırılan iki uluslararası mali kuruluş hangileridir?",
               "arka": "Dünya Bankası (Uluslararası İmar ve Kalkınma Bankası) ve IMF'dir (Uluslararası Para Fonu). Savaş sonrası yıkılan ülkelerin imarı ve finansmanı için 45 ülkenin imzasıyla kurulmuşlardır.",
               "startSec": 8115,
               "distractors": [
-                "Birleşmiş Milletler ve NATO",
-                "Avrupa Birliği ve OECD",
-                "Merkez Bankası ve Sümerbank"
-              ]
+                "Dünya Bankası ve Birleşmiş Milletler'dir.",
+                "IMF ve Marshall Planı'dır.",
+                "Dünya Ticaret Örgütü ve IMF'dir."
+              ],
+              "dogru": "Dünya Bankası (Uluslararası İmar ve Kalkınma Bankası) ve IMF'dir (Uluslararası Para Fonu)."
             },
             {
               "on": "II. Dünya Savaşı'nın hemen ardından 1947 yılında ABD'de geliştirilen dünyanın ilk elektronik bilgisayarının adı nedir?",
               "arka": "ENIAC'tır. Oda büyüklüğünde olan bu bilgisayar savaş sonrası teknolojik dönüşümün en önemli simgelerinden biridir.",
               "startSec": 8374,
               "distractors": [
-                "ARPA",
-                "Sputnik",
-                "Radar"
-              ]
+                "UNIVAC'tır.",
+                "Z3'tür.",
+                "Colossus'tur."
+              ],
+              "dogru": "ENIAC'tır."
             },
             {
               "on": "10 Aralık 1948'de yayımlanan İnsan Hakları Evrensel Beyannamesi'ni \"tüm insanlığın Magna Carta'sı\" olarak nitelendiren kişi kimdir?",
               "arka": "ABD Başkanı Franklin Roosevelt'in eşi Eleanor Roosevelt'tir. Bundan bir gün önce, 9 Aralık 1948'de ise Soykırım Suçunun Önlenmesi Sözleşmesi kabul edilmiştir.",
               "startSec": 9318,
               "distractors": [
-                "Winston Churchill",
-                "Neville Chamberlain",
-                "Dwight Eisenhower"
-              ]
+                "Dwight Eisenhower'dır.",
+                "Harry Truman'dır.",
+                "René Cassin'dir."
+              ],
+              "dogru": "ABD Başkanı Franklin Roosevelt'in eşi Eleanor Roosevelt'tir."
             }
           ]
         },
@@ -14042,190 +14136,209 @@ window.AGS_DATA = {
               "arka": "Refik Saydam ve Şükrü Saracoğlu'dur. Cumhurbaşkanlığı görevini ise dönemin tamamında İsmet İnönü yürütmüştür.",
               "startSec": 107,
               "distractors": [
-                "İsmet İnönü ve Celal Bayar",
-                "Hasan Saka ve Numan Menemencioğlu",
-                "Adnan Menderes ve Fevzi Çakmak"
-              ]
+                "Şükrü Saracoğlu ve Recep Peker'dir.",
+                "Refik Saydam ve Hasan Saka'dır.",
+                "İsmet İnönü ve Şükrü Saracoğlu'dur."
+              ],
+              "dogru": "Refik Saydam ve Şükrü Saracoğlu'dur."
             },
             {
               "on": "II. Dünya Savaşı sırasında Türkiye'nin Dışişleri Bakanlığı görevini yürüten üç devlet adamı kimlerdir?",
               "arka": "Şükrü Saracoğlu, Numan Menemencioğlu ve Hasan Saka'dır. Özellikle Numan Menemencioğlu konferanslara katılan en etkin Dışişleri Bakanı olarak öne çıkmıştır.",
               "startSec": 141,
               "distractors": [
-                "Refik Saydam, Kazım Orbay ve Tevfik Rüştü Aras",
-                "İsmet İnönü, Fevzi Çakmak ve Celal Bayar",
-                "Şakir Zümre, Nuri Demirağ ve Yusuf Kemal Tengirşenk"
-              ]
+                "Şükrü Saracoğlu, Numan Menemencioğlu ve Recep Peker'dir.",
+                "Tevfik Rüştü Aras, Numan Menemencioğlu ve Hasan Saka'dır.",
+                "Refik Saydam, Numan Menemencioğlu ve Hasan Saka'dır."
+              ],
+              "dogru": "Şükrü Saracoğlu, Numan Menemencioğlu ve Hasan Saka'dır."
             },
             {
               "on": "Türkiye'de en uzun süre Genelkurmay Başkanlığı yapan ve 1944 yılında yerini Kazım Orbay'a bırakan komutan kimdir?",
               "arka": "Mareşal Fevzi Çakmak'tır. Batı sınırını korumak için kurulan Çakmak Hattı da adını kendisinden almıştır.",
               "startSec": 213,
               "distractors": [
-                "İsmet İnönü",
-                "Ali Fuat Cebesoy",
-                "Kazım Karabekir"
-              ]
+                "Kazım Özalp'tır.",
+                "Şükrü Naili Gökberk'tir.",
+                "Asım Gündüz'dür."
+              ],
+              "dogru": "Mareşal Fevzi Çakmak'tır."
             },
             {
               "on": "II. Dünya Savaşı sırasında Almanya'nın Türkiye'ye saldırmasını engellemek ve savunma sanayisi ihtiyacını karşılamak amacıyla Türkiye'nin Almanya'ya ihraç ettiği kritik maden hangisidir?",
               "arka": "Kromdur. Türkiye, Müttefiklerin baskısıyla ihracatı durdurana kadar 1944 yılına değin Almanya'ya krom satmıştır.",
               "startSec": 454,
               "distractors": [
-                "Bor",
-                "Bakır",
-                "Kömür"
-              ]
+                "Bakırdır.",
+                "Demirdir.",
+                "Petroldür."
+              ],
+              "dogru": "Kromdur."
             },
             {
               "on": "Türkiye'nin hem Almanya hem SSCB ile saldırmazlık paktı olmasına rağmen, Polonya'nın iki ülke tarafından işgaline benzer şekilde her an saldırıya uğrama endişesiyle yaşadığı bunalıma ne ad verilir?",
               "arka": "Polonya Sendromu adı verilir. Türkiye bu sendromu Alman ilerleyişinin durdurulmasına kadar yaklaşık 2,5 yıl boyunca yaşamıştır.",
               "startSec": 1205,
               "distractors": [
-                "Yatıştırma Politikası",
-                "Stokholm Sendromu",
-                "Mekik Diplomasisi"
-              ]
+                "Münih Sendromu adı verilir.",
+                "Sevr Sendromu adı verilir.",
+                "Çekoslovakya Sendromu adı verilir."
+              ],
+              "dogru": "Polonya Sendromu adı verilir."
             },
             {
               "on": "30 Ocak 1943 tarihinde Winston Churchill ile İsmet İnönü arasında gerçekleştirilen ve iki tarafın da birbirinin isteklerine kulak tıkaması nedeniyle \"Sağırlar Diyaloğu\" olarak anılan görüşme hangisidir?",
               "arka": "Adana Görüşmeleri'dir (Adana Konferansı). Görüşme Adana'nın Yenice tren istasyonundaki beyaz vagonda yapılmıştır.",
               "startSec": 1439,
               "distractors": [
-                "1. Kahire Konferansı",
-                "2. Kahire Konferansı",
-                "Tahran Konferansı"
-              ]
+                "Kazablanka Görüşmeleri'dir (Kazablanka Konferansı).",
+                "Kahire Görüşmeleri'dir (Kahire Konferansı).",
+                "Moskova Görüşmeleri'dir (Moskova Konferansı)."
+              ],
+              "dogru": "Adana Görüşmeleri'dir (Adana Konferansı)."
             },
             {
               "on": "Türkiye'nin yer almadığı halde Müttefik devletlerin Türkiye'nin savaşa sokulmasına karar verdiği ilk konferans hangisidir?",
               "arka": "Ekim 1943'te toplanan Moskova Konferansı'dır. Türkiye'nin katılmadığı diğer bir konferans ise Kasım 1943'teki Tahran Konferansı'dır.",
               "startSec": 1748,
               "distractors": [
-                "Adana Görüşmeleri",
-                "1. Kahire Konferansı",
-                "2. Kahire Konferansı"
-              ]
+                "Kasım 1943'te toplanan Teheran Konferansı'dır.",
+                "Ocak 1943'te toplanan Kazablanka Konferansı'dır.",
+                "Şubat 1945'te toplanan Yalta Konferansı'dır."
+              ],
+              "dogru": "Ekim 1943'te toplanan Moskova Konferansı'dır."
             },
             {
               "on": "22-26 Kasım 1943 tarihli 1. Kahire Konferansı'na Türkiye adına katılarak zorla savaşa sokulma talebini reddeden Dışişleri Bakanı kimdir?",
               "arka": "Numan Menemencioğlu'dur. Bu reddin ardından Müttefikler Tahran'da toplanıp doğrudan İsmet İnönü'yü 2. Kahire Konferansı'na çağırmıştır.",
               "startSec": 1795,
               "distractors": [
-                "Şükrü Saracoğlu",
-                "Hasan Saka",
-                "Refik Saydam"
-              ]
+                "Şükrü Saracoğlu'dur.",
+                "Hasan Saka'dır.",
+                "Cevat Açıkalın'dır."
+              ],
+              "dogru": "Numan Menemencioğlu'dur."
             },
             {
               "on": "Türkiye'nin 1945 yılında San Francisco Konferansı'na katılıp Birleşmiş Milletler'in kurucu üyesi olabilmek için Yalta Konferansı kararları gereği kağıt üzerinde savaş ilan ettiği iki devlet hangileridir?",
               "arka": "Almanya ve Japonya'dır. Bazı kaynaklarda yalnızca Almanya geçse de Japonya'ya da kağıt üzerinde savaş ilan edilmiştir.",
               "startSec": 2358,
               "distractors": [
-                "İtalya ve Bulgaristan",
-                "Almanya ve İtalya",
-                "SSCB ve Japonya"
-              ]
+                "Almanya ve İtalya'dır.",
+                "İtalya ve Japonya'dır.",
+                "Almanya ve Macaristan'dır."
+              ],
+              "dogru": "Almanya ve Japonya'dır."
             },
             {
               "on": "II. Dünya Savaşı sırasında Türkiye'nin Trakya (batı) sınırını olası bir Alman işgaline karşı korumak amacıyla kurduğu savunma hattının adı nedir?",
               "arka": "Çakmak Hattı'dır. Fransa'nın Almanlara karşı kurduğu Maginot Hattı ile karıştırılmamalıdır.",
               "startSec": 3486,
               "distractors": [
-                "Maginot Hattı",
-                "Brüksel Hattı",
-                "Siegfried Hattı"
-              ]
+                "Maginot Hattı'dır.",
+                "Metaxas Hattı'dır.",
+                "Mareşal Hattı'dır."
+              ],
+              "dogru": "Çakmak Hattı'dır."
             },
             {
               "on": "1940 yılında çıkarılan ve devletin ekonomiye doğrudan müdahale ederek üretim, dağıtım, tüketim ile fiyatlara el koyma yetkisi aldığı kanun hangisidir?",
               "arka": "Milli Korunma Kanunu'dur. Bu kanun kapsamında Petrol Ofisi ile Et ve Balık Kurumu gibi kuruluşlar oluşturulmuştur.",
               "startSec": 3822,
               "distractors": [
-                "Teşvik-i Sanayi Kanunu",
-                "Varlık Vergisi Kanunu",
-                "Türk Parasını Koruma Kanunu"
-              ]
+                "Varlık Vergisi Kanunu'dur.",
+                "Teşvik-i Sanayi Kanunu'dur.",
+                "Toprak Reformu Kanunu'dur."
+              ],
+              "dogru": "Milli Korunma Kanunu'dur."
             },
             {
               "on": "II. Dünya Savaşı sırasında çıkarılan Varlık Vergisi'ni ödemeyen mükellefler nereye ve hangi amaçla gönderilmiştir?",
               "arka": "Başta Erzurum Aşkale olmak üzere maden ocakları ve demiryolu inşaatlarında angarya işlerde çalıştırılmak üzere gönderilmiştir. Bu uygulama yurt içi ve yurt dışı tepkiler üzerine 15 Mart 1944'te kaldırılmıştır.",
               "startSec": 3241,
               "distractors": [
-                "Sürgün olarak Nargin Adası'na",
-                "İstiklal Mahkemelerine",
-                "Zorunlu göçle Trakya sınırına"
-              ]
+                "Başta Sivas olmak üzere hapishanelerde hapis cezası çekmek üzere gönderilmiştir.",
+                "Başta Erzurum Aşkale olmak üzere Anadolu'daki tarım arazilerinde zorunlu iskan amacıyla gönderilmiştir.",
+                "Başta Ankara olmak üzere ordu depolarında hamallık yapmak üzere gönderilmiştir."
+              ],
+              "dogru": "Başta Erzurum Aşkale olmak üzere maden ocakları ve demiryolu inşaatlarında angarya işlerde çalıştırılmak üzere gönderilmiştir."
             },
             {
               "on": "II. Dünya Savaşı yıllarında Varlık Vergisi kapsamı dışında tutulan çiftçilerden 1944-1946 yılları arasında ayni olarak alınan vergi hangisidir?",
               "arka": "Toprak Mahsulleri Vergisi'dir. Emlak Vergisi ise II. Dünya Savaşı sırasında çıkarılan vergilerden biri değildir.",
               "startSec": 4045,
               "distractors": [
-                "Aşar Vergisi",
-                "Emlak Vergisi",
-                "Ağnam Vergisi"
-              ]
+                "Varlık Vergisi'dir.",
+                "Aşar Vergisi'dir.",
+                "Çift Bozan Vergisi'dir."
+              ],
+              "dogru": "Toprak Mahsulleri Vergisi'dir."
             },
             {
               "on": "24 Şubat 1942 tarihinde Nazilerden kaçan Yahudileri Filistin'e götürmek üzere Romanya'dan yola çıkan ancak İstanbul açıklarında Ruslar tarafından batırılan gemi hangisidir?",
               "arka": "Struma gemisidir. Bu olay tarihe Struma Faciası olarak geçmiştir.",
               "startSec": 4497,
               "distractors": [
-                "Refah Şilebi",
-                "Atılay Denizaltısı",
-                "Malaya Zırhlısı"
-              ]
+                "Salvador gemisidir.",
+                "Mefkure gemisidir.",
+                "Rex gemisidir."
+              ],
+              "dogru": "Struma gemisidir."
             },
             {
               "on": "II. Dünya Savaşı yıllarında Türkiye'de deneme yayınlarının ardından 1943 yılında sürekli yayına geçen kurum hangisidir?",
               "arka": "Ankara Radyosu'dur. Aynı dönemde Saadettin Kaynak, Safiye Ayla, Müzeyyen Senar ve Hamiyet Yüceses gibi isimler öne çıkmıştır.",
               "startSec": 4304,
               "distractors": [
-                "İstanbul Şehir Tiyatroları",
-                "Türkiye Radyo Televizyon Kurumu",
-                "Devlet Konservatuvarı"
-              ]
+                "İstanbul Radyosu'dur.",
+                "Anadolu Ajansı'dır.",
+                "Türk Radyoları'dır."
+              ],
+              "dogru": "Ankara Radyosu'dur."
             },
             {
               "on": "\"Madem ki bir millet tayyaresiz yaşayamaz; öyleyse bu yaşama vasıtasını başkalarının lütfundan beklememeliyiz\" diyerek Sivas'ın Divriği ilçesinde pilot yetiştirmek amacıyla Gök Okulu'nu açan girişimci kimdir?",
               "arka": "Nuri Demirağ'dır. Vecihi Hürkuş ile sıkça karıştırılsa da Gök Okulu'nu açan, Ankara'nın doğusuna ilk demiryolunu yapan ve 1945'te Milli Kalkınma Partisi'ni kuran isim Nuri Demirağ'dır.",
               "startSec": 6612,
               "distractors": [
-                "Vecihi Hürkuş",
-                "Şakir Zümre",
-                "Nuri Killigil"
-              ]
+                "Vecihi Hürkuş'tur.",
+                "Nuri Killigil'dir.",
+                "Şakir Zümre'dir."
+              ],
+              "dogru": "Nuri Demirağ'dır."
             },
             {
               "on": "1932 yılında İstanbul Kadıköy'de Türkiye'nin ilk sivil uçuş okulunu açan ve Türkiye'nin ilk sivil havayolu şirketini kuran askeri pilot ve uçak mühendisi kimdir?",
               "arka": "Vecihi Hürkuş'tur. Kurduğu şirketin adı Hürkuş Hava Yolları'dır ve ayrıca TOMTAŞ'ta şef pilotluk yapmıştır.",
               "startSec": 5227,
               "distractors": [
-                "Nuri Demirağ",
-                "Nuri Killigil",
-                "Şakir Zümre"
-              ]
+                "Nuri Demirağ'dır.",
+                "Şakir Zümre'dir.",
+                "Fethi Bey'dir."
+              ],
+              "dogru": "Vecihi Hürkuş'tur."
             },
             {
               "on": "Mustafa Kemal'in Sofya'dan yakın dostu olan, 1925'te İstanbul Haliç'te savunma sanayisinin ilk özel sektör fabrikasını kurup ilk yerli uçak ve denizaltı su bombalarını üreten sanayici kimdir?",
               "arka": "Şakir Zümre'dir. Kurtuluş Savaşı'na yurt dışından silah gönderdiği için İstiklal Madalyası almış, savaş sonrası Amerikan yardımları yüzünden fabrikası kapanınca soba üretimine geçmiştir.",
               "startSec": 5567,
               "distractors": [
-                "Nuri Killigil",
-                "Nuri Demirağ",
-                "Vecihi Hürkuş"
-              ]
+                "Nuri Demirağ'dır.",
+                "Nuri Killigil'dir.",
+                "Vecihi Hürkuş'tur."
+              ],
+              "dogru": "Şakir Zümre'dir."
             },
             {
               "on": "Enver Paşa'nın kardeşi olan, Kafkas İslam Ordusu komutanı olarak \"Bakü Fatihi\" unvanını alan ve 1949'da Sütlüce'deki silah fabrikasında meydana gelen patlamalarda şehit olan sanayici kimdir?",
               "arka": "Nuri Killigil'dir (Nuri Paşa). Fabrikasında Killigil tabancaları, gaz maskesi, mermi ve havan üretimi yapmıştır.",
               "startSec": 5836,
               "distractors": [
-                "Şakir Zümre",
-                "Halil Kut",
-                "Nuri Demirağ"
-              ]
+                "Şakir Zümre'dir.",
+                "Fethi Bey'dir.",
+                "Mehmet Ali Paşa'dır."
+              ],
+              "dogru": "Nuri Killigil'dir (Nuri Paşa)."
             }
           ]
         },
@@ -14241,280 +14354,308 @@ window.AGS_DATA = {
               "arka": "Bernard Baruch'tur. Soğuk Savaş dönemi 1947 Truman Doktrini ile başlayıp 1990'da SSCB'nin dağılmasıyla sona ermiştir.",
               "startSec": 160,
               "distractors": [
-                "Harry Truman",
-                "Winston Churchill",
-                "George Marshall"
-              ]
+                "Winston Churchill'dir.",
+                "Harry Truman'dır.",
+                "George Orwell'dır."
+              ],
+              "dogru": "Bernard Baruch'tur."
             },
             {
               "on": "Soğuk Savaş döneminde dünyanın iki kutba ayrıldığının en somut fiziki göstergesi olarak kabul edilen gelişme nedir?",
               "arka": "Berlin Duvarı'nın inşasıdır. Bu duvar Doğu Almanya'dan Batı Almanya'ya yapılan kaçışları önlemek amacıyla inşa edilmiştir.",
               "startSec": 348,
               "distractors": [
-                "Kore'nin 38. enlemden bölünmesi",
-                "Varşova Paktı'nın kurulması",
-                "Süveyş Kanalı'nın millileştirilmesi"
-              ]
+                "Marshall Planı'nın uygulanmasıdır.",
+                "Truman Doktrini'nin ilan edilmesidir.",
+                "Varşova Paktı'nın kurulmasıdır."
+              ],
+              "dogru": "Berlin Duvarı'nın inşasıdır."
             },
             {
               "on": "ABD'nin 1823'ten beri uyguladığı Monroe (Yalnızlık) Doktrini'ne resmen son vererek dünyanın doğu ve batı olarak ikiye ayrıldığını ilan eden belge hangisidir?",
               "arka": "1947 tarihli Truman Doktrini'dir. ABD Başkanı Harry Truman, savaşta zarar gören 16 Avrupa ülkesine yardım yapılacağını açıklayarak hem siyasi hem ekonomik bir adım atmıştır.",
               "startSec": 471,
               "distractors": [
-                "Eisenhower Doktrini",
-                "Atlantik Bildirisi",
-                "Schuman Planı"
-              ]
+                "1947 tarihli Marshall Planı'dır.",
+                "1947 tarihli Molotov Planı'dır.",
+                "1949 tarihli NATO Antlaşması'dır."
+              ],
+              "dogru": "1947 tarihli Truman Doktrini'dir."
             },
             {
               "on": "II. Dünya Savaşı sonrası kurulan ve kendilerini dış dünyaya kapatan SSCB uydu devletleri için Winston Churchill'in kullandığı deyim nedir?",
               "arka": "Demir Perde Ülkeleri'dir. Doğu Almanya, Macaristan, Çekoslovakya ve Polonya gibi komünist blok ülkelerini ifade eder.",
               "startSec": 1046,
               "distractors": [
-                "Bağlantısızlar Hareketi",
-                "3. Dünya Ülkeleri",
-                "Manda Devletleri"
-              ]
+                "Çelik Perde Ülkeleri'dir.",
+                "Kızıl Perde Ülkeleri'dir.",
+                "Doğu Bloğu Ülkeleri'dir."
+              ],
+              "dogru": "Demir Perde Ülkeleri'dir."
             },
             {
               "on": "Soğuk Savaş döneminde Doğu Bloğu ülkelerinin NATO'ya karşılık olarak 1955 yılında kurduğu askeri ittifak hangisidir?",
               "arka": "Varşova Paktı'dır. Cominform siyasi, Molotov Planı ve Comecon ise ekonomik işbirliği için kurulmuştur.",
               "startSec": 1264,
               "distractors": [
-                "Cominform",
-                "Comecon",
-                "SEATO"
-              ]
+                "NATO'dur.",
+                "Cominform'dur.",
+                "Comecon'dur."
+              ],
+              "dogru": "Varşova Paktı'dır."
             },
             {
               "on": "Soğuk Savaş döneminde lideri Tito'nun ABD ile ticaret anlaşması yapması üzerine Cominform'dan çıkarılan ilk ülke hangisidir?",
               "arka": "Yugoslavya'dır. Yugoslavya daha sonra Mısır ve Hindistan ile birlikte Bağlantısızlar Hareketi'ne öncülük etmiştir.",
               "startSec": 1776,
               "distractors": [
-                "Macaristan",
-                "Çekoslovakya",
-                "Küba"
-              ]
+                "Macaristan'dır.",
+                "Romanya'dır.",
+                "Bulgaristan'dır."
+              ],
+              "dogru": "Yugoslavya'dır."
             },
             {
               "on": "Çekoslovakya'da \"İnsancıl Komünizm\" akımını başlatması üzerine SSCB'nin Prag'ı işgal etmesine yol açan lider kimdir?",
               "arka": "Alexander Dubček'tir. Macaristan'da yaşanan benzer bir ayaklanmanın başında ise İmre Nagy bulunmaktaydı.",
               "startSec": 2255,
               "distractors": [
-                "İmre Nagy",
-                "Josip Broz Tito",
-                "Mao Zedong"
-              ]
+                "Nikita Kruşçev'dir.",
+                "Imre Nagy'dir.",
+                "Leonid Brejnev'dir."
+              ],
+              "dogru": "Alexander Dubček'tir."
             },
             {
               "on": "Mısır, Hindistan ve Yugoslavya önderliğinde 1955 yılında kurulan ve Soğuk Savaş bloklarının dışında kalan hareketin adı nedir?",
               "arka": "Bağlantısızlar Hareketi'dir (Tarafsızlar / 3. Dünya Ülkeleri). Türkiye 1952'de NATO'ya üye olduğu için bu hareketin içinde yer almamıştır.",
               "startSec": 1434,
               "distractors": [
-                "Avrupa Konseyi",
-                "ASEAN",
-                "Balkan Antantı"
-              ]
+                "Üçüncü Yol Hareketi'dir.",
+                "Batı Bloğu'dur.",
+                "Marshall Birliği'dir."
+              ],
+              "dogru": "Bağlantısızlar Hareketi'dir (Tarafsızlar / 3. Dünya Ülkeleri)."
             },
             {
               "on": "Türkiye'nin kurulduğu 1949 yılından beri üyesi olduğu ancak Avrupa Birliği ile karıştırılmaması gereken kuruluş hangisidir?",
               "arka": "Avrupa Konseyi'dir. İnsan hakları, hukuk, kültür, eğitim ve sanat alanlarında işbirliği yapmak amacıyla kurulmuştur.",
               "startSec": 2355,
               "distractors": [
-                "Avrupa Ekonomik Topluluğu (AET)",
-                "Avrupa Kömür ve Çelik Topluluğu (AKÇT)",
-                "Avrupa Birliği (AB)"
-              ]
+                "Avrupa Birliği'dir.",
+                "Avrupa Ekonomik Topluluğu'dur.",
+                "OECD'dir."
+              ],
+              "dogru": "Avrupa Konseyi'dir."
             },
             {
               "on": "Fransa ve Almanya arasındaki Alsas-Loren kömür-çelik çekişmesini bitirmek amacıyla 1951'de Avrupa Kömür ve Çelik Topluluğu'nun (AKÇT) kurulmasını öneren Fransız Dışişleri Bakanı kimdir?",
               "arka": "Robert Schuman'dır. Bu girişimin başarısı üzerine 1957 Roma Antlaşması ile Avrupa Ekonomik Topluluğu (AET) kurulmuştur.",
               "startSec": 2819,
               "distractors": [
-                "Arthur Balfour",
-                "Henry Kissinger",
-                "George Marshall"
-              ]
+                "Jean Monnet'dir.",
+                "Charles de Gaulle'dür.",
+                "Konrad Adenauer'dir."
+              ],
+              "dogru": "Robert Schuman'dır."
             },
             {
               "on": "1951'de kurulan Avrupa Kömür ve Çelik Topluluğu'nun (AKÇT) 1957 Roma Antlaşması ile genişleyerek aldığı yeni isim nedir?",
               "arka": "Avrupa Ekonomik Topluluğu (AET)'dir. Günümüz Avrupa Birliği'nin kurumsal temeli bu antlaşmayla atılmıştır.",
               "startSec": 2902,
               "distractors": [
-                "Avrupa Konseyi",
-                "Avrupa Serbest Ticaret Birliği",
-                "Batı Avrupa Birliği"
-              ]
+                "Avrupa Birliği (AB)'dir.",
+                "Avrupa Konseyi'dir.",
+                "Avrupa Serbest Ticaret Birliği (EFTA)'dir."
+              ],
+              "dogru": "Avrupa Ekonomik Topluluğu (AET)'dir."
             },
             {
               "on": "1948 yılında İsrail Devleti'nin kurulmasının ardından Filistinlilerin bu güne verdiği isim nedir?",
               "arka": "\"Felaket Günü\" anlamına gelen El-Nakba'dır. İlk savaştan sonra Filistinlilerin İsrail'e karşı başlattığı taşlı direnişe ise İntifada denmiştir.",
               "startSec": 4077,
               "distractors": [
-                "İntifada",
-                "Yom Kippur",
-                "Enosis"
-              ]
+                "\"Büyük Göç\" anlamına gelen El-Hicre'dir.",
+                "\"Direniş Günü\" anlamına gelen İntifada'dır.",
+                "\"Kurtuluş Günü\" anlamına gelen El-Fetih'tir."
+              ],
+              "dogru": "\"Felaket Günü\" anlamına gelen El-Nakba'dır."
             },
             {
               "on": "1948'de kurulan İsrail'i tanıyan ilk devlet, ilk Arap devleti ve toplumun çoğunluğu Müslüman olan ilk devlet sırasıyla hangileridir?",
               "arka": "İlk tanıyan devlet ABD, ilk Arap devleti Mısır ve toplumun çoğunluğu Müslüman olan ilk devlet Türkiye'dir. Mısır İsrail'i 1978 Camp David Antlaşması ile tanımıştır.",
               "startSec": 4152,
               "distractors": [
-                "İlk İngiltere, ilk Arap Ürdün, ilk Müslüman Pakistan",
-                "İlk Fransa, ilk Arap Suriye, ilk Müslüman İran",
-                "İlk SSCB, ilk Arap Irak, ilk Müslüman Mısır"
-              ]
+                "İlk tanıyan devlet SSCB, ilk Arap devleti Ürdün ve toplumun çoğunluğu Müslüman olan ilk devlet İran'dır.",
+                "İlk tanıyan devlet İngiltere, ilk Arap devleti Mısır ve toplumun çoğunluğu Müslüman olan ilk devlet Pakistan'dır.",
+                "İlk tanıyan devlet ABD, ilk Arap devleti Suudi Arabistan ve toplumun çoğunluğu Müslüman olan ilk devlet Türkiye'dir."
+              ],
+              "dogru": "İlk tanıyan devlet ABD, ilk Arap devleti Mısır ve toplumun çoğunluğu Müslüman olan ilk devlet Türkiye'dir."
             },
             {
               "on": "1956 Mısır-İsrail Savaşı'nın (Süveyş Krizi) çıkmasının temel sebebi nedir?",
               "arka": "Mısır Devlet Başkanı Cemal Abdülnasır'ın Süveyş Kanalı'nı millileştirmesidir. İngiltere ve Fransa'nın kışkırtmasıyla İsrail Mısır'a saldırmış, SSCB ise Mısır'ı desteklemiştir.",
               "startSec": 4629,
               "distractors": [
-                "İsrail'in Sina Yarımadası'nı işgal etmesi",
-                "Mısır'ın İsrail'i resmen tanıması",
-                "Arap ülkelerinin petrol ambargosu başlatması"
-              ]
+                "İsrail'in Sina Yarımadası'nı işgal etmesidir.",
+                "Mısır'ın İsrail gemilerine Tiran Boğazı'nı kapatmasıdır.",
+                "İngiltere ve Fransa'nın Mısır'daki askeri üslerini kaybetmesidir."
+              ],
+              "dogru": "Mısır Devlet Başkanı Cemal Abdülnasır'ın Süveyş Kanalı'nı millileştirmesidir."
             },
             {
               "on": "1957 yılında ABD Başkanı Dwight David Eisenhower'ın Orta Doğu ülkelerinin SSCB etkisine girmesini önlemek için yayımladığı yardım politikası hangisidir?",
               "arka": "Eisenhower Doktrini'dir. Türkiye de bu doktrin kapsamında ABD'den ekonomik ve askeri yardım almıştır.",
               "startSec": 4971,
               "distractors": [
-                "Truman Doktrini",
-                "Monroe Doktrini",
-                "Marshall Planı"
-              ]
+                "Truman Doktrini'dir.",
+                "Nixon Doktrini'dir.",
+                "Marshall Planı'dır."
+              ],
+              "dogru": "Eisenhower Doktrini'dir."
             },
             {
               "on": "İsrail'in Suriye'den Golan Tepeleri'ni, Mısır'dan Sina Yarımadası ile Gazze'yi ve ayrıca Doğu Kudüs'ü ele geçirerek topraklarını 4 katına çıkardığı savaş hangisidir?",
               "arka": "1967 Arap-İsrail Savaşı (6 Gün Savaşları)'dır. İslam ülkeleri günümüzde hala İsrail'in 1967 öncesi sınırlarına dönmesini talep etmektedir.",
               "startSec": 5940,
               "distractors": [
-                "1948-1949 Arap-İsrail Savaşı",
-                "1956 Süveyş Krizi",
-                "1973 Yom Kippur Savaşı"
-              ]
+                "1956 Arap-İsrail Savaşı'dır.",
+                "1973 Arap-İsrail Savaşı'dır.",
+                "1948 Arap-İsrail Savaşı'dır."
+              ],
+              "dogru": "1967 Arap-İsrail Savaşı (6 Gün Savaşları)'dır."
             },
             {
               "on": "Filistin davasında 1960'larda El-Fetih hareketini kurarak Filistinlileri örgütleyen lider kimdir?",
               "arka": "Yaser Arafat'tır. İlerleyen süreçte El-Fetih'in karşısında Hamas ortaya çıkmıştır.",
               "startSec": 6011,
               "distractors": [
-                "Cemal Abdülnasır",
-                "Enver Sedat",
-                "Menachem Begin"
-              ]
+                "Mahmud Abbas'tır.",
+                "Ahmed Yasin'dir.",
+                "Nasır'dır."
+              ],
+              "dogru": "Yaser Arafat'tır."
             },
             {
               "on": "1973 yılında Mısır ve Suriye'nin Yahudilerin kutsal oruç gününde başlattığı ve sonucunda 1973 Petrol Krizi'nin çıktığı savaş hangisidir?",
               "arka": "Yom Kippur (Ramazan) Savaşı'dır. Arap ülkeleri İsrail'i destekleyen ABD'yi cezalandırmak için petrol fiyatlarını yükselterek krizi başlatmıştır.",
               "startSec": 6597,
               "distractors": [
-                "6 Gün Savaşları",
-                "Süveyş Krizi",
-                "1948 Arap-İsrail Savaşı"
-              ]
+                "1948 Arap-İsrail Savaşı'dır.",
+                "1967 Arap-İsrail (6 Gün) Savaşı'dır.",
+                "1956 Süveyş Savaşı'dır."
+              ],
+              "dogru": "Yom Kippur (Ramazan) Savaşı'dır."
             },
             {
               "on": "1973-1978 yılları arasında Mısır ile İsrail'i barıştırmak için Kahire ve Tel Aviv arasında \"Mekik Diplomasisi\" yürüten ABD Dışişleri Bakanı kimdir?",
               "arka": "Henry Kissinger'dır. Bu sürecin sonunda ilk Arap-İsrail antlaşması olan 101. Kilometre Antlaşması ve ardından Camp David Antlaşması imzalanmıştır.",
               "startSec": 7103,
               "distractors": [
-                "George Marshall",
-                "Dwight Eisenhower",
-                "Arthur Balfour"
-              ]
+                "Zbigniew Brzezinski'dir.",
+                "Cyrus Vance'dir.",
+                "Henry Stimson'dır."
+              ],
+              "dogru": "Henry Kissinger'dır."
             },
             {
               "on": "1978 yılında İsrail Başbakanı Menachem Begin ile Mısır Devlet Başkanı Enver Sedat arasında imzalanarak Mısır'ın İsrail'i tanıdığı antlaşma hangisidir?",
               "arka": "Camp David Antlaşması'dır. Antlaşma sonrasında Enver Sedat bir askeri geçit töreninde suikastla öldürülmüştür.",
               "startSec": 7167,
               "distractors": [
-                "Evian Antlaşması",
-                "Taşkent Deklarasyonu",
-                "Roma Antlaşması"
-              ]
+                "Oslo Antlaşması'dır.",
+                "Sevr Antlaşması'dır.",
+                "Helsinki Nihai Senedi'dir."
+              ],
+              "dogru": "Camp David Antlaşması'dır."
             },
             {
               "on": "II. Dünya Savaşı sonrasında Kore Yarımadası kaçıncı enlemden (paralelden) Kuzey ve Güney Kore olarak ikiye ayrılmıştır?",
               "arka": "38. enlemden ikiye ayrılmıştır. Kuzey Kore SSCB, Güney Kore ise ABD himayesinde kalmıştır.",
               "startSec": 8194,
               "distractors": [
-                "17. enlemden",
-                "45. enlemden",
-                "24. enlemden"
-              ]
+                "17. enlemden ikiye ayrılmıştır.",
+                "42. enlemden ikiye ayrılmıştır.",
+                "30. enlemden ikiye ayrılmıştır."
+              ],
+              "dogru": "38. enlemden ikiye ayrılmıştır."
             },
             {
               "on": "Türkiye Cumhuriyeti'nin kendi sınırları dışına, hangi uluslararası kuruluş çatısı altında ilk kez asker gönderdiği savaş Kore Savaşı'dır?",
               "arka": "Birleşmiş Milletler (BM) çatısı altındadır. Türkiye bu savaşa NATO adına değil, BM çağrısı üzerine ABD'den sonra asker gönderen ülke olmuştur.",
               "startSec": 8443,
               "distractors": [
-                "NATO",
-                "SEATO",
-                "Avrupa Konseyi"
-              ]
+                "NATO çatısı altındadır.",
+                "CENTO çatısı altındadır.",
+                "Milletler Cemiyeti çatısı altındadır."
+              ],
+              "dogru": "Birleşmiş Milletler (BM) çatısı altındadır."
             },
             {
               "on": "Kore Savaşı'na katılan Türk tugayının (Şimal Yıldızı) komutanı kimdir?",
               "arka": "Tuğgeneral Tahsin Yazıcı'dır. Birliklerimiz özellikle Kunuri Muharebeleri'nde Amerikalıları pusudan kurtararak büyük başarı elde etmiştir.",
               "startSec": 8360,
               "distractors": [
-                "Kazım Orbay",
-                "Fevzi Çakmak",
-                "Nuri Killigil"
-              ]
+                "Korgeneral Cemal Gürsel'dir.",
+                "Tuğgeneral Celal Bayar'dır.",
+                "Tuğgeneral Mehmet Alpdoğan'dır."
+              ],
+              "dogru": "Tuğgeneral Tahsin Yazıcı'dır."
             },
             {
               "on": "Türkiye'nin 1952 yılında Yunanistan ile aynı anda hangi askeri kuruluşa üye olmasını kolaylaştıran gelişme Kore Savaşı'na asker göndermesidir?",
               "arka": "NATO'ya (Kuzey Atlantik Savunma Örgütü) üye olmasını kolaylaştırmıştır. Bu dönemde Türkiye'de Cumhurbaşkanı Celal Bayar, Başbakan ise Adnan Menderes'tir.",
               "startSec": 8870,
               "distractors": [
-                "Birleşmiş Milletler'e",
-                "Avrupa Konseyi'ne",
-                "Varşova Paktı'na"
-              ]
+                "Varşova Paktı'na üye olmasını kolaylaştırmıştır.",
+                "CENTO'ya üye olmasını kolaylaştırmıştır.",
+                "Avrupa Konseyi'ne üye olmasını kolaylaştırmıştır."
+              ],
+              "dogru": "NATO'ya (Kuzey Atlantik Savunma Örgütü) üye olmasını kolaylaştırmıştır."
             },
             {
               "on": "ABD'nin Soğuk Savaş döneminde SSCB'nin yayılmasını engellemek için Türkiye'yi de tampon ülke olarak kullandığı politikanın adı nedir?",
               "arka": "Çevreleme Politikası'dır. Bu kapsamda İncirlik, Çiğli, Gölbaşı ve Kürecik gibi askeri üsler ve radar sistemleri kurulmuştur.",
               "startSec": 10325,
               "distractors": [
-                "Yatıştırma Politikası",
-                "Yalnızlık Politikası",
-                "Mare Nostrum Politikası"
-              ]
+                "Marshall Politikası'dır.",
+                "Eisenhower Politikası'dır.",
+                "Yumuşama Politikası'dır."
+              ],
+              "dogru": "Çevreleme Politikası'dır."
             },
             {
               "on": "1947 yılında İngiltere sömürgesinden kurtularak kurulan Hindistan ve Pakistan'ın kurucu liderleri sırasıyla kimlerdir?",
               "arka": "Hindistan'ın kurucusu Mahatma Gandhi, Pakistan'ın kurucusu Muhammed Ali Cinnah'tır. İki ülke arasında kuruluşlarından beri devam eden en büyük sorun Keşmir meselesidir.",
               "startSec": 10927,
               "distractors": [
-                "Jawaharlal Nehru ve Enver Sedat",
-                "Mahatma Gandhi ve Nelson Mandela",
-                "Muhammed Ali Cinnah ve Yaser Arafat"
-              ]
+                "Hindistan'ın kurucusu Muhammed Ali Cinnah, Pakistan'ın kurucusu Mahatma Gandhi'dir.",
+                "Hindistan'ın kurucusu Cevaharlal Nehru, Pakistan'ın kurucusu İndira Gandi'dir.",
+                "Hindistan'ın kurucusu Mahatma Gandhi, Pakistan'ın kurucusu Zülfikar Ali Butto'dur."
+              ],
+              "dogru": "Hindistan'ın kurucusu Mahatma Gandhi, Pakistan'ın kurucusu Muhammed Ali Cinnah'tır."
             },
             {
               "on": "Güney Afrika Cumhuriyeti'nde ırkçılığa karşı mücadele ederek 1994'te ülkenin ilk siyahi cumhurbaşkanı olan \"Madiba\" lakaplı lider kimdir?",
               "arka": "Nelson Mandela'dır. Yıllarca hapis yatmasına rağmen ırk ayrımcılığına karşı verdiği mücadeleyle dünya çapında sembol isim haline gelmiştir.",
               "startSec": 11667,
               "distractors": [
-                "Mahatma Gandhi",
-                "Muhammed Ali Cinnah",
-                "Cemal Abdülnasır"
-              ]
+                "Frederik de Klerk'tir.",
+                "Desmond Tutu'dur.",
+                "Kwame Nkrumah'tır."
+              ],
+              "dogru": "Nelson Mandela'dır."
             },
             {
               "on": "Osmanlı Devleti'nin Kuzey Afrika'da kaybettiği ilk toprak olan ve 1830'da Fransa tarafından işgal edilen Cezayir'in bağımsızlığını kazandığı 1962 tarihli antlaşma hangisidir?",
               "arka": "Evian Antlaşması'dır. Bağımsızlık sürecinde 1945 Setif Katliamı yaşanmış ve Cemile Buhayra sembol isimlerden biri olmuştur.",
               "startSec": 12375,
               "distractors": [
-                "Taşkent Deklarasyonu",
-                "Camp David Antlaşması",
-                "Roma Antlaşması"
-              ]
+                "Lozan Antlaşması'dır.",
+                "Versay Antlaşması'dır.",
+                "Camp David Antlaşması'dır."
+              ],
+              "dogru": "Evian Antlaşması'dır."
             }
           ]
         },
@@ -14530,280 +14671,308 @@ window.AGS_DATA = {
               "arka": "Paris Antlaşması'dır. Bu antlaşmayla 12 Ada da İtalya'dan alınıp Yunanistan'a verilmiştir.",
               "startSec": 110,
               "distractors": [
-                "Potsdam Antlaşması",
-                "San Francisco Antlaşması",
-                "Locarno Antlaşması"
-              ]
+                "Lozan Antlaşması'dır.",
+                "Versay Antlaşması'dır.",
+                "Yalta Antlaşması'dır."
+              ],
+              "dogru": "Paris Antlaşması'dır."
             },
             {
               "on": "Türkiye 1949'da başvurduğu NATO'ya Kore Savaşı'na asker göndermesinin ardından hangi tarihte TBMM onayıyla resmen üye olmuştur?",
               "arka": "18 Şubat 1952 tarihinde üye olmuştur. NATO Türkiye ve Yunanistan'ın üyeliğini 15 Eylül 1951'de onaylamış, TBMM onayı ise 18 Şubat 1952'de gerçekleşmiştir.",
               "startSec": 358,
               "distractors": [
-                "15 Eylül 1951",
-                "16 Şubat 1950",
-                "12 Temmuz 1947"
-              ]
+                "18 Şubat 1949 tarihinde üye olmuştur.",
+                "18 Şubat 1955 tarihinde üye olmuştur.",
+                "18 Mart 1952 tarihinde üye olmuştur."
+              ],
+              "dogru": "18 Şubat 1952 tarihinde üye olmuştur."
             },
             {
               "on": "Türkiye 1952 yılında hangi devletle aynı anda NATO'ya üye olmuştur?",
               "arka": "Yunanistan ile aynı anda üye olmuştur. İki yıl sonra 1954'te iki ülke arasında Kıbrıs sorunu başlamıştır.",
               "startSec": 298,
               "distractors": [
-                "Yugoslavya",
-                "Irak",
-                "İtalya"
-              ]
+                "İtalya ile aynı anda üye olmuştur.",
+                "Bulgaristan ile aynı anda üye olmuştur.",
+                "İspanya ile aynı anda üye olmuştur."
+              ],
+              "dogru": "Yunanistan ile aynı anda üye olmuştur."
             },
             {
               "on": "Soğuk Savaş döneminde Türkiye'nin Batı bloğuna yaklaşmasıyla iç tehdit algısında irticanın yerini hangi ideoloji almıştır?",
               "arka": "Komünizm almıştır. Bu doğrultuda anayasadan komünizmden esinlenen maddeler çıkarılmış ve DP ile CHP birbirini komünizmle mücadele etmemekle suçlamıştır.",
               "startSec": 679,
               "distractors": [
-                "Liberalizm",
-                "Faşizm",
-                "Siyonizm"
-              ]
+                "Faşizm almıştır.",
+                "Siyonizm almıştır.",
+                "Panislamizm almıştır."
+              ],
+              "dogru": "Komünizm almıştır."
             },
             {
               "on": "Türkiye'nin kendisini Batılı ve Avrupalı kabul ettiği için 1949 yılında katılmama kararı aldığı uluslararası toplantı hangisidir?",
               "arka": "Asya Devletler Kongresi'dir. Türkiye Soğuk Savaş başında tamamen ABD ve Batı eksenli bir dış politika izlemiştir.",
               "startSec": 1447,
               "distractors": [
-                "San Francisco Konferansı",
-                "Bağlantısızlar Konferansı",
-                "Balkan Paktı Zirvesi"
-              ]
+                "Bandung Konferansı'dır.",
+                "Cenova Konferansı'dır.",
+                "Bağlantısızlar Zirvesi'dir."
+              ],
+              "dogru": "Asya Devletler Kongresi'dir."
             },
             {
               "on": "Türkiye, Yunanistan ve Yugoslavya tarafından 1953 yılında kurulan Balkan Paktı hangi olay nedeniyle işlevini yitirip 1960'ta resmen dağılmıştır?",
               "arka": "1954 yılında Kıbrıs sorununun ortaya çıkması nedeniyle dağılmıştır. Sorun üzerine Türkiye ve Yunanistan pakttan ayrılmıştır.",
               "startSec": 1620,
               "distractors": [
-                "Irak'ta darbe yaşanması",
-                "Süveyş Krizi'nin patlak vermesi",
-                "Kore Savaşı'nın başlaması"
-              ]
+                "1954 yılında Kore Savaşı'nın başlaması nedeniyle dağılmıştır.",
+                "1956 yılında Süveyş Krizi'nin ortaya çıkması nedeniyle dağılmıştır.",
+                "1960 yılında Yugoslavya'nın NATO'ya katılması nedeniyle dağılmıştır."
+              ],
+              "dogru": "1954 yılında Kıbrıs sorununun ortaya çıkması nedeniyle dağılmıştır."
             },
             {
               "on": "1955 yılında Türkiye ve Irak arasında kurulup İngiltere, Pakistan ve İran'ın da katıldığı Bağdat Paktı'nın 1959'daki yeni adı nedir?",
               "arka": "CENTO'dur (Merkezi Anlaşma Örgütü). 1958 Irak darbesi sonrasında Irak pakttan ayrılınca merkez Ankara'ya taşınmış ve paktın adı değiştirilmiştir.",
               "startSec": 1853,
               "distractors": [
-                "SEATO",
-                "NATO",
-                "Varşova Paktı"
-              ]
+                "SEATO'dur (Güneydoğu Asya Antlaşması Örgütü).",
+                "SENTO'dur (Orta Doğu Savunma Örgütü).",
+                "Varşova Paktı'dır."
+              ],
+              "dogru": "CENTO'dur (Merkezi Anlaşma Örgütü)."
             },
             {
               "on": "1939-1944 yılları arasında CHP içinde partiyi kendi içinde denetlemek amacıyla kurulan ve başkanlığını Ali Rana Tarhan'ın yaptığı grubun adı nedir?",
               "arka": "Müstakil Grup'tur. Kanun teklifi veremediği ve parti disiplinine bağlı olduğu için gerçek anlamda bir muhalefet işlevi görememiştir.",
               "startSec": 2168,
               "distractors": [
-                "Vatan Cephesi",
-                "Dörtlü Takrir",
-                "Milli Birlik Komitesi"
-              ]
+                "Bağımsız Grup'tur.",
+                "Terakkiperver Grup'tur.",
+                "Serbest Grup'tur."
+              ],
+              "dogru": "Müstakil Grup'tur."
             },
             {
               "on": "7 Haziran 1945'te CHP Yüksek Divan Kurulu'na verilen Dörtlü Takrir önergesinde imzası bulunan dört milletvekili kimlerdir?",
               "arka": "Celal Bayar, Adnan Menderes, Refik Koraltan ve Fuat Köprülü'dür. Önergenin reddedilmesi üzerine partiden ayrılan bu isimler Demokrat Parti'yi kurmuştur.",
               "startSec": 3606,
               "distractors": [
-                "İsmet İnönü, Fevzi Çakmak, Yusuf Hikmet Bayur ve Nuri Demirağ",
-                "Kazım Karabekir, Refet Bele, Rauf Orbay ve Ali Fuat Cebesoy",
-                "Hasan Saka, Şükrü Saracoğlu, Numan Menemencioğlu ve Refik Saydam"
-              ]
+                "Celal Bayar, Adnan Menderes, Refik Koraltan ve Fethi Okyar'dır.",
+                "Celal Bayar, Adnan Menderes, Fuat Köprülü ve Kazım Karabekir'dir.",
+                "İsmet İnönü, Adnan Menderes, Refik Koraltan ve Fuat Köprülü'dür."
+              ],
+              "dogru": "Celal Bayar, Adnan Menderes, Refik Koraltan ve Fuat Köprülü'dür."
             },
             {
               "on": "18 Temmuz 1945'te Nuri Demirağ başkanlığında kurulan ve II. Dünya Savaşı sonrası kurulan ilk parti olmasına rağmen meclise giremeyen parti hangisidir?",
               "arka": "Milli Kalkınma Partisi'dir (MKP). Halk arasında Kuzu Partisi olarak da anılan bu parti, milletvekili çıkaramadığı için ÖSYM tarafından ilk muhalefet partisi sayılmaz.",
               "startSec": 3683,
               "distractors": [
-                "Demokrat Parti",
-                "Millet Partisi",
-                "Terakkiperver Cumhuriyet Fırkası"
-              ]
+                "Demokrat Parti'dir.",
+                "Millet Partisi'dir.",
+                "Türkiye Sosyalist Partisi'dir."
+              ],
+              "dogru": "Milli Kalkınma Partisi'dir (MKP)."
             },
             {
               "on": "1946 genel seçimlerinin Türk demokrasi tarihi açısından getirdiği en önemli yenilik nedir?",
               "arka": "İlk kez tek dereceli seçim sisteminin uygulanmasıdır. Ancak açık oy gizli sayım ilkesi uygulandığı için seçimi CHP kazanmış ve büyük tepkiler doğmuştur.",
               "startSec": 3773,
               "distractors": [
-                "İlk kez gizli oy açık sayım uygulanması",
-                "Yüksek Seçim Kurulu'nun kurulması",
-                "Seçimlerin yargı denetimine alınması"
-              ]
+                "İlk kez çok partili seçim yapılmasıdır.",
+                "İlk kez kadınların seçime katılmasıdır.",
+                "İlk kez gizli oy açık sayım ilkesinin uygulanmasıdır."
+              ],
+              "dogru": "İlk kez tek dereceli seçim sisteminin uygulanmasıdır."
             },
             {
               "on": "Cumhurbaşkanı İsmet İnönü'nün CHP ve DP'ye eşit mesafede duracağını ilan ederek iki parti arasındaki meclis gerginliğini azalttığı 1947 tarihli belge hangisidir?",
               "arka": "12 Temmuz Beyannamesi'dir. Aynı yıl Demokrat Parti de muhalefet özgürlüğü talebiyle Hürriyet Misakı'nı yayımlamıştır.",
               "startSec": 4993,
               "distractors": [
-                "Hürriyet Misakı",
-                "Dörtlü Takrir",
-                "Truman Doktrini"
-              ]
+                "7 Haziran Bildirisi'dir.",
+                "12 Eylül Bildirisi'dir.",
+                "12 Temmuz Takriri'dir."
+              ],
+              "dogru": "12 Temmuz Beyannamesi'dir."
             },
             {
               "on": "1948 yılında Demokrat Parti'nin CHP'ye yeterince muhalefet etmediğini savunarak DP'den ayrılan Yusuf Hikmet Bayur başkanlığında kurulan parti hangisidir?",
               "arka": "Millet Partisi'dir. Fevzi Çakmak da bu partinin kurucuları ve önde gelen isimleri arasında yer almıştır.",
               "startSec": 4224,
               "distractors": [
-                "Milli Kalkınma Partisi",
-                "Vatan Cephesi",
-                "Hürriyet Partisi"
-              ]
+                "Türkiye Köylü Partisi'dir.",
+                "Hürriyet Partisi'dir.",
+                "Adalet Partisi'dir."
+              ],
+              "dogru": "Millet Partisi'dir."
             },
             {
               "on": "Adnan Menderes'in \"Demokrasinin Sakarya Zaferi\" ifadesiyle nitelendirdiği ve 16 Şubat 1950 Seçim Kanunu ile gerçekleştirilen gelişme hangisidir?",
               "arka": "Yüksek Seçim Kurulu'nun (YSK) kurulmasıdır. Bu kanunla seçimler yargı denetimine alınmış ve gizli oy açık sayım ilkesine geçilmiştir.",
               "startSec": 4271,
               "distractors": [
-                "12 Temmuz Beyannamesi'nin yayımlanması",
-                "Tek dereceli seçim sistemine geçilmesi",
-                "Milli Kalkınma Partisi'nin kurulması"
-              ]
+                "Seçim sisteminin tek dereceliye geçmesidir.",
+                "Seçimlerde çok partili sisteme geçilmesidir.",
+                "Kadınlara seçme ve seçilme hakkı verilmesidir."
+              ],
+              "dogru": "Yüksek Seçim Kurulu'nun (YSK) kurulmasıdır."
             },
             {
               "on": "Türkiye'de ilk kez gizli oy açık sayım ilkesinin uygulandığı ve Demokrat Parti'nin iktidara geldiği seçim hangisidir?",
               "arka": "1950 genel seçimleridir. Seçim sonucunda Celal Bayar 3. Cumhurbaşkanı, Adnan Menderes ise Başbakan olmuştur.",
               "startSec": 4307,
               "distractors": [
-                "1946 genel seçimleri",
-                "1954 genel seçimleri",
-                "1957 genel seçimleri"
-              ]
+                "1946 genel seçimleridir.",
+                "1954 genel seçimleridir.",
+                "1957 genel seçimleridir."
+              ],
+              "dogru": "1950 genel seçimleridir."
             },
             {
               "on": "Demokrat Parti döneminde karayollarına ağırlık verilip demiryollarının ihmal edilmesine dayanak oluşturan rapor hangisidir?",
               "arka": "Hilts Raporu'dur. Bu dönemde Marshall yardımlarıyla traktör ve modern tarım aletlerinin sayısı da hızla artmıştır.",
               "startSec": 6000,
               "distractors": [
-                "Albert Malche Raporu",
-                "Sandler Raporu",
-                "Elifba Raporu"
-              ]
+                "Thornburg Raporu'dur.",
+                "Kemmerer Raporu'dur.",
+                "Marshall Raporu'dur."
+              ],
+              "dogru": "Hilts Raporu'dur."
             },
             {
               "on": "Demokrat Parti döneminde Atatürk'ün naaşının Etnografya Müzesi'nden Rasattepe'deki Anıtkabir'e nakledildiği Anıtkabir projesinin mimarları kimlerdir?",
               "arka": "Prof. Dr. Emin Halit Onat ve Doç. Dr. Orhan Arda'dır. Naaş 1953 yılında yapımı tamamlanan Anıtkabir'e nakledilmiştir.",
               "startSec": 5754,
               "distractors": [
-                "Mimar Kemalettin ve Vedat Tek",
-                "Ali Talat Bey ve Sedad Hakkı Eldem",
-                "Heinrich Krippel ve Pietro Canonica"
-              ]
+                "Prof. Dr. Emin Halit Onat ve Doç. Dr. Seyfi Arkan'dır.",
+                "Prof. Dr. Sedad Hakkı Eldem ve Doç. Dr. Orhan Arda'dır.",
+                "Prof. Dr. Vedat Tek ve Doç. Dr. Orhan Arda'dır."
+              ],
+              "dogru": "Prof. Dr. Emin Halit Onat ve Doç. Dr. Orhan Arda'dır."
             },
             {
               "on": "6-7 Eylül 1955 Olayları sırasında İstanbul ve Marmara'daki Rumlara yönelik saldırılar üzerine dönemin İçişleri Bakanı Namık Gedik hangi ifadeyi kullanmıştır?",
               "arka": "\"Mozaik çatladı\" ifadesini kullanmıştır. Olaylar Selanik'te Atatürk'ün evinin bombalandığı yönündeki haber üzerine çıkmış ve azınlıkların göçüne yol açmıştır.",
               "startSec": 6251,
               "distractors": [
-                "\"Demokrasinin Sakarya Zaferi\"",
-                "\"Yurtta sulh, cihanda sulh\"",
-                "\"Batı kafasıyla otomobil yaptınız\""
-              ]
+                "\"Millet birdir\" ifadesini kullanmıştır.",
+                "\"Biz bir bütünüz\" ifadesini kullanmıştır.",
+                "\"Mozaik çatlamadı\" ifadesini kullanmıştır."
+              ],
+              "dogru": "\"Mozaik çatladı\" ifadesini kullanmıştır."
             },
             {
               "on": "Demokrat Parti döneminde 1957 sonrasında iktidar tarafından kurularak halk arasında siyasi kutuplaşmaya yol açan oluşumun adı nedir?",
               "arka": "Vatan Cephesi'dir. Bu dönemde muhalefetle gerilim tırmanmış ve 1958'de ilk kez IMF ile anlaşma yapılmıştır.",
               "startSec": 6382,
               "distractors": [
-                "Müstakil Grup",
-                "Hürriyet Misakı",
-                "Milli Birlik Komitesi"
-              ]
+                "Millet Cephesi'dir.",
+                "Hürriyet Cephesi'dir.",
+                "Memleket Cephesi'dir."
+              ],
+              "dogru": "Vatan Cephesi'dir."
             },
             {
               "on": "1960 askeri darbesini gerçekleştiren, DP'yi kapatan ve 1961 Anayasası'nı hazırlatan 38 alt rütbeli subayın oluşturduğu yapının adı nedir?",
               "arka": "Milli Birlik Komitesi'dir (MBK). Darbe sonucunda 1924 Anayasası yürürlükten kalkmış ve Celal Bayar yerine Cemal Gürsel 4. Cumhurbaşkanı olmuştur.",
               "startSec": 6594,
               "distractors": [
-                "Yüksek Seçim Kurulu",
-                "Vatan Cephesi",
-                "Müstakil Grup"
-              ]
+                "Milli Güvenlik Konseyi'dir (MGK).",
+                "Milli Mücadele Kurulu'dur.",
+                "Devrim Komitesi'dir."
+              ],
+              "dogru": "Milli Birlik Komitesi'dir (MBK)."
             },
             {
               "on": "1960 darbesi sonrasında Yassıada'da yargılanarak idam edilen üç Demokrat Partili devlet adamı kimlerdir?",
               "arka": "Adnan Menderes, Fatin Rüştü Zorlu ve Hasan Polatkan'dır. Celal Bayar ise idam cezası almasına rağmen yaşı ve Milli Mücadele katkıları nedeniyle idam edilmemiştir.",
               "startSec": 6567,
               "distractors": [
-                "Celal Bayar, Refik Koraltan ve Fuat Köprülü",
-                "Hasan Saka, Namık Gedik ve Tahsin Yazıcı",
-                "Adnan Menderes, Celal Bayar ve Refik Koraltan"
-              ]
+                "Adnan Menderes, Celal Bayar ve Fatin Rüştü Zorlu'dur.",
+                "Adnan Menderes, Hasan Polatkan ve Refik Koraltan'dır.",
+                "Celal Bayar, Fatin Rüştü Zorlu ve Hasan Polatkan'dır."
+              ],
+              "dogru": "Adnan Menderes, Fatin Rüştü Zorlu ve Hasan Polatkan'dır."
             },
             {
               "on": "Demokrat Parti döneminde kurulan dört üniversite hangileridir?",
               "arka": "ODTÜ, Karadeniz Teknik Üniversitesi (KTÜ), Ege Üniversitesi ve Erzurum Atatürk Üniversitesi'dir.",
               "startSec": 7056,
               "distractors": [
-                "İTÜ, Ankara Üniversitesi, Boğaziçi Üniversitesi ve Gazi Üniversitesi",
-                "İstanbul Üniversitesi, Ankara Hukuk Mektebi, Gazi Eğitim Enstitüsü ve Dil ve Tarih-Coğrafya Fakültesi",
-                "Hacettepe Üniversitesi, Anadolu Üniversitesi, Dokuz Eylül Üniversitesi ve Çukurova Üniversitesi"
-              ]
+                "ODTÜ, Hacettepe Üniversitesi, Ege Üniversitesi ve Ankara Üniversitesi'dir.",
+                "Karadeniz Teknik Üniversitesi, Boğaziçi Üniversitesi, Ege Üniversitesi ve Erzurum Atatürk Üniversitesi'dir.",
+                "ODTÜ, Karadeniz Teknik Üniversitesi, Hacettepe Üniversitesi ve Ankara Üniversitesi'dir."
+              ],
+              "dogru": "ODTÜ, Karadeniz Teknik Üniversitesi (KTÜ), Ege Üniversitesi ve Erzurum Atatürk Üniversitesi'dir."
             },
             {
               "on": "Necmettin Erbakan'ın Devlet Su İşleri için derin kuyu su pompaları üretmek üzere başlattığı ancak ABD rekabeti sonrası adı Pancar Motor'a dönüşen proje hangisidir?",
               "arka": "Gümüş Motor Projesi'dir. Yerli üretim hedeflenen bu proje dış rekabet ve şirket devri sonucu orijinal amacından uzaklaşmıştır.",
               "startSec": 6944,
               "distractors": [
-                "Devrim Arabaları Projesi",
-                "Çakmak Hattı Projesi",
-                "Harika Çocuklar Projesi"
-              ]
+                "Pancar Motor Projesi'dir.",
+                "Devrim Motor Projesi'dir.",
+                "Anadolu Motor Projesi'dir."
+              ],
+              "dogru": "Gümüş Motor Projesi'dir."
             },
             {
               "on": "1961'de Eskişehir'de üretilen ilk yerli otomobil Devrim'in benzin bittiği için 100 metre sonra durması üzerine Cemal Gürsel hangi sözü söylemiştir?",
               "arka": "\"Batı kafasıyla otomobil yaptınız ancak Doğu kafasıyla benzin koymayı unuttunuz\" demiştir. Basında \"Devrim yolda kaldı\" manşetleri atılmış ve seri üretime geçilememiştir.",
               "startSec": 7208,
               "distractors": [
-                "\"İstikbal göklerdedir\"",
-                "\"Demokrasinin Sakarya Zaferi\"",
-                "\"Mozaik çatladı\""
-              ]
+                "\"Doğu kafasıyla otomobil yaptınız ancak Batı kafasıyla benzin koymayı unuttunuz\" demiştir.",
+                "\"Yerli otomobilimiz bu millete hayırlı olsun\" demiştir.",
+                "\"Yerli otomobil için ABD'den teknik destek almalıydınız\" demiştir."
+              ],
+              "dogru": "\"Batı kafasıyla otomobil yaptınız ancak Doğu kafasıyla benzin koymayı unuttunuz\" demiştir."
             },
             {
               "on": "Soğuk Savaş döneminde Türkiye'de ilk televizyon yayını hangi üniversite tarafından yapılmıştır?",
               "arka": "İstanbul Teknik Üniversitesi (İTÜ) tarafından yapılmıştır. Aynı dönemde Ankara'da ebe-hemşirelik okulları ve Verem Savaş Dispanserleri açılmıştır.",
               "startSec": 7583,
               "distractors": [
-                "Orta Doğu Teknik Üniversitesi (ODTÜ)",
-                "Ankara Üniversitesi",
-                "Ege Üniversitesi"
-              ]
+                "Ankara Üniversitesi tarafından yapılmıştır.",
+                "Orta Doğu Teknik Üniversitesi (ODTÜ) tarafından yapılmıştır.",
+                "İstanbul Üniversitesi tarafından yapılmıştır."
+              ],
+              "dogru": "İstanbul Teknik Üniversitesi (İTÜ) tarafından yapılmıştır."
             },
             {
               "on": "İdil Biret ve Suna Kan gibi üstün yetenekli çocukların müzik eğitimi için yurt dışına gönderilmesini sağlayan kanun hangisidir?",
               "arka": "Harika Çocuklar Yasası'dır. Aynı dönemde sinemada Safa Önal 395 senaryosu filme çevrilerek Guinness Rekorlar Kitabı'na girmiştir.",
               "startSec": 7540,
               "distractors": [
-                "Tevhid-i Tedrisat Kanunu",
-                "Maarif Teşkilatı Hakkında Kanun",
-                "5816 Sayılı Kanun"
-              ]
+                "Üstün Yetenekliler Kanunu'dur.",
+                "Dahi Çocuklar Kanunu'dur.",
+                "Yetenek Eğitimi Kanunu'dur."
+              ],
+              "dogru": "Harika Çocuklar Yasası'dır."
             },
             {
               "on": "Muhsin Ertuğrul tarafından çekilen ilk renkli Türk filmi hangisidir?",
               "arka": "Halıcı Kız'dır. Aynı dönemde Kanun Namına ve Susuz Yaz filmleri de Türk sinemasında öne çıkmıştır.",
               "startSec": 7519,
               "distractors": [
-                "Susuz Yaz",
-                "Kanun Namına",
-                "Turist Ömer Uzayda"
-              ]
+                "Bir Millet Uyanıyor'dur.",
+                "Ateşten Gömlek'tir.",
+                "Leblebici Horhor'dur."
+              ],
+              "dogru": "Halıcı Kız'dır."
             },
             {
               "on": "1957 yılında SSCB'nin uzaya fırlatarak uzay yarışını başlattığı dünyanın ilk yapay uydusunun adı nedir?",
               "arka": "Sputnik 1'dir. Bu gelişmeye karşılık ABD 1958 yılında NASA'yı kurmuştur.",
               "startSec": 7872,
               "distractors": [
-                "ENIAC",
-                "Apollo 11",
-                "Explorer 1"
-              ]
+                "Vostok 1'dir.",
+                "Explorer 1'dir.",
+                "Luna 1'dir."
+              ],
+              "dogru": "Sputnik 1'dir."
             }
           ]
         },
@@ -14819,280 +14988,308 @@ window.AGS_DATA = {
               "arka": "John F. Kennedy ve Nikita Kruşçev arasındadır. Bu görüşme ile Soğuk Savaş'ın en sert yıllarının ardından iki blok arasında ilk üst düzey temas sağlanmıştır.",
               "startSec": 882,
               "distractors": [
-                "Richard Nixon ve Leonid Brejnev",
-                "Harry Truman ve Joseph Stalin",
-                "Dwight Eisenhower ve Mihail Gorbaçov"
-              ]
+                "Lyndon Johnson ve Leonid Brejnev'dir.",
+                "John F. Kennedy ve Leonid Brejnev'dir.",
+                "Richard Nixon ve Nikita Kruşçev'dir."
+              ],
+              "dogru": "John F. Kennedy ve Nikita Kruşçev arasındadır."
             },
             {
               "on": "1955 yılında 24 ülkenin katılımıyla Endonezya'da toplanan ve Bağlantısızlar Hareketi'ni başlatan konferans hangisidir?",
               "arka": "Bandung Konferansı'dır. Bu konferansta Barış İçinde Bir Arada Yaşamanın 5 İlkesi benimsenmiştir.",
               "startSec": 593,
               "distractors": [
-                "Bali Konferansı",
-                "Belgrad Konferansı",
-                "Kahire Konferansı"
-              ]
+                "Bağlantısızlar Zirvesi'dir.",
+                "Cenova Konferansı'dır.",
+                "Havana Konferansı'dır."
+              ],
+              "dogru": "Bandung Konferansı'dır."
             },
             {
               "on": "Bağlantısızlar Hareketi'nin üç kurucu ülkesi ve kurucu liderleri sırasıyla kimlerdir?",
               "arka": "Yugoslavya (Tito), Hindistan (Nehru) ve Mısır (Cemal Abdülnasır)'dır. Bu üç devlet Doğu ve Batı bloklarının dışında kalarak 3. Dünya Ülkeleri olarak adlandırılmıştır.",
               "startSec": 661,
               "distractors": [
-                "Endonezya (Sukarno), Çin (Mao) ve Küba (Castro)",
-                "Türkiye (Menderes), Irak (Faysal) ve İran (Pehlevi)",
-                "Cezayir (Bin Bella), Pakistan (Cinnah) ve Suriye (Esad)"
-              ]
+                "Yugoslavya (Tito), Çin (Mao) ve Mısır (Cemal Abdülnasır)'dır.",
+                "Yugoslavya (Tito), Hindistan (Nehru) ve Endonezya (Sukarno)'dur.",
+                "Hindistan (Nehru), Mısır (Cemal Abdülnasır) ve Çin (Çu Enlay)'dır."
+              ],
+              "dogru": "Yugoslavya (Tito), Hindistan (Nehru) ve Mısır (Cemal Abdülnasır)'dır."
             },
             {
               "on": "1970'lerin başında Japonya'daki bir masa tenisi turnuvası sonrasında Çin ile ABD'yi birbirine yakınlaştıran ve Çin'in BM'ye geri dönmesini sağlayan diplomasi türü nedir?",
               "arka": "Ping-Pong Diplomasisi'dir. Çin'in ABD'li masa tenisi sporcularını Pekin'e davet etmesiyle iki ülke arasındaki buzlar erimiştir.",
               "startSec": 1192,
               "distractors": [
-                "Mekik Diplomasisi",
-                "Üçgen Diplomasi",
-                "Açık Kapı Politikası"
-              ]
+                "Satranç Diplomasisi'dir.",
+                "Mekik Diplomasisi'dir.",
+                "Tenis Diplomasisi'dir."
+              ],
+              "dogru": "Ping-Pong Diplomasisi'dir."
             },
             {
               "on": "1972'de Moskova'da imzalanan SALT 1 başarılı olmasına rağmen SALT 2 Antlaşması'nın Amerikan Senatosu tarafından onaylanmamasının temel nedeni nedir?",
               "arka": "SSCB'nin 1979 yılında Afganistan'ı işgal etmesidir. ABD bu işgali dünyanın yeniden ateşe verilmesi olarak değerlendirip antlaşmayı onaylamamıştır.",
               "startSec": 1435,
               "distractors": [
-                "Küba'ya nükleer füze yerleştirilmesi",
-                "Berlin Duvarı'nın inşa edilmesi",
-                "Kore Savaşı'nın başlaması"
-              ]
+                "SSCB'nin 1968 yılında Prag'ı işgal etmesidir.",
+                "SSCB'nin 1962 yılında Küba'ya füze yerleştirmesidir.",
+                "ABD'nin 1975 yılında Vietnam'dan çekilmesidir."
+              ],
+              "dogru": "SSCB'nin 1979 yılında Afganistan'ı işgal etmesidir."
             },
             {
               "on": "1975 yılında iki blok ülkelerinin katılımıyla imzalanan ve günümüzdeki Avrupa Güvenlik ve İşbirliği Teşkilatı'nın (AGİT) temelini oluşturan belge hangisidir?",
               "arka": "Helsinki Nihai Senedi'dir. Bağlayıcı hükümleri olmasa da toprak bütünlüğüne saygı, iç işlerine karışmama ve temel hakların korunması ilkelerini içermektedir.",
               "startSec": 1569,
               "distractors": [
-                "Atlantik Bildirisi",
-                "Paris Şartı",
-                "Maastricht Antlaşması"
-              ]
+                "Belgrad Nihai Senedi'dir.",
+                "Paris Şartı'dır.",
+                "Madrid Belgesi'dir."
+              ],
+              "dogru": "Helsinki Nihai Senedi'dir."
             },
             {
               "on": "1 Mayıs 1960'ta ABD'ye ait bir casus uçağın Moskova yakınlarında SSCB tarafından düşürülmesi tarihe ne adla geçmiştir?",
               "arka": "U2 Casus Uçak Krizi olarak geçmiştir. Bu olay Yumuşama dönemine geçiş arifesinde iki süper güç arasındaki güvensizliği artırmıştır.",
               "startSec": 1803,
               "distractors": [
-                "Pearl Harbor Baskını",
-                "Sputnik Krizi",
-                "Kartal Hücumu"
-              ]
+                "Küba Casus Uçak Krizi olarak geçmiştir.",
+                "U2 Füze Krizi olarak geçmiştir.",
+                "Sputnik Krizi olarak geçmiştir."
+              ],
+              "dogru": "U2 Casus Uçak Krizi olarak geçmiştir."
             },
             {
               "on": "ABD'nin Küba'daki Fidel Castro rejimini devirmek için 17 Nisan 1961'de başlattığı ancak Castro'nun istihbaratla önceden öğrenip başarısızlığa uğrattığı harekat hangisidir?",
               "arka": "Domuzlar Körfezi Çıkarması'dır. Bu başarısız çıkarma sonrasında Castro güçlenmiş ve Küba SSCB'ye yaklaşmıştır.",
               "startSec": 1856,
               "distractors": [
-                "Normandiya Çıkarması",
-                "Barbarossa Harekatı",
-                "Yıldırım Harekatı"
-              ]
+                "Küba Füze Çıkarması'dır.",
+                "Overlord Harekatı'dır.",
+                "Havana Çıkarması'dır."
+              ],
+              "dogru": "Domuzlar Körfezi Çıkarması'dır."
             },
             {
               "on": "1962 Küba Krizi sırasında ABD'nin Türkiye'ye (İzmir'e) yerleştirdiği ve Türk halkının üzerindeki BRHM kodundan dolayı \"İbrahim füzeleri\" dediği füzelerin gerçek adı nedir?",
               "arka": "Jüpiter füzeleridir. Krizin çözümünde SSCB Küba'daki füzelerini, ABD ise Türkiye'deki Jüpiter füzelerini sökmüştür.",
               "startSec": 2057,
               "distractors": [
-                "Patriot füzeleri",
-                "S400 füzeleri",
-                "Skud füzeleri"
-              ]
+                "Atlas füzeleridir.",
+                "Polaris füzeleridir.",
+                "Thor füzeleridir."
+              ],
+              "dogru": "Jüpiter füzeleridir."
             },
             {
               "on": "Küba Füze Krizi sırasında ABD ve SSCB'nin karşı karşıya gelmesiyle dünyada \"nükleer savaşın eşiğinden dönülen gün\" olarak kabul edilen tarih hangisidir?",
               "arka": "27 Ekim 1962 tarihidir. 28 Ekim'de Kruşçev'in füzeleri sökeceğini açıklamasıyla nükleer savaş tehlikesi atlatılmıştır.",
               "startSec": 2667,
               "distractors": [
-                "1 Mayıs 1960",
-                "17 Nisan 1961",
-                "24 Ekim 1929"
-              ]
+                "16 Ekim 1962 tarihidir.",
+                "27 Eylül 1962 tarihidir.",
+                "28 Aralık 1962 tarihidir."
+              ],
+              "dogru": "27 Ekim 1962 tarihidir."
             },
             {
               "on": "Küba Füze Krizi'nin Türkiye açısından doğurduğu en önemli siyasi sonuç nedir?",
               "arka": "Türkiye'nin iki süper güç arasındaki pazarlıklarda ABD tarafından feda edilebileceğini anlamasıdır. ABD, Türkiye'ye danışmadan Jüpiter füzelerini sökme kararı almıştır.",
               "startSec": 2646,
               "distractors": [
-                "Türkiye'nin NATO üyeliğinden çıkarılması",
-                "Türkiye'nin Bağlantısızlar Hareketi'ne katılması",
-                "Türkiye'nin Varşova Paktı'na yaklaşması"
-              ]
+                "Türkiye'nin NATO'dan ayrılma kararı almasıdır.",
+                "Türkiye'nin SSCB ile ittifak kurmasıdır.",
+                "Türkiye'nin Küba'yı tanıması ve Castro rejimine destek vermesidir."
+              ],
+              "dogru": "Türkiye'nin iki süper güç arasındaki pazarlıklarda ABD tarafından feda edilebileceğini anlamasıdır."
             },
             {
               "on": "Vietnam, Cenevre Sözleşmesi'ne göre kaçıncı enlemden Kuzey ve Güney Vietnam olarak ikiye ayrılmıştır?",
               "arka": "17. enlemden ikiye ayrılmıştır. Kore ise 38. enlemden ikiye ayrılmıştır.",
               "startSec": 2782,
               "distractors": [
-                "38. enlemden",
-                "24. enlemden",
-                "45. enlemden"
-              ]
+                "38. enlemden ikiye ayrılmıştır.",
+                "20. enlemden ikiye ayrılmıştır.",
+                "23. enlemden ikiye ayrılmıştır."
+              ],
+              "dogru": "17. enlemden ikiye ayrılmıştır."
             },
             {
               "on": "Vietnam Savaşı sırasında \"Vietkonglar bana bir kötülük yapmadı ki ben onlarla neden savaşayım\" diyerek askere gitmeyi reddeden ve madalyaları elinden alınan ünlü boksör kimdir?",
               "arka": "Muhammed Ali'dir (gerçek adı Cassius Clay). Askerliği reddettiği için 5 yıl hapse mahkum edilmiş ve hapishanede Müslüman olmuştur.",
               "startSec": 3333,
               "distractors": [
-                "Nelson Mandela",
-                "Malcolm X",
-                "Martin Luther King"
-              ]
+                "Mike Tyson'dır.",
+                "Joe Louis'tir.",
+                "Rocky Marciano'dur."
+              ],
+              "dogru": "Muhammed Ali'dir (gerçek adı Cassius Clay)."
             },
             {
               "on": "ABD Başkanı Richard Nixon'ın Vietnam Savaşı sırasında yayımladığı ve ABD'nin artık müttefiklerine kendi askerini göndermeyip yalnızca ekonomik ve askeri malzeme yardımı yapacağını açıkladığı doktrin hangisidir?",
               "arka": "Nixon Doktrini'dir. 1973'te imzalanan barışın ardından 1975'te Kuzey ve Güney birleşerek tek Vietnam Sosyalist Cumhuriyeti kurulmuştur.",
               "startSec": 4013,
               "distractors": [
-                "Truman Doktrini",
-                "Eisenhower Doktrini",
-                "Monroe Doktrini"
-              ]
+                "Truman Doktrini'dir.",
+                "Eisenhower Doktrini'dir.",
+                "Brejnev Doktrini'dir."
+              ],
+              "dogru": "Nixon Doktrini'dir."
             },
             {
               "on": "SSCB'nin 1979 yılında Afganistan'ı işgal etmesi üzerine Türkiye dahil birçok ülkenin boykot ederek katılmadığı uluslararası spor organizasyonu hangisidir?",
               "arka": "1980 Moskova Olimpiyatları'dır. Aynı işgal ABD'nin SALT 2 Antlaşması'nı onaylamaktan vazgeçmesine de neden olmuştur.",
               "startSec": 5329,
               "distractors": [
-                "1964 Tokyo Olimpiyatları",
-                "1974 İzmir Akdeniz Oyunları",
-                "1976 Montreal Olimpiyatları"
-              ]
+                "1976 Montreal Olimpiyatları'dır.",
+                "1984 Los Angeles Olimpiyatları'dır.",
+                "1972 Münih Olimpiyatları'dır."
+              ],
+              "dogru": "1980 Moskova Olimpiyatları'dır."
             },
             {
               "on": "1969 yılında Michael Rohan adlı bir Hristiyanın Mescid-i Aksa'yı kundaklama girişimi üzerine İslam Zirvesi'nde İslam Konferansı Örgütü adıyla kurulan kuruluşun 2012'deki yeni adı nedir?",
               "arka": "İslam İşbirliği Teşkilatı'dır (İİT). Kuruluşun 2005-2014 yılları arasındaki genel sekreterliğini Ekmeleddin İhsanoğlu yürütmüştür.",
               "startSec": 5429,
               "distractors": [
-                "Arap Birliği",
-                "Bağlantısızlar Hareketi",
-                "Avrupa Konseyi"
-              ]
+                "Arap Birliği'dir.",
+                "Birleşik Arap Cumhuriyeti'dir.",
+                "İslam Kalkınma Teşkilatı'dır."
+              ],
+              "dogru": "İslam İşbirliği Teşkilatı'dır (İİT)."
             },
             {
               "on": "1960 yılında petrol fiyatlarını yükseltmek amacıyla kurulan OPEC'in beş kurucu ülkesi hangileridir?",
               "arka": "Suudi Arabistan, Irak, Kuveyt, İran ve Venezuela'dır. İran ve Venezuela Arap ülkesi olmadıkları için Arap ülkelerinin kurduğu OAPEC içinde yer almazlar.",
               "startSec": 5618,
               "distractors": [
-                "Suudi Arabistan, Mısır, Suriye, Ürdün ve Lübnan",
-                "Irak, Katar, Birleşik Arap Emirlikleri, Nijerya ve Libya",
-                "İran, Türkiye, Azerbaycan, Rusya ve Cezayir"
-              ]
+                "Suudi Arabistan, Irak, Kuveyt, İran ve Libya'dır.",
+                "Suudi Arabistan, Irak, Kuveyt, İran ve Cezayir'dir.",
+                "Suudi Arabistan, Irak, Katar, Mısır ve Venezuela'dır."
+              ],
+              "dogru": "Suudi Arabistan, Irak, Kuveyt, İran ve Venezuela'dır."
             },
             {
               "on": "1973 Petrol Krizi sonrasında petrol temini ve uluslararası kullanımda işbirliğini sağlamak amacıyla kurulan uluslararası kuruluş hangisidir?",
               "arka": "Uluslararası Enerji Ajansı'dır (IEA). Kriz, 1973 Arap-İsrail Savaşı sırasında Arap ülkelerinin petrol fiyatlarını artırmasıyla ortaya çıkmıştır.",
               "startSec": 5710,
               "distractors": [
-                "OAPEC",
-                "AGİT",
-                "IMF"
-              ]
+                "OPEC'tir.",
+                "OECD'dir.",
+                "Dünya Enerji Konseyi'dir."
+              ],
+              "dogru": "Uluslararası Enerji Ajansı'dır (IEA)."
             },
             {
               "on": "1968 yılında Irak'ta yönetimi ele geçiren ve kelime anlamı \"yeniden doğuş\" olan Arap sosyalizmi yanlısı siyasi parti hangisidir?",
               "arka": "Baas Partisi'dir. Saddam Hüseyin 1979'da darbeyle bu partinin ve Irak yönetiminin başına geçmiştir.",
               "startSec": 6372,
               "distractors": [
-                "El-Fetih",
-                "Hamas",
-                "Enosis"
-              ]
+                "Nasırcı Parti'dir.",
+                "Hizbullah Partisi'dir.",
+                "Müslüman Kardeşler Partisi'dir."
+              ],
+              "dogru": "Baas Partisi'dir."
             },
             {
               "on": "1978-1979 yıllarında İran'da Pehlevi hanedanlığının yıkılmasının ardından sürgünden dönerek İran İslam Cumhuriyeti'ni kuran lider kimdir?",
               "arka": "Ayetullah Humeyni'dir. Humeyni'nin vefat etmesi, 1980-1988 yılları arasında 8 yıl süren İran-Irak Savaşı'nın sona ermesinde etkili olmuştur.",
               "startSec": 6514,
               "distractors": [
-                "Saddam Hüseyin",
-                "Yaser Arafat",
-                "Cemal Abdülnasır"
-              ]
+                "Muhammed Musaddık'tır.",
+                "Ali Hamaney'dir.",
+                "Ebülhasan Beni Sadr'dır."
+              ],
+              "dogru": "Ayetullah Humeyni'dir."
             },
             {
               "on": "İran-Irak Savaşı sırasında Saddam Hüseyin'in İran'a yardım ettiği gerekçesiyle yaklaşık 5.000 Kürt sivili kimyasal gazla öldürdüğü olay tarihe ne adla geçmiştir?",
               "arka": "Halepçe Katliamı olarak geçmiştir. Bu savaş sonucunda iki ülkeden toplam yaklaşık 1,5 milyon insan hayatını kaybetmiştir.",
               "startSec": 6582,
               "distractors": [
-                "Setif Katliamı",
-                "Hocalı Katliamı",
-                "Srebrenitsa Katliamı"
-              ]
+                "Sabra ve Şatilla Katliamı olarak geçmiştir.",
+                "Kerbela Katliamı olarak geçmiştir.",
+                "Enfal Katliamı olarak geçmiştir."
+              ],
+              "dogru": "Halepçe Katliamı olarak geçmiştir."
             },
             {
               "on": "İran-Irak Savaşı'nda ABD'nin görünüşte Irak'ı desteklemesine rağmen aynı anda İran'a da gizlice silah sattığının ortaya çıkmasıyla yaşanan skandalın adı nedir?",
               "arka": "İran-Gate Skandalı'dır. Yargılamada sadece Yarbay Oliver North mahkum olmuş, ABD Başkanı Reagan suçsuz bulunmuştur.",
               "startSec": 6800,
               "distractors": [
-                "Watergate Skandalı",
-                "Domuzlar Körfezi Skandalı",
-                "Balfour Skandalı"
-              ]
+                "Watergate Skandalı'dır.",
+                "Kontra Skandalı'dır.",
+                "Lockheed Skandalı'dır."
+              ],
+              "dogru": "İran-Gate Skandalı'dır."
             },
             {
               "on": "İran-Irak Savaşı'nın yarattığı ekonomik zararları telafi etmek isteyen Saddam Hüseyin'in hangi ülkeye saldırması 1. Körfez Krizi'ni başlatmıştır?",
               "arka": "Kuveyt'e saldırması 1. Körfez Krizi'ni başlatmıştır. Bunun üzerine ABD öncülüğündeki güçler Irak'ı Kuveyt'ten çıkarmış ve bölgeye yerleşmiştir.",
               "startSec": 6769,
               "distractors": [
-                "Suudi Arabistan'a",
-                "Suriye'ye",
-                "Ürdün'e"
-              ]
+                "İran'a saldırması 1. Körfez Krizi'ni başlatmıştır.",
+                "Suudi Arabistan'a saldırması 1. Körfez Krizi'ni başlatmıştır.",
+                "Kuzey Kore'ye saldırması 1. Körfez Krizi'ni başlatmıştır."
+              ],
+              "dogru": "Kuveyt'e saldırması 1. Körfez Krizi'ni başlatmıştır."
             },
             {
               "on": "1987 yılında Filistinlilerin İsrail işgaline karşı taş ve sapanlarla başlattığı ve kelime anlamı \"uyanış\" olan direniş hareketine ne ad verilir?",
               "arka": "İntifada adı verilir. Bu hareketin yanı sıra FKÖ, El-Nakba, Kral Fahd Planı, Reagan Planı, Madrid ve Annapolis toplantıları Filistin sorunu ile ilgilidir.",
               "startSec": 6985,
               "distractors": [
-                "Enosis",
-                "Akritas",
-                "Müridizm"
-              ]
+                "Nakba adı verilir.",
+                "El-Fetih adı verilir.",
+                "Cihad adı verilir."
+              ],
+              "dogru": "İntifada adı verilir."
             },
             {
               "on": "ABD'nin Alabama eyaletinde bir otobüste beyazların oturduğu yere oturup yerinden kalkmayı reddederek Afro-Amerikan Sivil Hareketi'ni başlatan kadın kimdir?",
               "arka": "Rosa Parks'tır. Bu olayın ardından Martin Luther King ve Malcolm X öncülüğünde siyahi hakları mücadelesi büyümüştür.",
               "startSec": 7376,
               "distractors": [
-                "Eleanor Roosevelt",
-                "Cemile Buhayra",
-                "Margaret Thatcher"
-              ]
+                "Coretta Scott King'tir.",
+                "Angela Davis'tir.",
+                "Harriet Tubman'dır."
+              ],
+              "dogru": "Rosa Parks'tır."
             },
             {
               "on": "Afro-Amerikan Sivil Hareketi'nin Müslüman siyahiler kanadının önderi olan ve suikast sonucu öldürülen \"Malik el-Şahbaz\" adıyla da bilinen lider kimdir?",
               "arka": "Malcolm X'tir. Hristiyan siyahilerin önderi ise \"Bir hayalim var\" konuşmasıyla tanınan ve yine suikastle öldürülen Martin Luther King'tir.",
               "startSec": 7835,
               "distractors": [
-                "Nelson Mandela",
-                "Muhammed Ali",
-                "Barack Obama"
-              ]
+                "Martin Luther King'tir.",
+                "Muhammed Ali'dir.",
+                "Jesse Jackson'dır."
+              ],
+              "dogru": "Malcolm X'tir."
             },
             {
               "on": "Yumuşama döneminde dünyada canlı olarak yayınlanan ilk televizyon programı hangi organizasyondur?",
               "arka": "1964 Tokyo Olimpiyatları'dır. Bu döneme kadar televizyon yayınları canlı değil banttan yapılmaktaydı.",
               "startSec": 8459,
               "distractors": [
-                "1974 İzmir Akdeniz Oyunları",
-                "1980 Moskova Olimpiyatları",
-                "1969 Ay'a İniş Yayını"
-              ]
+                "1960 Roma Olimpiyatları'dır.",
+                "1968 Meksika Olimpiyatları'dır.",
+                "1952 Helsinki Olimpiyatları'dır."
+              ],
+              "dogru": "1964 Tokyo Olimpiyatları'dır."
             },
             {
               "on": "Yumuşama döneminde uzaya çıkan ilk insan, ilk uzay yürüyüşünü yapan kişi ve Aya iniş yapan ilk insan sırasıyla kimlerdir?",
               "arka": "Yuri Gagarin, Aleksey Leonov ve Neil Armstrong'dur. Aynı dönemde ilk kişisel bilgisayarlar üretilmiş ve günümüz internetinin temeli olan ARPANET bulunmuştur.",
               "startSec": 8492,
               "distractors": [
-                "Aleksey Leonov, Neil Armstrong ve Yuri Gagarin",
-                "Neil Armstrong, Yuri Gagarin ve Aleksey Leonov",
-                "Yuri Gagarin, Buzz Aldrin ve Michael Collins"
-              ]
+                "Aleksey Leonov, Yuri Gagarin ve Neil Armstrong'dur.",
+                "Yuri Gagarin, Buzz Aldrin ve Aleksey Leonov'dur.",
+                "Yuri Gagarin, Aleksey Leonov ve Buzz Aldrin'dir."
+              ],
+              "dogru": "Yuri Gagarin, Aleksey Leonov ve Neil Armstrong'dur."
             }
           ]
         },
@@ -15108,280 +15305,308 @@ window.AGS_DATA = {
               "arka": "EOKA'dır. Önce İngilizleri adadan kovmak, ardından Türkleri yok ederek adayı Yunanistan'a bağlamak amacıyla kurulmuş ve daha sonra İngiltere'den destek alınca EOKA-B adını almıştır.",
               "startSec": 493,
               "distractors": [
-                "ASALA",
-                "Akritas",
-                "TMT"
-              ]
+                "ENOSİS'tir.",
+                "TMT'dir.",
+                "PKK'dır."
+              ],
+              "dogru": "EOKA'dır."
             },
             {
               "on": "Rum terör örgütü EOKA'nın Kıbrıs'ı Yunanistan'a ilhak etme düşüncesine verilen isim nedir?",
               "arka": "Enosis'tir. Eskiden Megali İdea olarak da adlandırılan bu fikir, adadaki Türk varlığını ortadan kaldırarak Yunanistan ile birleşmeyi hedefler.",
               "startSec": 4592,
               "distractors": [
-                "Taksim",
-                "NOTAM",
-                "4T Planı"
-              ]
+                "EOKA'dır.",
+                "Akritas'tır.",
+                "Taksim'dir."
+              ],
+              "dogru": "Enosis'tir."
             },
             {
               "on": "Kıbrıs'ta EOKA'ya karşı 1955 yılında kurulan ve \"Var olmak lazımsa kan akıtmamak niye\" sloganının kısaltması olan Türk direniş teşkilatı hangisidir?",
               "arka": "Volkan Teşkilatı'dır. Bu teşkilatın ardından 1958 yılında Türk Mukavemet Teşkilatı (TMT) kurulmuştur.",
               "startSec": 562,
               "distractors": [
-                "Türk Mukavemet Teşkilatı",
-                "Milli Birlik Komitesi",
-                "Devekuşu Kabare"
-              ]
+                "Türk Mukavemet Teşkilatı'dır (TMT).",
+                "Bozkurt Teşkilatı'dır.",
+                "Kıbrıs Türk Cemiyeti'dir."
+              ],
+              "dogru": "Volkan Teşkilatı'dır."
             },
             {
               "on": "1958 yılında Kıbrıs'ta Türkleri Rum terörüne karşı korumak amacıyla kurulan Türk Mukavemet Teşkilatı'nın (TMT) resmi kurucu başkanı kimdir?",
               "arka": "Rıza Vuruşkan'dır. Türk devleti tarafından görevlendirilen ve takma isim kullanan Vuruşkan ile birlikte Dr. Fazıl Küçük ve Rauf Denktaş da kurucular arasındadır.",
               "startSec": 691,
               "distractors": [
-                "Cengiz Topel",
-                "Nihat İlhan",
-                "Nikos Sampson"
-              ]
+                "Cengiz Topel'dir.",
+                "Fazıl Küçük'tür.",
+                "Rauf Denktaş'tır."
+              ],
+              "dogru": "Rıza Vuruşkan'dır."
             },
             {
               "on": "1959 Zürih ve Londra Antlaşmaları sonrasında 1960 yılında kurulan Kıbrıs Cumhuriyeti'nin ilk Cumhurbaşkanı ve ilk Türk Cumhurbaşkanı Yardımcısı sırasıyla kimlerdir?",
               "arka": "Cumhurbaşkanı III. Makarios, Cumhurbaşkanı Yardımcısı ise Dr. Fazıl Küçük'tür. Rauf Denktaş daha sonra 1975'te Kıbrıs Türk Federe Devleti ve 1983'te KKTC'nin başkanı olmuştur.",
               "startSec": 925,
               "distractors": [
-                "Nikos Sampson ve Rauf Denktaş",
-                "Kofi Annan ve Adnan Menderes",
-                "III. Makarios ve Turan Güneş"
-              ]
+                "Cumhurbaşkanı Rauf Denktaş, Cumhurbaşkanı Yardımcısı ise III. Makarios'tur.",
+                "Cumhurbaşkanı Dr. Fazıl Küçük, Cumhurbaşkanı Yardımcısı ise III. Makarios'tur.",
+                "Cumhurbaşkanı III. Makarios, Cumhurbaşkanı Yardımcısı ise Rauf Denktaş'tır."
+              ],
+              "dogru": "Cumhurbaşkanı III. Makarios, Cumhurbaşkanı Yardımcısı ise Dr. Fazıl Küçük'tür."
             },
             {
               "on": "21-27 Aralık 1963 tarihlerinde Kıbrıs'ta 103 Türk köyünün basıldığı ve Alay Tabip Binbaşı Nihat İlhan'ın eşi ile üç çocuğunun küvette katledildiği olay tarihe ne adla geçmiştir?",
               "arka": "Kanlı Noel olarak geçmiştir. Nihat İlhan'ın eşi Mürvet Hanım ve üç çocuğunun şehit edildiği ev bugün Barbarlık Müzesi olarak sergilenmektedir.",
               "startSec": 1052,
               "distractors": [
-                "Akritas Baskını",
-                "Kristal Gece",
-                "Kanlı Pazar"
-              ]
+                "Kanlı Cuma olarak geçmiştir.",
+                "Kanlı Pazar olarak geçmiştir.",
+                "Kara Noel olarak geçmiştir."
+              ],
+              "dogru": "Kanlı Noel olarak geçmiştir."
             },
             {
               "on": "1963 Kanlı Noel olayları sonrasında İngiliz bir generalin Lefkoşa'yı ikiye ayırmak için çizdiği sınıra ne ad verilmiştir?",
               "arka": "Yeşil Hat adı verilmiştir. Musul sorunuyla ilgili olan Brüksel Hattı ile karıştırılmamalıdır.",
               "startSec": 1271,
               "distractors": [
-                "Brüksel Hattı",
-                "Çakmak Hattı",
-                "FIR Hattı"
-              ]
+                "Mavi Hat adı verilmiştir.",
+                "Atatürk Hattı adı verilmiştir.",
+                "Attila Hattı adı verilmiştir."
+              ],
+              "dogru": "Yeşil Hat adı verilmiştir."
             },
             {
               "on": "1964 yılında Kıbrıs üzerinde uyarı uçuşu yaparken uçağı Rum uçaksavarları tarafından düşürülen ve esir alındıktan sonra işkenceyle şehit edilen Türk pilot kimdir?",
               "arka": "Cengiz Topel'dir. Bu olay Türkiye'de büyük infial yaratmış ve Türkiye adaya müdahale hazırlığına girişmiştir.",
               "startSec": 1312,
               "distractors": [
-                "Vecihi Hürkuş",
-                "Bahadır Demir",
-                "Mehmet Baydar"
-              ]
+                "Nihat İlhan'dır.",
+                "Fethi Gürcan'dır.",
+                "Hasan Aktaş'tır."
+              ],
+              "dogru": "Cengiz Topel'dir."
             },
             {
               "on": "Türkiye'nin 1964'te Kıbrıs'a müdahale etme kararı alması üzerine Başbakan İsmet İnönü'ye ABD silahlarının izinsiz kullanamayacağını bildiren mektubu gönderen ABD Başkanı kimdir?",
               "arka": "Lyndon B. Johnson'dır. \"Sayın Bay Başbakan\" hitabıyla başlayan bu mektup tarihe Johnson Mektubu olarak geçmiş ve müdahalenin ertelenmesine yol açmıştır.",
               "startSec": 1422,
               "distractors": [
-                "Harry Truman",
-                "Dwight Eisenhower",
-                "Richard Nixon"
-              ]
+                "Dwight D. Eisenhower'dır.",
+                "John F. Kennedy'dir.",
+                "Richard Nixon'dır."
+              ],
+              "dogru": "Lyndon B. Johnson'dır."
             },
             {
               "on": "1966 yılında Yunan Patris gazetesinde yayımlanan ve Kıbrıs'taki tüm Türklerin bir gecede imha edilmesini öngören gizli plan hangisidir?",
               "arka": "Akritas Planı'dır. Akritasçılar bu planı hayata geçirebilmek için Makarios'a baskı yaparak anayasadaki 13 maddeyi değiştirmek istemiştir.",
               "startSec": 1609,
               "distractors": [
-                "Macmillan Planı",
-                "Annan Planı",
-                "4T Planı"
-              ]
+                "Megali İdea Planı'dır.",
+                "Orfeus Planı'dır.",
+                "Atlas Planı'dır."
+              ],
+              "dogru": "Akritas Planı'dır."
             },
             {
               "on": "1974 yılında Kıbrıs'ta Cumhurbaşkanı Makarios'u darbeyle devirerek Türkiye'nin Kıbrıs Barış Harekatı'nı başlatmasına neden olan EOKA lideri kimdir?",
               "arka": "Nikos Sampson'dır. Bir terör örgütü liderinin yönetime el koyması üzerine garantör devlet Türkiye müdahale kararı almıştır.",
               "startSec": 1692,
               "distractors": [
-                "Solomos Solomou",
-                "III. Makarios",
-                "Kofi Annan"
-              ]
+                "Georgios Grivas'tır.",
+                "Dimitrios İoannidis'tir.",
+                "Spyros Kiprianu'dur."
+              ],
+              "dogru": "Nikos Sampson'dır."
             },
             {
               "on": "1974 Kıbrıs Barış Harekatı gerçekleştirildiği sırada Türkiye'nin Cumhurbaşkanı, Başbakanı ve Başbakan Yardımcısı sırasıyla kimlerdir?",
               "arka": "Cumhurbaşkanı Fahri Korutürk, Başbakan Bülent Ecevit ve Başbakan Yardımcısı Necmettin Erbakan'dır. Harekat, CHP ve MSP koalisyon hükümeti döneminde yapılmıştır.",
               "startSec": 1750,
               "distractors": [
-                "Celal Bayar, Adnan Menderes ve Fatin Rüştü Zorlu",
-                "Cemal Gürsel, İsmet İnönü ve Süleyman Demirel",
-                "Kenan Evren, Bülent Ulusu ve Turgut Özal"
-              ]
+                "Cumhurbaşkanı Cevdet Sunay, Başbakan Süleyman Demirel ve Başbakan Yardımcısı Necmettin Erbakan'dır.",
+                "Cumhurbaşkanı Fahri Korutürk, Başbakan Süleyman Demirel ve Başbakan Yardımcısı Alparslan Türkeş'tir.",
+                "Cumhurbaşkanı Fahri Korutürk, Başbakan Nihat Erim ve Başbakan Yardımcısı Necmettin Erbakan'dır."
+              ],
+              "dogru": "Cumhurbaşkanı Fahri Korutürk, Başbakan Bülent Ecevit ve Başbakan Yardımcısı Necmettin Erbakan'dır."
             },
             {
               "on": "1974 Kıbrıs Barış Harekatı'nın parolası olan \"Ayşe tatile çıksın\" ifadesindeki Ayşe kimin kızının adıdır?",
               "arka": "Dönemin Dışişleri Bakanı Turan Güneş'in kızının adıdır. 1. ve 2. Kıbrıs Barış Harekatları arasındaki görüşmeler Cenevre Konferansı'nda yapılmıştır.",
               "startSec": 3032,
               "distractors": [
-                "Başbakan Bülent Ecevit",
-                "Başbakan Yardımcısı Necmettin Erbakan",
-                "Cumhurbaşkanı Fahri Korutürk"
-              ]
+                "Dönemin Başbakanı Bülent Ecevit'in kızının adıdır.",
+                "Dönemin Genelkurmay Başkanı Semih Sancar'ın kızının adıdır.",
+                "Dönemin Cumhurbaşkanı Fahri Korutürk'ün kızının adıdır."
+              ],
+              "dogru": "Dönemin Dışişleri Bakanı Turan Güneş'in kızının adıdır."
             },
             {
               "on": "Kıbrıs Barış Harekatı'nın ardından 1975-1978 yılları arasında Türkiye'ye silah ve ekonomi ambargosu uygulayan devlet hangisidir?",
               "arka": "ABD'dir. Bu ambargo Türkiye'de 1975-1979 yılları arasında ağır ekonomik sıkıntılara, tüp ve gaz yağı kuyruklarına yol açmıştır.",
               "startSec": 3137,
               "distractors": [
-                "İngiltere",
-                "Fransa",
-                "SSCB"
-              ]
+                "İngiltere'dir.",
+                "Yunanistan'dır.",
+                "SSCB'dir."
+              ],
+              "dogru": "ABD'dir."
             },
             {
               "on": "1975 yılında kurulan Kıbrıs Türk Federe Devleti'nin başkanı ve 1983 yılında kurulan KKTC'nin ilk Cumhurbaşkanı olan lider kimdir?",
               "arka": "Rauf Denktaş'tır. 1924 Kıbrıs doğumlu olan Denktaş, 1958'de TMT'nin kurucuları arasında da yer almıştır.",
               "startSec": 2186,
               "distractors": [
-                "Dr. Fazıl Küçük",
-                "Turan Güneş",
-                "Rıza Vuruşkan"
-              ]
+                "Dr. Fazıl Küçük'tür.",
+                "Mehmet Ali Talat'tır.",
+                "Derviş Eroğlu'dur."
+              ],
+              "dogru": "Rauf Denktaş'tır."
             },
             {
               "on": "2004 yılında Kıbrıs'taki iki yapıyı birleştirmek amacıyla referanduma sunulan, Türk tarafının %74 evet demesine karşın Rumların hayır oyu vermesiyle reddedilen plan hangisidir?",
               "arka": "Annan Planı'dır. Plan dönemin Birleşmiş Milletler Genel Sekreteri Kofi Annan tarafından hazırlanmıştır.",
               "startSec": 3342,
               "distractors": [
-                "Macmillan Planı",
-                "Akritas Planı",
-                "Bern Deklarasyonu"
-              ]
+                "Kofi Plan'ı'dır.",
+                "Cyprus Planı'dır.",
+                "Zürih Planı'dır."
+              ],
+              "dogru": "Annan Planı'dır."
             },
             {
               "on": "Yunanistan'ın Lozan Antlaşması'na aykırı olarak NATO tatbikatları kapsamında silahlandırmak istediği ve Türkiye ile büyük sorun yaşadığı Ege adası hangisidir?",
               "arka": "Limni Adası'dır. Türkiye, Lozan gereği silahsız olması gereken adaların silahlandırılmasına şiddetle karşı çıkmıştır.",
               "startSec": 3507,
               "distractors": [
-                "Rodos Adası",
-                "Girit Adası",
-                "İmroz Adası"
-              ]
+                "Girit Adası'dır.",
+                "Rodos Adası'dır.",
+                "Kıbrıs Adası'dır."
+              ],
+              "dogru": "Limni Adası'dır."
             },
             {
               "on": "1976 yılında Türkiye ile Yunanistan arasında Kıta Sahanlığı krizinin yaşanmasına neden olan Türk araştırma gemisi ve krizin ardından imzalanan deklarasyon sırasıyla hangileridir?",
               "arka": "Sismik 1 araştırma gemisi ve Bern Deklarasyonu'dur. Konu Lahey Adalet Divanı'na gitmiş, Bern Deklarasyonu ile her iki devlet kıta sahanlığında girişimde bulunmama kararı almıştır.",
               "startSec": 3686,
               "distractors": [
-                "Struma gemisi ve Atlantik Bildirisi",
-                "Bandırma gemisi ve Cenevre Deklarasyonu",
-                "Savarona gemisi ve Helsinki Nihai Senedi"
-              ]
+                "Sismik 2 araştırma gemisi ve Bern Deklarasyonu'dur.",
+                "Piri Reis araştırma gemisi ve Cenevre Deklarasyonu'dur.",
+                "Oruç Reis araştırma gemisi ve Bern Deklarasyonu'dur."
+              ],
+              "dogru": "Sismik 1 araştırma gemisi ve Bern Deklarasyonu'dur."
             },
             {
               "on": "Lozan'da 3 mil olarak kabul edilen ve 1936'da 6 mile çıkarılan Ege'deki karasularını Yunanistan'ın kaç mile çıkarma talebi Türkiye tarafından savaş nedeni sayılmıştır?",
               "arka": "12 mile çıkarma talebi savaş nedeni sayılmıştır. Türkiye ve Yunanistan arasında deniz altı sorunu kıta sahanlığı, deniz üstü sorunu ise karasularıdır.",
               "startSec": 4024,
               "distractors": [
-                "9 mile",
-                "15 mile",
-                "24 mile"
-              ]
+                "24 mile çıkarma talebi savaş nedeni sayılmıştır.",
+                "20 mile çıkarma talebi savaş nedeni sayılmıştır.",
+                "9 mile çıkarma talebi savaş nedeni sayılmıştır."
+              ],
+              "dogru": "12 mile çıkarma talebi savaş nedeni sayılmıştır."
             },
             {
               "on": "1974 Kıbrıs Barış Harekatı sonrasında Türkiye'nin uçakların Türk kıyılarına 50 mil kala uçuş planlarını bildirmesini zorunlu kıldığı hava sahası düzenlemesi nedir?",
               "arka": "NOTAM ilan ederek FIR Hattı'nı oluşturmasıdır. Bu tarihten önce Türkiye üzerindeki hava uçuşlarını Atina yönlendirmekteydi.",
               "startSec": 4227,
               "distractors": [
-                "Yeşil Hat",
-                "Maginot Hattı",
-                "Kıta Sahanlığı"
-              ]
+                "NOTAM'ı kaldırarak Hava Savunma Kimlik Bölgesi'ni (ADIZ) oluşturmasıdır.",
+                "Ege hava sahasını Yunanistan'a bırakarak FIR Hattı'nı kaldırmasıdır.",
+                "Ege üzerindeki hava sahasında karasuları dışında uçuş yasağı ilan etmesidir."
+              ],
+              "dogru": "NOTAM ilan ederek FIR Hattı'nı oluşturmasıdır."
             },
             {
               "on": "Ermeni Kurtuluş Gizli Örgütü ASALA'nın Türkiye'ye karşı gerçekleştirdiği ilk suikast eyleminde şehit edilen diplomatlarımız kimlerdir?",
               "arka": "Los Angeles Başkonsolosu Mehmet Baydar ve Yardımcısı Bahadır Demir'dir. ASALA 1994'e kadar toplam 35 Türk diplomatı şehit etmiştir.",
               "startSec": 5492,
               "distractors": [
-                "Fatin Rüştü Zorlu ve Hasan Polatkan",
-                "Cengiz Topel ve Nihat İlhan",
-                "Adnan Menderes ve Turgut Özal"
-              ]
+                "Paris Başkonsolosu Mehmet Baydar ve Yardımcısı Bahadır Demir'dir.",
+                "Los Angeles Başkonsolosu Kemal Arıkan ve Yardımcısı Bahadır Demir'dir.",
+                "Los Angeles Başkonsolosu Mehmet Baydar ve Yardımcısı Orhan Gündüz'dür."
+              ],
+              "dogru": "Los Angeles Başkonsolosu Mehmet Baydar ve Yardımcısı Bahadır Demir'dir."
             },
             {
               "on": "Ermenilerin 4T Planı olarak adlandırılan stratejisinin dört aşaması sırasıyla nelerdir?",
               "arka": "Tanıtma, Tanıma, Tazminat ve Toprak'tır. Önce dünya devletlerinin sözde soykırımı tanıması, ardından Türkiye'nin tanıması, sonra tazminat ve son aşamada toprak alınması hedeflenmiştir.",
               "startSec": 5616,
               "distractors": [
-                "Taksim, Tehcir, Tasfiye ve Tanıma",
-                "Tehdit, Terör, Ticaret ve Toprak",
-                "Toplanma, Tanıtma, Temsil ve Tasfiye"
-              ]
+                "Tanıtma, Tanıma, Toprak ve Tazminat'tır.",
+                "Tanıma, Tanıtma, Tazminat ve Tarih'tir.",
+                "Tanıtma, Tespit, Tazminat ve Toprak'tır."
+              ],
+              "dogru": "Tanıtma, Tanıma, Tazminat ve Toprak'tır."
             },
             {
               "on": "27 Mayıs 1960 Darbesi sonrasında kurulan en önemli devlet kurumları hangileridir?",
               "arka": "Anayasa Mahkemesi, Milli Güvenlik Kurulu (MGK), Devlet Planlama Teşkilatı (DPT), TRT, TÜBİTAK ve HSK'dır. Bu kurumlar 1961 Anayasası ve darbe sonrası yeniden yapılanma sürecinde oluşturulmuştur.",
               "startSec": 7062,
               "distractors": [
-                "YSK, Petrol Ofisi, Et ve Balık Kurumu",
-                "MKE, DMO, Türkiye Petrolleri",
-                "Sanayi ve Maadin Bankası, Sümerbank, Etibank"
-              ]
+                "Danıştay, Milli Güvenlik Kurulu (MGK), Devlet Planlama Teşkilatı (DPT), TRT ve TÜBİTAK'tır.",
+                "Anayasa Mahkemesi, Yüksek Seçim Kurulu (YSK), Devlet Planlama Teşkilatı (DPT), TRT ve TÜBİTAK'tır.",
+                "Anayasa Mahkemesi, Milli Güvenlik Kurulu (MGK), Devlet Su İşleri (DSİ), TRT ve TÜBİTAK'tır."
+              ],
+              "dogru": "Anayasa Mahkemesi, Milli Güvenlik Kurulu (MGK), Devlet Planlama Teşkilatı (DPT), TRT, TÜBİTAK ve HSK'dır."
             },
             {
               "on": "1960 Darbesi sonrasında Demokrat Parti'nin devamı olarak kurulan Adalet Partisi'nin (AP) ilk kurucu başkanı kimdir?",
               "arka": "Ragıp Gümüşpala'dır. Süleyman Demirel partinin kurucusu değil, daha sonra başına geçerek 1965 seçimlerini kazanan lideridir.",
               "startSec": 6181,
               "distractors": [
-                "Süleyman Demirel",
-                "İsmet İnönü",
-                "Alparslan Türkeş"
-              ]
+                "Kâzım Karabekir'dir.",
+                "Süleyman Demirel'dir.",
+                "Adnan Menderes'tir."
+              ],
+              "dogru": "Ragıp Gümüşpala'dır."
             },
             {
               "on": "Türkiye Cumhuriyeti tarihindeki ilk koalisyon hükümeti 1961 seçimleri sonrasında hangi iki parti arasında kurulmuştur?",
               "arka": "Cumhuriyet Halk Partisi (CHP) ve Adalet Partisi (AP) arasında kurulmuştur. Bu ilk koalisyon hükümetinin başbakanlığını İsmet İnönü yapmıştır.",
               "startSec": 6237,
               "distractors": [
-                "CHP ve Milli Selamet Partisi",
-                "Demokrat Parti ve Millet Partisi",
-                "Adalet Partisi ve Anavatan Partisi"
-              ]
+                "Cumhuriyet Halk Partisi (CHP) ve Yeni Türkiye Partisi (YTP) arasında kurulmuştur.",
+                "Adalet Partisi (AP) ve Cumhuriyetçi Köylü Millet Partisi (CKMP) arasında kurulmuştur.",
+                "Cumhuriyet Halk Partisi (CHP) ve Millet Partisi (MP) arasında kurulmuştur."
+              ],
+              "dogru": "Cumhuriyet Halk Partisi (CHP) ve Adalet Partisi (AP) arasında kurulmuştur."
             },
             {
               "on": "12 Mart 1971 Askeri Muhtırası üzerine Başbakan Süleyman Demirel'in istifa etmesiyle meclis dışından isimlerle kurulan teknokratlar hükümetinin başbakanı kimdir?",
               "arka": "Nihat Erim'dir. 1973 seçimlerinden sonra ise Bülent Ecevit ve Necmettin Erbakan koalisyon hükümeti kurulmuştur.",
               "startSec": 6313,
               "distractors": [
-                "Bülent Ulusu",
-                "Turgut Özal",
-                "Hasan Saka"
-              ]
+                "Ferit Melen'dir.",
+                "Naim Talu'dur.",
+                "Sadi Irmak'tır."
+              ],
+              "dogru": "Nihat Erim'dir."
             },
             {
               "on": "12 Eylül 1980 tarihinde Genelkurmay Başkanı Orgeneral Kenan Evren önderliğinde gerçekleştirilen darbenin harekat adı ve darbe sonrası kabul edilen anayasanın başındaki profesör kimdir?",
               "arka": "Bayrak Harekatı ve Prof. Dr. Orhan Aldıkaçtı'dır. Darbe sonrasında Milli Güvenlik Konseyi kurulmuş ve Bülent Ulusu başbakanlığında bakanlar kurulu oluşturulmuştur.",
               "startSec": 7487,
               "distractors": [
-                "Yıldırım Harekatı ve Sıddık Sami Onar",
-                "Barbarossa Harekatı ve Ragıp Gümüşpala",
-                "Kartal Hücumu ve Nihat Erim"
-              ]
+                "Atatürk Harekatı ve Prof. Dr. Muammer Aksoy'dur.",
+                "Atatürk Harekatı ve Prof. Dr. Orhan Aldıkaçtı'dır.",
+                "Bayrak Harekatı ve Prof. Dr. Ahmet Mumcu'dur."
+              ],
+              "dogru": "Bayrak Harekatı ve Prof. Dr. Orhan Aldıkaçtı'dır."
             },
             {
               "on": "1960-1980 döneminde Türkiye'de yasaklanmasına rağmen 1964 Berlin Film Festivali'nde Altın Ayı ödülünü kazanan Metin Erksan filmi hangisidir?",
               "arka": "Susuz Yaz'dır. Necati Cumalı'nın eserinden uyarlanan filmde Erol Taş ve Hülya Koçyiğit rol almıştır.",
               "startSec": 8287,
               "distractors": [
-                "Halıcı Kız",
-                "Kanun Namına",
-                "Hababam Sınıfı"
-              ]
+                "Yılanların Öcü'dür.",
+                "Hakkari'de Bir Mevsim'dir.",
+                "Yol'dur."
+              ],
+              "dogru": "Susuz Yaz'dır."
             }
           ]
         },
@@ -15397,280 +15622,308 @@ window.AGS_DATA = {
               "arka": "Glasnost ve Perestroyka'dır. Glasnost demokratikleşmeyi, Perestroyka ise ekonomik yeniden yapılanmayı ve iyileşmeyi ifade eder.",
               "startSec": 211,
               "distractors": [
-                "Monroe ve Truman",
-                "Detant ve SALT",
-                "Kadife ve Lale"
-              ]
+                "Detant ve Perestroyka'dır.",
+                "Glasnost ve Kominform'dur.",
+                "Glasnost ve Çevreleme'dir."
+              ],
+              "dogru": "Glasnost ve Perestroyka'dır."
             },
             {
               "on": "Rusya'nın Serpuhov-15 üssünde görev yaparken hatalı bir füze saldırısı sinyalini fark edip karşı saldırı tuşuna basmayarak nükleer dünya savaşını önleyen ve \"Dünya Vatandaşı\" unvanını alan kişi kimdir?",
               "arka": "Stanislav Petrov'dur. Gökyüzündeki ışık kırılmasından kaynaklanan sinyalin yanlış olduğunu öngörerek büyük bir felaketi engellemiştir.",
               "startSec": 546,
               "distractors": [
-                "Boris Yeltsin",
-                "Mihail Gorbaçov",
-                "Aleksey Leonov"
-              ]
+                "Vasili Arhipov'dur.",
+                "Yuri Gagarin'dir.",
+                "Sergey Korolyov'dur."
+              ],
+              "dogru": "Stanislav Petrov'dur."
             },
             {
               "on": "SSCB'de Gorbaçov'a karşı yapılan darbe girişimi sırasında tankların üzerine çıkarak darbeyi engelleyen ve sonrasında Rusya'nın başına geçen lider kimdir?",
               "arka": "Boris Yeltsin'dir. Yeltsin'in halk egemenliğini savunan duruşu darbenin başarısız olmasını sağlamış, kendisinden sonra ise Vladimir Putin başa geçmiştir.",
               "startSec": 631,
               "distractors": [
-                "Vladimir Putin",
-                "Stanislav Petrov",
-                "Askar Akayev"
-              ]
+                "Mihail Gorbaçov'dur.",
+                "Vladimir Putin'dir.",
+                "Gennadi Yanayev'dir."
+              ],
+              "dogru": "Boris Yeltsin'dir."
             },
             {
               "on": "1993 yılında hiçbir kan dökülmeden Çek Cumhuriyeti ve Slovakya olarak ikiye ayrılan Çekoslovakya'daki bu barışçıl bölünme sürecine ne ad verilmiştir?",
               "arka": "Kadife Devrim adı verilmiştir. Yugoslavya'daki kanlı bölünmenin aksine iki halk anlaşarak ayrılmıştır.",
               "startSec": 840,
               "distractors": [
-                "Lale Devrimi",
-                "Arap Baharı",
-                "Ekim Devrimi"
-              ]
+                "Nisan Devrimi adı verilmiştir.",
+                "Turuncu Devrim adı verilmiştir.",
+                "Gül Devrimi adı verilmiştir."
+              ],
+              "dogru": "Kadife Devrim adı verilmiştir."
             },
             {
               "on": "Şanghay Beşlisi olarak kurulan yapı hangi ülkenin altıncı üye olarak katılmasıyla Şanghay İşbirliği Örgütü adını almıştır?",
               "arka": "Özbekistan'ın katılmasıyla adını almıştır. Kurucu beşli ise Rusya, Çin, Kazakistan, Kırgızistan ve Tacikistan'dır.",
               "startSec": 887,
               "distractors": [
-                "Türkiye",
-                "Türkmenistan",
-                "Azerbaycan"
-              ]
+                "Kazakistan'ın katılmasıyla adını almıştır.",
+                "Kırgızistan'ın katılmasıyla adını almıştır.",
+                "Türkmenistan'ın katılmasıyla adını almıştır."
+              ],
+              "dogru": "Özbekistan'ın katılmasıyla adını almıştır."
             },
             {
               "on": "SSCB dağıldıktan sonra Almatı Zirvesi ile kurulan Bağımsız Devletler Topluluğu'ndan (BDT) 2008 Güney Osetya Savaşı sonrasında ayrılan ülke hangisidir?",
               "arka": "Gürcistan'dır. Topluluk, eski Sovyet cumhuriyetleri arasında ekonomik işbirliğini sürdürmek amacıyla kurulmuştu.",
               "startSec": 2248,
               "distractors": [
-                "Ukrayna",
-                "Azerbaycan",
-                "Kazakistan"
-              ]
+                "Ukrayna'dır.",
+                "Azerbaycan'dır.",
+                "Moldova'dır."
+              ],
+              "dogru": "Gürcistan'dır."
             },
             {
               "on": "1991'de Azerbaycan'ın Rusya'dan ayrılması için Halk Cephesi'ni kuran lider ile \"Bir millet, iki devlet\" sözünü söyleyen Azerbaycan Cumhurbaşkanı sırasıyla kimlerdir?",
               "arka": "Ebulfez Elçibey ve Haydar Aliyev'dir. Azerbaycan'ın ilk cumhurbaşkanı Ayaz Muttalibov, 2003'ten bu yana görevde olan cumhurbaşkanı ise İlham Aliyev'dir.",
               "startSec": 1277,
               "distractors": [
-                "Mehmet Emin Resulzade ve İlham Aliyev",
-                "Ayaz Muttalibov ve Bahtiyar Vahapzade",
-                "Nursultan Nazarbayev ve Haydar Aliyev"
-              ]
+                "Haydar Aliyev ve Ebulfez Elçibey'dir.",
+                "Ebulfez Elçibey ve İlham Aliyev'dir.",
+                "Mehmet Emin Resulzade ve Haydar Aliyev'dir."
+              ],
+              "dogru": "Ebulfez Elçibey ve Haydar Aliyev'dir."
             },
             {
               "on": "SSCB'nin dağılmasının ardından bağımsızlığını ilan eden tüm Türk cumhuriyetlerini tanıyan ilk devlet hangisidir?",
               "arka": "Türkiye'dir. Türkiye bu devletlerin dünyaya entegrasyonu için TİKA'yı da kurmuştur.",
               "startSec": 1246,
               "distractors": [
-                "ABD",
-                "Rusya",
-                "İran"
-              ]
+                "Rusya'dır.",
+                "Azerbaycan'dır.",
+                "Almanya'dır."
+              ],
+              "dogru": "Türkiye'dir."
             },
             {
               "on": "Kurucusu Nursultan Nazarbayev olan ve tarihte kendi gönüllü rızasıyla Semey nükleer silah tesislerinden vazgeçen ilk ülke hangisidir?",
               "arka": "Kazakistan'dır. Kazakistan'ın günümüzdeki devlet başkanı Kasım Cömert Tokayev'dir.",
               "startSec": 1613,
               "distractors": [
-                "Özbekistan",
-                "Kırgızistan",
-                "Türkmenistan"
-              ]
+                "Ukrayna'dır.",
+                "Belarus'tur.",
+                "Özbekistan'dır."
+              ],
+              "dogru": "Kazakistan'dır."
             },
             {
               "on": "2005 yılında yaşanan Lale Devrimi sonucunda kurucu devlet başkanı Askar Akayev'in indirildiği ve eski başkent adı Frunze olan Türk cumhuriyeti hangisidir?",
               "arka": "Kırgızistan'dır. Günümüzdeki başkenti Bişkek, ünlü yazarı Cengiz Aytmatov, mevcut devlet başkanı ise Sadır Caparov'dur.",
               "startSec": 1904,
               "distractors": [
-                "Özbekistan",
-                "Türkmenistan",
-                "Kazakistan"
-              ]
+                "Özbekistan'dır.",
+                "Tacikistan'dır.",
+                "Kazakistan'dır."
+              ],
+              "dogru": "Kırgızistan'dır."
             },
             {
               "on": "\"Türkmenbaşı\" lakabıyla tanınan ve 1991'de bağımsız olan Türkmenistan'ın kurucu devlet başkanı kimdir?",
               "arka": "Saparmurat Niyazov'dur. Günümüzde Türkmenistan'ın devlet başkanlığını Serdar Berdimuhammedov yürütmektedir.",
               "startSec": 2124,
               "distractors": [
-                "İslam Kerimov",
-                "Askar Akayev",
-                "Haydar Aliyev"
-              ]
+                "İslam Kerimov'dur.",
+                "Nursultan Nazarbayev'dir.",
+                "Gurbanguly Berdimuhamedov'dur."
+              ],
+              "dogru": "Saparmurat Niyazov'dur."
             },
             {
               "on": "Avrupa Ekonomik Topluluğu'nun (AET) adını Avrupa Birliği (AB) olarak değiştiren ve birliğe giriş için enflasyon, bütçe açığı ve kamu borcu gibi ekonomik şartlar getiren antlaşma hangisidir?",
               "arka": "Maastricht Antlaşması'dır. Buna karşılık demokrasi, insan hakları, azınlık hakları ve hukuk üstünlüğünü içeren kriterler Kopenhag Kriterleri olarak adlandırılır.",
               "startSec": 2530,
               "distractors": [
-                "Roma Antlaşması",
-                "Brüksel Antlaşması",
-                "Lizbon Antlaşması"
-              ]
+                "Lizbon Antlaşması'dır.",
+                "Roma Antlaşması'dır.",
+                "Amsterdam Antlaşması'dır."
+              ],
+              "dogru": "Maastricht Antlaşması'dır."
             },
             {
               "on": "Türkiye ile Avrupa Birliği arasındaki ilk resmi süreci başlatan 1963 tarihli antlaşma ve Türkiye'nin aday ülke ilan edildiği 1999 tarihli zirve sırasıyla hangileridir?",
               "arka": "Ankara Antlaşması ve Helsinki Zirvesi'dir. 1959'daki ilk başvurunun ardından 1963 Ankara Antlaşması, 1973 Katma Protokol ve 1996 Gümrük Birliği imzalanmıştır.",
               "startSec": 3610,
               "distractors": [
-                "Roma Antlaşması ve Maastricht Zirvesi",
-                "Lozan Antlaşması ve Brüksel Zirvesi",
-                "Gümrük Birliği ve Amsterdam Zirvesi"
-              ]
+                "Ankara Antlaşması ve Kopenhag Zirvesi'dir.",
+                "Katma Protokol ve Helsinki Zirvesi'dir.",
+                "Gümrük Birliği ve Lüksemburg Zirvesi'dir."
+              ],
+              "dogru": "Ankara Antlaşması ve Helsinki Zirvesi'dir."
             },
             {
               "on": "Yunanistan'ın isim engeli nedeniyle uzun süre NATO'ya giremeyen ancak adını değiştirdikten sonra NATO üyesi olan Balkan ülkesi hangisidir?",
               "arka": "Kuzey Makedonya'dır. Öte yandan Güney Kıbrıs Rum Yönetimi'nin NATO üyeliği Türkiye tarafından veto edilmektedir.",
               "startSec": 3250,
               "distractors": [
-                "Arnavutluk",
-                "Karadağ",
-                "Bosna-Hersek"
-              ]
+                "Sırbistan'dır.",
+                "Hırvatistan'dır.",
+                "Karadağ'dır."
+              ],
+              "dogru": "Kuzey Makedonya'dır."
             },
             {
               "on": "6 farklı etnik gruptan oluşan Yugoslavya'nın dağılma sürecinde bağımsızlığını ilan ederek birlikten ilk ayrılan ülke hangisidir?",
               "arka": "Slovenya'dır. Ardından Hırvatistan ve Makedonya ayrılmış, Sırbistan ve Karadağ birleşmiş, Bosna'nın ayrılma isteği üzerine ise savaş çıkmıştır.",
               "startSec": 4115,
               "distractors": [
-                "Hırvatistan",
-                "Bosna-Hersek",
-                "Makedonya"
-              ]
+                "Hırvatistan'dır.",
+                "Bosna-Hersek'tir.",
+                "Makedonya'dır."
+              ],
+              "dogru": "Slovenya'dır."
             },
             {
               "on": "1995 Srebrenitsa Katliamı'nda 8.000 Boşnak Müslümanın katledilmesi emrini veren Sırp lider ile katliamı sahada uygulayan komutan sırasıyla kimlerdir?",
               "arka": "Slobodan Miloşeviç ve Ratko Mladiç'tir. Toplu mezarlar, mezarlıklardaki lotus çiçeklerine konan kelebeklerin takip edilmesiyle bulunmuştur.",
               "startSec": 4198,
               "distractors": [
-                "Josip Broz Tito ve Ramiz Alia",
-                "Enver Hoca ve Boris Yeltsin",
-                "Todor Jivkov ve Nikos Sampson"
-              ]
+                "Radovan Karadzic ve Ratko Mladiç'tir.",
+                "Slobodan Miloşeviç ve Radovan Karadzic'tir.",
+                "Radovan Karadzic ve Slobodan Miloşeviç'tir."
+              ],
+              "dogru": "Slobodan Miloşeviç ve Ratko Mladiç'tir."
             },
             {
               "on": "Bosna Savaşı'nı sona erdirerek Bosna'nın bağımsızlığını sağlayan Dayton Barış Antlaşması'nı imzalayan \"Bilge Lider\" lakaplı devlet adamı kimdir?",
               "arka": "Aliya İzzetbegoviç'tir. Kendisi \"Unutturulan soykırım tekrarlanır\" sözüyle hafızalara kazınmıştır.",
               "startSec": 4343,
               "distractors": [
-                "Ebulfez Elçibey",
-                "Sadık Ahmet",
-                "Cengiz Aytmatov"
-              ]
+                "Slobodan Miloşeviç'tir.",
+                "Franjo Tudjman'dır.",
+                "Josip Broz Tito'dur."
+              ],
+              "dogru": "Aliya İzzetbegoviç'tir."
             },
             {
               "on": "Orta Doğu'da devletler arası su sorununa yol açan beş temel nehir hangileridir?",
               "arka": "Fırat, Dicle, Asi, Şeria ve Nil'dir. Türkiye bu kapsamda Suriye ve Irak ile su sorunu yaşamıştır.",
               "startSec": 4487,
               "distractors": [
-                "Kızılırmak, Yeşilırmak, Fırat, Dicle ve Sakarya",
-                "Amazon, Mississippi, Nil, Şeria ve Asi",
-                "Meriç, Aras, Kura, Fırat ve Dicle"
-              ]
+                "Fırat, Dicle, Asi, Şeria ve Amu Derya'dır.",
+                "Fırat, Dicle, Kızılırmak, Şeria ve Nil'dir.",
+                "Dicle, Asi, Meriç, Şeria ve Nil'dir."
+              ],
+              "dogru": "Fırat, Dicle, Asi, Şeria ve Nil'dir."
             },
             {
               "on": "1990 sonrasında dünyada klonlanan ilk hayvan ve Türkiye'de klonlanan ilk koyun sırasıyla hangi isimleri taşır?",
               "arka": "Dünyada Dolly, Türkiye'de Oyalı'dır. Bu gelişmeler biyoteknoloji ve genetik alanındaki en önemli adımlar arasında yer almıştır.",
               "startSec": 4694,
               "distractors": [
-                "Dünyada Sputnik, Türkiye'de Devrim",
-                "Dünyada Oyalı, Türkiye'de Dolly",
-                "Dünyada ENIAC, Türkiye'de Asya"
-              ]
+                "Dünyada Dolly, Türkiye'de Dolly'dir.",
+                "Dünyada Oyalı, Türkiye'de Dolly'dir.",
+                "Dünyada Bilge, Türkiye'de Oyalı'dır."
+              ],
+              "dogru": "Dünyada Dolly, Türkiye'de Oyalı'dır."
             },
             {
               "on": "Tunus'ta Muhammed Buazizi adlı gencin kendisini yakmasıyla başlayan ve canlı yayınlar nedeniyle \"Twitter veya Facebook Baharı\" olarak da anılan olaylar dizisine ne ad verilir?",
               "arka": "Arap Baharı adı verilir. Tunus, Yemen, Suriye, Libya ve Mısır'da etkili olmuş ancak Türkiye'de yaşanmamıştır.",
               "startSec": 4848,
               "distractors": [
-                "Lale Devrimi",
-                "Kadife Devrim",
-                "68 Kuşağı Hareketi"
-              ]
+                "Yasemin Devrimi adı verilir.",
+                "Turuncu Devrim adı verilir.",
+                "Lale Devrimi adı verilir."
+              ],
+              "dogru": "Arap Baharı adı verilir."
             },
             {
               "on": "Arap Baharı sürecinde Mısır'da Hüsnü Mübarek'in devrilmesinin ardından seçilen ve daha sonra darbeyle görevden alınıp yerine Abdülfettah Sisi'nin getirildiği cumhurbaşkanı kimdir?",
               "arka": "Muhammed Mursi'dir. Darbe sürecinde Rabia hareketi ortaya çıkmış ve Esma Biltaci hayatını kaybetmiştir.",
               "startSec": 4997,
               "distractors": [
-                "Muammer Kaddafi",
-                "Enver Sedat",
-                "Cemal Abdülnasır"
-              ]
+                "Hüsnü Mübarek'in oğlu Cemal Mübarek'tir.",
+                "Mohamed ElBaradei'dir.",
+                "Enver Sedat'tır."
+              ],
+              "dogru": "Muhammed Mursi'dir."
             },
             {
               "on": "Türkiye'nin 1996 yılında Başbakan Tansu Çiller döneminde Yunanistan ile savaşın eşiğine geldiği Ege'deki egemenlik krizi hangisidir?",
               "arka": "Kardak Kayalıkları Krizi'dir. Tansu Çiller bu krizde \"O bayrak inecek, o asker gidecek\" sözleriyle kararlılık göstermiştir.",
               "startSec": 5244,
               "distractors": [
-                "Kıta Sahanlığı Krizi",
-                "FIR Hattı Krizi",
-                "Limni Adası Krizi"
-              ]
+                "Gökçeada Krizi'dir.",
+                "Ege Kıta Sahanlığı Krizi'dir.",
+                "Limni Krizi'dir."
+              ],
+              "dogru": "Kardak Kayalıkları Krizi'dir."
             },
             {
               "on": "Bulgaristan'da 1980'li yıllarda Türklere yönelik ağır asimilasyon politikası uygulayarak 320-350 bin soydaşımızın Türkiye'ye göç etmesine yol açan devlet başkanı kimdir?",
               "arka": "Todor Jivkov'dur. Bu baskılar sırasında dünyaca ünlü halterci Naim Süleymanoğlu da Türkiye'ye iltica etmiştir.",
               "startSec": 5376,
               "distractors": [
-                "Slobodan Miloşeviç",
-                "Enver Hoca",
-                "Ramiz Alia"
-              ]
+                "Nikolay Çavuşesku'dur.",
+                "Boyko Borisov'dur.",
+                "Georgi Dimitrov'dur."
+              ],
+              "dogru": "Todor Jivkov'dur."
             },
             {
               "on": "Türkiye Cumhuriyeti tarihinin ilk kadın başbakanı olan ve Refah Partisi lideri Necmettin Erbakan ile Refahyol hükümetini kuran siyasetçi kimdir?",
               "arka": "Tansu Çiller'dir. Refahyol hükümeti, 28 Şubat postmodern darbesi sürecinde Necmettin Erbakan'ın istifaya zorlanmasıyla sona ermiştir.",
               "startSec": 5513,
               "distractors": [
-                "Rahşan Ecevit",
-                "İdil Biret",
-                "Ayşe Begüm Onbaşı"
-              ]
+                "Mesut Yılmaz'dır.",
+                "Merve Kavakçı'dır.",
+                "Meral Akşener'dir."
+              ],
+              "dogru": "Tansu Çiller'dir."
             },
             {
               "on": "Türkiye'de ilk internet bağlantısı hangi üniversiteden yapılmıştır ve ilk cep telefonu görüşmesi hangi iki devlet adamı arasında gerçekleşmiştir?",
               "arka": "İlk internet bağlantısı ODTÜ'den yapılmış, ilk cep telefonu görüşmesi ise Süleyman Demirel ile Tansu Çiller arasında gerçekleşmiştir. Görüşmede söylenen ilk kelime \"Alo\" olmuştur.",
               "startSec": 5844,
               "distractors": [
-                "İTÜ'den yapılmış, Turgut Özal ile Necmettin Erbakan arasında gerçekleşmiştir",
-                "Bilkent'ten yapılmış, Ahmet Necdet Sezer ile Bülent Ecevit arasında gerçekleşmiştir",
-                "Boğaziçi'nden yapılmış, Kenan Evren ile Turgut Özal arasında gerçekleşmiştir"
-              ]
+                "İlk internet bağlantısı Boğaziçi Üniversitesi'nden yapılmış, ilk cep telefonu görüşmesi ise Turgut Özal ile Tansu Çiller arasında gerçekleşmiştir.",
+                "İlk internet bağlantısı ODTÜ'den yapılmış, ilk cep telefonu görüşmesi ise Turgut Özal ile Mesut Yılmaz arasında gerçekleşmiştir.",
+                "İlk internet bağlantısı İTÜ'den yapılmış, ilk cep telefonu görüşmesi ise Süleyman Demirel ile Necmettin Erbakan arasında gerçekleşmiştir."
+              ],
+              "dogru": "İlk internet bağlantısı ODTÜ'den yapılmış, ilk cep telefonu görüşmesi ise Süleyman Demirel ile Tansu Çiller arasında gerçekleşmiştir."
             },
             {
               "on": "2025 yılında 100 yaşında vefat eden, Diyarbakır Lice doğumlu \"Yüzyılın Beyin Cerrahı\" unvanlı ve dünya tıp tarihine geçen 50 hekimden biri olan Türk bilim insanı kimdir?",
               "arka": "Gazi Yaşargil'dir. Beyine giden kapalı damarların açılması ve mikrocerrahi alanındaki çalışmalarıyla dünya tıp tarihine geçmiştir.",
               "startSec": 6223,
               "distractors": [
-                "Aziz Sancar",
-                "Fuat Sezgin",
-                "Oktay Sinanoğlu"
-              ]
+                "Aziz Sancar'dır.",
+                "Cahit Arf'tır.",
+                "Feza Gürsey'dir."
+              ],
+              "dogru": "Gazi Yaşargil'dir."
             },
             {
               "on": "17 ciltlik Arap-İslam Bilim Tarihi kitabını yazan ve Frankfurt ile İstanbul Gülhane'de İslam Bilim Tarihi müzelerini kuran Türk bilim tarihçisi kimdir?",
               "arka": "Fuat Sezgin'dir. Cezeri ve İbn Firnas gibi İslam alimlerinin eserlerinin maketlerinin günümüze kazandırılmasını sağlamıştır.",
               "startSec": 6333,
               "distractors": [
-                "Oktay Sinanoğlu",
-                "Gazi Yaşargil",
-                "Halil İnalcık"
-              ]
+                "Aydın Sayılı'dır.",
+                "Ord. Prof. Dr. Abdülhak Adnan Adıvar'dır.",
+                "Fuat Köprülü'dür."
+              ],
+              "dogru": "Fuat Sezgin'dir."
             },
             {
               "on": "Moleküler biyoloji ve kimya alanındaki çalışmalarıyla Türkiye'ye Nobel Kimya Ödülü'nü kazandıran Mardinli bilim insanı kimdir?",
               "arka": "Aziz Sancar'dır. Aynı dönemde Yale Üniversitesi'nde profesörlük yapan Oktay Sinanoğlu ise 1966'da TÜBİTAK Bilim Ödülü'nü alan ilk kişi olmuştur.",
               "startSec": 6374,
               "distractors": [
-                "Oktay Sinanoğlu",
-                "Gazi Yaşargil",
-                "Orhan Pamuk"
-              ]
+                "Fuat Sezgin'dir.",
+                "Gazi Yaşargil'dir.",
+                "Ahmet Zewail'dir."
+              ],
+              "dogru": "Aziz Sancar'dır."
             }
           ]
         }
