@@ -1,0 +1,5 @@
+/* KaTeX 0.16.47 | MIT | https://github.com/KaTeX/KaTeX */
+version=0.16.47
+license=MIT
+upstream=https://github.com/KaTeX/KaTeX
+files: katex.min.js, katex.min.css (ttf/woff sources stripped, woff2 only), fonts/*.woff2
