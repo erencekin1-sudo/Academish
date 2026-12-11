@@ -65,7 +65,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const out = [];
     allTopics().forEach(({ ders, konu }) => {
       if (!st.topics[konu.id]) return;
-      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, distractors: k.distractors, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: k.startSec != null ? k.startSec : konu.startSec }));
+      (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, dogru: k.dogru, distractors: k.distractors, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: k.startSec != null ? k.startSec : konu.startSec }));
     });
     st.notes.forEach(n => out.push({ id: 'not|' + n.id, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
     return out;
@@ -368,7 +368,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     // Explicit distractors defined in data take priority
     if (c.distractors && c.distractors.length >= 3) {
       const opts = c.distractors.slice(0, 3).map(t => ({ text: t, correct: false }));
-      return [...opts, { text: firstSentence(c.arka), correct: true }].sort(() => Math.random() - 0.5);
+      return [...opts, { text: c.dogru || firstSentence(c.arka), correct: true }].sort(() => Math.random() - 0.5);
     }
     // Fallback: smart same-konu selection
     const all = allCards().filter(x => x.id !== c.id && x.arka);
@@ -382,7 +382,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const shuffled = pool.slice().sort(() => Math.random() - 0.5);
     const distractors = shuffled.slice(0, 3).map(x => ({ text: firstSentence(x.arka), correct: false }));
     while (distractors.length < 3) distractors.push({ text: '—', correct: false });
-    return [...distractors, { text: firstSentence(c.arka), correct: true }].sort(() => Math.random() - 0.5);
+    return [...distractors, { text: c.dogru || firstSentence(c.arka), correct: true }].sort(() => Math.random() - 0.5);
   }
 
   function cardSession() {
@@ -535,7 +535,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       if (!t) return;
       if (!st.topics[id]) st.topics[id] = S.startTopic(today());
       save();
-      const cards = (t.konu.kartlar || []).map(k => ({ id: id + '|' + k.on, on: k.on, arka: k.arka, distractors: k.distractors, etiket: t.ders.ad + ' · ' + t.konu.ad, youtubeId: t.konu.youtubeId, startSec: k.startSec != null ? k.startSec : t.konu.startSec }));
+      const cards = (t.konu.kartlar || []).map(k => ({ id: id + '|' + k.on, on: k.on, arka: k.arka, dogru: k.dogru, distractors: k.distractors, etiket: t.ders.ad + ' · ' + t.konu.ad, youtubeId: t.konu.youtubeId, startSec: k.startSec != null ? k.startSec : t.konu.startSec }));
       if (!cards.length) { alert('Bu konuda çalışılacak kart yok.'); return; }
       const firstCard = cards[0];
       session = { queue: cards, shown: false, choices: firstCard && firstCard.arka ? makeChoices(firstCard) : null, chosen: null };
