@@ -78,6 +78,7 @@
     id: 'kesir-toplama',
     ad: 'Kesir toplama',
     zorlukAraligi: [1, 3],
+    girdiOrnek: '3/4',
     ozet: 'İki kesri toplarken önce paydaları aynı yapar, sonra payları toplarız.',
     ipuclari: [
       'Paydalar farklıysa önce iki paydanın ortak katını (OKEK) bul.',

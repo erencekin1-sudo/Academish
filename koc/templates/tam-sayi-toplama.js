@@ -91,6 +91,7 @@
     id: 'tam-sayi-toplama',
     ad: 'Tam sayılarda toplama ve çıkarma',
     zorlukAraligi: [1, 3],
+    girdiOrnek: '-7',
     ozet: 'Tam sayıları toplarken önce işaretlere bakarız: aynı işaretliler toplanır, zıt işaretlilerde büyük mutlak değerden küçüğü çıkarılır ve büyük olanın işareti alınır.',
     ipuclari: [
       'Önce sayıların işaretlerine bak: aynı mı, zıt mı?',

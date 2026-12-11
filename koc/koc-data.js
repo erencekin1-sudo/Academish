@@ -24,7 +24,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Zıt işaretli sayıları toplama",
-          "metin": "Sayılar birbirini götürür. Büyük mutlak değerden küçüğünü çıkar; sonuca mutlak değeri büyük olan sayının işaretini yaz.",
+          "metin": "Zıt işaretli sayılar birbirini kısmen götürür. Büyük mutlak değerden küçüğünü çıkar; sonuca mutlak değeri büyük olan sayının işaretini yaz.",
           "ornek": "$(-8)+5=-3 \\qquad 8+(-5)=3$"
         },
         {
@@ -69,7 +69,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$3-10+(-4)$",
           "adimlar": [
-            "Soldan başla: $3-10=3+(-10)$. Zıt işaretli: $10-3=7$, büyük olan $-10$ negatif, ara sonuç $-7$.",
+            "Soldan başla: $3-10=3+(-10)$. Zıt işaretli: $10-3=7$, mutlak değeri büyük olan $-10$ negatif, ara sonuç $-7$.",
             "$-7+(-4)$: aynı işaretli, $7+4=11$, işaret negatif.",
             "Sonuç $-11$."
           ],
@@ -86,7 +86,7 @@ window.AGS_KOC_DATA = {
           "id": "isaret-hatasi",
           "ad": "Sonucun işareti ters yazıldı",
           "neden": "Sonucun büyüklüğü doğru bulunmuş ama işareti ters yazılmış; çoğu zaman hangi sayının işaretinin alınacağı karışır.",
-          "hatirlatma": "Sayıyı doğru buldun, işaret ters olmuş. Zıt işaretlilerde sonuç, mutlak değeri büyük olan sayının işaretini alır. Sayı doğrusunda hangi yöne gittiğini düşün."
+          "hatirlatma": "Sayıyı doğru buldun, işaret ters olmuş. Zıt işaretlilerde sonuç, mutlak değeri büyük olan sayının işaretini alır; aynı işaretlilerde ortak işaret korunur. Sayı doğrusunda hangi yöne gittiğini düşün."
         },
         {
           "id": "topla-yerine-cikar",
@@ -104,7 +104,7 @@ window.AGS_KOC_DATA = {
           "id": "zit-isarette-toplandi",
           "ad": "Zıt işaretlilerde mutlak değerler toplandı",
           "neden": "Zıt işaretli iki sayıda büyük mutlak değerden küçüğü çıkarılacağına mutlak değerler toplanmış.",
-          "hatirlatma": "Zıt işaretli sayılar birbirini götürür: biri sağa, öteki sola çeker. Büyük mutlak değerden küçüğünü çıkar, büyüğün işaretini yaz. Örneğin $-8+5=-3$."
+          "hatirlatma": "Zıt işaretli sayılar birbirini kısmen götürür: biri sağa, öteki sola çeker. Büyük mutlak değerden küçüğünü çıkar, mutlak değeri büyük olanın işaretini yaz. Örneğin $-8+5=-3$."
         }
       ],
       "sorular": [
@@ -181,7 +181,7 @@ window.AGS_KOC_DATA = {
           ],
           "dogru": 0,
           "cozum": [
-            "Soldan başla: $-9+4$ zıt işaretli, $9-4=5$, büyük olan $-9$ negatif: $-5$.",
+            "Soldan başla: $-9+4$ zıt işaretli, $9-4=5$, mutlak değeri büyük olan $-9$ negatif: $-5$.",
             "$-5-7=-5+(-7)$; aynı işaretli: $5+7=12$, işaret negatif.",
             "Sonuç: $-12$."
           ]
@@ -207,7 +207,7 @@ window.AGS_KOC_DATA = {
           ],
           "dogru": 2,
           "cozum": [
-            "$15-20=15+(-20)$; zıt işaretli: $20-15=5$, büyük olan $-20$ negatif: $-5$.",
+            "$15-20=15+(-20)$; zıt işaretli: $20-15=5$, mutlak değeri büyük olan $-20$ negatif: $-5$.",
             "$-5+(-6)$: aynı işaretli, $5+6=11$, işaret negatif.",
             "Sonuç: $-11$."
           ]
@@ -234,7 +234,7 @@ window.AGS_KOC_DATA = {
           "dogru": 1,
           "cozum": [
             "$-7-8=-7+(-8)$; aynı işaretli: $7+8=15$, işaret negatif: $-15$.",
-            "$-15+20$: zıt işaretli, $20-15=5$, büyük olan $20$ pozitif.",
+            "$-15+20$: zıt işaretli, $20-15=5$, mutlak değeri büyük olan $20$ pozitif.",
             "Sonuç: $5$."
           ]
         },
@@ -261,7 +261,7 @@ window.AGS_KOC_DATA = {
           "cozum": [
             "İşlemi yaz: $-4-6+9$.",
             "$-4-6=-4+(-6)$; aynı işaretli: $4+6=10$, işaret negatif: $-10$.",
-            "$-10+9$: zıt işaretli, $10-9=1$, büyük olan $-10$ negatif: $-1$.",
+            "$-10+9$: zıt işaretli, $10-9=1$, mutlak değeri büyük olan $-10$ negatif: $-1$.",
             "Öğlen sıcaklık $-1$ °C olur."
           ]
         },
@@ -286,9 +286,9 @@ window.AGS_KOC_DATA = {
           ],
           "dogru": 0,
           "cozum": [
-            "$-14+9$: zıt işaretli, $14-9=5$, büyük olan $-14$ negatif: $-5$.",
+            "$-14+9$: zıt işaretli, $14-9=5$, mutlak değeri büyük olan $-14$ negatif: $-5$.",
             "Çıkarmayı tersini toplamaya çevir: $-5-(-3)=-5+3$.",
-            "$-5+3$: zıt işaretli, $5-3=2$, büyük olan $-5$ negatif.",
+            "$-5+3$: zıt işaretli, $5-3=2$, mutlak değeri büyük olan $-5$ negatif.",
             "Sonuç: $-2$."
           ]
         },
@@ -314,7 +314,7 @@ window.AGS_KOC_DATA = {
           "dogru": 2,
           "cozum": [
             "$-23+(-17)$: aynı işaretli, $23+17=40$, işaret negatif: $-40$.",
-            "$-40+30$: zıt işaretli, $40-30=10$, büyük olan $-40$ negatif.",
+            "$-40+30$: zıt işaretli, $40-30=10$, mutlak değeri büyük olan $-40$ negatif.",
             "Sonuç: $-10$."
           ]
         },
@@ -340,7 +340,7 @@ window.AGS_KOC_DATA = {
           "dogru": 3,
           "cozum": [
             "Çıkarmayı tersini toplamaya çevir: $4-(-6)=4+6=10$.",
-            "$10+(-15)$: zıt işaretli, $15-10=5$, büyük olan $-15$ negatif.",
+            "$10+(-15)$: zıt işaretli, $15-10=5$, mutlak değeri büyük olan $-15$ negatif.",
             "Sonuç: $-5$."
           ]
         },
@@ -367,7 +367,7 @@ window.AGS_KOC_DATA = {
           "cozum": [
             "İşlemi yaz: $-12-5+9$.",
             "$-12-5=-12+(-5)$; aynı işaretli: $12+5=17$, işaret negatif: $-17$.",
-            "$-17+9$: zıt işaretli, $17-9=8$, büyük olan $-17$ negatif: $-8$.",
+            "$-17+9$: zıt işaretli, $17-9=8$, mutlak değeri büyük olan $-17$ negatif: $-8$.",
             "Dalgıç deniz seviyesinin $8$ m altındadır: $-8$ m."
           ]
         }

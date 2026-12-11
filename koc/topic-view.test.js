@@ -120,6 +120,23 @@ assert.ok(V.view(KOC(durum('yok', 'anlatim')), KONULAR, esc).includes('data-koc=
   const yd = V.view(KOC(durum('a', 'soru', { soru: Object.assign({}, soru, { yardimli: true }) })), KONULAR, esc);
   assert.ok(yd.includes('koc-cozum') && yd.includes('Sonraki soru') && !yd.includes('Başka soru'));
   assert.strictEqual((yd.match(/disabled/g) || []).length, 0, 'yardımlıyken doğru şık seçilebilir');
+  // doğru şık işareti: yalnız çözülünce ve yalnız doğru şıkta (siralama [2,0,3,1] -> doğru (0) konum 1'de)
+  const dogruSay = (x) => (x.match(/class="dogru"/g) || []).length;
+  assert.strictEqual(dogruSay(h), 0, 'çözülmeden doğru işareti yok');
+  assert.strictEqual(dogruSay(el), 0, 'eleme doğru işareti vermez');
+  assert.strictEqual(dogruSay(yd), 0, 'yardımlı ama çözülmemiş: işaret yok');
+  assert.ok(!h.includes('✓') && !yd.includes('Doğru cevap:'));
+  assert.strictEqual(dogruSay(cz), 1);
+  assert.ok(/<button class="dogru" data-koc="sec" data-index="1" disabled>[^]*?doğru<\/button>/.test(cz), 'işaret doğru konumda');
+  assert.ok(cz.includes('✓') && cz.includes('Doğru cevap:'), 'renk dışında işaret ve ekran okuyucu metni');
+  // eleme + çözüm birlikte: elenen şık disabled kalır, doğru olmayan şıklarda işaret yok
+  const ec = V.view(KOC(durum('a', 'soru', { soru: Object.assign({}, soru, { elenen: [3], yanlis: 1, cozuldu: true }) })), KONULAR, esc);
+  assert.ok(/data-index="3" disabled/.test(ec) && dogruSay(ec) === 1 && !/class="dogru" data-koc="sec" data-index="3"/.test(ec));
+  // kaçış korunur: doğru şık metni <script> içerse de kaçışlı
+  const KS = konu('s', { sorular: [Object.assign({}, A.sorular[0], { dogru: 1 })] });
+  const ks = V.view(KOC(durum('s', 'soru', { soru: Object.assign({}, soru, { cozuldu: true }) })), [KS], esc);
+  assert.ok(/<button class="dogru" data-koc="sec" data-index="3" disabled>[^]*?yanlış &lt;script&gt;/.test(ks), 'doğru şık kaçışlı');
+  hazir(ks); hazir(cz);
   // bozuk soru indeksi çökertmez
   assert.doesNotThrow(() => V.view(KOC(durum('a', 'soru', { soru: Object.assign({}, soru, { index: 9 }) })), KONULAR, esc));
 }

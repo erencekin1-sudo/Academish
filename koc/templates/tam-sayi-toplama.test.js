@@ -82,4 +82,5 @@ for (const z of [0, 4, '2', 2.5, NaN, undefined]) {
   assert.throws(() => G.generate('tam-sayi-toplama', 1, z), `zorluk ${String(z)} fırlatmalı`);
   assert.throws(() => T.uret({ int: () => 1 }, z), /Geçersiz zorluk/);
 }
+assert.strictEqual(T.girdiOrnek, '-7', 'yer tutucu örneği tam sayı');
 console.log('tam-sayi-toplama.test.js geçti');

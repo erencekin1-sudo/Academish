@@ -151,6 +151,13 @@
       return y;
     }
     const yanilgiId = soru.yanilgiAyirt(r.girilen) || null;
+    // Konu içinde: aynı id'li konu yanılgısının hatırlatması şablonunkinin önüne geçer.
+    const konuY = konuModu && yanilgiId
+      ? ((konularAl().find((k) => k && k.id === a.konu) || {}).yanilgilar || []).find((e) => e && e.id === yanilgiId)
+      : null;
+    const ty = konuY && typeof konuY.hatirlatma === 'string'
+      ? Object.assign({}, t, { yanilgilar: Object.assign({}, t.yanilgilar, { [yanilgiId]: { ad: konuY.ad, hatirlatma: konuY.hatirlatma } }) })
+      : t;
     const ust = M.record(koc.ustalik[key], { ok: false, yanilgiId });
     y.ustalik[key] = ust;
     const yanlis = a.yanlis + 1;
@@ -159,7 +166,7 @@
       yanlisSayisi: yanlis,
       yanilgiTekrar: yanilgiId ? M.yanilgiSayisi(ust, yanilgiId) : 0
     });
-    y.aktif = Object.assign({}, a, { yanlis, yardimli: a.yardimli || tur === 'adim', mesaj: { tur, metin: hamleMesaji(tur, a, t, soru, yanilgiId) } });
+    y.aktif = Object.assign({}, a, { yanlis, yardimli: a.yardimli || tur === 'adim', mesaj: { tur, metin: hamleMesaji(tur, a, ty, soru, yanilgiId) } });
     return y;
   }
 
@@ -216,6 +223,9 @@
   // ---- HTML ----
   // Satırdaki ham LaTeX kesirlerini (ör. -\frac{1}{2}) KaTeX'e, kalan düz metni kaçışlayarak yazar.
   function satir(metin, esc) {
+    // $…$ içeren satırlar (ör. konu yanılgı hatırlatması) konu ekranıyla aynı biçimde yazılır.
+    const p = MATH.parts(String(metin));
+    if (p && p.some((x) => x.tur === 'matematik')) return MATH.rich(String(metin), esc);
     const re = /-?\\frac\{-?\d+\}\{\d+\}/g;
     let out = '', son = 0, m;
     const s = String(metin);
@@ -230,11 +240,12 @@
 
   function kart(a, soru, esc, konuModu, konuAd) {
     const t = G.get(a.sablon);
-    const baslik = konuModu && konuAd ? esc(konuAd) + ' · ' + esc(t.ad) : esc(t.ad);
+    const baslik = konuModu && konuAd && konuAd !== t.ad ? esc(konuAd) + ' · ' + esc(t.ad) : esc(t.ad);
+    const ornek = typeof t.girdiOrnek === 'string' && t.girdiOrnek ? 'Cevabın (ör. ' + t.girdiOrnek + ')' : 'Cevabın';
     let html = '<section class="koc"><h3>' + baslik + ' <small>zorluk ' + esc(a.zorluk) + '</small></h3>' +
       '<div class="koc-soru">' + MATH.html(soru.soruLatex) + '</div>';
     if (!a.cozuldu) {
-      html += '<input type="text" inputmode="text" autocomplete="off" id="koc-girdi" placeholder="Cevabın (ör. 3/4)" aria-label="Cevap">' +
+      html += '<input type="text" inputmode="text" autocomplete="off" id="koc-girdi" placeholder="' + esc(ornek) + '" aria-label="Cevap">' +
         '<div class="koc-btns"><button data-koc="cevapla">Cevapla</button>' +
         '<button class="ghost" data-koc="' + (konuModu ? 'konuAnlamadim' : 'anlamadim') + '">Anlamadım</button>' +
         '<button class="ghost" data-koc="' + (konuModu ? 'sonraki' : 'yeniSoru') + '">' + (a.yardimli && !konuModu ? 'Yeni soru' : 'Başka soru') + '</button>' +

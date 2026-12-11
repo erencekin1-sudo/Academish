@@ -484,6 +484,51 @@ assert.doesNotThrow(() => U.view({ aktif: { sablon: 'yok' } }, esc));
   // başlıkta konu adı: yalnız konu modunda
   assert.ok(gor(t).includes('Konu kt · '), 'konu modunda başlık');
   assert.ok(!gor(s).includes(' · '), 'konu dışında başlık değişmez');
+  // konu adı şablon adıyla aynıysa başlık tekrarlanmaz
+  {
+    const tAd = G.get('tam-sayi-toplama').ad;
+    const once = globalThis.AGS_KOC_DATA;
+    globalThis.AGS_KOC_DATA = { konular: KONULAR.map((k) => (k.id === 'kt' ? Object.assign({}, k, { ad: tAd }) : k)) };
+    const h = gor(t);
+    assert.ok(!h.includes(' · ') && h.includes('<h3>' + esc(tAd) + ' <small>'), 'aynı ad: yalnız şablon adı');
+    globalThis.AGS_KOC_DATA = once;
+    assert.ok(gor(t).includes('<h3>Konu kt · ' + esc(tAd) + ' <small>'), 'farklı ad: konu · şablon');
+  }
+  // yer tutucu şablondan gelir; yoksa nötr
+  {
+    const yt = (h) => (/id="koc-girdi" placeholder="([^"]*)"/.exec(h) || [])[1];
+    assert.strictEqual(yt(gor(t)), 'Cevabın (ör. -7)', 'tam sayı şablonu');
+    assert.strictEqual(yt(gor(ac(BOS, 'basla', { sablon: 'kesir-toplama' }))), 'Cevabın (ör. 3/4)', 'kesir şablonu');
+    const T2 = G.get('tam-sayi-toplama');
+    const eski = T2.girdiOrnek;
+    try {
+      delete T2.girdiOrnek;
+      assert.strictEqual(yt(gor(t)), 'Cevabın', 'girdiOrnek yoksa nötr');
+      T2.girdiOrnek = '"><script>x</script>';
+      assert.strictEqual(yt(gor(t)), 'Cevabın (ör. &quot;&gt;&lt;script&gt;x&lt;/script&gt;)', 'yer tutucu kaçışlı');
+    } finally { T2.girdiOrnek = eski; }
+  }
+  // konu içi şablon sorusunda yanılgı hatırlatması: konuda aynı id varsa konunun metni, yoksa şablonunki
+  {
+    const ters = (k) => String(-soru(k).cevap.n);
+    const ikiKez = (k) => { let x = ac(k, 'cevapla', { girdi: ters(k) }); x = ac(x, 'cevapla', { girdi: ters(x) }); return x; };
+    const tY = G.get('tam-sayi-toplama').yanilgilar['isaret-hatasi'].hatirlatma;
+    const sablonlu = ikiKez(t);
+    assert.ok(soru(t).cevap.n !== 0n);
+    assert.strictEqual(sablonlu.aktif.mesaj.tur, 'yanilgiHatirlatma');
+    assert.ok(sablonlu.aktif.mesaj.metin.includes(tY), 'konuda yoksa şablon hatırlatması');
+    const once = globalThis.AGS_KOC_DATA;
+    globalThis.AGS_KOC_DATA = { konular: KONULAR.map((k) => (k.id === 'kt' ? Object.assign({}, k, {
+      yanilgilar: k.yanilgilar.concat([{ id: 'isaret-hatasi', ad: 'İ', neden: 'n', hatirlatma: 'KONU-HATIRLATMA $-3+5=2$ ' + SC }])
+    }) : k)) };
+    const konulu = ikiKez(t);
+    assert.strictEqual(konulu.aktif.mesaj.tur, 'yanilgiHatirlatma');
+    assert.ok(konulu.aktif.mesaj.metin.startsWith('KONU-HATIRLATMA') && !konulu.aktif.mesaj.metin.includes(tY), 'konu hatırlatması öne geçer');
+    const h = gor(konulu);
+    assert.ok(h.includes('KONU-HATIRLATMA') && !h.includes('$-3+5=2$') && h.includes('-3+5=2'), '$…$ ham dolar olmadan yazılır');
+    assert.ok(h.includes('&lt;script&gt;'), 'hatırlatma kaçışlı');
+    globalThis.AGS_KOC_DATA = once;
+  }
   // eski konu mesajı kart mesajıyla yan yana gösterilmez (gecersiz ve yardimli yolları)
   {
     const eski = (x) => { const y = J(x); y.konu.mesaj = { tur: 'ozet', metin: 'ESKI-MESAJ' }; return y; };

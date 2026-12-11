@@ -69,7 +69,9 @@
     h += '<div class="koc-btns koc-siklar">' + s.siralama.map((orijinal, pos) => {
       const sec = dizi(item.secenekler)[orijinal];
       const kapali = s.cozuldu || s.elenen.includes(pos);
-      return '<button data-koc="sec" data-index="' + pos + '"' + (kapali ? ' disabled' : '') + '><b>' +
+      const dogru = s.cozuldu && orijinal === item.dogru;
+      return '<button' + (dogru ? ' class="dogru"' : '') + ' data-koc="sec" data-index="' + pos + '"' + (kapali ? ' disabled' : '') + '>' +
+        (dogru ? '<span aria-hidden="true">✓ </span><span class="sr-only">Doğru cevap: </span>' : '') + '<b>' +
         esc(HARFLER[pos] || pos + 1) + '</b> ' + metin(duz(sec) ? sec.metin : '', esc) + '</button>';
     }).join('') + '</div>' + kutu(koc.konu.mesaj, esc);
     const m = koc.konu.mesaj;
