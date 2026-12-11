@@ -48,8 +48,9 @@ assert(validate([{}])[0].includes('konular[0]'));
 const b = kopya(); b.id = 'kesir-toplama-ileri'; b.onkosullar = [ID];
 assert.deepStrictEqual(validate([temel, b]), []);
 
-// Gerçek boş içerik klasörü.
+// build() canlı içerikten bağımsız olarak şekil sözleşmesini korur.
 const sonuc = build();
-assert.deepStrictEqual(sonuc, { konular: [], errors: [] });
+assert(Array.isArray(sonuc.konular));
+assert.strictEqual(sonuc.errors.length, 0);
 
 console.log('validate.test.js geçti');
