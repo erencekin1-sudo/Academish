@@ -49,7 +49,7 @@
     if (ax === ay) return ifade + '0 (zıt işaretli ve mutlak değerler eşit: ' + ax + ' - ' + ay + ' = 0).';
     const buyuk = Math.max(ax, ay), kucuk = Math.min(ax, ay);
     const hangi = (ax > ay ? x : y) > 0 ? 'pozitif' : 'negatif';
-    return ifade + sonuc + ' (zıt işaretliler: büyük mutlak değerden küçüğünü çıkar, büyük olanın işaretini al: ' +
+    return ifade + sonuc + ' (zıt işaretliler: büyük mutlak değerden küçüğünü çıkar, mutlak değeri büyük olanın işaretini al: ' +
       buyuk + ' - ' + kucuk + ' = ' + (buyuk - kucuk) + ', işaret ' + hangi + ').';
   }
 
@@ -92,10 +92,10 @@
     ad: 'Tam sayılarda toplama ve çıkarma',
     zorlukAraligi: [1, 3],
     girdiOrnek: '-7',
-    ozet: 'Tam sayıları toplarken önce işaretlere bakarız: aynı işaretliler toplanır, zıt işaretlilerde büyük mutlak değerden küçüğü çıkarılır ve büyük olanın işareti alınır.',
+    ozet: 'Tam sayıları toplarken önce işaretlere bakarız: aynı işaretliler toplanır, zıt işaretlilerde büyük mutlak değerden küçüğü çıkarılır ve mutlak değeri büyük olanın işareti alınır.',
     ipuclari: [
       'Önce sayıların işaretlerine bak: aynı mı, zıt mı?',
-      'Aynı işaretliyse mutlak değerleri topla ve işareti koru; zıt işaretliyse büyük mutlak değerden küçüğünü çıkar ve büyük olanın işaretini yaz.'
+      'Aynı işaretliyse mutlak değerleri topla ve işareti koru; zıt işaretliyse büyük mutlak değerden küçüğünü çıkar ve mutlak değeri büyük olanın işaretini yaz.'
     ],
     yanilgilar: {
       'isaret-hatasi': {

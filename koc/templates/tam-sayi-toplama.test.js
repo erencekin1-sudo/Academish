@@ -83,4 +83,17 @@ for (const z of [0, 4, '2', 2.5, NaN, undefined]) {
   assert.throws(() => T.uret({ int: () => 1 }, z), /Geçersiz zorluk/);
 }
 assert.strictEqual(T.girdiOrnek, '-7', 'yer tutucu örneği tam sayı');
+// Öğrencinin gördüğü metinlerde yalın "büyük olan"/"küçük olan" yok (işaretli sayılarda "daha büyük sayı" gibi okunur).
+{
+  const belirsiz = (m) => /(büyük|küçük) olan/i.test(String(m).replace(/mutlak değeri (büyük|küçük) olan/gi, ''));
+  assert.ok(!belirsiz('a mutlak değeri büyük olanın b') && belirsiz('büyük olanın işareti'), 'denetçi kendisi');
+  const metinler = [T.ozet].concat(T.ipuclari, Object.values(T.yanilgilar).map((y) => y.ad + ' ' + y.hatirlatma));
+  for (const m of metinler) assert.ok(!belirsiz(m), 'belirsiz ifade: ' + m);
+  for (let zorluk = 1; zorluk <= 3; zorluk++) {
+    for (let seed = 1; seed <= 300; seed++) {
+      const s = G.generate('tam-sayi-toplama', seed, zorluk);
+      for (const m of s.adimlar.concat([s.soruLatex])) assert.ok(!belirsiz(m), 'belirsiz adım: ' + m);
+    }
+  }
+}
 console.log('tam-sayi-toplama.test.js geçti');
