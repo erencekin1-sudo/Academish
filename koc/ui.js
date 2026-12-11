@@ -177,7 +177,7 @@
   // ---- HTML ----
   // Satırdaki ham LaTeX kesirlerini (ör. -\frac{1}{2}) KaTeX'e, kalan düz metni kaçışlayarak yazar.
   function satir(metin, esc) {
-    const re = /-?\\frac\{\d+\}\{\d+\}/g;
+    const re = /-?\\frac\{-?\d+\}\{\d+\}/g;
     let out = '', son = 0, m;
     const s = String(metin);
     while ((m = re.exec(s))) {

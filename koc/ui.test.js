@@ -239,4 +239,25 @@ assert.ok(!/<script|<b /i.test(U.view(kot2, esc)));
 assert.doesNotThrow(() => U.view(null, esc));
 assert.doesNotThrow(() => U.view({ aktif: { sablon: 'yok' } }, esc));
 
+// negatif paylı kesirler de matematik olarak işaretlenmeli (KaTeX yerine <m> işaretleyicisi)
+{
+  const MATH = require('./math.js');
+  const orijinal = MATH.html;
+  MATH.html = (l) => '<m>' + esc(l) + '</m>';
+  try {
+    let negatif = 0;
+    for (let s = 1; s <= 150; s++) {
+      const base = { ustalik: {}, sayac: s, aktif: { sablon: 'kesir-toplama', tohum: s, zorluk: 3, yanlis: 0, anlamadim: 0, mesaj: null, cozuldu: true, sonAnahtar: '' } };
+      const cozum = U.view(base, esc);
+      const adim = U.view(U.act(Object.assign({}, base, { aktif: Object.assign({}, base.aktif, { cozuldu: false }) }), 'anlamadim', {}), esc);
+      for (const h of [cozum, adim]) {
+        const disari = h.replace(/<m>.*?<\/m>/g, '');
+        assert.ok(!disari.includes('frac'), 'KaTeX dışında ham \\frac kaldı, tohum ' + s);
+        if (/<m>\\frac\{-\d+\}/.test(h)) negatif++;
+      }
+    }
+    assert.ok(negatif > 0, 'negatif paylı satır örneği bulunmalı');
+  } finally { MATH.html = orijinal; }
+}
+
 console.log('ui.test.js tamam');
