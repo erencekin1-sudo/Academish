@@ -1,0 +1,297 @@
+{
+  "id": "ardisik-sayilar",
+  "ad": "Ardışık sayılar ve toplamları",
+  "onkosullar": ["tek-cift-asal"],
+  "ozet": "Ardışık tam sayılar $n, n+1, n+2, \\dots$; ardışık çift ya da tek sayılar $n, n+2, n+4, \\dots$ diye yazılır.\nEşit aralıklı sayıların toplamı terim sayısına bölünürse ortalama, yani terim sayısı tekse ortadaki terim bulunur.\nTerim sayısı $= \\frac{\\text{son} - \\text{ilk}}{\\text{fark}} + 1$, toplam $= \\frac{\\text{ilk} + \\text{son}}{2} \\cdot$ terim sayısı.\n$1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$, $2 + 4 + \\dots + 2n = n(n+1)$, $1 + 3 + \\dots + (2n-1) = n^{2}$.",
+  "anlatim": [
+    {
+      "baslik": "Ardışık tam sayılar",
+      "metin": "Birer birer artan tam sayılara ardışık tam sayılar denir. En küçüğüne $n$ dersek sonrakiler $n+1$, $n+2$, … olur. $k$ tane ardışık sayının en büyüğü $n + (k-1)$'dir, $n + k$ değil; çünkü ilk sayı $n + 0$'dır.",
+      "ornek": "$4$ ardışık sayı: $n$, $n+1$, $n+2$, $n+3$. Örneğin $15, 16, 17, 18$."
+    },
+    {
+      "baslik": "Ardışık çift ve tek sayılar",
+      "metin": "Ardışık çift sayılar da ardışık tek sayılar da ikişer ikişer artar: $n$, $n+2$, $n+4$, … Aradaki fark $1$ değil $2$'dir. $n$ çiftse ardışık çiftler, $n$ tekse ardışık tekler elde edilir.",
+      "ornek": "$17, 19, 21$ ardışık tek; $36, 38, 40$ ardışık çift sayılardır."
+    },
+    {
+      "baslik": "Ortadaki terim = ortalama",
+      "metin": "Eşit aralıklarla artan sayılarda toplamı terim sayısına bölersek ortalamayı buluruz. Terim sayısı tekse ortalama tam ortadaki terimdir; uçlara ortadan farkı ekleyip çıkararak ulaşırız. Terim sayısı çiftse ortalama iki orta terimin tam arasına düşer.",
+      "ornek": "Ardışık $5$ sayının toplamı $60$ ise ortadaki $60 \\div 5 = 12$; sayılar $10, 11, 12, 13, 14$."
+    },
+    {
+      "baslik": "Terim sayısı",
+      "metin": "Sabit bir farkla artan bir dizide terim sayısı $\\frac{\\text{son} - \\text{ilk}}{\\text{fark}} + 1$ ile bulunur. Bölüm, ilk terimden sonra kaç adım atıldığını söyler; sondaki $+1$ ise ilk terimin kendisini de saymak içindir. Bir çitin direklerini sayarken de aynı şey olur: $4$ aralık varsa $5$ direk vardır.",
+      "ornek": "$3, 7, 11, \\dots, 43$: $\\frac{43 - 3}{4} + 1 = 11$ terim."
+    },
+    {
+      "baslik": "Eşit aralıklı sayıların toplamı",
+      "metin": "Böyle bir dizide ilk ve son terimin ortalaması bütün terimlerin ortalamasına eşittir. Bu yüzden toplam $= \\frac{\\text{ilk} + \\text{son}}{2} \\cdot$ terim sayısı olur. Baştan ve sondan birer terimi eşleştirirsen her çiftin toplamı aynıdır.",
+      "ornek": "$3 + 7 + \\dots + 43 = \\frac{3 + 43}{2} \\cdot 11 = 23 \\cdot 11 = 253$."
+    },
+    {
+      "baslik": "Hazır toplamlar",
+      "metin": "Çok kullanılan üç toplam: $1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$; ilk $n$ çift sayının toplamı $2 + 4 + \\dots + 2n = n(n+1)$; ilk $n$ tek sayının toplamı $1 + 3 + \\dots + (2n-1) = n^{2}$. Bu formüllerdeki $n$ son terim değil, terim sayısıdır.",
+      "ornek": "$1 + 3 + \\dots + 19$: $10$ terim var, toplam $10^{2} = 100$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Ardışık üç tek sayının toplamı $81$ ise en büyüğü kaçtır?",
+      "adimlar": [
+        "Ortadaki sayı ortalamadır: $81 \\div 3 = 27$.",
+        "Ardışık tek sayılar ikişer arttığından sayılar $25$, $27$, $29$'dur.",
+        "Kontrol: $25 + 27 + 29 = 81$."
+      ],
+      "cevap": "$29$"
+    },
+    {
+      "soru": "$9 + 15 + 21 + \\dots + 99$ toplamı kaçtır?",
+      "adimlar": [
+        "Fark $6$'dır. Terim sayısı: $\\frac{99 - 9}{6} + 1 = 15 + 1 = 16$.",
+        "İlk ve son terimin ortalaması: $\\frac{9 + 99}{2} = 54$.",
+        "Toplam: $54 \\cdot 16 = 864$."
+      ],
+      "cevap": "$864$"
+    },
+    {
+      "soru": "Ardışık dört tam sayının toplamı $90$ ise en küçüğü kaçtır?",
+      "adimlar": [
+        "Sayılara $n$, $n+1$, $n+2$, $n+3$ diyelim; toplam $4n + 6$ olur.",
+        "$4n + 6 = 90$ ise $4n = 84$, yani $n = 21$.",
+        "Kontrol: $21 + 22 + 23 + 24 = 90$."
+      ],
+      "cevap": "$21$"
+    },
+    {
+      "soru": "$2 + 4 + 6 + \\dots + 50$ toplamı kaçtır?",
+      "adimlar": [
+        "Bunlar ilk $n$ çift sayıdır; son terim $2n = 50$ olduğundan terim sayısı $n = 25$.",
+        "İlk $n$ çift sayının toplamı $n(n+1)$: $25 \\cdot 26 = 650$."
+      ],
+      "cevap": "$650$"
+    }
+  ],
+  "ipuclari": [
+    "Önce ne istendiğini belirle. Toplam verilip bir terim isteniyorsa toplamı terim sayısına böl, ortadaki değeri bul ve oradan istenen uca adım adım (ardışık çift ve teklerde ikişer) git. Terim sayısı ya da toplam isteniyorsa önce $\\frac{\\text{son} - \\text{ilk}}{\\text{fark}} + 1$ ile terim sayısını bul.",
+    "Terim sayısında üç adımı unutma: son ile ilk terimin farkını al, ortak farka böl, $1$ ekle. Hazır formüllerde $n$'nin son terim değil terim sayısı olduğunu kontrol et."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ardisik-fark",
+      "ad": "Ardışık çift ya da tek sayıları birer artırmak",
+      "neden": "Ardışık çift veya tek sayılar $n, n+1, n+2$ diye yazılmış ya da ortadan uçlara birer adımla gidilmiş.",
+      "hatirlatma": "Ardışık çift sayılar da ardışık tek sayılar da ikişer artar: $n, n+2, n+4, \\dots$"
+    },
+    {
+      "id": "ortanca-uc",
+      "ad": "İstenen terim yerine ortadaki terimi (ya da öbür ucu) vermek",
+      "neden": "Toplam terim sayısına bölünerek ortalama doğru bulunmuş ama soru en büyüğü sorarken ortalama ya da en küçük terim cevap olarak yazılmış (veya tersi).",
+      "hatirlatma": "Toplam ÷ terim sayısı ortadaki değeri verir; oradan istenen uca kadar adım adım gitmeyi unutma."
+    },
+    {
+      "id": "kurulum-hatasi",
+      "ad": "Son terimi $n + k$ diye yazmak",
+      "neden": "$k$ tane ardışık sayının sonuncusu $n + k$ (ardışık çiftlerde $n + 2k$) sanılmış; oysa ilk terim $n + 0$ olduğu için son terim bir adım geridedir.",
+      "hatirlatma": "$k$ tane ardışık sayı $n$'den $n + (k-1)$'e kadar gider; ardışık çift ya da teklerde son terim $n + 2(k-1)$'dir."
+    },
+    {
+      "id": "terim-sayisi-bir",
+      "ad": "Terim sayısını bir eksik ya da fazla saymak",
+      "neden": "Terim sayısında sondaki $+1$ unutulmuş ya da bir toplamdan çıkarılması gereken terimler sayılırken sınırdaki terim de çıkarılmış.",
+      "hatirlatma": "Adım sayısı ile terim sayısı farklıdır: $\\frac{\\text{son} - \\text{ilk}}{\\text{fark}}$ adım vardır, terim sayısı bundan $1$ fazladır."
+    },
+    {
+      "id": "fark-bolme",
+      "ad": "Terim sayısında ortak farka bölmemek",
+      "neden": "Terimler ikişer, üçer, … artarken terim sayısı birer artıyormuş gibi son $-$ ilk $+ 1$ diye bulunmuş.",
+      "hatirlatma": "Son ile ilk terim arasındaki farkı önce ortak farka böl, sonra $1$ ekle."
+    },
+    {
+      "id": "son-terim-sayi",
+      "ad": "Terim sayısını son terimden okumak",
+      "neden": "Dizinin nereden başladığı ya da kaçar arttığı dikkate alınmadan terim sayısı son terim (veya son terim ÷ fark) sanılmış, toplam $1$'den başlıyormuş gibi hesaplanmış.",
+      "hatirlatma": "$2 + 4 + \\dots + 30$'da $15$ terim, $1 + 3 + \\dots + 49$'da $25$ terim vardır; terim sayısını formülle bul, son terimi $n$ yerine koyma."
+    },
+    {
+      "id": "formul-karisik",
+      "ad": "Hazır toplam formüllerini karıştırmak",
+      "neden": "$\\frac{n(n+1)}{2}$, $n(n+1)$ ve $n^{2}$ formülleri yer değiştirmiş ya da $\\frac{n(n-1)}{2}$ gibi yanlış bir biçim kullanılmış.",
+      "hatirlatma": "$1 + \\dots + n = \\frac{n(n+1)}{2}$; ilk $n$ çift sayı $n(n+1)$; ilk $n$ tek sayı $n^{2}$. Emin olamazsan küçük bir $n$ ile dene: $1 + 3 = 4 = 2^{2}$."
+    },
+    {
+      "id": "yariya-bolme",
+      "ad": "Toplamda $2$'ye bölmeyi unutmak",
+      "neden": "İlk ve son terimin toplamı ortalamaya çevrilmeden terim sayısıyla çarpılmış; ya da $n(n+1)$ yarıya indirilmemiş.",
+      "hatirlatma": "Toplam $= \\frac{\\text{ilk} + \\text{son}}{2} \\cdot$ terim sayısı. Her eşleşen çiftin toplamı $\\text{ilk} + \\text{son}$'dur ama çift sayısı terim sayısının yarısıdır."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "Ardışık üç tam sayının toplamı $141$ ise en büyüğü kaçtır?",
+      "secenekler": [
+        { "metin": "$47$", "yanilgi": "ortanca-uc" },
+        { "metin": "$49$", "yanilgi": "ardisik-fark" },
+        { "metin": "$48$" },
+        { "metin": "$46$", "yanilgi": "ortanca-uc" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ortadaki sayı: $141 \\div 3 = 47$.",
+        "Sayılar $46$, $47$, $48$'dir; en büyüğü $47 + 1$.",
+        "Cevap: $48$."
+      ]
+    },
+    {
+      "soru": "Ardışık beş tek sayının toplamı $135$ ise en küçüğü kaçtır?",
+      "secenekler": [
+        { "metin": "$23$" },
+        { "metin": "$27$", "yanilgi": "ortanca-uc" },
+        { "metin": "$25$", "yanilgi": "ardisik-fark" },
+        { "metin": "$31$", "yanilgi": "ortanca-uc" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ortadaki sayı: $135 \\div 5 = 27$.",
+        "Ardışık tek sayılar ikişer değiştiğinden ortadan iki adım geri gideriz: $27 - 4 = 23$. Sayılar $23, 25, 27, 29, 31$.",
+        "Cevap: $23$."
+      ]
+    },
+    {
+      "soru": "$12, 16, 20, \\dots, 96$ dizisinde kaç terim vardır?",
+      "secenekler": [
+        { "metin": "$21$", "yanilgi": "terim-sayisi-bir" },
+        { "metin": "$24$", "yanilgi": "son-terim-sayi" },
+        { "metin": "$85$", "yanilgi": "fark-bolme" },
+        { "metin": "$22$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ortak fark $4$'tür. Adım sayısı: $\\frac{96 - 12}{4} = 21$.",
+        "İlk terimi de sayarız: $21 + 1 = 22$.",
+        "Cevap: $22$."
+      ]
+    },
+    {
+      "soru": "$8 + 13 + 18 + \\dots + 98$ toplamı kaçtır?",
+      "secenekler": [
+        { "metin": "$954$", "yanilgi": "terim-sayisi-bir" },
+        { "metin": "$1007$" },
+        { "metin": "$2014$", "yanilgi": "yariya-bolme" },
+        { "metin": "$4823$", "yanilgi": "fark-bolme" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Terim sayısı: $\\frac{98 - 8}{5} + 1 = 18 + 1 = 19$.",
+        "İlk ve son terimin ortalaması: $\\frac{8 + 98}{2} = 53$.",
+        "Toplam: $53 \\cdot 19 = 1007$. Cevap: $1007$."
+      ]
+    },
+    {
+      "soru": "$1 + 2 + 3 + \\dots + 36$ toplamı kaçtır?",
+      "secenekler": [
+        { "metin": "$1332$", "yanilgi": "yariya-bolme" },
+        { "metin": "$1296$", "yanilgi": "formul-karisik" },
+        { "metin": "$630$", "yanilgi": "formul-karisik" },
+        { "metin": "$666$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$1$'den $n$'ye kadar toplam $\\frac{n(n+1)}{2}$; burada $n = 36$.",
+        "$\\frac{36 \\cdot 37}{2} = 18 \\cdot 37 = 666$.",
+        "Cevap: $666$."
+      ]
+    },
+    {
+      "soru": "$2 + 4 + 6 + \\dots + 30$ toplamı kaçtır?",
+      "secenekler": [
+        { "metin": "$240$" },
+        { "metin": "$225$", "yanilgi": "formul-karisik" },
+        { "metin": "$930$", "yanilgi": "son-terim-sayi" },
+        { "metin": "$120$", "yanilgi": "formul-karisik" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Son terim $2n = 30$ olduğundan $n = 15$ terim vardır.",
+        "İlk $n$ çift sayının toplamı $n(n+1) = 15 \\cdot 16 = 240$.",
+        "Cevap: $240$."
+      ]
+    },
+    {
+      "soru": "$1 + 3 + 5 + \\dots + 49$ toplamı kaçtır?",
+      "secenekler": [
+        { "metin": "$650$", "yanilgi": "formul-karisik" },
+        { "metin": "$2401$", "yanilgi": "son-terim-sayi" },
+        { "metin": "$625$" },
+        { "metin": "$325$", "yanilgi": "formul-karisik" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Son terim $2n - 1 = 49$ olduğundan $n = 25$ terim vardır.",
+        "İlk $n$ tek sayının toplamı $n^{2} = 25^{2} = 625$.",
+        "Cevap: $625$."
+      ]
+    },
+    {
+      "soru": "Ardışık altı tam sayının toplamı $177$ ise en büyüğü kaçtır?",
+      "secenekler": [
+        { "metin": "$29{,}5$", "yanilgi": "ortanca-uc" },
+        { "metin": "$27$", "yanilgi": "ortanca-uc" },
+        { "metin": "$33$", "yanilgi": "kurulum-hatasi" },
+        { "metin": "$32$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Sayılar $n, n+1, \\dots, n+5$; toplam $6n + 15 = 177$, buradan $n = 27$.",
+        "Altı sayı $27$'den $27 + 5 = 32$'ye kadar gider ($29{,}5$ yalnızca ortalamadır).",
+        "Cevap: $32$."
+      ]
+    },
+    {
+      "soru": "Ardışık üç pozitif çift sayıdan en küçüğünün $3$ katı, en büyüğünden $36$ fazladır. En büyük sayı kaçtır?",
+      "secenekler": [
+        { "metin": "$21$", "yanilgi": "ardisik-fark" },
+        { "metin": "$24$" },
+        { "metin": "$20$", "yanilgi": "ortanca-uc" },
+        { "metin": "$22$", "yanilgi": "ortanca-uc" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Sayılar $n$, $n+2$, $n+4$ olsun. Koşul: $3n = (n + 4) + 36$.",
+        "$2n = 40$, $n = 20$; sayılar $20, 22, 24$.",
+        "Cevap: $24$."
+      ]
+    },
+    {
+      "soru": "Ardışık yedi çift sayının toplamı $322$ ise en büyüğü kaçtır?",
+      "secenekler": [
+        { "metin": "$46$", "yanilgi": "ortanca-uc" },
+        { "metin": "$52$" },
+        { "metin": "$49$", "yanilgi": "ardisik-fark" },
+        { "metin": "$54$", "yanilgi": "kurulum-hatasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Ortadaki (dördüncü) sayı: $322 \\div 7 = 46$.",
+        "Ortadan üç adım ileri, her adım $2$: $46 + 6 = 52$. Sayılar $40, 42, \\dots, 52$.",
+        "Cevap: $52$."
+      ]
+    },
+    {
+      "soru": "$11 + 12 + 13 + \\dots + 40$ toplamı kaçtır?",
+      "secenekler": [
+        { "metin": "$765$" },
+        { "metin": "$754$", "yanilgi": "terim-sayisi-bir" },
+        { "metin": "$820$", "yanilgi": "son-terim-sayi" },
+        { "metin": "$1530$", "yanilgi": "yariya-bolme" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Terim sayısı: $40 - 11 + 1 = 30$.",
+        "Toplam: $\\frac{11 + 40}{2} \\cdot 30 = 51 \\cdot 15 = 765$. (Ya da $1$'den $40$'a toplamdan $1$'den $10$'a toplamı çıkar: $820 - 55$.)",
+        "Cevap: $765$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

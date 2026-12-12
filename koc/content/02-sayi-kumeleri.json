@@ -1,0 +1,288 @@
+{
+  "id": "sayi-kumeleri",
+  "ad": "Sayı kümeleri",
+  "onkosullar": ["tam-sayilar-toplama-cikarma"],
+  "ozet": "Rakamlar $0$'dan $9$'a kadar olan on semboldür; sayılar rakamlarla yazılır.\nSayma sayıları $1$'den, doğal sayılar $0$'dan başlar; tam sayılara negatifler de katılır.\n$\\frac{a}{b}$ ($a, b$ tam sayı, $b \\neq 0$) biçiminde yazılabilen her sayı rasyoneldir; yazılamayanlar ($\\sqrt{2}$, $\\pi$ gibi) irrasyoneldir.\nKümeler iç içedir: $\\mathbb{N}^{+} \\subset \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$ ve $\\mathbb{R} = \\mathbb{Q} \\cup \\mathbb{Q}'$.",
+  "anlatim": [
+    {
+      "baslik": "Rakam mı, sayı mı?",
+      "metin": "Sayıları yazmak için kullandığımız on sembole rakam denir: $0, 1, 2, \\dots, 9$. Rakamlar harflere, sayılar kelimelere benzer: $507$ sayısı $5$, $0$ ve $7$ rakamlarıyla yazılır. Her rakam tek başına bir sayıdır ama her sayı bir rakam değildir.",
+      "ornek": "$8$ hem rakam hem sayıdır; $38$ bir sayıdır ama rakam değildir."
+    },
+    {
+      "baslik": "Sayma sayıları ve doğal sayılar",
+      "metin": "Nesneleri sayarken $1$'den başlarız; bu yüzden $\\mathbb{N}^{+} = \\{1, 2, 3, \\dots\\}$ kümesine sayma sayıları denir. Ortada hiç nesne yoksa sonuç $0$'dır; $0$'ı da ekleyince doğal sayılar $\\mathbb{N} = \\{0, 1, 2, \\dots\\}$ elde edilir. İki kümenin tek farkı $0$'dır.",
+      "ornek": "$0 \\in \\mathbb{N}$ ama $0 \\notin \\mathbb{N}^{+}$."
+    },
+    {
+      "baslik": "Tam sayılar",
+      "metin": "Doğal sayılara negatiflerini de eklersek tam sayılar kümesi $\\mathbb{Z} = \\{\\dots, -2, -1, 0, 1, 2, \\dots\\}$ oluşur. $1, 2, 3, \\dots$ pozitif, $-1, -2, -3, \\dots$ negatif tam sayılardır; $0$ ne pozitif ne negatiftir. Negatif bir sayı doğal sayı olamaz.",
+      "ornek": "$-4 \\in \\mathbb{Z}$ ama $-4 \\notin \\mathbb{N}$."
+    },
+    {
+      "baslik": "Rasyonel sayılar",
+      "metin": "$a$ ve $b$ tam sayı, $b \\neq 0$ olmak üzere $\\frac{a}{b}$ biçiminde yazılabilen sayılara rasyonel sayı denir ($\\mathbb{Q}$). Önemli olan sayının görünüşü değil, böyle yazılıp yazılamamasıdır: her tam sayı rasyoneldir ($-6 = \\frac{-6}{1}$); sonlu ondalıklar ($0{,}35 = \\frac{7}{20}$) ve devirli ondalıklar ($0{,}\\overline{4} = \\frac{4}{9}$) da rasyoneldir.",
+      "ornek": "$\\frac{0}{9} = 0$ rasyoneldir; $\\frac{9}{0}$ ise tanımsızdır, bir sayı belirtmez."
+    },
+    {
+      "baslik": "İrrasyonel sayılar",
+      "metin": "$\\frac{a}{b}$ biçiminde yazılamayan sayılara irrasyonel sayı denir ($\\mathbb{Q}'$). Ondalık açılımları hiç bitmez ve düzenli tekrar eden bir blokları yoktur. Tam kare olmayan doğal sayıların karekökleri ($\\sqrt{2}$, $\\sqrt{3}$, $\\sqrt{10}$) ve $\\pi$ bu türdendir. Kök işareti tek başına bir şey söylemez: $\\sqrt{36} = 6$ rasyoneldir. $3{,}14$ ya da $\\frac{22}{7}$ ise $\\pi$'nin yalnızca yaklaşık değerleridir.",
+      "ornek": "$\\sqrt{20}$ irrasyoneldir ($20$ tam kare değil); $\\sqrt{49} = 7$ rasyoneldir."
+    },
+    {
+      "baslik": "Reel sayılar ve iç içe kümeler",
+      "metin": "Rasyonel ve irrasyonel sayılar birlikte reel sayıları oluşturur: $\\mathbb{R} = \\mathbb{Q} \\cup \\mathbb{Q}'$. Bir reel sayı ya rasyoneldir ya irrasyoneldir, ikisi birden olamaz. Kümeler iç içedir: $\\mathbb{N}^{+} \\subset \\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$. Bir sayı hangi kümedeyse onu kapsayan bütün kümelerde de bulunur.",
+      "ornek": "$5$ sayısı $\\mathbb{N}^{+}$, $\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ ve $\\mathbb{R}$ kümelerinin hepsindedir."
+    },
+    {
+      "baslik": "İrrasyonellerle işlem",
+      "metin": "İki irrasyonel sayının toplamının ya da çarpımının hangi kümede olacağı önceden bilinemez; hesaplayıp bakmak gerekir. Sonuç irrasyonel de çıkabilir, rasyonel de.",
+      "ornek": "$\\sqrt{5} + \\sqrt{5} = 2\\sqrt{5}$ irrasyoneldir; $\\sqrt{5} + (4 - \\sqrt{5}) = 4$ ve $\\sqrt{3} \\cdot \\sqrt{12} = \\sqrt{36} = 6$ ise rasyoneldir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$-9$, $0$, $\\frac{14}{2}$, $\\sqrt{11}$ ve $2{,}5$ sayılarından hangileri tam sayıdır?",
+      "adimlar": [
+        "$-9$ ve $0$ doğrudan tam sayıdır.",
+        "$\\frac{14}{2} = 7$ olduğundan o da tam sayıdır; kesir gibi yazılmış olması bunu değiştirmez.",
+        "$\\sqrt{11}$ irrasyoneldir; $2{,}5$ ise $2$ ile $3$ arasında kalır. İkisi de tam sayı değildir."
+      ],
+      "cevap": "$-9$, $0$ ve $\\frac{14}{2}$"
+    },
+    {
+      "soru": "$0{,}\\overline{7}$ sayısı rasyonel midir?",
+      "adimlar": [
+        "Sayıya $x$ diyelim: $x = 0{,}777\\dots$",
+        "$10x = 7{,}777\\dots$ olur; iki eşitliği taraf tarafa çıkarınca $9x = 7$ bulunur.",
+        "$x = \\frac{7}{9}$; pay ve payda tam sayı, payda $0$ değil."
+      ],
+      "cevap": "Evet, $0{,}\\overline{7} = \\frac{7}{9}$ rasyoneldir."
+    },
+    {
+      "soru": "$\\sqrt{2} \\cdot \\sqrt{18}$ çarpımı hangi sayı kümelerinin elemanıdır?",
+      "adimlar": [
+        "Kökleri birleştirelim: $\\sqrt{2} \\cdot \\sqrt{18} = \\sqrt{36} = 6$.",
+        "$6$ bir sayma sayısıdır; kümeler iç içe olduğundan $\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ ve $\\mathbb{R}$ kümelerinde de bulunur.",
+        "Buradan iki irrasyonelin çarpımının rasyonel olabileceğini de görürüz."
+      ],
+      "cevap": "$\\mathbb{N}^{+}$, $\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ ve $\\mathbb{R}$"
+    }
+  ],
+  "ipuclari": [
+    "Önce sayıyı sadeleştir veya hesapla ($\\frac{24}{8} = 3$, $\\sqrt{81} = 9$); kümesine sadeleşmiş hâline bakarak karar ver.",
+    "Sıfıra ve negatiflere dikkat: sayma sayıları $1$'den, doğal sayılar $0$'dan başlar, negatifler ilk kez $\\mathbb{Z}$'de görünür. $\\frac{a}{b}$ biçiminde yazılabilen her sayı rasyoneldir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "sifir-yeri",
+      "ad": "$0$'ın kümelerdeki yerini karıştırmak",
+      "neden": "$0$ sayma sayısı sanılmış ya da doğal sayı, rakam veya rasyonel sayı olmadığı düşünülmüş ($\\frac{0}{b}$ ile $\\frac{b}{0}$ karıştırılmış olabilir).",
+      "hatirlatma": "$0$ bir rakamdır, doğal sayıdır, tam sayıdır ve rasyoneldir ($\\frac{0}{5} = 0$); yalnızca sayma sayısı değildir ve ne pozitif ne negatiftir."
+    },
+    {
+      "id": "negatif-dogal",
+      "ad": "Negatif sayıları doğal ya da sayma sayısı saymak",
+      "neden": "Sayının önündeki eksi işareti gözden kaçırılmış, $-8$ gibi bir sayı doğal sayılar arasına alınmış.",
+      "hatirlatma": "Doğal sayılar $0, 1, 2, \\dots$ diye gider; negatif sayılar ilk kez tam sayılar kümesinde ($\\mathbb{Z}$) yer alır."
+    },
+    {
+      "id": "kok-irrasyonel",
+      "ad": "Kök işareti olan her sayıyı irrasyonel sanmak",
+      "neden": "$\\sqrt{49}$ gibi tam kare kökleri hesaplanmadan irrasyonel kabul edilmiş.",
+      "hatirlatma": "Önce kökü hesapla: kök içi tam kareyse ($\\sqrt{49} = 7$) sonuç tam sayıdır, dolayısıyla rasyoneldir."
+    },
+    {
+      "id": "bicim-yaniltmasi",
+      "ad": "Sayının yazılış biçimine aldanmak",
+      "neden": "Kümeye sayının değerine göre değil görünüşüne göre karar verilmiş: kesir gibi yazılan $\\frac{20}{4}$ tam sayı sayılmamış, tam sayılar ya da devirli ondalıklar rasyonel kabul edilmemiş.",
+      "hatirlatma": "Önce sadeleştir: $\\frac{20}{4} = 5$ bir tam sayıdır. Her tam sayı ($7 = \\frac{7}{1}$), her sonlu ondalık ve her devirli ondalık ($0{,}\\overline{3} = \\frac{1}{3}$) rasyoneldir."
+    },
+    {
+      "id": "rakam-sayi",
+      "ad": "Rakam ile sayıyı karıştırmak",
+      "neden": "Sayıların hepsinin rakam olduğu ya da $10$ gibi iki basamaklı bir sayının rakam olduğu düşünülmüş; ya da sayma sayıları yalnızca rakamlardan ibaret sanılmış.",
+      "hatirlatma": "Yalnızca on rakam vardır: $0, 1, \\dots, 9$. $10$ ve daha büyük sayılar bu rakamlarla yazılan sayılardır, kendileri rakam değildir."
+    },
+    {
+      "id": "yaklasik-deger",
+      "ad": "Yaklaşık değeri sayının kendisi sanmak",
+      "neden": "$\\pi \\approx 3{,}14$ ya da $\\sqrt{2} \\approx 1{,}41$ gibi yuvarlanmış değerler sayının tam değeri gibi kullanılmış, bu yüzden irrasyonel bir sayı rasyonel sanılmış.",
+      "hatirlatma": "$3{,}14$ ve $\\frac{22}{7}$ yalnızca $\\pi$'ye yakındır, ona eşit değildir. İrrasyonel bir sayının hiçbir sonlu ondalık yazımı onun tam değeri olamaz."
+    },
+    {
+      "id": "irrasyonel-islem",
+      "ad": "İrrasyonellerle işlemin sonucunu hesaplamadan tahmin etmek",
+      "neden": "İki irrasyonel sayının toplamının ya da çarpımının hep irrasyonel (veya hep rasyonel) olduğu varsayılmış.",
+      "hatirlatma": "Sonucu mutlaka hesapla: $\\sqrt{2} + \\sqrt{2} = 2\\sqrt{2}$ irrasyoneldir ama $\\sqrt{2} + (3 - \\sqrt{2}) = 3$ rasyoneldir."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$-8$, $0$, $5$ ve $14$ sayılarından hangileri sayma sayısıdır?",
+      "secenekler": [
+        { "metin": "$0$, $5$ ve $14$", "yanilgi": "sifir-yeri" },
+        { "metin": "$-8$, $5$ ve $14$", "yanilgi": "negatif-dogal" },
+        { "metin": "$5$ ve $14$" },
+        { "metin": "Yalnız $5$", "yanilgi": "rakam-sayi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Sayma sayıları $1, 2, 3, \\dots$ biçimindedir; $0$ ve negatif sayılar bu kümede yoktur.",
+        "$5$ ve $14$ pozitif tam sayılardır; $14$'ün iki basamaklı olması önemli değildir.",
+        "Cevap: $5$ ve $14$."
+      ]
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi doğal sayı değildir?",
+      "secenekler": [
+        { "metin": "$\\dfrac{20}{4}$", "yanilgi": "bicim-yaniltmasi" },
+        { "metin": "$0$", "yanilgi": "sifir-yeri" },
+        { "metin": "$\\sqrt{49}$", "yanilgi": "kok-irrasyonel" },
+        { "metin": "$-3$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$\\frac{20}{4} = 5$, $\\sqrt{49} = 7$ ve $0$ doğal sayılardır.",
+        "$-3$ negatif olduğundan doğal sayılar kümesinde bulunmaz.",
+        "Cevap: $-3$."
+      ]
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi irrasyonel sayıdır?",
+      "secenekler": [
+        { "metin": "$\\sqrt{64}$", "yanilgi": "kok-irrasyonel" },
+        { "metin": "$\\sqrt{15}$" },
+        { "metin": "$0{,}\\overline{27}$", "yanilgi": "bicim-yaniltmasi" },
+        { "metin": "$\\dfrac{\\sqrt{18}}{\\sqrt{2}}$", "yanilgi": "kok-irrasyonel" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$\\sqrt{64} = 8$ ve $\\frac{\\sqrt{18}}{\\sqrt{2}} = \\sqrt{9} = 3$ tam sayıdır.",
+        "$0{,}\\overline{27} = \\frac{27}{99} = \\frac{3}{11}$ devirli bir ondalıktır, rasyoneldir.",
+        "$15$ tam kare olmadığından $\\sqrt{15}$ kesir olarak yazılamaz. Cevap: $\\sqrt{15}$."
+      ]
+    },
+    {
+      "soru": "İki irrasyonel sayının toplamı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        { "metin": "Rasyonel de olabilir, irrasyonel de olabilir." },
+        { "metin": "Her zaman irrasyoneldir.", "yanilgi": "irrasyonel-islem" },
+        { "metin": "Her zaman rasyoneldir.", "yanilgi": "irrasyonel-islem" },
+        { "metin": "Hiçbir zaman $0$ olamaz.", "yanilgi": "irrasyonel-islem" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$\\sqrt{7} + \\sqrt{7} = 2\\sqrt{7}$ irrasyoneldir.",
+        "$\\sqrt{7} + (-\\sqrt{7}) = 0$ ise rasyoneldir; demek ki toplam $0$ bile olabilir.",
+        "Cevap: rasyonel de olabilir, irrasyonel de olabilir."
+      ]
+    },
+    {
+      "soru": "$\\{-4,\\ 0,\\ \\frac{15}{3},\\ \\frac{24}{8},\\ \\sqrt{2},\\ 7\\}$ kümesinin kaç elemanı doğal sayıdır?",
+      "secenekler": [
+        { "metin": "$3$", "yanilgi": "sifir-yeri" },
+        { "metin": "$4$" },
+        { "metin": "$2$", "yanilgi": "bicim-yaniltmasi" },
+        { "metin": "$5$", "yanilgi": "negatif-dogal" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Sadeleştirelim: $\\frac{15}{3} = 5$ ve $\\frac{24}{8} = 3$.",
+        "Doğal sayı olanlar: $0$, $5$, $3$ ve $7$. $-4$ negatif, $\\sqrt{2}$ irrasyoneldir.",
+        "Cevap: $4$."
+      ]
+    },
+    {
+      "soru": "Rakam ve sayı ile ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": [
+        { "metin": "Her sayı aynı zamanda bir rakamdır.", "yanilgi": "rakam-sayi" },
+        { "metin": "$10$ bir rakamdır.", "yanilgi": "rakam-sayi" },
+        { "metin": "$0$ bir rakam değildir.", "yanilgi": "sifir-yeri" },
+        { "metin": "Her rakam bir sayıdır ama her sayı bir rakam değildir." }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Rakamlar yalnızca $0, 1, \\dots, 9$'dur; $0$ da bunlardandır, $10$ ise iki rakamla yazılan bir sayıdır.",
+        "Her rakam tek başına bir sayıyı gösterir, ama $10$, $253$ gibi sayılar rakam değildir.",
+        "Cevap: her rakam bir sayıdır ama her sayı bir rakam değildir."
+      ]
+    },
+    {
+      "soru": "$0{,}\\overline{3}$, $2{,}75$, $-9$ ve $\\pi$ sayılarından hangileri rasyoneldir?",
+      "secenekler": [
+        { "metin": "$0{,}\\overline{3}$, $2{,}75$ ve $-9$" },
+        { "metin": "Yalnız $2{,}75$", "yanilgi": "bicim-yaniltmasi" },
+        { "metin": "$0{,}\\overline{3}$, $2{,}75$, $-9$ ve $\\pi$", "yanilgi": "yaklasik-deger" },
+        { "metin": "$2{,}75$ ve $-9$", "yanilgi": "bicim-yaniltmasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$0{,}\\overline{3} = \\frac{1}{3}$, $2{,}75 = \\frac{11}{4}$ ve $-9 = \\frac{-9}{1}$ kesir olarak yazılabilir.",
+        "$\\pi$ irrasyoneldir; $3{,}14$ onun yalnızca yaklaşık değeridir.",
+        "Cevap: $0{,}\\overline{3}$, $2{,}75$ ve $-9$."
+      ]
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        { "metin": "Her tam sayı bir rasyonel sayıdır.", "yanilgi": "bicim-yaniltmasi" },
+        { "metin": "$0$ bir doğal sayıdır.", "yanilgi": "sifir-yeri" },
+        { "metin": "Her rasyonel sayı bir tam sayıdır." },
+        { "metin": "$\\sqrt{81}$ bir sayma sayısıdır.", "yanilgi": "kok-irrasyonel" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Her tam sayı paydası $1$ olan bir kesirdir, $0$ doğal sayıdır ve $\\sqrt{81} = 9$ bir sayma sayısıdır; bu üç ifade doğrudur.",
+        "$\\frac{1}{2}$ rasyoneldir ama tam sayı değildir; dolayısıyla \"her rasyonel sayı bir tam sayıdır\" ifadesi yanlıştır.",
+        "Cevap: her rasyonel sayı bir tam sayıdır."
+      ]
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi rasyonel sayı değildir?",
+      "secenekler": [
+        { "metin": "$\\dfrac{0}{7}$", "yanilgi": "sifir-yeri" },
+        { "metin": "$\\dfrac{\\sqrt{5}}{2}$" },
+        { "metin": "$-4$", "yanilgi": "bicim-yaniltmasi" },
+        { "metin": "$1{,}\\overline{2}$", "yanilgi": "bicim-yaniltmasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$\\frac{0}{7} = 0$, $-4 = \\frac{-4}{1}$ ve $1{,}\\overline{2} = \\frac{11}{9}$ rasyoneldir.",
+        "$\\sqrt{5}$ irrasyonel olduğundan onun yarısı da kesir olarak yazılamaz.",
+        "Cevap: $\\frac{\\sqrt{5}}{2}$."
+      ]
+    },
+    {
+      "soru": "$\\sqrt{2} + x$ toplamı rasyonel bir sayı ise $x$ aşağıdakilerden hangisi olabilir?",
+      "secenekler": [
+        { "metin": "$\\sqrt{2}$", "yanilgi": "irrasyonel-islem" },
+        { "metin": "$-1{,}41$", "yanilgi": "yaklasik-deger" },
+        { "metin": "$\\dfrac{1}{\\sqrt{2}}$", "yanilgi": "irrasyonel-islem" },
+        { "metin": "$4 - \\sqrt{2}$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$\\sqrt{2} + (4 - \\sqrt{2}) = 4$ rasyoneldir.",
+        "$\\sqrt{2} + \\sqrt{2} = 2\\sqrt{2}$ ve $\\sqrt{2} + \\frac{1}{\\sqrt{2}} = \\frac{3\\sqrt{2}}{2}$ irrasyoneldir; $\\sqrt{2} - 1{,}41$ ise $0$ değildir, çok küçük bir irrasyonel sayıdır.",
+        "Cevap: $4 - \\sqrt{2}$."
+      ]
+    },
+    {
+      "soru": "$-\\frac{12}{4}$ sayısı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        { "metin": "Negatif bir tam sayıdır." },
+        { "metin": "Tam sayı değildir.", "yanilgi": "bicim-yaniltmasi" },
+        { "metin": "Bir doğal sayıdır.", "yanilgi": "negatif-dogal" },
+        { "metin": "Bir sayma sayısıdır.", "yanilgi": "negatif-dogal" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Sadeleştirelim: $-\\frac{12}{4} = -3$.",
+        "$-3$ bir tam sayıdır ama negatif olduğu için doğal sayı ya da sayma sayısı değildir.",
+        "Cevap: negatif bir tam sayıdır."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}
