@@ -19,7 +19,7 @@
     },
     {
       "baslik": "Dağılma",
-      "metin": "Parantezin önündeki çarpan, parantez içindeki her terimle çarpılır. Çarpanın işareti de çarpıma katılır; parantez içindeki terimlerin işaretleri ise kendi terimiyle birlikte hareket eder.",
+      "metin": "Parantezin önündeki çarpan, parantez içindeki her terimle çarpılır. Çarpanın işareti de çarpıma katılır; parantez içindeki terimlerin işaretleri ise kendi terimiyle birlikte hareket eder. Neden böyle? Pozitif bir sayıyla çarparken $2(a+3)$, \"iki tane $(a+3)$\" demektir; iki $a$ ve iki $3$ toplanır, yani çarpan her terime girer. Eksi bir çarpanda her terim, ters işaretle gelir.",
       "ornek": "$-3(-x+y-z)=3x-3y+3z$."
     },
     {
@@ -32,6 +32,7 @@
     {
       "soru": "$a(b-c)$ ifadesinin eşiti nedir?",
       "adimlar": [
+        "Nereden bakmalı? Parantezin önünde çarpan var: her terime dağıtılacak.",
         "$a$ çarpanı $b$ ile ve $-c$ ile çarpılır.",
         "$ab-ac$ bulunur."
       ],
@@ -40,6 +41,7 @@
     {
       "soru": "$-x(y-z)$ ifadesinin eşiti nedir?",
       "adimlar": [
+        "Nereden bakmalı? Çarpanın işareti eksi: işaretini de çarpıma kat.",
         "Çarpan $-x$: $-x\\cdot y=-xy$ ve $-x\\cdot(-z)=+xz$.",
         "$-xy+xz$ bulunur."
       ],
@@ -48,6 +50,7 @@
     {
       "soru": "$2(a+1)-3(2-a)$ ifadesinin eşiti nedir?",
       "adimlar": [
+        "Nereden bakmalı? İki parantez var: ikisini ayrı aç, sonra benzer terimleri topla.",
         "Parantezleri açalım: $2a+2-6+3a$.",
         "Benzer terimleri toplayalım: $5a-4$."
       ],
@@ -56,6 +59,7 @@
     {
       "soru": "$-3(-x+y-z)$ ifadesinin eşiti nedir?",
       "adimlar": [
+        "Nereden bakmalı? Parantezde üç terim var; çarpan üçüne de girecek.",
         "$-3$ ile çarpalım: $-3\\cdot(-x)=3x$, $-3\\cdot y=-3y$, $-3\\cdot(-z)=3z$.",
         "Sonuç $3x-3y+3z$."
       ],

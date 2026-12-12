@@ -8,7 +8,7 @@
   "anlatim": [
     {
       "baslik": "Dağılmanın tersi",
-      "metin": "Ortak paranteze almak, parantez açmanın tersidir. Terimlerin hepsinde bulunan ortak çarpanı (sayıların ortak böleni ve her terimde bulunan harfler) parantezin dışına yazarız.",
+      "metin": "Ortak paranteze almak, parantez açmanın tersidir. Terimlerin hepsinde bulunan ortak çarpanı (sayıların ortak böleni ve her terimde bulunan harfler) parantezin dışına yazarız. Neden böyle? Ortak paranteze almak, dağılmanın geri sarılmasıdır: dağıtınca $ab+ac$ çıkıyorsa $a(b+c)$ yazmak aynı işlemi tersinden okumaktır.",
       "ornek": "$ab+ac$ ifadesinde $a$ ortaktır: $ab+ac=a(b+c)$."
     },
     {
@@ -31,6 +31,7 @@
     {
       "soru": "$ab+ac$ ifadesini ortak çarpan parantezine alalım.",
       "adimlar": [
+        "Nereden bakmalı? Her terimde ortak olan ne?",
         "Ortak çarpan $a$.",
         "Kalanlar $b$ ve $c$: $a(b+c)$."
       ],
@@ -39,6 +40,7 @@
     {
       "soru": "$6a+9b$ ifadesini ortak çarpan parantezine alalım.",
       "adimlar": [
+        "Nereden bakmalı? Önce sayıların en büyük ortak böleni; harflerin ortak olup olmadığına da bak.",
         "$6$ ve $9$'un ortak böleni $3$.",
         "$6a:3=2a$ ve $9b:3=3b$ olduğundan $3(2a+3b)$."
       ],
@@ -47,6 +49,7 @@
     {
       "soru": "$xy-x$ ifadesini ortak çarpan parantezine alalım.",
       "adimlar": [
+        "Nereden bakmalı? Terimlerden biri ortak çarpanın kendisi: geriye $\\pm1$ kalır.",
         "Ortak çarpan $x$.",
         "$xy:x=y$ ve $-x:x=-1$: $x(y-1)$."
       ],
@@ -55,6 +58,7 @@
     {
       "soru": "$x-1$ ifadesini $1-x$ cinsinden yazalım.",
       "adimlar": [
+        "Nereden bakmalı? İki ifade yalnızca sıra değiştiriyor; işaret farkını $-1$ ile yakala.",
         "Sıra değişince işaret değişir: $x-1=-(1-x)$.",
         "$x-1$ ve $1-x$ birbirinin işaretçe zıddıdır; örneğin $x=3$ için $2$ ve $-2$ bulunur."
       ],

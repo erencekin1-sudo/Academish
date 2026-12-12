@@ -8,7 +8,7 @@
   "anlatim": [
     {
       "baslik": "İçler dışlar ne demek?",
-      "metin": "$\\frac{a}{b}=\\frac{c}{d}$ eşitliğini $a:b=c:d$ biçiminde de yazabiliriz. Burada $a$ ile $d$ \"dışlar\", $b$ ile $c$ \"içler\"dir ve içlerin çarpımı dışların çarpımına eşittir: $a\\cdot d=b\\cdot c$. Kısaca iki yanı çapraz çarpıyoruz.",
+      "metin": "$\\frac{a}{b}=\\frac{c}{d}$ eşitliğini $a:b=c:d$ biçiminde de yazabiliriz. Burada $a$ ile $d$ \"dışlar\", $b$ ile $c$ \"içler\"dir ve içlerin çarpımı dışların çarpımına eşittir: $a\\cdot d=b\\cdot c$. Kısaca iki yanı çapraz çarpıyoruz. Neden böyle? $\\frac{a}{b}=\\frac{c}{d}$ eşitliğinin iki yanını $b\\cdot d$ ile çarparsan $a\\cdot d=b\\cdot c$ çıkar; içler dışlar çarpımı bu çarpmanın kısayoludur.",
       "ornek": "$\\frac{x}{3}=\\frac{4}{6}$ için $6x=3\\cdot4$, yani $x=2$."
     },
     {
@@ -31,6 +31,7 @@
     {
       "soru": "$\\dfrac{x-2}{8}=\\dfrac{1}{2}$ eşitliğini sağlayan $x$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? İki yanda da tek kesir var: çapraz çarpabilirim.",
         "İçler dışlar: $2\\cdot(x-2)=8\\cdot1$.",
         "$2x-4=8$, $2x=12$, $x=6$."
       ],
@@ -39,6 +40,7 @@
     {
       "soru": "$\\dfrac{x+1}{2}=\\dfrac{x+7}{5}$ eşitliğini sağlayan $x$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Pay iki terimli: çapraz çarparken parantez kullan.",
         "İçler dışlar: $5(x+1)=2(x+7)$.",
         "$5x+5=2x+14$, $3x=9$, $x=3$."
       ],
@@ -47,6 +49,7 @@
     {
       "soru": "$\\dfrac{a+2}{3}=\\dfrac{a-1}{2}$ eşitliğini sağlayan $a$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Bilinmeyen iki yanda da var: dağıttıktan sonra bilinmeyenleri bir tarafa toplayacağım.",
         "İçler dışlar: $2(a+2)=3(a-1)$.",
         "$2a+4=3a-3$, $7=a$."
       ],
@@ -55,6 +58,7 @@
     {
       "soru": "$\\dfrac{y-4}{3}=\\dfrac{y+2}{6}$ eşitliğini sağlayan $y$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Paydalar $3$ ve $6$; birbirinin katı olsalar da içler dışlar yine çalışır.",
         "İçler dışlar: $6(y-4)=3(y+2)$.",
         "$6y-24=3y+6$, $3y=30$, $y=10$."
       ],

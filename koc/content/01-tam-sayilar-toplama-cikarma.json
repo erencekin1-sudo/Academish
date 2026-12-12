@@ -11,12 +11,12 @@
     },
     {
       "baslik": "Aynı işaretlilerde toplama",
-      "metin": "İki terim de aynı işaretliyse (ikisi de artı ya da ikisi de eksi) bunları aynı yöndeki iki adım gibi düşün. Sayıların mutlak değerlerini toplayıp ortak işareti sonucun başına yazarız.",
+      "metin": "İki terim de aynı işaretliyse (ikisi de artı ya da ikisi de eksi) bunları aynı yöndeki iki adım gibi düşün. Sayıların mutlak değerlerini toplayıp ortak işareti sonucun başına yazarız. Neden böyle? İki terim de aynı yöne gittiği için uzaklıkları birbirine eklenir.",
       "ornek": "$-25-16$: $25+16=41$, ortak işaret $-$ olduğundan sonuç $-41$ olur."
     },
     {
       "baslik": "Zıt işaretlilerde toplama ve çıkarma",
-      "metin": "Terimlerden biri artı diğeri eksi ise birbiriyle zıt yönde hareket ederler. Mutlak değerce büyük olan sayıdan mutlak değerce küçük olan sayıyı çıkarır, sonuca mutlak değerce büyük olan sayının işaretini veririz.",
+      "metin": "Terimlerden biri artı diğeri eksi ise birbiriyle zıt yönde hareket ederler. Mutlak değerce büyük olan sayıdan mutlak değerce küçük olan sayıyı çıkarır, sonuca mutlak değerce büyük olan sayının işaretini veririz. Neden böyle? Zıt yönlere çekildikleri için kazanan, mutlak değerce büyük olandır ve aradaki fark kadar ilerler.",
       "ornek": "$15-29$: $29-15=14$, mutlak değerce büyük olan $-29$ olduğu için sonuç $-14$ olur."
     },
     {
@@ -29,6 +29,7 @@
     {
       "soru": "$-14-23$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Önce işaretlere bak: iki terim de eksi, yani aynı yöne gidiyorlar.",
         "Her iki terim de negatif olduğu için aynı işaretli sayıları toplarız: $14 + 23 = 37$.",
         "Ortak işaret olan $-$ sonucun başına yazılır."
       ],
@@ -37,6 +38,7 @@
     {
       "soru": "$-32+19$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? İşaretler zıt: biri sola, biri sağa çekiyor; mutlak değerce hangisi daha büyük?",
         "Terimler zıt işaretlidir; mutlak değerlerin farkını alırız: $32 - 19 = 13$.",
         "Mutlak değerce büyük olan terim $-32$ olduğundan işaret $-$ olur."
       ],
@@ -45,6 +47,7 @@
     {
       "soru": "$8-(-11)$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Parantezle yan yana iki işaret var; önce bunları tek işarete indir.",
         "Yan yana iki eksi işareti artıya dönüşür: $8-(-11) = 8+11$.",
         "Aynı işaretli iki pozitif sayıyı toplarız: $8+11=19$."
       ],
@@ -53,6 +56,7 @@
     {
       "soru": "$-7+15-12$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Üç terim var; soldan sağa iki terimlik adımlara böl.",
         "Önce ilk iki terimi hesaplayalım: $-7+15 = +8$ ($15-7=8$, büyük olan $+15$).",
         "Şimdi üçüncü terimle birleştirelim: $8-12 = -4$."
       ],

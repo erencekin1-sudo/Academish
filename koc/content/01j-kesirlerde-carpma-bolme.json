@@ -13,7 +13,7 @@
     },
     {
       "baslik": "Bölme: ikincisini çevir",
-      "metin": "Bölmede birinci kesir aynen yazılır, ikinci kesir ters çevrilir ve çarpma yapılır. Ters çevirmek yalnızca ikinci kesir için geçerlidir.",
+      "metin": "Bölmede birinci kesir aynen yazılır, ikinci kesir ters çevrilir ve çarpma yapılır. Ters çevirmek yalnızca ikinci kesir için geçerlidir. Neden böyle? $\\frac{c}{d}$'ye bölmek \"kaç tane $\\frac{c}{d}$ var?\" sorusudur. Bir bütünde $\\frac{d}{c}$ tane $\\frac{c}{d}$ bulunduğu için ters çevirip çarparız.",
       "ornek": "$\\frac{8}{15}:\\left(-\\frac{2}{5}\\right)=\\frac{8}{15}\\cdot\\left(-\\frac{5}{2}\\right)=-\\frac{4}{3}$."
     },
     {
@@ -31,6 +31,7 @@
     {
       "soru": "$\\dfrac{2}{3}\\cdot\\left(-\\dfrac{4}{7}\\right)$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Çarpma: payda eşitleme yok; önce işaret.",
         "İşaretler zıt: sonuç negatif.",
         "Paylar ve paydalar kendi arasında çarpılır: $-\\frac{2\\cdot4}{3\\cdot7}=-\\frac{8}{21}$."
       ],
@@ -39,6 +40,7 @@
     {
       "soru": "$\\dfrac{8}{15}:\\left(-\\dfrac{2}{5}\\right)$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Bölme: ikinci kesri ters çevireceğim, birinciye dokunmayacağım.",
         "İkinci kesir ters çevrilip çarpılır: $\\frac{8}{15}\\cdot\\left(-\\frac{5}{2}\\right)$.",
         "Çarpıp sadeleştirelim: $-\\frac{40}{30}=-\\frac{4}{3}$."
       ],
@@ -47,6 +49,7 @@
     {
       "soru": "$\\dfrac{\\frac{3}{5}}{2}$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Büyük çizgi hangisi? Üstteki kesir bölünen, alttaki sayı bölen.",
         "Bu, $\\frac{3}{5}:2$ demektir; $2=\\frac{2}{1}$.",
         "$\\frac{3}{5}\\cdot\\frac{1}{2}=\\frac{3}{10}$."
       ],
@@ -55,6 +58,7 @@
     {
       "soru": "$\\dfrac{4}{\\frac{2}{3}}$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Bölen bir kesir: $\\frac{2}{3}$'ü ters çevirip çarpacağım.",
         "Bu, $4:\\frac{2}{3}$ demektir.",
         "İkinci kesri ters çevirip çarpalım: $4\\cdot\\frac{3}{2}=6$."
       ],

@@ -14,12 +14,12 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Aynı işaretlilerde toplama",
-          "metin": "İki terim de aynı işaretliyse (ikisi de artı ya da ikisi de eksi) bunları aynı yöndeki iki adım gibi düşün. Sayıların mutlak değerlerini toplayıp ortak işareti sonucun başına yazarız.",
+          "metin": "İki terim de aynı işaretliyse (ikisi de artı ya da ikisi de eksi) bunları aynı yöndeki iki adım gibi düşün. Sayıların mutlak değerlerini toplayıp ortak işareti sonucun başına yazarız. Neden böyle? İki terim de aynı yöne gittiği için uzaklıkları birbirine eklenir.",
           "ornek": "$-25-16$: $25+16=41$, ortak işaret $-$ olduğundan sonuç $-41$ olur."
         },
         {
           "baslik": "Zıt işaretlilerde toplama ve çıkarma",
-          "metin": "Terimlerden biri artı diğeri eksi ise birbiriyle zıt yönde hareket ederler. Mutlak değerce büyük olan sayıdan mutlak değerce küçük olan sayıyı çıkarır, sonuca mutlak değerce büyük olan sayının işaretini veririz.",
+          "metin": "Terimlerden biri artı diğeri eksi ise birbiriyle zıt yönde hareket ederler. Mutlak değerce büyük olan sayıdan mutlak değerce küçük olan sayıyı çıkarır, sonuca mutlak değerce büyük olan sayının işaretini veririz. Neden böyle? Zıt yönlere çekildikleri için kazanan, mutlak değerce büyük olandır ve aradaki fark kadar ilerler.",
           "ornek": "$15-29$: $29-15=14$, mutlak değerce büyük olan $-29$ olduğu için sonuç $-14$ olur."
         },
         {
@@ -32,6 +32,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-14-23$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Önce işaretlere bak: iki terim de eksi, yani aynı yöne gidiyorlar.",
             "Her iki terim de negatif olduğu için aynı işaretli sayıları toplarız: $14 + 23 = 37$.",
             "Ortak işaret olan $-$ sonucun başına yazılır."
           ],
@@ -40,6 +41,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-32+19$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? İşaretler zıt: biri sola, biri sağa çekiyor; mutlak değerce hangisi daha büyük?",
             "Terimler zıt işaretlidir; mutlak değerlerin farkını alırız: $32 - 19 = 13$.",
             "Mutlak değerce büyük olan terim $-32$ olduğundan işaret $-$ olur."
           ],
@@ -48,6 +50,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$8-(-11)$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Parantezle yan yana iki işaret var; önce bunları tek işarete indir.",
             "Yan yana iki eksi işareti artıya dönüşür: $8-(-11) = 8+11$.",
             "Aynı işaretli iki pozitif sayıyı toplarız: $8+11=19$."
           ],
@@ -56,6 +59,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-7+15-12$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Üç terim var; soldan sağa iki terimlik adımlara böl.",
             "Önce ilk iki terimi hesaplayalım: $-7+15 = +8$ ($15-7=8$, büyük olan $+15$).",
             "Şimdi üçüncü terimle birleştirelim: $8-12 = -4$."
           ],
@@ -308,7 +312,7 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "İşaret kuralı",
-          "metin": "Çarpmada ve bölmede iki sayının işaretlerine bakarız. İşaretler aynıysa sonuç pozitif, farklıysa sonuç negatiftir. Bu kuralı şöyle de okuyabilirsin: eksi ile eksi birbirini götürür.",
+          "metin": "Çarpmada ve bölmede iki sayının işaretlerine bakarız. İşaretler aynıysa sonuç pozitif, farklıysa sonuç negatiftir. Bu kuralı şöyle de okuyabilirsin: eksi ile eksi birbirini götürür. Neden böyle? Eksi, \"ters yön\" demektir. İki kez ters yöne dönmek seni başladığın yöne getirir; bu yüzden iki eksi artıya dönüşür. Tek bir eksi ise seni ters yönde bırakır: artı ile eksinin çarpımı eksidir.",
           "ornek": "$(-6)\\cdot(-3)=18$, $(-6)\\cdot 3=-18$, $18:(-3)=-6$."
         },
         {
@@ -331,6 +335,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-7\\cdot(-8)$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? İşlem çarpma; önce iki çarpanın işaretlerini karşılaştır.",
             "İki çarpan da eksi işaretli, yani işaretler aynı: sonuç pozitif.",
             "$7\\cdot 8=56$ olduğundan sonuç $56$ bulunur."
           ],
@@ -339,6 +344,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$9\\cdot(-6)$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Yine çarpma; sayılara geçmeden önce işaretlerin aynı mı zıt mı olduğuna bak.",
             "İşaretler zıt: sonuç negatif.",
             "$9\\cdot 6=54$ olduğundan sonuç $-54$ bulunur."
           ],
@@ -347,6 +353,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-84:(-12)$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Bölmede de işaret kuralı aynı; önce bölümün işaretini belirle.",
             "İki sayı da eksi işaretli: bölüm pozitif.",
             "$84:12=7$ olduğundan sonuç $7$ bulunur."
           ],
@@ -355,6 +362,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$(-2)\\cdot 3\\cdot(-4)\\cdot(-1)$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? İkiden fazla çarpan var: işaretleri tek tek değil, eksileri sayarak belirle.",
             "Eksi işaretli çarpanlar: $-2$, $-4$, $-1$; yani üç tane (tek sayı), çarpım negatif.",
             "$2\\cdot 3\\cdot 4\\cdot 1=24$ olduğundan sonuç $-24$ bulunur."
           ],
@@ -685,12 +693,12 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Negatif taban: parantez önemli",
-          "metin": "Parantezli negatif tabanda ($(-3)^n$) taban $-3$'tür. Üs çiftse eksiler ikişer ikişer götürülür ve sonuç pozitif, üs tekse sonuç negatif olur.",
+          "metin": "Parantezli negatif tabanda ($(-3)^n$) taban $-3$'tür. Üs çiftse eksiler ikişer ikişer götürülür ve sonuç pozitif, üs tekse sonuç negatif olur. Neden böyle? Parantezli tabanda eksiler birlikte çarpılır ve ikişer ikişer birbirini götürür; bu yüzden çift üste artı, tek üste eksi çıkar.",
           "ornek": "$(-3)^4=81$ ve $(-3)^3=-27$."
         },
         {
           "baslik": "Parantezsiz eksi",
-          "metin": "$-3^4$ yazıldığında taban yalnızca $3$'tür; eksi işareti üssün dışında kalır. Önce üs alınır, sonra eksi yazılır: $-3^4=-(3\\cdot3\\cdot3\\cdot3)=-81$. $(-3)^4$ ile $-3^4$ aynı değildir.",
+          "metin": "$-3^4$ yazıldığında taban yalnızca $3$'tür; eksi işareti üssün dışında kalır. Önce üs alınır, sonra eksi yazılır: $-3^4=-(3\\cdot3\\cdot3\\cdot3)=-81$. $(-3)^4$ ile $-3^4$ aynı değildir. Neden böyle? Üs yalnızca kendisine en yakın sayıyı bağlar; başındaki eksi, üs alındıktan sonra uygulanan ayrı bir işarettir.",
           "ornek": "$(-2)^4=16$, ama $-2^4=-16$."
         }
       ],
@@ -698,6 +706,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$5^3$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Taban ve üs hangisi? Tabanı üs kadar yan yana yazıp çarpacağız.",
             "Taban $5$, üs $3$: $5$ üç kez çarpılır.",
             "$5\\cdot5\\cdot5=125$."
           ],
@@ -706,6 +715,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$(-4)^3$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Taban parantez içinde mi? Evet: $-4$'ün kendisi taban.",
             "Taban $-4$ (parantez içinde), üs $3$ tek: sonuç negatif.",
             "$4^3=64$ olduğundan sonuç $-64$ bulunur."
           ],
@@ -714,6 +724,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-4^2$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Parantez yok: eksi tabana ait değil, taban yalnızca $4$.",
             "Taban yalnızca $4$; önce üs alınır: $4^2=16$.",
             "Başındaki eksi yazılır: $-16$."
           ],
@@ -722,6 +733,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$(-2)^2+(-1)^3$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? İki üslü terim var; her birini ayrı hesapla, sonra topla.",
             "$(-2)^2=4$ (üs çift) ve $(-1)^3=-1$ (üs tek).",
             "Toplam $4+(-1)=3$."
           ],
@@ -1048,7 +1060,7 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "Neden bir sıra var?",
-          "metin": "Bir ifadede birden çok işlem varsa herkesin aynı sonucu bulması için ortak bir sıra kullanırız. Önce parantez içi ve üs, sonra çarpma ile bölme, en son toplama ile çıkarma yapılır.",
+          "metin": "Bir ifadede birden çok işlem varsa herkesin aynı sonucu bulması için ortak bir sıra kullanırız. Önce parantez içi ve üs, sonra çarpma ile bölme, en son toplama ile çıkarma yapılır. Neden böyle? Çarpma, tekrarlı toplamanın kısa yazılışıdır: $10+6\\cdot2$, $10+6+6$ demektir. Çarpmayı önce yapmak bu yazılışa uyar; $(10+6)\\cdot2$ ise başka bir anlama gelir ve parantezle gösterilir.",
           "ornek": "$5+3\\cdot4$: önce $3\\cdot4=12$, sonra $5+12=17$."
         },
         {
@@ -1066,6 +1078,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$3\\cdot(6+4)$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Parantez var: önce onu çöz.",
             "Önce parantez içi: $6+4=10$.",
             "Sonra çarpma: $3\\cdot10=30$."
           ],
@@ -1074,6 +1087,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$24:4+6$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Bölme ve toplama aynı ifadede: hangisinin önceliği yüksek?",
             "Önce bölme: $24:4=6$.",
             "Sonra toplama: $6+6=12$."
           ],
@@ -1082,6 +1096,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$10+6\\cdot2$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Toplama ve çarpma yan yana: soldan sağa gitme, öncelik çarpmada.",
             "Önce çarpma: $6\\cdot2=12$.",
             "Sonra toplama: $10+12=22$."
           ],
@@ -1090,6 +1105,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$(12-4\\cdot2)\\cdot5+15$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Parantezin içinde de çarpma var; önce içeride sırayı uygula.",
             "Parantez içinde önce çarpma: $4\\cdot2=8$, sonra $12-8=4$.",
             "Dışarıda: $4\\cdot5=20$ ve $20+15=35$."
           ],
@@ -1433,7 +1449,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Karşıya geçirme",
-          "metin": "Bir eşitliğin iki tarafına aynı sayıyı eklersek ya da çıkarırsak eşitlik bozulmaz. Bunu kısayoldan şöyle uygularız: bir terim eşitliğin öbür tarafına geçerken işareti değişir ($+$ iken $-$, $-$ iken $+$ olur).",
+          "metin": "Bir eşitliğin iki tarafına aynı sayıyı eklersek ya da çıkarırsak eşitlik bozulmaz. Bunu kısayoldan şöyle uygularız: bir terim eşitliğin öbür tarafına geçerken işareti değişir ($+$ iken $-$, $-$ iken $+$ olur). Neden böyle? Eşitlik bir terazi gibidir; bir kefeden bir şey çıkarırsan öbür kefeden de aynısını çıkarman gerekir. Taşınan terimin işaretinin değişmesi bu yüzdendir.",
           "ornek": "$a-2=b+3$ eşitliğinde $-2$ sağa, $b$ sola geçerse: $a-b=3+2$."
         },
         {
@@ -1451,6 +1467,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$a+b=c$ eşitliğinde $b$ terimini karşı tarafa geçirelim.",
           "adimlar": [
+            "Nereden bakmalı? Hangi terim taşınıyor ve işareti ne?",
             "$+b$ terimi sağa geçerken işareti değişir: $-b$ olur.",
             "Eşitlik $a=c-b$ biçimine gelir."
           ],
@@ -1459,6 +1476,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$x+4=2y-3$ eşitliğinde $4$ ve $2y$ terimlerinin yerini değiştirelim.",
           "adimlar": [
+            "Nereden bakmalı? İki terim karşıya geçiyor; her birinin işaretini ayrı ayrı değiştir.",
             "$+4$ sağa geçer ve $-4$ olur; $+2y$ sola geçer ve $-2y$ olur.",
             "Eşitlik $x-2y=-3-4$ olur."
           ],
@@ -1467,6 +1485,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$x-6=-2$ eşitliğini sağlayan $x$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Bilinmeyeni yalnız bırakmak için yanındaki sayıyı karşıya at.",
             "$-6$ terimi sağa geçerken işaret değiştirir: $+6$ olur.",
             "$x=-2+6=4$."
           ],
@@ -1475,6 +1494,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$12a$ sayısı $3a$ sayısının kaç katıdır?",
           "adimlar": [
+            "Nereden bakmalı? \"Kaç katı\" denince bölme düşün; ortak harfi sadeleştir.",
             "Bölme yaparız: $12a:3a$.",
             "$a$'lar sadeleşir: $12:3=4$."
           ],
@@ -1822,7 +1842,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Dağılma",
-          "metin": "Parantezin önündeki çarpan, parantez içindeki her terimle çarpılır. Çarpanın işareti de çarpıma katılır; parantez içindeki terimlerin işaretleri ise kendi terimiyle birlikte hareket eder.",
+          "metin": "Parantezin önündeki çarpan, parantez içindeki her terimle çarpılır. Çarpanın işareti de çarpıma katılır; parantez içindeki terimlerin işaretleri ise kendi terimiyle birlikte hareket eder. Neden böyle? Pozitif bir sayıyla çarparken $2(a+3)$, \"iki tane $(a+3)$\" demektir; iki $a$ ve iki $3$ toplanır, yani çarpan her terime girer. Eksi bir çarpanda her terim, ters işaretle gelir.",
           "ornek": "$-3(-x+y-z)=3x-3y+3z$."
         },
         {
@@ -1835,6 +1855,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$a(b-c)$ ifadesinin eşiti nedir?",
           "adimlar": [
+            "Nereden bakmalı? Parantezin önünde çarpan var: her terime dağıtılacak.",
             "$a$ çarpanı $b$ ile ve $-c$ ile çarpılır.",
             "$ab-ac$ bulunur."
           ],
@@ -1843,6 +1864,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-x(y-z)$ ifadesinin eşiti nedir?",
           "adimlar": [
+            "Nereden bakmalı? Çarpanın işareti eksi: işaretini de çarpıma kat.",
             "Çarpan $-x$: $-x\\cdot y=-xy$ ve $-x\\cdot(-z)=+xz$.",
             "$-xy+xz$ bulunur."
           ],
@@ -1851,6 +1873,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$2(a+1)-3(2-a)$ ifadesinin eşiti nedir?",
           "adimlar": [
+            "Nereden bakmalı? İki parantez var: ikisini ayrı aç, sonra benzer terimleri topla.",
             "Parantezleri açalım: $2a+2-6+3a$.",
             "Benzer terimleri toplayalım: $5a-4$."
           ],
@@ -1859,6 +1882,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-3(-x+y-z)$ ifadesinin eşiti nedir?",
           "adimlar": [
+            "Nereden bakmalı? Parantezde üç terim var; çarpan üçüne de girecek.",
             "$-3$ ile çarpalım: $-3\\cdot(-x)=3x$, $-3\\cdot y=-3y$, $-3\\cdot(-z)=3z$.",
             "Sonuç $3x-3y+3z$."
           ],
@@ -2175,7 +2199,7 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "Dağılmanın tersi",
-          "metin": "Ortak paranteze almak, parantez açmanın tersidir. Terimlerin hepsinde bulunan ortak çarpanı (sayıların ortak böleni ve her terimde bulunan harfler) parantezin dışına yazarız.",
+          "metin": "Ortak paranteze almak, parantez açmanın tersidir. Terimlerin hepsinde bulunan ortak çarpanı (sayıların ortak böleni ve her terimde bulunan harfler) parantezin dışına yazarız. Neden böyle? Ortak paranteze almak, dağılmanın geri sarılmasıdır: dağıtınca $ab+ac$ çıkıyorsa $a(b+c)$ yazmak aynı işlemi tersinden okumaktır.",
           "ornek": "$ab+ac$ ifadesinde $a$ ortaktır: $ab+ac=a(b+c)$."
         },
         {
@@ -2198,6 +2222,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$ab+ac$ ifadesini ortak çarpan parantezine alalım.",
           "adimlar": [
+            "Nereden bakmalı? Her terimde ortak olan ne?",
             "Ortak çarpan $a$.",
             "Kalanlar $b$ ve $c$: $a(b+c)$."
           ],
@@ -2206,6 +2231,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$6a+9b$ ifadesini ortak çarpan parantezine alalım.",
           "adimlar": [
+            "Nereden bakmalı? Önce sayıların en büyük ortak böleni; harflerin ortak olup olmadığına da bak.",
             "$6$ ve $9$'un ortak böleni $3$.",
             "$6a:3=2a$ ve $9b:3=3b$ olduğundan $3(2a+3b)$."
           ],
@@ -2214,6 +2240,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$xy-x$ ifadesini ortak çarpan parantezine alalım.",
           "adimlar": [
+            "Nereden bakmalı? Terimlerden biri ortak çarpanın kendisi: geriye $\\pm1$ kalır.",
             "Ortak çarpan $x$.",
             "$xy:x=y$ ve $-x:x=-1$: $x(y-1)$."
           ],
@@ -2222,6 +2249,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$x-1$ ifadesini $1-x$ cinsinden yazalım.",
           "adimlar": [
+            "Nereden bakmalı? İki ifade yalnızca sıra değiştiriyor; işaret farkını $-1$ ile yakala.",
             "Sıra değişince işaret değişir: $x-1=-(1-x)$.",
             "$x-1$ ve $1-x$ birbirinin işaretçe zıddıdır; örneğin $x=3$ için $2$ ve $-2$ bulunur."
           ],
@@ -2568,7 +2596,7 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "İçler dışlar ne demek?",
-          "metin": "$\\frac{a}{b}=\\frac{c}{d}$ eşitliğini $a:b=c:d$ biçiminde de yazabiliriz. Burada $a$ ile $d$ \"dışlar\", $b$ ile $c$ \"içler\"dir ve içlerin çarpımı dışların çarpımına eşittir: $a\\cdot d=b\\cdot c$. Kısaca iki yanı çapraz çarpıyoruz.",
+          "metin": "$\\frac{a}{b}=\\frac{c}{d}$ eşitliğini $a:b=c:d$ biçiminde de yazabiliriz. Burada $a$ ile $d$ \"dışlar\", $b$ ile $c$ \"içler\"dir ve içlerin çarpımı dışların çarpımına eşittir: $a\\cdot d=b\\cdot c$. Kısaca iki yanı çapraz çarpıyoruz. Neden böyle? $\\frac{a}{b}=\\frac{c}{d}$ eşitliğinin iki yanını $b\\cdot d$ ile çarparsan $a\\cdot d=b\\cdot c$ çıkar; içler dışlar çarpımı bu çarpmanın kısayoludur.",
           "ornek": "$\\frac{x}{3}=\\frac{4}{6}$ için $6x=3\\cdot4$, yani $x=2$."
         },
         {
@@ -2591,6 +2619,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{x-2}{8}=\\dfrac{1}{2}$ eşitliğini sağlayan $x$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? İki yanda da tek kesir var: çapraz çarpabilirim.",
             "İçler dışlar: $2\\cdot(x-2)=8\\cdot1$.",
             "$2x-4=8$, $2x=12$, $x=6$."
           ],
@@ -2599,6 +2628,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{x+1}{2}=\\dfrac{x+7}{5}$ eşitliğini sağlayan $x$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Pay iki terimli: çapraz çarparken parantez kullan.",
             "İçler dışlar: $5(x+1)=2(x+7)$.",
             "$5x+5=2x+14$, $3x=9$, $x=3$."
           ],
@@ -2607,6 +2637,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{a+2}{3}=\\dfrac{a-1}{2}$ eşitliğini sağlayan $a$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Bilinmeyen iki yanda da var: dağıttıktan sonra bilinmeyenleri bir tarafa toplayacağım.",
             "İçler dışlar: $2(a+2)=3(a-1)$.",
             "$2a+4=3a-3$, $7=a$."
           ],
@@ -2615,6 +2646,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{y-4}{3}=\\dfrac{y+2}{6}$ eşitliğini sağlayan $y$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Paydalar $3$ ve $6$; birbirinin katı olsalar da içler dışlar yine çalışır.",
             "İçler dışlar: $6(y-4)=3(y+2)$.",
             "$6y-24=3y+6$, $3y=30$, $y=10$."
           ],
@@ -2961,7 +2993,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Paydalar eşitken toplama ve çıkarma",
-          "metin": "Paydalar eşitse yalnızca paylar işaretleriyle toplanır ya da çıkarılır; payda aynen yazılır. Paydalar toplanmaz.",
+          "metin": "Paydalar eşitse yalnızca paylar işaretleriyle toplanır ya da çıkarılır; payda aynen yazılır. Paydalar toplanmaz. Neden böyle? Payda, parçaların \"boyunu\" söyler. Aynı boydaki parçaları doğrudan sayabilirsin; farklı boydakileri önce aynı boya getirmen gerekir. Örneğin $\\frac{1}{5}+\\frac{1}{5}=\\frac{2}{5}$: beşte birler sayılır, parçaların boyu (payda) değişmez.",
           "ornek": "$\\frac{3}{5}+\\frac{1}{5}-\\frac{2}{5}=\\frac{3+1-2}{5}=\\frac{2}{5}$."
         },
         {
@@ -2974,6 +3006,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{3}{5}+\\dfrac{1}{5}-\\dfrac{2}{5}$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Paydalar eşit mi? Eşit: yalnızca paylar işleme girer.",
             "Paydalar eşit: paylar işaretleriyle toplanır, payda aynen yazılır.",
             "$\\frac{3+1-2}{5}=\\frac{2}{5}$."
           ],
@@ -2982,6 +3015,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{5}{6}-\\dfrac{1}{4}$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Paydalar farklı: ortak payda bulmadan ne toplayabilirim ne çıkarabilirim.",
             "Ortak payda $12$: $\\frac{10}{12}-\\frac{3}{12}$.",
             "Paylar çıkarılır: $\\frac{7}{12}$."
           ],
@@ -2990,6 +3024,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{2}{5}$ kesrini $3$ ile genişletelim.",
           "adimlar": [
+            "Nereden bakmalı? Genişletme: pay ve paydayı aynı sayıyla çarp.",
             "Pay ve payda $3$ ile çarpılır.",
             "$\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}$."
           ],
@@ -2998,6 +3033,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{12}{20}$ kesrini $4$ ile sadeleştirelim.",
           "adimlar": [
+            "Nereden bakmalı? Sadeleştirme: pay ve payda ortak bir bölenle bölünür.",
             "Pay ve payda $4$'e bölünür.",
             "$\\frac{12:4}{20:4}=\\frac{3}{5}$."
           ],
@@ -3334,7 +3370,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Bölme: ikincisini çevir",
-          "metin": "Bölmede birinci kesir aynen yazılır, ikinci kesir ters çevrilir ve çarpma yapılır. Ters çevirmek yalnızca ikinci kesir için geçerlidir.",
+          "metin": "Bölmede birinci kesir aynen yazılır, ikinci kesir ters çevrilir ve çarpma yapılır. Ters çevirmek yalnızca ikinci kesir için geçerlidir. Neden böyle? $\\frac{c}{d}$'ye bölmek \"kaç tane $\\frac{c}{d}$ var?\" sorusudur. Bir bütünde $\\frac{d}{c}$ tane $\\frac{c}{d}$ bulunduğu için ters çevirip çarparız.",
           "ornek": "$\\frac{8}{15}:\\left(-\\frac{2}{5}\\right)=\\frac{8}{15}\\cdot\\left(-\\frac{5}{2}\\right)=-\\frac{4}{3}$."
         },
         {
@@ -3352,6 +3388,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{2}{3}\\cdot\\left(-\\dfrac{4}{7}\\right)$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Çarpma: payda eşitleme yok; önce işaret.",
             "İşaretler zıt: sonuç negatif.",
             "Paylar ve paydalar kendi arasında çarpılır: $-\\frac{2\\cdot4}{3\\cdot7}=-\\frac{8}{21}$."
           ],
@@ -3360,6 +3397,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{8}{15}:\\left(-\\dfrac{2}{5}\\right)$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Bölme: ikinci kesri ters çevireceğim, birinciye dokunmayacağım.",
             "İkinci kesir ters çevrilip çarpılır: $\\frac{8}{15}\\cdot\\left(-\\frac{5}{2}\\right)$.",
             "Çarpıp sadeleştirelim: $-\\frac{40}{30}=-\\frac{4}{3}$."
           ],
@@ -3368,6 +3406,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{\\frac{3}{5}}{2}$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Büyük çizgi hangisi? Üstteki kesir bölünen, alttaki sayı bölen.",
             "Bu, $\\frac{3}{5}:2$ demektir; $2=\\frac{2}{1}$.",
             "$\\frac{3}{5}\\cdot\\frac{1}{2}=\\frac{3}{10}$."
           ],
@@ -3376,6 +3415,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\dfrac{4}{\\frac{2}{3}}$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Bölen bir kesir: $\\frac{2}{3}$'ü ters çevirip çarpacağım.",
             "Bu, $4:\\frac{2}{3}$ demektir.",
             "İkinci kesri ters çevirip çarpalım: $4\\cdot\\frac{3}{2}=6$."
           ],

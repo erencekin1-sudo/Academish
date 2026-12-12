@@ -18,7 +18,7 @@
     },
     {
       "baslik": "Paydalar eşitken toplama ve çıkarma",
-      "metin": "Paydalar eşitse yalnızca paylar işaretleriyle toplanır ya da çıkarılır; payda aynen yazılır. Paydalar toplanmaz.",
+      "metin": "Paydalar eşitse yalnızca paylar işaretleriyle toplanır ya da çıkarılır; payda aynen yazılır. Paydalar toplanmaz. Neden böyle? Payda, parçaların \"boyunu\" söyler. Aynı boydaki parçaları doğrudan sayabilirsin; farklı boydakileri önce aynı boya getirmen gerekir. Örneğin $\\frac{1}{5}+\\frac{1}{5}=\\frac{2}{5}$: beşte birler sayılır, parçaların boyu (payda) değişmez.",
       "ornek": "$\\frac{3}{5}+\\frac{1}{5}-\\frac{2}{5}=\\frac{3+1-2}{5}=\\frac{2}{5}$."
     },
     {
@@ -31,6 +31,7 @@
     {
       "soru": "$\\dfrac{3}{5}+\\dfrac{1}{5}-\\dfrac{2}{5}$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Paydalar eşit mi? Eşit: yalnızca paylar işleme girer.",
         "Paydalar eşit: paylar işaretleriyle toplanır, payda aynen yazılır.",
         "$\\frac{3+1-2}{5}=\\frac{2}{5}$."
       ],
@@ -39,6 +40,7 @@
     {
       "soru": "$\\dfrac{5}{6}-\\dfrac{1}{4}$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Paydalar farklı: ortak payda bulmadan ne toplayabilirim ne çıkarabilirim.",
         "Ortak payda $12$: $\\frac{10}{12}-\\frac{3}{12}$.",
         "Paylar çıkarılır: $\\frac{7}{12}$."
       ],
@@ -47,6 +49,7 @@
     {
       "soru": "$\\dfrac{2}{5}$ kesrini $3$ ile genişletelim.",
       "adimlar": [
+        "Nereden bakmalı? Genişletme: pay ve paydayı aynı sayıyla çarp.",
         "Pay ve payda $3$ ile çarpılır.",
         "$\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}$."
       ],
@@ -55,6 +58,7 @@
     {
       "soru": "$\\dfrac{12}{20}$ kesrini $4$ ile sadeleştirelim.",
       "adimlar": [
+        "Nereden bakmalı? Sadeleştirme: pay ve payda ortak bir bölenle bölünür.",
         "Pay ve payda $4$'e bölünür.",
         "$\\frac{12:4}{20:4}=\\frac{3}{5}$."
       ],

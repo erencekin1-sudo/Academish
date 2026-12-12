@@ -14,7 +14,7 @@
     },
     {
       "baslik": "Karşıya geçirme",
-      "metin": "Bir eşitliğin iki tarafına aynı sayıyı eklersek ya da çıkarırsak eşitlik bozulmaz. Bunu kısayoldan şöyle uygularız: bir terim eşitliğin öbür tarafına geçerken işareti değişir ($+$ iken $-$, $-$ iken $+$ olur).",
+      "metin": "Bir eşitliğin iki tarafına aynı sayıyı eklersek ya da çıkarırsak eşitlik bozulmaz. Bunu kısayoldan şöyle uygularız: bir terim eşitliğin öbür tarafına geçerken işareti değişir ($+$ iken $-$, $-$ iken $+$ olur). Neden böyle? Eşitlik bir terazi gibidir; bir kefeden bir şey çıkarırsan öbür kefeden de aynısını çıkarman gerekir. Taşınan terimin işaretinin değişmesi bu yüzdendir.",
       "ornek": "$a-2=b+3$ eşitliğinde $-2$ sağa, $b$ sola geçerse: $a-b=3+2$."
     },
     {
@@ -32,6 +32,7 @@
     {
       "soru": "$a+b=c$ eşitliğinde $b$ terimini karşı tarafa geçirelim.",
       "adimlar": [
+        "Nereden bakmalı? Hangi terim taşınıyor ve işareti ne?",
         "$+b$ terimi sağa geçerken işareti değişir: $-b$ olur.",
         "Eşitlik $a=c-b$ biçimine gelir."
       ],
@@ -40,6 +41,7 @@
     {
       "soru": "$x+4=2y-3$ eşitliğinde $4$ ve $2y$ terimlerinin yerini değiştirelim.",
       "adimlar": [
+        "Nereden bakmalı? İki terim karşıya geçiyor; her birinin işaretini ayrı ayrı değiştir.",
         "$+4$ sağa geçer ve $-4$ olur; $+2y$ sola geçer ve $-2y$ olur.",
         "Eşitlik $x-2y=-3-4$ olur."
       ],
@@ -48,6 +50,7 @@
     {
       "soru": "$x-6=-2$ eşitliğini sağlayan $x$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Bilinmeyeni yalnız bırakmak için yanındaki sayıyı karşıya at.",
         "$-6$ terimi sağa geçerken işaret değiştirir: $+6$ olur.",
         "$x=-2+6=4$."
       ],
@@ -56,6 +59,7 @@
     {
       "soru": "$12a$ sayısı $3a$ sayısının kaç katıdır?",
       "adimlar": [
+        "Nereden bakmalı? \"Kaç katı\" denince bölme düşün; ortak harfi sadeleştir.",
         "Bölme yaparız: $12a:3a$.",
         "$a$'lar sadeleşir: $12:3=4$."
       ],

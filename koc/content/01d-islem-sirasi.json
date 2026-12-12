@@ -9,7 +9,7 @@
   "anlatim": [
     {
       "baslik": "Neden bir sıra var?",
-      "metin": "Bir ifadede birden çok işlem varsa herkesin aynı sonucu bulması için ortak bir sıra kullanırız. Önce parantez içi ve üs, sonra çarpma ile bölme, en son toplama ile çıkarma yapılır.",
+      "metin": "Bir ifadede birden çok işlem varsa herkesin aynı sonucu bulması için ortak bir sıra kullanırız. Önce parantez içi ve üs, sonra çarpma ile bölme, en son toplama ile çıkarma yapılır. Neden böyle? Çarpma, tekrarlı toplamanın kısa yazılışıdır: $10+6\\cdot2$, $10+6+6$ demektir. Çarpmayı önce yapmak bu yazılışa uyar; $(10+6)\\cdot2$ ise başka bir anlama gelir ve parantezle gösterilir.",
       "ornek": "$5+3\\cdot4$: önce $3\\cdot4=12$, sonra $5+12=17$."
     },
     {
@@ -27,6 +27,7 @@
     {
       "soru": "$3\\cdot(6+4)$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Parantez var: önce onu çöz.",
         "Önce parantez içi: $6+4=10$.",
         "Sonra çarpma: $3\\cdot10=30$."
       ],
@@ -35,6 +36,7 @@
     {
       "soru": "$24:4+6$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Bölme ve toplama aynı ifadede: hangisinin önceliği yüksek?",
         "Önce bölme: $24:4=6$.",
         "Sonra toplama: $6+6=12$."
       ],
@@ -43,6 +45,7 @@
     {
       "soru": "$10+6\\cdot2$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Toplama ve çarpma yan yana: soldan sağa gitme, öncelik çarpmada.",
         "Önce çarpma: $6\\cdot2=12$.",
         "Sonra toplama: $10+12=22$."
       ],
@@ -51,6 +54,7 @@
     {
       "soru": "$(12-4\\cdot2)\\cdot5+15$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Parantezin içinde de çarpma var; önce içeride sırayı uygula.",
         "Parantez içinde önce çarpma: $4\\cdot2=8$, sonra $12-8=4$.",
         "Dışarıda: $4\\cdot5=20$ ve $20+15=35$."
       ],

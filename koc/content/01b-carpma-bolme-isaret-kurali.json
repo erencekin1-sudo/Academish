@@ -8,7 +8,7 @@
   "anlatim": [
     {
       "baslik": "İşaret kuralı",
-      "metin": "Çarpmada ve bölmede iki sayının işaretlerine bakarız. İşaretler aynıysa sonuç pozitif, farklıysa sonuç negatiftir. Bu kuralı şöyle de okuyabilirsin: eksi ile eksi birbirini götürür.",
+      "metin": "Çarpmada ve bölmede iki sayının işaretlerine bakarız. İşaretler aynıysa sonuç pozitif, farklıysa sonuç negatiftir. Bu kuralı şöyle de okuyabilirsin: eksi ile eksi birbirini götürür. Neden böyle? Eksi, \"ters yön\" demektir. İki kez ters yöne dönmek seni başladığın yöne getirir; bu yüzden iki eksi artıya dönüşür. Tek bir eksi ise seni ters yönde bırakır: artı ile eksinin çarpımı eksidir.",
       "ornek": "$(-6)\\cdot(-3)=18$, $(-6)\\cdot 3=-18$, $18:(-3)=-6$."
     },
     {
@@ -31,6 +31,7 @@
     {
       "soru": "$-7\\cdot(-8)$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? İşlem çarpma; önce iki çarpanın işaretlerini karşılaştır.",
         "İki çarpan da eksi işaretli, yani işaretler aynı: sonuç pozitif.",
         "$7\\cdot 8=56$ olduğundan sonuç $56$ bulunur."
       ],
@@ -39,6 +40,7 @@
     {
       "soru": "$9\\cdot(-6)$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Yine çarpma; sayılara geçmeden önce işaretlerin aynı mı zıt mı olduğuna bak.",
         "İşaretler zıt: sonuç negatif.",
         "$9\\cdot 6=54$ olduğundan sonuç $-54$ bulunur."
       ],
@@ -47,6 +49,7 @@
     {
       "soru": "$-84:(-12)$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Bölmede de işaret kuralı aynı; önce bölümün işaretini belirle.",
         "İki sayı da eksi işaretli: bölüm pozitif.",
         "$84:12=7$ olduğundan sonuç $7$ bulunur."
       ],
@@ -55,6 +58,7 @@
     {
       "soru": "$(-2)\\cdot 3\\cdot(-4)\\cdot(-1)$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? İkiden fazla çarpan var: işaretleri tek tek değil, eksileri sayarak belirle.",
         "Eksi işaretli çarpanlar: $-2$, $-4$, $-1$; yani üç tane (tek sayı), çarpım negatif.",
         "$2\\cdot 3\\cdot 4\\cdot 1=24$ olduğundan sonuç $-24$ bulunur."
       ],
