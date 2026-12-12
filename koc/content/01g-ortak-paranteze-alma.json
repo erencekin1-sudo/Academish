@@ -1,0 +1,393 @@
+{
+  "id": "ortak-paranteze-alma",
+  "ad": "Ortak paranteze alma",
+  "onkosullar": [
+    "paranteze-dagilim"
+  ],
+  "ozet": "Ortak çarpanı parantez dışına yazarız, geri kalan terimleri işaretleriyle parantez içine koyarız: $ab+ac=a(b+c)$.\nOrtak çarpan sayıların ortak böleni ile ortak harflerden oluşur: $6a+9b=3(2a+3b)$.\nBir terim tamamen ortak çarpana eşitse parantez içinde $1$ kalır: $xy-x=x(y-1)$.\nSıra değişince işaret değişir: $a-b=-(b-a)$.",
+  "anlatim": [
+    {
+      "baslik": "Dağılmanın tersi",
+      "metin": "Ortak paranteze almak, parantez açmanın tersidir. Terimlerin hepsinde bulunan ortak çarpanı (sayıların ortak böleni ve her terimde bulunan harfler) parantezin dışına yazarız.",
+      "ornek": "$ab+ac$ ifadesinde $a$ ortaktır: $ab+ac=a(b+c)$."
+    },
+    {
+      "baslik": "İki adım",
+      "metin": "1) Ortak çarpanı parantez dışına yaz. 2) Her terimi ortak çarpana böl; kalanları işaretleriyle parantez içine yaz. İlk terim negatifse ortak çarpanı da eksi alıp parantez içindeki işaretleri sadeleştirebilirsin.",
+      "ornek": "$-ab+ac=-a(b-c)$."
+    },
+    {
+      "baslik": "Geriye $1$ kalması",
+      "metin": "Bir terim ortak çarpanın kendisine eşitse bölümü $1$ olur ve parantezden silinmez: $xy-x=x(y-1)$. Bu terimi unutmak sık yapılan bir hatadır.",
+      "ornek": "$3xy+x=x(3y+1)$."
+    },
+    {
+      "baslik": "Kontrol: parantezi aç",
+      "metin": "Sonucu doğrulamak için parantezi tekrar açarız; ilk ifadeyi elde etmeliyiz. Sırası değişen terimlerde $-1$ ortak çarpanı kullanılır: $a-b=-(b-a)$.",
+      "ornek": "$x-5=-(5-x)$; $x-5$ ile $5-x$ birbirinin işaretçe zıddıdır, yalnızca $x=5$ iken eşittirler."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$ab+ac$ ifadesini ortak çarpan parantezine alalım.",
+      "adimlar": [
+        "Ortak çarpan $a$.",
+        "Kalanlar $b$ ve $c$: $a(b+c)$."
+      ],
+      "cevap": "$a(b+c)$"
+    },
+    {
+      "soru": "$6a+9b$ ifadesini ortak çarpan parantezine alalım.",
+      "adimlar": [
+        "$6$ ve $9$'un ortak böleni $3$.",
+        "$6a:3=2a$ ve $9b:3=3b$ olduğundan $3(2a+3b)$."
+      ],
+      "cevap": "$3(2a+3b)$"
+    },
+    {
+      "soru": "$xy-x$ ifadesini ortak çarpan parantezine alalım.",
+      "adimlar": [
+        "Ortak çarpan $x$.",
+        "$xy:x=y$ ve $-x:x=-1$: $x(y-1)$."
+      ],
+      "cevap": "$x(y-1)$"
+    },
+    {
+      "soru": "$x-1$ ifadesini $1-x$ cinsinden yazalım.",
+      "adimlar": [
+        "Sıra değişince işaret değişir: $x-1=-(1-x)$.",
+        "$x-1$ ve $1-x$ birbirinin işaretçe zıddıdır; örneğin $x=3$ için $2$ ve $-2$ bulunur."
+      ],
+      "cevap": "$-(1-x)$"
+    }
+  ],
+  "ipuclari": [
+    "Ortak çarpanı bulmak için sayıların ortak bölenine ve her terimde bulunan harflere bak; sonra her terimi ona böl.",
+    "Parantezi tekrar açarak sonucu kontrol et: ilk ifadeye dönmüyorsa işaret ya da bölme hatası vardır."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ic-isaret-hatasi",
+      "ad": "Parantez içindeki bir terimin işaretini yanlış yazmak",
+      "neden": "Terimler ortak çarpana bölünürken kalan terimlerden birinin işareti yanlış yazılmış.",
+      "hatirlatma": "Her terimin işareti kendisiyle gelir: $-xz$ terimi $x$'e bölününce $-z$ kalır."
+    },
+    {
+      "id": "ortak-carpan-isareti",
+      "ad": "Ortak çarpanın işaretini ters seçmek",
+      "neden": "Ortak çarpanın işareti, terimlerin ilkine göre değil ters alınmış; parantez açıldığında ifade ters işaretli çıkıyor.",
+      "hatirlatma": "Parantezi açınca ilk ifadeyi elde etmelisin; ilk terim negatifse çarpanı eksi al."
+    },
+    {
+      "id": "bir-terimi-unutma",
+      "ad": "Ortak çarpanın kendisi olan terimden $1$ kalmasını unutmak",
+      "neden": "Ortak çarpana eşit olan terim parantez içinden silinmiş; oysa bölümü $1$ olmalıydı.",
+      "hatirlatma": "$xy-x=x(y-1)$; $-x:x=-1$ parantezde kalır."
+    },
+    {
+      "id": "eksik-ortak-carpan",
+      "ad": "Ortak çarpanın yalnızca bir kısmını dışarı almak",
+      "neden": "Sayısal ya da harfli ortak çarpanlardan yalnızca biri dışarı alınmış; ifade tam sadeleşmemiş.",
+      "hatirlatma": "Ortak çarpan hem sayıların ortak bölenini hem de ortak harfleri kapsar: $4xy+8x=4x(y+2)$."
+    },
+    {
+      "id": "bolme-hatasi",
+      "ad": "Terimi ortak çarpana bölerken hesap hatası yapmak",
+      "neden": "Bir terimin ortak çarpana bölümü yanlış hesaplanmış.",
+      "hatirlatma": "Kontrol için parantezi aç: sonuç ilk ifadeyi vermiyorsa bölümü yeniden hesapla."
+    },
+    {
+      "id": "sira-isareti",
+      "ad": "Terimlerin sırasını değiştirince işareti değiştirmemek",
+      "neden": "$a-b$ ile $b-a$ aynıymış gibi düşünülmüş ya da $-(a-b)$ ile $a-b$ karıştırılmış.",
+      "hatirlatma": "$a-b=-(b-a)$; sıra değişirse $-1$ parantezi gerekir."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$ab+ac$ ifadesini ortak çarpan parantezine alalım.",
+      "secenekler": [
+        {
+          "metin": "$a(b-c)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$-a(b+c)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$a(b+c)$"
+        },
+        {
+          "metin": "$a(2b+c)$",
+          "yanilgi": "bolme-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Terimlerin ortak çarpanı $a$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $a(b+c)$.",
+        "Kontrol: parantezi açarsak $ab+ac$ ifadesine dönüyoruz."
+      ]
+    },
+    {
+      "soru": "$xy-xz$ ifadesini ortak çarpan parantezine alalım.",
+      "secenekler": [
+        {
+          "metin": "$x(y+z)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$-x(y-z)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$x(y-z)$"
+        },
+        {
+          "metin": "$x(2y-z)$",
+          "yanilgi": "bolme-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Terimlerin ortak çarpanı $x$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $x(y-z)$.",
+        "Kontrol: parantezi açarsak $xy-xz$ ifadesine dönüyoruz."
+      ]
+    },
+    {
+      "soru": "$6a+9b$ ifadesini ortak çarpan parantezine alalım.",
+      "secenekler": [
+        {
+          "metin": "$3(2a-3b)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$3(2a+3b)$"
+        },
+        {
+          "metin": "$-3(2a+3b)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$3(3a+3b)$",
+          "yanilgi": "bolme-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Terimlerin ortak çarpanı $3$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $3(2a+3b)$.",
+        "Kontrol: parantezi açarsak $6a+9b$ ifadesine dönüyoruz."
+      ]
+    },
+    {
+      "soru": "$xy-x$ ifadesini ortak çarpan parantezine alalım.",
+      "secenekler": [
+        {
+          "metin": "$x(y-1)$"
+        },
+        {
+          "metin": "$x(y+1)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$-x(y-1)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$x(2y-1)$",
+          "yanilgi": "bolme-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Terimlerin ortak çarpanı $x$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $x(y-1)$.",
+        "Kontrol: parantezi açarsak $xy-x$ ifadesine dönüyoruz."
+      ]
+    },
+    {
+      "soru": "$x-5$ ifadesi aşağıdakilerden hangisine eşittir?",
+      "secenekler": [
+        {
+          "metin": "$5-x$",
+          "yanilgi": "sira-isareti"
+        },
+        {
+          "metin": "$-(x-5)$",
+          "yanilgi": "sira-isareti"
+        },
+        {
+          "metin": "$-(5+x)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$-(5-x)$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Terimlerin sırası değişirse işaret de değişir: $a-b=-(b-a)$.",
+        "Önünde $-1$ çarpanı olan parantezi açıp kontrol edelim: $-(5-x)$ ifadesi $x-5$ ifadesini verir."
+      ]
+    },
+    {
+      "soru": "$4xy+8x$ ifadesini ortak çarpan parantezine alalım.",
+      "secenekler": [
+        {
+          "metin": "$4x(y-2)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$-4x(y+2)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$4x(y+2)$"
+        },
+        {
+          "metin": "$4x(2y+2)$",
+          "yanilgi": "bolme-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Terimlerin ortak çarpanı $4x$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $4x(y+2)$.",
+        "Kontrol: parantezi açarsak $4xy+8x$ ifadesine dönüyoruz."
+      ]
+    },
+    {
+      "soru": "$-ab+ac$ ifadesini ortak çarpan parantezine alalım. İlk terim negatif olduğundan ortak çarpanı eksi işaretli alalım.",
+      "secenekler": [
+        {
+          "metin": "$-a(b-c)$"
+        },
+        {
+          "metin": "$-a(b+c)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$a(b-c)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$-a(2b-c)$",
+          "yanilgi": "bolme-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Terimlerin ortak çarpanı $-a$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $-a(b-c)$.",
+        "Kontrol: parantezi açarsak $-ab+ac$ ifadesine dönüyoruz."
+      ]
+    },
+    {
+      "soru": "$10m-15n+5$ ifadesini ortak çarpan parantezine alalım.",
+      "secenekler": [
+        {
+          "metin": "$5(2m-3n-1)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$-5(2m-3n+1)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$5(2m-3n)$",
+          "yanilgi": "bir-terimi-unutma"
+        },
+        {
+          "metin": "$5(2m-3n+1)$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Terimlerin ortak çarpanı $5$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $5(2m-3n+1)$.",
+        "Kontrol: parantezi açarsak $10m-15n+5$ ifadesine dönüyoruz."
+      ]
+    },
+    {
+      "soru": "$12xy-18xz$ ifadesini ortak çarpan parantezine alalım.",
+      "secenekler": [
+        {
+          "metin": "$6x(2y+3z)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$6x(2y-3z)$"
+        },
+        {
+          "metin": "$-6x(2y-3z)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$6x(3y-3z)$",
+          "yanilgi": "bolme-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Terimlerin ortak çarpanı $6x$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $6x(2y-3z)$.",
+        "Kontrol: parantezi açarsak $12xy-18xz$ ifadesine dönüyoruz."
+      ]
+    },
+    {
+      "soru": "$a-b$ ifadesi aşağıdakilerden hangisine eşittir?",
+      "secenekler": [
+        {
+          "metin": "$b-a$",
+          "yanilgi": "sira-isareti"
+        },
+        {
+          "metin": "$-(b-a)$"
+        },
+        {
+          "metin": "$-(a-b)$",
+          "yanilgi": "sira-isareti"
+        },
+        {
+          "metin": "$-(a+b)$",
+          "yanilgi": "ic-isaret-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Terimlerin sırası değişirse işaret de değişir: $a-b=-(b-a)$.",
+        "Önünde $-1$ çarpanı olan parantezi açıp kontrol edelim: $-(b-a)$ ifadesi $a-b$ ifadesini verir."
+      ]
+    },
+    {
+      "soru": "$3xy+x$ ifadesini ortak çarpan parantezine alalım.",
+      "secenekler": [
+        {
+          "metin": "$x(3y-1)$",
+          "yanilgi": "ic-isaret-hatasi"
+        },
+        {
+          "metin": "$-x(3y+1)$",
+          "yanilgi": "ortak-carpan-isareti"
+        },
+        {
+          "metin": "$x(3y)$",
+          "yanilgi": "bir-terimi-unutma"
+        },
+        {
+          "metin": "$x(3y+1)$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Terimlerin ortak çarpanı $x$ (sayıların ortak böleni ve ortak harfler).",
+        "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $x(3y+1)$.",
+        "Kontrol: parantezi açarsak $3xy+x$ ifadesine dönüyoruz."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

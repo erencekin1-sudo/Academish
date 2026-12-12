@@ -299,6 +299,3411 @@ window.AGS_KOC_DATA = {
       ]
     },
     {
+      "id": "carpma-bolme-isaret-kurali",
+      "ad": "Çarpma ve bölmede işaret kuralı",
+      "onkosullar": [
+        "tam-sayilar-toplama-cikarma"
+      ],
+      "ozet": "Çarpma ve bölmede önce işarete bakılır: aynı işaretliler $+$, zıt işaretliler $-$ verir; sonra mutlak değerler çarpılır ya da bölünür.\nÇok çarpanlı çarpımda eksi işaretli çarpan sayısı çiftse sonuç pozitif, tekse negatiftir.\n$\\frac{A}{1}=A$ ve $\\frac{A}{-1}=-A$.\nToplamadaki \"işareti ortak yaz\" kuralı burada geçerli değildir; işaret kuralı yalnızca çarpma ve bölme içindir.",
+      "anlatim": [
+        {
+          "baslik": "İşaret kuralı",
+          "metin": "Çarpmada ve bölmede iki sayının işaretlerine bakarız. İşaretler aynıysa sonuç pozitif, farklıysa sonuç negatiftir. Bu kuralı şöyle de okuyabilirsin: eksi ile eksi birbirini götürür.",
+          "ornek": "$(-6)\\cdot(-3)=18$, $(-6)\\cdot 3=-18$, $18:(-3)=-6$."
+        },
+        {
+          "baslik": "Önce işaret, sonra sayılar",
+          "metin": "İşlemi iki adımda yap: (1) sonucun işaretini belirle, (2) sayıların mutlak değerlerini çarp ya da böl. İşareti ayrı düşünmek hata payını azaltır.",
+          "ornek": "$-12\\cdot(-5)$: işaretler aynı, sonuç $+$; $12\\cdot 5=60$; yani $60$."
+        },
+        {
+          "baslik": "Çok çarpanlı çarpım",
+          "metin": "Çarpanlar ikiden fazlaysa eksi işaretli çarpanları say. Sayı çiftse çarpım pozitif, tekse negatif olur; çünkü eksiler ikişer ikişer birbirini götürür.",
+          "ornek": "$(-2)\\cdot 3\\cdot(-4)\\cdot(-1)$: üç eksi var (tek), mutlak değerlerin çarpımı $24$; sonuç $-24$."
+        },
+        {
+          "baslik": "$1$ ve $-1$ ile bölme",
+          "metin": "Bir sayıyı $1$'e bölmek onu değiştirmez; $-1$'e bölmek ise yalnızca işaretini değiştirir: $\\frac{A}{1}=A$ ve $\\frac{A}{-1}=-A$.",
+          "ornek": "$\\frac{-20}{-4}:(-1)$: önce $\\frac{-20}{-4}=5$, sonra $5:(-1)=-5$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$-7\\cdot(-8)$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "İki çarpan da eksi işaretli, yani işaretler aynı: sonuç pozitif.",
+            "$7\\cdot 8=56$ olduğundan sonuç $56$ bulunur."
+          ],
+          "cevap": "$56$"
+        },
+        {
+          "soru": "$9\\cdot(-6)$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "İşaretler zıt: sonuç negatif.",
+            "$9\\cdot 6=54$ olduğundan sonuç $-54$ bulunur."
+          ],
+          "cevap": "$-54$"
+        },
+        {
+          "soru": "$-84:(-12)$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "İki sayı da eksi işaretli: bölüm pozitif.",
+            "$84:12=7$ olduğundan sonuç $7$ bulunur."
+          ],
+          "cevap": "$7$"
+        },
+        {
+          "soru": "$(-2)\\cdot 3\\cdot(-4)\\cdot(-1)$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Eksi işaretli çarpanlar: $-2$, $-4$, $-1$; yani üç tane (tek sayı), çarpım negatif.",
+            "$2\\cdot 3\\cdot 4\\cdot 1=24$ olduğundan sonuç $-24$ bulunur."
+          ],
+          "cevap": "$-24$"
+        }
+      ],
+      "ipuclari": [
+        "Önce sonucun işaretini belirle: aynı işaret $+$, zıt işaret $-$. Çok çarpanda eksileri say; çiftse $+$, tekse $-$.",
+        "Çarpma ve bölmede mutlak değerleri çarpıp böl; toplama kuralındaki \"mutlak değerce büyük olandan küçüğü çıkar\" burada işe yaramaz."
+      ],
+      "yanilgilar": [
+        {
+          "id": "ayni-isaret-eksi",
+          "ad": "Aynı işaretlilerin çarpımını/bölümünü negatif yazmak",
+          "neden": "İki eksi (ya da iki artı) işaretli sayının çarpımı ya da bölümü için sonuca eksi işareti verilmiş.",
+          "hatirlatma": "Aynı işaretliler hep pozitif verir: $(-)\\cdot(-)=+$, $(+)\\cdot(+)=+$, $(-):(-)=+$."
+        },
+        {
+          "id": "zit-isaret-arti",
+          "ad": "Zıt işaretlilerin çarpımını/bölümünü pozitif yazmak",
+          "neden": "Biri artı biri eksi olan iki sayının çarpımı ya da bölümü için sonuca artı işareti verilmiş.",
+          "hatirlatma": "Zıt işaretliler hep negatif verir: $(+)\\cdot(-)=-$ ve $(-):(+)=-$."
+        },
+        {
+          "id": "islem-karistirma",
+          "ad": "Çarpma ya da bölme yerine toplama/çıkarma yapmak",
+          "neden": "Çarpma ve bölme gereken yerde sayılar toplanmış, çıkarılmış ya da yanlış işlem uygulanmış.",
+          "hatirlatma": "İşlem işaretine dikkat et: $\\cdot$ çarpma, $:$ bölmedir. Toplama-çıkarmadaki kurallar burada kullanılmaz."
+        },
+        {
+          "id": "eksi-sayisi-sayilmadi",
+          "ad": "Çok çarpanlı çarpımda eksilerin sayısına bakmamak",
+          "neden": "Eksi işaretli çarpanların tek mi çift mi olduğuna bakılmadan sonucun işareti tahmin edilmiş.",
+          "hatirlatma": "Eksi işaretli çarpanları say: çiftse sonuç $+$, tekse $-$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$-9\\cdot(-7)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-63$",
+              "yanilgi": "ayni-isaret-eksi"
+            },
+            {
+              "metin": "$-16$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$63$"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Önce işarete bakalım: $-9$ ve $-7$ aynı işaretli, çarpım pozitiftir.",
+            "Sonra mutlak değerleri çarparız: $9\\cdot7=63$. Sonuç $63$ bulunur."
+          ]
+        },
+        {
+          "soru": "$-72:(-8)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$"
+            },
+            {
+              "metin": "$-9$",
+              "yanilgi": "ayni-isaret-eksi"
+            },
+            {
+              "metin": "$-64$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$-80$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İşaretlere bakalım: $-72$ ve $-8$ aynı işaretli, bölüm pozitiftir.",
+            "Mutlak değerleri bölelim: $72:8=9$. Sonuç $9$ olur."
+          ]
+        },
+        {
+          "soru": "$8\\cdot(-6)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$48$",
+              "yanilgi": "zit-isaret-arti"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$14$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$-48$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Önce işarete bakalım: $8$ ve $-6$ zıt işaretli, çarpım negatiftir.",
+            "Sonra mutlak değerleri çarparız: $8\\cdot6=48$. Sonuç $-48$ bulunur."
+          ]
+        },
+        {
+          "soru": "$-2\\cdot(-3)\\cdot(-4)\\cdot5$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$120$",
+              "yanilgi": "eksi-sayisi-sayilmadi"
+            },
+            {
+              "metin": "$-120$"
+            },
+            {
+              "metin": "$-4$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$14$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Eksi işaretli çarpanları sayalım: 3 tane. Eksi sayısı tek olduğundan çarpım negatiftir.",
+            "Mutlak değerleri çarparsak $2\\cdot3\\cdot4\\cdot5=120$ olur. Sonuç $-120$ bulunur."
+          ]
+        },
+        {
+          "soru": "$63:(-9)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "zit-isaret-arti"
+            },
+            {
+              "metin": "$-7$"
+            },
+            {
+              "metin": "$72$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$54$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İşaretlere bakalım: $63$ ve $-9$ zıt işaretli, bölüm negatiftir.",
+            "Mutlak değerleri bölelim: $63:9=7$. Sonuç $-7$ olur."
+          ]
+        },
+        {
+          "soru": "$-15\\cdot4$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$60$",
+              "yanilgi": "zit-isaret-arti"
+            },
+            {
+              "metin": "$-11$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$-19$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$-60$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Önce işarete bakalım: $-15$ ve $4$ zıt işaretli, çarpım negatiftir.",
+            "Sonra mutlak değerleri çarparız: $15\\cdot4=60$. Sonuç $-60$ bulunur."
+          ]
+        },
+        {
+          "soru": "$-1\\cdot(-2)\\cdot(-5)\\cdot(-3)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$30$"
+            },
+            {
+              "metin": "$-30$",
+              "yanilgi": "eksi-sayisi-sayilmadi"
+            },
+            {
+              "metin": "$-11$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$11$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Eksi işaretli çarpanları sayalım: 4 tane. Eksi sayısı çift olduğundan çarpım pozitiftir.",
+            "Mutlak değerleri çarparsak $1\\cdot2\\cdot5\\cdot3=30$ olur. Sonuç $30$ bulunur."
+          ]
+        },
+        {
+          "soru": "$-54:6$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "zit-isaret-arti"
+            },
+            {
+              "metin": "$-60$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$-9$"
+            },
+            {
+              "metin": "$-48$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İşaretlere bakalım: $-54$ ve $6$ zıt işaretli, bölüm negatiftir.",
+            "Mutlak değerleri bölelim: $54:6=9$. Sonuç $-9$ olur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{-96}{-12}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-8$",
+              "yanilgi": "ayni-isaret-eksi"
+            },
+            {
+              "metin": "$-84$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$108$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$8$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Kesir çizgisi bölme demektir: $-96:(-12)$. İki sayı da eksi işaretli olduğundan bölüm pozitiftir.",
+            "$96:12=8$ olduğundan sonuç $8$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{-35}{-1}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$35$"
+            },
+            {
+              "metin": "$-35$",
+              "yanilgi": "ayni-isaret-eksi"
+            },
+            {
+              "metin": "$-36$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$34$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bir sayıyı $-1$'e bölmek, işaretini değiştirmektir: $\\dfrac{A}{-1}=-A$.",
+            "$A=-35$ olduğundan $-(-35)=35$ bulunur."
+          ]
+        },
+        {
+          "soru": "$-6\\cdot(-4):3$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-8$",
+              "yanilgi": "ayni-isaret-eksi"
+            },
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çarpma ve bölme soldan sağa yapılır: önce $-6\\cdot(-4)=24$ (aynı işaretli, pozitif).",
+            "Sonra $24:3=8$ bulunur."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "us-alma",
+      "ad": "Üs alma ve taban işareti",
+      "onkosullar": [
+        "carpma-bolme-isaret-kurali"
+      ],
+      "ozet": "$a^n$, $a$'nın kendisiyle $n$ kez çarpılmasıdır; taban ile üs çarpılmaz: $2^4=2\\cdot2\\cdot2\\cdot2=16$, $2\\cdot4$ değil.\nParantezli negatif tabanda üs çiftse sonuç pozitif, tekse negatiftir: $(-2)^4=16$, $(-2)^3=-8$.\nParantezsiz $-2^4$ ifadesinde taban $2$'dir: $-2^4=-(2^4)=-16$.",
+      "anlatim": [
+        {
+          "baslik": "Üslü ifade nedir?",
+          "metin": "Aynı sayının tekrar tekrar çarpılmasını kısa yazmak için üs kullanırız. $a^n$ ifadesinde $a$ taban, $n$ üstür; taban, üs adedi kadar yan yana yazılıp çarpılır. Bu bir çarpma işlemi değildir: $2^4$ için $2\\cdot4$ değil, $2\\cdot2\\cdot2\\cdot2$ yapılır.",
+          "ornek": "$2^4=2\\cdot2\\cdot2\\cdot2=16$; $a^3=a\\cdot a\\cdot a$."
+        },
+        {
+          "baslik": "Negatif taban: parantez önemli",
+          "metin": "Parantezli negatif tabanda ($(-3)^n$) taban $-3$'tür. Üs çiftse eksiler ikişer ikişer götürülür ve sonuç pozitif, üs tekse sonuç negatif olur.",
+          "ornek": "$(-3)^4=81$ ve $(-3)^3=-27$."
+        },
+        {
+          "baslik": "Parantezsiz eksi",
+          "metin": "$-3^4$ yazıldığında taban yalnızca $3$'tür; eksi işareti üssün dışında kalır. Önce üs alınır, sonra eksi yazılır: $-3^4=-(3\\cdot3\\cdot3\\cdot3)=-81$. $(-3)^4$ ile $-3^4$ aynı değildir.",
+          "ornek": "$(-2)^4=16$, ama $-2^4=-16$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$5^3$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Taban $5$, üs $3$: $5$ üç kez çarpılır.",
+            "$5\\cdot5\\cdot5=125$."
+          ],
+          "cevap": "$125$"
+        },
+        {
+          "soru": "$(-4)^3$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Taban $-4$ (parantez içinde), üs $3$ tek: sonuç negatif.",
+            "$4^3=64$ olduğundan sonuç $-64$ bulunur."
+          ],
+          "cevap": "$-64$"
+        },
+        {
+          "soru": "$-4^2$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Taban yalnızca $4$; önce üs alınır: $4^2=16$.",
+            "Başındaki eksi yazılır: $-16$."
+          ],
+          "cevap": "$-16$"
+        },
+        {
+          "soru": "$(-2)^2+(-1)^3$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "$(-2)^2=4$ (üs çift) ve $(-1)^3=-1$ (üs tek).",
+            "Toplam $4+(-1)=3$."
+          ],
+          "cevap": "$3$"
+        }
+      ],
+      "ipuclari": [
+        "Önce tabanın ne olduğuna bak: parantezin içinde mi, dışında mı? Taban negatifse ve parantez içindeyse üs çiftse $+$, tekse $-$ yaz.",
+        "Üs, çarpma değildir: $a^n$ için tabanı $n$ kez yaz ve çarp; $a\\cdot n$ yapma."
+      ],
+      "yanilgilar": [
+        {
+          "id": "taban-ile-us-carpma",
+          "ad": "Taban ile üssü çarpmak ya da toplamak",
+          "neden": "$a^n$ için tabanın kendisiyle $n$ kez çarpılması yerine $a\\cdot n$ (ya da $a+n$) hesaplanmış.",
+          "hatirlatma": "$a^n=a\\cdot a\\cdots a$ ($n$ tane $a$). Örneğin $2^4=16$, $2\\cdot4=8$ değil."
+        },
+        {
+          "id": "us-isaret-hatasi",
+          "ad": "Negatif tabanda üssün tek/çift olmasını gözetmemek",
+          "neden": "Parantezli negatif tabanda sonucun işareti üsse göre değil de yanlış seçilmiş.",
+          "hatirlatma": "$(-a)^n$ için üs çiftse sonuç pozitif, tekse negatiftir."
+        },
+        {
+          "id": "parantez-hatasi",
+          "ad": "Parantezli ve parantezsiz eksiyi karıştırmak",
+          "neden": "$-a^n$ ifadesinde eksi işareti tabana dahil edilmiş ya da $(-a)^n$ ifadesinde parantez yok sayılmış.",
+          "hatirlatma": "$-3^2=-9$ (taban $3$), $(-3)^2=9$ (taban $-3$). Parantez tabanı belirler."
+        },
+        {
+          "id": "taban-us-yer-degisimi",
+          "ad": "Taban ile üssü yer değiştirmek",
+          "neden": "$a^n$ yerine $n^a$ hesaplanmış.",
+          "hatirlatma": "Alttaki (büyük yazılan) sayı tabandır, üstteki küçük sayı üstür: $2^5=32$, $5^2=25$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$3^{4}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$12$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$64$",
+              "yanilgi": "taban-us-yer-degisimi"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$81$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$3^{4}$, $3$ sayısının kendisiyle $4$ kez çarpılması demektir.",
+            "$3^{4}=81$ bulunur."
+          ]
+        },
+        {
+          "soru": "$(-2)^{5}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-32$"
+            },
+            {
+              "metin": "$32$",
+              "yanilgi": "us-isaret-hatasi"
+            },
+            {
+              "metin": "$-10$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "taban-ile-us-carpma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$(-2)^{5}$, $(-2)$ sayısının kendisiyle $5$ kez çarpılması demektir.",
+            "Taban negatif: üs tek olduğundan sonuç negatif olur. $2^{5}=32$, yani sonuç $-32$."
+          ]
+        },
+        {
+          "soru": "$-3^{4}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$81$",
+              "yanilgi": "parantez-hatasi"
+            },
+            {
+              "metin": "$-12$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$-81$"
+            },
+            {
+              "metin": "$-64$",
+              "yanilgi": "taban-us-yer-degisimi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Üssün tabanı yalnızca $3$'dır; eksi işareti parantez içinde değil. Önce üs alınır: $3^{4}=81$.",
+            "Sonra başındaki eksi işareti yazılır: $-81$."
+          ]
+        },
+        {
+          "soru": "$(-3)^{4}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-81$",
+              "yanilgi": "us-isaret-hatasi"
+            },
+            {
+              "metin": "$-12$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$81$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$(-3)^{4}$, $(-3)$ sayısının kendisiyle $4$ kez çarpılması demektir.",
+            "Taban negatif: üs çift olduğundan sonuç pozitif olur. $3^{4}=81$, yani sonuç $81$."
+          ]
+        },
+        {
+          "soru": "$-2^{5}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-32$"
+            },
+            {
+              "metin": "$32$",
+              "yanilgi": "parantez-hatasi"
+            },
+            {
+              "metin": "$-10$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$-25$",
+              "yanilgi": "taban-us-yer-degisimi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Üssün tabanı yalnızca $2$'dır; eksi işareti parantez içinde değil. Önce üs alınır: $2^{5}=32$.",
+            "Sonra başındaki eksi işareti yazılır: $-32$."
+          ]
+        },
+        {
+          "soru": "$(-1)^{9}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$1$",
+              "yanilgi": "us-isaret-hatasi"
+            },
+            {
+              "metin": "$-1$"
+            },
+            {
+              "metin": "$-9$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "taban-ile-us-carpma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$(-1)^{9}$, $(-1)$ sayısının kendisiyle $9$ kez çarpılması demektir.",
+            "Taban negatif: üs tek olduğundan sonuç negatif olur. $1^{9}=1$, yani sonuç $-1$."
+          ]
+        },
+        {
+          "soru": "$3^2+(-2)^3$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$17$",
+              "yanilgi": "us-isaret-hatasi"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$1$"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "taban-ile-us-carpma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Üsleri ayrı ayrı alalım: $3^2=9$ ve $(-2)^3=-8$ (taban negatif, üs tek).",
+            "Toplayalım: $9+(-8)=1$."
+          ]
+        },
+        {
+          "soru": "$(-1)^7+(-1)^8$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "us-isaret-hatasi"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "us-isaret-hatasi"
+            },
+            {
+              "metin": "$0$"
+            },
+            {
+              "metin": "$-15$",
+              "yanilgi": "taban-ile-us-carpma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$-1$'in tek üssü $-1$, çift üssü $1$ verir: $(-1)^7=-1$ ve $(-1)^8=1$.",
+            "Toplam $-1+1=0$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{(-2)^4}{4^2}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-1$",
+              "yanilgi": "us-isaret-hatasi"
+            },
+            {
+              "metin": "$1$"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$-\\dfrac{1}{2}$",
+              "yanilgi": "taban-ile-us-carpma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Pay: $(-2)^4=16$ (taban negatif, üs çift, sonuç pozitif). Payda: $4^2=16$.",
+            "$\\frac{16}{16}=1$ bulunur."
+          ]
+        },
+        {
+          "soru": "$(-2)^3\\cdot 3^2$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-72$"
+            },
+            {
+              "metin": "$72$",
+              "yanilgi": "us-isaret-hatasi"
+            },
+            {
+              "metin": "$-36$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$-48$",
+              "yanilgi": "taban-ile-us-carpma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$(-2)^3=-8$ ve $3^2=9$.",
+            "Çarpım $-8\\cdot 9=-72$ olur."
+          ]
+        },
+        {
+          "soru": "$-(-3)^2$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "parantez-hatasi"
+            },
+            {
+              "metin": "$-6$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "taban-ile-us-carpma"
+            },
+            {
+              "metin": "$-9$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Önce parantezli üs alınır: $(-3)^2=9$ (taban negatif, üs çift).",
+            "Başındaki eksi işareti yazılır: $-9$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "islem-sirasi",
+      "ad": "İşlem sırası",
+      "onkosullar": [
+        "us-alma",
+        "carpma-bolme-isaret-kurali"
+      ],
+      "ozet": "Çok işlemli ifadelerde sıra: (1) parantez içi ve üs, (2) çarpma ve bölme (soldan sağa), (3) toplama ve çıkarma (soldan sağa).\nÇarpma-bölme ile toplama-çıkarma karışık geldiğinde çarpma-bölme önce yapılır: $5+3\\cdot4=17$, $32$ değil.\nAynı öncelikli işlemler soldan sağa yapılır: $48:6\\cdot2=16$, $4$ değil.",
+      "anlatim": [
+        {
+          "baslik": "Neden bir sıra var?",
+          "metin": "Bir ifadede birden çok işlem varsa herkesin aynı sonucu bulması için ortak bir sıra kullanırız. Önce parantez içi ve üs, sonra çarpma ile bölme, en son toplama ile çıkarma yapılır.",
+          "ornek": "$5+3\\cdot4$: önce $3\\cdot4=12$, sonra $5+12=17$."
+        },
+        {
+          "baslik": "Parantez ve üs önce",
+          "metin": "Parantez varsa içindeki işlemler önce yapılır. Üslü bir sayı varsa o da çarpma ve bölmeden önce alınır. Parantezin içinde de aynı sıra geçerlidir.",
+          "ornek": "$2\\cdot(7-3)=2\\cdot4=8$; $4\\cdot(-3)^2=4\\cdot9=36$."
+        },
+        {
+          "baslik": "Aynı öncelik: soldan sağa",
+          "metin": "Çarpma ile bölme aynı öncelikte, toplama ile çıkarma da aynı öncelikte olduğundan bunlar yan yana geldiğinde soldan sağa gideriz.",
+          "ornek": "$24:4\\cdot3$: önce $24:4=6$, sonra $6\\cdot3=18$. $20-8+5$: önce $20-8=12$, sonra $12+5=17$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$3\\cdot(6+4)$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Önce parantez içi: $6+4=10$.",
+            "Sonra çarpma: $3\\cdot10=30$."
+          ],
+          "cevap": "$30$"
+        },
+        {
+          "soru": "$24:4+6$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Önce bölme: $24:4=6$.",
+            "Sonra toplama: $6+6=12$."
+          ],
+          "cevap": "$12$"
+        },
+        {
+          "soru": "$10+6\\cdot2$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Önce çarpma: $6\\cdot2=12$.",
+            "Sonra toplama: $10+12=22$."
+          ],
+          "cevap": "$22$"
+        },
+        {
+          "soru": "$(12-4\\cdot2)\\cdot5+15$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Parantez içinde önce çarpma: $4\\cdot2=8$, sonra $12-8=4$.",
+            "Dışarıda: $4\\cdot5=20$ ve $20+15=35$."
+          ],
+          "cevap": "$35$"
+        }
+      ],
+      "ipuclari": [
+        "Sırayı hatırla: parantez ve üs, sonra çarpma-bölme, sonra toplama-çıkarma. Aynı basamaktakiler soldan sağa.",
+        "Hesaplamadan önce işlem işaretlerinin altını çiz; hangisinin önce yapılacağını belirle ve ara sonucu yaz."
+      ],
+      "yanilgilar": [
+        {
+          "id": "toplama-cikarma-once",
+          "ad": "Toplama/çıkarmayı çarpma/bölmeden önce yapmak",
+          "neden": "İfade soldan sağa körlemesine ya da önce toplanarak çözülmüş; çarpma-bölmenin önceliği gözetilmemiş.",
+          "hatirlatma": "Çarpma ve bölme, toplama ve çıkarmadan önce yapılır: $5+3\\cdot4=5+12=17$."
+        },
+        {
+          "id": "carp-bol-sirasi",
+          "ad": "Çarpma ve bölmeyi soldan sağa yapmamak",
+          "neden": "Yan yana gelen bölme ve çarpmada, soldan sağa yerine sağdaki işlem önce yapılmış.",
+          "hatirlatma": "Çarpma ve bölme aynı öncelikte: soldan sağa. $48:6\\cdot2=8\\cdot2=16$, $48:12=4$ değil."
+        },
+        {
+          "id": "us-sonra",
+          "ad": "Üsten önce çarpmayı yapmak",
+          "neden": "Üslü ifadenin tabanı yanlış genişletilmiş; çarpma üsten önce yapılmış.",
+          "hatirlatma": "Üs, çarpmadan önce alınır: $5\\cdot(-2)^2=5\\cdot4=20$, $(5\\cdot(-2))^2$ değil."
+        },
+        {
+          "id": "topla-cikar-sirasi",
+          "ad": "Toplama ve çıkarmayı soldan sağa yapmamak",
+          "neden": "Yan yana gelen toplama ve çıkarmada sağdaki işlem önce yapılmış; çıkarma sonrasındaki toplam parantez içindeymiş gibi işlenmiş.",
+          "hatirlatma": "Toplama ve çıkarma aynı öncelikte: soldan sağa. $20-8+5=12+5=17$, $20-13=7$ değil."
+        },
+        {
+          "id": "parantez-sonra",
+          "ad": "Parantezi atlamak",
+          "neden": "Parantezin içindeki işlem önce yapılmamış; parantez yokmuş gibi soldan sağa gidilmiş.",
+          "hatirlatma": "Parantez içi her zaman ilk adımdır: $2\\cdot(7-3)=2\\cdot4=8$."
+        },
+        {
+          "id": "us-hatasi",
+          "ad": "Üs alırken hata yapmak",
+          "neden": "Üslü ifade yanlış hesaplanmış (tabanla üs çarpılmış ya da negatif tabanın işareti yanlış yazılmış).",
+          "hatirlatma": "$a^n$ tabanın $n$ kez çarpımıdır; $(-3)^2=9$, $-3\\cdot2=-6$ değil."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$9-6:3\\cdot2+4$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "carp-bol-sirasi"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "topla-cikar-sirasi"
+            },
+            {
+              "metin": "$-3$",
+              "yanilgi": "toplama-cikarma-once"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Çarpma ve bölme soldan sağa yapılır: $6:3=2$, sonra $2\\cdot2=4$. İfade $9-4+4$ olur.",
+            "Toplama ve çıkarma soldan sağa: $9-4=5$, $5+4=9$."
+          ]
+        },
+        {
+          "soru": "$5+3\\cdot4-2$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$11$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$15$"
+            },
+            {
+              "metin": "$16$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$30$",
+              "yanilgi": "toplama-cikarma-once"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Önce çarpma: $3\\cdot4=12$. İfade $5+12-2$ olur.",
+            "Soldan sağa: $5+12=17$, $17-2=15$."
+          ]
+        },
+        {
+          "soru": "$18-2\\cdot(7-3)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$1$",
+              "yanilgi": "parantez-sonra"
+            },
+            {
+              "metin": "$64$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$10$"
+            },
+            {
+              "metin": "$109$",
+              "yanilgi": "toplama-cikarma-once"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Parantez içi önce yapılır: $7-3=4$. İfade $18-2\\cdot4$ olur.",
+            "Çarpma çıkarmadan önce: $2\\cdot4=8$ ve $18-8=10$."
+          ]
+        },
+        {
+          "soru": "$20-12:4\\cdot3+6$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$25$",
+              "yanilgi": "carp-bol-sirasi"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "topla-cikar-sirasi"
+            },
+            {
+              "metin": "$17$"
+            },
+            {
+              "metin": "$-7$",
+              "yanilgi": "toplama-cikarma-once"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Çarpma ve bölme soldan sağa: $12:4=3$, sonra $3\\cdot3=9$. İfade $20-9+6$ olur.",
+            "Soldan sağa: $20-9=11$, $11+6=17$."
+          ]
+        },
+        {
+          "soru": "$3+5\\cdot(-2)^2$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$32$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$23$"
+            },
+            {
+              "metin": "$103$",
+              "yanilgi": "us-sonra"
+            },
+            {
+              "metin": "$-17$",
+              "yanilgi": "us-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Önce üs: $(-2)^2=4$ (taban negatif, üs çift). İfade $3+5\\cdot4$ olur.",
+            "Çarpma toplamadan önce: $5\\cdot4=20$ ve $3+20=23$."
+          ]
+        },
+        {
+          "soru": "$7+2\\cdot6-8:4$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$17$"
+            },
+            {
+              "metin": "$15$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "toplama-cikarma-once"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Önce çarpma ve bölme: $2\\cdot6=12$ ve $8:4=2$. İfade $7+12-2$ olur.",
+            "Soldan sağa: $7+12=19$, $19-2=17$."
+          ]
+        },
+        {
+          "soru": "$(15-3\\cdot4)\\cdot6+10$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$298$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$48$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$-47$",
+              "yanilgi": "parantez-sonra"
+            },
+            {
+              "metin": "$28$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Parantez içinde önce çarpma: $3\\cdot4=12$, sonra $15-12=3$.",
+            "Dışarıda: $3\\cdot6=18$, ardından $18+10=28$."
+          ]
+        },
+        {
+          "soru": "$40-6\\cdot3+8:2$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$18$",
+              "yanilgi": "topla-cikar-sirasi"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$26$"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "toplama-cikarma-once"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Önce çarpma ve bölme: $6\\cdot3=18$ ve $8:2=4$. İfade $40-18+4$ olur.",
+            "Soldan sağa: $40-18=22$, $22+4=26$."
+          ]
+        },
+        {
+          "soru": "$24:4\\cdot3-2^3$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$10$"
+            },
+            {
+              "metin": "$-6$",
+              "yanilgi": "carp-bol-sirasi"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "us-hatasi"
+            },
+            {
+              "metin": "$4096$",
+              "yanilgi": "us-sonra"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Önce üs: $2^3=8$. İfade $24:4\\cdot3-8$ olur.",
+            "Çarpma-bölme soldan sağa: $24:4=6$, $6\\cdot3=18$. Sonra $18-8=10$."
+          ]
+        },
+        {
+          "soru": "$8-(-3)^2\\cdot2$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-2$",
+              "yanilgi": "toplama-cikarma-once"
+            },
+            {
+              "metin": "$-28$",
+              "yanilgi": "us-sonra"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "us-hatasi"
+            },
+            {
+              "metin": "$-10$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Önce üs: $(-3)^2=9$. İfade $8-9\\cdot2$ olur.",
+            "Sonra çarpma: $9\\cdot2=18$ ve $8-18=-10$."
+          ]
+        },
+        {
+          "soru": "$(-4)^2:(-8)+3\\cdot(2+1)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$10$",
+              "yanilgi": "us-hatasi"
+            },
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "parantez-sonra"
+            },
+            {
+              "metin": "$11$",
+              "yanilgi": "us-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Önce üs ve parantez: $(-4)^2=16$ ve $2+1=3$. İfade $16:(-8)+3\\cdot3$ olur.",
+            "Çarpma ve bölme: $16:(-8)=-2$ ve $3\\cdot3=9$. Sonra $-2+9=7$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "terim-ve-karsiya-gecirme",
+      "ad": "Terim ve eşitlikte karşıya geçirme",
+      "onkosullar": [
+        "tam-sayilar-toplama-cikarma",
+        "carpma-bolme-isaret-kurali"
+      ],
+      "ozet": "Artı ya da eksi ile ayrılan her parçaya terim denir; işaret terimin bir parçasıdır: $2x-4y+a-3$ ifadesi $4$ terimlidir.\nEşitlikte bir terim karşı tarafa geçerken işareti değişir: $a-2=b+3$ iken $a-b=3+2$ olur.\nBir sayının bir başkasının kaç katı olduğu bölme ile bulunur: $x\\neq0$ iken $16x:4x=4$.",
+      "anlatim": [
+        {
+          "baslik": "Terim nedir?",
+          "metin": "Artı ya da eksi işaretleriyle birbirinden ayrılan her parçaya terim denir. Terimin işareti, terimle birlikte düşünülür: $2x-4y+a-3$ ifadesinde $+2x$, $-4y$, $+a$ ve $-3$ olmak üzere dört terim vardır. İlk terimin başındaki artı işareti yazılmaz.",
+          "ornek": "$5a-2b+7-c$ ifadesinde $4$ terim vardır: $5a$, $-2b$, $7$, $-c$."
+        },
+        {
+          "baslik": "Karşıya geçirme",
+          "metin": "Bir eşitliğin iki tarafına aynı sayıyı eklersek ya da çıkarırsak eşitlik bozulmaz. Bunu kısayoldan şöyle uygularız: bir terim eşitliğin öbür tarafına geçerken işareti değişir ($+$ iken $-$, $-$ iken $+$ olur).",
+          "ornek": "$a-2=b+3$ eşitliğinde $-2$ sağa, $b$ sola geçerse: $a-b=3+2$."
+        },
+        {
+          "baslik": "Bilinmeyeni yalnız bırakmak",
+          "metin": "Karşıya geçirmeyi bilinmeyeni yalnız bırakmak için kullanırız. Bilinmeyenin yanındaki sayıyı öbür tarafa işaretini değiştirerek atarız.",
+          "ornek": "$x+4=11$ için $+4$ sağa $-4$ olarak geçer: $x=11-4=7$."
+        },
+        {
+          "baslik": "Kaç katı?",
+          "metin": "Bir sayının bir başkasının kaç katı olduğunu bulmak için ilkini ikincisine böleriz ($A:B$). Harfli ifadelerde ortak harf sadeleşir ($x\\neq0$ olmak üzere).",
+          "ornek": "$16x$ sayısı $4x$ sayısının $16x:4x=4$ katıdır."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$a+b=c$ eşitliğinde $b$ terimini karşı tarafa geçirelim.",
+          "adimlar": [
+            "$+b$ terimi sağa geçerken işareti değişir: $-b$ olur.",
+            "Eşitlik $a=c-b$ biçimine gelir."
+          ],
+          "cevap": "$a=c-b$"
+        },
+        {
+          "soru": "$x+4=2y-3$ eşitliğinde $4$ ve $2y$ terimlerinin yerini değiştirelim.",
+          "adimlar": [
+            "$+4$ sağa geçer ve $-4$ olur; $+2y$ sola geçer ve $-2y$ olur.",
+            "Eşitlik $x-2y=-3-4$ olur."
+          ],
+          "cevap": "$x-2y=-3-4$"
+        },
+        {
+          "soru": "$x-6=-2$ eşitliğini sağlayan $x$ kaçtır?",
+          "adimlar": [
+            "$-6$ terimi sağa geçerken işaret değiştirir: $+6$ olur.",
+            "$x=-2+6=4$."
+          ],
+          "cevap": "$4$"
+        },
+        {
+          "soru": "$12a$ sayısı $3a$ sayısının kaç katıdır?",
+          "adimlar": [
+            "Bölme yaparız: $12a:3a$.",
+            "$a$'lar sadeleşir: $12:3=4$."
+          ],
+          "cevap": "$4$"
+        }
+      ],
+      "ipuclari": [
+        "Karşıya geçen terimin işareti değişir; geçmeyen terimlerin işareti aynı kalır. Geçirdikten sonra eşitliği her iki tarafta kontrol et.",
+        "Terimleri sayarken işaretleri terimin parçası say; yalnızca harfli parçaları ya da sembolleri değil, artı/eksi ile ayrılan parçaları say."
+      ],
+      "yanilgilar": [
+        {
+          "id": "isaret-degismedi",
+          "ad": "Karşıya geçirirken işareti değiştirmemek",
+          "neden": "Terim eşitliğin öbür tarafına geçirilmiş ama işareti olduğu gibi bırakılmış.",
+          "hatirlatma": "Karşıya geçen terimin işareti değişir: $+a$ iken $-a$, $-a$ iken $+a$ olur."
+        },
+        {
+          "id": "kismi-isaret-degisimi",
+          "ad": "Karşıya geçen terimlerden yalnızca birinin işaretini değiştirmek",
+          "neden": "İki terim karşıya geçirilirken biri için işaret değiştirilmiş, diğeri unutulmuş (ya da gereksiz değiştirilmiş).",
+          "hatirlatma": "Karşıya geçen her terimin işareti değişir; geçmeyenler olduğu gibi kalır."
+        },
+        {
+          "id": "sonuc-isareti-ters",
+          "ad": "Bulunan değerin işaretini ters yazmak",
+          "neden": "Karşıya geçirme doğru yapılmış olsa da sonuç işaretçe ters (ya da karşıya geçirme iki kez yapılmış gibi) yazılmış.",
+          "hatirlatma": "Bulduğun değeri eşitlikte yerine koyarak kontrol et: $x+4=11$ için $x=7$ olmalı, $-7$ değil."
+        },
+        {
+          "id": "terim-sayma-hatasi",
+          "ad": "Terimleri yanlış saymak",
+          "neden": "Sayılar ve harfler ayrı ayrı ya da yalnızca harfli parçalar sayılmış; işaretle ayrılan parçalar esas alınmamış.",
+          "hatirlatma": "Terim, artı ya da eksi ile ayrılan parçadır; $3x$ tek terimdir."
+        },
+        {
+          "id": "kat-islemi-hatasi",
+          "ad": "Kaç katı sorusunda çıkarma ya da çarpma yapmak",
+          "neden": "Kaç katı olduğu bölme ile bulunurken sayılar çıkarılmış, çarpılmış ya da bölme ters yönde yapılmış.",
+          "hatirlatma": "$A$ sayısı $B$ sayısının kaç katıdır sorusunda $A:B$ hesaplanır."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$x+4=2y-3$ eşitliğinde $4$ ve $2y$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+          "secenekler": [
+            {
+              "metin": "$x+2y=-3+4$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$x-2y=-3-4$"
+            },
+            {
+              "metin": "$x+2y=-3-4$",
+              "yanilgi": "kismi-isaret-degisimi"
+            },
+            {
+              "metin": "$x-2y=-3+4$",
+              "yanilgi": "kismi-isaret-degisimi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$+4$ terimi sağ tarafa geçerken işareti değişir: $-4$ olur.",
+            "$+2y$ terimi sol tarafa geçerken işareti değişir: $-2y$ olur.",
+            "Yeni eşitlik $x-2y=-3-4$ bulunur."
+          ]
+        },
+        {
+          "soru": "$3x-4y+a-3$ ifadesi kaç terimlidir?",
+          "secenekler": [
+            {
+              "metin": "$3$",
+              "yanilgi": "terim-sayma-hatasi"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "terim-sayma-hatasi"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "terim-sayma-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Terimler artı ya da eksi işaretleriyle ayrılır; işaret terimin parçasıdır.",
+            "Terimler: $3x$, $-4y$, $+a$, $-3$. Toplam 4 terim vardır."
+          ]
+        },
+        {
+          "soru": "$x+4=11$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$15$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$-7$",
+              "yanilgi": "sonuc-isareti-ters"
+            },
+            {
+              "metin": "$-15$",
+              "yanilgi": "sonuc-isareti-ters"
+            },
+            {
+              "metin": "$7$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$+4$ terimini sağ tarafa geçirirken işareti değiştirelim: $x=11-4$.",
+            "Hesaplayınca $x=7$ bulunur."
+          ]
+        },
+        {
+          "soru": "$m-5=n+2$ eşitliğinde $-5$ ve $n$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+          "secenekler": [
+            {
+              "metin": "$m-n=2+5$"
+            },
+            {
+              "metin": "$m+n=2-5$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$m+n=2+5$",
+              "yanilgi": "kismi-isaret-degisimi"
+            },
+            {
+              "metin": "$m-n=2-5$",
+              "yanilgi": "kismi-isaret-degisimi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$-5$ terimi sağ tarafa geçerken işareti değişir: $+5$ olur.",
+            "$+n$ terimi sol tarafa geçerken işareti değişir: $-n$ olur.",
+            "Yeni eşitlik $m-n=2+5$ bulunur."
+          ]
+        },
+        {
+          "soru": "$16x$ sayısı $4x$ sayısının kaç katıdır?",
+          "secenekler": [
+            {
+              "metin": "$12$",
+              "yanilgi": "kat-islemi-hatasi"
+            },
+            {
+              "metin": "$64$",
+              "yanilgi": "kat-islemi-hatasi"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$\\frac{1}{4}$",
+              "yanilgi": "kat-islemi-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kaç katı olduğunu bulmak için bölme yaparız: $16x:4x$.",
+            "$x$'ler sadeleşir ve $16:4=4$ bulunur."
+          ]
+        },
+        {
+          "soru": "$3x+y=z-8$ eşitliğinde $y$ ve $z$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+          "secenekler": [
+            {
+              "metin": "$3x+z=-8+y$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$3x+z=-8-y$",
+              "yanilgi": "kismi-isaret-degisimi"
+            },
+            {
+              "metin": "$3x-z=-8+y$",
+              "yanilgi": "kismi-isaret-degisimi"
+            },
+            {
+              "metin": "$3x-z=-8-y$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$+y$ terimi sağ tarafa geçerken işareti değişir: $-y$ olur.",
+            "$+z$ terimi sol tarafa geçerken işareti değişir: $-z$ olur.",
+            "Yeni eşitlik $3x-z=-8-y$ bulunur."
+          ]
+        },
+        {
+          "soru": "$x-6=-2$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$-8$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$-4$",
+              "yanilgi": "sonuc-isareti-ters"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "sonuc-isareti-ters"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$-6$ terimini sağ tarafa geçirirken işareti değiştirelim: $x=-2+6$.",
+            "Hesaplayınca $x=4$ bulunur."
+          ]
+        },
+        {
+          "soru": "$-2x+7y-4$ ifadesi kaç terimlidir?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "terim-sayma-hatasi"
+            },
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "terim-sayma-hatasi"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "terim-sayma-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Terimler artı ya da eksi işaretleriyle ayrılır; işaret terimin parçasıdır.",
+            "Terimler: $-2x$, $+7y$, $-4$. Toplam 3 terim vardır."
+          ]
+        },
+        {
+          "soru": "$a-3=2b+c$ eşitliğinde $-3$ ve $c$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+          "secenekler": [
+            {
+              "metin": "$a+c=2b-3$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$a+c=2b+3$",
+              "yanilgi": "kismi-isaret-degisimi"
+            },
+            {
+              "metin": "$a-c=2b+3$"
+            },
+            {
+              "metin": "$a-c=2b-3$",
+              "yanilgi": "kismi-isaret-degisimi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$-3$ terimi sağ tarafa geçerken işareti değişir: $+3$ olur.",
+            "$+c$ terimi sol tarafa geçerken işareti değişir: $-c$ olur.",
+            "Yeni eşitlik $a-c=2b+3$ bulunur."
+          ]
+        },
+        {
+          "soru": "$15x$ sayısı $3x$ sayısının kaç katıdır?",
+          "secenekler": [
+            {
+              "metin": "$12$",
+              "yanilgi": "kat-islemi-hatasi"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "kat-islemi-hatasi"
+            },
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$\\frac{1}{5}$",
+              "yanilgi": "kat-islemi-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kaç katı olduğunu bulmak için bölme yaparız: $15x:3x$.",
+            "$x$'ler sadeleşir ve $15:3=5$ bulunur."
+          ]
+        },
+        {
+          "soru": "$2m-n=5+x$ eşitliğinde $-n$ ve $5$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+          "secenekler": [
+            {
+              "metin": "$2m+5=x-n$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$2m-5=x+n$"
+            },
+            {
+              "metin": "$2m+5=x+n$",
+              "yanilgi": "kismi-isaret-degisimi"
+            },
+            {
+              "metin": "$2m-5=x-n$",
+              "yanilgi": "kismi-isaret-degisimi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$-n$ terimi sağ tarafa geçerken işareti değişir: $+n$ olur.",
+            "$+5$ terimi sol tarafa geçerken işareti değişir: $-5$ olur.",
+            "Yeni eşitlik $2m-5=x+n$ bulunur."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "paranteze-dagilim",
+      "ad": "Parantez açma ve dağılma",
+      "onkosullar": [
+        "carpma-bolme-isaret-kurali",
+        "terim-ve-karsiya-gecirme"
+      ],
+      "ozet": "Parantezin önündeki sayı ya da harf, çarpma işareti yazılmasa da çarpandır: $a(b-c)=ab-ac$.\nÇarpan parantezdeki her terimle, işaretiyle birlikte çarpılır: $-x(y-z)=-xy+xz$.\nParantezin önünde yalnızca eksi varsa $-1$ ile çarpılmış gibi tüm işaretler değişir: $-(a-b)=-a+b$.\nYan yana işaretlerde eksi sayısı tekse sonuç eksi, çiftse artıdır.",
+      "anlatim": [
+        {
+          "baslik": "Yan yana gelen işaretler",
+          "metin": "Bir sayının önünde birden fazla işaret olabilir. İşaretleri içten dışa tek tek sadeleştirebilirsin: iki eksi artıya, artı ile eksi eksiye dönüşür. Kısaca: toplam eksi sayısı çiftse $+$, tekse $-$.",
+          "ornek": "$-(+(-3))$: $+(-3)=-3$, $-(-3)=3$; sonuç $3$."
+        },
+        {
+          "baslik": "Çarpmanın parantezle yazılışı",
+          "metin": "Parantezin önünde sayı ya da harf varsa aralarında çarpma işareti olmasa bile çarpma yapılır: $x(y+z)$ ile $x\\cdot(y+z)$ aynı anlama gelir. Aynı şekilde $3a$, $3\\cdot a$ demektir.",
+          "ornek": "$2(a+3)=2\\cdot a+2\\cdot3=2a+6$."
+        },
+        {
+          "baslik": "Dağılma",
+          "metin": "Parantezin önündeki çarpan, parantez içindeki her terimle çarpılır. Çarpanın işareti de çarpıma katılır; parantez içindeki terimlerin işaretleri ise kendi terimiyle birlikte hareket eder.",
+          "ornek": "$-3(-x+y-z)=3x-3y+3z$."
+        },
+        {
+          "baslik": "Önünde yalnız eksi olan parantez",
+          "metin": "$-(a-b)$ yazıldığında çarpan $-1$'dir. Parantezi açarken içteki tüm terimlerin işareti değişir.",
+          "ornek": "$-(a-b)=-a+b$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$a(b-c)$ ifadesinin eşiti nedir?",
+          "adimlar": [
+            "$a$ çarpanı $b$ ile ve $-c$ ile çarpılır.",
+            "$ab-ac$ bulunur."
+          ],
+          "cevap": "$ab-ac$"
+        },
+        {
+          "soru": "$-x(y-z)$ ifadesinin eşiti nedir?",
+          "adimlar": [
+            "Çarpan $-x$: $-x\\cdot y=-xy$ ve $-x\\cdot(-z)=+xz$.",
+            "$-xy+xz$ bulunur."
+          ],
+          "cevap": "$-xy+xz$"
+        },
+        {
+          "soru": "$2(a+1)-3(2-a)$ ifadesinin eşiti nedir?",
+          "adimlar": [
+            "Parantezleri açalım: $2a+2-6+3a$.",
+            "Benzer terimleri toplayalım: $5a-4$."
+          ],
+          "cevap": "$5a-4$"
+        },
+        {
+          "soru": "$-3(-x+y-z)$ ifadesinin eşiti nedir?",
+          "adimlar": [
+            "$-3$ ile çarpalım: $-3\\cdot(-x)=3x$, $-3\\cdot y=-3y$, $-3\\cdot(-z)=3z$.",
+            "Sonuç $3x-3y+3z$."
+          ],
+          "cevap": "$3x-3y+3z$"
+        }
+      ],
+      "ipuclari": [
+        "Çarpanı parantezdeki her terime dağıt ve çarpanın işaretini unutma; eksi çarpan, içteki tüm işaretleri değiştirir.",
+        "Parantezleri açtıktan sonra benzer terimleri (aynı harfli olanları) topla; sonucu bir sayıyla deneyerek kontrol edebilirsin."
+      ],
+      "yanilgilar": [
+        {
+          "id": "dagilim-eksik",
+          "ad": "Çarpanı yalnızca ilk terimle çarpmak",
+          "neden": "Parantezin önündeki çarpan, içteki terimlerin hepsine değil yalnızca ilkine dağıtılmış.",
+          "hatirlatma": "Çarpan parantezdeki her terimle çarpılır: $a(b-c)=ab-ac$."
+        },
+        {
+          "id": "isaret-dagitmama",
+          "ad": "Çarpanın ya da içteki terimin işaretini her terime uygulamamak",
+          "neden": "Çarpanın işareti yalnızca ilk terime uygulanmış; diğer terimlerde işaret yanlış bırakılmış.",
+          "hatirlatma": "İşaretler de çarpılır: $-3\\cdot(-x)=3x$, $-3\\cdot y=-3y$, $-3\\cdot(-z)=3z$."
+        },
+        {
+          "id": "isaret-sadelestirme",
+          "ad": "Yan yana ya da çarpan işaretini tersine uygulamak",
+          "neden": "Eksi işaretlerin sayısına göre sonuç işareti belirlenirken ya da çarpan işareti uygulanırken hata yapılmış.",
+          "hatirlatma": "Eksi sayısı tekse eksi, çiftse artı. $-(-a)=+a$, $-(+a)=-a$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$a(b-c)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$ab-c$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$ab+ac$",
+              "yanilgi": "isaret-dagitmama"
+            },
+            {
+              "metin": "$ab-ac$"
+            },
+            {
+              "metin": "$-ab+ac$",
+              "yanilgi": "isaret-sadelestirme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $ab-ac$."
+          ]
+        },
+        {
+          "soru": "$7-(-(+(-2)))$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "isaret-sadelestirme"
+            },
+            {
+              "metin": "$-9$",
+              "yanilgi": "isaret-sadelestirme"
+            },
+            {
+              "metin": "$-5$",
+              "yanilgi": "isaret-sadelestirme"
+            },
+            {
+              "metin": "$5$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İçten dışa gidelim: $+(-2)=-2$, sonra $-(-2)=+2$.",
+            "İfade $7-2$ olur ve sonuç $5$ bulunur."
+          ]
+        },
+        {
+          "soru": "$-x(y-z)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$-xy+xz$"
+            },
+            {
+              "metin": "$-xy-z$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$-xy-xz$",
+              "yanilgi": "isaret-dagitmama"
+            },
+            {
+              "metin": "$xy-xz$",
+              "yanilgi": "isaret-sadelestirme"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $-xy+xz$."
+          ]
+        },
+        {
+          "soru": "$-3(-x+y-z)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$3x+y-z$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$3x-3y+3z$"
+            },
+            {
+              "metin": "$3x+3y-3z$",
+              "yanilgi": "isaret-dagitmama"
+            },
+            {
+              "metin": "$-3x+3y-3z$",
+              "yanilgi": "isaret-sadelestirme"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $3x-3y+3z$."
+          ]
+        },
+        {
+          "soru": "$2(a+1)-3(2-a)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$a-5$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$-a-8$",
+              "yanilgi": "isaret-dagitmama"
+            },
+            {
+              "metin": "$5a-4$"
+            },
+            {
+              "metin": "$-5a+4$",
+              "yanilgi": "isaret-sadelestirme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $2a+2-6+3a$.",
+            "Benzer terimleri toplayalım: $5a-4$."
+          ]
+        },
+        {
+          "soru": "$-8+(-(-(-3)))$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-5$",
+              "yanilgi": "isaret-sadelestirme"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "isaret-sadelestirme"
+            },
+            {
+              "metin": "$-11$"
+            },
+            {
+              "metin": "$11$",
+              "yanilgi": "isaret-sadelestirme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İçten dışa: $-(-3)=3$, sonra $-(3)=-3$ olur; parantezin değeri $-3$.",
+            "İfade $-8+(-3)=-11$ bulunur."
+          ]
+        },
+        {
+          "soru": "$4(x-2)-(x-5)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$3x-7$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$3x-3$"
+            },
+            {
+              "metin": "$3x+3$",
+              "yanilgi": "isaret-dagitmama"
+            },
+            {
+              "metin": "$-3x+3$",
+              "yanilgi": "isaret-sadelestirme"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $4x-8-x+5$.",
+            "Benzer terimleri toplayalım: $3x-3$."
+          ]
+        },
+        {
+          "soru": "$-2(3-a)+5(a-1)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$-11+7a$"
+            },
+            {
+              "metin": "$-7+4a$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$-1+3a$",
+              "yanilgi": "isaret-dagitmama"
+            },
+            {
+              "metin": "$11-7a$",
+              "yanilgi": "isaret-sadelestirme"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $-6+2a+5a-5$.",
+            "Benzer terimleri toplayalım: $-11+7a$."
+          ]
+        },
+        {
+          "soru": "$3(2x+y)-2(x-3y)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$4x-2y$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$4x-9y$",
+              "yanilgi": "isaret-dagitmama"
+            },
+            {
+              "metin": "$-4x-9y$",
+              "yanilgi": "isaret-sadelestirme"
+            },
+            {
+              "metin": "$4x+9y$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $6x+3y-2x+6y$.",
+            "Benzer terimleri toplayalım: $4x+9y$."
+          ]
+        },
+        {
+          "soru": "$-(a-b)-(b-c)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$-a-2b-c$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$a-c$",
+              "yanilgi": "isaret-sadelestirme"
+            },
+            {
+              "metin": "$-a+c$"
+            },
+            {
+              "metin": "$-a+2b-c$",
+              "yanilgi": "isaret-dagitmama"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $-a+b-b+c$.",
+            "Benzer terimleri toplayalım: $-a+c$."
+          ]
+        },
+        {
+          "soru": "$5-2(x-4)$ ifadesinin eşiti nedir?",
+          "secenekler": [
+            {
+              "metin": "$13-2x$"
+            },
+            {
+              "metin": "$1-2x$",
+              "yanilgi": "dagilim-eksik"
+            },
+            {
+              "metin": "$-3-2x$",
+              "yanilgi": "isaret-dagitmama"
+            },
+            {
+              "metin": "$-3+2x$",
+              "yanilgi": "isaret-sadelestirme"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $5-2x+8$.",
+            "Benzer terimleri toplayalım: $13-2x$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "ortak-paranteze-alma",
+      "ad": "Ortak paranteze alma",
+      "onkosullar": [
+        "paranteze-dagilim"
+      ],
+      "ozet": "Ortak çarpanı parantez dışına yazarız, geri kalan terimleri işaretleriyle parantez içine koyarız: $ab+ac=a(b+c)$.\nOrtak çarpan sayıların ortak böleni ile ortak harflerden oluşur: $6a+9b=3(2a+3b)$.\nBir terim tamamen ortak çarpana eşitse parantez içinde $1$ kalır: $xy-x=x(y-1)$.\nSıra değişince işaret değişir: $a-b=-(b-a)$.",
+      "anlatim": [
+        {
+          "baslik": "Dağılmanın tersi",
+          "metin": "Ortak paranteze almak, parantez açmanın tersidir. Terimlerin hepsinde bulunan ortak çarpanı (sayıların ortak böleni ve her terimde bulunan harfler) parantezin dışına yazarız.",
+          "ornek": "$ab+ac$ ifadesinde $a$ ortaktır: $ab+ac=a(b+c)$."
+        },
+        {
+          "baslik": "İki adım",
+          "metin": "1) Ortak çarpanı parantez dışına yaz. 2) Her terimi ortak çarpana böl; kalanları işaretleriyle parantez içine yaz. İlk terim negatifse ortak çarpanı da eksi alıp parantez içindeki işaretleri sadeleştirebilirsin.",
+          "ornek": "$-ab+ac=-a(b-c)$."
+        },
+        {
+          "baslik": "Geriye $1$ kalması",
+          "metin": "Bir terim ortak çarpanın kendisine eşitse bölümü $1$ olur ve parantezden silinmez: $xy-x=x(y-1)$. Bu terimi unutmak sık yapılan bir hatadır.",
+          "ornek": "$3xy+x=x(3y+1)$."
+        },
+        {
+          "baslik": "Kontrol: parantezi aç",
+          "metin": "Sonucu doğrulamak için parantezi tekrar açarız; ilk ifadeyi elde etmeliyiz. Sırası değişen terimlerde $-1$ ortak çarpanı kullanılır: $a-b=-(b-a)$.",
+          "ornek": "$x-5=-(5-x)$; $x-5$ ile $5-x$ birbirinin işaretçe zıddıdır, yalnızca $x=5$ iken eşittirler."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$ab+ac$ ifadesini ortak çarpan parantezine alalım.",
+          "adimlar": [
+            "Ortak çarpan $a$.",
+            "Kalanlar $b$ ve $c$: $a(b+c)$."
+          ],
+          "cevap": "$a(b+c)$"
+        },
+        {
+          "soru": "$6a+9b$ ifadesini ortak çarpan parantezine alalım.",
+          "adimlar": [
+            "$6$ ve $9$'un ortak böleni $3$.",
+            "$6a:3=2a$ ve $9b:3=3b$ olduğundan $3(2a+3b)$."
+          ],
+          "cevap": "$3(2a+3b)$"
+        },
+        {
+          "soru": "$xy-x$ ifadesini ortak çarpan parantezine alalım.",
+          "adimlar": [
+            "Ortak çarpan $x$.",
+            "$xy:x=y$ ve $-x:x=-1$: $x(y-1)$."
+          ],
+          "cevap": "$x(y-1)$"
+        },
+        {
+          "soru": "$x-1$ ifadesini $1-x$ cinsinden yazalım.",
+          "adimlar": [
+            "Sıra değişince işaret değişir: $x-1=-(1-x)$.",
+            "$x-1$ ve $1-x$ birbirinin işaretçe zıddıdır; örneğin $x=3$ için $2$ ve $-2$ bulunur."
+          ],
+          "cevap": "$-(1-x)$"
+        }
+      ],
+      "ipuclari": [
+        "Ortak çarpanı bulmak için sayıların ortak bölenine ve her terimde bulunan harflere bak; sonra her terimi ona böl.",
+        "Parantezi tekrar açarak sonucu kontrol et: ilk ifadeye dönmüyorsa işaret ya da bölme hatası vardır."
+      ],
+      "yanilgilar": [
+        {
+          "id": "ic-isaret-hatasi",
+          "ad": "Parantez içindeki bir terimin işaretini yanlış yazmak",
+          "neden": "Terimler ortak çarpana bölünürken kalan terimlerden birinin işareti yanlış yazılmış.",
+          "hatirlatma": "Her terimin işareti kendisiyle gelir: $-xz$ terimi $x$'e bölününce $-z$ kalır."
+        },
+        {
+          "id": "ortak-carpan-isareti",
+          "ad": "Ortak çarpanın işaretini ters seçmek",
+          "neden": "Ortak çarpanın işareti, terimlerin ilkine göre değil ters alınmış; parantez açıldığında ifade ters işaretli çıkıyor.",
+          "hatirlatma": "Parantezi açınca ilk ifadeyi elde etmelisin; ilk terim negatifse çarpanı eksi al."
+        },
+        {
+          "id": "bir-terimi-unutma",
+          "ad": "Ortak çarpanın kendisi olan terimden $1$ kalmasını unutmak",
+          "neden": "Ortak çarpana eşit olan terim parantez içinden silinmiş; oysa bölümü $1$ olmalıydı.",
+          "hatirlatma": "$xy-x=x(y-1)$; $-x:x=-1$ parantezde kalır."
+        },
+        {
+          "id": "eksik-ortak-carpan",
+          "ad": "Ortak çarpanın yalnızca bir kısmını dışarı almak",
+          "neden": "Sayısal ya da harfli ortak çarpanlardan yalnızca biri dışarı alınmış; ifade tam sadeleşmemiş.",
+          "hatirlatma": "Ortak çarpan hem sayıların ortak bölenini hem de ortak harfleri kapsar: $4xy+8x=4x(y+2)$."
+        },
+        {
+          "id": "bolme-hatasi",
+          "ad": "Terimi ortak çarpana bölerken hesap hatası yapmak",
+          "neden": "Bir terimin ortak çarpana bölümü yanlış hesaplanmış.",
+          "hatirlatma": "Kontrol için parantezi aç: sonuç ilk ifadeyi vermiyorsa bölümü yeniden hesapla."
+        },
+        {
+          "id": "sira-isareti",
+          "ad": "Terimlerin sırasını değiştirince işareti değiştirmemek",
+          "neden": "$a-b$ ile $b-a$ aynıymış gibi düşünülmüş ya da $-(a-b)$ ile $a-b$ karıştırılmış.",
+          "hatirlatma": "$a-b=-(b-a)$; sıra değişirse $-1$ parantezi gerekir."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$ab+ac$ ifadesini ortak çarpan parantezine alalım.",
+          "secenekler": [
+            {
+              "metin": "$a(b-c)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$-a(b+c)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$a(b+c)$"
+            },
+            {
+              "metin": "$a(2b+c)$",
+              "yanilgi": "bolme-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Terimlerin ortak çarpanı $a$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $a(b+c)$.",
+            "Kontrol: parantezi açarsak $ab+ac$ ifadesine dönüyoruz."
+          ]
+        },
+        {
+          "soru": "$xy-xz$ ifadesini ortak çarpan parantezine alalım.",
+          "secenekler": [
+            {
+              "metin": "$x(y+z)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$-x(y-z)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$x(y-z)$"
+            },
+            {
+              "metin": "$x(2y-z)$",
+              "yanilgi": "bolme-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Terimlerin ortak çarpanı $x$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $x(y-z)$.",
+            "Kontrol: parantezi açarsak $xy-xz$ ifadesine dönüyoruz."
+          ]
+        },
+        {
+          "soru": "$6a+9b$ ifadesini ortak çarpan parantezine alalım.",
+          "secenekler": [
+            {
+              "metin": "$3(2a-3b)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$3(2a+3b)$"
+            },
+            {
+              "metin": "$-3(2a+3b)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$3(3a+3b)$",
+              "yanilgi": "bolme-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Terimlerin ortak çarpanı $3$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $3(2a+3b)$.",
+            "Kontrol: parantezi açarsak $6a+9b$ ifadesine dönüyoruz."
+          ]
+        },
+        {
+          "soru": "$xy-x$ ifadesini ortak çarpan parantezine alalım.",
+          "secenekler": [
+            {
+              "metin": "$x(y-1)$"
+            },
+            {
+              "metin": "$x(y+1)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$-x(y-1)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$x(2y-1)$",
+              "yanilgi": "bolme-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Terimlerin ortak çarpanı $x$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $x(y-1)$.",
+            "Kontrol: parantezi açarsak $xy-x$ ifadesine dönüyoruz."
+          ]
+        },
+        {
+          "soru": "$x-5$ ifadesi aşağıdakilerden hangisine eşittir?",
+          "secenekler": [
+            {
+              "metin": "$5-x$",
+              "yanilgi": "sira-isareti"
+            },
+            {
+              "metin": "$-(x-5)$",
+              "yanilgi": "sira-isareti"
+            },
+            {
+              "metin": "$-(5+x)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$-(5-x)$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Terimlerin sırası değişirse işaret de değişir: $a-b=-(b-a)$.",
+            "Önünde $-1$ çarpanı olan parantezi açıp kontrol edelim: $-(5-x)$ ifadesi $x-5$ ifadesini verir."
+          ]
+        },
+        {
+          "soru": "$4xy+8x$ ifadesini ortak çarpan parantezine alalım.",
+          "secenekler": [
+            {
+              "metin": "$4x(y-2)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$-4x(y+2)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$4x(y+2)$"
+            },
+            {
+              "metin": "$4x(2y+2)$",
+              "yanilgi": "bolme-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Terimlerin ortak çarpanı $4x$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $4x(y+2)$.",
+            "Kontrol: parantezi açarsak $4xy+8x$ ifadesine dönüyoruz."
+          ]
+        },
+        {
+          "soru": "$-ab+ac$ ifadesini ortak çarpan parantezine alalım. İlk terim negatif olduğundan ortak çarpanı eksi işaretli alalım.",
+          "secenekler": [
+            {
+              "metin": "$-a(b-c)$"
+            },
+            {
+              "metin": "$-a(b+c)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$a(b-c)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$-a(2b-c)$",
+              "yanilgi": "bolme-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Terimlerin ortak çarpanı $-a$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $-a(b-c)$.",
+            "Kontrol: parantezi açarsak $-ab+ac$ ifadesine dönüyoruz."
+          ]
+        },
+        {
+          "soru": "$10m-15n+5$ ifadesini ortak çarpan parantezine alalım.",
+          "secenekler": [
+            {
+              "metin": "$5(2m-3n-1)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$-5(2m-3n+1)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$5(2m-3n)$",
+              "yanilgi": "bir-terimi-unutma"
+            },
+            {
+              "metin": "$5(2m-3n+1)$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Terimlerin ortak çarpanı $5$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $5(2m-3n+1)$.",
+            "Kontrol: parantezi açarsak $10m-15n+5$ ifadesine dönüyoruz."
+          ]
+        },
+        {
+          "soru": "$12xy-18xz$ ifadesini ortak çarpan parantezine alalım.",
+          "secenekler": [
+            {
+              "metin": "$6x(2y+3z)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$6x(2y-3z)$"
+            },
+            {
+              "metin": "$-6x(2y-3z)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$6x(3y-3z)$",
+              "yanilgi": "bolme-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Terimlerin ortak çarpanı $6x$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $6x(2y-3z)$.",
+            "Kontrol: parantezi açarsak $12xy-18xz$ ifadesine dönüyoruz."
+          ]
+        },
+        {
+          "soru": "$a-b$ ifadesi aşağıdakilerden hangisine eşittir?",
+          "secenekler": [
+            {
+              "metin": "$b-a$",
+              "yanilgi": "sira-isareti"
+            },
+            {
+              "metin": "$-(b-a)$"
+            },
+            {
+              "metin": "$-(a-b)$",
+              "yanilgi": "sira-isareti"
+            },
+            {
+              "metin": "$-(a+b)$",
+              "yanilgi": "ic-isaret-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Terimlerin sırası değişirse işaret de değişir: $a-b=-(b-a)$.",
+            "Önünde $-1$ çarpanı olan parantezi açıp kontrol edelim: $-(b-a)$ ifadesi $a-b$ ifadesini verir."
+          ]
+        },
+        {
+          "soru": "$3xy+x$ ifadesini ortak çarpan parantezine alalım.",
+          "secenekler": [
+            {
+              "metin": "$x(3y-1)$",
+              "yanilgi": "ic-isaret-hatasi"
+            },
+            {
+              "metin": "$-x(3y+1)$",
+              "yanilgi": "ortak-carpan-isareti"
+            },
+            {
+              "metin": "$x(3y)$",
+              "yanilgi": "bir-terimi-unutma"
+            },
+            {
+              "metin": "$x(3y+1)$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Terimlerin ortak çarpanı $x$ (sayıların ortak böleni ve ortak harfler).",
+            "Her terimi ortak çarpana bölüp kalanları işaretleriyle parantez içine yazalım: $x(3y+1)$.",
+            "Kontrol: parantezi açarsak $3xy+x$ ifadesine dönüyoruz."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "icler-disler-carpimi",
+      "ad": "İçler dışlar çarpımı",
+      "onkosullar": [
+        "paranteze-dagilim"
+      ],
+      "ozet": "$\\frac{a}{b}=\\frac{c}{d}$ eşitliği $a\\cdot d=b\\cdot c$ biçimine çevrilir (içler dışlar çarpımı); pay, karşı tarafın paydasıyla çarpılır.\nÇarpma sırasında pay ya da payda bir toplam/fark ise parantez içine alınır ve tamamı çarpılır.\nElde edilen denklem karşıya geçirme ile çözülür; paydalar sıfır olamaz.",
+      "anlatim": [
+        {
+          "baslik": "İçler dışlar ne demek?",
+          "metin": "$\\frac{a}{b}=\\frac{c}{d}$ eşitliğini $a:b=c:d$ biçiminde de yazabiliriz. Burada $a$ ile $d$ \"dışlar\", $b$ ile $c$ \"içler\"dir ve içlerin çarpımı dışların çarpımına eşittir: $a\\cdot d=b\\cdot c$. Kısaca iki yanı çapraz çarpıyoruz.",
+          "ornek": "$\\frac{x}{3}=\\frac{4}{6}$ için $6x=3\\cdot4$, yani $x=2$."
+        },
+        {
+          "baslik": "Parantez unutulmaz",
+          "metin": "Pay ya da payda toplam/fark varsa onu parantez içine alıp çapraz çarparız. Parantezi açarken her terim çarpılır.",
+          "ornek": "$\\frac{x-2}{8}=\\frac{1}{2}$: $2\\cdot(x-2)=8\\cdot1$, $2x-4=8$."
+        },
+        {
+          "baslik": "Sonra denklemi çöz",
+          "metin": "İçler dışlar çarpımından doğrusal bir denklem çıkar. Bilinmeyenli terimleri bir tarafa, sayıları öbür tarafa işaret değiştirerek geçirip bilinmeyeni yalnız bırakırız.",
+          "ornek": "$2x-4=8$ için $2x=12$ ve $x=6$."
+        },
+        {
+          "baslik": "Kontrol",
+          "metin": "Bulduğun değeri ilk eşitlikte yerine koy; iki kesir de aynı değeri vermeli.",
+          "ornek": "$x=6$ için $\\frac{6-2}{8}=\\frac{1}{2}$ doğrudur."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\dfrac{x-2}{8}=\\dfrac{1}{2}$ eşitliğini sağlayan $x$ kaçtır?",
+          "adimlar": [
+            "İçler dışlar: $2\\cdot(x-2)=8\\cdot1$.",
+            "$2x-4=8$, $2x=12$, $x=6$."
+          ],
+          "cevap": "$6$"
+        },
+        {
+          "soru": "$\\dfrac{x+1}{2}=\\dfrac{x+7}{5}$ eşitliğini sağlayan $x$ kaçtır?",
+          "adimlar": [
+            "İçler dışlar: $5(x+1)=2(x+7)$.",
+            "$5x+5=2x+14$, $3x=9$, $x=3$."
+          ],
+          "cevap": "$3$"
+        },
+        {
+          "soru": "$\\dfrac{a+2}{3}=\\dfrac{a-1}{2}$ eşitliğini sağlayan $a$ kaçtır?",
+          "adimlar": [
+            "İçler dışlar: $2(a+2)=3(a-1)$.",
+            "$2a+4=3a-3$, $7=a$."
+          ],
+          "cevap": "$7$"
+        },
+        {
+          "soru": "$\\dfrac{y-4}{3}=\\dfrac{y+2}{6}$ eşitliğini sağlayan $y$ kaçtır?",
+          "adimlar": [
+            "İçler dışlar: $6(y-4)=3(y+2)$.",
+            "$6y-24=3y+6$, $3y=30$, $y=10$."
+          ],
+          "cevap": "$10$"
+        }
+      ],
+      "ipuclari": [
+        "Çapraz çarp: pay, karşı tarafın paydasıyla çarpılır. Toplam/fark olan pay ya da paydayı parantez içine al.",
+        "Çözümü bulduktan sonra ilk eşitlikte yerine koy; iki yan aynı kesri vermeli."
+      ],
+      "yanilgilar": [
+        {
+          "id": "parantez-dagitma-hatasi",
+          "ad": "Parantezi açarken çarpanı yalnızca bir terime dağıtmak",
+          "neden": "İçler dışlar çarpımında parantez içindeki terimlerden yalnızca biri çarpana çarpılmış.",
+          "hatirlatma": "Parantezin önündeki çarpan, içteki her terimle çarpılır: $2(x-2)=2x-4$."
+        },
+        {
+          "id": "paydalari-yok-sayma",
+          "ad": "Paydaları yok sayıp payları eşitlemek",
+          "neden": "İki kesrin payları, paydalar hesaba katılmadan eşitlenmiş.",
+          "hatirlatma": "$\\frac{x}{2}=\\frac{3}{4}$ için $x=3$ değil; içler dışlar yapılır: $4x=6$."
+        },
+        {
+          "id": "isaret-degismedi",
+          "ad": "Karşıya geçirirken işaret değiştirmemek",
+          "neden": "Denklem çözülürken bir terim karşı tarafa geçirilmiş ama işareti değişmemiş.",
+          "hatirlatma": "Karşıya geçen terimin işareti değişir: $2x-4=8$ iken $2x=8+4$."
+        },
+        {
+          "id": "icler-disler-yer-hatasi",
+          "ad": "İçler dışlar çarpımında yanlış çapraz çarpmak",
+          "neden": "Çapraz yerine düz çarpılmış: her pay, karşı tarafın paydası yerine kendi paydasıyla çarpılmış.",
+          "hatirlatma": "Soldaki pay sağdaki payda ile, sağdaki pay soldaki payda ile çarpılır."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\dfrac{x-2}{8}=\\dfrac{1}{2}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "paydalari-yok-sayma"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$6$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $2\\cdot(x-2)=8\\cdot1$.",
+            "Parantezi açalım: $2x-4=8$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $2x=12$.",
+            "$x=6$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x+3}{4}=\\dfrac{5}{2}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{17}{2}$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "paydalari-yok-sayma"
+            },
+            {
+              "metin": "$13$",
+              "yanilgi": "isaret-degismedi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $2\\cdot(x+3)=4\\cdot5$.",
+            "Parantezi açalım: $2x+6=20$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $2x=14$.",
+            "$x=7$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{3x-2}{4}=\\dfrac{5}{2}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{11}{3}$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$\\dfrac{7}{3}$",
+              "yanilgi": "paydalari-yok-sayma"
+            },
+            {
+              "metin": "$\\dfrac{8}{3}$",
+              "yanilgi": "isaret-degismedi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $2\\cdot(3x-2)=4\\cdot5$.",
+            "Parantezi açalım: $6x-4=20$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $6x=24$.",
+            "$x=4$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{a+2}{3}=\\dfrac{a-1}{2}$ eşitliğini sağlayan $a$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$-1$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$-8$",
+              "yanilgi": "icler-disler-yer-hatasi"
+            },
+            {
+              "metin": "$7$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $2\\cdot(a+2)=3\\cdot(a-1)$.",
+            "Parantezi açalım: $2a+4=3a-3$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $-a=-7$.",
+            "$a=7$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x+1}{2}=\\dfrac{x+7}{5}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$\\dfrac{13}{3}$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{19}{3}$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$-11$",
+              "yanilgi": "icler-disler-yer-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $5\\cdot(x+1)=2\\cdot(x+7)$.",
+            "Parantezi açalım: $5x+5=2x+14$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $3x=9$.",
+            "$x=3$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{3x-1}{4}=\\dfrac{x+3}{2}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{13}{2}$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "paydalari-yok-sayma"
+            },
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "isaret-degismedi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $2\\cdot(3x-1)=4\\cdot(x+3)$.",
+            "Parantezi açalım: $6x-2=4x+12$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $2x=14$.",
+            "$x=7$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{y-4}{3}=\\dfrac{y+2}{6}$ eşitliğini sağlayan $y$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{10}{3}$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$-6$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$-8$",
+              "yanilgi": "icler-disler-yer-hatasi"
+            },
+            {
+              "metin": "$10$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $6\\cdot(y-4)=3\\cdot(y+2)$.",
+            "Parantezi açalım: $6y-24=3y+6$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $3y=30$.",
+            "$y=10$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x+3}{6}=\\dfrac{2}{3}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$1$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$-1$",
+              "yanilgi": "paydalari-yok-sayma"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "isaret-degismedi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $3\\cdot(x+3)=6\\cdot2$.",
+            "Parantezi açalım: $3x+9=12$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $3x=3$.",
+            "$x=1$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{2x+1}{5}=\\dfrac{x+4}{3}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$19$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$17$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "paydalari-yok-sayma"
+            },
+            {
+              "metin": "$23$",
+              "yanilgi": "isaret-degismedi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $3\\cdot(2x+1)=5\\cdot(x+4)$.",
+            "Parantezi açalım: $6x+3=5x+20$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $x=17$.",
+            "$x=17$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{3x+2}{4}=\\dfrac{x+6}{2}$ eşitliğini sağlayan $x$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$11$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "paydalari-yok-sayma"
+            },
+            {
+              "metin": "$10$"
+            },
+            {
+              "metin": "$14$",
+              "yanilgi": "isaret-degismedi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $2\\cdot(3x+2)=4\\cdot(x+6)$.",
+            "Parantezi açalım: $6x+4=4x+24$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $2x=20$.",
+            "$x=10$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{a-3}{2}=\\dfrac{a+1}{3}$ eşitliğini sağlayan $a$ değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "parantez-dagitma-hatasi"
+            },
+            {
+              "metin": "$-7$",
+              "yanilgi": "isaret-degismedi"
+            },
+            {
+              "metin": "$11$"
+            },
+            {
+              "metin": "$-9$",
+              "yanilgi": "icler-disler-yer-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İçler dışlar çarpımı yapalım: $3\\cdot(a-3)=2\\cdot(a+1)$.",
+            "Parantezi açalım: $3a-9=2a+2$. Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa toplayalım: $a=11$.",
+            "$a=11$ bulunur."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "kesirlerde-toplama-cikarma",
+      "ad": "Kesirlerde toplama, çıkarma ve genişletme",
+      "onkosullar": [
+        "carpma-bolme-isaret-kurali"
+      ],
+      "ozet": "$\\frac{a}{b}$ kesrinde $a$ paydır, $b$ paydadır; kesir çizgisi bölme demektir. $-\\frac{a}{b}=\\frac{-a}{b}=\\frac{a}{-b}$.\nPay ve payda aynı sayıyla çarpılırsa (genişletme) ya da bölünürse (sadeleştirme) kesrin değeri değişmez.\nPaydalar eşitse paylar işaretleriyle toplanır, payda aynen yazılır; değilse önce paydalar eşitlenir (ortak payda).",
+      "anlatim": [
+        {
+          "baslik": "Kesir ve eksi işaretinin yeri",
+          "metin": "Bir kesirde $a$ paydır, $b$ paydadır. Kesir çizgisi, bölme çizgisidir. Eksi işareti kesrin önünde, payda ya da paydada olabilir; üçü de aynı değeri verir. İki eksi birlikte olursa birbirini götürür.",
+          "ornek": "$-\\frac{2}{3}=\\frac{-2}{3}=\\frac{2}{-3}$, ama $\\frac{-2}{-3}=\\frac{2}{3}$."
+        },
+        {
+          "baslik": "Genişletme ve sadeleştirme",
+          "metin": "Bir kesrin payı ve paydası aynı sayıyla çarpılırsa kesir genişletilmiş, aynı sayıyla bölünürse sadeleştirilmiş olur. İkisinde de kesrin değeri değişmez; payı da paydayı da birlikte değiştirmek gerekir.",
+          "ornek": "$\\frac{2}{5}$ kesri $3$ ile genişletilirse $\\frac{6}{15}$; $\\frac{12}{20}$ kesri $4$ ile sadeleştirilirse $\\frac{3}{5}$ olur."
+        },
+        {
+          "baslik": "Paydalar eşitken toplama ve çıkarma",
+          "metin": "Paydalar eşitse yalnızca paylar işaretleriyle toplanır ya da çıkarılır; payda aynen yazılır. Paydalar toplanmaz.",
+          "ornek": "$\\frac{3}{5}+\\frac{1}{5}-\\frac{2}{5}=\\frac{3+1-2}{5}=\\frac{2}{5}$."
+        },
+        {
+          "baslik": "Paydalar farklıyken",
+          "metin": "Önce kesirleri genişleterek paydaları eşitleriz; ortak payda olarak paydaların en küçük ortak katını almak işi kısaltır. Sonra paylar işaretleriyle toplanır.",
+          "ornek": "$\\frac{1}{6}+\\frac{1}{3}=\\frac{1}{6}+\\frac{2}{6}=\\frac{3}{6}=\\frac{1}{2}$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\dfrac{3}{5}+\\dfrac{1}{5}-\\dfrac{2}{5}$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Paydalar eşit: paylar işaretleriyle toplanır, payda aynen yazılır.",
+            "$\\frac{3+1-2}{5}=\\frac{2}{5}$."
+          ],
+          "cevap": "$\\dfrac{2}{5}$"
+        },
+        {
+          "soru": "$\\dfrac{5}{6}-\\dfrac{1}{4}$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Ortak payda $12$: $\\frac{10}{12}-\\frac{3}{12}$.",
+            "Paylar çıkarılır: $\\frac{7}{12}$."
+          ],
+          "cevap": "$\\dfrac{7}{12}$"
+        },
+        {
+          "soru": "$\\dfrac{2}{5}$ kesrini $3$ ile genişletelim.",
+          "adimlar": [
+            "Pay ve payda $3$ ile çarpılır.",
+            "$\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}$."
+          ],
+          "cevap": "$\\dfrac{6}{15}$"
+        },
+        {
+          "soru": "$\\dfrac{12}{20}$ kesrini $4$ ile sadeleştirelim.",
+          "adimlar": [
+            "Pay ve payda $4$'e bölünür.",
+            "$\\frac{12:4}{20:4}=\\frac{3}{5}$."
+          ],
+          "cevap": "$\\dfrac{3}{5}$"
+        }
+      ],
+      "ipuclari": [
+        "Toplama-çıkarmada paydalar eşit değilse önce genişlet; payda eşitken yalnızca payları topla ya da çıkar.",
+        "Sonucu sadeleştirmeyi unutma: pay ve paydayı ortak bölenlerine böl."
+      ],
+      "yanilgilar": [
+        {
+          "id": "payda-toplama",
+          "ad": "Paydaları da toplamak",
+          "neden": "Payların toplanmasının yanında paydalar da toplanmış (ya da çıkarılmış).",
+          "hatirlatma": "Paydalar toplanmaz: $\\frac{1}{5}+\\frac{1}{5}=\\frac{2}{5}$, $\\frac{2}{10}$ değil."
+        },
+        {
+          "id": "pay-genisletmeme",
+          "ad": "Paydayı eşitleyip payları genişletmemek",
+          "neden": "Ortak payda yazılmış ama paylar genişletilmeden doğrudan toplanmış.",
+          "hatirlatma": "Paydayı genişletirken payı da aynı sayıyla çarp: $\\frac{1}{3}=\\frac{2}{6}$."
+        },
+        {
+          "id": "isaret-hatasi",
+          "ad": "Çıkarma/toplama işaretini yanlış uygulamak",
+          "neden": "Bir terimin işareti yanlış okunmuş; çıkarılması gereken kesir toplanmış (ya da tersi).",
+          "hatirlatma": "Her kesri önündeki işaretle birlikte al: $-\\frac{1}{4}$ çıkarmadır."
+        },
+        {
+          "id": "eksi-isaret-yeri",
+          "ad": "Kesirdeki eksi işaretinin yerini karıştırmak",
+          "neden": "Eksi işaretinin paya ya da paydaya taşınabileceği; iki eksinin birbirini götüreceği unutulmuş.",
+          "hatirlatma": "$-\\frac{2}{3}=\\frac{-2}{3}=\\frac{2}{-3}$; iki eksi varsa kesir pozitiftir."
+        },
+        {
+          "id": "genisletme-sadelestirme-hatasi",
+          "ad": "Genişletirken ya da sadeleştirirken yalnızca payı ya da paydayı değiştirmek",
+          "neden": "Pay ve payda aynı sayıyla çarpılmamış/bölünmemiş; ya da toplanarak/çıkarılarak değiştirilmiş.",
+          "hatirlatma": "Pay ve payda aynı sayıyla çarpılır ya da bölünür; toplanmaz ve çıkarılmaz."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\dfrac{3}{5}+\\dfrac{1}{5}-\\dfrac{2}{5}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{2}{15}$",
+              "yanilgi": "payda-toplama"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{2}{5}$"
+            },
+            {
+              "metin": "$\\dfrac{4}{5}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Paydalar eşit; paydayı aynen yazıp payları işaretleriyle toplarız: $\\dfrac{3+1-2}{5}$.",
+            "Kesir zaten sadedir: $\\dfrac{2}{5}$ bulunur."
+          ]
+        },
+        {
+          "soru": "Aşağıdakilerden hangisi $-\\dfrac{2}{3}$ ifadesine eşit değildir?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{-2}{3}$",
+              "yanilgi": "eksi-isaret-yeri"
+            },
+            {
+              "metin": "$\\dfrac{-2}{-3}$"
+            },
+            {
+              "metin": "$\\dfrac{2}{-3}$",
+              "yanilgi": "eksi-isaret-yeri"
+            },
+            {
+              "metin": "$-\\dfrac{-2}{-3}$",
+              "yanilgi": "eksi-isaret-yeri"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Eksi işareti kesrin önünde, payda ya da paydada olabilir: $-\\frac{2}{3}=\\frac{-2}{3}=\\frac{2}{-3}$ hepsi aynıdır.",
+            "$\\frac{-2}{-3}$ ise iki eksi birbirini götürdüğünden $\\frac{2}{3}$'e eşittir; yani $-\\frac{2}{3}$'e eşit değildir."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{3}{4}+\\dfrac{2}{5}-\\dfrac{1}{2}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{4}{11}$",
+              "yanilgi": "payda-toplama"
+            },
+            {
+              "metin": "$\\dfrac{1}{5}$",
+              "yanilgi": "pay-genisletmeme"
+            },
+            {
+              "metin": "$-\\dfrac{3}{20}$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{13}{20}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Paydalar eşit değil; ortak payda $20$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{15}{20}+\\dfrac{8}{20}-\\dfrac{10}{20}$.",
+            "Payları işaretleriyle toplayalım: $\\dfrac{13}{20}$; kesir zaten sadedir: $\\dfrac{13}{20}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{2}{5}$ kesrini $3$ ile genişletirsek hangi kesri elde ederiz?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{6}{5}$",
+              "yanilgi": "genisletme-sadelestirme-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{2}{15}$",
+              "yanilgi": "genisletme-sadelestirme-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{5}{8}$",
+              "yanilgi": "genisletme-sadelestirme-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{6}{15}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Genişletmek, pay ve paydayı aynı sayı ile çarpmaktır.",
+            "$\\dfrac{2\\cdot3}{5\\cdot3}=\\dfrac{6}{15}$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{1}{6}+\\dfrac{1}{3}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{1}{2}$"
+            },
+            {
+              "metin": "$\\dfrac{2}{9}$",
+              "yanilgi": "payda-toplama"
+            },
+            {
+              "metin": "$\\dfrac{1}{3}$",
+              "yanilgi": "pay-genisletmeme"
+            },
+            {
+              "metin": "$-\\dfrac{1}{6}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Paydalar eşit değil; ortak payda $6$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{1}{6}+\\dfrac{2}{6}$.",
+            "Payları işaretleriyle toplayalım: $\\dfrac{3}{6}$ ve sadeleştirelim: $\\dfrac{1}{2}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{5}{6}-\\dfrac{1}{4}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{2}{5}$",
+              "yanilgi": "payda-toplama"
+            },
+            {
+              "metin": "$\\dfrac{7}{12}$"
+            },
+            {
+              "metin": "$\\dfrac{1}{3}$",
+              "yanilgi": "pay-genisletmeme"
+            },
+            {
+              "metin": "$\\dfrac{13}{12}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Paydalar eşit değil; ortak payda $12$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{10}{12}-\\dfrac{3}{12}$.",
+            "Payları işaretleriyle toplayalım: $\\dfrac{7}{12}$; kesir zaten sadedir: $\\dfrac{7}{12}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{12}{20}$ kesrini $4$ ile sadeleştirirsek hangi kesri elde ederiz?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{3}{5}$"
+            },
+            {
+              "metin": "$\\dfrac{3}{20}$",
+              "yanilgi": "genisletme-sadelestirme-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{12}{5}$",
+              "yanilgi": "genisletme-sadelestirme-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{8}{16}$",
+              "yanilgi": "genisletme-sadelestirme-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Sadeleştirmek, pay ve paydayı aynı sayıya bölmektir.",
+            "$\\dfrac{12:4}{20:4}=\\dfrac{3}{5}$ bulunur."
+          ]
+        },
+        {
+          "soru": "$-\\dfrac{2}{3}+\\dfrac{5}{6}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{1}{3}$",
+              "yanilgi": "payda-toplama"
+            },
+            {
+              "metin": "$\\dfrac{1}{2}$",
+              "yanilgi": "pay-genisletmeme"
+            },
+            {
+              "metin": "$\\dfrac{1}{6}$"
+            },
+            {
+              "metin": "$-\\dfrac{3}{2}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Paydalar eşit değil; ortak payda $6$ (paydaların en küçük ortak katı). Her kesri genişletelim: $-\\dfrac{4}{6}+\\dfrac{5}{6}$.",
+            "Payları işaretleriyle toplayalım: $\\dfrac{1}{6}$; kesir zaten sadedir: $\\dfrac{1}{6}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{3}{8}-\\dfrac{5}{8}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-\\dfrac{1}{8}$",
+              "yanilgi": "payda-toplama"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$-\\dfrac{1}{4}$"
+            },
+            {
+              "metin": "$\\dfrac{1}{4}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Paydalar eşit; paydayı aynen yazıp payları işaretleriyle toplarız: $\\dfrac{3-5}{8}$.",
+            "Sadeleştirince $-\\dfrac{1}{4}$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{1}{2}-\\dfrac{2}{3}+\\dfrac{1}{4}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$0$",
+              "yanilgi": "payda-toplama"
+            },
+            {
+              "metin": "$\\dfrac{1}{12}$"
+            },
+            {
+              "metin": "$\\dfrac{17}{12}$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{11}{12}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Paydalar eşit değil; ortak payda $12$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{6}{12}-\\dfrac{8}{12}+\\dfrac{3}{12}$.",
+            "Payları işaretleriyle toplayalım: $\\dfrac{1}{12}$; kesir zaten sadedir: $\\dfrac{1}{12}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{7}{10}-\\dfrac{3}{5}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{1}{10}$"
+            },
+            {
+              "metin": "$\\dfrac{4}{15}$",
+              "yanilgi": "payda-toplama"
+            },
+            {
+              "metin": "$\\dfrac{2}{5}$",
+              "yanilgi": "pay-genisletmeme"
+            },
+            {
+              "metin": "$\\dfrac{13}{10}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Paydalar eşit değil; ortak payda $10$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{7}{10}-\\dfrac{6}{10}$.",
+            "Payları işaretleriyle toplayalım: $\\dfrac{1}{10}$; kesir zaten sadedir: $\\dfrac{1}{10}$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "kesirlerde-carpma-bolme",
+      "ad": "Kesirlerde çarpma ve bölme",
+      "onkosullar": [
+        "kesirlerde-toplama-cikarma"
+      ],
+      "ozet": "Kesirlerde çarpma ve bölmede paydalar eşitlenmez.\nÇarpma: paylar kendi arasında, paydalar kendi arasında çarpılır: $\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{a\\cdot c}{b\\cdot d}$.\nBölme: birinci kesir aynen yazılır, ikinci kesir ters çevrilip çarpılır: $\\frac{a}{b}:\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}$.\nİşaret kuralı geçerlidir; bileşik kesirde büyük çizgi bölme demektir.",
+      "anlatim": [
+        {
+          "baslik": "Çarpmada payda eşitlemek gerekmez",
+          "metin": "Kesirleri çarparken paydaları eşitlemeyiz. Paylar kendi arasında, paydalar kendi arasında çarpılır; sonra sadeleştiririz. İşaret için önce işaret kuralına bak.",
+          "ornek": "$\\frac{2}{3}\\cdot\\left(-\\frac{4}{7}\\right)=-\\frac{8}{21}$."
+        },
+        {
+          "baslik": "Bölme: ikincisini çevir",
+          "metin": "Bölmede birinci kesir aynen yazılır, ikinci kesir ters çevrilir ve çarpma yapılır. Ters çevirmek yalnızca ikinci kesir için geçerlidir.",
+          "ornek": "$\\frac{8}{15}:\\left(-\\frac{2}{5}\\right)=\\frac{8}{15}\\cdot\\left(-\\frac{5}{2}\\right)=-\\frac{4}{3}$."
+        },
+        {
+          "baslik": "Bileşik kesir",
+          "metin": "Payı ya da paydası kesir olan ifadelerde en uzun kesir çizgisi bölme demektir. Üstteki ifade birinci, alttaki ifade ikinci sayıdır; ikincisi ters çevrilip çarpılır. Bir tam sayıyı $\\frac{n}{1}$ biçiminde yazmak işimizi kolaylaştırır.",
+          "ornek": "$\\dfrac{\\frac{3}{5}}{2}=\\frac{3}{5}:2=\\frac{3}{5}\\cdot\\frac{1}{2}=\\frac{3}{10}$."
+        },
+        {
+          "baslik": "Sadeleştirmek",
+          "metin": "Çarpmadan önce pay ile karşı paydayı ortak çarpanlarıyla sadeleştirirsek sayılar küçülür ve hata azalır.",
+          "ornek": "$\\frac{5}{6}\\cdot\\frac{3}{10}=\\frac{5\\cdot3}{6\\cdot10}=\\frac{15}{60}=\\frac{1}{4}$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\dfrac{2}{3}\\cdot\\left(-\\dfrac{4}{7}\\right)$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "İşaretler zıt: sonuç negatif.",
+            "Paylar ve paydalar kendi arasında çarpılır: $-\\frac{2\\cdot4}{3\\cdot7}=-\\frac{8}{21}$."
+          ],
+          "cevap": "$-\\dfrac{8}{21}$"
+        },
+        {
+          "soru": "$\\dfrac{8}{15}:\\left(-\\dfrac{2}{5}\\right)$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "İkinci kesir ters çevrilip çarpılır: $\\frac{8}{15}\\cdot\\left(-\\frac{5}{2}\\right)$.",
+            "Çarpıp sadeleştirelim: $-\\frac{40}{30}=-\\frac{4}{3}$."
+          ],
+          "cevap": "$-\\dfrac{4}{3}$"
+        },
+        {
+          "soru": "$\\dfrac{\\frac{3}{5}}{2}$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Bu, $\\frac{3}{5}:2$ demektir; $2=\\frac{2}{1}$.",
+            "$\\frac{3}{5}\\cdot\\frac{1}{2}=\\frac{3}{10}$."
+          ],
+          "cevap": "$\\dfrac{3}{10}$"
+        },
+        {
+          "soru": "$\\dfrac{4}{\\frac{2}{3}}$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Bu, $4:\\frac{2}{3}$ demektir.",
+            "İkinci kesri ters çevirip çarpalım: $4\\cdot\\frac{3}{2}=6$."
+          ],
+          "cevap": "$6$"
+        }
+      ],
+      "ipuclari": [
+        "Çarpmada ve bölmede paydaları eşitleme; paylar ve paydalar kendi arasında çarpılır. Bölmede yalnızca ikinci kesri ters çevir.",
+        "Önce işaret, sonra sayılar; çarpmadan önce çapraz sadeleştirme yaparsan hesap kısalır."
+      ],
+      "yanilgilar": [
+        {
+          "id": "carpmada-ortak-payda",
+          "ad": "Çarpmada payda eşitlemeye çalışmak",
+          "neden": "Çarpma işleminde de toplamadaki gibi ortak payda aranmış; paylar çarpılmış ama payda ortak paydada bırakılmış.",
+          "hatirlatma": "Çarpmada paydalar da çarpılır: $\\frac{1}{2}\\cdot\\frac{1}{3}=\\frac{1}{6}$."
+        },
+        {
+          "id": "carpma-bolme-karistirma",
+          "ad": "Çarpma yerine bölme yapmak",
+          "neden": "Çarpılması gereken kesirlerden biri ters çevrilmiş.",
+          "hatirlatma": "Ters çevirme yalnızca bölmede, bölünen değil bölen kesir için yapılır."
+        },
+        {
+          "id": "carpma-toplama-karistirma",
+          "ad": "Payları ve paydaları toplamak",
+          "neden": "Çarpma yerine paylar kendi arasında, paydalar kendi arasında toplanmış.",
+          "hatirlatma": "Çarpmada paylar çarpılır, toplanmaz: $\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}$."
+        },
+        {
+          "id": "tersini-almamak",
+          "ad": "Bölmede ikinci kesri ters çevirmemek",
+          "neden": "Bölme yapılacakken kesirler doğrudan çarpılmış.",
+          "hatirlatma": "Bölme, ikinci kesri ters çevirip çarpmaktır: $\\frac{a}{b}:\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}$."
+        },
+        {
+          "id": "yanlis-kesri-cevirmek",
+          "ad": "Yanlış kesri (ya da ikisini) ters çevirmek",
+          "neden": "Birinci kesir ters çevrilmiş ya da iki kesir de ters çevrilmiş.",
+          "hatirlatma": "Yalnızca ikinci kesir (bölen) ters çevrilir; birinci kesir aynen kalır."
+        },
+        {
+          "id": "isaret-hatasi",
+          "ad": "Sonucun işaretini ters yazmak",
+          "neden": "Sayılar doğru işlenmiş ama işaret kuralı yanlış uygulanmış.",
+          "hatirlatma": "Aynı işaretliler $+$, zıt işaretliler $-$ verir."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\dfrac{2}{3}\\cdot\\left(-\\dfrac{4}{7}\\right)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-\\dfrac{7}{6}$",
+              "yanilgi": "carpma-bolme-karistirma"
+            },
+            {
+              "metin": "$-\\dfrac{1}{5}$",
+              "yanilgi": "carpma-toplama-karistirma"
+            },
+            {
+              "metin": "$\\dfrac{8}{21}$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$-\\dfrac{8}{21}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İşaret: zıt işaretliler, sonuç negatif. Paylar kendi arasında, paydalar kendi arasında çarpılır: $\\dfrac{2\\cdot4}{3\\cdot7}=\\dfrac{8}{21}$.",
+            "Sadeleştirince ve işareti ekleyince $-\\dfrac{8}{21}$ bulunur (negatif)."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{8}{15}:\\left(-\\dfrac{2}{5}\\right)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-\\dfrac{4}{3}$"
+            },
+            {
+              "metin": "$-\\dfrac{16}{75}$",
+              "yanilgi": "tersini-almamak"
+            },
+            {
+              "metin": "$-\\dfrac{3}{4}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            },
+            {
+              "metin": "$-\\dfrac{75}{16}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bölme: birinci kesir aynen yazılır, ikinci kesir ters çevrilip çarpılır: $\\dfrac{8}{15}\\cdot\\left(-\\dfrac{5}{2}\\right)$.",
+            "Çarpıp sadeleştirince $-\\dfrac{4}{3}$ bulunur (negatif)."
+          ]
+        },
+        {
+          "soru": "$-\\dfrac{3}{4}\\cdot\\left(-\\dfrac{8}{9}\\right)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{27}{32}$",
+              "yanilgi": "carpma-bolme-karistirma"
+            },
+            {
+              "metin": "$\\dfrac{2}{3}$"
+            },
+            {
+              "metin": "$-\\dfrac{11}{13}$",
+              "yanilgi": "carpma-toplama-karistirma"
+            },
+            {
+              "metin": "$-\\dfrac{2}{3}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İşaret: aynı işaretliler, sonuç pozitif. Paylar kendi arasında, paydalar kendi arasında çarpılır: $\\dfrac{3\\cdot8}{4\\cdot9}=\\dfrac{24}{36}$.",
+            "Sadeleştirince ve işareti ekleyince $\\dfrac{2}{3}$ bulunur (pozitif)."
+          ]
+        },
+        {
+          "soru": "$-\\dfrac{5}{6}:\\left(-\\dfrac{10}{9}\\right)$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{25}{27}$",
+              "yanilgi": "tersini-almamak"
+            },
+            {
+              "metin": "$\\dfrac{4}{3}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            },
+            {
+              "metin": "$\\dfrac{3}{4}$"
+            },
+            {
+              "metin": "$\\dfrac{27}{25}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Bölme: birinci kesir aynen yazılır, ikinci kesir ters çevrilip çarpılır: $-\\dfrac{5}{6}\\cdot\\left(-\\dfrac{9}{10}\\right)$.",
+            "Çarpıp sadeleştirince $\\dfrac{3}{4}$ bulunur (pozitif)."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{5}{6}\\cdot\\dfrac{3}{10}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{1}{2}$",
+              "yanilgi": "carpmada-ortak-payda"
+            },
+            {
+              "metin": "$\\dfrac{25}{9}$",
+              "yanilgi": "carpma-bolme-karistirma"
+            },
+            {
+              "metin": "$\\dfrac{1}{4}$"
+            },
+            {
+              "metin": "$-\\dfrac{1}{4}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İşaret: aynı işaretliler, sonuç pozitif. Paylar kendi arasında, paydalar kendi arasında çarpılır: $\\dfrac{5\\cdot3}{6\\cdot10}=\\dfrac{15}{60}$.",
+            "Sadeleştirince ve işareti ekleyince $\\dfrac{1}{4}$ bulunur (pozitif)."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{\\dfrac{5}{6}}{\\dfrac{15}{4}}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{25}{8}$",
+              "yanilgi": "tersini-almamak"
+            },
+            {
+              "metin": "$\\dfrac{2}{9}$"
+            },
+            {
+              "metin": "$\\dfrac{9}{2}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            },
+            {
+              "metin": "$\\dfrac{8}{25}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Bileşik kesirde büyük çizgi bölmedir: $\\frac{5}{6}:\\frac{15}{4}$.",
+            "Birinci kesir aynen, ikinci ters çevrilip çarpılır: $\\frac{5}{6}\\cdot\\frac{4}{15}=\\frac{20}{90}=\\frac{2}{9}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{7}{12}:\\dfrac{14}{3}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{1}{8}$"
+            },
+            {
+              "metin": "$\\dfrac{49}{18}$",
+              "yanilgi": "tersini-almamak"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            },
+            {
+              "metin": "$\\dfrac{18}{49}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bölme: birinci kesir aynen yazılır, ikinci kesir ters çevrilip çarpılır: $\\dfrac{7}{12}\\cdot\\dfrac{3}{14}$.",
+            "Çarpıp sadeleştirince $\\dfrac{1}{8}$ bulunur (pozitif)."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{\\dfrac{3}{5}}{2}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{6}{5}$",
+              "yanilgi": "tersini-almamak"
+            },
+            {
+              "metin": "$\\dfrac{5}{6}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            },
+            {
+              "metin": "$\\dfrac{10}{3}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            },
+            {
+              "metin": "$\\dfrac{3}{10}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Büyük çizgi bölmedir: $\\frac{3}{5}:2$ ve $2=\\frac{2}{1}$.",
+            "Ters çevirip çarparız: $\\frac{3}{5}\\cdot\\frac{1}{2}=\\frac{3}{10}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{4}{\\dfrac{2}{3}}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{8}{3}$",
+              "yanilgi": "tersini-almamak"
+            },
+            {
+              "metin": "$\\dfrac{1}{6}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            },
+            {
+              "metin": "$6$"
+            },
+            {
+              "metin": "$\\dfrac{3}{8}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Büyük çizgi bölmedir: $4:\\frac{2}{3}$.",
+            "İkinci kesir ters çevrilip çarpılır: $4\\cdot\\frac{3}{2}=\\frac{12}{2}=6$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{2}{3}+\\dfrac{\\dfrac{3}{4}}{\\dfrac{9}{2}}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{5}{6}$"
+            },
+            {
+              "metin": "$\\dfrac{97}{24}$",
+              "yanilgi": "tersini-almamak"
+            },
+            {
+              "metin": "$\\dfrac{20}{3}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            },
+            {
+              "metin": "$\\dfrac{26}{27}$",
+              "yanilgi": "yanlis-kesri-cevirmek"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Önce bileşik kesir: $\\frac{3}{4}:\\frac{9}{2}=\\frac{3}{4}\\cdot\\frac{2}{9}=\\frac{6}{36}=\\frac{1}{6}$.",
+            "Toplayalım: $\\frac{2}{3}+\\frac{1}{6}=\\frac{4}{6}+\\frac{1}{6}=\\frac{5}{6}$."
+          ]
+        },
+        {
+          "soru": "$-\\dfrac{1}{2}\\cdot\\dfrac{3}{4}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-\\dfrac{3}{4}$",
+              "yanilgi": "carpmada-ortak-payda"
+            },
+            {
+              "metin": "$-\\dfrac{2}{3}$",
+              "yanilgi": "carpma-bolme-karistirma"
+            },
+            {
+              "metin": "$\\dfrac{1}{3}$",
+              "yanilgi": "carpma-toplama-karistirma"
+            },
+            {
+              "metin": "$-\\dfrac{3}{8}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İşaret: zıt işaretliler, sonuç negatif. Paylar kendi arasında, paydalar kendi arasında çarpılır: $\\dfrac{1\\cdot3}{2\\cdot4}=\\dfrac{3}{8}$.",
+            "Sadeleştirince ve işareti ekleyince $-\\dfrac{3}{8}$ bulunur (negatif)."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
       "id": "sayi-kumeleri",
       "ad": "Sayı kümeleri",
       "onkosullar": [

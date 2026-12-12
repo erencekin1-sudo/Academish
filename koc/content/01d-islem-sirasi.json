@@ -1,0 +1,380 @@
+{
+  "id": "islem-sirasi",
+  "ad": "İşlem sırası",
+  "onkosullar": [
+    "us-alma",
+    "carpma-bolme-isaret-kurali"
+  ],
+  "ozet": "Çok işlemli ifadelerde sıra: (1) parantez içi ve üs, (2) çarpma ve bölme (soldan sağa), (3) toplama ve çıkarma (soldan sağa).\nÇarpma-bölme ile toplama-çıkarma karışık geldiğinde çarpma-bölme önce yapılır: $5+3\\cdot4=17$, $32$ değil.\nAynı öncelikli işlemler soldan sağa yapılır: $48:6\\cdot2=16$, $4$ değil.",
+  "anlatim": [
+    {
+      "baslik": "Neden bir sıra var?",
+      "metin": "Bir ifadede birden çok işlem varsa herkesin aynı sonucu bulması için ortak bir sıra kullanırız. Önce parantez içi ve üs, sonra çarpma ile bölme, en son toplama ile çıkarma yapılır.",
+      "ornek": "$5+3\\cdot4$: önce $3\\cdot4=12$, sonra $5+12=17$."
+    },
+    {
+      "baslik": "Parantez ve üs önce",
+      "metin": "Parantez varsa içindeki işlemler önce yapılır. Üslü bir sayı varsa o da çarpma ve bölmeden önce alınır. Parantezin içinde de aynı sıra geçerlidir.",
+      "ornek": "$2\\cdot(7-3)=2\\cdot4=8$; $4\\cdot(-3)^2=4\\cdot9=36$."
+    },
+    {
+      "baslik": "Aynı öncelik: soldan sağa",
+      "metin": "Çarpma ile bölme aynı öncelikte, toplama ile çıkarma da aynı öncelikte olduğundan bunlar yan yana geldiğinde soldan sağa gideriz.",
+      "ornek": "$24:4\\cdot3$: önce $24:4=6$, sonra $6\\cdot3=18$. $20-8+5$: önce $20-8=12$, sonra $12+5=17$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$3\\cdot(6+4)$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Önce parantez içi: $6+4=10$.",
+        "Sonra çarpma: $3\\cdot10=30$."
+      ],
+      "cevap": "$30$"
+    },
+    {
+      "soru": "$24:4+6$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Önce bölme: $24:4=6$.",
+        "Sonra toplama: $6+6=12$."
+      ],
+      "cevap": "$12$"
+    },
+    {
+      "soru": "$10+6\\cdot2$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Önce çarpma: $6\\cdot2=12$.",
+        "Sonra toplama: $10+12=22$."
+      ],
+      "cevap": "$22$"
+    },
+    {
+      "soru": "$(12-4\\cdot2)\\cdot5+15$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Parantez içinde önce çarpma: $4\\cdot2=8$, sonra $12-8=4$.",
+        "Dışarıda: $4\\cdot5=20$ ve $20+15=35$."
+      ],
+      "cevap": "$35$"
+    }
+  ],
+  "ipuclari": [
+    "Sırayı hatırla: parantez ve üs, sonra çarpma-bölme, sonra toplama-çıkarma. Aynı basamaktakiler soldan sağa.",
+    "Hesaplamadan önce işlem işaretlerinin altını çiz; hangisinin önce yapılacağını belirle ve ara sonucu yaz."
+  ],
+  "yanilgilar": [
+    {
+      "id": "toplama-cikarma-once",
+      "ad": "Toplama/çıkarmayı çarpma/bölmeden önce yapmak",
+      "neden": "İfade soldan sağa körlemesine ya da önce toplanarak çözülmüş; çarpma-bölmenin önceliği gözetilmemiş.",
+      "hatirlatma": "Çarpma ve bölme, toplama ve çıkarmadan önce yapılır: $5+3\\cdot4=5+12=17$."
+    },
+    {
+      "id": "carp-bol-sirasi",
+      "ad": "Çarpma ve bölmeyi soldan sağa yapmamak",
+      "neden": "Yan yana gelen bölme ve çarpmada, soldan sağa yerine sağdaki işlem önce yapılmış.",
+      "hatirlatma": "Çarpma ve bölme aynı öncelikte: soldan sağa. $48:6\\cdot2=8\\cdot2=16$, $48:12=4$ değil."
+    },
+    {
+      "id": "us-sonra",
+      "ad": "Üsten önce çarpmayı yapmak",
+      "neden": "Üslü ifadenin tabanı yanlış genişletilmiş; çarpma üsten önce yapılmış.",
+      "hatirlatma": "Üs, çarpmadan önce alınır: $5\\cdot(-2)^2=5\\cdot4=20$, $(5\\cdot(-2))^2$ değil."
+    },
+    {
+      "id": "topla-cikar-sirasi",
+      "ad": "Toplama ve çıkarmayı soldan sağa yapmamak",
+      "neden": "Yan yana gelen toplama ve çıkarmada sağdaki işlem önce yapılmış; çıkarma sonrasındaki toplam parantez içindeymiş gibi işlenmiş.",
+      "hatirlatma": "Toplama ve çıkarma aynı öncelikte: soldan sağa. $20-8+5=12+5=17$, $20-13=7$ değil."
+    },
+    {
+      "id": "parantez-sonra",
+      "ad": "Parantezi atlamak",
+      "neden": "Parantezin içindeki işlem önce yapılmamış; parantez yokmuş gibi soldan sağa gidilmiş.",
+      "hatirlatma": "Parantez içi her zaman ilk adımdır: $2\\cdot(7-3)=2\\cdot4=8$."
+    },
+    {
+      "id": "us-hatasi",
+      "ad": "Üs alırken hata yapmak",
+      "neden": "Üslü ifade yanlış hesaplanmış (tabanla üs çarpılmış ya da negatif tabanın işareti yanlış yazılmış).",
+      "hatirlatma": "$a^n$ tabanın $n$ kez çarpımıdır; $(-3)^2=9$, $-3\\cdot2=-6$ değil."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$9-6:3\\cdot2+4$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "carp-bol-sirasi"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "topla-cikar-sirasi"
+        },
+        {
+          "metin": "$-3$",
+          "yanilgi": "toplama-cikarma-once"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Çarpma ve bölme soldan sağa yapılır: $6:3=2$, sonra $2\\cdot2=4$. İfade $9-4+4$ olur.",
+        "Toplama ve çıkarma soldan sağa: $9-4=5$, $5+4=9$."
+      ]
+    },
+    {
+      "soru": "$5+3\\cdot4-2$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$11$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$15$"
+        },
+        {
+          "metin": "$16$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$30$",
+          "yanilgi": "toplama-cikarma-once"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Önce çarpma: $3\\cdot4=12$. İfade $5+12-2$ olur.",
+        "Soldan sağa: $5+12=17$, $17-2=15$."
+      ]
+    },
+    {
+      "soru": "$18-2\\cdot(7-3)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$1$",
+          "yanilgi": "parantez-sonra"
+        },
+        {
+          "metin": "$64$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$10$"
+        },
+        {
+          "metin": "$109$",
+          "yanilgi": "toplama-cikarma-once"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Parantez içi önce yapılır: $7-3=4$. İfade $18-2\\cdot4$ olur.",
+        "Çarpma çıkarmadan önce: $2\\cdot4=8$ ve $18-8=10$."
+      ]
+    },
+    {
+      "soru": "$20-12:4\\cdot3+6$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$25$",
+          "yanilgi": "carp-bol-sirasi"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "topla-cikar-sirasi"
+        },
+        {
+          "metin": "$17$"
+        },
+        {
+          "metin": "$-7$",
+          "yanilgi": "toplama-cikarma-once"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Çarpma ve bölme soldan sağa: $12:4=3$, sonra $3\\cdot3=9$. İfade $20-9+6$ olur.",
+        "Soldan sağa: $20-9=11$, $11+6=17$."
+      ]
+    },
+    {
+      "soru": "$3+5\\cdot(-2)^2$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$32$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$23$"
+        },
+        {
+          "metin": "$103$",
+          "yanilgi": "us-sonra"
+        },
+        {
+          "metin": "$-17$",
+          "yanilgi": "us-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Önce üs: $(-2)^2=4$ (taban negatif, üs çift). İfade $3+5\\cdot4$ olur.",
+        "Çarpma toplamadan önce: $5\\cdot4=20$ ve $3+20=23$."
+      ]
+    },
+    {
+      "soru": "$7+2\\cdot6-8:4$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$17$"
+        },
+        {
+          "metin": "$15$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "toplama-cikarma-once"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Önce çarpma ve bölme: $2\\cdot6=12$ ve $8:4=2$. İfade $7+12-2$ olur.",
+        "Soldan sağa: $7+12=19$, $19-2=17$."
+      ]
+    },
+    {
+      "soru": "$(15-3\\cdot4)\\cdot6+10$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$298$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$48$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$-47$",
+          "yanilgi": "parantez-sonra"
+        },
+        {
+          "metin": "$28$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Parantez içinde önce çarpma: $3\\cdot4=12$, sonra $15-12=3$.",
+        "Dışarıda: $3\\cdot6=18$, ardından $18+10=28$."
+      ]
+    },
+    {
+      "soru": "$40-6\\cdot3+8:2$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$18$",
+          "yanilgi": "topla-cikar-sirasi"
+        },
+        {
+          "metin": "$-2$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$26$"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "toplama-cikarma-once"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Önce çarpma ve bölme: $6\\cdot3=18$ ve $8:2=4$. İfade $40-18+4$ olur.",
+        "Soldan sağa: $40-18=22$, $22+4=26$."
+      ]
+    },
+    {
+      "soru": "$24:4\\cdot3-2^3$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$10$"
+        },
+        {
+          "metin": "$-6$",
+          "yanilgi": "carp-bol-sirasi"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "us-hatasi"
+        },
+        {
+          "metin": "$4096$",
+          "yanilgi": "us-sonra"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Önce üs: $2^3=8$. İfade $24:4\\cdot3-8$ olur.",
+        "Çarpma-bölme soldan sağa: $24:4=6$, $6\\cdot3=18$. Sonra $18-8=10$."
+      ]
+    },
+    {
+      "soru": "$8-(-3)^2\\cdot2$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-2$",
+          "yanilgi": "toplama-cikarma-once"
+        },
+        {
+          "metin": "$-28$",
+          "yanilgi": "us-sonra"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "us-hatasi"
+        },
+        {
+          "metin": "$-10$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Önce üs: $(-3)^2=9$. İfade $8-9\\cdot2$ olur.",
+        "Sonra çarpma: $9\\cdot2=18$ ve $8-18=-10$."
+      ]
+    },
+    {
+      "soru": "$(-4)^2:(-8)+3\\cdot(2+1)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$10$",
+          "yanilgi": "us-hatasi"
+        },
+        {
+          "metin": "$7$"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "parantez-sonra"
+        },
+        {
+          "metin": "$11$",
+          "yanilgi": "us-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Önce üs ve parantez: $(-4)^2=16$ ve $2+1=3$. İfade $16:(-8)+3\\cdot3$ olur.",
+        "Çarpma ve bölme: $16:(-8)=-2$ ve $3\\cdot3=9$. Sonra $-2+9=7$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

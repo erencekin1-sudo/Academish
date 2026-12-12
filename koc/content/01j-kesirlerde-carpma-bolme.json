@@ -1,0 +1,384 @@
+{
+  "id": "kesirlerde-carpma-bolme",
+  "ad": "Kesirlerde çarpma ve bölme",
+  "onkosullar": [
+    "kesirlerde-toplama-cikarma"
+  ],
+  "ozet": "Kesirlerde çarpma ve bölmede paydalar eşitlenmez.\nÇarpma: paylar kendi arasında, paydalar kendi arasında çarpılır: $\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{a\\cdot c}{b\\cdot d}$.\nBölme: birinci kesir aynen yazılır, ikinci kesir ters çevrilip çarpılır: $\\frac{a}{b}:\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}$.\nİşaret kuralı geçerlidir; bileşik kesirde büyük çizgi bölme demektir.",
+  "anlatim": [
+    {
+      "baslik": "Çarpmada payda eşitlemek gerekmez",
+      "metin": "Kesirleri çarparken paydaları eşitlemeyiz. Paylar kendi arasında, paydalar kendi arasında çarpılır; sonra sadeleştiririz. İşaret için önce işaret kuralına bak.",
+      "ornek": "$\\frac{2}{3}\\cdot\\left(-\\frac{4}{7}\\right)=-\\frac{8}{21}$."
+    },
+    {
+      "baslik": "Bölme: ikincisini çevir",
+      "metin": "Bölmede birinci kesir aynen yazılır, ikinci kesir ters çevrilir ve çarpma yapılır. Ters çevirmek yalnızca ikinci kesir için geçerlidir.",
+      "ornek": "$\\frac{8}{15}:\\left(-\\frac{2}{5}\\right)=\\frac{8}{15}\\cdot\\left(-\\frac{5}{2}\\right)=-\\frac{4}{3}$."
+    },
+    {
+      "baslik": "Bileşik kesir",
+      "metin": "Payı ya da paydası kesir olan ifadelerde en uzun kesir çizgisi bölme demektir. Üstteki ifade birinci, alttaki ifade ikinci sayıdır; ikincisi ters çevrilip çarpılır. Bir tam sayıyı $\\frac{n}{1}$ biçiminde yazmak işimizi kolaylaştırır.",
+      "ornek": "$\\dfrac{\\frac{3}{5}}{2}=\\frac{3}{5}:2=\\frac{3}{5}\\cdot\\frac{1}{2}=\\frac{3}{10}$."
+    },
+    {
+      "baslik": "Sadeleştirmek",
+      "metin": "Çarpmadan önce pay ile karşı paydayı ortak çarpanlarıyla sadeleştirirsek sayılar küçülür ve hata azalır.",
+      "ornek": "$\\frac{5}{6}\\cdot\\frac{3}{10}=\\frac{5\\cdot3}{6\\cdot10}=\\frac{15}{60}=\\frac{1}{4}$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\dfrac{2}{3}\\cdot\\left(-\\dfrac{4}{7}\\right)$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "İşaretler zıt: sonuç negatif.",
+        "Paylar ve paydalar kendi arasında çarpılır: $-\\frac{2\\cdot4}{3\\cdot7}=-\\frac{8}{21}$."
+      ],
+      "cevap": "$-\\dfrac{8}{21}$"
+    },
+    {
+      "soru": "$\\dfrac{8}{15}:\\left(-\\dfrac{2}{5}\\right)$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "İkinci kesir ters çevrilip çarpılır: $\\frac{8}{15}\\cdot\\left(-\\frac{5}{2}\\right)$.",
+        "Çarpıp sadeleştirelim: $-\\frac{40}{30}=-\\frac{4}{3}$."
+      ],
+      "cevap": "$-\\dfrac{4}{3}$"
+    },
+    {
+      "soru": "$\\dfrac{\\frac{3}{5}}{2}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Bu, $\\frac{3}{5}:2$ demektir; $2=\\frac{2}{1}$.",
+        "$\\frac{3}{5}\\cdot\\frac{1}{2}=\\frac{3}{10}$."
+      ],
+      "cevap": "$\\dfrac{3}{10}$"
+    },
+    {
+      "soru": "$\\dfrac{4}{\\frac{2}{3}}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Bu, $4:\\frac{2}{3}$ demektir.",
+        "İkinci kesri ters çevirip çarpalım: $4\\cdot\\frac{3}{2}=6$."
+      ],
+      "cevap": "$6$"
+    }
+  ],
+  "ipuclari": [
+    "Çarpmada ve bölmede paydaları eşitleme; paylar ve paydalar kendi arasında çarpılır. Bölmede yalnızca ikinci kesri ters çevir.",
+    "Önce işaret, sonra sayılar; çarpmadan önce çapraz sadeleştirme yaparsan hesap kısalır."
+  ],
+  "yanilgilar": [
+    {
+      "id": "carpmada-ortak-payda",
+      "ad": "Çarpmada payda eşitlemeye çalışmak",
+      "neden": "Çarpma işleminde de toplamadaki gibi ortak payda aranmış; paylar çarpılmış ama payda ortak paydada bırakılmış.",
+      "hatirlatma": "Çarpmada paydalar da çarpılır: $\\frac{1}{2}\\cdot\\frac{1}{3}=\\frac{1}{6}$."
+    },
+    {
+      "id": "carpma-bolme-karistirma",
+      "ad": "Çarpma yerine bölme yapmak",
+      "neden": "Çarpılması gereken kesirlerden biri ters çevrilmiş.",
+      "hatirlatma": "Ters çevirme yalnızca bölmede, bölünen değil bölen kesir için yapılır."
+    },
+    {
+      "id": "carpma-toplama-karistirma",
+      "ad": "Payları ve paydaları toplamak",
+      "neden": "Çarpma yerine paylar kendi arasında, paydalar kendi arasında toplanmış.",
+      "hatirlatma": "Çarpmada paylar çarpılır, toplanmaz: $\\frac{a}{b}\\cdot\\frac{c}{d}=\\frac{ac}{bd}$."
+    },
+    {
+      "id": "tersini-almamak",
+      "ad": "Bölmede ikinci kesri ters çevirmemek",
+      "neden": "Bölme yapılacakken kesirler doğrudan çarpılmış.",
+      "hatirlatma": "Bölme, ikinci kesri ters çevirip çarpmaktır: $\\frac{a}{b}:\\frac{c}{d}=\\frac{a}{b}\\cdot\\frac{d}{c}$."
+    },
+    {
+      "id": "yanlis-kesri-cevirmek",
+      "ad": "Yanlış kesri (ya da ikisini) ters çevirmek",
+      "neden": "Birinci kesir ters çevrilmiş ya da iki kesir de ters çevrilmiş.",
+      "hatirlatma": "Yalnızca ikinci kesir (bölen) ters çevrilir; birinci kesir aynen kalır."
+    },
+    {
+      "id": "isaret-hatasi",
+      "ad": "Sonucun işaretini ters yazmak",
+      "neden": "Sayılar doğru işlenmiş ama işaret kuralı yanlış uygulanmış.",
+      "hatirlatma": "Aynı işaretliler $+$, zıt işaretliler $-$ verir."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\dfrac{2}{3}\\cdot\\left(-\\dfrac{4}{7}\\right)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-\\dfrac{7}{6}$",
+          "yanilgi": "carpma-bolme-karistirma"
+        },
+        {
+          "metin": "$-\\dfrac{1}{5}$",
+          "yanilgi": "carpma-toplama-karistirma"
+        },
+        {
+          "metin": "$\\dfrac{8}{21}$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$-\\dfrac{8}{21}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İşaret: zıt işaretliler, sonuç negatif. Paylar kendi arasında, paydalar kendi arasında çarpılır: $\\dfrac{2\\cdot4}{3\\cdot7}=\\dfrac{8}{21}$.",
+        "Sadeleştirince ve işareti ekleyince $-\\dfrac{8}{21}$ bulunur (negatif)."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{8}{15}:\\left(-\\dfrac{2}{5}\\right)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-\\dfrac{4}{3}$"
+        },
+        {
+          "metin": "$-\\dfrac{16}{75}$",
+          "yanilgi": "tersini-almamak"
+        },
+        {
+          "metin": "$-\\dfrac{3}{4}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        },
+        {
+          "metin": "$-\\dfrac{75}{16}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bölme: birinci kesir aynen yazılır, ikinci kesir ters çevrilip çarpılır: $\\dfrac{8}{15}\\cdot\\left(-\\dfrac{5}{2}\\right)$.",
+        "Çarpıp sadeleştirince $-\\dfrac{4}{3}$ bulunur (negatif)."
+      ]
+    },
+    {
+      "soru": "$-\\dfrac{3}{4}\\cdot\\left(-\\dfrac{8}{9}\\right)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{27}{32}$",
+          "yanilgi": "carpma-bolme-karistirma"
+        },
+        {
+          "metin": "$\\dfrac{2}{3}$"
+        },
+        {
+          "metin": "$-\\dfrac{11}{13}$",
+          "yanilgi": "carpma-toplama-karistirma"
+        },
+        {
+          "metin": "$-\\dfrac{2}{3}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İşaret: aynı işaretliler, sonuç pozitif. Paylar kendi arasında, paydalar kendi arasında çarpılır: $\\dfrac{3\\cdot8}{4\\cdot9}=\\dfrac{24}{36}$.",
+        "Sadeleştirince ve işareti ekleyince $\\dfrac{2}{3}$ bulunur (pozitif)."
+      ]
+    },
+    {
+      "soru": "$-\\dfrac{5}{6}:\\left(-\\dfrac{10}{9}\\right)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{25}{27}$",
+          "yanilgi": "tersini-almamak"
+        },
+        {
+          "metin": "$\\dfrac{4}{3}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        },
+        {
+          "metin": "$\\dfrac{3}{4}$"
+        },
+        {
+          "metin": "$\\dfrac{27}{25}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bölme: birinci kesir aynen yazılır, ikinci kesir ters çevrilip çarpılır: $-\\dfrac{5}{6}\\cdot\\left(-\\dfrac{9}{10}\\right)$.",
+        "Çarpıp sadeleştirince $\\dfrac{3}{4}$ bulunur (pozitif)."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{5}{6}\\cdot\\dfrac{3}{10}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{1}{2}$",
+          "yanilgi": "carpmada-ortak-payda"
+        },
+        {
+          "metin": "$\\dfrac{25}{9}$",
+          "yanilgi": "carpma-bolme-karistirma"
+        },
+        {
+          "metin": "$\\dfrac{1}{4}$"
+        },
+        {
+          "metin": "$-\\dfrac{1}{4}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İşaret: aynı işaretliler, sonuç pozitif. Paylar kendi arasında, paydalar kendi arasında çarpılır: $\\dfrac{5\\cdot3}{6\\cdot10}=\\dfrac{15}{60}$.",
+        "Sadeleştirince ve işareti ekleyince $\\dfrac{1}{4}$ bulunur (pozitif)."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{\\dfrac{5}{6}}{\\dfrac{15}{4}}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{25}{8}$",
+          "yanilgi": "tersini-almamak"
+        },
+        {
+          "metin": "$\\dfrac{2}{9}$"
+        },
+        {
+          "metin": "$\\dfrac{9}{2}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        },
+        {
+          "metin": "$\\dfrac{8}{25}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bileşik kesirde büyük çizgi bölmedir: $\\frac{5}{6}:\\frac{15}{4}$.",
+        "Birinci kesir aynen, ikinci ters çevrilip çarpılır: $\\frac{5}{6}\\cdot\\frac{4}{15}=\\frac{20}{90}=\\frac{2}{9}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{7}{12}:\\dfrac{14}{3}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{1}{8}$"
+        },
+        {
+          "metin": "$\\dfrac{49}{18}$",
+          "yanilgi": "tersini-almamak"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        },
+        {
+          "metin": "$\\dfrac{18}{49}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bölme: birinci kesir aynen yazılır, ikinci kesir ters çevrilip çarpılır: $\\dfrac{7}{12}\\cdot\\dfrac{3}{14}$.",
+        "Çarpıp sadeleştirince $\\dfrac{1}{8}$ bulunur (pozitif)."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{\\dfrac{3}{5}}{2}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{6}{5}$",
+          "yanilgi": "tersini-almamak"
+        },
+        {
+          "metin": "$\\dfrac{5}{6}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        },
+        {
+          "metin": "$\\dfrac{10}{3}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        },
+        {
+          "metin": "$\\dfrac{3}{10}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Büyük çizgi bölmedir: $\\frac{3}{5}:2$ ve $2=\\frac{2}{1}$.",
+        "Ters çevirip çarparız: $\\frac{3}{5}\\cdot\\frac{1}{2}=\\frac{3}{10}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{4}{\\dfrac{2}{3}}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{8}{3}$",
+          "yanilgi": "tersini-almamak"
+        },
+        {
+          "metin": "$\\dfrac{1}{6}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        },
+        {
+          "metin": "$6$"
+        },
+        {
+          "metin": "$\\dfrac{3}{8}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Büyük çizgi bölmedir: $4:\\frac{2}{3}$.",
+        "İkinci kesir ters çevrilip çarpılır: $4\\cdot\\frac{3}{2}=\\frac{12}{2}=6$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{2}{3}+\\dfrac{\\dfrac{3}{4}}{\\dfrac{9}{2}}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{5}{6}$"
+        },
+        {
+          "metin": "$\\dfrac{97}{24}$",
+          "yanilgi": "tersini-almamak"
+        },
+        {
+          "metin": "$\\dfrac{20}{3}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        },
+        {
+          "metin": "$\\dfrac{26}{27}$",
+          "yanilgi": "yanlis-kesri-cevirmek"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Önce bileşik kesir: $\\frac{3}{4}:\\frac{9}{2}=\\frac{3}{4}\\cdot\\frac{2}{9}=\\frac{6}{36}=\\frac{1}{6}$.",
+        "Toplayalım: $\\frac{2}{3}+\\frac{1}{6}=\\frac{4}{6}+\\frac{1}{6}=\\frac{5}{6}$."
+      ]
+    },
+    {
+      "soru": "$-\\dfrac{1}{2}\\cdot\\dfrac{3}{4}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-\\dfrac{3}{4}$",
+          "yanilgi": "carpmada-ortak-payda"
+        },
+        {
+          "metin": "$-\\dfrac{2}{3}$",
+          "yanilgi": "carpma-bolme-karistirma"
+        },
+        {
+          "metin": "$\\dfrac{1}{3}$",
+          "yanilgi": "carpma-toplama-karistirma"
+        },
+        {
+          "metin": "$-\\dfrac{3}{8}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İşaret: zıt işaretliler, sonuç negatif. Paylar kendi arasında, paydalar kendi arasında çarpılır: $\\dfrac{1\\cdot3}{2\\cdot4}=\\dfrac{3}{8}$.",
+        "Sadeleştirince ve işareti ekleyince $-\\dfrac{3}{8}$ bulunur (negatif)."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

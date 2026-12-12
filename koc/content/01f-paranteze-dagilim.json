@@ -1,0 +1,364 @@
+{
+  "id": "paranteze-dagilim",
+  "ad": "Parantez açma ve dağılma",
+  "onkosullar": [
+    "carpma-bolme-isaret-kurali",
+    "terim-ve-karsiya-gecirme"
+  ],
+  "ozet": "Parantezin önündeki sayı ya da harf, çarpma işareti yazılmasa da çarpandır: $a(b-c)=ab-ac$.\nÇarpan parantezdeki her terimle, işaretiyle birlikte çarpılır: $-x(y-z)=-xy+xz$.\nParantezin önünde yalnızca eksi varsa $-1$ ile çarpılmış gibi tüm işaretler değişir: $-(a-b)=-a+b$.\nYan yana işaretlerde eksi sayısı tekse sonuç eksi, çiftse artıdır.",
+  "anlatim": [
+    {
+      "baslik": "Yan yana gelen işaretler",
+      "metin": "Bir sayının önünde birden fazla işaret olabilir. İşaretleri içten dışa tek tek sadeleştirebilirsin: iki eksi artıya, artı ile eksi eksiye dönüşür. Kısaca: toplam eksi sayısı çiftse $+$, tekse $-$.",
+      "ornek": "$-(+(-3))$: $+(-3)=-3$, $-(-3)=3$; sonuç $3$."
+    },
+    {
+      "baslik": "Çarpmanın parantezle yazılışı",
+      "metin": "Parantezin önünde sayı ya da harf varsa aralarında çarpma işareti olmasa bile çarpma yapılır: $x(y+z)$ ile $x\\cdot(y+z)$ aynı anlama gelir. Aynı şekilde $3a$, $3\\cdot a$ demektir.",
+      "ornek": "$2(a+3)=2\\cdot a+2\\cdot3=2a+6$."
+    },
+    {
+      "baslik": "Dağılma",
+      "metin": "Parantezin önündeki çarpan, parantez içindeki her terimle çarpılır. Çarpanın işareti de çarpıma katılır; parantez içindeki terimlerin işaretleri ise kendi terimiyle birlikte hareket eder.",
+      "ornek": "$-3(-x+y-z)=3x-3y+3z$."
+    },
+    {
+      "baslik": "Önünde yalnız eksi olan parantez",
+      "metin": "$-(a-b)$ yazıldığında çarpan $-1$'dir. Parantezi açarken içteki tüm terimlerin işareti değişir.",
+      "ornek": "$-(a-b)=-a+b$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$a(b-c)$ ifadesinin eşiti nedir?",
+      "adimlar": [
+        "$a$ çarpanı $b$ ile ve $-c$ ile çarpılır.",
+        "$ab-ac$ bulunur."
+      ],
+      "cevap": "$ab-ac$"
+    },
+    {
+      "soru": "$-x(y-z)$ ifadesinin eşiti nedir?",
+      "adimlar": [
+        "Çarpan $-x$: $-x\\cdot y=-xy$ ve $-x\\cdot(-z)=+xz$.",
+        "$-xy+xz$ bulunur."
+      ],
+      "cevap": "$-xy+xz$"
+    },
+    {
+      "soru": "$2(a+1)-3(2-a)$ ifadesinin eşiti nedir?",
+      "adimlar": [
+        "Parantezleri açalım: $2a+2-6+3a$.",
+        "Benzer terimleri toplayalım: $5a-4$."
+      ],
+      "cevap": "$5a-4$"
+    },
+    {
+      "soru": "$-3(-x+y-z)$ ifadesinin eşiti nedir?",
+      "adimlar": [
+        "$-3$ ile çarpalım: $-3\\cdot(-x)=3x$, $-3\\cdot y=-3y$, $-3\\cdot(-z)=3z$.",
+        "Sonuç $3x-3y+3z$."
+      ],
+      "cevap": "$3x-3y+3z$"
+    }
+  ],
+  "ipuclari": [
+    "Çarpanı parantezdeki her terime dağıt ve çarpanın işaretini unutma; eksi çarpan, içteki tüm işaretleri değiştirir.",
+    "Parantezleri açtıktan sonra benzer terimleri (aynı harfli olanları) topla; sonucu bir sayıyla deneyerek kontrol edebilirsin."
+  ],
+  "yanilgilar": [
+    {
+      "id": "dagilim-eksik",
+      "ad": "Çarpanı yalnızca ilk terimle çarpmak",
+      "neden": "Parantezin önündeki çarpan, içteki terimlerin hepsine değil yalnızca ilkine dağıtılmış.",
+      "hatirlatma": "Çarpan parantezdeki her terimle çarpılır: $a(b-c)=ab-ac$."
+    },
+    {
+      "id": "isaret-dagitmama",
+      "ad": "Çarpanın ya da içteki terimin işaretini her terime uygulamamak",
+      "neden": "Çarpanın işareti yalnızca ilk terime uygulanmış; diğer terimlerde işaret yanlış bırakılmış.",
+      "hatirlatma": "İşaretler de çarpılır: $-3\\cdot(-x)=3x$, $-3\\cdot y=-3y$, $-3\\cdot(-z)=3z$."
+    },
+    {
+      "id": "isaret-sadelestirme",
+      "ad": "Yan yana ya da çarpan işaretini tersine uygulamak",
+      "neden": "Eksi işaretlerin sayısına göre sonuç işareti belirlenirken ya da çarpan işareti uygulanırken hata yapılmış.",
+      "hatirlatma": "Eksi sayısı tekse eksi, çiftse artı. $-(-a)=+a$, $-(+a)=-a$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$a(b-c)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$ab-c$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$ab+ac$",
+          "yanilgi": "isaret-dagitmama"
+        },
+        {
+          "metin": "$ab-ac$"
+        },
+        {
+          "metin": "$-ab+ac$",
+          "yanilgi": "isaret-sadelestirme"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $ab-ac$."
+      ]
+    },
+    {
+      "soru": "$7-(-(+(-2)))$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "isaret-sadelestirme"
+        },
+        {
+          "metin": "$-9$",
+          "yanilgi": "isaret-sadelestirme"
+        },
+        {
+          "metin": "$-5$",
+          "yanilgi": "isaret-sadelestirme"
+        },
+        {
+          "metin": "$5$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İçten dışa gidelim: $+(-2)=-2$, sonra $-(-2)=+2$.",
+        "İfade $7-2$ olur ve sonuç $5$ bulunur."
+      ]
+    },
+    {
+      "soru": "$-x(y-z)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$-xy+xz$"
+        },
+        {
+          "metin": "$-xy-z$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$-xy-xz$",
+          "yanilgi": "isaret-dagitmama"
+        },
+        {
+          "metin": "$xy-xz$",
+          "yanilgi": "isaret-sadelestirme"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $-xy+xz$."
+      ]
+    },
+    {
+      "soru": "$-3(-x+y-z)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$3x+y-z$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$3x-3y+3z$"
+        },
+        {
+          "metin": "$3x+3y-3z$",
+          "yanilgi": "isaret-dagitmama"
+        },
+        {
+          "metin": "$-3x+3y-3z$",
+          "yanilgi": "isaret-sadelestirme"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $3x-3y+3z$."
+      ]
+    },
+    {
+      "soru": "$2(a+1)-3(2-a)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$a-5$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$-a-8$",
+          "yanilgi": "isaret-dagitmama"
+        },
+        {
+          "metin": "$5a-4$"
+        },
+        {
+          "metin": "$-5a+4$",
+          "yanilgi": "isaret-sadelestirme"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $2a+2-6+3a$.",
+        "Benzer terimleri toplayalım: $5a-4$."
+      ]
+    },
+    {
+      "soru": "$-8+(-(-(-3)))$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-5$",
+          "yanilgi": "isaret-sadelestirme"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "isaret-sadelestirme"
+        },
+        {
+          "metin": "$-11$"
+        },
+        {
+          "metin": "$11$",
+          "yanilgi": "isaret-sadelestirme"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İçten dışa: $-(-3)=3$, sonra $-(3)=-3$ olur; parantezin değeri $-3$.",
+        "İfade $-8+(-3)=-11$ bulunur."
+      ]
+    },
+    {
+      "soru": "$4(x-2)-(x-5)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$3x-7$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$3x-3$"
+        },
+        {
+          "metin": "$3x+3$",
+          "yanilgi": "isaret-dagitmama"
+        },
+        {
+          "metin": "$-3x+3$",
+          "yanilgi": "isaret-sadelestirme"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $4x-8-x+5$.",
+        "Benzer terimleri toplayalım: $3x-3$."
+      ]
+    },
+    {
+      "soru": "$-2(3-a)+5(a-1)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$-11+7a$"
+        },
+        {
+          "metin": "$-7+4a$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$-1+3a$",
+          "yanilgi": "isaret-dagitmama"
+        },
+        {
+          "metin": "$11-7a$",
+          "yanilgi": "isaret-sadelestirme"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $-6+2a+5a-5$.",
+        "Benzer terimleri toplayalım: $-11+7a$."
+      ]
+    },
+    {
+      "soru": "$3(2x+y)-2(x-3y)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$4x-2y$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$4x-9y$",
+          "yanilgi": "isaret-dagitmama"
+        },
+        {
+          "metin": "$-4x-9y$",
+          "yanilgi": "isaret-sadelestirme"
+        },
+        {
+          "metin": "$4x+9y$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $6x+3y-2x+6y$.",
+        "Benzer terimleri toplayalım: $4x+9y$."
+      ]
+    },
+    {
+      "soru": "$-(a-b)-(b-c)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$-a-2b-c$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$a-c$",
+          "yanilgi": "isaret-sadelestirme"
+        },
+        {
+          "metin": "$-a+c$"
+        },
+        {
+          "metin": "$-a+2b-c$",
+          "yanilgi": "isaret-dagitmama"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $-a+b-b+c$.",
+        "Benzer terimleri toplayalım: $-a+c$."
+      ]
+    },
+    {
+      "soru": "$5-2(x-4)$ ifadesinin eşiti nedir?",
+      "secenekler": [
+        {
+          "metin": "$13-2x$"
+        },
+        {
+          "metin": "$1-2x$",
+          "yanilgi": "dagilim-eksik"
+        },
+        {
+          "metin": "$-3-2x$",
+          "yanilgi": "isaret-dagitmama"
+        },
+        {
+          "metin": "$-3+2x$",
+          "yanilgi": "isaret-sadelestirme"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Çarpanı parantez içindeki her terimle (işaretiyle birlikte) çarparız: $5-2x+8$.",
+        "Benzer terimleri toplayalım: $13-2x$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}
