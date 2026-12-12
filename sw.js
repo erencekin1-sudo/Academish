@@ -1,4 +1,4 @@
-const CACHE = 'academish-v10';
+const CACHE = 'academish-v11';
 const ASSETS = [
   '/',
   '/index.html',

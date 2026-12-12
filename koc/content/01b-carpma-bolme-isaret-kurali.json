@@ -1,0 +1,372 @@
+{
+  "id": "carpma-bolme-isaret-kurali",
+  "ad": "Çarpma ve bölmede işaret kuralı",
+  "onkosullar": [
+    "tam-sayilar-toplama-cikarma"
+  ],
+  "ozet": "Çarpma ve bölmede önce işarete bakılır: aynı işaretliler $+$, zıt işaretliler $-$ verir; sonra mutlak değerler çarpılır ya da bölünür.\nÇok çarpanlı çarpımda eksi işaretli çarpan sayısı çiftse sonuç pozitif, tekse negatiftir.\n$\\frac{A}{1}=A$ ve $\\frac{A}{-1}=-A$.\nToplamadaki \"işareti ortak yaz\" kuralı burada geçerli değildir; işaret kuralı yalnızca çarpma ve bölme içindir.",
+  "anlatim": [
+    {
+      "baslik": "İşaret kuralı",
+      "metin": "Çarpmada ve bölmede iki sayının işaretlerine bakarız. İşaretler aynıysa sonuç pozitif, farklıysa sonuç negatiftir. Bu kuralı şöyle de okuyabilirsin: eksi ile eksi birbirini götürür.",
+      "ornek": "$(-6)\\cdot(-3)=18$, $(-6)\\cdot 3=-18$, $18:(-3)=-6$."
+    },
+    {
+      "baslik": "Önce işaret, sonra sayılar",
+      "metin": "İşlemi iki adımda yap: (1) sonucun işaretini belirle, (2) sayıların mutlak değerlerini çarp ya da böl. İşareti ayrı düşünmek hata payını azaltır.",
+      "ornek": "$-12\\cdot(-5)$: işaretler aynı, sonuç $+$; $12\\cdot 5=60$; yani $60$."
+    },
+    {
+      "baslik": "Çok çarpanlı çarpım",
+      "metin": "Çarpanlar ikiden fazlaysa eksi işaretli çarpanları say. Sayı çiftse çarpım pozitif, tekse negatif olur; çünkü eksiler ikişer ikişer birbirini götürür.",
+      "ornek": "$(-2)\\cdot 3\\cdot(-4)\\cdot(-1)$: üç eksi var (tek), mutlak değerlerin çarpımı $24$; sonuç $-24$."
+    },
+    {
+      "baslik": "$1$ ve $-1$ ile bölme",
+      "metin": "Bir sayıyı $1$'e bölmek onu değiştirmez; $-1$'e bölmek ise yalnızca işaretini değiştirir: $\\frac{A}{1}=A$ ve $\\frac{A}{-1}=-A$.",
+      "ornek": "$\\frac{-20}{-4}:(-1)$: önce $\\frac{-20}{-4}=5$, sonra $5:(-1)=-5$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$-7\\cdot(-8)$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "İki çarpan da eksi işaretli, yani işaretler aynı: sonuç pozitif.",
+        "$7\\cdot 8=56$ olduğundan sonuç $56$ bulunur."
+      ],
+      "cevap": "$56$"
+    },
+    {
+      "soru": "$9\\cdot(-6)$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "İşaretler zıt: sonuç negatif.",
+        "$9\\cdot 6=54$ olduğundan sonuç $-54$ bulunur."
+      ],
+      "cevap": "$-54$"
+    },
+    {
+      "soru": "$-84:(-12)$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "İki sayı da eksi işaretli: bölüm pozitif.",
+        "$84:12=7$ olduğundan sonuç $7$ bulunur."
+      ],
+      "cevap": "$7$"
+    },
+    {
+      "soru": "$(-2)\\cdot 3\\cdot(-4)\\cdot(-1)$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Eksi işaretli çarpanlar: $-2$, $-4$, $-1$; yani üç tane (tek sayı), çarpım negatif.",
+        "$2\\cdot 3\\cdot 4\\cdot 1=24$ olduğundan sonuç $-24$ bulunur."
+      ],
+      "cevap": "$-24$"
+    }
+  ],
+  "ipuclari": [
+    "Önce sonucun işaretini belirle: aynı işaret $+$, zıt işaret $-$. Çok çarpanda eksileri say; çiftse $+$, tekse $-$.",
+    "Çarpma ve bölmede mutlak değerleri çarpıp böl; toplama kuralındaki \"mutlak değerce büyük olandan küçüğü çıkar\" burada işe yaramaz."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ayni-isaret-eksi",
+      "ad": "Aynı işaretlilerin çarpımını/bölümünü negatif yazmak",
+      "neden": "İki eksi (ya da iki artı) işaretli sayının çarpımı ya da bölümü için sonuca eksi işareti verilmiş.",
+      "hatirlatma": "Aynı işaretliler hep pozitif verir: $(-)\\cdot(-)=+$, $(+)\\cdot(+)=+$, $(-):(-)=+$."
+    },
+    {
+      "id": "zit-isaret-arti",
+      "ad": "Zıt işaretlilerin çarpımını/bölümünü pozitif yazmak",
+      "neden": "Biri artı biri eksi olan iki sayının çarpımı ya da bölümü için sonuca artı işareti verilmiş.",
+      "hatirlatma": "Zıt işaretliler hep negatif verir: $(+)\\cdot(-)=-$ ve $(-):(+)=-$."
+    },
+    {
+      "id": "islem-karistirma",
+      "ad": "Çarpma ya da bölme yerine toplama/çıkarma yapmak",
+      "neden": "Çarpma ve bölme gereken yerde sayılar toplanmış, çıkarılmış ya da yanlış işlem uygulanmış.",
+      "hatirlatma": "İşlem işaretine dikkat et: $\\cdot$ çarpma, $:$ bölmedir. Toplama-çıkarmadaki kurallar burada kullanılmaz."
+    },
+    {
+      "id": "eksi-sayisi-sayilmadi",
+      "ad": "Çok çarpanlı çarpımda eksilerin sayısına bakmamak",
+      "neden": "Eksi işaretli çarpanların tek mi çift mi olduğuna bakılmadan sonucun işareti tahmin edilmiş.",
+      "hatirlatma": "Eksi işaretli çarpanları say: çiftse sonuç $+$, tekse $-$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$-9\\cdot(-7)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-63$",
+          "yanilgi": "ayni-isaret-eksi"
+        },
+        {
+          "metin": "$-16$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$63$"
+        },
+        {
+          "metin": "$-2$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Önce işarete bakalım: $-9$ ve $-7$ aynı işaretli, çarpım pozitiftir.",
+        "Sonra mutlak değerleri çarparız: $9\\cdot7=63$. Sonuç $63$ bulunur."
+      ]
+    },
+    {
+      "soru": "$-72:(-8)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$"
+        },
+        {
+          "metin": "$-9$",
+          "yanilgi": "ayni-isaret-eksi"
+        },
+        {
+          "metin": "$-64$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$-80$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İşaretlere bakalım: $-72$ ve $-8$ aynı işaretli, bölüm pozitiftir.",
+        "Mutlak değerleri bölelim: $72:8=9$. Sonuç $9$ olur."
+      ]
+    },
+    {
+      "soru": "$8\\cdot(-6)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$48$",
+          "yanilgi": "zit-isaret-arti"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$14$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$-48$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Önce işarete bakalım: $8$ ve $-6$ zıt işaretli, çarpım negatiftir.",
+        "Sonra mutlak değerleri çarparız: $8\\cdot6=48$. Sonuç $-48$ bulunur."
+      ]
+    },
+    {
+      "soru": "$-2\\cdot(-3)\\cdot(-4)\\cdot5$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$120$",
+          "yanilgi": "eksi-sayisi-sayilmadi"
+        },
+        {
+          "metin": "$-120$"
+        },
+        {
+          "metin": "$-4$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$14$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Eksi işaretli çarpanları sayalım: 3 tane. Eksi sayısı tek olduğundan çarpım negatiftir.",
+        "Mutlak değerleri çarparsak $2\\cdot3\\cdot4\\cdot5=120$ olur. Sonuç $-120$ bulunur."
+      ]
+    },
+    {
+      "soru": "$63:(-9)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "zit-isaret-arti"
+        },
+        {
+          "metin": "$-7$"
+        },
+        {
+          "metin": "$72$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$54$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İşaretlere bakalım: $63$ ve $-9$ zıt işaretli, bölüm negatiftir.",
+        "Mutlak değerleri bölelim: $63:9=7$. Sonuç $-7$ olur."
+      ]
+    },
+    {
+      "soru": "$-15\\cdot4$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$60$",
+          "yanilgi": "zit-isaret-arti"
+        },
+        {
+          "metin": "$-11$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$-19$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$-60$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Önce işarete bakalım: $-15$ ve $4$ zıt işaretli, çarpım negatiftir.",
+        "Sonra mutlak değerleri çarparız: $15\\cdot4=60$. Sonuç $-60$ bulunur."
+      ]
+    },
+    {
+      "soru": "$-1\\cdot(-2)\\cdot(-5)\\cdot(-3)$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$30$"
+        },
+        {
+          "metin": "$-30$",
+          "yanilgi": "eksi-sayisi-sayilmadi"
+        },
+        {
+          "metin": "$-11$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$11$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Eksi işaretli çarpanları sayalım: 4 tane. Eksi sayısı çift olduğundan çarpım pozitiftir.",
+        "Mutlak değerleri çarparsak $1\\cdot2\\cdot5\\cdot3=30$ olur. Sonuç $30$ bulunur."
+      ]
+    },
+    {
+      "soru": "$-54:6$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "zit-isaret-arti"
+        },
+        {
+          "metin": "$-60$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$-9$"
+        },
+        {
+          "metin": "$-48$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İşaretlere bakalım: $-54$ ve $6$ zıt işaretli, bölüm negatiftir.",
+        "Mutlak değerleri bölelim: $54:6=9$. Sonuç $-9$ olur."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{-96}{-12}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-8$",
+          "yanilgi": "ayni-isaret-eksi"
+        },
+        {
+          "metin": "$-84$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$108$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$8$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kesir çizgisi bölme demektir: $-96:(-12)$. İki sayı da eksi işaretli olduğundan bölüm pozitiftir.",
+        "$96:12=8$ olduğundan sonuç $8$ bulunur."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{-35}{-1}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$35$"
+        },
+        {
+          "metin": "$-35$",
+          "yanilgi": "ayni-isaret-eksi"
+        },
+        {
+          "metin": "$-36$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$34$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bir sayıyı $-1$'e bölmek, işaretini değiştirmektir: $\\dfrac{A}{-1}=-A$.",
+        "$A=-35$ olduğundan $-(-35)=35$ bulunur."
+      ]
+    },
+    {
+      "soru": "$-6\\cdot(-4):3$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-8$",
+          "yanilgi": "ayni-isaret-eksi"
+        },
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$-2$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çarpma ve bölme soldan sağa yapılır: önce $-6\\cdot(-4)=24$ (aynı işaretli, pozitif).",
+        "Sonra $24:3=8$ bulunur."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

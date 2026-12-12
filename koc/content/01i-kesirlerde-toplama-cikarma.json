@@ -1,0 +1,378 @@
+{
+  "id": "kesirlerde-toplama-cikarma",
+  "ad": "Kesirlerde toplama, çıkarma ve genişletme",
+  "onkosullar": [
+    "carpma-bolme-isaret-kurali"
+  ],
+  "ozet": "$\\frac{a}{b}$ kesrinde $a$ paydır, $b$ paydadır; kesir çizgisi bölme demektir. $-\\frac{a}{b}=\\frac{-a}{b}=\\frac{a}{-b}$.\nPay ve payda aynı sayıyla çarpılırsa (genişletme) ya da bölünürse (sadeleştirme) kesrin değeri değişmez.\nPaydalar eşitse paylar işaretleriyle toplanır, payda aynen yazılır; değilse önce paydalar eşitlenir (ortak payda).",
+  "anlatim": [
+    {
+      "baslik": "Kesir ve eksi işaretinin yeri",
+      "metin": "Bir kesirde $a$ paydır, $b$ paydadır. Kesir çizgisi, bölme çizgisidir. Eksi işareti kesrin önünde, payda ya da paydada olabilir; üçü de aynı değeri verir. İki eksi birlikte olursa birbirini götürür.",
+      "ornek": "$-\\frac{2}{3}=\\frac{-2}{3}=\\frac{2}{-3}$, ama $\\frac{-2}{-3}=\\frac{2}{3}$."
+    },
+    {
+      "baslik": "Genişletme ve sadeleştirme",
+      "metin": "Bir kesrin payı ve paydası aynı sayıyla çarpılırsa kesir genişletilmiş, aynı sayıyla bölünürse sadeleştirilmiş olur. İkisinde de kesrin değeri değişmez; payı da paydayı da birlikte değiştirmek gerekir.",
+      "ornek": "$\\frac{2}{5}$ kesri $3$ ile genişletilirse $\\frac{6}{15}$; $\\frac{12}{20}$ kesri $4$ ile sadeleştirilirse $\\frac{3}{5}$ olur."
+    },
+    {
+      "baslik": "Paydalar eşitken toplama ve çıkarma",
+      "metin": "Paydalar eşitse yalnızca paylar işaretleriyle toplanır ya da çıkarılır; payda aynen yazılır. Paydalar toplanmaz.",
+      "ornek": "$\\frac{3}{5}+\\frac{1}{5}-\\frac{2}{5}=\\frac{3+1-2}{5}=\\frac{2}{5}$."
+    },
+    {
+      "baslik": "Paydalar farklıyken",
+      "metin": "Önce kesirleri genişleterek paydaları eşitleriz; ortak payda olarak paydaların en küçük ortak katını almak işi kısaltır. Sonra paylar işaretleriyle toplanır.",
+      "ornek": "$\\frac{1}{6}+\\frac{1}{3}=\\frac{1}{6}+\\frac{2}{6}=\\frac{3}{6}=\\frac{1}{2}$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\dfrac{3}{5}+\\dfrac{1}{5}-\\dfrac{2}{5}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Paydalar eşit: paylar işaretleriyle toplanır, payda aynen yazılır.",
+        "$\\frac{3+1-2}{5}=\\frac{2}{5}$."
+      ],
+      "cevap": "$\\dfrac{2}{5}$"
+    },
+    {
+      "soru": "$\\dfrac{5}{6}-\\dfrac{1}{4}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Ortak payda $12$: $\\frac{10}{12}-\\frac{3}{12}$.",
+        "Paylar çıkarılır: $\\frac{7}{12}$."
+      ],
+      "cevap": "$\\dfrac{7}{12}$"
+    },
+    {
+      "soru": "$\\dfrac{2}{5}$ kesrini $3$ ile genişletelim.",
+      "adimlar": [
+        "Pay ve payda $3$ ile çarpılır.",
+        "$\\frac{2\\cdot3}{5\\cdot3}=\\frac{6}{15}$."
+      ],
+      "cevap": "$\\dfrac{6}{15}$"
+    },
+    {
+      "soru": "$\\dfrac{12}{20}$ kesrini $4$ ile sadeleştirelim.",
+      "adimlar": [
+        "Pay ve payda $4$'e bölünür.",
+        "$\\frac{12:4}{20:4}=\\frac{3}{5}$."
+      ],
+      "cevap": "$\\dfrac{3}{5}$"
+    }
+  ],
+  "ipuclari": [
+    "Toplama-çıkarmada paydalar eşit değilse önce genişlet; payda eşitken yalnızca payları topla ya da çıkar.",
+    "Sonucu sadeleştirmeyi unutma: pay ve paydayı ortak bölenlerine böl."
+  ],
+  "yanilgilar": [
+    {
+      "id": "payda-toplama",
+      "ad": "Paydaları da toplamak",
+      "neden": "Payların toplanmasının yanında paydalar da toplanmış (ya da çıkarılmış).",
+      "hatirlatma": "Paydalar toplanmaz: $\\frac{1}{5}+\\frac{1}{5}=\\frac{2}{5}$, $\\frac{2}{10}$ değil."
+    },
+    {
+      "id": "pay-genisletmeme",
+      "ad": "Paydayı eşitleyip payları genişletmemek",
+      "neden": "Ortak payda yazılmış ama paylar genişletilmeden doğrudan toplanmış.",
+      "hatirlatma": "Paydayı genişletirken payı da aynı sayıyla çarp: $\\frac{1}{3}=\\frac{2}{6}$."
+    },
+    {
+      "id": "isaret-hatasi",
+      "ad": "Çıkarma/toplama işaretini yanlış uygulamak",
+      "neden": "Bir terimin işareti yanlış okunmuş; çıkarılması gereken kesir toplanmış (ya da tersi).",
+      "hatirlatma": "Her kesri önündeki işaretle birlikte al: $-\\frac{1}{4}$ çıkarmadır."
+    },
+    {
+      "id": "eksi-isaret-yeri",
+      "ad": "Kesirdeki eksi işaretinin yerini karıştırmak",
+      "neden": "Eksi işaretinin paya ya da paydaya taşınabileceği; iki eksinin birbirini götüreceği unutulmuş.",
+      "hatirlatma": "$-\\frac{2}{3}=\\frac{-2}{3}=\\frac{2}{-3}$; iki eksi varsa kesir pozitiftir."
+    },
+    {
+      "id": "genisletme-sadelestirme-hatasi",
+      "ad": "Genişletirken ya da sadeleştirirken yalnızca payı ya da paydayı değiştirmek",
+      "neden": "Pay ve payda aynı sayıyla çarpılmamış/bölünmemiş; ya da toplanarak/çıkarılarak değiştirilmiş.",
+      "hatirlatma": "Pay ve payda aynı sayıyla çarpılır ya da bölünür; toplanmaz ve çıkarılmaz."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\dfrac{3}{5}+\\dfrac{1}{5}-\\dfrac{2}{5}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{2}{15}$",
+          "yanilgi": "payda-toplama"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{2}{5}$"
+        },
+        {
+          "metin": "$\\dfrac{4}{5}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Paydalar eşit; paydayı aynen yazıp payları işaretleriyle toplarız: $\\dfrac{3+1-2}{5}$.",
+        "Kesir zaten sadedir: $\\dfrac{2}{5}$ bulunur."
+      ]
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi $-\\dfrac{2}{3}$ ifadesine eşit değildir?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{-2}{3}$",
+          "yanilgi": "eksi-isaret-yeri"
+        },
+        {
+          "metin": "$\\dfrac{-2}{-3}$"
+        },
+        {
+          "metin": "$\\dfrac{2}{-3}$",
+          "yanilgi": "eksi-isaret-yeri"
+        },
+        {
+          "metin": "$-\\dfrac{-2}{-3}$",
+          "yanilgi": "eksi-isaret-yeri"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Eksi işareti kesrin önünde, payda ya da paydada olabilir: $-\\frac{2}{3}=\\frac{-2}{3}=\\frac{2}{-3}$ hepsi aynıdır.",
+        "$\\frac{-2}{-3}$ ise iki eksi birbirini götürdüğünden $\\frac{2}{3}$'e eşittir; yani $-\\frac{2}{3}$'e eşit değildir."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{3}{4}+\\dfrac{2}{5}-\\dfrac{1}{2}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{4}{11}$",
+          "yanilgi": "payda-toplama"
+        },
+        {
+          "metin": "$\\dfrac{1}{5}$",
+          "yanilgi": "pay-genisletmeme"
+        },
+        {
+          "metin": "$-\\dfrac{3}{20}$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{13}{20}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Paydalar eşit değil; ortak payda $20$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{15}{20}+\\dfrac{8}{20}-\\dfrac{10}{20}$.",
+        "Payları işaretleriyle toplayalım: $\\dfrac{13}{20}$; kesir zaten sadedir: $\\dfrac{13}{20}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{2}{5}$ kesrini $3$ ile genişletirsek hangi kesri elde ederiz?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{6}{5}$",
+          "yanilgi": "genisletme-sadelestirme-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{2}{15}$",
+          "yanilgi": "genisletme-sadelestirme-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{5}{8}$",
+          "yanilgi": "genisletme-sadelestirme-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{6}{15}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Genişletmek, pay ve paydayı aynı sayı ile çarpmaktır.",
+        "$\\dfrac{2\\cdot3}{5\\cdot3}=\\dfrac{6}{15}$ bulunur."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{1}{6}+\\dfrac{1}{3}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{1}{2}$"
+        },
+        {
+          "metin": "$\\dfrac{2}{9}$",
+          "yanilgi": "payda-toplama"
+        },
+        {
+          "metin": "$\\dfrac{1}{3}$",
+          "yanilgi": "pay-genisletmeme"
+        },
+        {
+          "metin": "$-\\dfrac{1}{6}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Paydalar eşit değil; ortak payda $6$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{1}{6}+\\dfrac{2}{6}$.",
+        "Payları işaretleriyle toplayalım: $\\dfrac{3}{6}$ ve sadeleştirelim: $\\dfrac{1}{2}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{5}{6}-\\dfrac{1}{4}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{2}{5}$",
+          "yanilgi": "payda-toplama"
+        },
+        {
+          "metin": "$\\dfrac{7}{12}$"
+        },
+        {
+          "metin": "$\\dfrac{1}{3}$",
+          "yanilgi": "pay-genisletmeme"
+        },
+        {
+          "metin": "$\\dfrac{13}{12}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Paydalar eşit değil; ortak payda $12$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{10}{12}-\\dfrac{3}{12}$.",
+        "Payları işaretleriyle toplayalım: $\\dfrac{7}{12}$; kesir zaten sadedir: $\\dfrac{7}{12}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{12}{20}$ kesrini $4$ ile sadeleştirirsek hangi kesri elde ederiz?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{3}{5}$"
+        },
+        {
+          "metin": "$\\dfrac{3}{20}$",
+          "yanilgi": "genisletme-sadelestirme-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{12}{5}$",
+          "yanilgi": "genisletme-sadelestirme-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{8}{16}$",
+          "yanilgi": "genisletme-sadelestirme-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Sadeleştirmek, pay ve paydayı aynı sayıya bölmektir.",
+        "$\\dfrac{12:4}{20:4}=\\dfrac{3}{5}$ bulunur."
+      ]
+    },
+    {
+      "soru": "$-\\dfrac{2}{3}+\\dfrac{5}{6}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{1}{3}$",
+          "yanilgi": "payda-toplama"
+        },
+        {
+          "metin": "$\\dfrac{1}{2}$",
+          "yanilgi": "pay-genisletmeme"
+        },
+        {
+          "metin": "$\\dfrac{1}{6}$"
+        },
+        {
+          "metin": "$-\\dfrac{3}{2}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Paydalar eşit değil; ortak payda $6$ (paydaların en küçük ortak katı). Her kesri genişletelim: $-\\dfrac{4}{6}+\\dfrac{5}{6}$.",
+        "Payları işaretleriyle toplayalım: $\\dfrac{1}{6}$; kesir zaten sadedir: $\\dfrac{1}{6}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{3}{8}-\\dfrac{5}{8}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-\\dfrac{1}{8}$",
+          "yanilgi": "payda-toplama"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$-\\dfrac{1}{4}$"
+        },
+        {
+          "metin": "$\\dfrac{1}{4}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Paydalar eşit; paydayı aynen yazıp payları işaretleriyle toplarız: $\\dfrac{3-5}{8}$.",
+        "Sadeleştirince $-\\dfrac{1}{4}$ bulunur."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{1}{2}-\\dfrac{2}{3}+\\dfrac{1}{4}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$0$",
+          "yanilgi": "payda-toplama"
+        },
+        {
+          "metin": "$\\dfrac{1}{12}$"
+        },
+        {
+          "metin": "$\\dfrac{17}{12}$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{11}{12}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Paydalar eşit değil; ortak payda $12$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{6}{12}-\\dfrac{8}{12}+\\dfrac{3}{12}$.",
+        "Payları işaretleriyle toplayalım: $\\dfrac{1}{12}$; kesir zaten sadedir: $\\dfrac{1}{12}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{7}{10}-\\dfrac{3}{5}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{1}{10}$"
+        },
+        {
+          "metin": "$\\dfrac{4}{15}$",
+          "yanilgi": "payda-toplama"
+        },
+        {
+          "metin": "$\\dfrac{2}{5}$",
+          "yanilgi": "pay-genisletmeme"
+        },
+        {
+          "metin": "$\\dfrac{13}{10}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Paydalar eşit değil; ortak payda $10$ (paydaların en küçük ortak katı). Her kesri genişletelim: $\\dfrac{7}{10}-\\dfrac{6}{10}$.",
+        "Payları işaretleriyle toplayalım: $\\dfrac{1}{10}$; kesir zaten sadedir: $\\dfrac{1}{10}$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

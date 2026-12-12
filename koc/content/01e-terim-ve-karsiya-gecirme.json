@@ -1,0 +1,384 @@
+{
+  "id": "terim-ve-karsiya-gecirme",
+  "ad": "Terim ve eşitlikte karşıya geçirme",
+  "onkosullar": [
+    "tam-sayilar-toplama-cikarma",
+    "carpma-bolme-isaret-kurali"
+  ],
+  "ozet": "Artı ya da eksi ile ayrılan her parçaya terim denir; işaret terimin bir parçasıdır: $2x-4y+a-3$ ifadesi $4$ terimlidir.\nEşitlikte bir terim karşı tarafa geçerken işareti değişir: $a-2=b+3$ iken $a-b=3+2$ olur.\nBir sayının bir başkasının kaç katı olduğu bölme ile bulunur: $x\\neq0$ iken $16x:4x=4$.",
+  "anlatim": [
+    {
+      "baslik": "Terim nedir?",
+      "metin": "Artı ya da eksi işaretleriyle birbirinden ayrılan her parçaya terim denir. Terimin işareti, terimle birlikte düşünülür: $2x-4y+a-3$ ifadesinde $+2x$, $-4y$, $+a$ ve $-3$ olmak üzere dört terim vardır. İlk terimin başındaki artı işareti yazılmaz.",
+      "ornek": "$5a-2b+7-c$ ifadesinde $4$ terim vardır: $5a$, $-2b$, $7$, $-c$."
+    },
+    {
+      "baslik": "Karşıya geçirme",
+      "metin": "Bir eşitliğin iki tarafına aynı sayıyı eklersek ya da çıkarırsak eşitlik bozulmaz. Bunu kısayoldan şöyle uygularız: bir terim eşitliğin öbür tarafına geçerken işareti değişir ($+$ iken $-$, $-$ iken $+$ olur).",
+      "ornek": "$a-2=b+3$ eşitliğinde $-2$ sağa, $b$ sola geçerse: $a-b=3+2$."
+    },
+    {
+      "baslik": "Bilinmeyeni yalnız bırakmak",
+      "metin": "Karşıya geçirmeyi bilinmeyeni yalnız bırakmak için kullanırız. Bilinmeyenin yanındaki sayıyı öbür tarafa işaretini değiştirerek atarız.",
+      "ornek": "$x+4=11$ için $+4$ sağa $-4$ olarak geçer: $x=11-4=7$."
+    },
+    {
+      "baslik": "Kaç katı?",
+      "metin": "Bir sayının bir başkasının kaç katı olduğunu bulmak için ilkini ikincisine böleriz ($A:B$). Harfli ifadelerde ortak harf sadeleşir ($x\\neq0$ olmak üzere).",
+      "ornek": "$16x$ sayısı $4x$ sayısının $16x:4x=4$ katıdır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$a+b=c$ eşitliğinde $b$ terimini karşı tarafa geçirelim.",
+      "adimlar": [
+        "$+b$ terimi sağa geçerken işareti değişir: $-b$ olur.",
+        "Eşitlik $a=c-b$ biçimine gelir."
+      ],
+      "cevap": "$a=c-b$"
+    },
+    {
+      "soru": "$x+4=2y-3$ eşitliğinde $4$ ve $2y$ terimlerinin yerini değiştirelim.",
+      "adimlar": [
+        "$+4$ sağa geçer ve $-4$ olur; $+2y$ sola geçer ve $-2y$ olur.",
+        "Eşitlik $x-2y=-3-4$ olur."
+      ],
+      "cevap": "$x-2y=-3-4$"
+    },
+    {
+      "soru": "$x-6=-2$ eşitliğini sağlayan $x$ kaçtır?",
+      "adimlar": [
+        "$-6$ terimi sağa geçerken işaret değiştirir: $+6$ olur.",
+        "$x=-2+6=4$."
+      ],
+      "cevap": "$4$"
+    },
+    {
+      "soru": "$12a$ sayısı $3a$ sayısının kaç katıdır?",
+      "adimlar": [
+        "Bölme yaparız: $12a:3a$.",
+        "$a$'lar sadeleşir: $12:3=4$."
+      ],
+      "cevap": "$4$"
+    }
+  ],
+  "ipuclari": [
+    "Karşıya geçen terimin işareti değişir; geçmeyen terimlerin işareti aynı kalır. Geçirdikten sonra eşitliği her iki tarafta kontrol et.",
+    "Terimleri sayarken işaretleri terimin parçası say; yalnızca harfli parçaları ya da sembolleri değil, artı/eksi ile ayrılan parçaları say."
+  ],
+  "yanilgilar": [
+    {
+      "id": "isaret-degismedi",
+      "ad": "Karşıya geçirirken işareti değiştirmemek",
+      "neden": "Terim eşitliğin öbür tarafına geçirilmiş ama işareti olduğu gibi bırakılmış.",
+      "hatirlatma": "Karşıya geçen terimin işareti değişir: $+a$ iken $-a$, $-a$ iken $+a$ olur."
+    },
+    {
+      "id": "kismi-isaret-degisimi",
+      "ad": "Karşıya geçen terimlerden yalnızca birinin işaretini değiştirmek",
+      "neden": "İki terim karşıya geçirilirken biri için işaret değiştirilmiş, diğeri unutulmuş (ya da gereksiz değiştirilmiş).",
+      "hatirlatma": "Karşıya geçen her terimin işareti değişir; geçmeyenler olduğu gibi kalır."
+    },
+    {
+      "id": "sonuc-isareti-ters",
+      "ad": "Bulunan değerin işaretini ters yazmak",
+      "neden": "Karşıya geçirme doğru yapılmış olsa da sonuç işaretçe ters (ya da karşıya geçirme iki kez yapılmış gibi) yazılmış.",
+      "hatirlatma": "Bulduğun değeri eşitlikte yerine koyarak kontrol et: $x+4=11$ için $x=7$ olmalı, $-7$ değil."
+    },
+    {
+      "id": "terim-sayma-hatasi",
+      "ad": "Terimleri yanlış saymak",
+      "neden": "Sayılar ve harfler ayrı ayrı ya da yalnızca harfli parçalar sayılmış; işaretle ayrılan parçalar esas alınmamış.",
+      "hatirlatma": "Terim, artı ya da eksi ile ayrılan parçadır; $3x$ tek terimdir."
+    },
+    {
+      "id": "kat-islemi-hatasi",
+      "ad": "Kaç katı sorusunda çıkarma ya da çarpma yapmak",
+      "neden": "Kaç katı olduğu bölme ile bulunurken sayılar çıkarılmış, çarpılmış ya da bölme ters yönde yapılmış.",
+      "hatirlatma": "$A$ sayısı $B$ sayısının kaç katıdır sorusunda $A:B$ hesaplanır."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$x+4=2y-3$ eşitliğinde $4$ ve $2y$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+      "secenekler": [
+        {
+          "metin": "$x+2y=-3+4$",
+          "yanilgi": "isaret-degismedi"
+        },
+        {
+          "metin": "$x-2y=-3-4$"
+        },
+        {
+          "metin": "$x+2y=-3-4$",
+          "yanilgi": "kismi-isaret-degisimi"
+        },
+        {
+          "metin": "$x-2y=-3+4$",
+          "yanilgi": "kismi-isaret-degisimi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$+4$ terimi sağ tarafa geçerken işareti değişir: $-4$ olur.",
+        "$+2y$ terimi sol tarafa geçerken işareti değişir: $-2y$ olur.",
+        "Yeni eşitlik $x-2y=-3-4$ bulunur."
+      ]
+    },
+    {
+      "soru": "$3x-4y+a-3$ ifadesi kaç terimlidir?",
+      "secenekler": [
+        {
+          "metin": "$3$",
+          "yanilgi": "terim-sayma-hatasi"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "terim-sayma-hatasi"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "terim-sayma-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Terimler artı ya da eksi işaretleriyle ayrılır; işaret terimin parçasıdır.",
+        "Terimler: $3x$, $-4y$, $+a$, $-3$. Toplam 4 terim vardır."
+      ]
+    },
+    {
+      "soru": "$x+4=11$ eşitliğini sağlayan $x$ değeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$15$",
+          "yanilgi": "isaret-degismedi"
+        },
+        {
+          "metin": "$-7$",
+          "yanilgi": "sonuc-isareti-ters"
+        },
+        {
+          "metin": "$-15$",
+          "yanilgi": "sonuc-isareti-ters"
+        },
+        {
+          "metin": "$7$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$+4$ terimini sağ tarafa geçirirken işareti değiştirelim: $x=11-4$.",
+        "Hesaplayınca $x=7$ bulunur."
+      ]
+    },
+    {
+      "soru": "$m-5=n+2$ eşitliğinde $-5$ ve $n$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+      "secenekler": [
+        {
+          "metin": "$m-n=2+5$"
+        },
+        {
+          "metin": "$m+n=2-5$",
+          "yanilgi": "isaret-degismedi"
+        },
+        {
+          "metin": "$m+n=2+5$",
+          "yanilgi": "kismi-isaret-degisimi"
+        },
+        {
+          "metin": "$m-n=2-5$",
+          "yanilgi": "kismi-isaret-degisimi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$-5$ terimi sağ tarafa geçerken işareti değişir: $+5$ olur.",
+        "$+n$ terimi sol tarafa geçerken işareti değişir: $-n$ olur.",
+        "Yeni eşitlik $m-n=2+5$ bulunur."
+      ]
+    },
+    {
+      "soru": "$16x$ sayısı $4x$ sayısının kaç katıdır?",
+      "secenekler": [
+        {
+          "metin": "$12$",
+          "yanilgi": "kat-islemi-hatasi"
+        },
+        {
+          "metin": "$64$",
+          "yanilgi": "kat-islemi-hatasi"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$\\frac{1}{4}$",
+          "yanilgi": "kat-islemi-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kaç katı olduğunu bulmak için bölme yaparız: $16x:4x$.",
+        "$x$'ler sadeleşir ve $16:4=4$ bulunur."
+      ]
+    },
+    {
+      "soru": "$3x+y=z-8$ eşitliğinde $y$ ve $z$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+      "secenekler": [
+        {
+          "metin": "$3x+z=-8+y$",
+          "yanilgi": "isaret-degismedi"
+        },
+        {
+          "metin": "$3x+z=-8-y$",
+          "yanilgi": "kismi-isaret-degisimi"
+        },
+        {
+          "metin": "$3x-z=-8+y$",
+          "yanilgi": "kismi-isaret-degisimi"
+        },
+        {
+          "metin": "$3x-z=-8-y$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$+y$ terimi sağ tarafa geçerken işareti değişir: $-y$ olur.",
+        "$+z$ terimi sol tarafa geçerken işareti değişir: $-z$ olur.",
+        "Yeni eşitlik $3x-z=-8-y$ bulunur."
+      ]
+    },
+    {
+      "soru": "$x-6=-2$ eşitliğini sağlayan $x$ değeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$-8$",
+          "yanilgi": "isaret-degismedi"
+        },
+        {
+          "metin": "$-4$",
+          "yanilgi": "sonuc-isareti-ters"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "sonuc-isareti-ters"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$-6$ terimini sağ tarafa geçirirken işareti değiştirelim: $x=-2+6$.",
+        "Hesaplayınca $x=4$ bulunur."
+      ]
+    },
+    {
+      "soru": "$-2x+7y-4$ ifadesi kaç terimlidir?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "terim-sayma-hatasi"
+        },
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "terim-sayma-hatasi"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "terim-sayma-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Terimler artı ya da eksi işaretleriyle ayrılır; işaret terimin parçasıdır.",
+        "Terimler: $-2x$, $+7y$, $-4$. Toplam 3 terim vardır."
+      ]
+    },
+    {
+      "soru": "$a-3=2b+c$ eşitliğinde $-3$ ve $c$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+      "secenekler": [
+        {
+          "metin": "$a+c=2b-3$",
+          "yanilgi": "isaret-degismedi"
+        },
+        {
+          "metin": "$a+c=2b+3$",
+          "yanilgi": "kismi-isaret-degisimi"
+        },
+        {
+          "metin": "$a-c=2b+3$"
+        },
+        {
+          "metin": "$a-c=2b-3$",
+          "yanilgi": "kismi-isaret-degisimi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$-3$ terimi sağ tarafa geçerken işareti değişir: $+3$ olur.",
+        "$+c$ terimi sol tarafa geçerken işareti değişir: $-c$ olur.",
+        "Yeni eşitlik $a-c=2b+3$ bulunur."
+      ]
+    },
+    {
+      "soru": "$15x$ sayısı $3x$ sayısının kaç katıdır?",
+      "secenekler": [
+        {
+          "metin": "$12$",
+          "yanilgi": "kat-islemi-hatasi"
+        },
+        {
+          "metin": "$45$",
+          "yanilgi": "kat-islemi-hatasi"
+        },
+        {
+          "metin": "$5$"
+        },
+        {
+          "metin": "$\\frac{1}{5}$",
+          "yanilgi": "kat-islemi-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kaç katı olduğunu bulmak için bölme yaparız: $15x:3x$.",
+        "$x$'ler sadeleşir ve $15:3=5$ bulunur."
+      ]
+    },
+    {
+      "soru": "$2m-n=5+x$ eşitliğinde $-n$ ve $5$ terimlerini karşı tarafa geçirirsek hangi eşitlik elde edilir?",
+      "secenekler": [
+        {
+          "metin": "$2m+5=x-n$",
+          "yanilgi": "isaret-degismedi"
+        },
+        {
+          "metin": "$2m-5=x+n$"
+        },
+        {
+          "metin": "$2m+5=x+n$",
+          "yanilgi": "kismi-isaret-degisimi"
+        },
+        {
+          "metin": "$2m-5=x-n$",
+          "yanilgi": "kismi-isaret-degisimi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$-n$ terimi sağ tarafa geçerken işareti değişir: $+n$ olur.",
+        "$+5$ terimi sol tarafa geçerken işareti değişir: $-5$ olur.",
+        "Yeni eşitlik $2m-5=x+n$ bulunur."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

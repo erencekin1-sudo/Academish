@@ -1,0 +1,367 @@
+{
+  "id": "us-alma",
+  "ad": "Üs alma ve taban işareti",
+  "onkosullar": [
+    "carpma-bolme-isaret-kurali"
+  ],
+  "ozet": "$a^n$, $a$'nın kendisiyle $n$ kez çarpılmasıdır; taban ile üs çarpılmaz: $2^4=2\\cdot2\\cdot2\\cdot2=16$, $2\\cdot4$ değil.\nParantezli negatif tabanda üs çiftse sonuç pozitif, tekse negatiftir: $(-2)^4=16$, $(-2)^3=-8$.\nParantezsiz $-2^4$ ifadesinde taban $2$'dir: $-2^4=-(2^4)=-16$.",
+  "anlatim": [
+    {
+      "baslik": "Üslü ifade nedir?",
+      "metin": "Aynı sayının tekrar tekrar çarpılmasını kısa yazmak için üs kullanırız. $a^n$ ifadesinde $a$ taban, $n$ üstür; taban, üs adedi kadar yan yana yazılıp çarpılır. Bu bir çarpma işlemi değildir: $2^4$ için $2\\cdot4$ değil, $2\\cdot2\\cdot2\\cdot2$ yapılır.",
+      "ornek": "$2^4=2\\cdot2\\cdot2\\cdot2=16$; $a^3=a\\cdot a\\cdot a$."
+    },
+    {
+      "baslik": "Negatif taban: parantez önemli",
+      "metin": "Parantezli negatif tabanda ($(-3)^n$) taban $-3$'tür. Üs çiftse eksiler ikişer ikişer götürülür ve sonuç pozitif, üs tekse sonuç negatif olur.",
+      "ornek": "$(-3)^4=81$ ve $(-3)^3=-27$."
+    },
+    {
+      "baslik": "Parantezsiz eksi",
+      "metin": "$-3^4$ yazıldığında taban yalnızca $3$'tür; eksi işareti üssün dışında kalır. Önce üs alınır, sonra eksi yazılır: $-3^4=-(3\\cdot3\\cdot3\\cdot3)=-81$. $(-3)^4$ ile $-3^4$ aynı değildir.",
+      "ornek": "$(-2)^4=16$, ama $-2^4=-16$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$5^3$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Taban $5$, üs $3$: $5$ üç kez çarpılır.",
+        "$5\\cdot5\\cdot5=125$."
+      ],
+      "cevap": "$125$"
+    },
+    {
+      "soru": "$(-4)^3$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Taban $-4$ (parantez içinde), üs $3$ tek: sonuç negatif.",
+        "$4^3=64$ olduğundan sonuç $-64$ bulunur."
+      ],
+      "cevap": "$-64$"
+    },
+    {
+      "soru": "$-4^2$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Taban yalnızca $4$; önce üs alınır: $4^2=16$.",
+        "Başındaki eksi yazılır: $-16$."
+      ],
+      "cevap": "$-16$"
+    },
+    {
+      "soru": "$(-2)^2+(-1)^3$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "$(-2)^2=4$ (üs çift) ve $(-1)^3=-1$ (üs tek).",
+        "Toplam $4+(-1)=3$."
+      ],
+      "cevap": "$3$"
+    }
+  ],
+  "ipuclari": [
+    "Önce tabanın ne olduğuna bak: parantezin içinde mi, dışında mı? Taban negatifse ve parantez içindeyse üs çiftse $+$, tekse $-$ yaz.",
+    "Üs, çarpma değildir: $a^n$ için tabanı $n$ kez yaz ve çarp; $a\\cdot n$ yapma."
+  ],
+  "yanilgilar": [
+    {
+      "id": "taban-ile-us-carpma",
+      "ad": "Taban ile üssü çarpmak ya da toplamak",
+      "neden": "$a^n$ için tabanın kendisiyle $n$ kez çarpılması yerine $a\\cdot n$ (ya da $a+n$) hesaplanmış.",
+      "hatirlatma": "$a^n=a\\cdot a\\cdots a$ ($n$ tane $a$). Örneğin $2^4=16$, $2\\cdot4=8$ değil."
+    },
+    {
+      "id": "us-isaret-hatasi",
+      "ad": "Negatif tabanda üssün tek/çift olmasını gözetmemek",
+      "neden": "Parantezli negatif tabanda sonucun işareti üsse göre değil de yanlış seçilmiş.",
+      "hatirlatma": "$(-a)^n$ için üs çiftse sonuç pozitif, tekse negatiftir."
+    },
+    {
+      "id": "parantez-hatasi",
+      "ad": "Parantezli ve parantezsiz eksiyi karıştırmak",
+      "neden": "$-a^n$ ifadesinde eksi işareti tabana dahil edilmiş ya da $(-a)^n$ ifadesinde parantez yok sayılmış.",
+      "hatirlatma": "$-3^2=-9$ (taban $3$), $(-3)^2=9$ (taban $-3$). Parantez tabanı belirler."
+    },
+    {
+      "id": "taban-us-yer-degisimi",
+      "ad": "Taban ile üssü yer değiştirmek",
+      "neden": "$a^n$ yerine $n^a$ hesaplanmış.",
+      "hatirlatma": "Alttaki (büyük yazılan) sayı tabandır, üstteki küçük sayı üstür: $2^5=32$, $5^2=25$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$3^{4}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$12$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$64$",
+          "yanilgi": "taban-us-yer-degisimi"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$81$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$3^{4}$, $3$ sayısının kendisiyle $4$ kez çarpılması demektir.",
+        "$3^{4}=81$ bulunur."
+      ]
+    },
+    {
+      "soru": "$(-2)^{5}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-32$"
+        },
+        {
+          "metin": "$32$",
+          "yanilgi": "us-isaret-hatasi"
+        },
+        {
+          "metin": "$-10$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "taban-ile-us-carpma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$(-2)^{5}$, $(-2)$ sayısının kendisiyle $5$ kez çarpılması demektir.",
+        "Taban negatif: üs tek olduğundan sonuç negatif olur. $2^{5}=32$, yani sonuç $-32$."
+      ]
+    },
+    {
+      "soru": "$-3^{4}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$81$",
+          "yanilgi": "parantez-hatasi"
+        },
+        {
+          "metin": "$-12$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$-81$"
+        },
+        {
+          "metin": "$-64$",
+          "yanilgi": "taban-us-yer-degisimi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Üssün tabanı yalnızca $3$'dır; eksi işareti parantez içinde değil. Önce üs alınır: $3^{4}=81$.",
+        "Sonra başındaki eksi işareti yazılır: $-81$."
+      ]
+    },
+    {
+      "soru": "$(-3)^{4}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-81$",
+          "yanilgi": "us-isaret-hatasi"
+        },
+        {
+          "metin": "$-12$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$81$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$(-3)^{4}$, $(-3)$ sayısının kendisiyle $4$ kez çarpılması demektir.",
+        "Taban negatif: üs çift olduğundan sonuç pozitif olur. $3^{4}=81$, yani sonuç $81$."
+      ]
+    },
+    {
+      "soru": "$-2^{5}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-32$"
+        },
+        {
+          "metin": "$32$",
+          "yanilgi": "parantez-hatasi"
+        },
+        {
+          "metin": "$-10$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$-25$",
+          "yanilgi": "taban-us-yer-degisimi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Üssün tabanı yalnızca $2$'dır; eksi işareti parantez içinde değil. Önce üs alınır: $2^{5}=32$.",
+        "Sonra başındaki eksi işareti yazılır: $-32$."
+      ]
+    },
+    {
+      "soru": "$(-1)^{9}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$1$",
+          "yanilgi": "us-isaret-hatasi"
+        },
+        {
+          "metin": "$-1$"
+        },
+        {
+          "metin": "$-9$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "taban-ile-us-carpma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$(-1)^{9}$, $(-1)$ sayısının kendisiyle $9$ kez çarpılması demektir.",
+        "Taban negatif: üs tek olduğundan sonuç negatif olur. $1^{9}=1$, yani sonuç $-1$."
+      ]
+    },
+    {
+      "soru": "$3^2+(-2)^3$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$17$",
+          "yanilgi": "us-isaret-hatasi"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$1$"
+        },
+        {
+          "metin": "$-2$",
+          "yanilgi": "taban-ile-us-carpma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Üsleri ayrı ayrı alalım: $3^2=9$ ve $(-2)^3=-8$ (taban negatif, üs tek).",
+        "Toplayalım: $9+(-8)=1$."
+      ]
+    },
+    {
+      "soru": "$(-1)^7+(-1)^8$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "us-isaret-hatasi"
+        },
+        {
+          "metin": "$-2$",
+          "yanilgi": "us-isaret-hatasi"
+        },
+        {
+          "metin": "$0$"
+        },
+        {
+          "metin": "$-15$",
+          "yanilgi": "taban-ile-us-carpma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$-1$'in tek üssü $-1$, çift üssü $1$ verir: $(-1)^7=-1$ ve $(-1)^8=1$.",
+        "Toplam $-1+1=0$ bulunur."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{(-2)^4}{4^2}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-1$",
+          "yanilgi": "us-isaret-hatasi"
+        },
+        {
+          "metin": "$1$"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$-\\dfrac{1}{2}$",
+          "yanilgi": "taban-ile-us-carpma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Pay: $(-2)^4=16$ (taban negatif, üs çift, sonuç pozitif). Payda: $4^2=16$.",
+        "$\\frac{16}{16}=1$ bulunur."
+      ]
+    },
+    {
+      "soru": "$(-2)^3\\cdot 3^2$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-72$"
+        },
+        {
+          "metin": "$72$",
+          "yanilgi": "us-isaret-hatasi"
+        },
+        {
+          "metin": "$-36$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$-48$",
+          "yanilgi": "taban-ile-us-carpma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$(-2)^3=-8$ ve $3^2=9$.",
+        "Çarpım $-8\\cdot 9=-72$ olur."
+      ]
+    },
+    {
+      "soru": "$-(-3)^2$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "parantez-hatasi"
+        },
+        {
+          "metin": "$-6$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "taban-ile-us-carpma"
+        },
+        {
+          "metin": "$-9$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Önce parantezli üs alınır: $(-3)^2=9$ (taban negatif, üs çift).",
+        "Başındaki eksi işareti yazılır: $-9$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}
