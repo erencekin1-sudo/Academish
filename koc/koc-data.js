@@ -719,7 +719,7 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "Çift ve tek sayılar",
-          "metin": "$2$'ye kalansız bölünen tam sayılar çifttir ve $2n$ biçiminde yazılır ($n$ bir tam sayı). $2$'ye bölündüğünde $1$ kalanı veren sayılar tektir: $2n+1$ (ya da $2n-1$). Pozitif bir sayının tek mi çift mi olduğunu son basamağı söyler. $0$ çifttir; negatif sayılar da tek ya da çift olabilir.",
+          "metin": "$2$'ye kalansız bölünen tam sayılar çifttir ve $2n$ biçiminde yazılır ($n$ bir tam sayı). $2$'ye bölündüğünde $1$ kalanı veren sayılar tektir: $2n+1$ (ya da $2n-1$). Bir tam sayının tek mi çift mi olduğunu son basamağı söyler; bu negatif sayılar için de geçerlidir. $0$ çifttir; negatif sayılar da tek ya da çift olabilir.",
           "ornek": "$-14 = 2 \\cdot (-7)$ çifttir; $-9 = 2 \\cdot (-5) + 1$ tektir."
         },
         {
@@ -965,7 +965,7 @@ window.AGS_KOC_DATA = {
             },
             {
               "metin": "$p - q$ çifttir.",
-              "yanilgi": "toplama-kurali"
+              "yanilgi": "iki-asal-degil"
             }
           ],
           "dogru": 1,
@@ -1080,7 +1080,7 @@ window.AGS_KOC_DATA = {
           ]
         },
         {
-          "soru": "$x$ ve $y$ pozitif tam sayılar ve $3x + 2y = 25$ ise aşağıdakilerden hangisi kesinlikle doğrudur?",
+          "soru": "Bir kırtasiyede tanesi $5$ TL olan kalemlerden $x$ tane, tanesi $4$ TL olan defterlerden $y$ tane alınıp toplam $47$ TL ödeniyor ($x$ ve $y$ pozitif tam sayılar). Aşağıdakilerden hangisi kesinlikle doğrudur?",
           "secenekler": [
             {
               "metin": "$x$ çifttir.",
@@ -1094,14 +1094,14 @@ window.AGS_KOC_DATA = {
               "yanilgi": "ornek-yeterli"
             },
             {
-              "metin": "$x$ asaldır.",
+              "metin": "$x + y$ tektir.",
               "yanilgi": "ornek-yeterli"
             }
           ],
           "dogru": 1,
           "cozum": [
-            "$2y$ çift, $25$ tek olduğundan $3x$ tek olmalıdır; $3$ tek olduğu için bu ancak $x$ tek ise olur.",
-            "Çözümler: $(x, y) = (1, 11), (3, 8), (5, 5), (7, 2)$. $y = 8$ çift, $x = 1$ asal değil; bu iki seçenek kesin değildir.",
+            "Denklem $5x + 4y = 47$. $4y$ çift, $47$ tek olduğundan $5x$ tek olmalıdır; $5$ tek olduğu için bu ancak $x$ tek ise olur.",
+            "Çözümler: $(x, y) = (3, 8)$ ve $(7, 3)$. $(3, 8)$'de $y$ çift, $(7, 3)$'te $x + y = 10$ çift; bu iki seçenek kesin değildir.",
             "Cevap: $x$ tektir."
           ]
         },
@@ -1169,7 +1169,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Hazır toplamlar",
-          "metin": "Çok kullanılan üç toplam: $1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$; ilk $n$ çift sayının toplamı $2 + 4 + \\dots + 2n = n(n+1)$; ilk $n$ tek sayının toplamı $1 + 3 + \\dots + (2n-1) = n^{2}$. Bu formüllerdeki $n$ son terim değil, terim sayısıdır.",
+          "metin": "Çok kullanılan üç toplam: $1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$; ilk $n$ çift sayının toplamı $2 + 4 + \\dots + 2n = n(n+1)$; ilk $n$ tek sayının toplamı $1 + 3 + \\dots + (2n-1) = n^{2}$. Bu formüllerde $n$ her zaman terim sayısıdır; yalnızca $1 + 2 + \\dots + n$ toplamında son terimle aynı sayıdır.",
           "ornek": "$1 + 3 + \\dots + 19$: $10$ terim var, toplam $10^{2} = 100$."
         }
       ],
@@ -1212,14 +1212,14 @@ window.AGS_KOC_DATA = {
       ],
       "ipuclari": [
         "Önce ne istendiğini belirle. Toplam verilip bir terim isteniyorsa toplamı terim sayısına böl, ortadaki değeri bul ve oradan istenen uca adım adım (ardışık çift ve teklerde ikişer) git. Terim sayısı ya da toplam isteniyorsa önce $\\frac{\\text{son} - \\text{ilk}}{\\text{fark}} + 1$ ile terim sayısını bul.",
-        "Terim sayısında üç adımı unutma: son ile ilk terimin farkını al, ortak farka böl, $1$ ekle. Hazır formüllerde $n$'nin son terim değil terim sayısı olduğunu kontrol et."
+        "Terim sayısında üç adımı unutma: son ile ilk terimin farkını al, ortak farka böl, $1$ ekle. Hazır formüllerde $n$'nin terim sayısı olduğunu kontrol et; çift ve tek sayı toplamlarında bu sayı son terimle aynı değildir."
       ],
       "yanilgilar": [
         {
           "id": "ardisik-fark",
-          "ad": "Ardışık çift ya da tek sayıları birer artırmak",
-          "neden": "Ardışık çift veya tek sayılar $n, n+1, n+2$ diye yazılmış ya da ortadan uçlara birer adımla gidilmiş.",
-          "hatirlatma": "Ardışık çift sayılar da ardışık tek sayılar da ikişer artar: $n, n+2, n+4, \\dots$"
+          "ad": "Ardışık sayılarda adım büyüklüğünü karıştırmak",
+          "neden": "Adım yanlış alınmış: ardışık çift veya tek sayılar $n, n+1, n+2$ diye birer birer ilerletilmiş ya da düz ardışık tam sayılarda ortadan uçlara ikişer adımla gidilmiş.",
+          "hatirlatma": "Düz ardışık tam sayılarda adım $1$'dir ($n, n+1, n+2$); ardışık çift ya da tek sayılarda adım $2$'dir ($n, n+2, n+4$)."
         },
         {
           "id": "ortanca-uc",
@@ -1249,7 +1249,7 @@ window.AGS_KOC_DATA = {
           "id": "son-terim-sayi",
           "ad": "Terim sayısını son terimden okumak",
           "neden": "Dizinin nereden başladığı ya da kaçar arttığı dikkate alınmadan terim sayısı son terim (veya son terim ÷ fark) sanılmış, toplam $1$'den başlıyormuş gibi hesaplanmış.",
-          "hatirlatma": "$2 + 4 + \\dots + 30$'da $15$ terim, $1 + 3 + \\dots + 49$'da $25$ terim vardır; terim sayısını formülle bul, son terimi $n$ yerine koyma."
+          "hatirlatma": "$2 + 4 + \\dots + 30$'da $15$ terim, $1 + 3 + \\dots + 49$'da $25$ terim vardır; terim sayısını formülle bul; çift ve tek sayı toplamlarında son terimi $n$ yerine koyma."
         },
         {
           "id": "formul-karisik",
@@ -1474,29 +1474,29 @@ window.AGS_KOC_DATA = {
           ]
         },
         {
-          "soru": "Ardışık üç pozitif çift sayıdan en küçüğünün $3$ katı, en büyüğünden $36$ fazladır. En büyük sayı kaçtır?",
+          "soru": "Üç kardeşin yaşları ardışık çift sayılardır. En büyük kardeşin yaşının $3$ katı, diğer iki kardeşin yaşları toplamından $26$ fazladır. En küçük kardeş kaç yaşındadır?",
           "secenekler": [
             {
               "metin": "$21$",
               "yanilgi": "ardisik-fark"
             },
             {
-              "metin": "$24$"
+              "metin": "$16$"
             },
             {
-              "metin": "$20$",
+              "metin": "$18$",
               "yanilgi": "ortanca-uc"
             },
             {
-              "metin": "$22$",
+              "metin": "$20$",
               "yanilgi": "ortanca-uc"
             }
           ],
           "dogru": 1,
           "cozum": [
-            "Sayılar $n$, $n+2$, $n+4$ olsun. Koşul: $3n = (n + 4) + 36$.",
-            "$2n = 40$, $n = 20$; sayılar $20, 22, 24$.",
-            "Cevap: $24$."
+            "Yaşlar $n$, $n+2$, $n+4$ olsun. Koşul: $3(n + 4) = n + (n + 2) + 26$.",
+            "$3n + 12 = 2n + 28$, buradan $n = 16$; yaşlar $16, 18, 20$. Kontrol: $3 \\cdot 20 = 60$ ve $16 + 18 + 26 = 60$.",
+            "Cevap: $16$."
           ]
         },
         {
@@ -1594,7 +1594,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Sondaki sıfırlar",
-          "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı $5$ çarpanından her zaman fazla olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar.",
+          "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı en az $5$ çarpanı kadar ($n \\geq 2$ için daha fazla) olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar.",
           "ornek": "$80!$: $80 \\div 5 = 16$, $16 \\div 5 = 3$ (kalan atılır); toplam $16 + 3 = 19$ sıfır."
         }
       ],
@@ -1686,7 +1686,7 @@ window.AGS_KOC_DATA = {
           "id": "bes-katlari",
           "ad": "Sıfır sayısında yalnızca ilk bölmeyi almak",
           "neden": "$n \\div 5$ ile durulmuş; $25$, $125$ gibi sayıların taşıdığı ek $5$ çarpanları sayılmamış.",
-          "hatirlatma": "Bölüm $0$ olana kadar $5$'e bölmeye devam et ve bütün bölümleri topla: $137!$ için $27 + 5 + 1$."
+          "hatirlatma": "Bölüm $0$ olana kadar $5$'e bölmeye devam et ve bütün bölümleri topla: $131!$ için $26 + 5 + 1 = 32$."
         },
         {
           "id": "onlari-saymak",

@@ -6,7 +6,7 @@
   "anlatim": [
     {
       "baslik": "Çift ve tek sayılar",
-      "metin": "$2$'ye kalansız bölünen tam sayılar çifttir ve $2n$ biçiminde yazılır ($n$ bir tam sayı). $2$'ye bölündüğünde $1$ kalanı veren sayılar tektir: $2n+1$ (ya da $2n-1$). Pozitif bir sayının tek mi çift mi olduğunu son basamağı söyler. $0$ çifttir; negatif sayılar da tek ya da çift olabilir.",
+      "metin": "$2$'ye kalansız bölünen tam sayılar çifttir ve $2n$ biçiminde yazılır ($n$ bir tam sayı). $2$'ye bölündüğünde $1$ kalanı veren sayılar tektir: $2n+1$ (ya da $2n-1$). Bir tam sayının tek mi çift mi olduğunu son basamağı söyler; bu negatif sayılar için de geçerlidir. $0$ çifttir; negatif sayılar da tek ya da çift olabilir.",
       "ornek": "$-14 = 2 \\cdot (-7)$ çifttir; $-9 = 2 \\cdot (-5) + 1$ tektir."
     },
     {
@@ -198,7 +198,7 @@
         { "metin": "$p + q$ bir asal sayıdır.", "yanilgi": "ornek-yeterli" },
         { "metin": "$p$ ile $q$'dan biri $2$'dir." },
         { "metin": "$p \\cdot q$ tektir.", "yanilgi": "iki-asal-degil" },
-        { "metin": "$p - q$ çifttir.", "yanilgi": "toplama-kurali" }
+        { "metin": "$p - q$ çifttir.", "yanilgi": "iki-asal-degil" }
       ],
       "dogru": 1,
       "cozum": [
@@ -268,17 +268,17 @@
       ]
     },
     {
-      "soru": "$x$ ve $y$ pozitif tam sayılar ve $3x + 2y = 25$ ise aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "soru": "Bir kırtasiyede tanesi $5$ TL olan kalemlerden $x$ tane, tanesi $4$ TL olan defterlerden $y$ tane alınıp toplam $47$ TL ödeniyor ($x$ ve $y$ pozitif tam sayılar). Aşağıdakilerden hangisi kesinlikle doğrudur?",
       "secenekler": [
         { "metin": "$x$ çifttir.", "yanilgi": "carpim-kurali" },
         { "metin": "$x$ tektir." },
         { "metin": "$y$ tektir.", "yanilgi": "ornek-yeterli" },
-        { "metin": "$x$ asaldır.", "yanilgi": "ornek-yeterli" }
+        { "metin": "$x + y$ tektir.", "yanilgi": "ornek-yeterli" }
       ],
       "dogru": 1,
       "cozum": [
-        "$2y$ çift, $25$ tek olduğundan $3x$ tek olmalıdır; $3$ tek olduğu için bu ancak $x$ tek ise olur.",
-        "Çözümler: $(x, y) = (1, 11), (3, 8), (5, 5), (7, 2)$. $y = 8$ çift, $x = 1$ asal değil; bu iki seçenek kesin değildir.",
+        "Denklem $5x + 4y = 47$. $4y$ çift, $47$ tek olduğundan $5x$ tek olmalıdır; $5$ tek olduğu için bu ancak $x$ tek ise olur.",
+        "Çözümler: $(x, y) = (3, 8)$ ve $(7, 3)$. $(3, 8)$'de $y$ çift, $(7, 3)$'te $x + y = 10$ çift; bu iki seçenek kesin değildir.",
         "Cevap: $x$ tektir."
       ]
     },

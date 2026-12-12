@@ -31,7 +31,7 @@
     },
     {
       "baslik": "Hazır toplamlar",
-      "metin": "Çok kullanılan üç toplam: $1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$; ilk $n$ çift sayının toplamı $2 + 4 + \\dots + 2n = n(n+1)$; ilk $n$ tek sayının toplamı $1 + 3 + \\dots + (2n-1) = n^{2}$. Bu formüllerdeki $n$ son terim değil, terim sayısıdır.",
+      "metin": "Çok kullanılan üç toplam: $1 + 2 + \\dots + n = \\frac{n(n+1)}{2}$; ilk $n$ çift sayının toplamı $2 + 4 + \\dots + 2n = n(n+1)$; ilk $n$ tek sayının toplamı $1 + 3 + \\dots + (2n-1) = n^{2}$. Bu formüllerde $n$ her zaman terim sayısıdır; yalnızca $1 + 2 + \\dots + n$ toplamında son terimle aynı sayıdır.",
       "ornek": "$1 + 3 + \\dots + 19$: $10$ terim var, toplam $10^{2} = 100$."
     }
   ],
@@ -74,14 +74,14 @@
   ],
   "ipuclari": [
     "Önce ne istendiğini belirle. Toplam verilip bir terim isteniyorsa toplamı terim sayısına böl, ortadaki değeri bul ve oradan istenen uca adım adım (ardışık çift ve teklerde ikişer) git. Terim sayısı ya da toplam isteniyorsa önce $\\frac{\\text{son} - \\text{ilk}}{\\text{fark}} + 1$ ile terim sayısını bul.",
-    "Terim sayısında üç adımı unutma: son ile ilk terimin farkını al, ortak farka böl, $1$ ekle. Hazır formüllerde $n$'nin son terim değil terim sayısı olduğunu kontrol et."
+    "Terim sayısında üç adımı unutma: son ile ilk terimin farkını al, ortak farka böl, $1$ ekle. Hazır formüllerde $n$'nin terim sayısı olduğunu kontrol et; çift ve tek sayı toplamlarında bu sayı son terimle aynı değildir."
   ],
   "yanilgilar": [
     {
       "id": "ardisik-fark",
-      "ad": "Ardışık çift ya da tek sayıları birer artırmak",
-      "neden": "Ardışık çift veya tek sayılar $n, n+1, n+2$ diye yazılmış ya da ortadan uçlara birer adımla gidilmiş.",
-      "hatirlatma": "Ardışık çift sayılar da ardışık tek sayılar da ikişer artar: $n, n+2, n+4, \\dots$"
+      "ad": "Ardışık sayılarda adım büyüklüğünü karıştırmak",
+      "neden": "Adım yanlış alınmış: ardışık çift veya tek sayılar $n, n+1, n+2$ diye birer birer ilerletilmiş ya da düz ardışık tam sayılarda ortadan uçlara ikişer adımla gidilmiş.",
+      "hatirlatma": "Düz ardışık tam sayılarda adım $1$'dir ($n, n+1, n+2$); ardışık çift ya da tek sayılarda adım $2$'dir ($n, n+2, n+4$)."
     },
     {
       "id": "ortanca-uc",
@@ -111,7 +111,7 @@
       "id": "son-terim-sayi",
       "ad": "Terim sayısını son terimden okumak",
       "neden": "Dizinin nereden başladığı ya da kaçar arttığı dikkate alınmadan terim sayısı son terim (veya son terim ÷ fark) sanılmış, toplam $1$'den başlıyormuş gibi hesaplanmış.",
-      "hatirlatma": "$2 + 4 + \\dots + 30$'da $15$ terim, $1 + 3 + \\dots + 49$'da $25$ terim vardır; terim sayısını formülle bul, son terimi $n$ yerine koyma."
+      "hatirlatma": "$2 + 4 + \\dots + 30$'da $15$ terim, $1 + 3 + \\dots + 49$'da $25$ terim vardır; terim sayısını formülle bul; çift ve tek sayı toplamlarında son terimi $n$ yerine koyma."
     },
     {
       "id": "formul-karisik",
@@ -248,18 +248,18 @@
       ]
     },
     {
-      "soru": "Ardışık üç pozitif çift sayıdan en küçüğünün $3$ katı, en büyüğünden $36$ fazladır. En büyük sayı kaçtır?",
+      "soru": "Üç kardeşin yaşları ardışık çift sayılardır. En büyük kardeşin yaşının $3$ katı, diğer iki kardeşin yaşları toplamından $26$ fazladır. En küçük kardeş kaç yaşındadır?",
       "secenekler": [
         { "metin": "$21$", "yanilgi": "ardisik-fark" },
-        { "metin": "$24$" },
-        { "metin": "$20$", "yanilgi": "ortanca-uc" },
-        { "metin": "$22$", "yanilgi": "ortanca-uc" }
+        { "metin": "$16$" },
+        { "metin": "$18$", "yanilgi": "ortanca-uc" },
+        { "metin": "$20$", "yanilgi": "ortanca-uc" }
       ],
       "dogru": 1,
       "cozum": [
-        "Sayılar $n$, $n+2$, $n+4$ olsun. Koşul: $3n = (n + 4) + 36$.",
-        "$2n = 40$, $n = 20$; sayılar $20, 22, 24$.",
-        "Cevap: $24$."
+        "Yaşlar $n$, $n+2$, $n+4$ olsun. Koşul: $3(n + 4) = n + (n + 2) + 26$.",
+        "$3n + 12 = 2n + 28$, buradan $n = 16$; yaşlar $16, 18, 20$. Kontrol: $3 \\cdot 20 = 60$ ve $16 + 18 + 26 = 60$.",
+        "Cevap: $16$."
       ]
     },
     {

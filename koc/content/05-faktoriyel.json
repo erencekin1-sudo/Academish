@@ -36,7 +36,7 @@
     },
     {
       "baslik": "Sondaki sıfırlar",
-      "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı $5$ çarpanından her zaman fazla olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar.",
+      "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı en az $5$ çarpanı kadar ($n \\geq 2$ için daha fazla) olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar.",
       "ornek": "$80!$: $80 \\div 5 = 16$, $16 \\div 5 = 3$ (kalan atılır); toplam $16 + 3 = 19$ sıfır."
     }
   ],
@@ -128,7 +128,7 @@
       "id": "bes-katlari",
       "ad": "Sıfır sayısında yalnızca ilk bölmeyi almak",
       "neden": "$n \\div 5$ ile durulmuş; $25$, $125$ gibi sayıların taşıdığı ek $5$ çarpanları sayılmamış.",
-      "hatirlatma": "Bölüm $0$ olana kadar $5$'e bölmeye devam et ve bütün bölümleri topla: $137!$ için $27 + 5 + 1$."
+      "hatirlatma": "Bölüm $0$ olana kadar $5$'e bölmeye devam et ve bütün bölümleri topla: $131!$ için $26 + 5 + 1 = 32$."
     },
     {
       "id": "onlari-saymak",
