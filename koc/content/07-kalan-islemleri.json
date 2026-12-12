@@ -1,0 +1,414 @@
+{
+  "id": "kalan-islemleri",
+  "ad": "Kalanlarla toplama, çarpma ve kuvvet",
+  "onkosullar": [
+    "bolme-algoritmasi"
+  ],
+  "ozet": "Bölenler aynıysa kalanlarla işlem yapılabilir: $K$ ve $L$'nin $m$ ile bölümünden kalanlar $a$ ve $b$ ise $K+L$, $K-L$, $K\\cdot L$ ve $K^n$ için kalanlar sırasıyla $a+b$, $a-b$, $a\\cdot b$ ve $a^n$ sayılarının $m$ ile bölümünden kalandır.\nBulunan değer $m$'den büyükse tekrar $m$ ile bölünür; negatifse $m$'nin katı eklenip pozitif yapılır.\nKatsayılar ve sabit terimler de kalanla işlenir.",
+  "anlatim": [
+    {
+      "baslik": "Kalanlarla işlem",
+      "metin": "$K=mp+a$ ve $L=mq+b$ biçimindeki sayılarda $m$'nin katları işlemi etkilemez. Bu yüzden toplamda, çarpımda ve kuvvette yalnızca kalanları işleme sokarız; en sonda sonucun $m$ ile bölümünden kalanı alırız.",
+      "ornek": "$K$ ve $L$'nin $8$ ile bölümünden kalanlar $6$ ve $5$ ise $K+L$'nin kalanı $6+5=11$'in kalanı olan $3$'tür."
+    },
+    {
+      "baslik": "Çarpım ve kuvvet",
+      "metin": "Çarpımda kalanlar çarpılır, kuvvette kalanın kuvveti alınır; ardından $m$ ile bölümünden kalan bulunur. Kuvvette üs ile kalan çarpılmaz: $K^n$ için $a^n$ hesaplanır.",
+      "ornek": "$K$'nin $7$ ile kalanı $4$ ise $K^2$ için $4^2=16$, $16=7\\cdot2+2$; kalan $2$."
+    },
+    {
+      "baslik": "Çıkarma ve negatif kalan",
+      "metin": "Fark negatif çıkarsa kalan olamaz; bölenin katını ekleyerek ilk kez pozitif yaparız. Kalan her zaman $0$ ile $m-1$ arasındadır.",
+      "ornek": "$2-7=-5$ ise $8$ ile bölümünden kalan $-5+8=3$."
+    },
+    {
+      "baslik": "İfadelerde katsayılar",
+      "metin": "$2K+3L$ gibi ifadelerde katsayılar da kalanla çarpılır: $2a+3b$ hesaplanır ve $m$ ile bölümünden kalan alınır. Sabit terimler olduğu gibi eklenir.",
+      "ornek": "$K$'nin $5$ ile kalanı $3$ ise $2K+1$ için $2\\cdot3+1=7$ ve $7$'nin $5$ ile kalanı $2$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$K$ ve $L$ sayılarının $5$ ile bölümünden kalanlar $3$ ve $4$'tür. $K+L$ sayısının $5$ ile bölümünden kalan kaçtır?",
+      "adimlar": [
+        "Kalanları toplayalım: $3+4=7$.",
+        "$7$'yi $5$ ile bölünce kalan $2$."
+      ],
+      "cevap": "$2$"
+    },
+    {
+      "soru": "$K$ ve $L$ sayılarının $8$ ile bölümünden kalanlar $3$ ve $6$'dır. $K\\cdot L$ sayısının $8$ ile bölümünden kalan kaçtır?",
+      "adimlar": [
+        "Kalanları çarpalım: $3\\cdot6=18$.",
+        "$18=8\\cdot2+2$; kalan $2$."
+      ],
+      "cevap": "$2$"
+    },
+    {
+      "soru": "$K$ sayısının $6$ ile bölümünden kalan $2$ ise $K^3$ sayısının $6$ ile bölümünden kalan kaçtır?",
+      "adimlar": [
+        "$2^3=8$.",
+        "$8=6\\cdot1+2$; kalan $2$."
+      ],
+      "cevap": "$2$"
+    },
+    {
+      "soru": "$K$ ve $L$ sayılarının $9$ ile bölümünden kalanlar $2$ ve $5$'tir. $K-L$ sayısı (bir doğal sayı olmak üzere) $9$ ile bölünürse kalan kaçtır?",
+      "adimlar": [
+        "$2-5=-3$ negatif.",
+        "$-3+9=6$; kalan $6$."
+      ],
+      "cevap": "$6$"
+    }
+  ],
+  "ipuclari": [
+    "Önce kalanlarla işlemi yap, sonra bulduğun sayıyı bölenle böl ve kalanı al; negatifse bölenin katını ekle.",
+    "Kuvvette üs ile kalan çarpılmaz; kalanın kuvvetini al. Katsayılı ifadelerde katsayıyı kalanla çarp."
+  ],
+  "yanilgilar": [
+    {
+      "id": "kalan-indirgememe",
+      "ad": "Bulunan değeri tekrar bölmemek",
+      "neden": "Kalanlarla yapılan işlemin sonucu bölenden büyük çıktığı halde kalan olarak yazılmış.",
+      "hatirlatma": "Kalan bölenden küçük olmalı: $9$, $7$ ile bölününce kalan $2$ olur."
+    },
+    {
+      "id": "islem-karistirma",
+      "ad": "İşlemi karıştırmak",
+      "neden": "Toplama yerine çarpma (ya da çarpma yerine toplama) yapılmış.",
+      "hatirlatma": "İfadede hangi işlem varsa kalanlara da o işlem uygulanır."
+    },
+    {
+      "id": "negatif-kalan",
+      "ad": "Negatif sonucu kalan olarak yazmak",
+      "neden": "Fark negatif çıkmış ve kalan olarak negatif sayı ya da mutlak değeri yazılmış.",
+      "hatirlatma": "Kalan negatif olamaz; bölenin katını ekle: $-3+7=4$."
+    },
+    {
+      "id": "sira-hatasi",
+      "ad": "Çıkarmada sırayı ters almak",
+      "neden": "Çıkarma ters sırada yapılmış.",
+      "hatirlatma": "$a-b$ ile $b-a$ aynı değildir; ifadedeki sırayı koru."
+    },
+    {
+      "id": "us-yerine-carpma",
+      "ad": "Üssü kalanla çarpmak",
+      "neden": "$K^n$ için $a^n$ yerine $n\\cdot a$ hesaplanmış.",
+      "hatirlatma": "$K^n$'in kalanı için $a^n$ hesaplanır: $8^2=64$, $8\\cdot2=16$ değil."
+    },
+    {
+      "id": "us-almayi-atlama",
+      "ad": "Üssü almayı unutmak",
+      "neden": "Üs hesaba katılmadan yalnızca kalan yazılmış.",
+      "hatirlatma": "$K^2$ için kalanın karesi alınır."
+    },
+    {
+      "id": "katsayiyi-atlama",
+      "ad": "Katsayıyı hesaba katmamak",
+      "neden": "$2K$ ve $3L$ ifadelerindeki katsayılar kalanla çarpılmamış.",
+      "hatirlatma": "$2K+3L$ için $2a+3b$ hesaplanır."
+    },
+    {
+      "id": "sabiti-unutma",
+      "ad": "Sabit terimi unutmak",
+      "neden": "İfadedeki $+1$ gibi sabit terim eklenmemiş.",
+      "hatirlatma": "Sabit terimler de kalan hesabına girer: $2a+1$."
+    },
+    {
+      "id": "kalani-yanlis-kullanma",
+      "ad": "Kalanı yanlış işleme sokmak",
+      "neden": "İstenen kalana ulaşmak için bölenin katına yanlış değer eklenmiş ya da kalan çıkarılmış.",
+      "hatirlatma": "$13k+5$ biçimindeki sayılarda $k$ değerini deneyerek ilk uygun sayıyı bul."
+    },
+    {
+      "id": "kalan-sinir-hatasi",
+      "ad": "Sınır koşulunu atlamak",
+      "neden": "Sayının üç basamaklı olması ya da kalanın bölenden küçük olması koşulu uygulanmamış.",
+      "hatirlatma": "Üç basamaklı en küçük sayı $100$'dür; kalan koşulunu sağlayan ilk sayıyı bul."
+    },
+    {
+      "id": "en-kucuk-secme",
+      "ad": "Sonraki değeri seçmek",
+      "neden": "Koşulu sağlayan ilk sayı yerine daha sonraki bir değer alınmış.",
+      "hatirlatma": "En küçük değer için $100$'den başlayarak ilk uygun sayıyı bul."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$K$ sayısının $7$ ile bölümünden kalan $5$, $L$ sayısının $7$ ile bölümünden kalan $4$'tür. $K+L$ sayısının $7$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$K$'nin kalanı $5$, $L$'nin kalanı $4$ olduğundan işlem kalanlarla yapılabilir: $(5)+(4)=9$.",
+        "Bulunan değer bölenden büyük; tekrar $7$ ile bölüp kalanı alırız: kalan $2$."
+      ]
+    },
+    {
+      "soru": "$K$ sayısının $7$ ile bölümünden kalan $3$, $L$ sayısının $7$ ile bölümünden kalan $6$'dır. $K-L$ sayısı (bir doğal sayı olmak üzere) $7$ ile bölündüğünde kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-3$",
+          "yanilgi": "negatif-kalan"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "sira-hatasi"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$K$'nin kalanı $3$, $L$'nin kalanı $6$ olduğundan işlem kalanlarla yapılabilir: $(3)-(6)=-3$.",
+        "Bulunan değer negatif; bölenin katını ekleyerek pozitif yaparız: kalan $4$."
+      ]
+    },
+    {
+      "soru": "$K$ sayısının $9$ ile bölümünden kalan $5$, $L$ sayısının $9$ ile bölümünden kalan $7$'dir. $K\\cdot L$ sayısının $9$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$35$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$K$'nin kalanı $5$, $L$'nin kalanı $7$ olduğundan işlem kalanlarla yapılabilir: $(5)\\cdot (7)=35$.",
+        "Bulunan değer bölenden büyük; tekrar $9$ ile bölüp kalanı alırız: kalan $8$."
+      ]
+    },
+    {
+      "soru": "$K$ sayısının $11$ ile bölümünden kalan $8$'dir. $K^2$ sayısının $11$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$64$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "us-yerine-carpma"
+        },
+        {
+          "metin": "$9$"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "us-almayi-atlama"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$K$'nin kalanı $8$ olduğundan işlem kalanlarla yapılabilir: $(8)^2=64$.",
+        "Bulunan değer bölenden büyük; tekrar $11$ ile bölüp kalanı alırız: kalan $9$."
+      ]
+    },
+    {
+      "soru": "$K$ doğal sayısının $11$ ile bölümünden kalan $8$'dir. $K^2+2K+1$ sayısının $11$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$81$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "us-yerine-carpma"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "us-almayi-atlama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$K$'nin kalanı $8$ olduğundan işlem kalanlarla yapılabilir: $(8)^2+2(8)+1=81$.",
+        "Bulunan değer bölenden büyük; tekrar $11$ ile bölüp kalanı alırız: kalan $4$."
+      ]
+    },
+    {
+      "soru": "$K$ sayısının $8$ ile bölümünden kalan $6$, $L$ sayısının $8$ ile bölümünden kalan $5$'tir. $K\\cdot L+L^2$ sayısının $8$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$"
+        },
+        {
+          "metin": "$55$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "us-yerine-carpma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$K$'nin kalanı $6$, $L$'nin kalanı $5$ olduğundan işlem kalanlarla yapılabilir: $(6)\\cdot (5)+(5)^2=55$.",
+        "Bulunan değer bölenden büyük; tekrar $8$ ile bölüp kalanı alırız: kalan $7$."
+      ]
+    },
+    {
+      "soru": "$K$ sayısının $5$ ile bölümünden kalan $3$'tür. $K^3$ sayısının $5$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$27$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "us-yerine-carpma"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "us-almayi-atlama"
+        },
+        {
+          "metin": "$2$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$K$'nin kalanı $3$ olduğundan işlem kalanlarla yapılabilir: $(3)^3=27$.",
+        "Bulunan değer bölenden büyük; tekrar $5$ ile bölüp kalanı alırız: kalan $2$."
+      ]
+    },
+    {
+      "soru": "$K$ sayısının $9$ ile bölümünden kalan $4$, $L$ sayısının $9$ ile bölümünden kalan $5$'tir. $2K+3L$ sayısının $9$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$23$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "katsayiyi-atlama"
+        },
+        {
+          "metin": "$5$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$K$'nin kalanı $4$, $L$'nin kalanı $5$ olduğundan işlem kalanlarla yapılabilir: $2(4)+3(5)=23$.",
+        "Bulunan değer bölenden büyük; tekrar $9$ ile bölüp kalanı alırız: kalan $5$."
+      ]
+    },
+    {
+      "soru": "$K$ sayısının $6$ ile bölümünden kalan $1$, $L$ sayısının $6$ ile bölümünden kalan $4$'tür. $3K-2L$ sayısı (bir doğal sayı olmak üzere) $6$ ile bölündüğünde kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$1$"
+        },
+        {
+          "metin": "$-5$",
+          "yanilgi": "negatif-kalan"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "negatif-kalan"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "katsayiyi-atlama"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$K$'nin kalanı $1$, $L$'nin kalanı $4$ olduğundan işlem kalanlarla yapılabilir: $3(1)-2(4)=-5$.",
+        "Bulunan değer negatif; bölenin katını ekleyerek pozitif yaparız: kalan $1$."
+      ]
+    },
+    {
+      "soru": "$13$ ile bölümünden kalan $5$ olan en küçük üç basamaklı doğal sayı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$105$",
+          "yanilgi": "kalani-yanlis-kullanma"
+        },
+        {
+          "metin": "$100$",
+          "yanilgi": "kalan-sinir-hatasi"
+        },
+        {
+          "metin": "$122$",
+          "yanilgi": "en-kucuk-secme"
+        },
+        {
+          "metin": "$109$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$100:13$ işleminde kalan $9$'dur ($100=13\\cdot7+9$). Kalanı $5$ yapmak için $13-9+5=9$ ekleriz.",
+        "$100+9=109$ ve $109=13\\cdot8+5$."
+      ]
+    },
+    {
+      "soru": "$K$ sayısının $7$ ile bölümünden kalan $3$'tür. $2K+1$ sayısının $7$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$0$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "sabiti-unutma"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "katsayiyi-atlama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$K$'nin kalanı $3$ olduğundan işlem kalanlarla yapılabilir: $2(3)+1=7$.",
+        "Bulunan değer bölenden büyük; tekrar $7$ ile bölüp kalanı alırız: kalan $0$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

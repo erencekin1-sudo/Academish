@@ -1,0 +1,412 @@
+{
+  "id": "bolunebilme-11-ve-bilesik",
+  "ad": "11 ile ve bileşik sayılarla bölünebilme",
+  "onkosullar": [
+    "bolunebilme-3-9"
+  ],
+  "ozet": "$11$ ile bölünebilme: rakamlar sağdan sola $+,-,+,-,\\dots$ işaretlenir; toplam $0$ ya da $11$'in katıysa sayı $11$ ile bölünür. Toplam negatifse ilk kez pozitif olana kadar $11$ eklenir; bu, kalandır.\nAralarında asal iki sayıya bölünen sayı, çarpımlarına da bölünür: $6=2\\cdot3$, $12=3\\cdot4$, $15=3\\cdot5$, $18=2\\cdot9$, $20=4\\cdot5$, $36=4\\cdot9$, $45=5\\cdot9$.\nAralarında asal olmayan sayılar için bu geçerli değildir ($4$ ve $6$ ile bölünen sayı $24$'e bölünmeyebilir).",
+  "anlatim": [
+    {
+      "baslik": "11 ile bölünebilme",
+      "metin": "Rakamları sağdan sola doğru $+,-,+,-,\\dots$ işaretleyip toplarız. Elde edilen sayı $0$ ya da $11$'in katıysa sayı $11$ ile tam bölünür. Toplam negatif çıkarsa $11$'in katı eklenip ilk kez pozitif yapılan değer, toplam $11$'den büyükse $11$ ile bölümünden kalan, sayının $11$ ile bölümünden kalandır.",
+      "ornek": "$2025$: $(5+0)-(2+2)=1$; kalan $1$. $3014$: $(4+0)-(1+3)=0$; $11$ ile bölünür."
+    },
+    {
+      "baslik": "Bileşik sayılar",
+      "metin": "Bir sayı, aralarında asal iki sayıya ($p$ ve $q$) tam bölünüyorsa $p\\cdot q$ çarpımına da tam bölünür. $6$ için $2$ ve $3$, $12$ için $3$ ve $4$, $15$ için $3$ ve $5$, $18$ için $2$ ve $9$, $20$ için $4$ ve $5$, $36$ için $4$ ve $9$, $45$ için $5$ ve $9$ koşulları birlikte aranır.",
+      "ornek": "$\\overline{3a5}$ sayısı $15$ ile bölünüyorsa hem $3$ hem $5$ ile bölünmeli: son rakam $5$ ve $3+a+5$ $3$'ün katı."
+    },
+    {
+      "baslik": "Aralarında asal olmak şart",
+      "metin": "$4$ ile $6$ aralarında asal değildir (ortak böleni $2$). Bu yüzden $4$ ve $6$ ile bölünen bir sayının $24$ ile bölünmesi gerekmez; $12$ buna örnektir. Aralarında asal olmayan sayılarla çarpım kuralını kullanma.",
+      "ornek": "$12$, $4$ ve $6$ ile bölünür ama $24$ ile bölünmez."
+    },
+    {
+      "baslik": "Koşulları birleştirmek",
+      "metin": "Bileşik sayı sorularında her koşulu ayrı ayrı yaz, bilinmeyen rakamı her koşula göre belirle ve ortak değerleri al. \"Rakamları farklı\" gibi ek koşulları en sonda uygula.",
+      "ornek": "$\\overline{6a8b}$, $20$ ile bölünürse $b\\in\\{0,5\\}$ ve son iki basamak $8b$ $4$'ün katı: $b=0$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\overline{4a31}$ sayısı $11$ ile bölünüyorsa $a$ kaçtır?",
+      "adimlar": [
+        "Sağdan sola işaretler: $+1,-3,+a,-4$.",
+        "$(1+a)-(3+4)=a-6$; $11$'in katı için $a=6$."
+      ],
+      "cevap": "$6$"
+    },
+    {
+      "soru": "$\\overline{5a4}$ sayısı $6$ ile tam bölünüyorsa $a$ kaç farklı değer alabilir?",
+      "adimlar": [
+        "$2$ ile bölünür (son rakam $4$ çift). $3$ ile bölünmesi için $5+a+4=9+a$ $3$'ün katı: $a\\in\\{0,3,6,9\\}$.",
+        "$4$ farklı değer."
+      ],
+      "cevap": "$4$"
+    },
+    {
+      "soru": "$\\overline{7a0}$ sayısı $15$ ile bölünüyorsa $a$ kaç farklı değer alabilir?",
+      "adimlar": [
+        "Son rakam $0$ olduğundan $5$ ile bölünür. $3$ ile: $7+a$ $3$'ün katı: $a\\in\\{2,5,8\\}$.",
+        "$3$ değer."
+      ],
+      "cevap": "$3$"
+    },
+    {
+      "soru": "$2025$ sayısının $11$ ile bölümünden kalan kaçtır?",
+      "adimlar": [
+        "Sağdan sola: $(5+0)-(2+2)=1$.",
+        "Kalan $1$."
+      ],
+      "cevap": "$1$"
+    }
+  ],
+  "ipuclari": [
+    "$11$ için rakamları sağdan sola $+,-,+,-$ işaretle, toplamı bul; $0$ ya da $11$'in katı olmalı, negatifse $11$ ekle.",
+    "Bileşik sayıyı aralarında asal çarpanlarına ayır ($12=3\\cdot4$) ve her koşulu ayrı uygula; aralarında asal olmayanlarda çarpım kuralı geçerli değildir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "rakam-toplami-sanma",
+      "ad": "11 için rakamları işaretsiz toplamak",
+      "neden": "$11$ ile bölünebilme için dönüşümlü işaret yerine rakamların düz toplamına bakılmış.",
+      "hatirlatma": "$11$ için rakamlar $+,-,+,-$ biçiminde dönüşümlü toplanır."
+    },
+    {
+      "id": "bolunebilme-karistirma",
+      "ad": "Bölünebilme kurallarını karıştırmak",
+      "neden": "İstenen sayı yerine başka bir sayının (örneğin $9$, $6$, $10$) kuralı uygulanmış.",
+      "hatirlatma": "Hangi sayıyla bölünebilmenin sorulduğuna bak ve onun kuralını uygula."
+    },
+    {
+      "id": "son-iki-basamak-sanma",
+      "ad": "11 için yalnızca son iki basamağa bakmak",
+      "neden": "$4$ kuralındaki gibi son iki basamak $11$ için de kullanılmış.",
+      "hatirlatma": "$11$ için tüm rakamlar dönüşümlü işaretle toplanır."
+    },
+    {
+      "id": "kalan-karistirma",
+      "ad": "İstenen kalanı karıştırmak",
+      "neden": "Kalan koşulu yerine tam bölünme koşulu (ya da başka kalan) uygulanmış.",
+      "hatirlatma": "Dönüşümlü toplamın $11$ ile bölümünden kalan, sayının kalanına eşittir; istenen kalanla karşılaştır."
+    },
+    {
+      "id": "negatif-kalan",
+      "ad": "Negatif toplamı kalan sanmak",
+      "neden": "Dönüşümlü toplam negatif çıkınca $11$ eklenmeden değerlendirilmiş.",
+      "hatirlatma": "Kalan negatif olamaz; $11$'in katını ekleyerek pozitif yap: $-9+11=2$."
+    },
+    {
+      "id": "kosulu-uygulamama",
+      "ad": "Koşulu hiç uygulamamak",
+      "neden": "Bilinmeyen rakamlar için bölünebilme koşulu uygulanmadan tüm değerler sayılmış.",
+      "hatirlatma": "Önce bölünebilme koşulunu rakamlara çevir, yalnızca onu sağlayanları say."
+    },
+    {
+      "id": "kosul-eksik-vaka",
+      "ad": "Koşulu sağlayan durumlardan birini atlamak",
+      "neden": "Dönüşümlü toplamın $0$ olduğu durum alınmış, $11$ olduğu durum atlanmış (ya da tersi).",
+      "hatirlatma": "Dönüşümlü toplam $0$ ya da $11$'in katı (negatif de olabilir) olmalı; her durumu ayrı ayrı yaz."
+    },
+    {
+      "id": "gecerli-ifadeyi-reddetme",
+      "ad": "Doğru bir ifadeyi yanlış sanmak",
+      "neden": "\"Mutlaka bölünür\" cümlesindeki doğru ifadelerden biri yanlış sanılmış.",
+      "hatirlatma": "$4$ ve $6$ ile bölünen sayı, $\\text{EKOK}(4,6)=12$'ye, ortak bölenleri $2$ ve $3$'e her zaman bölünür; $24$'e bölünmesi gerekmez."
+    },
+    {
+      "id": "bilesik-kosul-eksik",
+      "ad": "Bileşik sayının koşullarından yalnızca birini uygulamak",
+      "neden": "$6,12,15,18,20,45$ gibi sayılar için gereken koşullardan biri atlanmış.",
+      "hatirlatma": "Aralarında asal iki çarpanın ikisi de aranır: $12$ için $3$ ve $4$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\overline{7a24}$ sayısı $11$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "rakam-toplami-sanma"
+        },
+        {
+          "metin": "$5$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "kalan-karistirma"
+        },
+        {
+          "metin": "$45$",
+          "yanilgi": "kosulu-uygulamama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$11$ ile bölünebilme: rakamlar sağdan sola $+,-,+,-$ işaretlenir ve toplam $0$ ya da $11$'in katı olmalıdır.",
+        "$(4+a)-(2+7)=a-5$; $11$'in katı için $a=5$.",
+        "Koşulu sağlayan değerler: $5$."
+      ]
+    },
+    {
+      "soru": "$\\overline{6a41}$ sayısının $11$ ile bölümünden kalan $2$ olduğuna göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "rakam-toplami-sanma"
+        },
+        {
+          "metin": "$0$"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "kalan-karistirma"
+        },
+        {
+          "metin": "$45$",
+          "yanilgi": "kosulu-uygulamama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İşaretli toplam: $(1+a)-(4+6)=a-9$.",
+        "Kalan $2$ için $a-9\\equiv2$ (mod $11$); negatifse $11$ eklenir. $a=0$ için $-9+11=2$.",
+        "Koşulu sağlayan değerler: $0$."
+      ]
+    },
+    {
+      "soru": "$\\overline{5a3b}$ dört basamaklı sayısı $6$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$50$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$33$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$11$",
+          "yanilgi": "bolunebilme-karistirma"
+        },
+        {
+          "metin": "$16$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$6$ ile bölünebilmek için sayı hem $2$ hem $3$ ile bölünmeli ($2$ ve $3$ aralarında asal).",
+        "$b$ çift ve $5+a+3+b$ $3$'ün katı olmalı.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(0,4), (1,0), (1,6), (2,2), (2,8), (3,4), (4,0), (4,6), (5,2), (5,8), (6,4), (7,0), (7,6), (8,2), (8,8), (9,4)$."
+      ]
+    },
+    {
+      "soru": "$\\overline{4a1b}$ dört basamaklı sayısı $12$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$6$"
+        },
+        {
+          "metin": "$33$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$16$",
+          "yanilgi": "bolunebilme-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$12=3\\cdot4$ ve $3$ ile $4$ aralarında asal: sayı hem $3$ hem $4$ ile bölünmeli.",
+        "Son iki basamak $1b$ sayısı $4$'ün katı olmalı; rakamlar toplamı $3$'ün katı olmalı.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(1,6), (2,2), (4,6), (5,2), (7,6), (8,2)$."
+      ]
+    },
+    {
+      "soru": "$\\overline{3a5b}$ dört basamaklı sayısı $15$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$33$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$6$"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "bolunebilme-karistirma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$15=3\\cdot5$ ve $3$ ile $5$ aralarında asal: sayı hem $3$ hem $5$ ile bölünmeli.",
+        "$b\\in\\{0,5\\}$ ve $3+a+5+b$ $3$'ün katı olmalı.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(1,0), (2,5), (4,0), (5,5), (7,0), (8,5)$."
+      ]
+    },
+    {
+      "soru": "$\\overline{8a2b}$ dört basamaklı sayısı $18$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$11$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$50$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$17$",
+          "yanilgi": "bolunebilme-karistirma"
+        },
+        {
+          "metin": "$6$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$18=2\\cdot9$ ve $2$ ile $9$ aralarında asal: sayı hem $2$ hem $9$ ile bölünmeli.",
+        "$b$ çift; $8+a+2+b$ toplamı $9$'un katı olmalı.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(0,8), (2,6), (4,4), (6,2), (8,0), (9,8)$."
+      ]
+    },
+    {
+      "soru": "$\\overline{2a4b}$ dört basamaklı sayısı $20$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$10$"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$30$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$100$",
+          "yanilgi": "kosulu-uygulamama"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$20=4\\cdot5$ ve $4$ ile $5$ aralarında asal: sayı hem $4$ hem $5$ ile bölünmeli.",
+        "$b\\in\\{0,5\\}$ ve son iki basamak $4b$ $4$'ün katı olmalı.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(0,0), (1,0), (2,0), (3,0), (4,0), (5,0), (6,0), (7,0), (8,0), (9,0)$."
+      ]
+    },
+    {
+      "soru": "$\\overline{3a7b}$ dört basamaklı sayısı $45$ ile tam bölünebildiğine göre $a+b$ toplamının alabileceği farklı değerlerin toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$25$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$105$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$40$",
+          "yanilgi": "bolunebilme-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$45=5\\cdot9$ ve $5$ ile $9$ aralarında asal: sayı hem $5$ hem $9$ ile bölünmeli.",
+        "$b\\in\\{0,5\\}$ ve rakamlar toplamı $3+a+7+b$ $9$'un katı olmalı.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(3,5), (8,0)$."
+      ]
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi $4$ ve $6$ ile tam bölünen bir sayının mutlaka bölüneceği sayı DEĞİLDİR?",
+      "secenekler": [
+        {
+          "metin": "$12$",
+          "yanilgi": "gecerli-ifadeyi-reddetme"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "gecerli-ifadeyi-reddetme"
+        },
+        {
+          "metin": "$24$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "gecerli-ifadeyi-reddetme"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$12$ sayısı hem $4$ hem $6$ ile tam bölünür, ama $24$ ile bölünmez: $12:24$ tam değildir.",
+        "$4$ ve $6$ aralarında asal değildir ($\\text{OBEB}=2$); bu yüzden çarpımları olan $24$ ile bölünebilme kesin değildir. $4$ ve $6$ ile bölünen sayı $12$'ye, $2$'ye ve $3$'e her zaman bölünür."
+      ]
+    },
+    {
+      "soru": "$\\overline{4A5B}$ rakamları birbirinden farklı dört basamaklı sayısının $5$ ile bölümünden kalan $2$, $9$ ile bölümünden kalan $1$ olduğuna göre $A$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$14$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "bilesik-kosul-eksik"
+        },
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "bolunebilme-karistirma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$5$ ile kalan $2$ ise $B=2$ ya da $B=7$.",
+        "$9$ ile kalan $1$: rakamlar toplamı $4+A+5+B=9+A+B$ ve $A+B$'nin $9$ ile kalanı $1$ olmalı: $A+B\\in\\{1,10\\}$. $B=2$ için $A=8$, $B=7$ için $A=3$ bulunur; rakamlar farklı mı diye kontrol edilir ($4852$ ve $4357$ uygundur). (rakamlar farklı).",
+        "Koşulu sağlayan $(A,B)$ çiftleri: $(3,7), (8,2)$."
+      ]
+    },
+    {
+      "soru": "$\\overline{5a1b}$ dört basamaklı sayısı $11$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$11$",
+          "yanilgi": "bolunebilme-karistirma"
+        },
+        {
+          "metin": "$9$"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "kosul-eksik-vaka"
+        },
+        {
+          "metin": "$100$",
+          "yanilgi": "kosulu-uygulamama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Sağdan sola işaretler $+,-,+,-$: $(b+a)-(1+5)=a+b-6$.",
+        "Bu toplam $0$ ya da $11$ olmalı: $a+b=6$ ya da $a+b=17$.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(0,6), (1,5), (2,4), (3,3), (4,2), (5,1), (6,0), (8,9), (9,8)$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

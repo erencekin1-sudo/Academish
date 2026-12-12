@@ -1,0 +1,409 @@
+{
+  "id": "bolunebilme-3-9",
+  "ad": "3 ve 9 ile bölünebilme",
+  "onkosullar": [
+    "bolunebilme-2-4-5-8-10"
+  ],
+  "ozet": "Rakamlar toplamı $3$'ün katıysa sayı $3$ ile, $9$'un katıysa $9$ ile tam bölünür.\nBir sayının $3$ ya da $9$ ile bölümünden kalan, rakamlar toplamının aynı sayıya bölümünden kalana eşittir.\n$9$ ile bölünen sayı $3$ ile de bölünür, ama $3$ ile bölünen sayı $9$ ile bölünmek zorunda değildir ($12$ gibi).\nBilinmeyen rakam sorularında önce rakamlar toplamını yaz, sonra koşulu uygula.",
+  "anlatim": [
+    {
+      "baslik": "Rakamlar toplamı kuralı",
+      "metin": "Rakamlarının toplamı $3$'ün katı olan sayı $3$ ile, $9$'un katı olan sayı $9$ ile tam bölünür. Bunun nedeni $10,100,1000,\\dots$ sayılarının hepsinin $9$ ile bölümünden $1$ kalmasıdır; her rakam kendi değeri kadar kalan bırakır.",
+      "ornek": "$738$: $7+3+8=18$, $18$ hem $3$'ün hem $9$'un katı; $738$ hem $3$ hem $9$ ile bölünür."
+    },
+    {
+      "baslik": "Kalanı bulmak",
+      "metin": "Sayıyı bölmeden de kalanı bulabiliriz: rakamlar toplamını yaz ve onun $3$ ya da $9$ ile bölümünden kalanı al. Toplam büyükse rakamlarını yeniden toplayabilirsin.",
+      "ornek": "$457$ için $4+5+7=16$ ve $16$'nın $3$ ile kalanı $1$; $457$ sayısının $3$ ile kalanı $1$."
+    },
+    {
+      "baslik": "3 ile 9'u karıştırma",
+      "metin": "$3$ ile bölünme koşulu daha geniştir: $9$'un katı olan her toplam $3$'ün de katıdır. Soruda hangisinin sorulduğuna dikkat et; $9$ sorulmuşsa toplam $9$'un katı olmalıdır.",
+      "ornek": "$12$: rakamlar toplamı $3$; $3$ ile bölünür, $9$ ile bölünmez."
+    },
+    {
+      "baslik": "Bilinmeyen rakamlı sayılar",
+      "metin": "Bilinmeyen rakamı $a$ olarak bırakıp rakamlar toplamını yazarız: örneğin $4+7+a+2=13+a$. Bu toplamın istenen sayının katı ya da istenen kalanı vermesini sağlayan $a$ değerlerini $0$-$9$ arasında bulur, ek koşulları uygularız.",
+      "ornek": "$\\overline{85a1}$ sayısı $3$ ile bölünüyorsa $14+a$ $3$'ün katı; $a=1,4,7$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\overline{52a}$ sayısı $3$ ile tam bölünebiliyorsa $a$ kaç farklı değer alabilir?",
+      "adimlar": [
+        "Rakamlar toplamı $5+2+a=7+a$; $3$'ün katı: $a\\in\\{2,5,8\\}$.",
+        "$3$ farklı değer."
+      ],
+      "cevap": "$3$"
+    },
+    {
+      "soru": "$\\overline{3a6}$ sayısı $9$ ile tam bölünebiliyorsa $a$ kaçtır?",
+      "adimlar": [
+        "Rakamlar toplamı $3+a+6=9+a$.",
+        "$9$'un katı olması için $a=0$ ya da $a=9$."
+      ],
+      "cevap": "$0$ ya da $9$"
+    },
+    {
+      "soru": "$482$ sayısının $9$ ile bölümünden kalan kaçtır?",
+      "adimlar": [
+        "Rakamlar toplamı $4+8+2=14$.",
+        "$14=9\\cdot1+5$; kalan $5$."
+      ],
+      "cevap": "$5$"
+    },
+    {
+      "soru": "$1478$ sayısının $3$ ile bölümünden kalan kaçtır?",
+      "adimlar": [
+        "Rakamlar toplamı $1+4+7+8=20$.",
+        "$20=3\\cdot6+2$; kalan $2$."
+      ],
+      "cevap": "$2$"
+    }
+  ],
+  "ipuclari": [
+    "Rakamlar toplamını yaz; $3$ için $3$'ün katı, $9$ için $9$'un katı olmalı; kalan istenirse toplamın aynı sayıya bölümünden kalanı al.",
+    "Bilinmeyen rakamı $0$-$9$ arasında dene; ilk rakam $0$ olamaz ve \"farklı rakam\" gibi ek koşulları en sonda uygula."
+  ],
+  "yanilgilar": [
+    {
+      "id": "3-9-karistirma",
+      "ad": "3 ile 9'u karıştırmak",
+      "neden": "$3$ sorulduğunda toplamın $9$'un katı, ya da $9$ sorulduğunda $3$'ün katı olması aranmış.",
+      "hatirlatma": "$3$ için rakamlar toplamı $3$'ün katı; $9$ için $9$'un katı."
+    },
+    {
+      "id": "kalan-karistirma",
+      "ad": "İstenen kalanı yanlış almak",
+      "neden": "Kalan $r$ koşulu yerine başka bir kalan ya da tam bölünme koşulu alınmış.",
+      "hatirlatma": "Rakamlar toplamının bölümünden kalan, sayının bölümünden kalanla aynıdır; istenen kalan buna eşit olmalı."
+    },
+    {
+      "id": "son-rakam-sanma",
+      "ad": "Yalnızca son rakama bakmak",
+      "neden": "$3$ ya da $9$ ile bölünebilme ya da kalan için yalnızca birler basamağı incelenmiş (kalan, son rakamla eşleştirilmiş).",
+      "hatirlatma": "$3$ ve $9$ için tüm rakamların toplamına bakılır."
+    },
+    {
+      "id": "bolunebilme-karistirma",
+      "ad": "Bölünebilme kurallarını karıştırmak",
+      "neden": "$3$ ya da $9$ kuralı yerine $2$, $4$, $5$ gibi birler basamağıyla ilgili kural uygulanmış.",
+      "hatirlatma": "$3$ ve $9$ için rakamlar toplamı; $2,5,10$ için birler basamağı."
+    },
+    {
+      "id": "farkli-sartini-atlama",
+      "ad": "\"Rakamları farklı\" koşulunu atlamak",
+      "neden": "Bilinmeyen rakamların birbirinden ve sayıdaki diğer rakamlardan farklı olması dikkate alınmamış.",
+      "hatirlatma": "Rakamlar farklıysa sayıdaki sabit rakamlar ve diğer bilinmeyen rakam dışlanır."
+    },
+    {
+      "id": "kalan-indirgememe",
+      "ad": "Rakamlar toplamını tekrar bölmemek",
+      "neden": "Bulunan sayı ($5167$, $21$, $10$ gibi) kalan olarak yazılmış; bölenle bölünüp kalan alınmamış.",
+      "hatirlatma": "Rakamlar toplamını bölenle böl ve kalanı al; kalan bölenden küçüktür."
+    },
+    {
+      "id": "rakam-toplami-isleme-hatasi",
+      "ad": "Rakamlar toplamını yanlış işlemek",
+      "neden": "Rakamlar toplanırken ya da kalan alınırken hesap hatası yapılmış.",
+      "hatirlatma": "Rakamları dikkatle topla, sonra bölenle böl."
+    },
+    {
+      "id": "kosulu-uygulamama",
+      "ad": "Koşulu hiç uygulamamak",
+      "neden": "Bilinmeyen rakamlar için bölünebilme koşulu uygulanmadan tüm değerler sayılmış.",
+      "hatirlatma": "Önce rakamlar toplamı koşulunu yaz, yalnızca onu sağlayanları say."
+    },
+    {
+      "id": "faktoriyel-hatasi",
+      "ad": "Faktöriyel değerlerini yanlış hesaplamak",
+      "neden": "Faktöriyel terimlerinden biri yanlış hesaplanmış.",
+      "hatirlatma": "$3!=6$, $5!=120$, $7!=5040$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\overline{47a2}$ sayısı $3$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "3-9-karistirma"
+        },
+        {
+          "metin": "$45$",
+          "yanilgi": "kosulu-uygulamama"
+        },
+        {
+          "metin": "$15$"
+        },
+        {
+          "metin": "$18$",
+          "yanilgi": "kalan-karistirma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$3$ ile bölünebilme: rakamlar toplamı $3$'ün katı olmalı.",
+        "$4+7+a+2=13+a$; $3$'ün katı olması için $a\\in\\{2,5,8\\}$.",
+        "Koşulu sağlayan değerler: $2, 5, 8$."
+      ]
+    },
+    {
+      "soru": "$\\overline{58a1}$ sayısı $9$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$12$",
+          "yanilgi": "3-9-karistirma"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "kalan-karistirma"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "kalan-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$9$ ile bölünebilme: rakamlar toplamı $9$'un katı olmalı.",
+        "$5+8+a+1=14+a$; $9$'un katı için $a=4$.",
+        "Koşulu sağlayan değerler: $4$."
+      ]
+    },
+    {
+      "soru": "$\\overline{6a24}$ sayısının $3$ ile bölümünden kalan $1$ olduğuna göre, $a$ rakamının alabileceği kaç farklı değer vardır?",
+      "secenekler": [
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "kalan-karistirma"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "3-9-karistirma"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "kosulu-uygulamama"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bir sayının $3$ ile bölümünden kalan, rakamlar toplamının $3$ ile bölümünden kalana eşittir.",
+        "$6+a+2+4=12+a$; $3$ ile kalan $1$ olması için $a\\in\\{1,4,7\\}$.",
+        "Koşulu sağlayan değerler: $1, 4, 7$."
+      ]
+    },
+    {
+      "soru": "$\\overline{3a5b}$ dört basamaklı sayısı $9$ ile tam bölünebildiğine göre $a+b$ toplamının alabileceği en büyük değer kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$16$",
+          "yanilgi": "3-9-karistirma"
+        },
+        {
+          "metin": "$11$",
+          "yanilgi": "kalan-karistirma"
+        },
+        {
+          "metin": "$18$",
+          "yanilgi": "son-rakam-sanma"
+        },
+        {
+          "metin": "$10$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Rakamlar toplamı $3+a+5+b=8+a+b$, $9$'un katı: $a+b=1,10$ olabilir.",
+        "$a+b$ en çok $10$ olabilir (bir sonraki ($19$) değeri $a+b\\leq18$ nedeniyle uygun değildir).",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(0,1), (1,0), (1,9), (2,8), (3,7), (4,6), (5,5), (6,4), (7,3), (8,2), (9,1)$."
+      ]
+    },
+    {
+      "soru": "$\\overline{2a1b}$ rakamları birbirinden farklı dört basamaklı bir sayıdır. Bu sayı $3$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$6$",
+          "yanilgi": "3-9-karistirma"
+        },
+        {
+          "metin": "$34$",
+          "yanilgi": "farkli-sartini-atlama"
+        },
+        {
+          "metin": "$20$"
+        },
+        {
+          "metin": "$18$",
+          "yanilgi": "kalan-karistirma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Rakamlar toplamı $3+a+b$ olmalı; $3$'ün katı olması için $a+b$ $3$'ün katı.",
+        "$a,b\\notin\\{2,1\\}$ ve $a\\neq b$ koşulunu da uygularız.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(0,3), (0,6), (0,9), (3,0), (3,6), (3,9), (4,5), (4,8), (5,4), (5,7), (6,0), (6,3), (6,9), (7,5), (7,8), (8,4), (8,7), (9,0), (9,3), (9,6)$."
+      ]
+    },
+    {
+      "soru": "$\\overline{14AAA}$ beş basamaklı sayısının $9$ ile bölümünden kalan $2$ olduğuna göre $A$ rakamının alabileceği değerlerin toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$15$"
+        },
+        {
+          "metin": "$45$",
+          "yanilgi": "3-9-karistirma"
+        },
+        {
+          "metin": "$18$",
+          "yanilgi": "kalan-karistirma"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "kalan-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kalan, rakamlar toplamının $9$ ile bölümünden kalana eşittir: $1+4+3A=5+3A$.",
+        "$5+3A$ sayısının $9$ ile kalanı $2$ olmalı; uygun $A$ değerleri bulunur.",
+        "Koşulu sağlayan değerler: $2, 5, 8$."
+      ]
+    },
+    {
+      "soru": "$1!+3!+5!+7!$ toplamının $9$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$5167$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "rakam-toplami-isleme-hatasi"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "faktoriyel-hatasi"
+        },
+        {
+          "metin": "$1$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$1!=1$, $3!=6$, $5!=120$, $7!=5040$. Toplam $5167$.",
+        "Rakamlar toplamı $5+1+6+7=19$; $19$'un $9$ ile kalanı $1$. Kalan $1$."
+      ]
+    },
+    {
+      "soru": "$361$ sayısının $3$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "rakam-toplami-isleme-hatasi"
+        },
+        {
+          "metin": "$1$"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "kalan-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Rakamlar toplamı $3+6+1=10$.",
+        "$10$'un $3$ ile bölümünden kalan $1$ olduğundan $361$'in kalanı $1$."
+      ]
+    },
+    {
+      "soru": "$7482$ sayısının $9$ ile bölümünden kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$21$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "son-rakam-sanma"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "kalan-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Rakamlar toplamı $7+4+8+2=21$.",
+        "$21=9\\cdot2+3$ olduğundan kalan $3$."
+      ]
+    },
+    {
+      "soru": "$\\overline{a4b}$ üç basamaklı sayısının $9$ ile bölümünden kalan $5$ olduğuna göre $a+b$ toplamı kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$6$",
+          "yanilgi": "3-9-karistirma"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "son-rakam-sanma"
+        },
+        {
+          "metin": "$18$",
+          "yanilgi": "kosulu-uygulamama"
+        },
+        {
+          "metin": "$2$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Rakamlar toplamı $a+4+b$; $9$ ile bölümünden kalan $5$ olmalı: $a+b\\in\\{1,10\\}$.",
+        "$a\\geq1$ olduğundan $a+b=1$ ($a=1,b=0$) ve $a+b=10$ mümkündür.",
+        "Koşulu sağlayan $(a,b)$ çiftleri: $(1,0), (1,9), (2,8), (3,7), (4,6), (5,5), (6,4), (7,3), (8,2), (9,1)$."
+      ]
+    },
+    {
+      "soru": "$1+2+3+\\dots+10$ toplamı $9$ ile bölündüğünde kalan kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$1$"
+        },
+        {
+          "metin": "$55$",
+          "yanilgi": "kalan-indirgememe"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "rakam-toplami-isleme-hatasi"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "kalan-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Toplam $55$ ($1+2+\\dots+10=\\frac{10\\cdot11}{2}$).",
+        "Rakamlar toplamı $5+5=10$, $10$'un $9$ ile kalanı $1$. Kalan $1$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

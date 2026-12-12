@@ -1,0 +1,433 @@
+{
+  "id": "bolme-algoritmasi",
+  "ad": "Bölme işlemi ve bölme algoritması",
+  "onkosullar": [
+    "tam-sayilar-toplama-cikarma",
+    "carpma-bolme-isaret-kurali"
+  ],
+  "ozet": "Bölme eşitliği: bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan, yani $A=B\\cdot C+K$ ($B\\neq0$).\nKalan her zaman bölenden küçüktür: $0\\leq K<B$; en büyük kalan $B-1$'dir.\n$K=0$ ise $A$, $B$'ye tam bölünür.\nBölünen bulunurken kalan unutulmaz; bölen ya da bölüm bulunurken önce kalan çıkarılır.",
+  "anlatim": [
+    {
+      "baslik": "Bölme eşitliği",
+      "metin": "Bir bölme işleminde bölünen $A$, bölen $B$, bölüm $C$ ve kalan $K$ olsun. Bu dört sayı arasında $A=B\\cdot C+K$ eşitliği vardır. Bölüneni bulmak için bölen ile bölümü çarpar, kalanı ekleriz.",
+      "ornek": "$94$ sayısı $15$'e bölünürse bölüm $6$, kalan $4$: $94=15\\cdot6+4$."
+    },
+    {
+      "baslik": "Kalanın sınırı",
+      "metin": "Kalan negatif olamaz ve bölenden küçüktür: $0\\leq K<B$. Bu yüzden $9$ ile bölmede en büyük kalan $8$'dir. Kalan $0$ ise bölme tam yapılır.",
+      "ornek": "$17=5\\cdot3+2$ geçerli bir bölme eşitliğidir ($2<5$); $17=5\\cdot2+7$ geçerli değildir ($7>5$)."
+    },
+    {
+      "baslik": "Bilinmeyeni bulmak",
+      "metin": "Eşitlikten istenen sayıyı çözeriz: bölümü bulmak için $(A-K):B$, böleni bulmak için $(A-K):C$ yaparız. Kalanı çıkarmayı unutmayız; çünkü kalan, bölen ile bölümün çarpımına dahil değildir.",
+      "ornek": "$A=59$, $C=6$, $K=5$ ise $B=(59-5):6=9$."
+    },
+    {
+      "baslik": "Zincir bölmeler",
+      "metin": "Bir bölmenin bölümü başka bir bölmenin bölüneni olabilir. Eşitlikleri yazıp içteki ifadeyi dıştakine yerleştiririz; parantezi açarken her terim çarpılır.",
+      "ornek": "$A=7B+2$ ve $B=4C+1$ ise $A=7(4C+1)+2=28C+9$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir bölme işleminde bölünen $94$, bölen $15$, kalan $4$'tür. Bölüm kaçtır?",
+      "adimlar": [
+        "$94=15\\cdot C+4$ olduğundan $15C=90$.",
+        "$C=6$."
+      ],
+      "cevap": "$6$"
+    },
+    {
+      "soru": "$15$ ile bölme işleminde kalan en çok kaç olabilir?",
+      "adimlar": [
+        "Kalan bölenden küçük olmalı: $K<15$.",
+        "En büyük kalan $14$."
+      ],
+      "cevap": "$14$"
+    },
+    {
+      "soru": "Bir sayı $7$'ye bölündüğünde bölüm $9$ olduğuna göre sayı en çok kaç olabilir?",
+      "adimlar": [
+        "Sayı $7\\cdot9+K=63+K$ ve $K\\leq6$.",
+        "En büyük değer $63+6=69$."
+      ],
+      "cevap": "$69$"
+    },
+    {
+      "soru": "$A=4B+3$ ve $B=3C+2$ ise $A$ sayısının $C$ türünden değeri nedir?",
+      "adimlar": [
+        "$B$'yi yerine yazalım: $A=4(3C+2)+3$.",
+        "Parantezi açalım: $12C+8+3=12C+11$."
+      ],
+      "cevap": "$12C+11$"
+    }
+  ],
+  "ipuclari": [
+    "Bölme eşitliğini her zaman yaz: bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan. İstediğin sayıyı bu eşitlikten çöz.",
+    "Kalan bölenden küçük olmalı; en büyük ya da en küçük değer sorulduğunda $K=B-1$ ve $K=0$ sınır değerlerine bak."
+  ],
+  "yanilgilar": [
+    {
+      "id": "kalani-unutma",
+      "ad": "Bölüneni bulurken kalanı eklememek",
+      "neden": "Bölünen yalnızca bölen ile bölümün çarpımı olarak bulunmuş; kalan eklenmemiş.",
+      "hatirlatma": "Bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan. Kalan unutulmaz."
+    },
+    {
+      "id": "kalani-yanlis-kullanma",
+      "ad": "Kalanı yanlış işleme sokmak",
+      "neden": "Kalan çıkarılacakken eklenmiş, eklenecekken çıkarılmış ya da bölünenden çıkarılmadan bölme yapılmış.",
+      "hatirlatma": "Bölen ya da bölümü bulurken önce kalanı çıkar: $(A-K):C$ ya da $(A-K):B$."
+    },
+    {
+      "id": "yukari-yuvarlama",
+      "ad": "Bölmeyi yukarı yuvarlamak",
+      "neden": "Bölme tam çıkmadığında bölüm bir fazla alınmış.",
+      "hatirlatma": "Kalanlı bölmede bölüm, tam kısımdır; kalan ayrıca yazılır. $100:12$ için bölüm $8$, kalan $4$."
+    },
+    {
+      "id": "islem-karistirma",
+      "ad": "Çarpma yerine toplama yapmak",
+      "neden": "Bölünen bulunurken bölen, bölüm ve kalan çarpılmak yerine toplanmış.",
+      "hatirlatma": "Bölen ile bölüm çarpılır, sonra kalan eklenir."
+    },
+    {
+      "id": "kalan-sinir-hatasi",
+      "ad": "Kalanın bölenden küçük olduğunu unutmak",
+      "neden": "Kalan bölenden büyük ya da ona eşit alınmış.",
+      "hatirlatma": "$0\\leq K<B$: kalan bölenin kendisine eşit olamaz; en büyük kalan $B-1$'dir."
+    },
+    {
+      "id": "sonraki-deger-secme",
+      "ad": "İlk uygun değer yerine sonrakini seçmek",
+      "neden": "Koşulu sağlayan en küçük sayı yerine bir sonraki uygun sayı alınmış.",
+      "hatirlatma": "$12k+5$ biçiminde $k$'yı sırayla dene; koşulu (iki basamaklı) sağlayan ilk değer istenir."
+    },
+    {
+      "id": "gecerli-esitligi-reddetme",
+      "ad": "Geçerli bir bölme eşitliğini geçersiz sanmak",
+      "neden": "Kalanı bölenden küçük olan geçerli bir bölme eşitliği yanlış sanılmış.",
+      "hatirlatma": "Bir eşitliğin bölme eşitliği olması için kalan $0$ ile bölen arasında ($K<B$) olmalıdır; kalan koşula uyuyorsa eşitlik geçerlidir."
+    },
+    {
+      "id": "en-kucuk-secme",
+      "ad": "En büyük değer yerine en küçük değeri almak",
+      "neden": "Kalan en büyük değeri ($B-1$) yerine en küçük değeri ($0$) ya da başka bir değer alınmış.",
+      "hatirlatma": "\"En çok\" için kalanı $B-1$ al; \"en az\" için $0$ al ve koşulları kontrol et."
+    },
+    {
+      "id": "kalan-bolumle-karistirma",
+      "ad": "Kalanı bölümle karıştırmak",
+      "neden": "Kalan yerine bölüm ya da başka bir değer kullanılmış.",
+      "hatirlatma": "Kalan, bölenden küçük olan artık sayıdır; bölüm ise tam bölünen kısımdır."
+    },
+    {
+      "id": "kalani-carpmama",
+      "ad": "İç bölmenin kalanını dış bölenle çarpmamak",
+      "neden": "Zincir bölmede parantez açılırken kalan, dış bölenle çarpılmamış.",
+      "hatirlatma": "$6(5C+3)+1$ ifadesinde $3$ da $6$ ile çarpılır: $30C+18+1$."
+    },
+    {
+      "id": "son-kalani-unutma",
+      "ad": "Son kalanı eklemeyi unutmak",
+      "neden": "Dış bölmenin kalanı ($+1$) sonuca eklenmemiş.",
+      "hatirlatma": "Her iki bölmenin kalanı da eşitliğe girer: $A=6B+1$."
+    },
+    {
+      "id": "kalip-karistirma",
+      "ad": "Kalıbın çarpanını yanlış hatırlamak",
+      "neden": "Rakam grubunun kaç kez tekrarlandığı yanlış sayılmış; dört basamaklı kalıbın çarpanı ($101$) ya da başka bir kalıbın çarpanı ($1001$) kullanılmış, sıfır sayısı yanlış yazılmış.",
+      "hatirlatma": "$\\overline{abab}=101\\cdot\\overline{ab}$, $\\overline{ababab}=10101\\cdot\\overline{ab}$."
+    },
+    {
+      "id": "rakam-bulma-hatasi",
+      "ad": "Rakamları bulurken hata yapmak",
+      "neden": "Rakamlar yanlış bulunmuş ya da istenen toplam yerine tek rakam yazılmış.",
+      "hatirlatma": "Bulduğun rakamları bölme eşitliğinde yerine koyup doğrula."
+    },
+    {
+      "id": "basamak-sartini-atlama",
+      "ad": "Basamak koşulunu atlamak",
+      "neden": "Sayının iki basamaklı olması koşulu uygulanmamış.",
+      "hatirlatma": "Tüm koşulları (iki basamaklı, çift vb.) sonuca bakmadan önce yaz."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "Bir bölme işleminde bölünen $100$, bölen $12$ ve kalan $4$'tür. Bölüm kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "yukari-yuvarlama"
+        },
+        {
+          "metin": "$96$",
+          "yanilgi": "kalani-yanlis-kullanma"
+        },
+        {
+          "metin": "$104$",
+          "yanilgi": "kalani-yanlis-kullanma"
+        },
+        {
+          "metin": "$8$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Bölme eşitliği: bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan; $100=12\\cdot C+4$.",
+        "$12\\cdot C=96$ olduğundan $C=8$."
+      ]
+    },
+    {
+      "soru": "Bir bölme işleminde bölen $7$, bölüm $12$ ve kalan $5$'tir. Bölünen kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$84$",
+          "yanilgi": "kalani-unutma"
+        },
+        {
+          "metin": "$89$"
+        },
+        {
+          "metin": "$79$",
+          "yanilgi": "kalani-yanlis-kullanma"
+        },
+        {
+          "metin": "$24$",
+          "yanilgi": "islem-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan.",
+        "$7\\cdot12+5=84+5=89$."
+      ]
+    },
+    {
+      "soru": "$9$ ile bölme işleminde kalan en çok kaç olabilir?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "kalan-sinir-hatasi"
+        },
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "kalan-sinir-hatasi"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "en-kucuk-secme"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kalan her zaman bölenden küçüktür: $0\\leq K<9$.",
+        "En büyük kalan $9-1=8$ olur."
+      ]
+    },
+    {
+      "soru": "Bir bölme işleminde bölünen $47$, bölüm $5$ ve kalan $2$'dir. Bölen kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$10$",
+          "yanilgi": "yukari-yuvarlama"
+        },
+        {
+          "metin": "$45$",
+          "yanilgi": "kalani-yanlis-kullanma"
+        },
+        {
+          "metin": "$49$",
+          "yanilgi": "kalani-yanlis-kullanma"
+        },
+        {
+          "metin": "$9$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$47=B\\cdot5+2$ olduğundan $B\\cdot5=45$.",
+        "$B=45:5=9$ bulunur. Kalan ($2$) bölenden ($9$) küçük olduğundan uygundur."
+      ]
+    },
+    {
+      "soru": "$A$ doğal sayısı $13$'e bölündüğünde bölüm $6$ olduğuna göre $A$ en çok kaç olabilir?",
+      "secenekler": [
+        {
+          "metin": "$90$"
+        },
+        {
+          "metin": "$78$",
+          "yanilgi": "en-kucuk-secme"
+        },
+        {
+          "metin": "$91$",
+          "yanilgi": "kalan-sinir-hatasi"
+        },
+        {
+          "metin": "$84$",
+          "yanilgi": "kalan-bolumle-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$A=13\\cdot6+K$ ve $0\\leq K<13$.",
+        "En büyük kalan $12$ olduğundan $A=78+12=90$."
+      ]
+    },
+    {
+      "soru": "Bir bölme işleminde bölen $8$'dir ve bölüm kalana eşittir. Bölünen en çok kaç olabilir?",
+      "secenekler": [
+        {
+          "metin": "$72$",
+          "yanilgi": "kalan-sinir-hatasi"
+        },
+        {
+          "metin": "$54$",
+          "yanilgi": "en-kucuk-secme"
+        },
+        {
+          "metin": "$63$"
+        },
+        {
+          "metin": "$56$",
+          "yanilgi": "kalani-unutma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bölüm ile kalan eşit olsun ($q$). Bölünen $8q+q=9q$ ve kalan bölenden küçük: $q\\leq7$.",
+        "En büyük değer $q=7$ için $9\\cdot7=63$."
+      ]
+    },
+    {
+      "soru": "$A$ sayısı $6$'ya bölündüğünde bölüm $B$, kalan $1$; $B$ sayısı $5$'e bölündüğünde bölüm $C$, kalan $3$'tür. $A$ sayısının $C$ türünden değeri hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$30C+4$",
+          "yanilgi": "kalani-carpmama"
+        },
+        {
+          "metin": "$11C+4$",
+          "yanilgi": "islem-karistirma"
+        },
+        {
+          "metin": "$30C+18$",
+          "yanilgi": "son-kalani-unutma"
+        },
+        {
+          "metin": "$30C+19$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$A=6B+1$ ve $B=5C+3$.",
+        "İkinciyi birinciye yazalım: $A=6(5C+3)+1=30C+18+1=30C+19$."
+      ]
+    },
+    {
+      "soru": "$\\overline{ababab}$ altı basamaklı sayısı $\\overline{ab}$ iki basamaklı sayısına bölünürse bölüm kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$10101$"
+        },
+        {
+          "metin": "$101$",
+          "yanilgi": "kalip-karistirma"
+        },
+        {
+          "metin": "$1001$",
+          "yanilgi": "kalip-karistirma"
+        },
+        {
+          "metin": "$10001$",
+          "yanilgi": "kalip-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$\\overline{ababab}=\\overline{ab}\\cdot10000+\\overline{ab}\\cdot100+\\overline{ab}=\\overline{ab}\\cdot(10000+100+1)$.",
+        "Bölüm $10101$, kalan $0$ olur."
+      ]
+    },
+    {
+      "soru": "$\\overline{AB}$ ve $\\overline{BA}$ iki basamaklı sayılardır. $\\overline{AB}$ sayısı $\\overline{BA}$ sayısına bölündüğünde bölüm $2$, kalan $7$ olduğuna göre $A+B$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$8$",
+          "yanilgi": "rakam-bulma-hatasi"
+        },
+        {
+          "metin": "$11$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "rakam-bulma-hatasi"
+        },
+        {
+          "metin": "$24$",
+          "yanilgi": "rakam-bulma-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bölme eşitliği: $10A+B=2(10B+A)+7$, yani $8A=19B+7$.",
+        "Rakamları deneyerek $A=8$, $B=3$ bulunur ($83=2\\cdot38+7$). $A+B=11$."
+      ]
+    },
+    {
+      "soru": "$12$ ile bölümünden kalan $5$ olan en küçük iki basamaklı doğal sayı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "basamak-sartini-atlama"
+        },
+        {
+          "metin": "$29$",
+          "yanilgi": "sonraki-deger-secme"
+        },
+        {
+          "metin": "$17$"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "kalani-yanlis-kullanma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Sayı $12k+5$ biçimindedir.",
+        "$k=0$ için $5$ (bir basamaklı), $k=1$ için $17$ (ilk iki basamaklı değer)."
+      ]
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi doğal sayılarda bir bölme işleminin bölme eşitliği olarak yazılamaz?",
+      "secenekler": [
+        {
+          "metin": "$37=6\\cdot6+1$",
+          "yanilgi": "gecerli-esitligi-reddetme"
+        },
+        {
+          "metin": "$37=7\\cdot5+2$",
+          "yanilgi": "gecerli-esitligi-reddetme"
+        },
+        {
+          "metin": "$37=6\\cdot5+7$"
+        },
+        {
+          "metin": "$37=9\\cdot4+1$",
+          "yanilgi": "gecerli-esitligi-reddetme"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bir bölme eşitliğinde kalan bölenden küçük olmalıdır.",
+        "$37=6\\cdot5+7$ ifadesinde kalan $7$, bölen $6$'dan büyüktür; bu yüzden bölme eşitliği değildir. Diğerlerinde kalan bölenden küçüktür."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}
