@@ -1,4 +1,4 @@
-const CACHE = 'academish-v9';
+const CACHE = 'academish-v10';
 const ASSETS = [
   '/',
   '/index.html',
@@ -12,6 +12,8 @@ const ASSETS = [
   '/quiz-mat.js',
   '/koc/koc-data.js',
   '/koc/math.js',
+  '/koc/topic.js',
+  '/koc/topic-view.js',
   '/koc/ui.js',
   '/koc/engine/rational.js',
   '/koc/engine/rng.js',
@@ -20,6 +22,7 @@ const ASSETS = [
   '/koc/engine/mastery.js',
   '/koc/engine/coach.js',
   '/koc/templates/kesir-toplama.js',
+  '/koc/templates/tam-sayi-toplama.js',
   '/koc/vendor/katex/katex.min.js',
   '/koc/vendor/katex/katex.min.css',
   '/koc/vendor/katex/fonts/KaTeX_AMS-Regular.woff2',

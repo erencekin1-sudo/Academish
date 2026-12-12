@@ -108,8 +108,14 @@
     .koc-soru { font-size: 22px; padding: 12px 0; overflow-x: auto; }
     .koc-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
     .koc-btns button { flex: 1 1 auto; }
-    .koc-mesaj, .koc-cozum { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 12px; margin: 8px 0; overflow-x: auto; }
-    .koc-mesaj p, .koc-cozum p { margin: 8px 0; }
+    .koc-mesaj, .koc-cozum, .koc-ozet { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 12px; margin: 8px 0; overflow-x: auto; }
+    .koc-mesaj p, .koc-cozum p, .koc-ozet p { margin: 8px 0; }
+    .koc-adim-bilgi { color: var(--muted); font-size: 13px; margin-left: 6px; }
+    .koc-soru-metin { font-size: 17px; line-height: 1.6; margin: 10px 0; }
+    .koc-secenek { width: 100%; }
+    .koc-secenek:disabled { cursor: default; opacity: 0.78; }
+    .koc-secenek.elenen { background: rgba(240,123,106,0.12); border-color: var(--bad); text-decoration: line-through; }
+    .koc-secenek.dogru { background: rgba(79,209,176,0.16); border-color: var(--accent); font-weight: 600; opacity: 1; }
   </style>
 </head>
 <body>
@@ -143,8 +149,11 @@
   <script src="koc/engine/mastery.js"></script>
   <script src="koc/engine/coach.js"></script>
   <script src="koc/templates/kesir-toplama.js"></script>
+  <script src="koc/templates/tam-sayi-toplama.js"></script>
   <script src="koc/koc-data.js"></script>
   <script src="koc/math.js"></script>
+  <script src="koc/topic.js"></script>
+  <script src="koc/topic-view.js"></script>
   <script src="koc/ui.js"></script>
   <script src="app.js"></script>
 </body>

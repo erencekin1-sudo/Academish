@@ -335,4 +335,68 @@ assert.doesNotThrow(() => U.view({ aktif: { sablon: 'yok' } }, esc));
   } finally { MATH.html = orijinal; }
 }
 
+// --- konu akışı entegrasyonu ---
+{
+  const testKonular = [{
+    id: 'tam-sayilar',
+    ad: 'Tam sayılar <test>',
+    onkosullar: [],
+    ozet: 'Özet metni.',
+    anlatim: [{ baslik: 'Giriş', metin: 'Adım $1+1=2$' }],
+    calisilmisOrnekler: [],
+    ipuclari: ['İ1', 'İ2'],
+    yanilgilar: [
+      { id: 'isaret-hatasi', ad: 'İşaret', neden: 'Neden', hatirlatma: 'KONU_OZEL_HATIRLATMA' },
+      { id: 'topla-yerine-cikar', ad: 'Çıkarma', neden: 'Neden', hatirlatma: '' }
+    ],
+    sorular: [{
+      soru: '$2+3$?',
+      secenekler: [{ metin: '$5$' }, { metin: '$-5$', yanilgi: 'isaret-hatasi' }, { metin: '$1$' }],
+      dogru: 0,
+      cozum: ['$2+3=5$']
+    }],
+    soruTipleri: [{ sablon: 'tam-sayi-toplama', zorluk: [1, 3] }]
+  }];
+
+  // Bozuk/silinmiş konu id -> normalize temizler, view konu listesini gösterir
+  const silinmis = U.normalize({ ustalik: {}, aktif: null, sayac: 3, konu: { id: 'silinmis-konu', evre: 'anlatim', adim: 0 } }, testKonular);
+  assert.strictEqual(silinmis.konu || null, null);
+  const silinmisHtml = U.view(silinmis, esc, testKonular);
+  assert.ok(silinmisHtml.includes('Tam sayılar &lt;test&gt;'));
+  assert.ok(!silinmisHtml.includes('<test>'));
+
+  // Aktif'i olmayan soru(null) konuyu güvenli şekilde anlatıma düşürür
+  const kopuk = U.normalize({ ustalik: {}, aktif: null, sayac: 1, konu: { id: 'tam-sayilar', evre: 'soru', soru: null } }, testKonular);
+  assert.strictEqual(kopuk.konu.evre, 'anlatim');
+
+  // Konu içi şablonlu soru k:<konuId> anahtarına yazar, konu dışı s:<sablonId> anahtarına
+  let ku = U.act(BOS, 'konuAc', { id: 'tam-sayilar' }, testKonular);
+  ku = U.act(ku, 'alistirma', {}, testKonular); // sayac=0 -> MC
+  assert.ok(ku.konu.soru !== null);
+  ku = U.act(ku, 'sonraki', {}, testKonular); // sayac=1 -> sablon (tam-sayi-toplama)
+  assert.strictEqual(ku.konu.soru, null);
+  assert.ok(ku.aktif && ku.aktif.sablon === 'tam-sayi-toplama' && ku.aktif.konu === 'tam-sayilar');
+  const kv = U.view(ku, esc, testKonular);
+  assert.ok(kv.includes('Tam sayılar &lt;test&gt;') && kv.includes('ör. -12'));
+
+  const sGen = G.generate(ku.aktif.sablon, ku.aktif.tohum, ku.aktif.zorluk);
+  const dogruDeger = String(sGen.cevap.n);
+  const kuCoz = U.act(ku, 'cevapla', { girdi: dogruDeger }, testKonular);
+  assert.strictEqual(kuCoz.ustalik['k:tam-sayilar'].son.length, 1);
+  assert.strictEqual(kuCoz.ustalik['s:tam-sayi-toplama'], undefined);
+
+  // Boş topic hatirlatma şablon metnini ezmez, dolu olan ezer
+  if (sGen.cevap.n !== 0n) {
+    const tersStr = String(-sGen.cevap.n);
+    let kh = U.act(ku, 'cevapla', { girdi: tersStr }, testKonular);
+    kh = U.act(kh, 'cevapla', { girdi: tersStr }, testKonular);
+    assert.strictEqual(kh.aktif.mesaj.tur, 'yanilgiHatirlatma');
+    assert.ok(kh.aktif.mesaj.metin.includes('KONU_OZEL_HATIRLATMA'));
+  }
+
+  // Konu içi yeniSoru (tampered aktif.konu) -> konu alanını korur veya sonraki soruya geçer
+  const kuYeni = U.act(kuCoz, 'yeniSoru', {}, testKonular);
+  assert.ok(kuYeni.konu && kuYeni.konu.id === 'tam-sayilar');
+}
+
 console.log('ui.test.js tamam');

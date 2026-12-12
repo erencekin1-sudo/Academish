@@ -697,7 +697,15 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     if (kocEl) {
       if (!KOC) return;
       const girdi = document.getElementById('koc-girdi');
-      st.koc = KOC.act(st.koc, kocEl.dataset.koc, { sablon: kocEl.dataset.sablon, girdi: girdi ? girdi.value : '' });
+      const veri = {
+        sablon: kocEl.dataset.sablon,
+        id: kocEl.dataset.konu,
+        konu: kocEl.dataset.konu,
+        yon: kocEl.dataset.yon != null ? Number(kocEl.dataset.yon) : undefined,
+        index: kocEl.dataset.index != null ? Number(kocEl.dataset.index) : undefined,
+        girdi: girdi ? girdi.value : ''
+      };
+      st.koc = KOC.act(st.koc, kocEl.dataset.koc, veri);
       save(); render();
       const yeni = document.getElementById('koc-girdi');
       if (yeni) yeni.focus();
