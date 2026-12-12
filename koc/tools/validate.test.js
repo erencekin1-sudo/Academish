@@ -36,6 +36,10 @@ bozuk('eksik ozet', (k) => { delete k.ozet; });
 bozuk('az seçenek', (k) => { k.sorular[0].secenekler.pop(); });
 bozuk('dogru aralık dışı', (k) => { k.sorular[0].dogru = 3; });
 bozuk('pratik yok', (k) => { k.sorular = []; k.soruTipleri = []; });
+bozuk('dengesiz $ (ozet)', (k) => { k.ozet = 'Kesir $a+b yarım kaldı.'; });
+bozuk('boş $$ (metin)', (k) => { k.anlatim[0].metin = 'Burada $$ var.'; });
+bozuk('geçersiz KaTeX (ipuclari)', (k) => { k.ipuclari[0] = 'Şuna bak: $\\frac{1$'; });
+bozuk('geçersiz id biçimi', (k) => { k.id = 'Kotü İd!'; }, 'Kotü İd!');
 
 // Hatalı girdi asla fırlatmaz.
 for (const girdi of [null, undefined, 'x', 5, {}, [null], [{}], [[]], [{ id: 5 }], [{ id: 'a', anlatim: 'x', sorular: [null] }]]) {
