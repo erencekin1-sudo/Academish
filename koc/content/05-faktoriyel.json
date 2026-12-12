@@ -1,0 +1,308 @@
+{
+  "id": "faktoriyel",
+  "ad": "Faktöriyel",
+  "onkosullar": ["sayi-kumeleri"],
+  "ozet": "$n! = 1 \\cdot 2 \\cdot 3 \\cdots n$; bir çarpımdır, $n \\cdot n$ ya da $1 + 2 + \\dots + n$ değildir.\n$0! = 1$ ve $1! = 1$; her faktöriyel bir öncekinden elde edilir: $n! = n \\cdot (n-1)!$.\nBölümlerde büyük faktöriyeli küçüğüne kadar açıp sadeleştiririz: $\\frac{(n+1)!}{(n-1)!} = (n+1) \\cdot n$.\nFaktöriyel toplamaya, çıkarmaya ve bölmeye dağılmaz: $(2+3)! \\neq 2! + 3!$.\n$n!$'in sonundaki sıfır sayısı için $n$ art arda $5$'e bölünür ve bölümler toplanır.",
+  "anlatim": [
+    {
+      "baslik": "Faktöriyel nedir?",
+      "metin": "$1$'den $n$'ye kadar olan pozitif tam sayıların çarpımına $n$ faktöriyel denir ve $n!$ diye yazılır: $n! = 1 \\cdot 2 \\cdot 3 \\cdots n$. Bu bir çarpımdır; ne bir toplamdır ne de $n \\cdot n$'dir.",
+      "ornek": "$4! = 1 \\cdot 2 \\cdot 3 \\cdot 4 = 24$; oysa $4 \\cdot 4 = 16$ ve $1 + 2 + 3 + 4 = 10$."
+    },
+    {
+      "baslik": "İlk değerler ve $0!$",
+      "metin": "$1! = 1$, $2! = 2$, $3! = 6$, $4! = 24$, $5! = 120$, $6! = 720$. Ayrıca $0! = 1$ olarak tanımlanır; böylece bir sonraki adımdaki $n! = n \\cdot (n-1)!$ kuralı $n = 1$ için de çalışır: $1! = 1 \\cdot 0!$.",
+      "ornek": "$0! + 1! = 1 + 1 = 2$."
+    },
+    {
+      "baslik": "Bir öncekinden sonrakine",
+      "metin": "Her faktöriyel, bir öncekinin bir sonraki sayıyla çarpımıdır: $n! = n \\cdot (n-1)!$. İstersek açmaya devam ederiz: $n! = n \\cdot (n-1) \\cdot (n-2)!$. Bu, büyük faktöriyelleri hesaplamadan sadeleştirmenin anahtarıdır.",
+      "ornek": "$7! = 7 \\cdot 6! = 7 \\cdot 720 = 5040$."
+    },
+    {
+      "baslik": "Bölümleri sadeleştirmek",
+      "metin": "Paydaki büyük faktöriyeli, paydadaki faktöriyele ulaşana kadar açar ve sadeleştiririz. Pay $n!$, payda $k!$ ise geriye $n$'den $(k+1)$'e kadar inen $n - k$ tane çarpan kalır. Harfli ifadelerde de aynısı geçerlidir: $\\frac{(n+1)!}{(n-1)!} = (n+1) \\cdot n$.",
+      "ornek": "$\\frac{11!}{8!} = \\frac{11 \\cdot 10 \\cdot 9 \\cdot 8!}{8!} = 990$."
+    },
+    {
+      "baslik": "Faktöriyelli denklemler",
+      "metin": "Önce sadeleştir, sonra elde ettiğin ardışık sayıların çarpımını tanı. Hangi harfin hangi çarpana karşılık geldiğine dikkat et.",
+      "ornek": "$\\frac{(n+1)!}{(n-1)!} = 56$ ise $(n+1) \\cdot n = 56 = 8 \\cdot 7$; büyük çarpan $n + 1 = 8$ olduğundan $n = 7$."
+    },
+    {
+      "baslik": "Faktöriyel dağılmaz",
+      "metin": "Faktöriyel toplamaya, çıkarmaya ve bölmeye dağılmaz. Toplam ya da fark varsa ortak faktöriyeli paranteze almak işe yarar: $7! - 6! = 7 \\cdot 6! - 6! = 6! \\cdot (7 - 1)$.",
+      "ornek": "$(2+3)! = 120$ ama $2! + 3! = 8$; $\\frac{6!}{3!} = 120$ ama $(6 - 3)! = 6$."
+    },
+    {
+      "baslik": "Sondaki sıfırlar",
+      "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı en az $5$ çarpanı kadar ($n \\geq 2$ için daha fazla) olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar.",
+      "ornek": "$80!$: $80 \\div 5 = 16$, $16 \\div 5 = 3$ (kalan atılır); toplam $16 + 3 = 19$ sıfır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\frac{9! + 8!}{7!}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Paydaki ortak çarpan $8!$'dir: $9! + 8! = 9 \\cdot 8! + 8! = 8! \\cdot 10$.",
+        "$\\frac{8! \\cdot 10}{7!} = 8 \\cdot 10$.",
+        "Sonuç $80$."
+      ],
+      "cevap": "$80$"
+    },
+    {
+      "soru": "$(n+1)! = 12 \\cdot (n-1)!$ ise $n$ kaçtır?",
+      "adimlar": [
+        "Sol tarafı açalım: $(n+1)! = (n+1) \\cdot n \\cdot (n-1)!$.",
+        "$(n-1)!$ sadeleşir: $(n+1) \\cdot n = 12 = 4 \\cdot 3$.",
+        "Büyük çarpan $n + 1 = 4$, küçük çarpan $n = 3$."
+      ],
+      "cevap": "$n = 3$"
+    },
+    {
+      "soru": "$47!$ sayısının sonunda kaç tane sıfır vardır?",
+      "adimlar": [
+        "$47 \\div 5 = 9$ (kalan $2$ atılır).",
+        "$9 \\div 5 = 1$ (kalan atılır); $25$'in katı olan $25$ ikinci bir $5$ verir.",
+        "$1 \\div 5 = 0$, durulur. Toplam: $9 + 1 = 10$."
+      ],
+      "cevap": "$10$"
+    },
+    {
+      "soru": "$\\frac{6!}{4! \\cdot 2!}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "$6! = 6 \\cdot 5 \\cdot 4!$ olduğundan $4!$ sadeleşir: $\\frac{6 \\cdot 5}{2!}$.",
+        "$2! = 2$; $\\frac{30}{2} = 15$."
+      ],
+      "cevap": "$15$"
+    }
+  ],
+  "ipuclari": [
+    "Büyük faktöriyeli küçüğüne kadar aç ($n! = n(n-1)(n-2)!$), sonra sadeleştir; toplam veya fark varsa önce ortak faktöriyeli paranteze al. Sondaki sıfırlar soruluyorsa $n$'yi art arda $5$'e böl.",
+    "$0! = 1$'dir ve faktöriyel toplamaya, çıkarmaya, bölmeye dağılmaz. Denklemlerde bulduğun ardışık çarpanlardan hangisinin $n$ olduğunu kontrol et; sıfır sayısında ilk bölümde durma, bütün bölümleri topla."
+  ],
+  "yanilgilar": [
+    {
+      "id": "sifir-faktoriyel",
+      "ad": "$0! = 0$ sanmak",
+      "neden": "Çarpılacak sayı yokmuş gibi düşünülüp $0!$ sıfır alınmış.",
+      "hatirlatma": "$0! = 1$ olarak tanımlanır; böylece $1! = 1 \\cdot 0!$ eşitliği de doğru kalır."
+    },
+    {
+      "id": "kare-sanmak",
+      "ad": "$n!$'i $n \\cdot n$ sanmak",
+      "neden": "Ünlem işareti sayının karesi gibi okunmuş: $3! = 9$, $5! = 25$ gibi.",
+      "hatirlatma": "$n!$, $1$'den $n$'ye kadar bütün sayıların çarpımıdır: $3! = 1 \\cdot 2 \\cdot 3 = 6$."
+    },
+    {
+      "id": "toplam-sanmak",
+      "ad": "Faktöriyeli toplam sanmak",
+      "neden": "$1$'den $n$'ye kadar sayılar çarpılacağı yerde toplanmış: $5! = 15$ gibi.",
+      "hatirlatma": "Faktöriyel bir çarpımdır: $5! = 1 \\cdot 2 \\cdot 3 \\cdot 4 \\cdot 5 = 120$."
+    },
+    {
+      "id": "dagitma",
+      "ad": "Faktöriyeli işlemlere dağıtmak",
+      "neden": "$(a + b)! = a! + b!$, $a! - b! = (a - b)!$ ya da $k \\cdot n! = (k \\cdot n)!$ gibi kurallar varmış gibi davranılmış.",
+      "hatirlatma": "Faktöriyel toplama, çıkarma ve çarpmaya dağılmaz: $(2+3)! = 120$ iken $2! + 3! = 8$. Önce her faktöriyeli hesapla ya da ortak faktöriyeli paranteze al."
+    },
+    {
+      "id": "bolum-faktoriyel",
+      "ad": "Faktöriyellerin bölümünü sayıların farkının faktöriyeli sanmak",
+      "neden": "$\\frac{9!}{7!}$ gibi bir bölüm $(9 - 7)!$ diye hesaplanmış.",
+      "hatirlatma": "Büyük faktöriyeli aç: $\\frac{9!}{7!} = \\frac{9 \\cdot 8 \\cdot 7!}{7!} = 9 \\cdot 8$."
+    },
+    {
+      "id": "carpan-sayisi",
+      "ad": "Açarken eksik ya da fazla çarpan yazmak",
+      "neden": "Sadeleştirmede kalan çarpanlar yanlış sayılmış ($\\frac{9!}{7!}$ için yalnız $9$ ya da $9 \\cdot 8 \\cdot 7$ alınmış) ya da faktöriyelin yerine yalnızca sayının kendisi yazılmış.",
+      "hatirlatma": "$\\frac{n!}{k!}$'de $n$'den başlayıp $(k+1)$'e kadar inen $n - k$ çarpan kalır: $\\frac{9!}{7!} = 9 \\cdot 8$."
+    },
+    {
+      "id": "n-kaydirma",
+      "ad": "Ardışık çarpanları bulup $n$'yi kaydırmak",
+      "neden": "$(n+1) \\cdot n = 42 = 7 \\cdot 6$ doğru bulunmuş ama $n$ yerine $n + 1$ ya da $n - 1$ yazılmış; ya da $n \\cdot (n-1)!$ bir sonraki faktöriyel sanılmış.",
+      "hatirlatma": "Çarpanların hangi harfe karşılık geldiğini yaz: $(n+1) \\cdot n = 7 \\cdot 6$ ise büyük çarpan $n + 1 = 7$, yani $n = 6$. Ayrıca $n \\cdot (n-1)! = n!$'dir."
+    },
+    {
+      "id": "bes-katlari",
+      "ad": "Sıfır sayısında yalnızca ilk bölmeyi almak",
+      "neden": "$n \\div 5$ ile durulmuş; $25$, $125$ gibi sayıların taşıdığı ek $5$ çarpanları sayılmamış.",
+      "hatirlatma": "Bölüm $0$ olana kadar $5$'e bölmeye devam et ve bütün bölümleri topla: $131!$ için $26 + 5 + 1 = 32$."
+    },
+    {
+      "id": "onlari-saymak",
+      "ad": "Sondaki sıfırları $10$'un katlarından saymak",
+      "neden": "Sıfırların yalnızca $10, 20, 30, \\dots$ gibi çarpanlardan geldiği düşünülmüş ya da bu sayılar $5$'in katlarına ek olarak bir kez daha sayılmış.",
+      "hatirlatma": "Her $5$ çarpanı bir $2$ ile eşleşip $10$ oluşturur; $15$, $25$ gibi sayılar da sıfır üretir. Bu yüzden yalnızca $5$ çarpanlarını say."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\frac{9!}{7!}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        { "metin": "$2$", "yanilgi": "bolum-faktoriyel" },
+        { "metin": "$72$" },
+        { "metin": "$504$", "yanilgi": "carpan-sayisi" },
+        { "metin": "$9$", "yanilgi": "carpan-sayisi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$9! = 9 \\cdot 8 \\cdot 7!$ olduğundan $7!$ sadeleşir.",
+        "Geriye $9 \\cdot 8 = 72$ kalır.",
+        "Cevap: $72$."
+      ]
+    },
+    {
+      "soru": "$0! + 1! + 2! + 3!$ toplamı kaçtır?",
+      "secenekler": [
+        { "metin": "$9$", "yanilgi": "sifir-faktoriyel" },
+        { "metin": "$14$", "yanilgi": "kare-sanmak" },
+        { "metin": "$720$", "yanilgi": "dagitma" },
+        { "metin": "$10$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$0! = 1$, $1! = 1$, $2! = 2$, $3! = 6$.",
+        "$1 + 1 + 2 + 6 = 10$.",
+        "Cevap: $10$."
+      ]
+    },
+    {
+      "soru": "$\\frac{(n+1)!}{(n-1)!} = 42$ ise $n$ kaçtır?",
+      "secenekler": [
+        { "metin": "$6$" },
+        { "metin": "$41$", "yanilgi": "carpan-sayisi" },
+        { "metin": "$7$", "yanilgi": "n-kaydirma" },
+        { "metin": "$5$", "yanilgi": "n-kaydirma" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$(n+1)! = (n+1) \\cdot n \\cdot (n-1)!$; sadeleşince $(n+1) \\cdot n = 42$.",
+        "$42 = 7 \\cdot 6$; büyük çarpan $n + 1 = 7$, küçük çarpan $n = 6$.",
+        "Cevap: $6$."
+      ]
+    },
+    {
+      "soru": "$58!$ sayısının sonunda kaç tane sıfır vardır?",
+      "secenekler": [
+        { "metin": "$11$", "yanilgi": "bes-katlari" },
+        { "metin": "$5$", "yanilgi": "onlari-saymak" },
+        { "metin": "$16$", "yanilgi": "onlari-saymak" },
+        { "metin": "$13$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$58 \\div 5 = 11$ (kalan atılır).",
+        "$11 \\div 5 = 2$; bunlar $25$ ve $50$'nin taşıdığı ikinci $5$ çarpanlarıdır.",
+        "Toplam $11 + 2 = 13$. Cevap: $13$."
+      ]
+    },
+    {
+      "soru": "$5! - 3!$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        { "metin": "$16$", "yanilgi": "kare-sanmak" },
+        { "metin": "$114$" },
+        { "metin": "$2$", "yanilgi": "dagitma" },
+        { "metin": "$9$", "yanilgi": "toplam-sanmak" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$5! = 120$ ve $3! = 6$.",
+        "$120 - 6 = 114$; faktöriyel çıkarmaya dağılmadığından $(5 - 3)!$ yazılamaz.",
+        "Cevap: $114$."
+      ]
+    },
+    {
+      "soru": "$(n+2)! = 20 \\cdot n!$ ise $n$ kaçtır?",
+      "secenekler": [
+        { "metin": "$18$", "yanilgi": "carpan-sayisi" },
+        { "metin": "$4$", "yanilgi": "n-kaydirma" },
+        { "metin": "$3$" },
+        { "metin": "$5$", "yanilgi": "n-kaydirma" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$(n+2)! = (n+2) \\cdot (n+1) \\cdot n!$; sadeleşince $(n+2)(n+1) = 20$.",
+        "$20 = 5 \\cdot 4$; büyük çarpan $n + 2 = 5$, buradan $n = 3$.",
+        "Cevap: $3$."
+      ]
+    },
+    {
+      "soru": "$6 \\cdot 5!$ ifadesi aşağıdakilerden hangisine eşittir?",
+      "secenekler": [
+        { "metin": "$30!$", "yanilgi": "dagitma" },
+        { "metin": "$11!$", "yanilgi": "dagitma" },
+        { "metin": "$7!$", "yanilgi": "n-kaydirma" },
+        { "metin": "$6!$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$n! = n \\cdot (n-1)!$ kuralında $n = 6$ alırsak $6! = 6 \\cdot 5!$.",
+        "Kontrol: $6 \\cdot 120 = 720 = 6!$.",
+        "Cevap: $6!$."
+      ]
+    },
+    {
+      "soru": "$\\frac{7! - 6!}{5!}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        { "metin": "$36$" },
+        { "metin": "$\\dfrac{1}{120}$", "yanilgi": "dagitma" },
+        { "metin": "$\\dfrac{13}{25}$", "yanilgi": "kare-sanmak" },
+        { "metin": "$\\dfrac{7}{15}$", "yanilgi": "toplam-sanmak" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ortak çarpanı alalım: $7! - 6! = 7 \\cdot 6! - 6! = 6! \\cdot 6$.",
+        "$\\frac{6! \\cdot 6}{5!} = 6 \\cdot 6 = 36$.",
+        "Cevap: $36$."
+      ]
+    },
+    {
+      "soru": "Aşağıdaki eşitliklerden hangisi doğrudur?",
+      "secenekler": [
+        { "metin": "$0! = 0$", "yanilgi": "sifir-faktoriyel" },
+        { "metin": "$(2+3)! = 2! + 3!$", "yanilgi": "dagitma" },
+        { "metin": "$0! = 1!$" },
+        { "metin": "$3! = 9$", "yanilgi": "kare-sanmak" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$0! = 1$ ve $1! = 1$ olduğundan $0! = 1!$ doğrudur.",
+        "$(2+3)! = 120$ iken $2! + 3! = 8$; $3! = 6$'dır.",
+        "Cevap: $0! = 1!$."
+      ]
+    },
+    {
+      "soru": "$137!$ sayısının sonunda kaç tane sıfır vardır?",
+      "secenekler": [
+        { "metin": "$27$", "yanilgi": "bes-katlari" },
+        { "metin": "$33$" },
+        { "metin": "$13$", "yanilgi": "onlari-saymak" },
+        { "metin": "$32$", "yanilgi": "bes-katlari" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$137 \\div 5 = 27$, $27 \\div 5 = 5$, $5 \\div 5 = 1$ (kalanlar atılır).",
+        "Üçüncü bölme $125$'in taşıdığı üçüncü $5$'i sayar.",
+        "Toplam $27 + 5 + 1 = 33$. Cevap: $33$."
+      ]
+    },
+    {
+      "soru": "$n! = 720$ ise $(n-1)!$ kaçtır?",
+      "secenekler": [
+        { "metin": "$719$", "yanilgi": "dagitma" },
+        { "metin": "$5$", "yanilgi": "carpan-sayisi" },
+        { "metin": "$24$", "yanilgi": "n-kaydirma" },
+        { "metin": "$120$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$6! = 720$ olduğundan $n = 6$.",
+        "$(n-1)! = 5! = 120$; ya da $(n-1)! = \\frac{n!}{n} = \\frac{720}{6}$.",
+        "Cevap: $120$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

@@ -1,0 +1,302 @@
+{
+  "id": "tek-cift-asal",
+  "ad": "Tek, çift ve asal sayılar",
+  "onkosullar": ["sayi-kumeleri"],
+  "ozet": "Çift sayılar $2n$, tek sayılar $2n+1$ biçimindedir ($n$ tam sayı).\nToplamda tek terimlerin adedi çiftse sonuç çift, tekse sonuç tektir; çarpımda bir çift çarpan varsa sonuç çifttir.\nPozitif kuvvet almak tek-çiftliği değiştirmez: tek sayının kuvvetleri tek, çift sayınınkiler çifttir.\nAsal sayılar $1$'den büyük olup yalnızca $1$'e ve kendisine bölünür; $1$ asal değildir, çift olan asal yalnızca $2$'dir.\nEn büyük ortak böleni $1$ olan sayılar aralarında asaldır; ardışık tam sayılar her zaman aralarında asaldır.",
+  "anlatim": [
+    {
+      "baslik": "Çift ve tek sayılar",
+      "metin": "$2$'ye kalansız bölünen tam sayılar çifttir ve $2n$ biçiminde yazılır ($n$ bir tam sayı). $2$'ye bölündüğünde $1$ kalanı veren sayılar tektir: $2n+1$ (ya da $2n-1$). Bir tam sayının tek mi çift mi olduğunu son basamağı söyler; bu negatif sayılar için de geçerlidir. $0$ çifttir; negatif sayılar da tek ya da çift olabilir.",
+      "ornek": "$-14 = 2 \\cdot (-7)$ çifttir; $-9 = 2 \\cdot (-5) + 1$ tektir."
+    },
+    {
+      "baslik": "Toplama ve çıkarmada tek-çift",
+      "metin": "Bir tek sayıyı, ikişerli gruplara ayrılınca bir tanesi açıkta kalan bir taş yığını gibi düşün. İki tek yığın birleşince açıkta kalan iki taş eşleşir. Bu yüzden: tek ± tek = çift, çift ± çift = çift, tek ± çift = tek. Kısaca bir toplamda tek terimlerin adedi çiftse sonuç çift, tekse sonuç tektir.",
+      "ornek": "$13 + 27 + 8$: iki tek terim var, sonuç çifttir ($48$)."
+    },
+    {
+      "baslik": "Çarpmada tek-çift",
+      "metin": "Çarpanlardan en az biri çiftse çarpım çifttir, çünkü o çarpandaki $2$ sonuca da geçer. Çarpım ancak bütün çarpanlar tek ise tek olur. Toplama kuralıyla karıştırma: tek · tek tektir, çift değil.",
+      "ornek": "$7 \\cdot 9 \\cdot 11$ tektir; $7 \\cdot 9 \\cdot 10$ çifttir."
+    },
+    {
+      "baslik": "Kuvvetlerde tek-çift",
+      "metin": "Pozitif bir kuvvet, aynı sayıyı kendisiyle çarpmaktır; bu yüzden tek-çiftliği değiştirmez. Tek sayının her pozitif kuvveti tek, çift sayının her pozitif kuvveti çifttir. Üssün kendisinin tek ya da çift olmasının bir önemi yoktur.",
+      "ornek": "$3^{8}$ tektir ($8$ çift olsa bile); $6^{5}$ çifttir."
+    },
+    {
+      "baslik": "Kesinlikle mi, olabilir mi?",
+      "metin": "Harfli bir ifade için \"kesinlikle çift\" demek, harflerin alabileceği her değerde çift demektir. Birkaç sayı denemek bunu kanıtlamaz; ya kurallarla gösteririz ya da bir karşı örnekle çürütürüz. Örneğin $a(a+1)$ ardışık iki tam sayının çarpımıdır; bunlardan biri mutlaka çift olduğundan ifade her zaman çifttir.",
+      "ornek": "$a^{2} + 1$, $a = 3$ için $10$ (çift) ama $a = 2$ için $5$ (tek); kesinlikle çift değildir."
+    },
+    {
+      "baslik": "Asal sayılar",
+      "metin": "$1$'den büyük olup yalnızca $1$'e ve kendisine bölünen pozitif tam sayılara asal sayı denir: $2, 3, 5, 7, 11, 13, 17, 19, 23, \\dots$ $1$ asal değildir, çünkü yalnızca bir pozitif böleni vardır. Çift olan asal sayı yalnızca $2$'dir; daha büyük her çift sayı $2$'ye de bölünür. Her tek sayı da asal değildir: $9$, $15$, $21$ gibi. Bir $n$ sayısının asal olup olmadığını anlamak için $\\sqrt{n}$'den küçük ya da ona eşit asallara bölmeyi denemek yeter.",
+      "ornek": "$97$: $9^{2} = 81 < 97 < 100 = 10^{2}$; $2, 3, 5, 7$'nin hiçbiri $97$'yi bölmez, $97$ asaldır."
+    },
+    {
+      "baslik": "Aralarında asal sayılar",
+      "metin": "En büyük ortak bölenleri $1$ olan iki tam sayıya aralarında asal denir; yani $1$'den başka ortak pozitif bölenleri yoktur. Sayıların kendilerinin asal olması gerekmez. Ardışık iki tam sayı her zaman aralarında asaldır: ikisini birden bölen bir sayı, farklarını, yani $1$'i de bölmek zorundadır.",
+      "ornek": "$8$ ile $15$ aralarında asaldır; $21$ ile $28$ değildir (ikisi de $7$'ye bölünür)."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$a$ tek bir tam sayı ise $a^{3} + 4a + 7$ tek midir, çift midir?",
+      "adimlar": [
+        "$a$ tek olduğundan $a^{3}$ de tektir; kuvvet tek-çiftliği değiştirmez.",
+        "$4a$ çifttir, çünkü çarpanlardan biri ($4$) çifttir.",
+        "$7$ tektir. Toplamda iki tek terim ($a^{3}$ ve $7$) var; adedi çift olduğundan sonuç çifttir."
+      ],
+      "cevap": "Çift"
+    },
+    {
+      "soru": "$n$ bir tam sayı ise $n^{2} + 3n$ her zaman çift midir?",
+      "adimlar": [
+        "İfadeyi çarpım olarak yazalım: $n^{2} + 3n = n(n+3)$.",
+        "$n$ çiftse çarpanlardan biri çift olduğu için çarpım çifttir.",
+        "$n$ tekse $n + 3$ çifttir (tek + tek), çarpım yine çifttir."
+      ],
+      "cevap": "Evet, her zaman çifttir."
+    },
+    {
+      "soru": "$119$ asal mıdır?",
+      "adimlar": [
+        "$10^{2} = 100 < 119 < 121 = 11^{2}$; bu yüzden $2, 3, 5, 7$ asallarını denemek yeter.",
+        "$119$ tektir, rakamları toplamı $11$ olduğu için $3$'e bölünmez, $5$ ile de bitmez.",
+        "$7$'yi deneyelim: $119 = 7 \\cdot 17$."
+      ],
+      "cevap": "Hayır, $119 = 7 \\cdot 17$ asal değildir."
+    },
+    {
+      "soru": "$12$ ile $35$ aralarında asal mıdır?",
+      "adimlar": [
+        "Asal çarpanlarına ayıralım: $12 = 2^{2} \\cdot 3$ ve $35 = 5 \\cdot 7$.",
+        "Ortak asal çarpan yoktur; en büyük ortak bölen $1$'dir."
+      ],
+      "cevap": "Evet; ikisi de asal olmadığı hâlde aralarında asaldır."
+    }
+  ],
+  "ipuclari": [
+    "Her terimi tek ya da çift diye etiketle: toplamda tek terimlerin adedini say, çarpımda bir tane çift çarpan olup olmadığına bak; kuvvet almak tek-çiftliği değiştirmez.",
+    "\"Kesinlikle\" sorularında ifadeyi hem tek hem çift bir değerle dene; bir karşı örnek o seçeneği eler. Asallıkta $1$'in asal olmadığını, çift olan asalın yalnızca $2$ olduğunu, aralarında asallıkta ise ortak bölene bakılacağını unutma."
+  ],
+  "yanilgilar": [
+    {
+      "id": "toplama-kurali",
+      "ad": "Toplamada tek-çift kuralını yanlış uygulamak",
+      "neden": "Çarpmadaki kural toplamaya taşınmış: terimlerden biri çiftse toplamın çift, terimlerin hepsi tekse toplamın tek olacağı sanılmış (ör. tek + tek = tek ya da $4x + 1$ çift).",
+      "hatirlatma": "tek ± tek = çift, çift ± çift = çift, tek ± çift = tek. Toplamda tek terimlerin adedine bak; toplamda bir çift terimin bulunması sonucu çift yapmaya yetmez."
+    },
+    {
+      "id": "carpim-kurali",
+      "ad": "Çarpmada tek-çift kuralını yanlış uygulamak",
+      "neden": "Toplama kuralı çarpmaya taşınmış: tek · tek sonucu çift ya da tek · çift sonucu tek sanılmış.",
+      "hatirlatma": "Çarpanlardan biri bile çiftse çarpım çifttir; çarpım ancak bütün çarpanlar tekse tek olur."
+    },
+    {
+      "id": "us-paritesi",
+      "ad": "Üssün tek-çiftliği değiştirdiğini sanmak",
+      "neden": "Tek bir sayının çift kuvveti çift, çift bir sayının tek kuvveti tek sanılmış; yani sonuca tabana değil üsse bakılarak karar verilmiş.",
+      "hatirlatma": "Pozitif kuvvet tabanın tek-çiftliğini korur: $5^{4}$ tektir, $2^{7}$ çifttir. Üsse değil tabana bak."
+    },
+    {
+      "id": "ornek-yeterli",
+      "ad": "Birkaç örnekte doğru çıkanı kesin sanmak",
+      "neden": "İfade yalnızca birkaç değerle denenmiş, o değerlerde tuttuğu için her zaman doğru kabul edilmiş.",
+      "hatirlatma": "\"Kesinlikle\" her değer için doğru demektir. Hem tek hem çift değerleri dene; bir karşı örnek ifadeyi çürütmeye yeter."
+    },
+    {
+      "id": "bir-asal",
+      "ad": "$1$'i asal saymak",
+      "neden": "$1$ yalnızca $1$'e ve kendisine bölündüğü için asal sanılmış.",
+      "hatirlatma": "Asal sayılar $1$'den büyüktür ve tam iki pozitif böleni vardır. $1$'in yalnızca bir böleni vardır, asal değildir; en küçük asal $2$'dir."
+    },
+    {
+      "id": "iki-asal-degil",
+      "ad": "Bütün asalları tek sanmak",
+      "neden": "Asal sayılar tek sayılarla özdeşleştirilmiş, $2$ unutulmuş ya da asal sayılmamış.",
+      "hatirlatma": "$2$ asaldır ve çift olan asal yalnızca odur. İki asal sayının toplamı tekse biri mutlaka $2$'dir."
+    },
+    {
+      "id": "tek-asal",
+      "ad": "Tek sayıları asal sanmak",
+      "neden": "$9$, $51$, $91$ gibi tek sayılar bölenleri denenmeden asal kabul edilmiş.",
+      "hatirlatma": "Tek olmak asal olmak demek değildir: $51 = 3 \\cdot 17$, $91 = 7 \\cdot 13$. $\\sqrt{n}$'e kadar olan asallara bölmeyi dene."
+    },
+    {
+      "id": "aralarinda-asal",
+      "ad": "Aralarında asallığa ortak bölene bakmadan karar vermek",
+      "neden": "Sayıların biri tek biri çift olduğu, ikisinin de $2$'ye bölünmediği ya da kendileri asal olmadığı için sonuca varılmış; ortak bölenler kontrol edilmemiş.",
+      "hatirlatma": "Aralarında asal demek en büyük ortak bölenin $1$ olması demektir. Sayıları çarpanlarına ayır ve ortak bir asal çarpan ara."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$a$ tek, $b$ çift birer tam sayıdır. Aşağıdakilerden hangisi kesinlikle tektir?",
+      "secenekler": [
+        { "metin": "$a \\cdot b$", "yanilgi": "carpim-kurali" },
+        { "metin": "$3a + 1$", "yanilgi": "toplama-kurali" },
+        { "metin": "$a^{2} + b$" },
+        { "metin": "$b^{3}$", "yanilgi": "us-paritesi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$a^{2}$ tektir (kuvvet tek-çiftliği korur), $b$ çifttir; tek + çift = tek.",
+        "Diğerleri: $a \\cdot b$ çifttir (bir çift çarpan var), $3a + 1$ tek + tek = çifttir, $b^{3}$ çifttir.",
+        "Cevap: $a^{2} + b$."
+      ]
+    },
+    {
+      "soru": "$x$ bir tam sayı olmak üzere aşağıdakilerden hangisi her zaman çifttir?",
+      "secenekler": [
+        { "metin": "$x^{2} + 1$", "yanilgi": "ornek-yeterli" },
+        { "metin": "$x^{2}$", "yanilgi": "us-paritesi" },
+        { "metin": "$4x + 1$", "yanilgi": "toplama-kurali" },
+        { "metin": "$x^{2} + x$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$x^{2} + x = x(x+1)$ ardışık iki tam sayının çarpımıdır; biri mutlaka çift olduğundan sonuç her zaman çifttir.",
+        "$x = 2$ için $x^{2} + 1 = 5$ tektir; $x = 3$ için $x^{2} = 9$ tektir; $4x + 1$ ise her zaman tektir.",
+        "Cevap: $x^{2} + x$."
+      ]
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi asal sayıdır?",
+      "secenekler": [
+        { "metin": "$47$" },
+        { "metin": "$51$", "yanilgi": "tek-asal" },
+        { "metin": "$1$", "yanilgi": "bir-asal" },
+        { "metin": "$91$", "yanilgi": "tek-asal" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$51 = 3 \\cdot 17$ ve $91 = 7 \\cdot 13$ asal değildir; $1$ de asal sayılmaz.",
+        "$6^{2} = 36 < 47 < 49 = 7^{2}$; $47$ sayısı $2$, $3$ ve $5$'e bölünmez, bu yüzden asaldır.",
+        "Cevap: $47$."
+      ]
+    },
+    {
+      "soru": "$1$'den $20$'ye kadar ($1$ ve $20$ dahil) kaç tane asal sayı vardır?",
+      "secenekler": [
+        { "metin": "$9$", "yanilgi": "bir-asal" },
+        { "metin": "$8$" },
+        { "metin": "$10$", "yanilgi": "tek-asal" },
+        { "metin": "$7$", "yanilgi": "iki-asal-degil" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Asallar: $2, 3, 5, 7, 11, 13, 17, 19$.",
+        "$1$ asal değildir; $9$ ve $15$ tek oldukları hâlde asal değildir; $2$ ise asaldır.",
+        "Cevap: $8$."
+      ]
+    },
+    {
+      "soru": "$p$ ve $q$ birbirinden farklı iki asal sayıdır. $p + q$ tek ise aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "secenekler": [
+        { "metin": "$p + q$ bir asal sayıdır.", "yanilgi": "ornek-yeterli" },
+        { "metin": "$p$ ile $q$'dan biri $2$'dir." },
+        { "metin": "$p \\cdot q$ tektir.", "yanilgi": "iki-asal-degil" },
+        { "metin": "$p - q$ çifttir.", "yanilgi": "iki-asal-degil" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İki tek sayının toplamı çifttir; toplam tek olduğuna göre sayılardan biri çift olmalıdır. Çift olan asal yalnızca $2$'dir.",
+        "$2 + 7 = 9$ asal değildir; $p \\cdot q$ içinde $2$ olduğundan çifttir; $p - q$ ise $p + q$ gibi tektir.",
+        "Cevap: $p$ ile $q$'dan biri $2$'dir."
+      ]
+    },
+    {
+      "soru": "Aşağıdaki sayı çiftlerinden hangisi aralarında asaldır?",
+      "secenekler": [
+        { "metin": "$21$ ve $35$", "yanilgi": "aralarinda-asal" },
+        { "metin": "$26$ ve $39$", "yanilgi": "aralarinda-asal" },
+        { "metin": "$14$ ve $25$" },
+        { "metin": "$51$ ve $57$", "yanilgi": "tek-asal" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$21$ ile $35$ ortak $7$, $26$ ile $39$ ortak $13$, $51$ ile $57$ ortak $3$ çarpanına sahiptir.",
+        "$14 = 2 \\cdot 7$ ve $25 = 5^{2}$; ortak asal çarpanları yoktur.",
+        "Cevap: $14$ ve $25$."
+      ]
+    },
+    {
+      "soru": "Ardışık iki pozitif tam sayı için aşağıdakilerden hangisi her zaman doğrudur?",
+      "secenekler": [
+        { "metin": "Biri asaldır.", "yanilgi": "ornek-yeterli" },
+        { "metin": "Çarpımları tektir.", "yanilgi": "carpim-kurali" },
+        { "metin": "Toplamları çifttir.", "yanilgi": "toplama-kurali" },
+        { "metin": "Aralarında asaldırlar." }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İki sayıyı birden bölen bir sayı, aralarındaki farkı, yani $1$'i de bölmelidir; bu yüzden ortak bölenleri yalnızca $1$'dir.",
+        "$8$ ile $9$'un hiçbiri asal değildir; biri çift olduğundan çarpım çift, biri tek biri çift olduğundan toplam tektir.",
+        "Cevap: aralarında asaldırlar."
+      ]
+    },
+    {
+      "soru": "$m$ tek, $n$ çift birer tam sayıdır. Aşağıdakilerden hangisi kesinlikle çifttir?",
+      "secenekler": [
+        { "metin": "$mn + m + 1$" },
+        { "metin": "$m^{2} + n$", "yanilgi": "us-paritesi" },
+        { "metin": "$3m + n$", "yanilgi": "carpim-kurali" },
+        { "metin": "$m + n + 2$", "yanilgi": "toplama-kurali" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$mn$ çifttir; $m$ ve $1$ tektir. Toplamda iki tek terim olduğundan sonuç çifttir.",
+        "$m^{2} + n$ tek + çift, $3m + n$ tek + çift, $m + n + 2$ tek + çift + çift; üçü de tektir.",
+        "Cevap: $mn + m + 1$."
+      ]
+    },
+    {
+      "soru": "$a$ ve $b$ birer tam sayıdır ve $a \\cdot b$ tektir. Aşağıdakilerden hangisi kesinlikle çifttir?",
+      "secenekler": [
+        { "metin": "$a^{2} \\cdot b$", "yanilgi": "us-paritesi" },
+        { "metin": "$ab + 2$", "yanilgi": "toplama-kurali" },
+        { "metin": "$5a$", "yanilgi": "carpim-kurali" },
+        { "metin": "$a + b$" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Çarpım tek olduğuna göre $a$ da $b$ de tektir.",
+        "$a + b$ tek + tek olduğundan çifttir. Öbürleri: $a^{2} b$ tek · tek = tek, $ab + 2$ tek + çift = tek, $5a$ tek · tek = tektir.",
+        "Cevap: $a + b$."
+      ]
+    },
+    {
+      "soru": "Bir kırtasiyede tanesi $5$ TL olan kalemlerden $x$ tane, tanesi $4$ TL olan defterlerden $y$ tane alınıp toplam $47$ TL ödeniyor ($x$ ve $y$ pozitif tam sayılar). Aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "secenekler": [
+        { "metin": "$x$ çifttir.", "yanilgi": "carpim-kurali" },
+        { "metin": "$x$ tektir." },
+        { "metin": "$y$ tektir.", "yanilgi": "ornek-yeterli" },
+        { "metin": "$x + y$ tektir.", "yanilgi": "ornek-yeterli" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Denklem $5x + 4y = 47$. $4y$ çift, $47$ tek olduğundan $5x$ tek olmalıdır; $5$ tek olduğu için bu ancak $x$ tek ise olur.",
+        "Çözümler: $(x, y) = (3, 8)$ ve $(7, 3)$. $(3, 8)$'de $y$ çift, $(7, 3)$'te $x + y = 10$ çift; bu iki seçenek kesin değildir.",
+        "Cevap: $x$ tektir."
+      ]
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        { "metin": "Çift olan asal sayı yalnızca $2$'dir.", "yanilgi": "iki-asal-degil" },
+        { "metin": "$9$ asal sayı değildir.", "yanilgi": "tek-asal" },
+        { "metin": "En küçük asal sayı $1$'dir." },
+        { "metin": "Ardışık iki tam sayı aralarında asaldır.", "yanilgi": "aralarinda-asal" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$2$ asaldır ve ondan büyük her çift sayı $2$'ye bölünür; $9 = 3 \\cdot 3$; ardışık sayıların ortak böleni yalnızca $1$'dir. Bu üç ifade doğrudur.",
+        "$1$'in yalnızca bir pozitif böleni vardır, asal değildir; en küçük asal $2$'dir.",
+        "Cevap: en küçük asal sayı $1$'dir."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}
