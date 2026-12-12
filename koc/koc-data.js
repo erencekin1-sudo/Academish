@@ -5389,6 +5389,1226 @@ window.AGS_KOC_DATA = {
         }
       ],
       "soruTipleri": []
+    },
+    {
+      "id": "basamak-ve-cozumleme",
+      "ad": "Basamak ve sayıların çözümlenmesi",
+      "onkosullar": [
+        "sayi-kumeleri",
+        "terim-ve-karsiya-gecirme"
+      ],
+      "ozet": "Bir sayıdaki rakamların adedi, sayının basamak sayısıdır. Rakamlar, bulundukları basamağın değeriyle çarpılıp toplanarak çözümlenir: $\\overline{ab}=10a+b$, $\\overline{abc}=100a+10b+c$, $\\overline{a0b}=100a+b$.\n$\\overline{ab}$ yazılışı iki rakamın yan yana yazılışıdır; $a\\cdot b$ çarpımı ya da $a+b$ toplamı değildir.\nSayının en solundaki rakam $0$ olamaz.\nBir basamaktaki rakam $k$ artarsa sayı, o basamağın değerinin $k$ katı kadar artar.",
+      "anlatim": [
+        {
+          "baslik": "Basamak sayısı",
+          "metin": "Bir sayıyı oluşturan rakamların adedine basamak sayısı denir. Sayıyı sağdan sola doğru basamaklara ayırırız: birler, onlar, yüzler, binler... En soldaki rakam $0$ olamaz.",
+          "ornek": "$3$ bir, $15$ iki, $148$ üç, $2017$ dört basamaklıdır."
+        },
+        {
+          "baslik": "Basamak değeri ve çözümleme",
+          "metin": "Bir rakamın değeri bulunduğu basamağa göre değişir: birler basamağında kendisi, onlar basamağında $10$ katı, yüzler basamağında $100$ katı... Sayıyı rakamlarının basamak değerlerinin toplamı olarak yazmaya çözümleme denir.",
+          "ornek": "$\\overline{ab}=10a+b$ ve $\\overline{abc}=100a+10b+c$."
+        },
+        {
+          "baslik": "Harflerle yazılan sayılar",
+          "metin": "Rakamları harfle gösterilen sayıları üstü çizili yazarız: $\\overline{ab}$. Bu iki rakamın yan yana yazılışıdır; çarpma değildir. Çarpmayı ise $a\\cdot b$ ile gösteririz. Sıfır rakamı da yerini korur: $\\overline{a0b}=100a+b$.",
+          "ornek": "$a=3,b=8$ için $\\overline{ab}=38$, $a\\cdot b=24$."
+        },
+        {
+          "baslik": "Bir basamak değişince",
+          "metin": "Bir basamaktaki rakam arttığında ya da azaldığında sayı, o basamağın değeri kadar değişir. Birden fazla basamak değişiyorsa değişimler toplanır.",
+          "ornek": "Yüzler basamağı $3$ artarsa sayı $300$ artar; birler basamağı $2$ azalırsa $2$ azalır: toplam değişim $298$ artıştır."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı sayısını çözümleyelim.",
+          "adimlar": [
+            "Onlar basamağındaki $a$ rakamı $10a$ değerindedir.",
+            "Birler basamağındaki $b$ rakamı $b$ değerindedir: $10a+b$."
+          ],
+          "cevap": "$10a+b$"
+        },
+        {
+          "soru": "$\\overline{a0b}$ üç basamaklı sayısını çözümleyelim.",
+          "adimlar": [
+            "Yüzler basamağı $100a$; onlar basamağı $0$ olduğundan $10\\cdot0=0$.",
+            "Birler basamağı $b$: $100a+b$."
+          ],
+          "cevap": "$100a+b$"
+        },
+        {
+          "soru": "$582$ sayısında onlar basamağındaki rakamın basamak değeri kaçtır?",
+          "adimlar": [
+            "Onlar basamağındaki rakam $8$'dir.",
+            "Basamak değeri $8\\cdot10=80$."
+          ],
+          "cevap": "$80$"
+        },
+        {
+          "soru": "Dört basamaklı bir sayının yüzler basamağı $3$ artırılıp onlar basamağı $4$ azaltılırsa sayı kaç artar?",
+          "adimlar": [
+            "Yüzler basamağı $3$ artarsa sayı $300$ artar.",
+            "Onlar basamağı $4$ azalırsa sayı $40$ azalır: $300-40=260$."
+          ],
+          "cevap": "$260$"
+        }
+      ],
+      "ipuclari": [
+        "Rakamları harfle gösterilen sayıyı çözümlemeden önce kaç basamaklı olduğuna bak; basamak değerleri sağdan sola $1,10,100,\\dots$ diye gider.",
+        "Bir basamağın değeri değişince sayıdaki değişim, rakam farkı çarpı basamak değeridir; birden fazla basamak değişiyorsa değişimleri işaretleriyle topla."
+      ],
+      "yanilgilar": [
+        {
+          "id": "carpim-sanma",
+          "ad": "Yan yana yazılan rakamları çarpmak",
+          "neden": "$\\overline{ab}$ sayısı $a\\cdot b$ çarpımıymış gibi işlenmiş.",
+          "hatirlatma": "$\\overline{ab}$ iki rakamın yan yana yazılışıdır: $\\overline{ab}=10a+b$; $a\\cdot b$ ayrı bir ifadedir."
+        },
+        {
+          "id": "toplam-sanma",
+          "ad": "Rakamları basamak değeri olmadan toplamak",
+          "neden": "Sayı, rakamlarının toplamıymış gibi $a+b$ ya da $a+b+c$ yazılmış.",
+          "hatirlatma": "Her rakam basamağının değeriyle çarpılır: $\\overline{abc}=100a+10b+c$; rakamlar toplamı yalnızca $a+b+c$'dir."
+        },
+        {
+          "id": "ters-cozumleme",
+          "ad": "Basamak değerlerini ters yazmak",
+          "neden": "En soldaki rakama birler basamağının, en sağdakine yüzler basamağının değeri verilmiş.",
+          "hatirlatma": "Sağdan sola basamaklar: birler, onlar, yüzler. $\\overline{ab}$ için $a$ onlar basamağındadır: $10a+b$."
+        },
+        {
+          "id": "basamak-degeri-yanlis",
+          "ad": "Basamak değerini yanlış almak",
+          "neden": "Bir rakamın değeri yanlış kuvvetle çarpılmış, sıfır rakamı yerine başka bir sayı yazılmış ya da sıfır basamağı atlanmış.",
+          "hatirlatma": "Birler $1$, onlar $10$, yüzler $100$, binler $1000$; sıfır rakamı da yerini korur."
+        },
+        {
+          "id": "yanlis-basamak-okuma",
+          "ad": "Yanlış basamağı okumak",
+          "neden": "Onlar basamağı sorulduğu halde başka bir basamaktaki (birler basamağındaki) rakam alınmış.",
+          "hatirlatma": "Basamakları sağdan sola adlandır: birler, onlar, yüzler. $47$'de onlar basamağındaki rakam $4$'tür."
+        },
+        {
+          "id": "rakam-ile-basamak-degeri",
+          "ad": "Rakam ile basamak değerini karıştırmak",
+          "neden": "Basamak değeri yerine yalnızca rakamın kendisi yazılmış.",
+          "hatirlatma": "Basamak değeri = rakam $\\times$ basamağın değeri: onlar basamağındaki $4$ için $4\\cdot10=40$."
+        },
+        {
+          "id": "azalma-artis-karistirma",
+          "ad": "Azalmayı artış gibi saymak",
+          "neden": "Azalan basamağın değişimi çıkarılacakken eklenmiş.",
+          "hatirlatma": "Artan basamaklar toplanır, azalan basamaklar çıkarılır: $2000-5=1995$."
+        },
+        {
+          "id": "parantez-isareti",
+          "ad": "Parantezin önündeki eksiyi dağıtmamak",
+          "neden": "$-(a+b)$ ifadesinde eksi işareti yalnızca ilk terime uygulanmış.",
+          "hatirlatma": "$-(a+b)=-a-b$; eksi işareti içteki her terimi değiştirir."
+        },
+        {
+          "id": "sifir-kosulu",
+          "ad": "Hangi rakamın sıfır olamayacağını karıştırmak",
+          "neden": "Sayının başındaki değil, sonundaki rakamın sıfır olamayacağı düşünülmüş.",
+          "hatirlatma": "Yalnızca en soldaki rakam $0$ olamaz; $30$ ve $50$ gibi sayıların birler basamağı $0$ olabilir."
+        },
+        {
+          "id": "kosul-karistirma",
+          "ad": "Rakamlar arasında olmayan bir koşul varsaymak",
+          "neden": "Rakamların farklı ya da sıralı olması gerektiği düşünülmüş.",
+          "hatirlatma": "Rakamlar aynı olabilir ($33$) ve istenen sırada olabilir; yalnızca baştaki rakam $0$ olamaz."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı bir sayı olduğuna göre çözümlenmiş yazılışı hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$10a+b$"
+            },
+            {
+              "metin": "$a\\cdot b$",
+              "yanilgi": "carpim-sanma"
+            },
+            {
+              "metin": "$a+b$",
+              "yanilgi": "toplam-sanma"
+            },
+            {
+              "metin": "$10b+a$",
+              "yanilgi": "ters-cozumleme"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Onlar basamağındaki $a$ rakamının basamak değeri $10a$, birler basamağındaki $b$ rakamının değeri $b$'dir.",
+            "Toplayınca $\\overline{ab}=10a+b$ olur."
+          ]
+        },
+        {
+          "soru": "$\\overline{abc}$ üç basamaklı bir sayı olduğuna göre çözümlenmiş yazılışı hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$a+b+c$",
+              "yanilgi": "toplam-sanma"
+            },
+            {
+              "metin": "$100c+10b+a$",
+              "yanilgi": "ters-cozumleme"
+            },
+            {
+              "metin": "$10a+10b+c$",
+              "yanilgi": "basamak-degeri-yanlis"
+            },
+            {
+              "metin": "$100a+10b+c$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Yüzler basamağı $100a$, onlar basamağı $10b$, birler basamağı $c$ değerindedir.",
+            "Toplayınca $\\overline{abc}=100a+10b+c$ olur."
+          ]
+        },
+        {
+          "soru": "$\\overline{a0b}$ üç basamaklı bir sayı olduğuna göre çözümlenmiş yazılışı hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$100a+10+b$",
+              "yanilgi": "basamak-degeri-yanlis"
+            },
+            {
+              "metin": "$100a+b$"
+            },
+            {
+              "metin": "$10a+b$",
+              "yanilgi": "basamak-degeri-yanlis"
+            },
+            {
+              "metin": "$a+b$",
+              "yanilgi": "toplam-sanma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Yüzler basamağı $100a$; onlar basamağındaki rakam $0$ olduğundan $10\\cdot0=0$; birler basamağı $b$.",
+            "Çözümleme $100a+0+b=100a+b$ olur."
+          ]
+        },
+        {
+          "soru": "$47$ sayısında onlar basamağındaki rakamın basamak değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "rakam-ile-basamak-degeri"
+            },
+            {
+              "metin": "$40$"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "yanlis-basamak-okuma"
+            },
+            {
+              "metin": "$400$",
+              "yanilgi": "basamak-degeri-yanlis"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Rakam ile basamak değeri farklı şeylerdir. Onlar basamağındaki rakam $4$'tür.",
+            "Basamak değeri, rakamın bulunduğu basamağın değeriyle çarpımıdır: $4\\cdot10=40$."
+          ]
+        },
+        {
+          "soru": "Üç basamaklı bir sayının yüzler basamağı $2$ artırılırsa sayı kaç artar?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "rakam-ile-basamak-degeri"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "basamak-degeri-yanlis"
+            },
+            {
+              "metin": "$2000$",
+              "yanilgi": "basamak-degeri-yanlis"
+            },
+            {
+              "metin": "$200$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Yüzler basamağındaki rakam $1$ artarsa sayı $100$ artar.",
+            "Rakam $2$ artarsa sayı $2\\cdot100=200$ artar."
+          ]
+        },
+        {
+          "soru": "Dört basamaklı bir sayının binler basamağı $2$ artırılıp birler basamağı $5$ azaltılırsa sayı kaç artar?",
+          "secenekler": [
+            {
+              "metin": "$1995$"
+            },
+            {
+              "metin": "$2005$",
+              "yanilgi": "azalma-artis-karistirma"
+            },
+            {
+              "metin": "$1950$",
+              "yanilgi": "basamak-degeri-yanlis"
+            },
+            {
+              "metin": "$-3$",
+              "yanilgi": "rakam-ile-basamak-degeri"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Binler basamağı $2$ artarsa sayı $2\\cdot1000=2000$ artar.",
+            "Birler basamağı $5$ azalırsa sayı $5$ azalır. Toplam değişim $2000-5=1995$ artıştır."
+          ]
+        },
+        {
+          "soru": "$a=3$ ve $b=8$ için $\\overline{a5b}$ sayısı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$16$",
+              "yanilgi": "toplam-sanma"
+            },
+            {
+              "metin": "$853$",
+              "yanilgi": "ters-cozumleme"
+            },
+            {
+              "metin": "$358$"
+            },
+            {
+              "metin": "$120$",
+              "yanilgi": "carpim-sanma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$\\overline{a5b}$ üç basamaklı bir sayıdır: yüzler basamağında $a=3$, onlar basamağında $5$, birler basamağında $b=8$ vardır.",
+            "Sayı $358$'dir ($100\\cdot3+10\\cdot5+8=358$)."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}-(a+b)$ ifadesi aşağıdakilerden hangisine eşittir?",
+          "secenekler": [
+            {
+              "metin": "$9b$",
+              "yanilgi": "ters-cozumleme"
+            },
+            {
+              "metin": "$9a+2b$",
+              "yanilgi": "parantez-isareti"
+            },
+            {
+              "metin": "$a\\cdot b-a-b$",
+              "yanilgi": "carpim-sanma"
+            },
+            {
+              "metin": "$9a$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İki basamaklı sayıyı çözümleyelim: $10a+b-(a+b)$.",
+            "Eksi işareti parantezdeki her terime dağılır: $10a+b-a-b=9a$."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayı olduğuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+          "secenekler": [
+            {
+              "metin": "$a\\neq0$"
+            },
+            {
+              "metin": "$b\\neq0$",
+              "yanilgi": "sifir-kosulu"
+            },
+            {
+              "metin": "$a\\neq b$",
+              "yanilgi": "kosul-karistirma"
+            },
+            {
+              "metin": "$a>b$",
+              "yanilgi": "kosul-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bir sayının en solundaki rakam $0$ olamaz; yoksa sayı iki basamaklı olmaz. Bu yüzden $a\\neq0$.",
+            "$b=0$ olabilir (örneğin $30$), $a=b$ olabilir ($33$) ve $a<b$ olabilir ($12$); yani diğer seçenekler kesin değildir."
+          ]
+        },
+        {
+          "soru": "Yüzler basamağı $4$, onlar basamağı $b$, birler basamağı $9$ olan üç basamaklı sayının çözümlenmiş yazılışı hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$4+b+9$",
+              "yanilgi": "toplam-sanma"
+            },
+            {
+              "metin": "$400+10b+9$"
+            },
+            {
+              "metin": "$900+10b+4$",
+              "yanilgi": "ters-cozumleme"
+            },
+            {
+              "metin": "$400+b+90$",
+              "yanilgi": "basamak-degeri-yanlis"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Yüzler basamağı: $4\\cdot100=400$. Onlar basamağı: $b\\cdot10=10b$. Birler basamağı: $9$.",
+            "Toplayınca $400+10b+9$ olur."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı sayısının soluna $5$ rakamı yazılırsa oluşan üç basamaklı sayının çözümlenmiş yazılışı hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$5+10a+b$",
+              "yanilgi": "basamak-degeri-yanlis"
+            },
+            {
+              "metin": "$50+10a+b$",
+              "yanilgi": "basamak-degeri-yanlis"
+            },
+            {
+              "metin": "$500+10a+b$"
+            },
+            {
+              "metin": "$500+a+b$",
+              "yanilgi": "toplam-sanma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Yeni sayıda $5$ yüzler basamağındadır: $5\\cdot100=500$.",
+            "$a$ onlar, $b$ birler basamağında kalır: $500+10a+b$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "rakamlari-yer-degistirme",
+      "ad": "Rakamların yer değiştirmesi (ab ± ba)",
+      "onkosullar": [
+        "basamak-ve-cozumleme",
+        "terim-ve-karsiya-gecirme"
+      ],
+      "ozet": "$\\overline{ab}+\\overline{ba}=11(a+b)$; toplam $11$'in katıdır.\n$\\overline{ab}-\\overline{ba}=9(a-b)$; fark $9$'un katıdır.\n$\\overline{abc}+\\overline{bca}+\\overline{cab}=111(a+b+c)$.\nHer iki sayı da iki basamaklıysa $a\\neq0$ ve $b\\neq0$ olmalıdır.",
+      "anlatim": [
+        {
+          "baslik": "Toplam: $11$'in katı",
+          "metin": "İki basamaklı sayıyla rakamlarının yer değiştirmişini toplayalım: $(10a+b)+(10b+a)=11a+11b=11(a+b)$. Yani toplam her zaman $11$'in katıdır ve $a+b$ doğrudan bulunur.",
+          "ornek": "$\\overline{ab}+\\overline{ba}=33$ ise $11(a+b)=33$, $a+b=3$."
+        },
+        {
+          "baslik": "Fark: $9$'un katı",
+          "metin": "Fark için $(10a+b)-(10b+a)=9a-9b=9(a-b)$ bulunur. Fark $9$'un katıdır ve $a-b$ farkı doğrudan bulunur.",
+          "ornek": "$\\overline{ab}-\\overline{ba}=54$ ise $9(a-b)=54$, $a-b=6$."
+        },
+        {
+          "baslik": "Üç basamaklı: $111$'in katı",
+          "metin": "Üç rakamın dönüşümlü yazıldığı üç sayının toplamında her rakam yüzler, onlar ve birler basamağında birer kez yer alır: $111(a+b+c)$.",
+          "ornek": "$\\overline{abc}+\\overline{bca}+\\overline{cab}=1332$ ise $a+b+c=12$."
+        },
+        {
+          "baslik": "Sınırlara dikkat",
+          "metin": "Rakamlar $0$ ile $9$ arasındadır. İki sayı da iki basamaklıysa ikisinin de ilk rakamı $0$ olamaz; yani $a\\neq0$ ve $b\\neq0$. Üç sayı birden üç basamaklıysa ($\\overline{abc},\\overline{bca},\\overline{cab}$) $a$, $b$ ve $c$'nin hiçbiri $0$ olamaz. Bu, kaç farklı sayı olduğunu sayarken önemlidir.",
+          "ornek": "$a+b=8$ için $(1,7),(2,6),(3,5),(4,4),(5,3),(6,2),(7,1)$; $(8,0)$ olmaz, çünkü $\\overline{ba}=08$ iki basamaklı değildir."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\overline{ab}+\\overline{ba}=44$ ise $a+b$ kaçtır?",
+          "adimlar": [
+            "$\\overline{ab}+\\overline{ba}=11(a+b)$.",
+            "$11(a+b)=44$ olduğundan $a+b=4$."
+          ],
+          "cevap": "$4$"
+        },
+        {
+          "soru": "$\\overline{ab}-\\overline{ba}=36$ ise $a-b$ kaçtır?",
+          "adimlar": [
+            "$\\overline{ab}-\\overline{ba}=9(a-b)$.",
+            "$9(a-b)=36$ olduğundan $a-b=4$."
+          ],
+          "cevap": "$4$"
+        },
+        {
+          "soru": "$\\overline{ab}+\\overline{ba}=55$ olacak biçimde iki basamaklı $\\overline{ab}$ ve $\\overline{ba}$ için $\\overline{ab}$ kaç farklı değer alabilir?",
+          "adimlar": [
+            "$11(a+b)=55$ ise $a+b=5$.",
+            "$(1,4),(2,3),(3,2),(4,1)$ ($b=0$ olamaz): $14,23,32,41$ olmak üzere $4$ değer."
+          ],
+          "cevap": "$4$"
+        },
+        {
+          "soru": "$\\overline{abc}+\\overline{bca}+\\overline{cab}=999$ ise $a+b+c$ kaçtır?",
+          "adimlar": [
+            "Toplam $111(a+b+c)$.",
+            "$999:111=9$."
+          ],
+          "cevap": "$9$"
+        }
+      ],
+      "ipuclari": [
+        "Toplamda $11$'i, farkta $9$'u, üç sayının dönüşümlü toplamında $111$'i ortak çarpan olarak al; geriye rakam toplamı ya da farkı kalır.",
+        "Sayı bulurken $a$ ve $b$ için sınırları yaz: iki sayı da iki basamaklıysa ikisi de $0$ olamaz; rakamlar en çok $9$ olur."
+      ],
+      "yanilgilar": [
+        {
+          "id": "toplam-carpani-karisikligi",
+          "ad": "Toplamdaki çarpanı yanlış almak",
+          "neden": "Toplam $11(a+b)$ yerine başka bir çarpanla (ya da hiçbir çarpanla) düşünülmüş.",
+          "hatirlatma": "$\\overline{ab}+\\overline{ba}=11(a+b)$; $11$ çarpanıdır, $a+b$ ise bulunacak rakam toplamıdır."
+        },
+        {
+          "id": "fark-carpani-karisikligi",
+          "ad": "Farktaki çarpanı yanlış almak",
+          "neden": "Fark $9(a-b)$ yerine $11$ ile bölünmüş ya da çarpanın kendisi sonuç sanılmış.",
+          "hatirlatma": "$\\overline{ab}-\\overline{ba}=9(a-b)$; farkı $9$'a bölerek $a-b$ bulunur."
+        },
+        {
+          "id": "ters-cozumleme",
+          "ad": "Sayıyı ters yazmak",
+          "neden": "Sayı bulunurken rakamlar ters sırada yazılmış (ya da $\\overline{ba}$ ile $\\overline{ab}$ karıştırılmış).",
+          "hatirlatma": "İstenen sayı $\\overline{ab}$ ise onlar basamağı $a$, birler basamağı $b$'dir."
+        },
+        {
+          "id": "rakam-bulma-hatasi",
+          "ad": "Rakamları bulurken hesap hatası yapmak",
+          "neden": "Verilen denklemlerden $a$ ve $b$ yanlış bulunmuş.",
+          "hatirlatma": "Önce $a+b$ ve $a-b$ değerlerini yaz, sonra toplayıp çıkararak $a$ ve $b$'yi bul."
+        },
+        {
+          "id": "sonucun-rakamlarini-toplama",
+          "ad": "Verilen sayının rakamlarını toplamak",
+          "neden": "Toplam ya da fark olarak verilen sayının kendi rakamları toplanıp $a+b$ gibi sonuçlanmış.",
+          "hatirlatma": "Verilen sayıyı $11$, $9$ ya da $111$ çarpanına böl; rakamlarını toplamak anlamsızdır."
+        },
+        {
+          "id": "yuvarlama",
+          "ad": "Rakam terimini atlayıp yuvarlamak",
+          "neden": "Ek rakam terimi hesaba katılmadan bölme sonucu yukarı yuvarlanmış.",
+          "hatirlatma": "Ek terim bir rakamsa $11$'in katından küçüktür; bölümün tam kısmını al ve kalanı ek terimle eşleştir."
+        },
+        {
+          "id": "sinir-hatasi",
+          "ad": "Rakam sınırlarını yanlış almak",
+          "neden": "Rakamların $9$'u geçemeyeceği ya da $a=b$ olabileceği göz ardı edilmiş; seçilebilecek en büyük/en küçük değer yanlış belirlenmiş.",
+          "hatirlatma": "Rakamlar $0$-$9$ arasındadır; sınır değerleri tek tek dene."
+        },
+        {
+          "id": "b-sifir-dahil",
+          "ad": "Sıfır rakamını yanlışlıkla dahil etmek",
+          "neden": "$\\overline{ba}$ de iki basamaklı olmak zorundayken $b=0$ durumu sayılmış.",
+          "hatirlatma": "İki sayı da iki basamaklıysa $a\\neq0$ ve $b\\neq0$."
+        },
+        {
+          "id": "cift-sayma",
+          "ad": "Sıralı çiftleri aynı saymak",
+          "neden": "$(a,b)$ ve $(b,a)$ çiftlerinden biri atlanmış; oysa $\\overline{ab}$ iki farklı sayıdır.",
+          "hatirlatma": "$\\overline{17}$ ve $\\overline{71}$ farklı sayılardır; her iki sıra da ayrı sayılır."
+        },
+        {
+          "id": "esitlik-durumunu-atlama",
+          "ad": "$a=b$ durumunu atlamak",
+          "neden": "Rakamlar eşit olan sayı ($44$ gibi) dikkate alınmamış.",
+          "hatirlatma": "Rakamların birbirinden farklı olması istenmediyse $a=b$ olabilir."
+        },
+        {
+          "id": "sifir-basta-dahil",
+          "ad": "Baştaki rakamı sıfır almak",
+          "neden": "En soldaki rakamın $0$ olduğu durum da sayılmış.",
+          "hatirlatma": "En soldaki rakam $0$ olamaz; $a\\geq1$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}+\\overline{ba}$ toplamı aşağıdakilerden hangisi olabilir?",
+          "secenekler": [
+            {
+              "metin": "$66$"
+            },
+            {
+              "metin": "$60$",
+              "yanilgi": "toplam-carpani-karisikligi"
+            },
+            {
+              "metin": "$54$",
+              "yanilgi": "toplam-carpani-karisikligi"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "toplam-carpani-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$\\overline{ab}+\\overline{ba}=(10a+b)+(10b+a)=11a+11b=11(a+b)$; toplam $11$'in katıdır.",
+            "Seçenekler arasında $11$'in katı olan tek sayı $66=11\\cdot6$'dır ($a+b=6$)."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}-\\overline{ba}=54$ olduğuna göre $a-b$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "fark-carpani-karisikligi"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "fark-carpani-karisikligi"
+            },
+            {
+              "metin": "$6$"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "fark-carpani-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$\\overline{ab}-\\overline{ba}=(10a+b)-(10b+a)=9a-9b=9(a-b)$.",
+            "$9(a-b)=54$ olduğundan $a-b=6$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\overline{abc}$, $\\overline{bca}$ ve $\\overline{cab}$ üç basamaklı doğal sayılardır. $\\overline{abc}+\\overline{bca}+\\overline{cab}=1332$ olduğuna göre $a+b+c$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "sonucun-rakamlarini-toplama"
+            },
+            {
+              "metin": "$111$",
+              "yanilgi": "toplam-carpani-karisikligi"
+            },
+            {
+              "metin": "$121$",
+              "yanilgi": "toplam-carpani-karisikligi"
+            },
+            {
+              "metin": "$12$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Her rakam her basamakta bir kez bulunur: toplam $111a+111b+111c=111(a+b+c)$.",
+            "$111(a+b+c)=1332$ olduğundan $a+b+c=1332:111=12$."
+          ]
+        },
+        {
+          "soru": "$A$ ve $B$ birer rakam, $\\overline{AB}$ ve $\\overline{BA}$ iki basamaklı doğal sayılardır. $\\overline{AB}+\\overline{BA}+A=94$ olduğuna göre $A+B$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "yuvarlama"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "toplam-carpani-karisikligi"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "rakam-bulma-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$\\overline{AB}+\\overline{BA}=11(A+B)$ olduğundan $11(A+B)+A=94$.",
+            "$A$ bir rakam ($1\\le A\\le9$) olduğundan $94-A$, $85$ ile $93$ arasındadır ve $11$'in katı olmalıdır. Bu aralıkta $11$'in katı yalnızca $88$'dir; yani $A=6$ ve $11(A+B)=88$, $A+B=8$ ($B=2$)."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}-\\overline{ba}=63$ ve $a+b=11$ olduğuna göre $\\overline{ab}$ sayısı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$29$",
+              "yanilgi": "ters-cozumleme"
+            },
+            {
+              "metin": "$92$"
+            },
+            {
+              "metin": "$74$",
+              "yanilgi": "rakam-bulma-hatasi"
+            },
+            {
+              "metin": "$81$",
+              "yanilgi": "rakam-bulma-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$9(a-b)=63$ olduğundan $a-b=7$.",
+            "$a-b=7$ ve $a+b=11$ denklemlerini toplarsak $2a=18$, $a=9$; $b=2$. Sayı $92$'dir."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılar olmak üzere $\\overline{ab}+\\overline{ba}$ toplamı en çok kaç olabilir?",
+          "secenekler": [
+            {
+              "metin": "$187$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$99$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$198$"
+            },
+            {
+              "metin": "$209$",
+              "yanilgi": "sinir-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Toplam $11(a+b)$ biçimindedir; $a+b$ en çok $9+9=18$ olabilir ($a=b=9$ olabilir).",
+            "En büyük toplam $11\\cdot18=198$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}+\\overline{ba}=110$ olduğuna göre $a+b$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$11$",
+              "yanilgi": "toplam-carpani-karisikligi"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "sonucun-rakamlarini-toplama"
+            },
+            {
+              "metin": "$10$"
+            },
+            {
+              "metin": "$110$",
+              "yanilgi": "toplam-carpani-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Toplam $11(a+b)$ olduğundan $11(a+b)=110$.",
+            "$a+b=110:11=10$ bulunur."
+          ]
+        },
+        {
+          "soru": "$x$ ve $y$ birer rakam, $\\overline{xy}$ ve $\\overline{yx}$ iki basamaklı doğal sayılardır. $\\overline{xy}-\\overline{yx}=27$ olduğuna göre $\\overline{xy}$ sayısının en küçük değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$30$",
+              "yanilgi": "b-sifir-dahil"
+            },
+            {
+              "metin": "$41$"
+            },
+            {
+              "metin": "$96$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$52$",
+              "yanilgi": "sinir-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$9(x-y)=27$ olduğundan $x-y=3$.",
+            "$y\\neq0$ olmalı (çünkü $\\overline{yx}$ iki basamaklı). En küçük sayı için $y=1$, $x=4$ alınır: $41$."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}+\\overline{ba}=88$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "b-sifir-dahil"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "cift-sayma"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "esitlik-durumunu-atlama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$11(a+b)=88$ olduğundan $a+b=8$. $b=0$ olamaz (çünkü $\\overline{ba}$ iki basamaklı), $a=b$ olabilir.",
+            "$(a,b)$: $(1,7),(2,6),(3,5),(4,4),(5,3),(6,2),(7,1)$; yani $17,26,35,44,53,62,71$ olmak üzere $7$ farklı değer."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}+\\overline{ba}=99$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "b-sifir-dahil"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "cift-sayma"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "sifir-basta-dahil"
+            },
+            {
+              "metin": "$8$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$11(a+b)=99$ olduğundan $a+b=9$. $b=0$ ve $a=0$ olamaz (iki sayı da iki basamaklı).",
+            "$a=1,2,\\dots,8$ için $b=8,7,\\dots,1$: $8$ farklı değer."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}-\\overline{ba}=45$ olduğuna göre $a+b$ toplamı en çok kaç olabilir?",
+          "secenekler": [
+            {
+              "metin": "$11$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$13$"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "sinir-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$9(a-b)=45$ olduğundan $a-b=5$. $b\\geq1$ olmalı.",
+            "$(a,b)$ çiftleri $(6,1),(7,2),(8,3),(9,4)$; toplamlar $7,9,11,13$. En büyüğü $13$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "rakam-sayma-problemleri",
+      "ad": "Rakam problemlerinde sayma",
+      "onkosullar": [
+        "rakamlari-yer-degistirme"
+      ],
+      "ozet": "Rakam problemlerinde önce koşulu rakamlara çevir, sonra rakam sınırlarını yaz: en soldaki rakam $0$ olamaz; her rakam $9$'u geçemez.\nOlası durumları sistemli say: ilk rakamı sabitleyip diğerlerini yaz.\n$\\overline{ab}$ ve $\\overline{ba}$ birlikte iki basamaklıysa $a\\neq0$, $b\\neq0$; yalnız $\\overline{ab}$ isteniyorsa $b=0$ olabilir.\nSıralı çiftler ($\\overline{17}$ ve $\\overline{71}$) farklı sayılardır.",
+      "anlatim": [
+        {
+          "baslik": "Koşulu rakamlara çevir",
+          "metin": "Soruda verilen bilgiyi önce rakamların denklemine yaz: toplam, çarpım, fark ya da sıralama koşulu. Sonra çözümleme ile sayının değerini kullan.",
+          "ornek": "$\\overline{ab}=4(a+b)$ ise $10a+b=4a+4b$, yani $b=2a$."
+        },
+        {
+          "baslik": "Sınırlar",
+          "metin": "Rakamlar $0$ ile $9$ arasındadır; en soldaki rakam $0$ olamaz. Çözümleri bu sınırlar içinde tek tek yazmak, yanlışlıkla fazla ya da eksik saymayı önler.",
+          "ornek": "$b=2a$ ve $b\\leq9$ için $a=1,2,3,4$: sayılar $12,24,36,48$."
+        },
+        {
+          "baslik": "Sistemli sayma",
+          "metin": "Üç basamaklı sayılarda yüzler basamağını sabitleyip kalan iki rakamın olası durumlarını yaz. Her durumu bir kez say; ters sıralı çiftleri ayrı say.",
+          "ornek": "$a+b+c=3$ için $a=1$: $3$ sayı, $a=2$: $2$ sayı, $a=3$: $1$ sayı; toplam $6$."
+        },
+        {
+          "baslik": "En büyük ve en küçük",
+          "metin": "En büyük sayıda soldaki rakamları olabildiğince büyük, en küçük sayıda olabildiğince küçük seç; koşulları (çift, farklı rakam vb.) her adımda kontrol et.",
+          "ornek": "Rakamları farklı en büyük iki basamaklı çift sayı $98$'dir."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı, $a+b=5$ ise $\\overline{ab}$ kaç farklı değer alabilir?",
+          "adimlar": [
+            "$a\\geq1$, $b\\geq0$ ve $a+b=5$: $a=1,\\dots,5$.",
+            "Sayılar $14,23,32,41,50$; $5$ tane."
+          ],
+          "cevap": "$5$"
+        },
+        {
+          "soru": "$\\overline{abc}$ üç basamaklı, $a+b+c=1$ ise kaç farklı değer alabilir?",
+          "adimlar": [
+            "$a\\geq1$ olduğundan $a=1$ ve $b=c=0$.",
+            "Tek sayı: $100$."
+          ],
+          "cevap": "$1$"
+        },
+        {
+          "soru": "Rakamları birbirinden farklı en küçük üç basamaklı doğal sayı kaçtır?",
+          "adimlar": [
+            "Yüzler basamağı en küçük $1$ olur.",
+            "Onlar basamağı $0$, birler basamağı $2$: $102$."
+          ],
+          "cevap": "$102$"
+        },
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı, $a\\cdot b=0$ ise kaç farklı değer alabilir?",
+          "adimlar": [
+            "$a\\neq0$ olduğundan $b=0$ olmalı.",
+            "$10,20,\\dots,90$: $9$ sayı."
+          ],
+          "cevap": "$9$"
+        }
+      ],
+      "ipuclari": [
+        "Rakamların sınırlarını yaz ($a\\geq1$, her rakam $\\leq9$) ve ilk rakamı sabitleyerek durumları sırayla say.",
+        "Soruda hem $\\overline{ab}$ hem $\\overline{ba}$ varsa ikisinin de ilk rakamının $0$ olamayacağını unutma; yalnız $\\overline{ab}$ varsa $b=0$ olabilir."
+      ],
+      "yanilgilar": [
+        {
+          "id": "ba-iki-basamakli-sanma",
+          "ad": "Sonuncu rakamın sıfır olamayacağını varsaymak",
+          "neden": "Yalnızca $\\overline{ab}$ iki basamaklı olması istenirken $b=0$ durumu dışarıda bırakılmış.",
+          "hatirlatma": "Yalnız $\\overline{ab}$ iki basamaklıysa $b=0$ olabilir ($70$ gibi); yalnızca $a\\neq0$."
+        },
+        {
+          "id": "sifir-basta-dahil",
+          "ad": "Baştaki rakamı sıfır almak",
+          "neden": "En soldaki rakamın $0$ olduğu durum da sayılmış.",
+          "hatirlatma": "En soldaki rakam $0$ olamaz; $a\\geq1$."
+        },
+        {
+          "id": "cift-sayma",
+          "ad": "Sıralı çiftleri aynı saymak",
+          "neden": "$(a,b)$ ve $(b,a)$ çiftleri birbirinin yerine sayılmış ya da yarıya indirilmiş.",
+          "hatirlatma": "Sayılar rakam sırasına göre ayrı sayılır: $\\overline{16}\\neq\\overline{61}$."
+        },
+        {
+          "id": "sinir-hatasi",
+          "ad": "Rakam sınırlarını yanlış almak",
+          "neden": "Rakamların $9$'dan büyük olamayacağı ya da toplam rakam koşulunun sınırları unutulmuş.",
+          "hatirlatma": "Her rakam $0$ ile $9$ arasındadır; denklemden gelen çözümleri sınırlarla süz."
+        },
+        {
+          "id": "durum-atlama",
+          "ad": "Bir durumu atlamak",
+          "neden": "Olası durumlardan biri (yüzler basamağı ya da bir rakam kümesi) sayılmamış.",
+          "hatirlatma": "İlk rakamı sabitleyip tüm durumları sırayla yaz; hiçbirini atlama."
+        },
+        {
+          "id": "tekrarli-sayma",
+          "ad": "Aynı rakamlı dizilişleri fazla saymak",
+          "neden": "Aynı rakamların yer değiştirmesiyle oluşan sayılar ayrı sayılmış; oysa aynı rakamlar yer değiştirince sayı değişmez.",
+          "hatirlatma": "$1,1,6$ ile $116,161,611$ olmak üzere $3$ sayı yazılır, $3!=6$ değil."
+        },
+        {
+          "id": "sart-atlama",
+          "ad": "Koşullardan birini atlamak",
+          "neden": "Çift olma ya da rakamların farklı olması koşullarından biri uygulanmamış.",
+          "hatirlatma": "Verilen tüm koşulları (çift, farklı rakam, vb.) sayıyı yazarken tek tek uygula."
+        },
+        {
+          "id": "kosul-karistirma",
+          "ad": "Koşulu yanlış anlamak",
+          "neden": "$a>b$ koşulu yerine $a\\neq b$ ya da başka bir koşul sayılmış.",
+          "hatirlatma": "Koşulu rakamlara çevir ve tam olarak onu uygula."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $a+b=7$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$6$",
+              "yanilgi": "ba-iki-basamakli-sanma"
+            },
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "sifir-basta-dahil"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "cift-sayma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$a\\geq1$, $b\\geq0$ ve $a+b=7$: $a=1,2,\\dots,7$ için $b=6,5,\\dots,0$.",
+            "Bu $7$ sayıdır: $16,25,34,43,52,61,70$."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}+\\overline{ba}=143$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$6$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "cift-sayma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$11(a+b)=143$ olduğundan $a+b=13$. Rakamlar en çok $9$ olduğundan $a\\geq4$ ve $b\\geq4$.",
+            "$(a,b)$: $(4,9),(5,8),(6,7),(7,6),(8,5),(9,4)$; yani $6$ farklı sayı."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $\\overline{ab}=4(a+b)$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "sinir-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$10a+b=4a+4b$ ise $6a=3b$, yani $b=2a$.",
+            "$b\\leq9$ olduğundan $a=1,2,3,4$: sayılar $12,24,36,48$; $4$ tane."
+          ]
+        },
+        {
+          "soru": "$\\overline{abc}$ üç basamaklı bir doğal sayıdır. $a+b+c=3$ olduğuna göre $\\overline{abc}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$10$",
+              "yanilgi": "sifir-basta-dahil"
+            },
+            {
+              "metin": "$6$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "durum-atlama"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "durum-atlama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$a\\geq1$. $a=1$ için $b+c=2$: $3$ sayı ($102,111,120$). $a=2$ için $b+c=1$: $2$ sayı ($201,210$). $a=3$ için $b+c=0$: $1$ sayı ($300$).",
+            "Toplam $3+2+1=6$."
+          ]
+        },
+        {
+          "soru": "Rakamları birbirinden farklı olan en büyük iki basamaklı çift doğal sayı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$98$"
+            },
+            {
+              "metin": "$99$",
+              "yanilgi": "sart-atlama"
+            },
+            {
+              "metin": "$88$",
+              "yanilgi": "sart-atlama"
+            },
+            {
+              "metin": "$89$",
+              "yanilgi": "sart-atlama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Sayı çift olmalı: birler basamağı çift rakam. Rakamlar farklı olmalı.",
+            "Onlar basamağı en büyük $9$; birler basamağı $9$'dan farklı en büyük çift rakam $8$. Sayı $98$."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $a+b=10$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$10$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$11$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$9$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$a+b=10$ ve rakamlar en çok $9$: $a\\geq1$ ve $b\\leq9$, yani $a=1,\\dots,9$.",
+            "Sayılar $19,28,37,46,55,64,73,82,91$; $9$ tane."
+          ]
+        },
+        {
+          "soru": "$\\overline{abc}$ üç basamaklı bir doğal sayıdır. $a\\cdot b\\cdot c=6$ olduğuna göre $\\overline{abc}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$6$",
+              "yanilgi": "durum-atlama"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "durum-atlama"
+            },
+            {
+              "metin": "$9$"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "tekrarli-sayma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Çarpım $6$ ise rakamlar $1,2,3$ ya da $1,1,6$ olur ($0$ olamaz).",
+            "$1,2,3$ ile $3!=6$ sayı, $1,1,6$ ile $3$ sayı yazılır. Toplam $6+3=9$."
+          ]
+        },
+        {
+          "soru": "$\\overline{abc}$ üç basamaklı bir doğal sayıdır. $a+b+c=2$ olduğuna göre $\\overline{abc}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "sifir-basta-dahil"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "durum-atlama"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "durum-atlama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$a\\geq1$. $a=1$ için $b+c=1$: $2$ sayı ($101,110$). $a=2$ için $b=c=0$: $1$ sayı ($200$).",
+            "Toplam $3$."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. Rakamları birbirinden farklı olan kaç tane çift $\\overline{ab}$ sayısı vardır?",
+          "secenekler": [
+            {
+              "metin": "$45$",
+              "yanilgi": "sart-atlama"
+            },
+            {
+              "metin": "$32$",
+              "yanilgi": "durum-atlama"
+            },
+            {
+              "metin": "$50$",
+              "yanilgi": "sifir-basta-dahil"
+            },
+            {
+              "metin": "$41$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Birler basamağı $b\\in\\{0,2,4,6,8\\}$. $b=0$ için $a$ $9$ değer alır ($1,\\dots,9$).",
+            "$b=2,4,6,8$ için $a\\neq b$ ve $a\\geq1$ olduğundan $8$ değer: $4\\cdot8=32$. Toplam $9+32=41$."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $a>b$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$36$",
+              "yanilgi": "durum-atlama"
+            },
+            {
+              "metin": "$45$"
+            },
+            {
+              "metin": "$81$",
+              "yanilgi": "kosul-karistirma"
+            },
+            {
+              "metin": "$54$",
+              "yanilgi": "kosul-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$a=1$ için $b=0$ ($1$ sayı), $a=2$ için $b=0,1$ ($2$ sayı), ..., $a=9$ için $9$ sayı.",
+            "Toplam $1+2+\\dots+9=45$."
+          ]
+        },
+        {
+          "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $a\\cdot b=0$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$10$",
+              "yanilgi": "sifir-basta-dahil"
+            },
+            {
+              "metin": "$9$"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "sifir-basta-dahil"
+            },
+            {
+              "metin": "$19$",
+              "yanilgi": "sifir-basta-dahil"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$a\\neq0$ olduğundan çarpımın $0$ olması için $b=0$ olmalı.",
+            "$a=1,\\dots,9$: $10,20,\\dots,90$; $9$ sayı."
+          ]
+        }
+      ],
+      "soruTipleri": []
     }
   ]
 };

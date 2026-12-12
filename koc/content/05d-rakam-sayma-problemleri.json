@@ -1,0 +1,396 @@
+{
+  "id": "rakam-sayma-problemleri",
+  "ad": "Rakam problemlerinde sayma",
+  "onkosullar": [
+    "rakamlari-yer-degistirme"
+  ],
+  "ozet": "Rakam problemlerinde önce koşulu rakamlara çevir, sonra rakam sınırlarını yaz: en soldaki rakam $0$ olamaz; her rakam $9$'u geçemez.\nOlası durumları sistemli say: ilk rakamı sabitleyip diğerlerini yaz.\n$\\overline{ab}$ ve $\\overline{ba}$ birlikte iki basamaklıysa $a\\neq0$, $b\\neq0$; yalnız $\\overline{ab}$ isteniyorsa $b=0$ olabilir.\nSıralı çiftler ($\\overline{17}$ ve $\\overline{71}$) farklı sayılardır.",
+  "anlatim": [
+    {
+      "baslik": "Koşulu rakamlara çevir",
+      "metin": "Soruda verilen bilgiyi önce rakamların denklemine yaz: toplam, çarpım, fark ya da sıralama koşulu. Sonra çözümleme ile sayının değerini kullan.",
+      "ornek": "$\\overline{ab}=4(a+b)$ ise $10a+b=4a+4b$, yani $b=2a$."
+    },
+    {
+      "baslik": "Sınırlar",
+      "metin": "Rakamlar $0$ ile $9$ arasındadır; en soldaki rakam $0$ olamaz. Çözümleri bu sınırlar içinde tek tek yazmak, yanlışlıkla fazla ya da eksik saymayı önler.",
+      "ornek": "$b=2a$ ve $b\\leq9$ için $a=1,2,3,4$: sayılar $12,24,36,48$."
+    },
+    {
+      "baslik": "Sistemli sayma",
+      "metin": "Üç basamaklı sayılarda yüzler basamağını sabitleyip kalan iki rakamın olası durumlarını yaz. Her durumu bir kez say; ters sıralı çiftleri ayrı say.",
+      "ornek": "$a+b+c=3$ için $a=1$: $3$ sayı, $a=2$: $2$ sayı, $a=3$: $1$ sayı; toplam $6$."
+    },
+    {
+      "baslik": "En büyük ve en küçük",
+      "metin": "En büyük sayıda soldaki rakamları olabildiğince büyük, en küçük sayıda olabildiğince küçük seç; koşulları (çift, farklı rakam vb.) her adımda kontrol et.",
+      "ornek": "Rakamları farklı en büyük iki basamaklı çift sayı $98$'dir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı, $a+b=5$ ise $\\overline{ab}$ kaç farklı değer alabilir?",
+      "adimlar": [
+        "$a\\geq1$, $b\\geq0$ ve $a+b=5$: $a=1,\\dots,5$.",
+        "Sayılar $14,23,32,41,50$; $5$ tane."
+      ],
+      "cevap": "$5$"
+    },
+    {
+      "soru": "$\\overline{abc}$ üç basamaklı, $a+b+c=1$ ise kaç farklı değer alabilir?",
+      "adimlar": [
+        "$a\\geq1$ olduğundan $a=1$ ve $b=c=0$.",
+        "Tek sayı: $100$."
+      ],
+      "cevap": "$1$"
+    },
+    {
+      "soru": "Rakamları birbirinden farklı en küçük üç basamaklı doğal sayı kaçtır?",
+      "adimlar": [
+        "Yüzler basamağı en küçük $1$ olur.",
+        "Onlar basamağı $0$, birler basamağı $2$: $102$."
+      ],
+      "cevap": "$102$"
+    },
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı, $a\\cdot b=0$ ise kaç farklı değer alabilir?",
+      "adimlar": [
+        "$a\\neq0$ olduğundan $b=0$ olmalı.",
+        "$10,20,\\dots,90$: $9$ sayı."
+      ],
+      "cevap": "$9$"
+    }
+  ],
+  "ipuclari": [
+    "Rakamların sınırlarını yaz ($a\\geq1$, her rakam $\\leq9$) ve ilk rakamı sabitleyerek durumları sırayla say.",
+    "Soruda hem $\\overline{ab}$ hem $\\overline{ba}$ varsa ikisinin de ilk rakamının $0$ olamayacağını unutma; yalnız $\\overline{ab}$ varsa $b=0$ olabilir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ba-iki-basamakli-sanma",
+      "ad": "Sonuncu rakamın sıfır olamayacağını varsaymak",
+      "neden": "Yalnızca $\\overline{ab}$ iki basamaklı olması istenirken $b=0$ durumu dışarıda bırakılmış.",
+      "hatirlatma": "Yalnız $\\overline{ab}$ iki basamaklıysa $b=0$ olabilir ($70$ gibi); yalnızca $a\\neq0$."
+    },
+    {
+      "id": "sifir-basta-dahil",
+      "ad": "Baştaki rakamı sıfır almak",
+      "neden": "En soldaki rakamın $0$ olduğu durum da sayılmış.",
+      "hatirlatma": "En soldaki rakam $0$ olamaz; $a\\geq1$."
+    },
+    {
+      "id": "cift-sayma",
+      "ad": "Sıralı çiftleri aynı saymak",
+      "neden": "$(a,b)$ ve $(b,a)$ çiftleri birbirinin yerine sayılmış ya da yarıya indirilmiş.",
+      "hatirlatma": "Sayılar rakam sırasına göre ayrı sayılır: $\\overline{16}\\neq\\overline{61}$."
+    },
+    {
+      "id": "sinir-hatasi",
+      "ad": "Rakam sınırlarını yanlış almak",
+      "neden": "Rakamların $9$'dan büyük olamayacağı ya da toplam rakam koşulunun sınırları unutulmuş.",
+      "hatirlatma": "Her rakam $0$ ile $9$ arasındadır; denklemden gelen çözümleri sınırlarla süz."
+    },
+    {
+      "id": "durum-atlama",
+      "ad": "Bir durumu atlamak",
+      "neden": "Olası durumlardan biri (yüzler basamağı ya da bir rakam kümesi) sayılmamış.",
+      "hatirlatma": "İlk rakamı sabitleyip tüm durumları sırayla yaz; hiçbirini atlama."
+    },
+    {
+      "id": "tekrarli-sayma",
+      "ad": "Aynı rakamlı dizilişleri fazla saymak",
+      "neden": "Aynı rakamların yer değiştirmesiyle oluşan sayılar ayrı sayılmış; oysa aynı rakamlar yer değiştirince sayı değişmez.",
+      "hatirlatma": "$1,1,6$ ile $116,161,611$ olmak üzere $3$ sayı yazılır, $3!=6$ değil."
+    },
+    {
+      "id": "sart-atlama",
+      "ad": "Koşullardan birini atlamak",
+      "neden": "Çift olma ya da rakamların farklı olması koşullarından biri uygulanmamış.",
+      "hatirlatma": "Verilen tüm koşulları (çift, farklı rakam, vb.) sayıyı yazarken tek tek uygula."
+    },
+    {
+      "id": "kosul-karistirma",
+      "ad": "Koşulu yanlış anlamak",
+      "neden": "$a>b$ koşulu yerine $a\\neq b$ ya da başka bir koşul sayılmış.",
+      "hatirlatma": "Koşulu rakamlara çevir ve tam olarak onu uygula."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $a+b=7$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$6$",
+          "yanilgi": "ba-iki-basamakli-sanma"
+        },
+        {
+          "metin": "$7$"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "sifir-basta-dahil"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "cift-sayma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$a\\geq1$, $b\\geq0$ ve $a+b=7$: $a=1,2,\\dots,7$ için $b=6,5,\\dots,0$.",
+        "Bu $7$ sayıdır: $16,25,34,43,52,61,70$."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}$ ve $\\overline{ba}$ iki basamaklı doğal sayılardır. $\\overline{ab}+\\overline{ba}=143$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$6$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "cift-sayma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$11(a+b)=143$ olduğundan $a+b=13$. Rakamlar en çok $9$ olduğundan $a\\geq4$ ve $b\\geq4$.",
+        "$(a,b)$: $(4,9),(5,8),(6,7),(7,6),(8,5),(9,4)$; yani $6$ farklı sayı."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $\\overline{ab}=4(a+b)$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "sinir-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$10a+b=4a+4b$ ise $6a=3b$, yani $b=2a$.",
+        "$b\\leq9$ olduğundan $a=1,2,3,4$: sayılar $12,24,36,48$; $4$ tane."
+      ]
+    },
+    {
+      "soru": "$\\overline{abc}$ üç basamaklı bir doğal sayıdır. $a+b+c=3$ olduğuna göre $\\overline{abc}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$10$",
+          "yanilgi": "sifir-basta-dahil"
+        },
+        {
+          "metin": "$6$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "durum-atlama"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "durum-atlama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$a\\geq1$. $a=1$ için $b+c=2$: $3$ sayı ($102,111,120$). $a=2$ için $b+c=1$: $2$ sayı ($201,210$). $a=3$ için $b+c=0$: $1$ sayı ($300$).",
+        "Toplam $3+2+1=6$."
+      ]
+    },
+    {
+      "soru": "Rakamları birbirinden farklı olan en büyük iki basamaklı çift doğal sayı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$98$"
+        },
+        {
+          "metin": "$99$",
+          "yanilgi": "sart-atlama"
+        },
+        {
+          "metin": "$88$",
+          "yanilgi": "sart-atlama"
+        },
+        {
+          "metin": "$89$",
+          "yanilgi": "sart-atlama"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Sayı çift olmalı: birler basamağı çift rakam. Rakamlar farklı olmalı.",
+        "Onlar basamağı en büyük $9$; birler basamağı $9$'dan farklı en büyük çift rakam $8$. Sayı $98$."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $a+b=10$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$10$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$11$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$9$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$a+b=10$ ve rakamlar en çok $9$: $a\\geq1$ ve $b\\leq9$, yani $a=1,\\dots,9$.",
+        "Sayılar $19,28,37,46,55,64,73,82,91$; $9$ tane."
+      ]
+    },
+    {
+      "soru": "$\\overline{abc}$ üç basamaklı bir doğal sayıdır. $a\\cdot b\\cdot c=6$ olduğuna göre $\\overline{abc}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$6$",
+          "yanilgi": "durum-atlama"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "durum-atlama"
+        },
+        {
+          "metin": "$9$"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "tekrarli-sayma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Çarpım $6$ ise rakamlar $1,2,3$ ya da $1,1,6$ olur ($0$ olamaz).",
+        "$1,2,3$ ile $3!=6$ sayı, $1,1,6$ ile $3$ sayı yazılır. Toplam $6+3=9$."
+      ]
+    },
+    {
+      "soru": "$\\overline{abc}$ üç basamaklı bir doğal sayıdır. $a+b+c=2$ olduğuna göre $\\overline{abc}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "sifir-basta-dahil"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "durum-atlama"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "durum-atlama"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$a\\geq1$. $a=1$ için $b+c=1$: $2$ sayı ($101,110$). $a=2$ için $b=c=0$: $1$ sayı ($200$).",
+        "Toplam $3$."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. Rakamları birbirinden farklı olan kaç tane çift $\\overline{ab}$ sayısı vardır?",
+      "secenekler": [
+        {
+          "metin": "$45$",
+          "yanilgi": "sart-atlama"
+        },
+        {
+          "metin": "$32$",
+          "yanilgi": "durum-atlama"
+        },
+        {
+          "metin": "$50$",
+          "yanilgi": "sifir-basta-dahil"
+        },
+        {
+          "metin": "$41$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Birler basamağı $b\\in\\{0,2,4,6,8\\}$. $b=0$ için $a$ $9$ değer alır ($1,\\dots,9$).",
+        "$b=2,4,6,8$ için $a\\neq b$ ve $a\\geq1$ olduğundan $8$ değer: $4\\cdot8=32$. Toplam $9+32=41$."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $a>b$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$36$",
+          "yanilgi": "durum-atlama"
+        },
+        {
+          "metin": "$45$"
+        },
+        {
+          "metin": "$81$",
+          "yanilgi": "kosul-karistirma"
+        },
+        {
+          "metin": "$54$",
+          "yanilgi": "kosul-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$a=1$ için $b=0$ ($1$ sayı), $a=2$ için $b=0,1$ ($2$ sayı), ..., $a=9$ için $9$ sayı.",
+        "Toplam $1+2+\\dots+9=45$."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayıdır. $a\\cdot b=0$ olduğuna göre $\\overline{ab}$ kaç farklı değer alabilir?",
+      "secenekler": [
+        {
+          "metin": "$10$",
+          "yanilgi": "sifir-basta-dahil"
+        },
+        {
+          "metin": "$9$"
+        },
+        {
+          "metin": "$18$",
+          "yanilgi": "sifir-basta-dahil"
+        },
+        {
+          "metin": "$19$",
+          "yanilgi": "sifir-basta-dahil"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$a\\neq0$ olduğundan çarpımın $0$ olması için $b=0$ olmalı.",
+        "$a=1,\\dots,9$: $10,20,\\dots,90$; $9$ sayı."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

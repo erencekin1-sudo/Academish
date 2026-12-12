@@ -1,0 +1,409 @@
+{
+  "id": "basamak-ve-cozumleme",
+  "ad": "Basamak ve sayıların çözümlenmesi",
+  "onkosullar": [
+    "sayi-kumeleri",
+    "terim-ve-karsiya-gecirme"
+  ],
+  "ozet": "Bir sayıdaki rakamların adedi, sayının basamak sayısıdır. Rakamlar, bulundukları basamağın değeriyle çarpılıp toplanarak çözümlenir: $\\overline{ab}=10a+b$, $\\overline{abc}=100a+10b+c$, $\\overline{a0b}=100a+b$.\n$\\overline{ab}$ yazılışı iki rakamın yan yana yazılışıdır; $a\\cdot b$ çarpımı ya da $a+b$ toplamı değildir.\nSayının en solundaki rakam $0$ olamaz.\nBir basamaktaki rakam $k$ artarsa sayı, o basamağın değerinin $k$ katı kadar artar.",
+  "anlatim": [
+    {
+      "baslik": "Basamak sayısı",
+      "metin": "Bir sayıyı oluşturan rakamların adedine basamak sayısı denir. Sayıyı sağdan sola doğru basamaklara ayırırız: birler, onlar, yüzler, binler... En soldaki rakam $0$ olamaz.",
+      "ornek": "$3$ bir, $15$ iki, $148$ üç, $2017$ dört basamaklıdır."
+    },
+    {
+      "baslik": "Basamak değeri ve çözümleme",
+      "metin": "Bir rakamın değeri bulunduğu basamağa göre değişir: birler basamağında kendisi, onlar basamağında $10$ katı, yüzler basamağında $100$ katı... Sayıyı rakamlarının basamak değerlerinin toplamı olarak yazmaya çözümleme denir.",
+      "ornek": "$\\overline{ab}=10a+b$ ve $\\overline{abc}=100a+10b+c$."
+    },
+    {
+      "baslik": "Harflerle yazılan sayılar",
+      "metin": "Rakamları harfle gösterilen sayıları üstü çizili yazarız: $\\overline{ab}$. Bu iki rakamın yan yana yazılışıdır; çarpma değildir. Çarpmayı ise $a\\cdot b$ ile gösteririz. Sıfır rakamı da yerini korur: $\\overline{a0b}=100a+b$.",
+      "ornek": "$a=3,b=8$ için $\\overline{ab}=38$, $a\\cdot b=24$."
+    },
+    {
+      "baslik": "Bir basamak değişince",
+      "metin": "Bir basamaktaki rakam arttığında ya da azaldığında sayı, o basamağın değeri kadar değişir. Birden fazla basamak değişiyorsa değişimler toplanır.",
+      "ornek": "Yüzler basamağı $3$ artarsa sayı $300$ artar; birler basamağı $2$ azalırsa $2$ azalır: toplam değişim $298$ artıştır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı sayısını çözümleyelim.",
+      "adimlar": [
+        "Onlar basamağındaki $a$ rakamı $10a$ değerindedir.",
+        "Birler basamağındaki $b$ rakamı $b$ değerindedir: $10a+b$."
+      ],
+      "cevap": "$10a+b$"
+    },
+    {
+      "soru": "$\\overline{a0b}$ üç basamaklı sayısını çözümleyelim.",
+      "adimlar": [
+        "Yüzler basamağı $100a$; onlar basamağı $0$ olduğundan $10\\cdot0=0$.",
+        "Birler basamağı $b$: $100a+b$."
+      ],
+      "cevap": "$100a+b$"
+    },
+    {
+      "soru": "$582$ sayısında onlar basamağındaki rakamın basamak değeri kaçtır?",
+      "adimlar": [
+        "Onlar basamağındaki rakam $8$'dir.",
+        "Basamak değeri $8\\cdot10=80$."
+      ],
+      "cevap": "$80$"
+    },
+    {
+      "soru": "Dört basamaklı bir sayının yüzler basamağı $3$ artırılıp onlar basamağı $4$ azaltılırsa sayı kaç artar?",
+      "adimlar": [
+        "Yüzler basamağı $3$ artarsa sayı $300$ artar.",
+        "Onlar basamağı $4$ azalırsa sayı $40$ azalır: $300-40=260$."
+      ],
+      "cevap": "$260$"
+    }
+  ],
+  "ipuclari": [
+    "Rakamları harfle gösterilen sayıyı çözümlemeden önce kaç basamaklı olduğuna bak; basamak değerleri sağdan sola $1,10,100,\\dots$ diye gider.",
+    "Bir basamağın değeri değişince sayıdaki değişim, rakam farkı çarpı basamak değeridir; birden fazla basamak değişiyorsa değişimleri işaretleriyle topla."
+  ],
+  "yanilgilar": [
+    {
+      "id": "carpim-sanma",
+      "ad": "Yan yana yazılan rakamları çarpmak",
+      "neden": "$\\overline{ab}$ sayısı $a\\cdot b$ çarpımıymış gibi işlenmiş.",
+      "hatirlatma": "$\\overline{ab}$ iki rakamın yan yana yazılışıdır: $\\overline{ab}=10a+b$; $a\\cdot b$ ayrı bir ifadedir."
+    },
+    {
+      "id": "toplam-sanma",
+      "ad": "Rakamları basamak değeri olmadan toplamak",
+      "neden": "Sayı, rakamlarının toplamıymış gibi $a+b$ ya da $a+b+c$ yazılmış.",
+      "hatirlatma": "Her rakam basamağının değeriyle çarpılır: $\\overline{abc}=100a+10b+c$; rakamlar toplamı yalnızca $a+b+c$'dir."
+    },
+    {
+      "id": "ters-cozumleme",
+      "ad": "Basamak değerlerini ters yazmak",
+      "neden": "En soldaki rakama birler basamağının, en sağdakine yüzler basamağının değeri verilmiş.",
+      "hatirlatma": "Sağdan sola basamaklar: birler, onlar, yüzler. $\\overline{ab}$ için $a$ onlar basamağındadır: $10a+b$."
+    },
+    {
+      "id": "basamak-degeri-yanlis",
+      "ad": "Basamak değerini yanlış almak",
+      "neden": "Bir rakamın değeri yanlış kuvvetle çarpılmış, sıfır rakamı yerine başka bir sayı yazılmış ya da sıfır basamağı atlanmış.",
+      "hatirlatma": "Birler $1$, onlar $10$, yüzler $100$, binler $1000$; sıfır rakamı da yerini korur."
+    },
+    {
+      "id": "yanlis-basamak-okuma",
+      "ad": "Yanlış basamağı okumak",
+      "neden": "Onlar basamağı sorulduğu halde başka bir basamaktaki (birler basamağındaki) rakam alınmış.",
+      "hatirlatma": "Basamakları sağdan sola adlandır: birler, onlar, yüzler. $47$'de onlar basamağındaki rakam $4$'tür."
+    },
+    {
+      "id": "rakam-ile-basamak-degeri",
+      "ad": "Rakam ile basamak değerini karıştırmak",
+      "neden": "Basamak değeri yerine yalnızca rakamın kendisi yazılmış.",
+      "hatirlatma": "Basamak değeri = rakam $\\times$ basamağın değeri: onlar basamağındaki $4$ için $4\\cdot10=40$."
+    },
+    {
+      "id": "azalma-artis-karistirma",
+      "ad": "Azalmayı artış gibi saymak",
+      "neden": "Azalan basamağın değişimi çıkarılacakken eklenmiş.",
+      "hatirlatma": "Artan basamaklar toplanır, azalan basamaklar çıkarılır: $2000-5=1995$."
+    },
+    {
+      "id": "parantez-isareti",
+      "ad": "Parantezin önündeki eksiyi dağıtmamak",
+      "neden": "$-(a+b)$ ifadesinde eksi işareti yalnızca ilk terime uygulanmış.",
+      "hatirlatma": "$-(a+b)=-a-b$; eksi işareti içteki her terimi değiştirir."
+    },
+    {
+      "id": "sifir-kosulu",
+      "ad": "Hangi rakamın sıfır olamayacağını karıştırmak",
+      "neden": "Sayının başındaki değil, sonundaki rakamın sıfır olamayacağı düşünülmüş.",
+      "hatirlatma": "Yalnızca en soldaki rakam $0$ olamaz; $30$ ve $50$ gibi sayıların birler basamağı $0$ olabilir."
+    },
+    {
+      "id": "kosul-karistirma",
+      "ad": "Rakamlar arasında olmayan bir koşul varsaymak",
+      "neden": "Rakamların farklı ya da sıralı olması gerektiği düşünülmüş.",
+      "hatirlatma": "Rakamlar aynı olabilir ($33$) ve istenen sırada olabilir; yalnızca baştaki rakam $0$ olamaz."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı bir sayı olduğuna göre çözümlenmiş yazılışı hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$10a+b$"
+        },
+        {
+          "metin": "$a\\cdot b$",
+          "yanilgi": "carpim-sanma"
+        },
+        {
+          "metin": "$a+b$",
+          "yanilgi": "toplam-sanma"
+        },
+        {
+          "metin": "$10b+a$",
+          "yanilgi": "ters-cozumleme"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Onlar basamağındaki $a$ rakamının basamak değeri $10a$, birler basamağındaki $b$ rakamının değeri $b$'dir.",
+        "Toplayınca $\\overline{ab}=10a+b$ olur."
+      ]
+    },
+    {
+      "soru": "$\\overline{abc}$ üç basamaklı bir sayı olduğuna göre çözümlenmiş yazılışı hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$a+b+c$",
+          "yanilgi": "toplam-sanma"
+        },
+        {
+          "metin": "$100c+10b+a$",
+          "yanilgi": "ters-cozumleme"
+        },
+        {
+          "metin": "$10a+10b+c$",
+          "yanilgi": "basamak-degeri-yanlis"
+        },
+        {
+          "metin": "$100a+10b+c$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Yüzler basamağı $100a$, onlar basamağı $10b$, birler basamağı $c$ değerindedir.",
+        "Toplayınca $\\overline{abc}=100a+10b+c$ olur."
+      ]
+    },
+    {
+      "soru": "$\\overline{a0b}$ üç basamaklı bir sayı olduğuna göre çözümlenmiş yazılışı hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$100a+10+b$",
+          "yanilgi": "basamak-degeri-yanlis"
+        },
+        {
+          "metin": "$100a+b$"
+        },
+        {
+          "metin": "$10a+b$",
+          "yanilgi": "basamak-degeri-yanlis"
+        },
+        {
+          "metin": "$a+b$",
+          "yanilgi": "toplam-sanma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yüzler basamağı $100a$; onlar basamağındaki rakam $0$ olduğundan $10\\cdot0=0$; birler basamağı $b$.",
+        "Çözümleme $100a+0+b=100a+b$ olur."
+      ]
+    },
+    {
+      "soru": "$47$ sayısında onlar basamağındaki rakamın basamak değeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$4$",
+          "yanilgi": "rakam-ile-basamak-degeri"
+        },
+        {
+          "metin": "$40$"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "yanlis-basamak-okuma"
+        },
+        {
+          "metin": "$400$",
+          "yanilgi": "basamak-degeri-yanlis"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Rakam ile basamak değeri farklı şeylerdir. Onlar basamağındaki rakam $4$'tür.",
+        "Basamak değeri, rakamın bulunduğu basamağın değeriyle çarpımıdır: $4\\cdot10=40$."
+      ]
+    },
+    {
+      "soru": "Üç basamaklı bir sayının yüzler basamağı $2$ artırılırsa sayı kaç artar?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "rakam-ile-basamak-degeri"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "basamak-degeri-yanlis"
+        },
+        {
+          "metin": "$2000$",
+          "yanilgi": "basamak-degeri-yanlis"
+        },
+        {
+          "metin": "$200$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Yüzler basamağındaki rakam $1$ artarsa sayı $100$ artar.",
+        "Rakam $2$ artarsa sayı $2\\cdot100=200$ artar."
+      ]
+    },
+    {
+      "soru": "Dört basamaklı bir sayının binler basamağı $2$ artırılıp birler basamağı $5$ azaltılırsa sayı kaç artar?",
+      "secenekler": [
+        {
+          "metin": "$1995$"
+        },
+        {
+          "metin": "$2005$",
+          "yanilgi": "azalma-artis-karistirma"
+        },
+        {
+          "metin": "$1950$",
+          "yanilgi": "basamak-degeri-yanlis"
+        },
+        {
+          "metin": "$-3$",
+          "yanilgi": "rakam-ile-basamak-degeri"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Binler basamağı $2$ artarsa sayı $2\\cdot1000=2000$ artar.",
+        "Birler basamağı $5$ azalırsa sayı $5$ azalır. Toplam değişim $2000-5=1995$ artıştır."
+      ]
+    },
+    {
+      "soru": "$a=3$ ve $b=8$ için $\\overline{a5b}$ sayısı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$16$",
+          "yanilgi": "toplam-sanma"
+        },
+        {
+          "metin": "$853$",
+          "yanilgi": "ters-cozumleme"
+        },
+        {
+          "metin": "$358$"
+        },
+        {
+          "metin": "$120$",
+          "yanilgi": "carpim-sanma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$\\overline{a5b}$ üç basamaklı bir sayıdır: yüzler basamağında $a=3$, onlar basamağında $5$, birler basamağında $b=8$ vardır.",
+        "Sayı $358$'dir ($100\\cdot3+10\\cdot5+8=358$)."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}-(a+b)$ ifadesi aşağıdakilerden hangisine eşittir?",
+      "secenekler": [
+        {
+          "metin": "$9b$",
+          "yanilgi": "ters-cozumleme"
+        },
+        {
+          "metin": "$9a+2b$",
+          "yanilgi": "parantez-isareti"
+        },
+        {
+          "metin": "$a\\cdot b-a-b$",
+          "yanilgi": "carpim-sanma"
+        },
+        {
+          "metin": "$9a$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İki basamaklı sayıyı çözümleyelim: $10a+b-(a+b)$.",
+        "Eksi işareti parantezdeki her terime dağılır: $10a+b-a-b=9a$."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı bir doğal sayı olduğuna göre aşağıdakilerden hangisi kesinlikle doğrudur?",
+      "secenekler": [
+        {
+          "metin": "$a\\neq0$"
+        },
+        {
+          "metin": "$b\\neq0$",
+          "yanilgi": "sifir-kosulu"
+        },
+        {
+          "metin": "$a\\neq b$",
+          "yanilgi": "kosul-karistirma"
+        },
+        {
+          "metin": "$a>b$",
+          "yanilgi": "kosul-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bir sayının en solundaki rakam $0$ olamaz; yoksa sayı iki basamaklı olmaz. Bu yüzden $a\\neq0$.",
+        "$b=0$ olabilir (örneğin $30$), $a=b$ olabilir ($33$) ve $a<b$ olabilir ($12$); yani diğer seçenekler kesin değildir."
+      ]
+    },
+    {
+      "soru": "Yüzler basamağı $4$, onlar basamağı $b$, birler basamağı $9$ olan üç basamaklı sayının çözümlenmiş yazılışı hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$4+b+9$",
+          "yanilgi": "toplam-sanma"
+        },
+        {
+          "metin": "$400+10b+9$"
+        },
+        {
+          "metin": "$900+10b+4$",
+          "yanilgi": "ters-cozumleme"
+        },
+        {
+          "metin": "$400+b+90$",
+          "yanilgi": "basamak-degeri-yanlis"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yüzler basamağı: $4\\cdot100=400$. Onlar basamağı: $b\\cdot10=10b$. Birler basamağı: $9$.",
+        "Toplayınca $400+10b+9$ olur."
+      ]
+    },
+    {
+      "soru": "$\\overline{ab}$ iki basamaklı sayısının soluna $5$ rakamı yazılırsa oluşan üç basamaklı sayının çözümlenmiş yazılışı hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$5+10a+b$",
+          "yanilgi": "basamak-degeri-yanlis"
+        },
+        {
+          "metin": "$50+10a+b$",
+          "yanilgi": "basamak-degeri-yanlis"
+        },
+        {
+          "metin": "$500+10a+b$"
+        },
+        {
+          "metin": "$500+a+b$",
+          "yanilgi": "toplam-sanma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yeni sayıda $5$ yüzler basamağındadır: $5\\cdot100=500$.",
+        "$a$ onlar, $b$ birler basamağında kalır: $500+10a+b$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}
