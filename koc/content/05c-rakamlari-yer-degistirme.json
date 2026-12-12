@@ -9,7 +9,7 @@
   "anlatim": [
     {
       "baslik": "Toplam: $11$'in katı",
-      "metin": "İki basamaklı sayıyla rakamlarının yer değiştirmişini toplayalım: $(10a+b)+(10b+a)=11a+11b=11(a+b)$. Yani toplam her zaman $11$'in katıdır ve $a+b$ doğrudan bulunur.",
+      "metin": "İki basamaklı sayıyla rakamlarının yer değiştirmişini toplayalım: $(10a+b)+(10b+a)=11a+11b=11(a+b)$. Yani toplam her zaman $11$'in katıdır ve $a+b$ doğrudan bulunur. Neden böyle? $a$ bir sayıda onlar, öbüründe birler basamağındadır; bu yüzden toplamda her rakamın katkısı $10+1=11$ kat olur. Farkta $a$ için $10-1=9$ kat, $b$ için $1-10=-9$ kat, yani $9(a-b)$ çıkar.",
       "ornek": "$\\overline{ab}+\\overline{ba}=33$ ise $11(a+b)=33$, $a+b=3$."
     },
     {
@@ -32,6 +32,7 @@
     {
       "soru": "$\\overline{ab}+\\overline{ba}=44$ ise $a+b$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Toplamda ortak çarpan ne? İki sayıyı çözümleyip topla.",
         "$\\overline{ab}+\\overline{ba}=11(a+b)$.",
         "$11(a+b)=44$ olduğundan $a+b=4$."
       ],
@@ -40,6 +41,7 @@
     {
       "soru": "$\\overline{ab}-\\overline{ba}=36$ ise $a-b$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Farkta ortak çarpan ne? İki sayıyı çözümleyip çıkar.",
         "$\\overline{ab}-\\overline{ba}=9(a-b)$.",
         "$9(a-b)=36$ olduğundan $a-b=4$."
       ],
@@ -48,6 +50,7 @@
     {
       "soru": "$\\overline{ab}+\\overline{ba}=55$ olacak biçimde iki basamaklı $\\overline{ab}$ ve $\\overline{ba}$ için $\\overline{ab}$ kaç farklı değer alabilir?",
       "adimlar": [
+        "Nereden bakmalı? Kaç farklı sayı sorulduğu için önce $a+b$'yi bul, sonra rakam sınırlarını yaz.",
         "$11(a+b)=55$ ise $a+b=5$.",
         "$(1,4),(2,3),(3,2),(4,1)$ ($b=0$ olamaz): $14,23,32,41$ olmak üzere $4$ değer."
       ],
@@ -56,6 +59,7 @@
     {
       "soru": "$\\overline{abc}+\\overline{bca}+\\overline{cab}=999$ ise $a+b+c$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Üç sayıda her rakam üç basamağın her birinde de bir kez bulunuyor.",
         "Toplam $111(a+b+c)$.",
         "$999:111=9$."
       ],

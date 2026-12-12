@@ -21,7 +21,7 @@
     },
     {
       "baslik": "Rasyonel sayılar",
-      "metin": "$a$ ve $b$ tam sayı, $b \\neq 0$ olmak üzere $\\frac{a}{b}$ biçiminde yazılabilen sayılara rasyonel sayı denir ($\\mathbb{Q}$). Önemli olan sayının görünüşü değil, böyle yazılıp yazılamamasıdır: her tam sayı rasyoneldir ($-6 = \\frac{-6}{1}$); sonlu ondalıklar ($0{,}35 = \\frac{7}{20}$) ve devirli ondalıklar ($0{,}\\overline{4} = \\frac{4}{9}$) da rasyoneldir.",
+      "metin": "$a$ ve $b$ tam sayı, $b \\neq 0$ olmak üzere $\\frac{a}{b}$ biçiminde yazılabilen sayılara rasyonel sayı denir ($\\mathbb{Q}$). Önemli olan sayının görünüşü değil, böyle yazılıp yazılamamasıdır: her tam sayı rasyoneldir ($-6 = \\frac{-6}{1}$); sonlu ondalıklar ($0{,}35 = \\frac{7}{20}$) ve devirli ondalıklar ($0{,}\\overline{4} = \\frac{4}{9}$) da rasyoneldir. Neden böyle? Rasyonel sayı iki tam sayının oranıdır; böyle bir oranın ondalık yazılışı ya biter ya da bir kalıpla tekrar eder. Tekrar etmeyen sonsuz ondalıklar oran olarak yazılamaz, bunlar irrasyoneldir. Bölmede kalanlar paydadan küçük olduğu için uzun bölme ya biter ya da bir noktada tekrar eder.",
       "ornek": "$\\frac{0}{9} = 0$ rasyoneldir; $\\frac{9}{0}$ ise tanımsızdır, bir sayı belirtmez."
     },
     {
@@ -44,6 +44,7 @@
     {
       "soru": "$-9$, $0$, $\\frac{14}{2}$, $\\sqrt{11}$ ve $2{,}5$ sayılarından hangileri tam sayıdır?",
       "adimlar": [
+        "Nereden bakmalı? Tam sayı, kesirli ya da ondalık kısmı olmayan sayıdır; her sayının önce sadeleşip sadeleşmediğine bak.",
         "$-9$ ve $0$ doğrudan tam sayıdır.",
         "$\\frac{14}{2} = 7$ olduğundan o da tam sayıdır; kesir gibi yazılmış olması bunu değiştirmez.",
         "$\\sqrt{11}$ irrasyoneldir; $2{,}5$ ise $2$ ile $3$ arasında kalır. İkisi de tam sayı değildir."
@@ -53,6 +54,7 @@
     {
       "soru": "$0{,}\\overline{7}$ sayısı rasyonel midir?",
       "adimlar": [
+        "Nereden bakmalı? Devirli ondalık yazılış var: bu sayıyı iki tam sayının oranı olarak yazabilir miyim?",
         "Sayıya $x$ diyelim: $x = 0{,}777\\dots$",
         "$10x = 7{,}777\\dots$ olur; iki eşitliği taraf tarafa çıkarınca $9x = 7$ bulunur.",
         "$x = \\frac{7}{9}$; pay ve payda tam sayı, payda $0$ değil."
@@ -62,6 +64,7 @@
     {
       "soru": "$\\sqrt{2} \\cdot \\sqrt{18}$ çarpımı hangi sayı kümelerinin elemanıdır?",
       "adimlar": [
+        "Nereden bakmalı? Kök içlerini çarpabilir miyim? Çarpımı sadeleştirdikten sonra hangi kümeye girdiğine bak.",
         "Kökleri birleştirelim: $\\sqrt{2} \\cdot \\sqrt{18} = \\sqrt{36} = 6$.",
         "$6$ bir sayma sayısıdır; kümeler iç içe olduğundan $\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ ve $\\mathbb{R}$ kümelerinde de bulunur.",
         "Buradan iki irrasyonelin çarpımının rasyonel olabileceğini de görürüz."

@@ -11,7 +11,7 @@
     },
     {
       "baslik": "Toplama ve çıkarmada tek-çift",
-      "metin": "Bir tek sayıyı, ikişerli gruplara ayrılınca bir tanesi açıkta kalan bir taş yığını gibi düşün. İki tek yığın birleşince açıkta kalan iki taş eşleşir. Bu yüzden: tek ± tek = çift, çift ± çift = çift, tek ± çift = tek. Kısaca bir toplamda tek terimlerin adedi çiftse sonuç çift, tekse sonuç tektir.",
+      "metin": "Bir tek sayıyı, ikişerli gruplara ayrılınca bir tanesi açıkta kalan bir taş yığını gibi düşün. İki tek yığın birleşince açıkta kalan iki taş eşleşir. Bu yüzden: tek ± tek = çift, çift ± çift = çift, tek ± çift = tek. Kısaca bir toplamda tek terimlerin adedi çiftse sonuç çift, tekse sonuç tektir. Neden böyle? Çift sayı ikişerli gruplardan oluşur; iki çift birleşince yine ikişerli gruplar kalır. Her tek sayı bir artık bırakır; iki artık birleşince bir çift olur.",
       "ornek": "$13 + 27 + 8$: iki tek terim var, sonuç çifttir ($48$)."
     },
     {
@@ -31,7 +31,7 @@
     },
     {
       "baslik": "Asal sayılar",
-      "metin": "$1$'den büyük olup yalnızca $1$'e ve kendisine bölünen pozitif tam sayılara asal sayı denir: $2, 3, 5, 7, 11, 13, 17, 19, 23, \\dots$ $1$ asal değildir, çünkü yalnızca bir pozitif böleni vardır. Çift olan asal sayı yalnızca $2$'dir; daha büyük her çift sayı $2$'ye de bölünür. Her tek sayı da asal değildir: $9$, $15$, $21$ gibi. Bir $n$ sayısının asal olup olmadığını anlamak için $\\sqrt{n}$'den küçük ya da ona eşit asallara bölmeyi denemek yeter.",
+      "metin": "$1$'den büyük olup yalnızca $1$'e ve kendisine bölünen pozitif tam sayılara asal sayı denir: $2, 3, 5, 7, 11, 13, 17, 19, 23, \\dots$ $1$ asal değildir, çünkü yalnızca bir pozitif böleni vardır. Çift olan asal sayı yalnızca $2$'dir; daha büyük her çift sayı $2$'ye de bölünür. Her tek sayı da asal değildir: $9$, $15$, $21$ gibi. Bir $n$ sayısının asal olup olmadığını anlamak için $\\sqrt{n}$'den küçük ya da ona eşit asallara bölmeyi denemek yeter. Neden karekökü yeter? Bir sayı $a\\cdot b$ olarak yazılırsa çarpanlardan biri en çok karekök kadardır; karekökten küçük ya da ona eşit, $1$'den büyük bir bölen yoksa büyük bölen de yoktur.",
       "ornek": "$97$: $9^{2} = 81 < 97 < 100 = 10^{2}$; $2, 3, 5, 7$'nin hiçbiri $97$'yi bölmez, $97$ asaldır."
     },
     {
@@ -44,6 +44,7 @@
     {
       "soru": "$a$ tek bir tam sayı ise $a^{3} + 4a + 7$ tek midir, çift midir?",
       "adimlar": [
+        "Nereden bakmalı? Her terimin tek mi çift mi olduğunu ayrı ayrı belirle, sonra topla.",
         "$a$ tek olduğundan $a^{3}$ de tektir; kuvvet tek-çiftliği değiştirmez.",
         "$4a$ çifttir, çünkü çarpanlardan biri ($4$) çifttir.",
         "$7$ tektir. Toplamda iki tek terim ($a^{3}$ ve $7$) var; adedi çift olduğundan sonuç çifttir."
@@ -53,6 +54,7 @@
     {
       "soru": "$n$ bir tam sayı ise $n^{2} + 3n$ her zaman çift midir?",
       "adimlar": [
+        "Nereden bakmalı? \"Her zaman\" denince $n$ için hem tek hem çift hâlini düşün; ifadeyi çarpım olarak yazmak işi kısaltır.",
         "İfadeyi çarpım olarak yazalım: $n^{2} + 3n = n(n+3)$.",
         "$n$ çiftse çarpanlardan biri çift olduğu için çarpım çifttir.",
         "$n$ tekse $n + 3$ çifttir (tek + tek), çarpım yine çifttir."
@@ -62,6 +64,7 @@
     {
       "soru": "$119$ asal mıdır?",
       "adimlar": [
+        "Nereden bakmalı? Asallık için hangi asal sayılara kadar denemek yeterli? Karekökü geçme.",
         "$10^{2} = 100 < 119 < 121 = 11^{2}$; bu yüzden $2, 3, 5, 7$ asallarını denemek yeter.",
         "$119$ tektir, rakamları toplamı $11$ olduğu için $3$'e bölünmez, $5$ ile de bitmez.",
         "$7$'yi deneyelim: $119 = 7 \\cdot 17$."
@@ -71,6 +74,7 @@
     {
       "soru": "$12$ ile $35$ aralarında asal mıdır?",
       "adimlar": [
+        "Nereden bakmalı? Aralarında asal mı? İkisini de asal çarpanlarına ayır ve ortak çarpan ara.",
         "Asal çarpanlarına ayıralım: $12 = 2^{2} \\cdot 3$ ve $35 = 5 \\cdot 7$.",
         "Ortak asal çarpan yoktur; en büyük ortak bölen $1$'dir."
       ],

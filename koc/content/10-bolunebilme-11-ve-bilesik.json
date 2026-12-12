@@ -8,12 +8,12 @@
   "anlatim": [
     {
       "baslik": "11 ile bölünebilme",
-      "metin": "Rakamları sağdan sola doğru $+,-,+,-,\\dots$ işaretleyip toplarız. Elde edilen sayı $0$ ya da $11$'in katıysa sayı $11$ ile tam bölünür. Toplam negatif çıkarsa $11$'in katı eklenip ilk kez pozitif yapılan değer, toplam $11$'den büyükse $11$ ile bölümünden kalan, sayının $11$ ile bölümünden kalandır.",
+      "metin": "Rakamları sağdan sola doğru $+,-,+,-,\\dots$ işaretleyip toplarız. Elde edilen sayı $0$ ya da $11$'in katıysa sayı $11$ ile tam bölünür. Toplam negatif çıkarsa $11$'in katı eklenip ilk kez pozitif yapılan değer, toplam $11$'den büyükse $11$ ile bölümünden kalan, sayının $11$ ile bölümünden kalandır. Neden böyle? $10$, $11$'den $1$ eksik olduğu için $11$'e göre $-1$ gibi davranır ($10\\equiv-1$); $100$ ise $+1$ gibi. Böylece basamak değerleri sırayla $+1,-1,+1,\\dots$ etkisi yapar ve rakamlar dönüşümlü toplanır.",
       "ornek": "$2025$: $(5+0)-(2+2)=1$; kalan $1$. $3014$: $(4+0)-(1+3)=0$; $11$ ile bölünür."
     },
     {
       "baslik": "Bileşik sayılar",
-      "metin": "Bir sayı, aralarında asal iki sayıya ($p$ ve $q$) tam bölünüyorsa $p\\cdot q$ çarpımına da tam bölünür. $6$ için $2$ ve $3$, $12$ için $3$ ve $4$, $15$ için $3$ ve $5$, $18$ için $2$ ve $9$, $20$ için $4$ ve $5$, $36$ için $4$ ve $9$, $45$ için $5$ ve $9$ koşulları birlikte aranır.",
+      "metin": "Bir sayı, aralarında asal iki sayıya ($p$ ve $q$) tam bölünüyorsa $p\\cdot q$ çarpımına da tam bölünür. $6$ için $2$ ve $3$, $12$ için $3$ ve $4$, $15$ için $3$ ve $5$, $18$ için $2$ ve $9$, $20$ için $4$ ve $5$, $36$ için $4$ ve $9$, $45$ için $5$ ve $9$ koşulları birlikte aranır. Neden böyle? Aralarında asal iki sayının ortak katı, çarpımlarının katıdır; ortak çarpan olmadığı için çarpım, en küçük ortak katın kendisidir.",
       "ornek": "$\\overline{3a5}$ sayısı $15$ ile bölünüyorsa hem $3$ hem $5$ ile bölünmeli: son rakam $5$ ve $3+a+5$ $3$'ün katı."
     },
     {
@@ -31,6 +31,7 @@
     {
       "soru": "$\\overline{4a31}$ sayısı $11$ ile bölünüyorsa $a$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? $11$ için rakamları sağdan sola $+,-,+,-$ işaretle.",
         "Sağdan sola işaretler: $+1,-3,+a,-4$.",
         "$(1+a)-(3+4)=a-6$; $11$'in katı için $a=6$."
       ],
@@ -39,6 +40,7 @@
     {
       "soru": "$\\overline{5a4}$ sayısı $6$ ile tam bölünüyorsa $a$ kaç farklı değer alabilir?",
       "adimlar": [
+        "Nereden bakmalı? $6$ bileşik: aralarında asal çarpanları $2$ ve $3$.",
         "$2$ ile bölünür (son rakam $4$ çift). $3$ ile bölünmesi için $5+a+4=9+a$ $3$'ün katı: $a\\in\\{0,3,6,9\\}$.",
         "$4$ farklı değer."
       ],
@@ -47,6 +49,7 @@
     {
       "soru": "$\\overline{7a0}$ sayısı $15$ ile bölünüyorsa $a$ kaç farklı değer alabilir?",
       "adimlar": [
+        "Nereden bakmalı? $15$ için $3$ ve $5$: birler $0$ olduğundan $5$ tamam, $3$ için rakam toplamına bak.",
         "Son rakam $0$ olduğundan $5$ ile bölünür. $3$ ile: $7+a$ $3$'ün katı: $a\\in\\{2,5,8\\}$.",
         "$3$ değer."
       ],
@@ -55,6 +58,7 @@
     {
       "soru": "$2025$ sayısının $11$ ile bölümünden kalan kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Kalan isteniyor: dönüşümlü toplam negatif ya da $11$'den büyükse düzelt.",
         "Sağdan sola: $(5+0)-(2+2)=1$.",
         "Kalan $1$."
       ],

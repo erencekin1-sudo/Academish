@@ -21,7 +21,7 @@
     },
     {
       "baslik": "Bölümleri sadeleştirmek",
-      "metin": "Paydaki büyük faktöriyeli, paydadaki faktöriyele ulaşana kadar açar ve sadeleştiririz. Pay $n!$, payda $k!$ ise geriye $n$'den $(k+1)$'e kadar inen $n - k$ tane çarpan kalır. Harfli ifadelerde de aynısı geçerlidir: $\\frac{(n+1)!}{(n-1)!} = (n+1) \\cdot n$.",
+      "metin": "Paydaki büyük faktöriyeli, paydadaki faktöriyele ulaşana kadar açar ve sadeleştiririz. Pay $n!$, payda $k!$ ise geriye $n$'den $(k+1)$'e kadar inen $n - k$ tane çarpan kalır. Harfli ifadelerde de aynısı geçerlidir: $\\frac{(n+1)!}{(n-1)!} = (n+1) \\cdot n$. Neden böyle? $n!=n\\cdot(n-1)!$ olduğundan büyük faktöriyel küçüğünü içinde taşır; açınca ortak parça sadeleşir.",
       "ornek": "$\\frac{11!}{8!} = \\frac{11 \\cdot 10 \\cdot 9 \\cdot 8!}{8!} = 990$."
     },
     {
@@ -36,7 +36,7 @@
     },
     {
       "baslik": "Sondaki sıfırlar",
-      "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı en az $5$ çarpanı kadar ($n \\geq 2$ için daha fazla) olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar.",
+      "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı en az $5$ çarpanı kadar ($n \\geq 2$ için daha fazla) olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar. Neden böyle? Her sıfır bir $10=2\\cdot5$ çarpanından gelir; $2$ çarpanları $5$ çarpanlarından bol olduğu için sıfır sayısını $5$ çarpanlarının sayısı sınırlar.",
       "ornek": "$80!$: $80 \\div 5 = 16$, $16 \\div 5 = 3$ (kalan atılır); toplam $16 + 3 = 19$ sıfır."
     }
   ],
@@ -44,6 +44,7 @@
     {
       "soru": "$\\frac{9! + 8!}{7!}$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Faktöriyeller toplanıyor: üstteki (pay) toplamda en küçük faktöriyeli ortak çarpan olarak dışarı çıkar.",
         "Paydaki ortak çarpan $8!$'dir: $9! + 8! = 9 \\cdot 8! + 8! = 8! \\cdot 10$.",
         "$\\frac{8! \\cdot 10}{7!} = 8 \\cdot 10$.",
         "Sonuç $80$."
@@ -53,6 +54,7 @@
     {
       "soru": "$(n+1)! = 12 \\cdot (n-1)!$ ise $n$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? İki yanda da faktöriyel var: büyüğü küçüğüne kadar aç ve sadeleştir.",
         "Sol tarafı açalım: $(n+1)! = (n+1) \\cdot n \\cdot (n-1)!$.",
         "$(n-1)!$ sadeleşir: $(n+1) \\cdot n = 12 = 4 \\cdot 3$.",
         "Büyük çarpan $n + 1 = 4$, küçük çarpan $n = 3$."
@@ -62,6 +64,7 @@
     {
       "soru": "$47!$ sayısının sonunda kaç tane sıfır vardır?",
       "adimlar": [
+        "Nereden bakmalı? Sondaki sıfır, $10$ çarpanı demek; $5$ çarpanlarının sayısı sınırlayıcıdır.",
         "$47 \\div 5 = 9$ (kalan $2$ atılır).",
         "$9 \\div 5 = 1$ (kalan atılır); $25$'in katı olan $25$ ikinci bir $5$ verir.",
         "$1 \\div 5 = 0$, durulur. Toplam: $9 + 1 = 10$."
@@ -71,6 +74,7 @@
     {
       "soru": "$\\frac{6!}{4! \\cdot 2!}$ işleminin sonucu kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Üstteki büyük faktöriyeli, alttaki büyük faktöriyel kadar aç.",
         "$6! = 6 \\cdot 5 \\cdot 4!$ olduğundan $4!$ sadeleşir: $\\frac{6 \\cdot 5}{2!}$.",
         "$2! = 2$; $\\frac{30}{2} = 15$."
       ],

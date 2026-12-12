@@ -9,7 +9,7 @@
   "anlatim": [
     {
       "baslik": "2, 5 ve 10 ile bölünebilme",
-      "metin": "Birler basamağına bakarız. Çift rakamla ($0,2,4,6,8$) biten sayı $2$ ile; $0$ ya da $5$ ile biten sayı $5$ ile; $0$ ile biten sayı $10$ ile tam bölünür. Bu sayılara bölümünden kalan, birler basamağının aynı sayıya bölümünden kalanla aynıdır.",
+      "metin": "Birler basamağına bakarız. Çift rakamla ($0,2,4,6,8$) biten sayı $2$ ile; $0$ ya da $5$ ile biten sayı $5$ ile; $0$ ile biten sayı $10$ ile tam bölünür. Bu sayılara bölümünden kalan, birler basamağının aynı sayıya bölümünden kalanla aynıdır. Neden böyle? $10$, $2$'nin ve $5$'in katıdır; onlar basamağı ve daha soldaki basamaklar $2$, $5$ ya da $10$ ile bölünmeye kalan bırakmaz, yalnızca birler basamağı belirleyicidir.",
       "ornek": "$738$ çift olduğundan $2$ ile, $740$ sonu $0$ olduğundan $2$, $5$ ve $10$ ile bölünür."
     },
     {
@@ -32,6 +32,7 @@
     {
       "soru": "$\\overline{57a}$ sayısı $2$ ile tam bölünebiliyorsa $a$ kaç farklı değer alabilir?",
       "adimlar": [
+        "Nereden bakmalı? Hangi sayıyla bölünebilme? $2$ için yalnızca birler basamağına bakılır.",
         "Birler basamağı çift olmalı: $a\\in\\{0,2,4,6,8\\}$.",
         "$5$ farklı değer."
       ],
@@ -40,6 +41,7 @@
     {
       "soru": "$\\overline{2a4}$ sayısı $4$ ile tam bölünebiliyorsa $a$'nın değerlerinin toplamı kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? $4$ için son iki basamağı yan yana oku: $a4$.",
         "Son iki basamak $a4$ sayısı $4$'ün katı olmalı: $04,24,44,64,84$ uygundur; $14,34,54,74,94$ uygun değildir.",
         "$a\\in\\{0,2,4,6,8\\}$; toplam $20$."
       ],
@@ -48,6 +50,7 @@
     {
       "soru": "$\\overline{1a5}$ sayısı $5$ ile tam bölünüyor mu?",
       "adimlar": [
+        "Nereden bakmalı? Birler basamağı zaten $5$: $a$ koşulu etkiler mi?",
         "Birler basamağı $5$ olduğundan $5$ ile bölünür.",
         "$a$ ne olursa olsun bölünür."
       ],
@@ -56,6 +59,7 @@
     {
       "soru": "$\\overline{3a0}$ sayısı $10$ ile tam bölünüyorsa $a$ kaç farklı değer alabilir?",
       "adimlar": [
+        "Nereden bakmalı? Birler basamağı $0$ olduğundan $10$ koşulu sağlandı; $a$ serbest mi?",
         "Birler basamağı $0$ olduğundan koşul sağlanır.",
         "$a$ için $0,1,\\dots,9$; $10$ değer."
       ],

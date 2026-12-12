@@ -14,7 +14,7 @@
     },
     {
       "baslik": "Kalanın sınırı",
-      "metin": "Kalan negatif olamaz ve bölenden küçüktür: $0\\leq K<B$. Bu yüzden $9$ ile bölmede en büyük kalan $8$'dir. Kalan $0$ ise bölme tam yapılır.",
+      "metin": "Kalan negatif olamaz ve bölenden küçüktür: $0\\leq K<B$. Bu yüzden $9$ ile bölmede en büyük kalan $8$'dir. Kalan $0$ ise bölme tam yapılır. Neden böyle? Kalan bölenden büyük ya da ona eşit olsaydı bir kez daha bölmeye yetecekti; yani bölme henüz bitmemiş olurdu.",
       "ornek": "$17=5\\cdot3+2$ geçerli bir bölme eşitliğidir ($2<5$); $17=5\\cdot2+7$ geçerli değildir ($7>5$)."
     },
     {
@@ -32,6 +32,7 @@
     {
       "soru": "Bir bölme işleminde bölünen $94$, bölen $15$, kalan $4$'tür. Bölüm kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Bölünen, bölen ve kalan verilmiş: bölme eşitliğini yaz, bölümü çöz.",
         "$94=15\\cdot C+4$ olduğundan $15C=90$.",
         "$C=6$."
       ],
@@ -40,6 +41,7 @@
     {
       "soru": "$15$ ile bölme işleminde kalan en çok kaç olabilir?",
       "adimlar": [
+        "Nereden bakmalı? Kalanın sınırı soruluyor: kalan bölenden küçüktür.",
         "Kalan bölenden küçük olmalı: $K<15$.",
         "En büyük kalan $14$."
       ],
@@ -48,6 +50,7 @@
     {
       "soru": "Bir sayı $7$'ye bölündüğünde bölüm $9$ olduğuna göre sayı en çok kaç olabilir?",
       "adimlar": [
+        "Nereden bakmalı? \"En çok\" denince kalanı en büyük değerine ($B-1$) götür.",
         "Sayı $7\\cdot9+K=63+K$ ve $K\\leq6$.",
         "En büyük değer $63+6=69$."
       ],
@@ -56,6 +59,7 @@
     {
       "soru": "$A=4B+3$ ve $B=3C+2$ ise $A$ sayısının $C$ türünden değeri nedir?",
       "adimlar": [
+        "Nereden bakmalı? İki bölme zincirleniyor: içteki ifadeyi dıştakine yerleştir.",
         "$B$'yi yerine yazalım: $A=4(3C+2)+3$.",
         "Parantezi açalım: $12C+8+3=12C+11$."
       ],

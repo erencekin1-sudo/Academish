@@ -3768,7 +3768,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Rasyonel sayılar",
-          "metin": "$a$ ve $b$ tam sayı, $b \\neq 0$ olmak üzere $\\frac{a}{b}$ biçiminde yazılabilen sayılara rasyonel sayı denir ($\\mathbb{Q}$). Önemli olan sayının görünüşü değil, böyle yazılıp yazılamamasıdır: her tam sayı rasyoneldir ($-6 = \\frac{-6}{1}$); sonlu ondalıklar ($0{,}35 = \\frac{7}{20}$) ve devirli ondalıklar ($0{,}\\overline{4} = \\frac{4}{9}$) da rasyoneldir.",
+          "metin": "$a$ ve $b$ tam sayı, $b \\neq 0$ olmak üzere $\\frac{a}{b}$ biçiminde yazılabilen sayılara rasyonel sayı denir ($\\mathbb{Q}$). Önemli olan sayının görünüşü değil, böyle yazılıp yazılamamasıdır: her tam sayı rasyoneldir ($-6 = \\frac{-6}{1}$); sonlu ondalıklar ($0{,}35 = \\frac{7}{20}$) ve devirli ondalıklar ($0{,}\\overline{4} = \\frac{4}{9}$) da rasyoneldir. Neden böyle? Rasyonel sayı iki tam sayının oranıdır; böyle bir oranın ondalık yazılışı ya biter ya da bir kalıpla tekrar eder. Tekrar etmeyen sonsuz ondalıklar oran olarak yazılamaz, bunlar irrasyoneldir. Bölmede kalanlar paydadan küçük olduğu için uzun bölme ya biter ya da bir noktada tekrar eder.",
           "ornek": "$\\frac{0}{9} = 0$ rasyoneldir; $\\frac{9}{0}$ ise tanımsızdır, bir sayı belirtmez."
         },
         {
@@ -3791,6 +3791,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$-9$, $0$, $\\frac{14}{2}$, $\\sqrt{11}$ ve $2{,}5$ sayılarından hangileri tam sayıdır?",
           "adimlar": [
+            "Nereden bakmalı? Tam sayı, kesirli ya da ondalık kısmı olmayan sayıdır; her sayının önce sadeleşip sadeleşmediğine bak.",
             "$-9$ ve $0$ doğrudan tam sayıdır.",
             "$\\frac{14}{2} = 7$ olduğundan o da tam sayıdır; kesir gibi yazılmış olması bunu değiştirmez.",
             "$\\sqrt{11}$ irrasyoneldir; $2{,}5$ ise $2$ ile $3$ arasında kalır. İkisi de tam sayı değildir."
@@ -3800,6 +3801,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$0{,}\\overline{7}$ sayısı rasyonel midir?",
           "adimlar": [
+            "Nereden bakmalı? Devirli ondalık yazılış var: bu sayıyı iki tam sayının oranı olarak yazabilir miyim?",
             "Sayıya $x$ diyelim: $x = 0{,}777\\dots$",
             "$10x = 7{,}777\\dots$ olur; iki eşitliği taraf tarafa çıkarınca $9x = 7$ bulunur.",
             "$x = \\frac{7}{9}$; pay ve payda tam sayı, payda $0$ değil."
@@ -3809,6 +3811,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\sqrt{2} \\cdot \\sqrt{18}$ çarpımı hangi sayı kümelerinin elemanıdır?",
           "adimlar": [
+            "Nereden bakmalı? Kök içlerini çarpabilir miyim? Çarpımı sadeleştirdikten sonra hangi kümeye girdiğine bak.",
             "Kökleri birleştirelim: $\\sqrt{2} \\cdot \\sqrt{18} = \\sqrt{36} = 6$.",
             "$6$ bir sayma sayısıdır; kümeler iç içe olduğundan $\\mathbb{N}$, $\\mathbb{Z}$, $\\mathbb{Q}$ ve $\\mathbb{R}$ kümelerinde de bulunur.",
             "Buradan iki irrasyonelin çarpımının rasyonel olabileceğini de görürüz."
@@ -4169,7 +4172,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Toplama ve çıkarmada tek-çift",
-          "metin": "Bir tek sayıyı, ikişerli gruplara ayrılınca bir tanesi açıkta kalan bir taş yığını gibi düşün. İki tek yığın birleşince açıkta kalan iki taş eşleşir. Bu yüzden: tek ± tek = çift, çift ± çift = çift, tek ± çift = tek. Kısaca bir toplamda tek terimlerin adedi çiftse sonuç çift, tekse sonuç tektir.",
+          "metin": "Bir tek sayıyı, ikişerli gruplara ayrılınca bir tanesi açıkta kalan bir taş yığını gibi düşün. İki tek yığın birleşince açıkta kalan iki taş eşleşir. Bu yüzden: tek ± tek = çift, çift ± çift = çift, tek ± çift = tek. Kısaca bir toplamda tek terimlerin adedi çiftse sonuç çift, tekse sonuç tektir. Neden böyle? Çift sayı ikişerli gruplardan oluşur; iki çift birleşince yine ikişerli gruplar kalır. Her tek sayı bir artık bırakır; iki artık birleşince bir çift olur.",
           "ornek": "$13 + 27 + 8$: iki tek terim var, sonuç çifttir ($48$)."
         },
         {
@@ -4189,7 +4192,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Asal sayılar",
-          "metin": "$1$'den büyük olup yalnızca $1$'e ve kendisine bölünen pozitif tam sayılara asal sayı denir: $2, 3, 5, 7, 11, 13, 17, 19, 23, \\dots$ $1$ asal değildir, çünkü yalnızca bir pozitif böleni vardır. Çift olan asal sayı yalnızca $2$'dir; daha büyük her çift sayı $2$'ye de bölünür. Her tek sayı da asal değildir: $9$, $15$, $21$ gibi. Bir $n$ sayısının asal olup olmadığını anlamak için $\\sqrt{n}$'den küçük ya da ona eşit asallara bölmeyi denemek yeter.",
+          "metin": "$1$'den büyük olup yalnızca $1$'e ve kendisine bölünen pozitif tam sayılara asal sayı denir: $2, 3, 5, 7, 11, 13, 17, 19, 23, \\dots$ $1$ asal değildir, çünkü yalnızca bir pozitif böleni vardır. Çift olan asal sayı yalnızca $2$'dir; daha büyük her çift sayı $2$'ye de bölünür. Her tek sayı da asal değildir: $9$, $15$, $21$ gibi. Bir $n$ sayısının asal olup olmadığını anlamak için $\\sqrt{n}$'den küçük ya da ona eşit asallara bölmeyi denemek yeter. Neden karekökü yeter? Bir sayı $a\\cdot b$ olarak yazılırsa çarpanlardan biri en çok karekök kadardır; karekökten küçük ya da ona eşit, $1$'den büyük bir bölen yoksa büyük bölen de yoktur.",
           "ornek": "$97$: $9^{2} = 81 < 97 < 100 = 10^{2}$; $2, 3, 5, 7$'nin hiçbiri $97$'yi bölmez, $97$ asaldır."
         },
         {
@@ -4202,6 +4205,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$a$ tek bir tam sayı ise $a^{3} + 4a + 7$ tek midir, çift midir?",
           "adimlar": [
+            "Nereden bakmalı? Her terimin tek mi çift mi olduğunu ayrı ayrı belirle, sonra topla.",
             "$a$ tek olduğundan $a^{3}$ de tektir; kuvvet tek-çiftliği değiştirmez.",
             "$4a$ çifttir, çünkü çarpanlardan biri ($4$) çifttir.",
             "$7$ tektir. Toplamda iki tek terim ($a^{3}$ ve $7$) var; adedi çift olduğundan sonuç çifttir."
@@ -4211,6 +4215,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$n$ bir tam sayı ise $n^{2} + 3n$ her zaman çift midir?",
           "adimlar": [
+            "Nereden bakmalı? \"Her zaman\" denince $n$ için hem tek hem çift hâlini düşün; ifadeyi çarpım olarak yazmak işi kısaltır.",
             "İfadeyi çarpım olarak yazalım: $n^{2} + 3n = n(n+3)$.",
             "$n$ çiftse çarpanlardan biri çift olduğu için çarpım çifttir.",
             "$n$ tekse $n + 3$ çifttir (tek + tek), çarpım yine çifttir."
@@ -4220,6 +4225,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$119$ asal mıdır?",
           "adimlar": [
+            "Nereden bakmalı? Asallık için hangi asal sayılara kadar denemek yeterli? Karekökü geçme.",
             "$10^{2} = 100 < 119 < 121 = 11^{2}$; bu yüzden $2, 3, 5, 7$ asallarını denemek yeter.",
             "$119$ tektir, rakamları toplamı $11$ olduğu için $3$'e bölünmez, $5$ ile de bitmez.",
             "$7$'yi deneyelim: $119 = 7 \\cdot 17$."
@@ -4229,6 +4235,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$12$ ile $35$ aralarında asal mıdır?",
           "adimlar": [
+            "Nereden bakmalı? Aralarında asal mı? İkisini de asal çarpanlarına ayır ve ortak çarpan ara.",
             "Asal çarpanlarına ayıralım: $12 = 2^{2} \\cdot 3$ ve $35 = 5 \\cdot 7$.",
             "Ortak asal çarpan yoktur; en büyük ortak bölen $1$'dir."
           ],
@@ -4599,7 +4606,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Ortadaki terim = ortalama",
-          "metin": "Eşit aralıklarla artan sayılarda toplamı terim sayısına bölersek ortalamayı buluruz. Terim sayısı tekse ortalama tam ortadaki terimdir; uçlara ortadan farkı ekleyip çıkararak ulaşırız. Terim sayısı çiftse ortalama iki orta terimin tam arasına düşer.",
+          "metin": "Eşit aralıklarla artan sayılarda toplamı terim sayısına bölersek ortalamayı buluruz. Terim sayısı tekse ortalama tam ortadaki terimdir; uçlara ortadan farkı ekleyip çıkararak ulaşırız. Terim sayısı çiftse ortalama iki orta terimin tam arasına düşer. Neden böyle? Ortadan eşit uzaklıktaki iki terimin toplamı ortadaki terimin iki katıdır; terimleri ikişer ikişer eşleyince hepsi ortaya yaslanır.",
           "ornek": "Ardışık $5$ sayının toplamı $60$ ise ortadaki $60 \\div 5 = 12$; sayılar $10, 11, 12, 13, 14$."
         },
         {
@@ -4609,7 +4616,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Eşit aralıklı sayıların toplamı",
-          "metin": "Böyle bir dizide ilk ve son terimin ortalaması bütün terimlerin ortalamasına eşittir. Bu yüzden toplam $= \\frac{\\text{ilk} + \\text{son}}{2} \\cdot$ terim sayısı olur. Baştan ve sondan birer terimi eşleştirirsen her çiftin toplamı aynıdır.",
+          "metin": "Böyle bir dizide ilk ve son terimin ortalaması bütün terimlerin ortalamasına eşittir. Bu yüzden toplam $= \\frac{\\text{ilk} + \\text{son}}{2} \\cdot$ terim sayısı olur. Baştan ve sondan birer terimi eşleştirirsen her çiftin toplamı aynıdır. Neden böyle? Toplamı tersten de yazıp alt alta toplarsan her sütun ilk terim artı son terim eder; terim sayısı kadar aynı toplam çıkar ve yarısı alınır.",
           "ornek": "$3 + 7 + \\dots + 43 = \\frac{3 + 43}{2} \\cdot 11 = 23 \\cdot 11 = 253$."
         },
         {
@@ -4622,6 +4629,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "Ardışık üç tek sayının toplamı $81$ ise en büyüğü kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Terim sayısı tek ve eşit aralıklı: ortadaki terim ortalamadır.",
             "Ortadaki sayı ortalamadır: $81 \\div 3 = 27$.",
             "Ardışık tek sayılar ikişer arttığından sayılar $25$, $27$, $29$'dur.",
             "Kontrol: $25 + 27 + 29 = 81$."
@@ -4631,6 +4639,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$9 + 15 + 21 + \\dots + 99$ toplamı kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Eşit aralıklı toplam: fark, ilk ve son terim belli; önce kaç terim olduğunu bul.",
             "Fark $6$'dır. Terim sayısı: $\\frac{99 - 9}{6} + 1 = 15 + 1 = 16$.",
             "İlk ve son terimin ortalaması: $\\frac{9 + 99}{2} = 54$.",
             "Toplam: $54 \\cdot 16 = 864$."
@@ -4640,6 +4649,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "Ardışık dört tam sayının toplamı $90$ ise en küçüğü kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Terim sayısı çift: ortada tek bir terim yok; ilk terime $n$ diyerek kur.",
             "Sayılara $n$, $n+1$, $n+2$, $n+3$ diyelim; toplam $4n + 6$ olur.",
             "$4n + 6 = 90$ ise $4n = 84$, yani $n = 21$.",
             "Kontrol: $21 + 22 + 23 + 24 = 90$."
@@ -4649,6 +4659,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$2 + 4 + 6 + \\dots + 50$ toplamı kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Bunlar ilk $n$ çift sayı; hazır toplam formülünü kullanabilir miyim?",
             "Bunlar ilk $n$ çift sayıdır; son terim $2n = 50$ olduğundan terim sayısı $n = 25$.",
             "İlk $n$ çift sayının toplamı $n(n+1)$: $25 \\cdot 26 = 650$."
           ],
@@ -5024,7 +5035,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Bölümleri sadeleştirmek",
-          "metin": "Paydaki büyük faktöriyeli, paydadaki faktöriyele ulaşana kadar açar ve sadeleştiririz. Pay $n!$, payda $k!$ ise geriye $n$'den $(k+1)$'e kadar inen $n - k$ tane çarpan kalır. Harfli ifadelerde de aynısı geçerlidir: $\\frac{(n+1)!}{(n-1)!} = (n+1) \\cdot n$.",
+          "metin": "Paydaki büyük faktöriyeli, paydadaki faktöriyele ulaşana kadar açar ve sadeleştiririz. Pay $n!$, payda $k!$ ise geriye $n$'den $(k+1)$'e kadar inen $n - k$ tane çarpan kalır. Harfli ifadelerde de aynısı geçerlidir: $\\frac{(n+1)!}{(n-1)!} = (n+1) \\cdot n$. Neden böyle? $n!=n\\cdot(n-1)!$ olduğundan büyük faktöriyel küçüğünü içinde taşır; açınca ortak parça sadeleşir.",
           "ornek": "$\\frac{11!}{8!} = \\frac{11 \\cdot 10 \\cdot 9 \\cdot 8!}{8!} = 990$."
         },
         {
@@ -5039,7 +5050,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Sondaki sıfırlar",
-          "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı en az $5$ çarpanı kadar ($n \\geq 2$ için daha fazla) olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar.",
+          "metin": "Bir sayının sonundaki her sıfır bir $10 = 2 \\cdot 5$ çarpanından gelir. $n!$ içinde $2$ çarpanı en az $5$ çarpanı kadar ($n \\geq 2$ için daha fazla) olduğu için sıfır sayısı, $n!$ içindeki $5$ çarpanlarının sayısıdır. Bunu bulmak için $n$'yi art arda $5$'e böler (kalanı atarak) ve bölümleri toplarız. İkinci bölme, $25$'in katlarındaki ikinci $5$'i; üçüncü bölme $125$'in katlarındaki üçüncü $5$'i sayar. Neden böyle? Her sıfır bir $10=2\\cdot5$ çarpanından gelir; $2$ çarpanları $5$ çarpanlarından bol olduğu için sıfır sayısını $5$ çarpanlarının sayısı sınırlar.",
           "ornek": "$80!$: $80 \\div 5 = 16$, $16 \\div 5 = 3$ (kalan atılır); toplam $16 + 3 = 19$ sıfır."
         }
       ],
@@ -5047,6 +5058,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\frac{9! + 8!}{7!}$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Faktöriyeller toplanıyor: üstteki (pay) toplamda en küçük faktöriyeli ortak çarpan olarak dışarı çıkar.",
             "Paydaki ortak çarpan $8!$'dir: $9! + 8! = 9 \\cdot 8! + 8! = 8! \\cdot 10$.",
             "$\\frac{8! \\cdot 10}{7!} = 8 \\cdot 10$.",
             "Sonuç $80$."
@@ -5056,6 +5068,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$(n+1)! = 12 \\cdot (n-1)!$ ise $n$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? İki yanda da faktöriyel var: büyüğü küçüğüne kadar aç ve sadeleştir.",
             "Sol tarafı açalım: $(n+1)! = (n+1) \\cdot n \\cdot (n-1)!$.",
             "$(n-1)!$ sadeleşir: $(n+1) \\cdot n = 12 = 4 \\cdot 3$.",
             "Büyük çarpan $n + 1 = 4$, küçük çarpan $n = 3$."
@@ -5065,6 +5078,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$47!$ sayısının sonunda kaç tane sıfır vardır?",
           "adimlar": [
+            "Nereden bakmalı? Sondaki sıfır, $10$ çarpanı demek; $5$ çarpanlarının sayısı sınırlayıcıdır.",
             "$47 \\div 5 = 9$ (kalan $2$ atılır).",
             "$9 \\div 5 = 1$ (kalan atılır); $25$'in katı olan $25$ ikinci bir $5$ verir.",
             "$1 \\div 5 = 0$, durulur. Toplam: $9 + 1 = 10$."
@@ -5074,6 +5088,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\frac{6!}{4! \\cdot 2!}$ işleminin sonucu kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Üstteki büyük faktöriyeli, alttaki büyük faktöriyel kadar aç.",
             "$6! = 6 \\cdot 5 \\cdot 4!$ olduğundan $4!$ sadeleşir: $\\frac{6 \\cdot 5}{2!}$.",
             "$2! = 2$; $\\frac{30}{2} = 15$."
           ],
@@ -5446,7 +5461,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Basamak değeri ve çözümleme",
-          "metin": "Bir rakamın değeri bulunduğu basamağa göre değişir: birler basamağında kendisi, onlar basamağında $10$ katı, yüzler basamağında $100$ katı... Sayıyı rakamlarının basamak değerlerinin toplamı olarak yazmaya çözümleme denir.",
+          "metin": "Bir rakamın değeri bulunduğu basamağa göre değişir: birler basamağında kendisi, onlar basamağında $10$ katı, yüzler basamağında $100$ katı... Sayıyı rakamlarının basamak değerlerinin toplamı olarak yazmaya çözümleme denir. Neden böyle? Onluk sistemde her basamak, sağındakinin $10$ katı değerindedir; soldan bir basamak ilerlemek rakamın değerini $10$ ile çarpar.",
           "ornek": "$\\overline{ab}=10a+b$ ve $\\overline{abc}=100a+10b+c$."
         },
         {
@@ -5464,6 +5479,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{ab}$ iki basamaklı sayısını çözümleyelim.",
           "adimlar": [
+            "Nereden bakmalı? Kaç basamaklı? Her rakamın basamak değerini yazıp topla.",
             "Onlar basamağındaki $a$ rakamı $10a$ değerindedir.",
             "Birler basamağındaki $b$ rakamı $b$ değerindedir: $10a+b$."
           ],
@@ -5472,6 +5488,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{a0b}$ üç basamaklı sayısını çözümleyelim.",
           "adimlar": [
+            "Nereden bakmalı? Ortada $0$ var: sıfır da yerini korur, değeri $0$ olur.",
             "Yüzler basamağı $100a$; onlar basamağı $0$ olduğundan $10\\cdot0=0$.",
             "Birler basamağı $b$: $100a+b$."
           ],
@@ -5480,6 +5497,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$582$ sayısında onlar basamağındaki rakamın basamak değeri kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Rakam ile basamak değerini ayır; önce hangi basamağın sorulduğuna bak.",
             "Onlar basamağındaki rakam $8$'dir.",
             "Basamak değeri $8\\cdot10=80$."
           ],
@@ -5488,6 +5506,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "Dört basamaklı bir sayının yüzler basamağı $3$ artırılıp onlar basamağı $4$ azaltılırsa sayı kaç artar?",
           "adimlar": [
+            "Nereden bakmalı? İki basamak değişiyor: her birinin etkisini ayrı hesapla, sonra işaretleriyle topla.",
             "Yüzler basamağı $3$ artarsa sayı $300$ artar.",
             "Onlar basamağı $4$ azalırsa sayı $40$ azalır: $300-40=260$."
           ],
@@ -5850,7 +5869,7 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "Toplam: $11$'in katı",
-          "metin": "İki basamaklı sayıyla rakamlarının yer değiştirmişini toplayalım: $(10a+b)+(10b+a)=11a+11b=11(a+b)$. Yani toplam her zaman $11$'in katıdır ve $a+b$ doğrudan bulunur.",
+          "metin": "İki basamaklı sayıyla rakamlarının yer değiştirmişini toplayalım: $(10a+b)+(10b+a)=11a+11b=11(a+b)$. Yani toplam her zaman $11$'in katıdır ve $a+b$ doğrudan bulunur. Neden böyle? $a$ bir sayıda onlar, öbüründe birler basamağındadır; bu yüzden toplamda her rakamın katkısı $10+1=11$ kat olur. Farkta $a$ için $10-1=9$ kat, $b$ için $1-10=-9$ kat, yani $9(a-b)$ çıkar.",
           "ornek": "$\\overline{ab}+\\overline{ba}=33$ ise $11(a+b)=33$, $a+b=3$."
         },
         {
@@ -5873,6 +5892,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{ab}+\\overline{ba}=44$ ise $a+b$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Toplamda ortak çarpan ne? İki sayıyı çözümleyip topla.",
             "$\\overline{ab}+\\overline{ba}=11(a+b)$.",
             "$11(a+b)=44$ olduğundan $a+b=4$."
           ],
@@ -5881,6 +5901,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{ab}-\\overline{ba}=36$ ise $a-b$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Farkta ortak çarpan ne? İki sayıyı çözümleyip çıkar.",
             "$\\overline{ab}-\\overline{ba}=9(a-b)$.",
             "$9(a-b)=36$ olduğundan $a-b=4$."
           ],
@@ -5889,6 +5910,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{ab}+\\overline{ba}=55$ olacak biçimde iki basamaklı $\\overline{ab}$ ve $\\overline{ba}$ için $\\overline{ab}$ kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? Kaç farklı sayı sorulduğu için önce $a+b$'yi bul, sonra rakam sınırlarını yaz.",
             "$11(a+b)=55$ ise $a+b=5$.",
             "$(1,4),(2,3),(3,2),(4,1)$ ($b=0$ olamaz): $14,23,32,41$ olmak üzere $4$ değer."
           ],
@@ -5897,6 +5919,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{abc}+\\overline{bca}+\\overline{cab}=999$ ise $a+b+c$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Üç sayıda her rakam üç basamağın her birinde de bir kez bulunuyor.",
             "Toplam $111(a+b+c)$.",
             "$999:111=9$."
           ],
@@ -6274,7 +6297,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Sistemli sayma",
-          "metin": "Üç basamaklı sayılarda yüzler basamağını sabitleyip kalan iki rakamın olası durumlarını yaz. Her durumu bir kez say; ters sıralı çiftleri ayrı say.",
+          "metin": "Üç basamaklı sayılarda yüzler basamağını sabitleyip kalan iki rakamın olası durumlarını yaz. Her durumu bir kez say; ters sıralı çiftleri ayrı say. Neden böyle? Bir rakamı sabitleyip diğerlerini yazmak, her durumu bir kez ve hiç atlamadan listelemenin en güvenli yoludur.",
           "ornek": "$a+b+c=3$ için $a=1$: $3$ sayı, $a=2$: $2$ sayı, $a=3$: $1$ sayı; toplam $6$."
         },
         {
@@ -6287,6 +6310,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{ab}$ iki basamaklı, $a+b=5$ ise $\\overline{ab}$ kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? Önce rakam sınırlarını yaz: $a\\geq1$, $b\\geq0$; sonra $a$'yı sabitle.",
             "$a\\geq1$, $b\\geq0$ ve $a+b=5$: $a=1,\\dots,5$.",
             "Sayılar $14,23,32,41,50$; $5$ tane."
           ],
@@ -6295,6 +6319,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{abc}$ üç basamaklı, $a+b+c=1$ ise kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? Toplam küçük ve $a\\geq1$: olasılıklar çok sınırlı.",
             "$a\\geq1$ olduğundan $a=1$ ve $b=c=0$.",
             "Tek sayı: $100$."
           ],
@@ -6303,6 +6328,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "Rakamları birbirinden farklı en küçük üç basamaklı doğal sayı kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? En küçük için soldan başla; her rakamı olabildiğince küçük ama koşula (farklı rakam) uyarak seç.",
             "Yüzler basamağı en küçük $1$ olur.",
             "Onlar basamağı $0$, birler basamağı $2$: $102$."
           ],
@@ -6311,6 +6337,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{ab}$ iki basamaklı, $a\\cdot b=0$ ise kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? Çarpım sıfırsa çarpanlardan biri sıfırdır; hangisi sıfır olabilir?",
             "$a\\neq0$ olduğundan $b=0$ olmalı.",
             "$10,20,\\dots,90$: $9$ sayı."
           ],
@@ -6666,7 +6693,7 @@ window.AGS_KOC_DATA = {
         },
         {
           "baslik": "Kalanın sınırı",
-          "metin": "Kalan negatif olamaz ve bölenden küçüktür: $0\\leq K<B$. Bu yüzden $9$ ile bölmede en büyük kalan $8$'dir. Kalan $0$ ise bölme tam yapılır.",
+          "metin": "Kalan negatif olamaz ve bölenden küçüktür: $0\\leq K<B$. Bu yüzden $9$ ile bölmede en büyük kalan $8$'dir. Kalan $0$ ise bölme tam yapılır. Neden böyle? Kalan bölenden büyük ya da ona eşit olsaydı bir kez daha bölmeye yetecekti; yani bölme henüz bitmemiş olurdu.",
           "ornek": "$17=5\\cdot3+2$ geçerli bir bölme eşitliğidir ($2<5$); $17=5\\cdot2+7$ geçerli değildir ($7>5$)."
         },
         {
@@ -6684,6 +6711,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "Bir bölme işleminde bölünen $94$, bölen $15$, kalan $4$'tür. Bölüm kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Bölünen, bölen ve kalan verilmiş: bölme eşitliğini yaz, bölümü çöz.",
             "$94=15\\cdot C+4$ olduğundan $15C=90$.",
             "$C=6$."
           ],
@@ -6692,6 +6720,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$15$ ile bölme işleminde kalan en çok kaç olabilir?",
           "adimlar": [
+            "Nereden bakmalı? Kalanın sınırı soruluyor: kalan bölenden küçüktür.",
             "Kalan bölenden küçük olmalı: $K<15$.",
             "En büyük kalan $14$."
           ],
@@ -6700,6 +6729,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "Bir sayı $7$'ye bölündüğünde bölüm $9$ olduğuna göre sayı en çok kaç olabilir?",
           "adimlar": [
+            "Nereden bakmalı? \"En çok\" denince kalanı en büyük değerine ($B-1$) götür.",
             "Sayı $7\\cdot9+K=63+K$ ve $K\\leq6$.",
             "En büyük değer $63+6=69$."
           ],
@@ -6708,6 +6738,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$A=4B+3$ ve $B=3C+2$ ise $A$ sayısının $C$ türünden değeri nedir?",
           "adimlar": [
+            "Nereden bakmalı? İki bölme zincirleniyor: içteki ifadeyi dıştakine yerleştir.",
             "$B$'yi yerine yazalım: $A=4(3C+2)+3$.",
             "Parantezi açalım: $12C+8+3=12C+11$."
           ],
@@ -7093,7 +7124,7 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "Kalanlarla işlem",
-          "metin": "$K=mp+a$ ve $L=mq+b$ biçimindeki sayılarda $m$'nin katları işlemi etkilemez. Bu yüzden toplamda, çarpımda ve kuvvette yalnızca kalanları işleme sokarız; en sonda sonucun $m$ ile bölümünden kalanı alırız.",
+          "metin": "$K=mp+a$ ve $L=mq+b$ biçimindeki sayılarda $m$'nin katları işlemi etkilemez. Bu yüzden toplamda, çarpımda ve kuvvette yalnızca kalanları işleme sokarız; en sonda sonucun $m$ ile bölümünden kalanı alırız. Neden böyle? $K=mp+a$ yazarsan $m\\cdot p$ kısmı $m$'nin katıdır; toplama ve çarpmada $m$'nin katları sonucun kalanını değiştirmez, yalnızca $a$ ile $b$ belirleyici olur.",
           "ornek": "$K$ ve $L$'nin $8$ ile bölümünden kalanlar $6$ ve $5$ ise $K+L$'nin kalanı $6+5=11$'in kalanı olan $3$'tür."
         },
         {
@@ -7116,6 +7147,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$K$ ve $L$ sayılarının $5$ ile bölümünden kalanlar $3$ ve $4$'tür. $K+L$ sayısının $5$ ile bölümünden kalan kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Aynı bölenle kalanlar verilmiş: işlemi kalanlarla yapabilirim.",
             "Kalanları toplayalım: $3+4=7$.",
             "$7$'yi $5$ ile bölünce kalan $2$."
           ],
@@ -7124,6 +7156,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$K$ ve $L$ sayılarının $8$ ile bölümünden kalanlar $3$ ve $6$'dır. $K\\cdot L$ sayısının $8$ ile bölümünden kalan kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Çarpımda kalanlar çarpılır; sonra tekrar bölenle bölünür.",
             "Kalanları çarpalım: $3\\cdot6=18$.",
             "$18=8\\cdot2+2$; kalan $2$."
           ],
@@ -7132,6 +7165,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$K$ sayısının $6$ ile bölümünden kalan $2$ ise $K^3$ sayısının $6$ ile bölümünden kalan kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Kuvvette kalanın kuvvetini al; üs ile kalanı çarpma.",
             "$2^3=8$.",
             "$8=6\\cdot1+2$; kalan $2$."
           ],
@@ -7140,6 +7174,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$K$ ve $L$ sayılarının $9$ ile bölümünden kalanlar $2$ ve $5$'tir. $K-L$ sayısı (bir doğal sayı olmak üzere) $9$ ile bölünürse kalan kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Çıkarma negatif çıkabilir; bölenin katını ekleyip pozitif yap.",
             "$2-5=-3$ negatif.",
             "$-3+9=6$; kalan $6$."
           ],
@@ -7508,7 +7543,7 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "2, 5 ve 10 ile bölünebilme",
-          "metin": "Birler basamağına bakarız. Çift rakamla ($0,2,4,6,8$) biten sayı $2$ ile; $0$ ya da $5$ ile biten sayı $5$ ile; $0$ ile biten sayı $10$ ile tam bölünür. Bu sayılara bölümünden kalan, birler basamağının aynı sayıya bölümünden kalanla aynıdır.",
+          "metin": "Birler basamağına bakarız. Çift rakamla ($0,2,4,6,8$) biten sayı $2$ ile; $0$ ya da $5$ ile biten sayı $5$ ile; $0$ ile biten sayı $10$ ile tam bölünür. Bu sayılara bölümünden kalan, birler basamağının aynı sayıya bölümünden kalanla aynıdır. Neden böyle? $10$, $2$'nin ve $5$'in katıdır; onlar basamağı ve daha soldaki basamaklar $2$, $5$ ya da $10$ ile bölünmeye kalan bırakmaz, yalnızca birler basamağı belirleyicidir.",
           "ornek": "$738$ çift olduğundan $2$ ile, $740$ sonu $0$ olduğundan $2$, $5$ ve $10$ ile bölünür."
         },
         {
@@ -7531,6 +7566,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{57a}$ sayısı $2$ ile tam bölünebiliyorsa $a$ kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? Hangi sayıyla bölünebilme? $2$ için yalnızca birler basamağına bakılır.",
             "Birler basamağı çift olmalı: $a\\in\\{0,2,4,6,8\\}$.",
             "$5$ farklı değer."
           ],
@@ -7539,6 +7575,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{2a4}$ sayısı $4$ ile tam bölünebiliyorsa $a$'nın değerlerinin toplamı kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? $4$ için son iki basamağı yan yana oku: $a4$.",
             "Son iki basamak $a4$ sayısı $4$'ün katı olmalı: $04,24,44,64,84$ uygundur; $14,34,54,74,94$ uygun değildir.",
             "$a\\in\\{0,2,4,6,8\\}$; toplam $20$."
           ],
@@ -7547,6 +7584,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{1a5}$ sayısı $5$ ile tam bölünüyor mu?",
           "adimlar": [
+            "Nereden bakmalı? Birler basamağı zaten $5$: $a$ koşulu etkiler mi?",
             "Birler basamağı $5$ olduğundan $5$ ile bölünür.",
             "$a$ ne olursa olsun bölünür."
           ],
@@ -7555,6 +7593,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{3a0}$ sayısı $10$ ile tam bölünüyorsa $a$ kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? Birler basamağı $0$ olduğundan $10$ koşulu sağlandı; $a$ serbest mi?",
             "Birler basamağı $0$ olduğundan koşul sağlanır.",
             "$a$ için $0,1,\\dots,9$; $10$ değer."
           ],
@@ -7937,6 +7976,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{52a}$ sayısı $3$ ile tam bölünebiliyorsa $a$ kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? $3$ ile bölünebilmede tüm rakamların toplamına bak.",
             "Rakamlar toplamı $5+2+a=7+a$; $3$'ün katı: $a\\in\\{2,5,8\\}$.",
             "$3$ farklı değer."
           ],
@@ -7945,6 +7985,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{3a6}$ sayısı $9$ ile tam bölünebiliyorsa $a$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? $9$ için rakamlar toplamı $9$'un katı olmalı; $a$'yı $0$-$9$ arasında dene.",
             "Rakamlar toplamı $3+a+6=9+a$.",
             "$9$'un katı olması için $a=0$ ya da $a=9$."
           ],
@@ -7953,6 +7994,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$482$ sayısının $9$ ile bölümünden kalan kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Kalan isteniyor: rakamlar toplamının $9$ ile bölümünden kalanı al.",
             "Rakamlar toplamı $4+8+2=14$.",
             "$14=9\\cdot1+5$; kalan $5$."
           ],
@@ -7961,6 +8003,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$1478$ sayısının $3$ ile bölümünden kalan kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Rakamları topla, toplamın $3$ ile bölümünden kalanı bul.",
             "Rakamlar toplamı $1+4+7+8=20$.",
             "$20=3\\cdot6+2$; kalan $2$."
           ],
@@ -8323,12 +8366,12 @@ window.AGS_KOC_DATA = {
       "anlatim": [
         {
           "baslik": "11 ile bölünebilme",
-          "metin": "Rakamları sağdan sola doğru $+,-,+,-,\\dots$ işaretleyip toplarız. Elde edilen sayı $0$ ya da $11$'in katıysa sayı $11$ ile tam bölünür. Toplam negatif çıkarsa $11$'in katı eklenip ilk kez pozitif yapılan değer, toplam $11$'den büyükse $11$ ile bölümünden kalan, sayının $11$ ile bölümünden kalandır.",
+          "metin": "Rakamları sağdan sola doğru $+,-,+,-,\\dots$ işaretleyip toplarız. Elde edilen sayı $0$ ya da $11$'in katıysa sayı $11$ ile tam bölünür. Toplam negatif çıkarsa $11$'in katı eklenip ilk kez pozitif yapılan değer, toplam $11$'den büyükse $11$ ile bölümünden kalan, sayının $11$ ile bölümünden kalandır. Neden böyle? $10$, $11$'den $1$ eksik olduğu için $11$'e göre $-1$ gibi davranır ($10\\equiv-1$); $100$ ise $+1$ gibi. Böylece basamak değerleri sırayla $+1,-1,+1,\\dots$ etkisi yapar ve rakamlar dönüşümlü toplanır.",
           "ornek": "$2025$: $(5+0)-(2+2)=1$; kalan $1$. $3014$: $(4+0)-(1+3)=0$; $11$ ile bölünür."
         },
         {
           "baslik": "Bileşik sayılar",
-          "metin": "Bir sayı, aralarında asal iki sayıya ($p$ ve $q$) tam bölünüyorsa $p\\cdot q$ çarpımına da tam bölünür. $6$ için $2$ ve $3$, $12$ için $3$ ve $4$, $15$ için $3$ ve $5$, $18$ için $2$ ve $9$, $20$ için $4$ ve $5$, $36$ için $4$ ve $9$, $45$ için $5$ ve $9$ koşulları birlikte aranır.",
+          "metin": "Bir sayı, aralarında asal iki sayıya ($p$ ve $q$) tam bölünüyorsa $p\\cdot q$ çarpımına da tam bölünür. $6$ için $2$ ve $3$, $12$ için $3$ ve $4$, $15$ için $3$ ve $5$, $18$ için $2$ ve $9$, $20$ için $4$ ve $5$, $36$ için $4$ ve $9$, $45$ için $5$ ve $9$ koşulları birlikte aranır. Neden böyle? Aralarında asal iki sayının ortak katı, çarpımlarının katıdır; ortak çarpan olmadığı için çarpım, en küçük ortak katın kendisidir.",
           "ornek": "$\\overline{3a5}$ sayısı $15$ ile bölünüyorsa hem $3$ hem $5$ ile bölünmeli: son rakam $5$ ve $3+a+5$ $3$'ün katı."
         },
         {
@@ -8346,6 +8389,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{4a31}$ sayısı $11$ ile bölünüyorsa $a$ kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? $11$ için rakamları sağdan sola $+,-,+,-$ işaretle.",
             "Sağdan sola işaretler: $+1,-3,+a,-4$.",
             "$(1+a)-(3+4)=a-6$; $11$'in katı için $a=6$."
           ],
@@ -8354,6 +8398,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{5a4}$ sayısı $6$ ile tam bölünüyorsa $a$ kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? $6$ bileşik: aralarında asal çarpanları $2$ ve $3$.",
             "$2$ ile bölünür (son rakam $4$ çift). $3$ ile bölünmesi için $5+a+4=9+a$ $3$'ün katı: $a\\in\\{0,3,6,9\\}$.",
             "$4$ farklı değer."
           ],
@@ -8362,6 +8407,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$\\overline{7a0}$ sayısı $15$ ile bölünüyorsa $a$ kaç farklı değer alabilir?",
           "adimlar": [
+            "Nereden bakmalı? $15$ için $3$ ve $5$: birler $0$ olduğundan $5$ tamam, $3$ için rakam toplamına bak.",
             "Son rakam $0$ olduğundan $5$ ile bölünür. $3$ ile: $7+a$ $3$'ün katı: $a\\in\\{2,5,8\\}$.",
             "$3$ değer."
           ],
@@ -8370,6 +8416,7 @@ window.AGS_KOC_DATA = {
         {
           "soru": "$2025$ sayısının $11$ ile bölümünden kalan kaçtır?",
           "adimlar": [
+            "Nereden bakmalı? Kalan isteniyor: dönüşümlü toplam negatif ya da $11$'den büyükse düzelt.",
             "Sağdan sola: $(5+0)-(2+2)=1$.",
             "Kalan $1$."
           ],

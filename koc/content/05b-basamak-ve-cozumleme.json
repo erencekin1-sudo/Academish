@@ -14,7 +14,7 @@
     },
     {
       "baslik": "Basamak değeri ve çözümleme",
-      "metin": "Bir rakamın değeri bulunduğu basamağa göre değişir: birler basamağında kendisi, onlar basamağında $10$ katı, yüzler basamağında $100$ katı... Sayıyı rakamlarının basamak değerlerinin toplamı olarak yazmaya çözümleme denir.",
+      "metin": "Bir rakamın değeri bulunduğu basamağa göre değişir: birler basamağında kendisi, onlar basamağında $10$ katı, yüzler basamağında $100$ katı... Sayıyı rakamlarının basamak değerlerinin toplamı olarak yazmaya çözümleme denir. Neden böyle? Onluk sistemde her basamak, sağındakinin $10$ katı değerindedir; soldan bir basamak ilerlemek rakamın değerini $10$ ile çarpar.",
       "ornek": "$\\overline{ab}=10a+b$ ve $\\overline{abc}=100a+10b+c$."
     },
     {
@@ -32,6 +32,7 @@
     {
       "soru": "$\\overline{ab}$ iki basamaklı sayısını çözümleyelim.",
       "adimlar": [
+        "Nereden bakmalı? Kaç basamaklı? Her rakamın basamak değerini yazıp topla.",
         "Onlar basamağındaki $a$ rakamı $10a$ değerindedir.",
         "Birler basamağındaki $b$ rakamı $b$ değerindedir: $10a+b$."
       ],
@@ -40,6 +41,7 @@
     {
       "soru": "$\\overline{a0b}$ üç basamaklı sayısını çözümleyelim.",
       "adimlar": [
+        "Nereden bakmalı? Ortada $0$ var: sıfır da yerini korur, değeri $0$ olur.",
         "Yüzler basamağı $100a$; onlar basamağı $0$ olduğundan $10\\cdot0=0$.",
         "Birler basamağı $b$: $100a+b$."
       ],
@@ -48,6 +50,7 @@
     {
       "soru": "$582$ sayısında onlar basamağındaki rakamın basamak değeri kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Rakam ile basamak değerini ayır; önce hangi basamağın sorulduğuna bak.",
         "Onlar basamağındaki rakam $8$'dir.",
         "Basamak değeri $8\\cdot10=80$."
       ],
@@ -56,6 +59,7 @@
     {
       "soru": "Dört basamaklı bir sayının yüzler basamağı $3$ artırılıp onlar basamağı $4$ azaltılırsa sayı kaç artar?",
       "adimlar": [
+        "Nereden bakmalı? İki basamak değişiyor: her birinin etkisini ayrı hesapla, sonra işaretleriyle topla.",
         "Yüzler basamağı $3$ artarsa sayı $300$ artar.",
         "Onlar basamağı $4$ azalırsa sayı $40$ azalır: $300-40=260$."
       ],

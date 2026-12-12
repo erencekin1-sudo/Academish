@@ -31,6 +31,7 @@
     {
       "soru": "$\\overline{52a}$ sayısı $3$ ile tam bölünebiliyorsa $a$ kaç farklı değer alabilir?",
       "adimlar": [
+        "Nereden bakmalı? $3$ ile bölünebilmede tüm rakamların toplamına bak.",
         "Rakamlar toplamı $5+2+a=7+a$; $3$'ün katı: $a\\in\\{2,5,8\\}$.",
         "$3$ farklı değer."
       ],
@@ -39,6 +40,7 @@
     {
       "soru": "$\\overline{3a6}$ sayısı $9$ ile tam bölünebiliyorsa $a$ kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? $9$ için rakamlar toplamı $9$'un katı olmalı; $a$'yı $0$-$9$ arasında dene.",
         "Rakamlar toplamı $3+a+6=9+a$.",
         "$9$'un katı olması için $a=0$ ya da $a=9$."
       ],
@@ -47,6 +49,7 @@
     {
       "soru": "$482$ sayısının $9$ ile bölümünden kalan kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Kalan isteniyor: rakamlar toplamının $9$ ile bölümünden kalanı al.",
         "Rakamlar toplamı $4+8+2=14$.",
         "$14=9\\cdot1+5$; kalan $5$."
       ],
@@ -55,6 +58,7 @@
     {
       "soru": "$1478$ sayısının $3$ ile bölümünden kalan kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Rakamları topla, toplamın $3$ ile bölümünden kalanı bul.",
         "Rakamlar toplamı $1+4+7+8=20$.",
         "$20=3\\cdot6+2$; kalan $2$."
       ],

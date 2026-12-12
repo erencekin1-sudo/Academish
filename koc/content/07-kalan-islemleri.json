@@ -8,7 +8,7 @@
   "anlatim": [
     {
       "baslik": "Kalanlarla işlem",
-      "metin": "$K=mp+a$ ve $L=mq+b$ biçimindeki sayılarda $m$'nin katları işlemi etkilemez. Bu yüzden toplamda, çarpımda ve kuvvette yalnızca kalanları işleme sokarız; en sonda sonucun $m$ ile bölümünden kalanı alırız.",
+      "metin": "$K=mp+a$ ve $L=mq+b$ biçimindeki sayılarda $m$'nin katları işlemi etkilemez. Bu yüzden toplamda, çarpımda ve kuvvette yalnızca kalanları işleme sokarız; en sonda sonucun $m$ ile bölümünden kalanı alırız. Neden böyle? $K=mp+a$ yazarsan $m\\cdot p$ kısmı $m$'nin katıdır; toplama ve çarpmada $m$'nin katları sonucun kalanını değiştirmez, yalnızca $a$ ile $b$ belirleyici olur.",
       "ornek": "$K$ ve $L$'nin $8$ ile bölümünden kalanlar $6$ ve $5$ ise $K+L$'nin kalanı $6+5=11$'in kalanı olan $3$'tür."
     },
     {
@@ -31,6 +31,7 @@
     {
       "soru": "$K$ ve $L$ sayılarının $5$ ile bölümünden kalanlar $3$ ve $4$'tür. $K+L$ sayısının $5$ ile bölümünden kalan kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Aynı bölenle kalanlar verilmiş: işlemi kalanlarla yapabilirim.",
         "Kalanları toplayalım: $3+4=7$.",
         "$7$'yi $5$ ile bölünce kalan $2$."
       ],
@@ -39,6 +40,7 @@
     {
       "soru": "$K$ ve $L$ sayılarının $8$ ile bölümünden kalanlar $3$ ve $6$'dır. $K\\cdot L$ sayısının $8$ ile bölümünden kalan kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Çarpımda kalanlar çarpılır; sonra tekrar bölenle bölünür.",
         "Kalanları çarpalım: $3\\cdot6=18$.",
         "$18=8\\cdot2+2$; kalan $2$."
       ],
@@ -47,6 +49,7 @@
     {
       "soru": "$K$ sayısının $6$ ile bölümünden kalan $2$ ise $K^3$ sayısının $6$ ile bölümünden kalan kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Kuvvette kalanın kuvvetini al; üs ile kalanı çarpma.",
         "$2^3=8$.",
         "$8=6\\cdot1+2$; kalan $2$."
       ],
@@ -55,6 +58,7 @@
     {
       "soru": "$K$ ve $L$ sayılarının $9$ ile bölümünden kalanlar $2$ ve $5$'tir. $K-L$ sayısı (bir doğal sayı olmak üzere) $9$ ile bölünürse kalan kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Çıkarma negatif çıkabilir; bölenin katını ekleyip pozitif yap.",
         "$2-5=-3$ negatif.",
         "$-3+9=6$; kalan $6$."
       ],

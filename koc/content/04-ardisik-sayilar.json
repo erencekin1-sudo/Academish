@@ -16,7 +16,7 @@
     },
     {
       "baslik": "Ortadaki terim = ortalama",
-      "metin": "Eşit aralıklarla artan sayılarda toplamı terim sayısına bölersek ortalamayı buluruz. Terim sayısı tekse ortalama tam ortadaki terimdir; uçlara ortadan farkı ekleyip çıkararak ulaşırız. Terim sayısı çiftse ortalama iki orta terimin tam arasına düşer.",
+      "metin": "Eşit aralıklarla artan sayılarda toplamı terim sayısına bölersek ortalamayı buluruz. Terim sayısı tekse ortalama tam ortadaki terimdir; uçlara ortadan farkı ekleyip çıkararak ulaşırız. Terim sayısı çiftse ortalama iki orta terimin tam arasına düşer. Neden böyle? Ortadan eşit uzaklıktaki iki terimin toplamı ortadaki terimin iki katıdır; terimleri ikişer ikişer eşleyince hepsi ortaya yaslanır.",
       "ornek": "Ardışık $5$ sayının toplamı $60$ ise ortadaki $60 \\div 5 = 12$; sayılar $10, 11, 12, 13, 14$."
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "baslik": "Eşit aralıklı sayıların toplamı",
-      "metin": "Böyle bir dizide ilk ve son terimin ortalaması bütün terimlerin ortalamasına eşittir. Bu yüzden toplam $= \\frac{\\text{ilk} + \\text{son}}{2} \\cdot$ terim sayısı olur. Baştan ve sondan birer terimi eşleştirirsen her çiftin toplamı aynıdır.",
+      "metin": "Böyle bir dizide ilk ve son terimin ortalaması bütün terimlerin ortalamasına eşittir. Bu yüzden toplam $= \\frac{\\text{ilk} + \\text{son}}{2} \\cdot$ terim sayısı olur. Baştan ve sondan birer terimi eşleştirirsen her çiftin toplamı aynıdır. Neden böyle? Toplamı tersten de yazıp alt alta toplarsan her sütun ilk terim artı son terim eder; terim sayısı kadar aynı toplam çıkar ve yarısı alınır.",
       "ornek": "$3 + 7 + \\dots + 43 = \\frac{3 + 43}{2} \\cdot 11 = 23 \\cdot 11 = 253$."
     },
     {
@@ -39,6 +39,7 @@
     {
       "soru": "Ardışık üç tek sayının toplamı $81$ ise en büyüğü kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Terim sayısı tek ve eşit aralıklı: ortadaki terim ortalamadır.",
         "Ortadaki sayı ortalamadır: $81 \\div 3 = 27$.",
         "Ardışık tek sayılar ikişer arttığından sayılar $25$, $27$, $29$'dur.",
         "Kontrol: $25 + 27 + 29 = 81$."
@@ -48,6 +49,7 @@
     {
       "soru": "$9 + 15 + 21 + \\dots + 99$ toplamı kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Eşit aralıklı toplam: fark, ilk ve son terim belli; önce kaç terim olduğunu bul.",
         "Fark $6$'dır. Terim sayısı: $\\frac{99 - 9}{6} + 1 = 15 + 1 = 16$.",
         "İlk ve son terimin ortalaması: $\\frac{9 + 99}{2} = 54$.",
         "Toplam: $54 \\cdot 16 = 864$."
@@ -57,6 +59,7 @@
     {
       "soru": "Ardışık dört tam sayının toplamı $90$ ise en küçüğü kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Terim sayısı çift: ortada tek bir terim yok; ilk terime $n$ diyerek kur.",
         "Sayılara $n$, $n+1$, $n+2$, $n+3$ diyelim; toplam $4n + 6$ olur.",
         "$4n + 6 = 90$ ise $4n = 84$, yani $n = 21$.",
         "Kontrol: $21 + 22 + 23 + 24 = 90$."
@@ -66,6 +69,7 @@
     {
       "soru": "$2 + 4 + 6 + \\dots + 50$ toplamı kaçtır?",
       "adimlar": [
+        "Nereden bakmalı? Bunlar ilk $n$ çift sayı; hazır toplam formülünü kullanabilir miyim?",
         "Bunlar ilk $n$ çift sayıdır; son terim $2n = 50$ olduğundan terim sayısı $n = 25$.",
         "İlk $n$ çift sayının toplamı $n(n+1)$: $25 \\cdot 26 = 650$."
       ],
