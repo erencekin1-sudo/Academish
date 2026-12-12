@@ -6609,6 +6609,2081 @@ window.AGS_KOC_DATA = {
         }
       ],
       "soruTipleri": []
+    },
+    {
+      "id": "bolme-algoritmasi",
+      "ad": "Bölme işlemi ve bölme algoritması",
+      "onkosullar": [
+        "tam-sayilar-toplama-cikarma",
+        "carpma-bolme-isaret-kurali"
+      ],
+      "ozet": "Bölme eşitliği: bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan, yani $A=B\\cdot C+K$ ($B\\neq0$).\nKalan her zaman bölenden küçüktür: $0\\leq K<B$; en büyük kalan $B-1$'dir.\n$K=0$ ise $A$, $B$'ye tam bölünür.\nBölünen bulunurken kalan unutulmaz; bölen ya da bölüm bulunurken önce kalan çıkarılır.",
+      "anlatim": [
+        {
+          "baslik": "Bölme eşitliği",
+          "metin": "Bir bölme işleminde bölünen $A$, bölen $B$, bölüm $C$ ve kalan $K$ olsun. Bu dört sayı arasında $A=B\\cdot C+K$ eşitliği vardır. Bölüneni bulmak için bölen ile bölümü çarpar, kalanı ekleriz.",
+          "ornek": "$94$ sayısı $15$'e bölünürse bölüm $6$, kalan $4$: $94=15\\cdot6+4$."
+        },
+        {
+          "baslik": "Kalanın sınırı",
+          "metin": "Kalan negatif olamaz ve bölenden küçüktür: $0\\leq K<B$. Bu yüzden $9$ ile bölmede en büyük kalan $8$'dir. Kalan $0$ ise bölme tam yapılır.",
+          "ornek": "$17=5\\cdot3+2$ geçerli bir bölme eşitliğidir ($2<5$); $17=5\\cdot2+7$ geçerli değildir ($7>5$)."
+        },
+        {
+          "baslik": "Bilinmeyeni bulmak",
+          "metin": "Eşitlikten istenen sayıyı çözeriz: bölümü bulmak için $(A-K):B$, böleni bulmak için $(A-K):C$ yaparız. Kalanı çıkarmayı unutmayız; çünkü kalan, bölen ile bölümün çarpımına dahil değildir.",
+          "ornek": "$A=59$, $C=6$, $K=5$ ise $B=(59-5):6=9$."
+        },
+        {
+          "baslik": "Zincir bölmeler",
+          "metin": "Bir bölmenin bölümü başka bir bölmenin bölüneni olabilir. Eşitlikleri yazıp içteki ifadeyi dıştakine yerleştiririz; parantezi açarken her terim çarpılır.",
+          "ornek": "$A=7B+2$ ve $B=4C+1$ ise $A=7(4C+1)+2=28C+9$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir bölme işleminde bölünen $94$, bölen $15$, kalan $4$'tür. Bölüm kaçtır?",
+          "adimlar": [
+            "$94=15\\cdot C+4$ olduğundan $15C=90$.",
+            "$C=6$."
+          ],
+          "cevap": "$6$"
+        },
+        {
+          "soru": "$15$ ile bölme işleminde kalan en çok kaç olabilir?",
+          "adimlar": [
+            "Kalan bölenden küçük olmalı: $K<15$.",
+            "En büyük kalan $14$."
+          ],
+          "cevap": "$14$"
+        },
+        {
+          "soru": "Bir sayı $7$'ye bölündüğünde bölüm $9$ olduğuna göre sayı en çok kaç olabilir?",
+          "adimlar": [
+            "Sayı $7\\cdot9+K=63+K$ ve $K\\leq6$.",
+            "En büyük değer $63+6=69$."
+          ],
+          "cevap": "$69$"
+        },
+        {
+          "soru": "$A=4B+3$ ve $B=3C+2$ ise $A$ sayısının $C$ türünden değeri nedir?",
+          "adimlar": [
+            "$B$'yi yerine yazalım: $A=4(3C+2)+3$.",
+            "Parantezi açalım: $12C+8+3=12C+11$."
+          ],
+          "cevap": "$12C+11$"
+        }
+      ],
+      "ipuclari": [
+        "Bölme eşitliğini her zaman yaz: bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan. İstediğin sayıyı bu eşitlikten çöz.",
+        "Kalan bölenden küçük olmalı; en büyük ya da en küçük değer sorulduğunda $K=B-1$ ve $K=0$ sınır değerlerine bak."
+      ],
+      "yanilgilar": [
+        {
+          "id": "kalani-unutma",
+          "ad": "Bölüneni bulurken kalanı eklememek",
+          "neden": "Bölünen yalnızca bölen ile bölümün çarpımı olarak bulunmuş; kalan eklenmemiş.",
+          "hatirlatma": "Bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan. Kalan unutulmaz."
+        },
+        {
+          "id": "kalani-yanlis-kullanma",
+          "ad": "Kalanı yanlış işleme sokmak",
+          "neden": "Kalan çıkarılacakken eklenmiş, eklenecekken çıkarılmış ya da bölünenden çıkarılmadan bölme yapılmış.",
+          "hatirlatma": "Bölen ya da bölümü bulurken önce kalanı çıkar: $(A-K):C$ ya da $(A-K):B$."
+        },
+        {
+          "id": "yukari-yuvarlama",
+          "ad": "Bölmeyi yukarı yuvarlamak",
+          "neden": "Bölme tam çıkmadığında bölüm bir fazla alınmış.",
+          "hatirlatma": "Kalanlı bölmede bölüm, tam kısımdır; kalan ayrıca yazılır. $100:12$ için bölüm $8$, kalan $4$."
+        },
+        {
+          "id": "islem-karistirma",
+          "ad": "Çarpma yerine toplama yapmak",
+          "neden": "Bölünen bulunurken bölen, bölüm ve kalan çarpılmak yerine toplanmış.",
+          "hatirlatma": "Bölen ile bölüm çarpılır, sonra kalan eklenir."
+        },
+        {
+          "id": "kalan-sinir-hatasi",
+          "ad": "Kalanın bölenden küçük olduğunu unutmak",
+          "neden": "Kalan bölenden büyük ya da ona eşit alınmış.",
+          "hatirlatma": "$0\\leq K<B$: kalan bölenin kendisine eşit olamaz; en büyük kalan $B-1$'dir."
+        },
+        {
+          "id": "sonraki-deger-secme",
+          "ad": "İlk uygun değer yerine sonrakini seçmek",
+          "neden": "Koşulu sağlayan en küçük sayı yerine bir sonraki uygun sayı alınmış.",
+          "hatirlatma": "$12k+5$ biçiminde $k$'yı sırayla dene; koşulu (iki basamaklı) sağlayan ilk değer istenir."
+        },
+        {
+          "id": "gecerli-esitligi-reddetme",
+          "ad": "Geçerli bir bölme eşitliğini geçersiz sanmak",
+          "neden": "Kalanı bölenden küçük olan geçerli bir bölme eşitliği yanlış sanılmış.",
+          "hatirlatma": "Bir eşitliğin bölme eşitliği olması için kalan $0$ ile bölen arasında ($K<B$) olmalıdır; kalan koşula uyuyorsa eşitlik geçerlidir."
+        },
+        {
+          "id": "en-kucuk-secme",
+          "ad": "En büyük değer yerine en küçük değeri almak",
+          "neden": "Kalan en büyük değeri ($B-1$) yerine en küçük değeri ($0$) ya da başka bir değer alınmış.",
+          "hatirlatma": "\"En çok\" için kalanı $B-1$ al; \"en az\" için $0$ al ve koşulları kontrol et."
+        },
+        {
+          "id": "kalan-bolumle-karistirma",
+          "ad": "Kalanı bölümle karıştırmak",
+          "neden": "Kalan yerine bölüm ya da başka bir değer kullanılmış.",
+          "hatirlatma": "Kalan, bölenden küçük olan artık sayıdır; bölüm ise tam bölünen kısımdır."
+        },
+        {
+          "id": "kalani-carpmama",
+          "ad": "İç bölmenin kalanını dış bölenle çarpmamak",
+          "neden": "Zincir bölmede parantez açılırken kalan, dış bölenle çarpılmamış.",
+          "hatirlatma": "$6(5C+3)+1$ ifadesinde $3$ da $6$ ile çarpılır: $30C+18+1$."
+        },
+        {
+          "id": "son-kalani-unutma",
+          "ad": "Son kalanı eklemeyi unutmak",
+          "neden": "Dış bölmenin kalanı ($+1$) sonuca eklenmemiş.",
+          "hatirlatma": "Her iki bölmenin kalanı da eşitliğe girer: $A=6B+1$."
+        },
+        {
+          "id": "kalip-karistirma",
+          "ad": "Kalıbın çarpanını yanlış hatırlamak",
+          "neden": "Rakam grubunun kaç kez tekrarlandığı yanlış sayılmış; dört basamaklı kalıbın çarpanı ($101$) ya da başka bir kalıbın çarpanı ($1001$) kullanılmış, sıfır sayısı yanlış yazılmış.",
+          "hatirlatma": "$\\overline{abab}=101\\cdot\\overline{ab}$, $\\overline{ababab}=10101\\cdot\\overline{ab}$."
+        },
+        {
+          "id": "rakam-bulma-hatasi",
+          "ad": "Rakamları bulurken hata yapmak",
+          "neden": "Rakamlar yanlış bulunmuş ya da istenen toplam yerine tek rakam yazılmış.",
+          "hatirlatma": "Bulduğun rakamları bölme eşitliğinde yerine koyup doğrula."
+        },
+        {
+          "id": "basamak-sartini-atlama",
+          "ad": "Basamak koşulunu atlamak",
+          "neden": "Sayının iki basamaklı olması koşulu uygulanmamış.",
+          "hatirlatma": "Tüm koşulları (iki basamaklı, çift vb.) sonuca bakmadan önce yaz."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "Bir bölme işleminde bölünen $100$, bölen $12$ ve kalan $4$'tür. Bölüm kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "yukari-yuvarlama"
+            },
+            {
+              "metin": "$96$",
+              "yanilgi": "kalani-yanlis-kullanma"
+            },
+            {
+              "metin": "$104$",
+              "yanilgi": "kalani-yanlis-kullanma"
+            },
+            {
+              "metin": "$8$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bölme eşitliği: bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan; $100=12\\cdot C+4$.",
+            "$12\\cdot C=96$ olduğundan $C=8$."
+          ]
+        },
+        {
+          "soru": "Bir bölme işleminde bölen $7$, bölüm $12$ ve kalan $5$'tir. Bölünen kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$84$",
+              "yanilgi": "kalani-unutma"
+            },
+            {
+              "metin": "$89$"
+            },
+            {
+              "metin": "$79$",
+              "yanilgi": "kalani-yanlis-kullanma"
+            },
+            {
+              "metin": "$24$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Bölünen $=$ bölen $\\cdot$ bölüm $+$ kalan.",
+            "$7\\cdot12+5=84+5=89$."
+          ]
+        },
+        {
+          "soru": "$9$ ile bölme işleminde kalan en çok kaç olabilir?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "kalan-sinir-hatasi"
+            },
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "kalan-sinir-hatasi"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "en-kucuk-secme"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kalan her zaman bölenden küçüktür: $0\\leq K<9$.",
+            "En büyük kalan $9-1=8$ olur."
+          ]
+        },
+        {
+          "soru": "Bir bölme işleminde bölünen $47$, bölüm $5$ ve kalan $2$'dir. Bölen kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$10$",
+              "yanilgi": "yukari-yuvarlama"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "kalani-yanlis-kullanma"
+            },
+            {
+              "metin": "$49$",
+              "yanilgi": "kalani-yanlis-kullanma"
+            },
+            {
+              "metin": "$9$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$47=B\\cdot5+2$ olduğundan $B\\cdot5=45$.",
+            "$B=45:5=9$ bulunur. Kalan ($2$) bölenden ($9$) küçük olduğundan uygundur."
+          ]
+        },
+        {
+          "soru": "$A$ doğal sayısı $13$'e bölündüğünde bölüm $6$ olduğuna göre $A$ en çok kaç olabilir?",
+          "secenekler": [
+            {
+              "metin": "$90$"
+            },
+            {
+              "metin": "$78$",
+              "yanilgi": "en-kucuk-secme"
+            },
+            {
+              "metin": "$91$",
+              "yanilgi": "kalan-sinir-hatasi"
+            },
+            {
+              "metin": "$84$",
+              "yanilgi": "kalan-bolumle-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$A=13\\cdot6+K$ ve $0\\leq K<13$.",
+            "En büyük kalan $12$ olduğundan $A=78+12=90$."
+          ]
+        },
+        {
+          "soru": "Bir bölme işleminde bölen $8$'dir ve bölüm kalana eşittir. Bölünen en çok kaç olabilir?",
+          "secenekler": [
+            {
+              "metin": "$72$",
+              "yanilgi": "kalan-sinir-hatasi"
+            },
+            {
+              "metin": "$54$",
+              "yanilgi": "en-kucuk-secme"
+            },
+            {
+              "metin": "$63$"
+            },
+            {
+              "metin": "$56$",
+              "yanilgi": "kalani-unutma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Bölüm ile kalan eşit olsun ($q$). Bölünen $8q+q=9q$ ve kalan bölenden küçük: $q\\leq7$.",
+            "En büyük değer $q=7$ için $9\\cdot7=63$."
+          ]
+        },
+        {
+          "soru": "$A$ sayısı $6$'ya bölündüğünde bölüm $B$, kalan $1$; $B$ sayısı $5$'e bölündüğünde bölüm $C$, kalan $3$'tür. $A$ sayısının $C$ türünden değeri hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$30C+4$",
+              "yanilgi": "kalani-carpmama"
+            },
+            {
+              "metin": "$11C+4$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$30C+18$",
+              "yanilgi": "son-kalani-unutma"
+            },
+            {
+              "metin": "$30C+19$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$A=6B+1$ ve $B=5C+3$.",
+            "İkinciyi birinciye yazalım: $A=6(5C+3)+1=30C+18+1=30C+19$."
+          ]
+        },
+        {
+          "soru": "$\\overline{ababab}$ altı basamaklı sayısı $\\overline{ab}$ iki basamaklı sayısına bölünürse bölüm kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$10101$"
+            },
+            {
+              "metin": "$101$",
+              "yanilgi": "kalip-karistirma"
+            },
+            {
+              "metin": "$1001$",
+              "yanilgi": "kalip-karistirma"
+            },
+            {
+              "metin": "$10001$",
+              "yanilgi": "kalip-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$\\overline{ababab}=\\overline{ab}\\cdot10000+\\overline{ab}\\cdot100+\\overline{ab}=\\overline{ab}\\cdot(10000+100+1)$.",
+            "Bölüm $10101$, kalan $0$ olur."
+          ]
+        },
+        {
+          "soru": "$\\overline{AB}$ ve $\\overline{BA}$ iki basamaklı sayılardır. $\\overline{AB}$ sayısı $\\overline{BA}$ sayısına bölündüğünde bölüm $2$, kalan $7$ olduğuna göre $A+B$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$8$",
+              "yanilgi": "rakam-bulma-hatasi"
+            },
+            {
+              "metin": "$11$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "rakam-bulma-hatasi"
+            },
+            {
+              "metin": "$24$",
+              "yanilgi": "rakam-bulma-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Bölme eşitliği: $10A+B=2(10B+A)+7$, yani $8A=19B+7$.",
+            "Rakamları deneyerek $A=8$, $B=3$ bulunur ($83=2\\cdot38+7$). $A+B=11$."
+          ]
+        },
+        {
+          "soru": "$12$ ile bölümünden kalan $5$ olan en küçük iki basamaklı doğal sayı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "basamak-sartini-atlama"
+            },
+            {
+              "metin": "$29$",
+              "yanilgi": "sonraki-deger-secme"
+            },
+            {
+              "metin": "$17$"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "kalani-yanlis-kullanma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Sayı $12k+5$ biçimindedir.",
+            "$k=0$ için $5$ (bir basamaklı), $k=1$ için $17$ (ilk iki basamaklı değer)."
+          ]
+        },
+        {
+          "soru": "Aşağıdakilerden hangisi doğal sayılarda bir bölme işleminin bölme eşitliği olarak yazılamaz?",
+          "secenekler": [
+            {
+              "metin": "$37=6\\cdot6+1$",
+              "yanilgi": "gecerli-esitligi-reddetme"
+            },
+            {
+              "metin": "$37=7\\cdot5+2$",
+              "yanilgi": "gecerli-esitligi-reddetme"
+            },
+            {
+              "metin": "$37=6\\cdot5+7$"
+            },
+            {
+              "metin": "$37=9\\cdot4+1$",
+              "yanilgi": "gecerli-esitligi-reddetme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Bir bölme eşitliğinde kalan bölenden küçük olmalıdır.",
+            "$37=6\\cdot5+7$ ifadesinde kalan $7$, bölen $6$'dan büyüktür; bu yüzden bölme eşitliği değildir. Diğerlerinde kalan bölenden küçüktür."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "kalan-islemleri",
+      "ad": "Kalanlarla toplama, çarpma ve kuvvet",
+      "onkosullar": [
+        "bolme-algoritmasi"
+      ],
+      "ozet": "Bölenler aynıysa kalanlarla işlem yapılabilir: $K$ ve $L$'nin $m$ ile bölümünden kalanlar $a$ ve $b$ ise $K+L$, $K-L$, $K\\cdot L$ ve $K^n$ için kalanlar sırasıyla $a+b$, $a-b$, $a\\cdot b$ ve $a^n$ sayılarının $m$ ile bölümünden kalandır.\nBulunan değer $m$'den büyükse tekrar $m$ ile bölünür; negatifse $m$'nin katı eklenip pozitif yapılır.\nKatsayılar ve sabit terimler de kalanla işlenir.",
+      "anlatim": [
+        {
+          "baslik": "Kalanlarla işlem",
+          "metin": "$K=mp+a$ ve $L=mq+b$ biçimindeki sayılarda $m$'nin katları işlemi etkilemez. Bu yüzden toplamda, çarpımda ve kuvvette yalnızca kalanları işleme sokarız; en sonda sonucun $m$ ile bölümünden kalanı alırız.",
+          "ornek": "$K$ ve $L$'nin $8$ ile bölümünden kalanlar $6$ ve $5$ ise $K+L$'nin kalanı $6+5=11$'in kalanı olan $3$'tür."
+        },
+        {
+          "baslik": "Çarpım ve kuvvet",
+          "metin": "Çarpımda kalanlar çarpılır, kuvvette kalanın kuvveti alınır; ardından $m$ ile bölümünden kalan bulunur. Kuvvette üs ile kalan çarpılmaz: $K^n$ için $a^n$ hesaplanır.",
+          "ornek": "$K$'nin $7$ ile kalanı $4$ ise $K^2$ için $4^2=16$, $16=7\\cdot2+2$; kalan $2$."
+        },
+        {
+          "baslik": "Çıkarma ve negatif kalan",
+          "metin": "Fark negatif çıkarsa kalan olamaz; bölenin katını ekleyerek ilk kez pozitif yaparız. Kalan her zaman $0$ ile $m-1$ arasındadır.",
+          "ornek": "$2-7=-5$ ise $8$ ile bölümünden kalan $-5+8=3$."
+        },
+        {
+          "baslik": "İfadelerde katsayılar",
+          "metin": "$2K+3L$ gibi ifadelerde katsayılar da kalanla çarpılır: $2a+3b$ hesaplanır ve $m$ ile bölümünden kalan alınır. Sabit terimler olduğu gibi eklenir.",
+          "ornek": "$K$'nin $5$ ile kalanı $3$ ise $2K+1$ için $2\\cdot3+1=7$ ve $7$'nin $5$ ile kalanı $2$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$K$ ve $L$ sayılarının $5$ ile bölümünden kalanlar $3$ ve $4$'tür. $K+L$ sayısının $5$ ile bölümünden kalan kaçtır?",
+          "adimlar": [
+            "Kalanları toplayalım: $3+4=7$.",
+            "$7$'yi $5$ ile bölünce kalan $2$."
+          ],
+          "cevap": "$2$"
+        },
+        {
+          "soru": "$K$ ve $L$ sayılarının $8$ ile bölümünden kalanlar $3$ ve $6$'dır. $K\\cdot L$ sayısının $8$ ile bölümünden kalan kaçtır?",
+          "adimlar": [
+            "Kalanları çarpalım: $3\\cdot6=18$.",
+            "$18=8\\cdot2+2$; kalan $2$."
+          ],
+          "cevap": "$2$"
+        },
+        {
+          "soru": "$K$ sayısının $6$ ile bölümünden kalan $2$ ise $K^3$ sayısının $6$ ile bölümünden kalan kaçtır?",
+          "adimlar": [
+            "$2^3=8$.",
+            "$8=6\\cdot1+2$; kalan $2$."
+          ],
+          "cevap": "$2$"
+        },
+        {
+          "soru": "$K$ ve $L$ sayılarının $9$ ile bölümünden kalanlar $2$ ve $5$'tir. $K-L$ sayısı (bir doğal sayı olmak üzere) $9$ ile bölünürse kalan kaçtır?",
+          "adimlar": [
+            "$2-5=-3$ negatif.",
+            "$-3+9=6$; kalan $6$."
+          ],
+          "cevap": "$6$"
+        }
+      ],
+      "ipuclari": [
+        "Önce kalanlarla işlemi yap, sonra bulduğun sayıyı bölenle böl ve kalanı al; negatifse bölenin katını ekle.",
+        "Kuvvette üs ile kalan çarpılmaz; kalanın kuvvetini al. Katsayılı ifadelerde katsayıyı kalanla çarp."
+      ],
+      "yanilgilar": [
+        {
+          "id": "kalan-indirgememe",
+          "ad": "Bulunan değeri tekrar bölmemek",
+          "neden": "Kalanlarla yapılan işlemin sonucu bölenden büyük çıktığı halde kalan olarak yazılmış.",
+          "hatirlatma": "Kalan bölenden küçük olmalı: $9$, $7$ ile bölününce kalan $2$ olur."
+        },
+        {
+          "id": "islem-karistirma",
+          "ad": "İşlemi karıştırmak",
+          "neden": "Toplama yerine çarpma (ya da çarpma yerine toplama) yapılmış.",
+          "hatirlatma": "İfadede hangi işlem varsa kalanlara da o işlem uygulanır."
+        },
+        {
+          "id": "negatif-kalan",
+          "ad": "Negatif sonucu kalan olarak yazmak",
+          "neden": "Fark negatif çıkmış ve kalan olarak negatif sayı ya da mutlak değeri yazılmış.",
+          "hatirlatma": "Kalan negatif olamaz; bölenin katını ekle: $-3+7=4$."
+        },
+        {
+          "id": "sira-hatasi",
+          "ad": "Çıkarmada sırayı ters almak",
+          "neden": "Çıkarma ters sırada yapılmış.",
+          "hatirlatma": "$a-b$ ile $b-a$ aynı değildir; ifadedeki sırayı koru."
+        },
+        {
+          "id": "us-yerine-carpma",
+          "ad": "Üssü kalanla çarpmak",
+          "neden": "$K^n$ için $a^n$ yerine $n\\cdot a$ hesaplanmış.",
+          "hatirlatma": "$K^n$'in kalanı için $a^n$ hesaplanır: $8^2=64$, $8\\cdot2=16$ değil."
+        },
+        {
+          "id": "us-almayi-atlama",
+          "ad": "Üssü almayı unutmak",
+          "neden": "Üs hesaba katılmadan yalnızca kalan yazılmış.",
+          "hatirlatma": "$K^2$ için kalanın karesi alınır."
+        },
+        {
+          "id": "katsayiyi-atlama",
+          "ad": "Katsayıyı hesaba katmamak",
+          "neden": "$2K$ ve $3L$ ifadelerindeki katsayılar kalanla çarpılmamış.",
+          "hatirlatma": "$2K+3L$ için $2a+3b$ hesaplanır."
+        },
+        {
+          "id": "sabiti-unutma",
+          "ad": "Sabit terimi unutmak",
+          "neden": "İfadedeki $+1$ gibi sabit terim eklenmemiş.",
+          "hatirlatma": "Sabit terimler de kalan hesabına girer: $2a+1$."
+        },
+        {
+          "id": "kalani-yanlis-kullanma",
+          "ad": "Kalanı yanlış işleme sokmak",
+          "neden": "İstenen kalana ulaşmak için bölenin katına yanlış değer eklenmiş ya da kalan çıkarılmış.",
+          "hatirlatma": "$13k+5$ biçimindeki sayılarda $k$ değerini deneyerek ilk uygun sayıyı bul."
+        },
+        {
+          "id": "kalan-sinir-hatasi",
+          "ad": "Sınır koşulunu atlamak",
+          "neden": "Sayının üç basamaklı olması ya da kalanın bölenden küçük olması koşulu uygulanmamış.",
+          "hatirlatma": "Üç basamaklı en küçük sayı $100$'dür; kalan koşulunu sağlayan ilk sayıyı bul."
+        },
+        {
+          "id": "en-kucuk-secme",
+          "ad": "Sonraki değeri seçmek",
+          "neden": "Koşulu sağlayan ilk sayı yerine daha sonraki bir değer alınmış.",
+          "hatirlatma": "En küçük değer için $100$'den başlayarak ilk uygun sayıyı bul."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$K$ sayısının $7$ ile bölümünden kalan $5$, $L$ sayısının $7$ ile bölümünden kalan $4$'tür. $K+L$ sayısının $7$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$K$'nin kalanı $5$, $L$'nin kalanı $4$ olduğundan işlem kalanlarla yapılabilir: $(5)+(4)=9$.",
+            "Bulunan değer bölenden büyük; tekrar $7$ ile bölüp kalanı alırız: kalan $2$."
+          ]
+        },
+        {
+          "soru": "$K$ sayısının $7$ ile bölümünden kalan $3$, $L$ sayısının $7$ ile bölümünden kalan $6$'dır. $K-L$ sayısı (bir doğal sayı olmak üzere) $7$ ile bölündüğünde kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-3$",
+              "yanilgi": "negatif-kalan"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "sira-hatasi"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$K$'nin kalanı $3$, $L$'nin kalanı $6$ olduğundan işlem kalanlarla yapılabilir: $(3)-(6)=-3$.",
+            "Bulunan değer negatif; bölenin katını ekleyerek pozitif yaparız: kalan $4$."
+          ]
+        },
+        {
+          "soru": "$K$ sayısının $9$ ile bölümünden kalan $5$, $L$ sayısının $9$ ile bölümünden kalan $7$'dir. $K\\cdot L$ sayısının $9$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$35$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$K$'nin kalanı $5$, $L$'nin kalanı $7$ olduğundan işlem kalanlarla yapılabilir: $(5)\\cdot (7)=35$.",
+            "Bulunan değer bölenden büyük; tekrar $9$ ile bölüp kalanı alırız: kalan $8$."
+          ]
+        },
+        {
+          "soru": "$K$ sayısının $11$ ile bölümünden kalan $8$'dir. $K^2$ sayısının $11$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$64$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "us-yerine-carpma"
+            },
+            {
+              "metin": "$9$"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "us-almayi-atlama"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$K$'nin kalanı $8$ olduğundan işlem kalanlarla yapılabilir: $(8)^2=64$.",
+            "Bulunan değer bölenden büyük; tekrar $11$ ile bölüp kalanı alırız: kalan $9$."
+          ]
+        },
+        {
+          "soru": "$K$ doğal sayısının $11$ ile bölümünden kalan $8$'dir. $K^2+2K+1$ sayısının $11$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$81$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "us-yerine-carpma"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "us-almayi-atlama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$K$'nin kalanı $8$ olduğundan işlem kalanlarla yapılabilir: $(8)^2+2(8)+1=81$.",
+            "Bulunan değer bölenden büyük; tekrar $11$ ile bölüp kalanı alırız: kalan $4$."
+          ]
+        },
+        {
+          "soru": "$K$ sayısının $8$ ile bölümünden kalan $6$, $L$ sayısının $8$ ile bölümünden kalan $5$'tir. $K\\cdot L+L^2$ sayısının $8$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$55$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "islem-karistirma"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "us-yerine-carpma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$K$'nin kalanı $6$, $L$'nin kalanı $5$ olduğundan işlem kalanlarla yapılabilir: $(6)\\cdot (5)+(5)^2=55$.",
+            "Bulunan değer bölenden büyük; tekrar $8$ ile bölüp kalanı alırız: kalan $7$."
+          ]
+        },
+        {
+          "soru": "$K$ sayısının $5$ ile bölümünden kalan $3$'tür. $K^3$ sayısının $5$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$27$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "us-yerine-carpma"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "us-almayi-atlama"
+            },
+            {
+              "metin": "$2$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$K$'nin kalanı $3$ olduğundan işlem kalanlarla yapılabilir: $(3)^3=27$.",
+            "Bulunan değer bölenden büyük; tekrar $5$ ile bölüp kalanı alırız: kalan $2$."
+          ]
+        },
+        {
+          "soru": "$K$ sayısının $9$ ile bölümünden kalan $4$, $L$ sayısının $9$ ile bölümünden kalan $5$'tir. $2K+3L$ sayısının $9$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$23$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "katsayiyi-atlama"
+            },
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "islem-karistirma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$K$'nin kalanı $4$, $L$'nin kalanı $5$ olduğundan işlem kalanlarla yapılabilir: $2(4)+3(5)=23$.",
+            "Bulunan değer bölenden büyük; tekrar $9$ ile bölüp kalanı alırız: kalan $5$."
+          ]
+        },
+        {
+          "soru": "$K$ sayısının $6$ ile bölümünden kalan $1$, $L$ sayısının $6$ ile bölümünden kalan $4$'tür. $3K-2L$ sayısı (bir doğal sayı olmak üzere) $6$ ile bölündüğünde kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$1$"
+            },
+            {
+              "metin": "$-5$",
+              "yanilgi": "negatif-kalan"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "negatif-kalan"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "katsayiyi-atlama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$K$'nin kalanı $1$, $L$'nin kalanı $4$ olduğundan işlem kalanlarla yapılabilir: $3(1)-2(4)=-5$.",
+            "Bulunan değer negatif; bölenin katını ekleyerek pozitif yaparız: kalan $1$."
+          ]
+        },
+        {
+          "soru": "$13$ ile bölümünden kalan $5$ olan en küçük üç basamaklı doğal sayı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$105$",
+              "yanilgi": "kalani-yanlis-kullanma"
+            },
+            {
+              "metin": "$100$",
+              "yanilgi": "kalan-sinir-hatasi"
+            },
+            {
+              "metin": "$122$",
+              "yanilgi": "en-kucuk-secme"
+            },
+            {
+              "metin": "$109$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$100:13$ işleminde kalan $9$'dur ($100=13\\cdot7+9$). Kalanı $5$ yapmak için $13-9+5=9$ ekleriz.",
+            "$100+9=109$ ve $109=13\\cdot8+5$."
+          ]
+        },
+        {
+          "soru": "$K$ sayısının $7$ ile bölümünden kalan $3$'tür. $2K+1$ sayısının $7$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$0$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "sabiti-unutma"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "katsayiyi-atlama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$K$'nin kalanı $3$ olduğundan işlem kalanlarla yapılabilir: $2(3)+1=7$.",
+            "Bulunan değer bölenden büyük; tekrar $7$ ile bölüp kalanı alırız: kalan $0$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "bolunebilme-2-4-5-8-10",
+      "ad": "2, 4, 5, 8 ve 10 ile bölünebilme",
+      "onkosullar": [
+        "bolme-algoritmasi",
+        "basamak-ve-cozumleme"
+      ],
+      "ozet": "$2$: birler basamağı çift. $5$: birler basamağı $0$ ya da $5$. $10$: birler basamağı $0$.\n$4$: son iki basamaktan oluşan sayı $4$'ün katı. $8$: son üç basamaktan oluşan sayı $8$'in katı.\nSayının bu sayılara bölümünden kalan, ilgili son basamakların aynı sayıya bölümünden kalana eşittir: örneğin $10$ ile bölümünden kalan birler basamağıdır.\nBilinmeyen rakam sorularında ilk rakam $0$ olamaz ve \"rakamları farklı\" koşuluna uyulur.",
+      "anlatim": [
+        {
+          "baslik": "2, 5 ve 10 ile bölünebilme",
+          "metin": "Birler basamağına bakarız. Çift rakamla ($0,2,4,6,8$) biten sayı $2$ ile; $0$ ya da $5$ ile biten sayı $5$ ile; $0$ ile biten sayı $10$ ile tam bölünür. Bu sayılara bölümünden kalan, birler basamağının aynı sayıya bölümünden kalanla aynıdır.",
+          "ornek": "$738$ çift olduğundan $2$ ile, $740$ sonu $0$ olduğundan $2$, $5$ ve $10$ ile bölünür."
+        },
+        {
+          "baslik": "4 ile bölünebilme",
+          "metin": "Sayının son iki basamağını tek bir sayı gibi okuruz. Bu iki basamaklı sayı $4$'ün katıysa sayı $4$ ile tam bölünür. Yüzler ve daha büyük basamaklar $100$'ün katı olduğundan ($100=4\\cdot25$) sonuca etki etmez.",
+          "ornek": "$5732$ için son iki basamak $32=4\\cdot8$; bu yüzden $4$ ile bölünür."
+        },
+        {
+          "baslik": "8 ile bölünebilme",
+          "metin": "Sayının son üç basamağı $8$'in katıysa sayı $8$ ile tam bölünür; çünkü $1000=8\\cdot125$. Son üç basamaktan oluşan sayı $8$ ile bölünürken kalan neyse, tüm sayının $8$ ile bölümünden kalan da odur.",
+          "ornek": "$12\\,376$ için son üç basamak $376=8\\cdot47$; bu yüzden $8$ ile bölünür."
+        },
+        {
+          "baslik": "Bilinmeyen rakamlı sayılar",
+          "metin": "Bilinmeyen rakamı koşula göre seç: önce hangi basamağa bakılacağını belirle (birler, son iki ya da son üç basamak), sonra o basamaklardaki rakamları deneyerek sağlayan tüm değerleri yaz. \"Rakamları farklı\" gibi ek koşulları en sonda uygula.",
+          "ornek": "$\\overline{28a}$ sayısı $4$ ile bölünüyorsa son iki basamak $8a$: $80,84,88$ olabilir; $a\\in\\{0,4,8\\}$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\overline{57a}$ sayısı $2$ ile tam bölünebiliyorsa $a$ kaç farklı değer alabilir?",
+          "adimlar": [
+            "Birler basamağı çift olmalı: $a\\in\\{0,2,4,6,8\\}$.",
+            "$5$ farklı değer."
+          ],
+          "cevap": "$5$"
+        },
+        {
+          "soru": "$\\overline{2a4}$ sayısı $4$ ile tam bölünebiliyorsa $a$'nın değerlerinin toplamı kaçtır?",
+          "adimlar": [
+            "Son iki basamak $a4$ sayısı $4$'ün katı olmalı: $04,24,44,64,84$ uygundur; $14,34,54,74,94$ uygun değildir.",
+            "$a\\in\\{0,2,4,6,8\\}$; toplam $20$."
+          ],
+          "cevap": "$20$"
+        },
+        {
+          "soru": "$\\overline{1a5}$ sayısı $5$ ile tam bölünüyor mu?",
+          "adimlar": [
+            "Birler basamağı $5$ olduğundan $5$ ile bölünür.",
+            "$a$ ne olursa olsun bölünür."
+          ],
+          "cevap": "Evet, her $a$ için"
+        },
+        {
+          "soru": "$\\overline{3a0}$ sayısı $10$ ile tam bölünüyorsa $a$ kaç farklı değer alabilir?",
+          "adimlar": [
+            "Birler basamağı $0$ olduğundan koşul sağlanır.",
+            "$a$ için $0,1,\\dots,9$; $10$ değer."
+          ],
+          "cevap": "$10$"
+        }
+      ],
+      "ipuclari": [
+        "Önce hangi basamaklara bakılacağını belirle: $2,5,10$ için birler, $4$ için son iki, $8$ için son üç basamak.",
+        "Bilinmeyen rakamı $0$-$9$ arasında tek tek dene; ilk rakam $0$ olamaz ve \"farklı rakam\" koşulunu en sonda uygula."
+      ],
+      "yanilgilar": [
+        {
+          "id": "tek-cift-karistirma",
+          "ad": "Çift yerine tek rakamları seçmek",
+          "neden": "$2$ ile bölünebilme için çift olması gereken rakam yerine tek rakamlar alınmış (ya da yalnızca çift olması yeterli sanılmış).",
+          "hatirlatma": "$2$ ile bölünme için birler basamağı $0,2,4,6,8$ olmalıdır."
+        },
+        {
+          "id": "farkli-sartini-atlama",
+          "ad": "\"Rakamları farklı\" koşulunu atlamak",
+          "neden": "Bilinmeyen rakamın sayıdaki diğer rakamlardan farklı olması gerektiği dikkate alınmamış.",
+          "hatirlatma": "Rakamlar birbirinden farklıysa her rakam tek bir kez kullanılabilir; sayıdaki sabit rakamlar dışlanır."
+        },
+        {
+          "id": "sifir-rakamini-atlama",
+          "ad": "$0$ ya da $5$ seçeneklerinden birini atlamak",
+          "neden": "$5$ ya da $10$ ile bölünebilme için gereken birler basamağı değerlerinden biri unutulmuş (ya da gerekmeyen biri eklenmiş).",
+          "hatirlatma": "$5$ için birler basamağı $0$ ya da $5$; $10$ için yalnızca $0$."
+        },
+        {
+          "id": "son-rakam-sanma",
+          "ad": "$4$ ya da $8$ için yalnızca son rakama bakmak",
+          "neden": "Sayının $4$ ya da $8$ ile bölünebilmesi yalnızca birler basamağına bakılarak karara bağlanmış.",
+          "hatirlatma": "$4$ için son iki, $8$ için son üç basamak birlikte okunur."
+        },
+        {
+          "id": "son-iki-basamagi-yanlis-okuma",
+          "ad": "Son iki basamağı yanlış okumak",
+          "neden": "Son iki basamak yerine yanlış basamaklar ya da yanlış sayı kullanılmış.",
+          "hatirlatma": "Sondan iki basamağı yan yana yaz ve oluşan iki basamaklı sayıyı $4$'ün katı mı diye kontrol et."
+        },
+        {
+          "id": "son-uc-basamak-yerine-iki",
+          "ad": "$8$ için son iki basamağa bakmak",
+          "neden": "$8$ ile bölünebilme son üç basamakla belirlenirken yalnızca son iki basamak (ya da $4$ kuralı) kullanılmış.",
+          "hatirlatma": "$8$ için son üç basamak: $1000=8\\cdot125$."
+        },
+        {
+          "id": "kosulu-uygulamama",
+          "ad": "Bölünebilme koşulunu hiç uygulamamak",
+          "neden": "Bilinmeyen rakamlar için koşul uygulanmadan tüm değerler sayılmış.",
+          "hatirlatma": "Önce bölünebilme koşulunu rakamlara çevir, yalnızca onu sağlayan değerleri say."
+        },
+        {
+          "id": "bolunebilme-karistirma",
+          "ad": "Bölünebilme kurallarını karıştırmak",
+          "neden": "$4$, $5$, $8$ ya da $10$ kurallarından biri başka bir sayının kuralıyla karıştırılmış.",
+          "hatirlatma": "$5$: birler $0$ ya da $5$; $10$: birler $0$; $4$: son iki; $8$: son üç basamak."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\overline{72a}$ rakamları birbirinden farklı bir sayıdır. Bu sayı $2$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$25$",
+              "yanilgi": "tek-cift-karistirma"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "farkli-sartini-atlama"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "kosulu-uygulamama"
+            },
+            {
+              "metin": "$18$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bir sayının $2$ ile tam bölünmesi için birler basamağı çift ($0,2,4,6,8$) olmalıdır.",
+            "Rakamlar farklı olduğundan $a$, $7$ ve $2$'den farklı olmalıdır.",
+            "Koşulu sağlayan değerler: $0, 4, 6, 8$."
+          ]
+        },
+        {
+          "soru": "$\\overline{84a}$ sayısı $5$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "sifir-rakamini-atlama"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "tek-cift-karistirma"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bir sayının $5$ ile tam bölünmesi için birler basamağı $0$ ya da $5$ olmalıdır.",
+            "Koşulu sağlayan değerler: $0, 5$."
+          ]
+        },
+        {
+          "soru": "$\\overline{36a}$ sayısı $4$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği kaç farklı değer vardır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "tek-cift-karistirma"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "bolunebilme-karistirma"
+            },
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$4$ ile bölünebilme: son iki basamaktan oluşan sayı $4$'ün katı olmalıdır. Son iki basamak $6a$.",
+            "$60,64,68$ sayıları $4$'ün katıdır.",
+            "Koşulu sağlayan değerler: $0, 4, 8$."
+          ]
+        },
+        {
+          "soru": "$\\overline{5a2}$ sayısı $4$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$45$",
+              "yanilgi": "kosulu-uygulamama"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "son-iki-basamagi-yanlis-okuma"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "bolunebilme-karistirma"
+            },
+            {
+              "metin": "$25$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Son iki basamak $a2$ sayısı $4$'ün katı olmalıdır.",
+            "$12,32,52,72,92$ sayıları $4$'ün katıdır.",
+            "Koşulu sağlayan değerler: $1, 3, 5, 7, 9$."
+          ]
+        },
+        {
+          "soru": "$\\overline{4a56}$ sayısı $8$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği kaç farklı değer vardır?",
+          "secenekler": [
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "son-uc-basamak-yerine-iki"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "bolunebilme-karistirma"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "bolunebilme-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$8$ ile bölünebilme: son üç basamaktan oluşan sayı $8$'in katı olmalıdır. Son üç basamak $a56$.",
+            "$a56$ sayılarından $8$'in katı olanlar araştırılır.",
+            "Koşulu sağlayan değerler: $0, 2, 4, 6, 8$."
+          ]
+        },
+        {
+          "soru": "$\\overline{x1y}$ üç basamaklı sayısı $5$ ile tam bölünebildiğine göre $(x,y)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "sifir-rakamini-atlama"
+            },
+            {
+              "metin": "$18$"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "tek-cift-karistirma"
+            },
+            {
+              "metin": "$90$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$5$ ile bölünebilme: birler basamağı $0$ ya da $5$ olmalıdır; yani $y\\in\\{0,5\\}$.",
+            "$x$ yüzler basamağı olduğundan $x\\neq0$: $x=1,\\dots,9$ ($9$ değer); $y$ için $2$ değer.",
+            "Koşulu sağlayan $(x,y)$ çiftleri: $(1,0), (1,5), (2,0), (2,5), (3,0), (3,5), (4,0), (4,5), (5,0), (5,5), (6,0), (6,5), (7,0), (7,5), (8,0), (8,5), (9,0), (9,5)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{6a8b}$ dört basamaklı sayısı $5$ ile tam bölünebildiğine göre $a+b$ toplamının alabileceği en büyük değer kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$17$",
+              "yanilgi": "tek-cift-karistirma"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "sifir-rakamini-atlama"
+            },
+            {
+              "metin": "$14$"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$5$ ile bölünebilme: birler basamağı $b$, $0$ ya da $5$ olmalı.",
+            "$a$ herhangi bir rakam olabilir. $a+b$ en büyük için $a=9$, $b=5$.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,0), (0,5), (1,0), (1,5), (2,0), (2,5), (3,0), (3,5), (4,0), (4,5), (5,0), (5,5), (6,0), (6,5), (7,0), (7,5), (8,0), (8,5), (9,0), (9,5)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{3a7b}$ rakamları birbirinden farklı dört basamaklı bir sayıdır. Bu sayı $2$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$21$",
+              "yanilgi": "tek-cift-karistirma"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "farkli-sartini-atlama"
+            },
+            {
+              "metin": "$35$"
+            },
+            {
+              "metin": "$50$",
+              "yanilgi": "farkli-sartini-atlama"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$2$ ile bölünebilme: $b\\in\\{0,2,4,6,8\\}$.",
+            "Rakamlar farklı olduğundan $a\\notin\\{3,7,b\\}$.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,2), (0,4), (0,6), (0,8), (1,0), (1,2), (1,4), (1,6), (1,8), (2,0), (2,4), (2,6), (2,8), (4,0), (4,2), (4,6), (4,8), (5,0), (5,2), (5,4), (5,6), (5,8), (6,0), (6,2), (6,4), (6,8), (8,0), (8,2), (8,4), (8,6)$ (toplam 35 çift)."
+          ]
+        },
+        {
+          "soru": "$\\overline{1a2b}$ dört basamaklı sayısı $4$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$20$",
+              "yanilgi": "sifir-rakamini-atlama"
+            },
+            {
+              "metin": "$30$"
+            },
+            {
+              "metin": "$50$",
+              "yanilgi": "tek-cift-karistirma"
+            },
+            {
+              "metin": "$100$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Son iki basamak $2b$: $20,24,28$ sayıları $4$ ile tam bölünür; yani $b\\in\\{0,4,8\\}$.",
+            "$a$ herhangi bir rakam olabilir ($10$ değer); $b$ için $3$ değer.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,0), (0,4), (0,8), (1,0), (1,4), (1,8), (2,0), (2,4), (2,8), (3,0), (3,4), (3,8), (4,0), (4,4), (4,8), (5,0), (5,4), (5,8), (6,0), (6,4), (6,8), (7,0), (7,4), (7,8), (8,0), (8,4), (8,8), (9,0), (9,4), (9,8)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{7a4b}$ dört basamaklı sayısı $8$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$15$"
+            },
+            {
+              "metin": "$30$",
+              "yanilgi": "son-uc-basamak-yerine-iki"
+            },
+            {
+              "metin": "$50$",
+              "yanilgi": "bolunebilme-karistirma"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "son-uc-basamak-yerine-iki"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Son üç basamak $a4b$ sayısı $8$'in katı olmalı.",
+            "Olası $(a,b)$ çiftleri incelenir; $b$ çift olmalıdır.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,0), (0,8), (1,4), (2,0), (2,8), (3,4), (4,0), (4,8), (5,4), (6,0), (6,8), (7,4), (8,0), (8,8), (9,4)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{9a0b}$ dört basamaklı sayısı $10$ ile tam bölünebildiğine göre $a$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "sifir-rakamini-atlama"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "bolunebilme-karistirma"
+            },
+            {
+              "metin": "$100$",
+              "yanilgi": "kosulu-uygulamama"
+            },
+            {
+              "metin": "$10$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$10$ ile bölünebilme: birler basamağı $0$, yani $b=0$.",
+            "$a$ yüzler basamağıdır ve $0$ olabilir: $a$ için $10$ değer.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,0), (1,0), (2,0), (3,0), (4,0), (5,0), (6,0), (7,0), (8,0), (9,0)$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "bolunebilme-3-9",
+      "ad": "3 ve 9 ile bölünebilme",
+      "onkosullar": [
+        "bolunebilme-2-4-5-8-10"
+      ],
+      "ozet": "Rakamlar toplamı $3$'ün katıysa sayı $3$ ile, $9$'un katıysa $9$ ile tam bölünür.\nBir sayının $3$ ya da $9$ ile bölümünden kalan, rakamlar toplamının aynı sayıya bölümünden kalana eşittir.\n$9$ ile bölünen sayı $3$ ile de bölünür, ama $3$ ile bölünen sayı $9$ ile bölünmek zorunda değildir ($12$ gibi).\nBilinmeyen rakam sorularında önce rakamlar toplamını yaz, sonra koşulu uygula.",
+      "anlatim": [
+        {
+          "baslik": "Rakamlar toplamı kuralı",
+          "metin": "Rakamlarının toplamı $3$'ün katı olan sayı $3$ ile, $9$'un katı olan sayı $9$ ile tam bölünür. Bunun nedeni $10,100,1000,\\dots$ sayılarının hepsinin $9$ ile bölümünden $1$ kalmasıdır; her rakam kendi değeri kadar kalan bırakır.",
+          "ornek": "$738$: $7+3+8=18$, $18$ hem $3$'ün hem $9$'un katı; $738$ hem $3$ hem $9$ ile bölünür."
+        },
+        {
+          "baslik": "Kalanı bulmak",
+          "metin": "Sayıyı bölmeden de kalanı bulabiliriz: rakamlar toplamını yaz ve onun $3$ ya da $9$ ile bölümünden kalanı al. Toplam büyükse rakamlarını yeniden toplayabilirsin.",
+          "ornek": "$457$ için $4+5+7=16$ ve $16$'nın $3$ ile kalanı $1$; $457$ sayısının $3$ ile kalanı $1$."
+        },
+        {
+          "baslik": "3 ile 9'u karıştırma",
+          "metin": "$3$ ile bölünme koşulu daha geniştir: $9$'un katı olan her toplam $3$'ün de katıdır. Soruda hangisinin sorulduğuna dikkat et; $9$ sorulmuşsa toplam $9$'un katı olmalıdır.",
+          "ornek": "$12$: rakamlar toplamı $3$; $3$ ile bölünür, $9$ ile bölünmez."
+        },
+        {
+          "baslik": "Bilinmeyen rakamlı sayılar",
+          "metin": "Bilinmeyen rakamı $a$ olarak bırakıp rakamlar toplamını yazarız: örneğin $4+7+a+2=13+a$. Bu toplamın istenen sayının katı ya da istenen kalanı vermesini sağlayan $a$ değerlerini $0$-$9$ arasında bulur, ek koşulları uygularız.",
+          "ornek": "$\\overline{85a1}$ sayısı $3$ ile bölünüyorsa $14+a$ $3$'ün katı; $a=1,4,7$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\overline{52a}$ sayısı $3$ ile tam bölünebiliyorsa $a$ kaç farklı değer alabilir?",
+          "adimlar": [
+            "Rakamlar toplamı $5+2+a=7+a$; $3$'ün katı: $a\\in\\{2,5,8\\}$.",
+            "$3$ farklı değer."
+          ],
+          "cevap": "$3$"
+        },
+        {
+          "soru": "$\\overline{3a6}$ sayısı $9$ ile tam bölünebiliyorsa $a$ kaçtır?",
+          "adimlar": [
+            "Rakamlar toplamı $3+a+6=9+a$.",
+            "$9$'un katı olması için $a=0$ ya da $a=9$."
+          ],
+          "cevap": "$0$ ya da $9$"
+        },
+        {
+          "soru": "$482$ sayısının $9$ ile bölümünden kalan kaçtır?",
+          "adimlar": [
+            "Rakamlar toplamı $4+8+2=14$.",
+            "$14=9\\cdot1+5$; kalan $5$."
+          ],
+          "cevap": "$5$"
+        },
+        {
+          "soru": "$1478$ sayısının $3$ ile bölümünden kalan kaçtır?",
+          "adimlar": [
+            "Rakamlar toplamı $1+4+7+8=20$.",
+            "$20=3\\cdot6+2$; kalan $2$."
+          ],
+          "cevap": "$2$"
+        }
+      ],
+      "ipuclari": [
+        "Rakamlar toplamını yaz; $3$ için $3$'ün katı, $9$ için $9$'un katı olmalı; kalan istenirse toplamın aynı sayıya bölümünden kalanı al.",
+        "Bilinmeyen rakamı $0$-$9$ arasında dene; ilk rakam $0$ olamaz ve \"farklı rakam\" gibi ek koşulları en sonda uygula."
+      ],
+      "yanilgilar": [
+        {
+          "id": "3-9-karistirma",
+          "ad": "3 ile 9'u karıştırmak",
+          "neden": "$3$ sorulduğunda toplamın $9$'un katı, ya da $9$ sorulduğunda $3$'ün katı olması aranmış.",
+          "hatirlatma": "$3$ için rakamlar toplamı $3$'ün katı; $9$ için $9$'un katı."
+        },
+        {
+          "id": "kalan-karistirma",
+          "ad": "İstenen kalanı yanlış almak",
+          "neden": "Kalan $r$ koşulu yerine başka bir kalan ya da tam bölünme koşulu alınmış.",
+          "hatirlatma": "Rakamlar toplamının bölümünden kalan, sayının bölümünden kalanla aynıdır; istenen kalan buna eşit olmalı."
+        },
+        {
+          "id": "son-rakam-sanma",
+          "ad": "Yalnızca son rakama bakmak",
+          "neden": "$3$ ya da $9$ ile bölünebilme ya da kalan için yalnızca birler basamağı incelenmiş (kalan, son rakamla eşleştirilmiş).",
+          "hatirlatma": "$3$ ve $9$ için tüm rakamların toplamına bakılır."
+        },
+        {
+          "id": "bolunebilme-karistirma",
+          "ad": "Bölünebilme kurallarını karıştırmak",
+          "neden": "$3$ ya da $9$ kuralı yerine $2$, $4$, $5$ gibi birler basamağıyla ilgili kural uygulanmış.",
+          "hatirlatma": "$3$ ve $9$ için rakamlar toplamı; $2,5,10$ için birler basamağı."
+        },
+        {
+          "id": "farkli-sartini-atlama",
+          "ad": "\"Rakamları farklı\" koşulunu atlamak",
+          "neden": "Bilinmeyen rakamların birbirinden ve sayıdaki diğer rakamlardan farklı olması dikkate alınmamış.",
+          "hatirlatma": "Rakamlar farklıysa sayıdaki sabit rakamlar ve diğer bilinmeyen rakam dışlanır."
+        },
+        {
+          "id": "kalan-indirgememe",
+          "ad": "Rakamlar toplamını tekrar bölmemek",
+          "neden": "Bulunan sayı ($5167$, $21$, $10$ gibi) kalan olarak yazılmış; bölenle bölünüp kalan alınmamış.",
+          "hatirlatma": "Rakamlar toplamını bölenle böl ve kalanı al; kalan bölenden küçüktür."
+        },
+        {
+          "id": "rakam-toplami-isleme-hatasi",
+          "ad": "Rakamlar toplamını yanlış işlemek",
+          "neden": "Rakamlar toplanırken ya da kalan alınırken hesap hatası yapılmış.",
+          "hatirlatma": "Rakamları dikkatle topla, sonra bölenle böl."
+        },
+        {
+          "id": "kosulu-uygulamama",
+          "ad": "Koşulu hiç uygulamamak",
+          "neden": "Bilinmeyen rakamlar için bölünebilme koşulu uygulanmadan tüm değerler sayılmış.",
+          "hatirlatma": "Önce rakamlar toplamı koşulunu yaz, yalnızca onu sağlayanları say."
+        },
+        {
+          "id": "faktoriyel-hatasi",
+          "ad": "Faktöriyel değerlerini yanlış hesaplamak",
+          "neden": "Faktöriyel terimlerinden biri yanlış hesaplanmış.",
+          "hatirlatma": "$3!=6$, $5!=120$, $7!=5040$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\overline{47a2}$ sayısı $3$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "3-9-karistirma"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "kosulu-uygulamama"
+            },
+            {
+              "metin": "$15$"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "kalan-karistirma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$3$ ile bölünebilme: rakamlar toplamı $3$'ün katı olmalı.",
+            "$4+7+a+2=13+a$; $3$'ün katı olması için $a\\in\\{2,5,8\\}$.",
+            "Koşulu sağlayan değerler: $2, 5, 8$."
+          ]
+        },
+        {
+          "soru": "$\\overline{58a1}$ sayısı $9$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$12$",
+              "yanilgi": "3-9-karistirma"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "kalan-karistirma"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "kalan-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$9$ ile bölünebilme: rakamlar toplamı $9$'un katı olmalı.",
+            "$5+8+a+1=14+a$; $9$'un katı için $a=4$.",
+            "Koşulu sağlayan değerler: $4$."
+          ]
+        },
+        {
+          "soru": "$\\overline{6a24}$ sayısının $3$ ile bölümünden kalan $1$ olduğuna göre, $a$ rakamının alabileceği kaç farklı değer vardır?",
+          "secenekler": [
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "kalan-karistirma"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "3-9-karistirma"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bir sayının $3$ ile bölümünden kalan, rakamlar toplamının $3$ ile bölümünden kalana eşittir.",
+            "$6+a+2+4=12+a$; $3$ ile kalan $1$ olması için $a\\in\\{1,4,7\\}$.",
+            "Koşulu sağlayan değerler: $1, 4, 7$."
+          ]
+        },
+        {
+          "soru": "$\\overline{3a5b}$ dört basamaklı sayısı $9$ ile tam bölünebildiğine göre $a+b$ toplamının alabileceği en büyük değer kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$16$",
+              "yanilgi": "3-9-karistirma"
+            },
+            {
+              "metin": "$11$",
+              "yanilgi": "kalan-karistirma"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "son-rakam-sanma"
+            },
+            {
+              "metin": "$10$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Rakamlar toplamı $3+a+5+b=8+a+b$, $9$'un katı: $a+b=1,10$ olabilir.",
+            "$a+b$ en çok $10$ olabilir (bir sonraki ($19$) değeri $a+b\\leq18$ nedeniyle uygun değildir).",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,1), (1,0), (1,9), (2,8), (3,7), (4,6), (5,5), (6,4), (7,3), (8,2), (9,1)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{2a1b}$ rakamları birbirinden farklı dört basamaklı bir sayıdır. Bu sayı $3$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$6$",
+              "yanilgi": "3-9-karistirma"
+            },
+            {
+              "metin": "$34$",
+              "yanilgi": "farkli-sartini-atlama"
+            },
+            {
+              "metin": "$20$"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "kalan-karistirma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Rakamlar toplamı $3+a+b$ olmalı; $3$'ün katı olması için $a+b$ $3$'ün katı.",
+            "$a,b\\notin\\{2,1\\}$ ve $a\\neq b$ koşulunu da uygularız.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,3), (0,6), (0,9), (3,0), (3,6), (3,9), (4,5), (4,8), (5,4), (5,7), (6,0), (6,3), (6,9), (7,5), (7,8), (8,4), (8,7), (9,0), (9,3), (9,6)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{14AAA}$ beş basamaklı sayısının $9$ ile bölümünden kalan $2$ olduğuna göre $A$ rakamının alabileceği değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$15$"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "3-9-karistirma"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "kalan-karistirma"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "kalan-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Kalan, rakamlar toplamının $9$ ile bölümünden kalana eşittir: $1+4+3A=5+3A$.",
+            "$5+3A$ sayısının $9$ ile kalanı $2$ olmalı; uygun $A$ değerleri bulunur.",
+            "Koşulu sağlayan değerler: $2, 5, 8$."
+          ]
+        },
+        {
+          "soru": "$1!+3!+5!+7!$ toplamının $9$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5167$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "rakam-toplami-isleme-hatasi"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "faktoriyel-hatasi"
+            },
+            {
+              "metin": "$1$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$1!=1$, $3!=6$, $5!=120$, $7!=5040$. Toplam $5167$.",
+            "Rakamlar toplamı $5+1+6+7=19$; $19$'un $9$ ile kalanı $1$. Kalan $1$."
+          ]
+        },
+        {
+          "soru": "$361$ sayısının $3$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "rakam-toplami-isleme-hatasi"
+            },
+            {
+              "metin": "$1$"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "kalan-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Rakamlar toplamı $3+6+1=10$.",
+            "$10$'un $3$ ile bölümünden kalan $1$ olduğundan $361$'in kalanı $1$."
+          ]
+        },
+        {
+          "soru": "$7482$ sayısının $9$ ile bölümünden kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$21$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "son-rakam-sanma"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "kalan-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Rakamlar toplamı $7+4+8+2=21$.",
+            "$21=9\\cdot2+3$ olduğundan kalan $3$."
+          ]
+        },
+        {
+          "soru": "$\\overline{a4b}$ üç basamaklı sayısının $9$ ile bölümünden kalan $5$ olduğuna göre $a+b$ toplamı kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$6$",
+              "yanilgi": "3-9-karistirma"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "son-rakam-sanma"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "kosulu-uygulamama"
+            },
+            {
+              "metin": "$2$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Rakamlar toplamı $a+4+b$; $9$ ile bölümünden kalan $5$ olmalı: $a+b\\in\\{1,10\\}$.",
+            "$a\\geq1$ olduğundan $a+b=1$ ($a=1,b=0$) ve $a+b=10$ mümkündür.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(1,0), (1,9), (2,8), (3,7), (4,6), (5,5), (6,4), (7,3), (8,2), (9,1)$."
+          ]
+        },
+        {
+          "soru": "$1+2+3+\\dots+10$ toplamı $9$ ile bölündüğünde kalan kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$1$"
+            },
+            {
+              "metin": "$55$",
+              "yanilgi": "kalan-indirgememe"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "rakam-toplami-isleme-hatasi"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "kalan-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Toplam $55$ ($1+2+\\dots+10=\\frac{10\\cdot11}{2}$).",
+            "Rakamlar toplamı $5+5=10$, $10$'un $9$ ile kalanı $1$. Kalan $1$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "bolunebilme-11-ve-bilesik",
+      "ad": "11 ile ve bileşik sayılarla bölünebilme",
+      "onkosullar": [
+        "bolunebilme-3-9"
+      ],
+      "ozet": "$11$ ile bölünebilme: rakamlar sağdan sola $+,-,+,-,\\dots$ işaretlenir; toplam $0$ ya da $11$'in katıysa sayı $11$ ile bölünür. Toplam negatifse ilk kez pozitif olana kadar $11$ eklenir; bu, kalandır.\nAralarında asal iki sayıya bölünen sayı, çarpımlarına da bölünür: $6=2\\cdot3$, $12=3\\cdot4$, $15=3\\cdot5$, $18=2\\cdot9$, $20=4\\cdot5$, $36=4\\cdot9$, $45=5\\cdot9$.\nAralarında asal olmayan sayılar için bu geçerli değildir ($4$ ve $6$ ile bölünen sayı $24$'e bölünmeyebilir).",
+      "anlatim": [
+        {
+          "baslik": "11 ile bölünebilme",
+          "metin": "Rakamları sağdan sola doğru $+,-,+,-,\\dots$ işaretleyip toplarız. Elde edilen sayı $0$ ya da $11$'in katıysa sayı $11$ ile tam bölünür. Toplam negatif çıkarsa $11$'in katı eklenip ilk kez pozitif yapılan değer, toplam $11$'den büyükse $11$ ile bölümünden kalan, sayının $11$ ile bölümünden kalandır.",
+          "ornek": "$2025$: $(5+0)-(2+2)=1$; kalan $1$. $3014$: $(4+0)-(1+3)=0$; $11$ ile bölünür."
+        },
+        {
+          "baslik": "Bileşik sayılar",
+          "metin": "Bir sayı, aralarında asal iki sayıya ($p$ ve $q$) tam bölünüyorsa $p\\cdot q$ çarpımına da tam bölünür. $6$ için $2$ ve $3$, $12$ için $3$ ve $4$, $15$ için $3$ ve $5$, $18$ için $2$ ve $9$, $20$ için $4$ ve $5$, $36$ için $4$ ve $9$, $45$ için $5$ ve $9$ koşulları birlikte aranır.",
+          "ornek": "$\\overline{3a5}$ sayısı $15$ ile bölünüyorsa hem $3$ hem $5$ ile bölünmeli: son rakam $5$ ve $3+a+5$ $3$'ün katı."
+        },
+        {
+          "baslik": "Aralarında asal olmak şart",
+          "metin": "$4$ ile $6$ aralarında asal değildir (ortak böleni $2$). Bu yüzden $4$ ve $6$ ile bölünen bir sayının $24$ ile bölünmesi gerekmez; $12$ buna örnektir. Aralarında asal olmayan sayılarla çarpım kuralını kullanma.",
+          "ornek": "$12$, $4$ ve $6$ ile bölünür ama $24$ ile bölünmez."
+        },
+        {
+          "baslik": "Koşulları birleştirmek",
+          "metin": "Bileşik sayı sorularında her koşulu ayrı ayrı yaz, bilinmeyen rakamı her koşula göre belirle ve ortak değerleri al. \"Rakamları farklı\" gibi ek koşulları en sonda uygula.",
+          "ornek": "$\\overline{6a8b}$, $20$ ile bölünürse $b\\in\\{0,5\\}$ ve son iki basamak $8b$ $4$'ün katı: $b=0$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\overline{4a31}$ sayısı $11$ ile bölünüyorsa $a$ kaçtır?",
+          "adimlar": [
+            "Sağdan sola işaretler: $+1,-3,+a,-4$.",
+            "$(1+a)-(3+4)=a-6$; $11$'in katı için $a=6$."
+          ],
+          "cevap": "$6$"
+        },
+        {
+          "soru": "$\\overline{5a4}$ sayısı $6$ ile tam bölünüyorsa $a$ kaç farklı değer alabilir?",
+          "adimlar": [
+            "$2$ ile bölünür (son rakam $4$ çift). $3$ ile bölünmesi için $5+a+4=9+a$ $3$'ün katı: $a\\in\\{0,3,6,9\\}$.",
+            "$4$ farklı değer."
+          ],
+          "cevap": "$4$"
+        },
+        {
+          "soru": "$\\overline{7a0}$ sayısı $15$ ile bölünüyorsa $a$ kaç farklı değer alabilir?",
+          "adimlar": [
+            "Son rakam $0$ olduğundan $5$ ile bölünür. $3$ ile: $7+a$ $3$'ün katı: $a\\in\\{2,5,8\\}$.",
+            "$3$ değer."
+          ],
+          "cevap": "$3$"
+        },
+        {
+          "soru": "$2025$ sayısının $11$ ile bölümünden kalan kaçtır?",
+          "adimlar": [
+            "Sağdan sola: $(5+0)-(2+2)=1$.",
+            "Kalan $1$."
+          ],
+          "cevap": "$1$"
+        }
+      ],
+      "ipuclari": [
+        "$11$ için rakamları sağdan sola $+,-,+,-$ işaretle, toplamı bul; $0$ ya da $11$'in katı olmalı, negatifse $11$ ekle.",
+        "Bileşik sayıyı aralarında asal çarpanlarına ayır ($12=3\\cdot4$) ve her koşulu ayrı uygula; aralarında asal olmayanlarda çarpım kuralı geçerli değildir."
+      ],
+      "yanilgilar": [
+        {
+          "id": "rakam-toplami-sanma",
+          "ad": "11 için rakamları işaretsiz toplamak",
+          "neden": "$11$ ile bölünebilme için dönüşümlü işaret yerine rakamların düz toplamına bakılmış.",
+          "hatirlatma": "$11$ için rakamlar $+,-,+,-$ biçiminde dönüşümlü toplanır."
+        },
+        {
+          "id": "bolunebilme-karistirma",
+          "ad": "Bölünebilme kurallarını karıştırmak",
+          "neden": "İstenen sayı yerine başka bir sayının (örneğin $9$, $6$, $10$) kuralı uygulanmış.",
+          "hatirlatma": "Hangi sayıyla bölünebilmenin sorulduğuna bak ve onun kuralını uygula."
+        },
+        {
+          "id": "son-iki-basamak-sanma",
+          "ad": "11 için yalnızca son iki basamağa bakmak",
+          "neden": "$4$ kuralındaki gibi son iki basamak $11$ için de kullanılmış.",
+          "hatirlatma": "$11$ için tüm rakamlar dönüşümlü işaretle toplanır."
+        },
+        {
+          "id": "kalan-karistirma",
+          "ad": "İstenen kalanı karıştırmak",
+          "neden": "Kalan koşulu yerine tam bölünme koşulu (ya da başka kalan) uygulanmış.",
+          "hatirlatma": "Dönüşümlü toplamın $11$ ile bölümünden kalan, sayının kalanına eşittir; istenen kalanla karşılaştır."
+        },
+        {
+          "id": "negatif-kalan",
+          "ad": "Negatif toplamı kalan sanmak",
+          "neden": "Dönüşümlü toplam negatif çıkınca $11$ eklenmeden değerlendirilmiş.",
+          "hatirlatma": "Kalan negatif olamaz; $11$'in katını ekleyerek pozitif yap: $-9+11=2$."
+        },
+        {
+          "id": "kosulu-uygulamama",
+          "ad": "Koşulu hiç uygulamamak",
+          "neden": "Bilinmeyen rakamlar için bölünebilme koşulu uygulanmadan tüm değerler sayılmış.",
+          "hatirlatma": "Önce bölünebilme koşulunu rakamlara çevir, yalnızca onu sağlayanları say."
+        },
+        {
+          "id": "kosul-eksik-vaka",
+          "ad": "Koşulu sağlayan durumlardan birini atlamak",
+          "neden": "Dönüşümlü toplamın $0$ olduğu durum alınmış, $11$ olduğu durum atlanmış (ya da tersi).",
+          "hatirlatma": "Dönüşümlü toplam $0$ ya da $11$'in katı (negatif de olabilir) olmalı; her durumu ayrı ayrı yaz."
+        },
+        {
+          "id": "gecerli-ifadeyi-reddetme",
+          "ad": "Doğru bir ifadeyi yanlış sanmak",
+          "neden": "\"Mutlaka bölünür\" cümlesindeki doğru ifadelerden biri yanlış sanılmış.",
+          "hatirlatma": "$4$ ve $6$ ile bölünen sayı, $\\text{EKOK}(4,6)=12$'ye, ortak bölenleri $2$ ve $3$'e her zaman bölünür; $24$'e bölünmesi gerekmez."
+        },
+        {
+          "id": "bilesik-kosul-eksik",
+          "ad": "Bileşik sayının koşullarından yalnızca birini uygulamak",
+          "neden": "$6,12,15,18,20,45$ gibi sayılar için gereken koşullardan biri atlanmış.",
+          "hatirlatma": "Aralarında asal iki çarpanın ikisi de aranır: $12$ için $3$ ve $4$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\overline{7a24}$ sayısı $11$ ile tam bölünebildiğine göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "rakam-toplami-sanma"
+            },
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "kalan-karistirma"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$11$ ile bölünebilme: rakamlar sağdan sola $+,-,+,-$ işaretlenir ve toplam $0$ ya da $11$'in katı olmalıdır.",
+            "$(4+a)-(2+7)=a-5$; $11$'in katı için $a=5$.",
+            "Koşulu sağlayan değerler: $5$."
+          ]
+        },
+        {
+          "soru": "$\\overline{6a41}$ sayısının $11$ ile bölümünden kalan $2$ olduğuna göre, $a$ rakamının alabileceği değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "rakam-toplami-sanma"
+            },
+            {
+              "metin": "$0$"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "kalan-karistirma"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İşaretli toplam: $(1+a)-(4+6)=a-9$.",
+            "Kalan $2$ için $a-9\\equiv2$ (mod $11$); negatifse $11$ eklenir. $a=0$ için $-9+11=2$.",
+            "Koşulu sağlayan değerler: $0$."
+          ]
+        },
+        {
+          "soru": "$\\overline{5a3b}$ dört basamaklı sayısı $6$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$50$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$33$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$11$",
+              "yanilgi": "bolunebilme-karistirma"
+            },
+            {
+              "metin": "$16$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$6$ ile bölünebilmek için sayı hem $2$ hem $3$ ile bölünmeli ($2$ ve $3$ aralarında asal).",
+            "$b$ çift ve $5+a+3+b$ $3$'ün katı olmalı.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,4), (1,0), (1,6), (2,2), (2,8), (3,4), (4,0), (4,6), (5,2), (5,8), (6,4), (7,0), (7,6), (8,2), (8,8), (9,4)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{4a1b}$ dört basamaklı sayısı $12$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$6$"
+            },
+            {
+              "metin": "$33$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$16$",
+              "yanilgi": "bolunebilme-karistirma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$12=3\\cdot4$ ve $3$ ile $4$ aralarında asal: sayı hem $3$ hem $4$ ile bölünmeli.",
+            "Son iki basamak $1b$ sayısı $4$'ün katı olmalı; rakamlar toplamı $3$'ün katı olmalı.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(1,6), (2,2), (4,6), (5,2), (7,6), (8,2)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{3a5b}$ dört basamaklı sayısı $15$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$33$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$6$"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "bolunebilme-karistirma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$15=3\\cdot5$ ve $3$ ile $5$ aralarında asal: sayı hem $3$ hem $5$ ile bölünmeli.",
+            "$b\\in\\{0,5\\}$ ve $3+a+5+b$ $3$'ün katı olmalı.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(1,0), (2,5), (4,0), (5,5), (7,0), (8,5)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{8a2b}$ dört basamaklı sayısı $18$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$11$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$50$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$17$",
+              "yanilgi": "bolunebilme-karistirma"
+            },
+            {
+              "metin": "$6$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$18=2\\cdot9$ ve $2$ ile $9$ aralarında asal: sayı hem $2$ hem $9$ ile bölünmeli.",
+            "$b$ çift; $8+a+2+b$ toplamı $9$'un katı olmalı.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,8), (2,6), (4,4), (6,2), (8,0), (9,8)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{2a4b}$ dört basamaklı sayısı $20$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$10$"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$30$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$100$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$20=4\\cdot5$ ve $4$ ile $5$ aralarında asal: sayı hem $4$ hem $5$ ile bölünmeli.",
+            "$b\\in\\{0,5\\}$ ve son iki basamak $4b$ $4$'ün katı olmalı.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,0), (1,0), (2,0), (3,0), (4,0), (5,0), (6,0), (7,0), (8,0), (9,0)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{3a7b}$ dört basamaklı sayısı $45$ ile tam bölünebildiğine göre $a+b$ toplamının alabileceği farklı değerlerin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$25$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$105$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$40$",
+              "yanilgi": "bolunebilme-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$45=5\\cdot9$ ve $5$ ile $9$ aralarında asal: sayı hem $5$ hem $9$ ile bölünmeli.",
+            "$b\\in\\{0,5\\}$ ve rakamlar toplamı $3+a+7+b$ $9$'un katı olmalı.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(3,5), (8,0)$."
+          ]
+        },
+        {
+          "soru": "Aşağıdakilerden hangisi $4$ ve $6$ ile tam bölünen bir sayının mutlaka bölüneceği sayı DEĞİLDİR?",
+          "secenekler": [
+            {
+              "metin": "$12$",
+              "yanilgi": "gecerli-ifadeyi-reddetme"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "gecerli-ifadeyi-reddetme"
+            },
+            {
+              "metin": "$24$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "gecerli-ifadeyi-reddetme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$12$ sayısı hem $4$ hem $6$ ile tam bölünür, ama $24$ ile bölünmez: $12:24$ tam değildir.",
+            "$4$ ve $6$ aralarında asal değildir ($\\text{OBEB}=2$); bu yüzden çarpımları olan $24$ ile bölünebilme kesin değildir. $4$ ve $6$ ile bölünen sayı $12$'ye, $2$'ye ve $3$'e her zaman bölünür."
+          ]
+        },
+        {
+          "soru": "$\\overline{4A5B}$ rakamları birbirinden farklı dört basamaklı sayısının $5$ ile bölümünden kalan $2$, $9$ ile bölümünden kalan $1$ olduğuna göre $A$ kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$14$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "bilesik-kosul-eksik"
+            },
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "bolunebilme-karistirma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$5$ ile kalan $2$ ise $B=2$ ya da $B=7$.",
+            "$9$ ile kalan $1$: rakamlar toplamı $4+A+5+B=9+A+B$ ve $A+B$'nin $9$ ile kalanı $1$ olmalı: $A+B\\in\\{1,10\\}$. $B=2$ için $A=8$, $B=7$ için $A=3$ bulunur; rakamlar farklı mı diye kontrol edilir ($4852$ ve $4357$ uygundur). (rakamlar farklı).",
+            "Koşulu sağlayan $(A,B)$ çiftleri: $(3,7), (8,2)$."
+          ]
+        },
+        {
+          "soru": "$\\overline{5a1b}$ dört basamaklı sayısı $11$ ile tam bölünebildiğine göre $(a,b)$ ikilisi kaç farklı değer alabilir?",
+          "secenekler": [
+            {
+              "metin": "$11$",
+              "yanilgi": "bolunebilme-karistirma"
+            },
+            {
+              "metin": "$9$"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "kosul-eksik-vaka"
+            },
+            {
+              "metin": "$100$",
+              "yanilgi": "kosulu-uygulamama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Sağdan sola işaretler $+,-,+,-$: $(b+a)-(1+5)=a+b-6$.",
+            "Bu toplam $0$ ya da $11$ olmalı: $a+b=6$ ya da $a+b=17$.",
+            "Koşulu sağlayan $(a,b)$ çiftleri: $(0,6), (1,5), (2,4), (3,3), (4,2), (5,1), (6,0), (8,9), (9,8)$."
+          ]
+        }
+      ],
+      "soruTipleri": []
     }
   ]
 };
