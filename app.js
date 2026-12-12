@@ -169,7 +169,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     },
 
     dersler() {
-      return `<h2>Dersler</h2>` + dersListWithCustom().map(ders => `<details class="ders" open><summary>${esc(ders.ad)} <small>(${ders.konular.length} konu)</small></summary>
+      return `<h2>Dersler</h2>` + dersListWithCustom().map(ders => `<details class="ders" data-ders="${esc(ders.id)}" open><summary>${esc(ders.ad)} <small>(${ders.konular.length} konu)</small></summary>
         ${ders.konular.length ? ders.konular.map(konu => {
           const r = st.topics[konu.id];
           const durum = !r ? 'Başlanmadı' : r.done ? '✓ 1-3-7 tekrarlar tamam' : `${stepLabel(r.step)} → ${fmt(r.nextReview)}`;
@@ -250,7 +250,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           <textarea name="bilgi" required placeholder="Eksik bilgi (tek cümle)"></textarea>
           <button>Deftere ekle</button>
         </form>
-        ${st.notes.slice().reverse().map(n => `<div class="row"><div><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br>
+        ${st.notes.slice().reverse().map(n => `<div class="row sticky-note defter-not"><div><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br>
           ${n.soru ? `<b>${esc(n.soru)}</b><br>` : ''}${esc(n.bilgi)}</div>
           <button class="ghost" data-act="note-del" data-id="${esc(n.id)}">Sil</button></div>`).join('')}`;
     },
@@ -678,6 +678,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 
   const main = document.getElementById('main');
   function render() {
+    main.dataset.view = view;
     main.innerHTML = views[view]();
     document.querySelectorAll('nav [data-view]').forEach(b => b.classList.toggle('on', b.dataset.view === view));
     const startDate = (st.settings && st.settings.startDate) || P.DEFAULT_START;
@@ -756,6 +757,39 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       st = Object.assign(blank(), data); if (KOC) st.koc = KOC.normalize(st.koc); session = null; save(); render();
     } catch (err) { alert('Yedek okunamadı: ' + err.message); }
   };
+
+  // ---- gündüz / gece defteri teması ----
+  function applyScheme(val) {
+    const meta = document.querySelector('meta[name="color-scheme"]');
+    if (val === 'light' || val === 'dark') {
+      if (meta) meta.content = val;
+      document.documentElement.dataset.theme = val;
+    } else {
+      if (meta) meta.content = 'light dark';
+      delete document.documentElement.dataset.theme;
+    }
+  }
+  const themeBtn = document.getElementById('theme-toggle');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', () => {
+      let stored = null;
+      try { stored = localStorage.getItem('color-scheme'); } catch (e) {}
+      const sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const sys = sysDark ? 'dark' : 'light';
+      const current = (stored === 'light' || stored === 'dark') ? stored : sys;
+      const target = current === 'dark' ? 'light' : 'dark';
+      if (target === sys) {
+        try { localStorage.removeItem('color-scheme'); } catch (e) {}
+        applyScheme(null);
+      } else {
+        try { localStorage.setItem('color-scheme', target); } catch (e) {}
+        applyScheme(target);
+      }
+    });
+    window.addEventListener('storage', e => {
+      if (e.key === 'color-scheme') applyScheme(e.newValue);
+    });
+  }
 
   // Gün değişince (uygulama açık kalmışsa) bugünkü tekrarlar güncellensin
   document.addEventListener('visibilitychange', () => { if (!document.hidden && !session) render(); });

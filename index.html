@@ -5,136 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Academish</title>
   <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#111820">
+  <meta name="color-scheme" content="light dark">
+  <script>try{var s=localStorage.getItem('color-scheme');if(s==='light'||s==='dark'){document.querySelector('meta[name="color-scheme"]').content=s;document.documentElement.dataset.theme=s;}}catch(e){}</script>
+  <meta name="theme-color" content="#ECE8DF" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Academish">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="koc/vendor/katex/katex.min.css">
-  <style>
-    :root { --bg: #111820; --panel: #1b2430; --line: #2a3542; --text: #e8edf2; --muted: #8b98a7; --accent: #4fd1b0; --warn: #f2b84b; --bad: #f07b6a; --purple: #8b95f6; }
-    * { box-sizing: border-box; }
-    body { margin: 0; font: 15px/1.5 system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
-    header { position: sticky; top: 0; background: var(--panel); border-bottom: 1px solid var(--line); }
-    nav { display: flex; gap: 4px; max-width: 760px; margin: auto; padding: 8px; overflow-x: auto; }
-    nav button { background: none; color: var(--muted); border: 0; padding: 8px 12px; border-radius: 8px; white-space: nowrap; }
-    nav button.on { background: var(--line); color: var(--text); }
-    #badge { background: var(--bad); color: #fff; border-radius: 10px; padding: 0 6px; font-size: 12px; }
-    #badge:empty { display: none; }
-    main { max-width: 760px; margin: auto; padding: 16px; }
-    h2 small, h3 small { color: var(--muted); font-weight: normal; }
-    section, .card, .ders, .flash { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; margin: 12px 0; }
-    .row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
-    .row:first-of-type { border-top: 0; }
-    .muted { color: var(--muted); }
-    .late { color: var(--warn); }
-    button { font: inherit; background: var(--accent); color: #0b1a16; border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer; }
-    button.ghost { background: none; color: var(--muted); border: 1px solid var(--line); }
-    button.again { background: var(--bad); }
-    button.easy { background: var(--warn); }
-    input, select, textarea { font: inherit; width: 100%; margin: 4px 0; padding: 8px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; }
-    form.inline { display: flex; gap: 6px; align-items: center; margin: 8px 0; }
-    form.inline input { width: 70px; }
-    pre { white-space: pre-wrap; font: inherit; background: var(--bg); padding: 8px; border-radius: 8px; }
-    table { width: 100%; border-collapse: collapse; }
-    th, td { text-align: left; padding: 6px; border-bottom: 1px solid var(--line); }
-    .flash .front { font-size: 20px; }
-    a.yt-link { display: inline-block; color: var(--muted); font-size: 13px; text-decoration: none; }
-    a.yt-link:hover { color: var(--fg); }
-    .rates { display: flex; gap: 8px; }
-    .rates button { flex: 1; }
-    .mc-opts { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; }
-    .mc-btn { display: flex; align-items: flex-start; gap: 10px; text-align: left; padding: 10px 14px; background: var(--bg); color: var(--text); border: 1px solid var(--line); border-radius: 8px; cursor: pointer; font: inherit; font-size: 14px; }
-    .mc-btn:hover:not([disabled]) { border-color: var(--accent); }
-    .mc-letter { font-weight: 700; color: var(--accent); font-size: 15px; min-width: 20px; flex-shrink: 0; font-family: monospace; }
-    .mc-text { line-height: 1.5; }
-    .mc-btn.mc-ok { background: rgba(79,209,176,0.12); border-color: var(--accent); }
-    .mc-btn.mc-no { background: rgba(240,123,106,0.12); border-color: var(--bad); }
-    .mc-btn.mc-no .mc-letter { color: var(--bad); }
-    .mc-answer { background: var(--bg); border-left: 3px solid var(--accent); padding: 10px 16px; margin: 8px 0 4px; border-radius: 0 8px 8px 0; font-family: Georgia, 'Times New Roman', serif; font-size: 15px; line-height: 1.65; color: var(--text); }
-    .check { display: flex; gap: 8px; padding: 6px 0; }
-    .check input { width: auto; }
-    summary { cursor: pointer; }
-    footer { max-width: 760px; margin: auto; padding: 16px; display: flex; gap: 8px; color: var(--muted); }
-    footer label { cursor: pointer; border: 1px solid var(--line); border-radius: 8px; padding: 8px 14px; }
-    .q-img { width: 100%; max-width: 560px; display: block; margin: 10px auto; border-radius: 8px; background: #fff; padding: 8px; }
-    .opts { display: flex; gap: 8px; margin: 12px 0; }
-    .opts button { flex: 1; padding: 10px 0; font-weight: 600; background: var(--bg); color: var(--text); border: 1px solid var(--line); }
-    .opts button.sel { background: var(--accent); color: #0b1a16; border-color: var(--accent); }
-    .opts button.ok { background: var(--accent); color: #0b1a16; border-color: var(--accent); }
-    .opts button.no { background: var(--bad); color: #fff; border-color: var(--bad); }
-    .q-nav { display: flex; flex-wrap: wrap; gap: 4px; margin: 8px 0; }
-    .q-nav button { padding: 4px 8px; font-size: 13px; background: var(--bg); color: var(--muted); border: 1px solid var(--line); min-width: 32px; }
-    .q-nav button.cur { border-color: var(--text); color: var(--text); font-weight: 600; }
-    .q-nav button.ans { background: var(--line); color: var(--text); }
-    .q-nav button.ok { background: var(--accent); color: #0b1a16; border-color: var(--accent); }
-    .q-nav button.no { background: var(--bad); color: #fff; border-color: var(--bad); }
-    .q-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
-    .lvl { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-right: 6px; vertical-align: middle; }
-    .lvl-kolay { background: rgba(79,209,176,.18); color: var(--accent); border: 1px solid rgba(79,209,176,.4); }
-    .lvl-orta { background: rgba(242,184,75,.18); color: var(--warn); border: 1px solid rgba(242,184,75,.4); }
-    .lvl-zor { background: rgba(240,123,106,.18); color: var(--bad); border: 1px solid rgba(240,123,106,.4); }
-    .lvl-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 12px; }
-    .lvl-tabs button.on { background: var(--accent); color: #0b1a16; border-color: var(--accent); }
-    .ders-tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 8px 0 6px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-    .ders-tabs button.on { background: var(--line); color: var(--text); border-color: var(--text); font-weight: 600; }
-    progress { appearance: none; border: 0 solid; overflow: clip; width: 100%; height: 8px; border-radius: 999px; background: var(--bg); display: block; margin: 8px 0; }
-    progress::-webkit-progress-bar { background: transparent; }
-    progress::-webkit-progress-value { background: var(--progress-bar-fill, var(--accent)); border-radius: 999px; transition: inline-size 0.3s; }
-    progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--accent)); border-radius: 999px; transition: inline-size 0.3s; }
-    .day-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .day-nav { display: flex; gap: 6px; align-items: center; }
-    .day-nav button { padding: 5px 10px; font-size: 13px; }
-    .mission { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: 12px; padding: 12px 16px; margin: 10px 0; }
-    .mission.k-sari { border-left-color: var(--warn); --progress-bar-fill: var(--warn); }
-    .mission.k-kirmizi { border-left-color: var(--bad); --progress-bar-fill: var(--bad); }
-    .mission.k-yesil { border-left-color: var(--accent); --progress-bar-fill: var(--accent); }
-    .mission.k-mor { border-left-color: var(--purple); --progress-bar-fill: var(--purple); }
-    .mission.done { border-color: rgba(79,209,176,.45); background: rgba(79,209,176,.06); --progress-bar-fill: var(--accent); }
-    .m-head { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-    .m-badge { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: var(--bg); color: var(--muted); border: 1px solid var(--line); }
-    .mission.done .m-badge { background: rgba(79,209,176,.18); color: var(--accent); border-color: rgba(79,209,176,.4); }
-    .m-acts { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; align-items: center; }
-    .m-form { display: flex; gap: 6px; margin-top: 8px; flex-wrap: wrap; }
-    .m-form input { flex: 1; min-width: 180px; margin: 0; }
-    .cycle-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px; margin-top: 10px; }
-    .cycle-step { background: var(--bg); border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 10px; padding: 10px; font-size: 13px; }
-    .cycle-step.k-sari { border-top-color: var(--warn); }
-    .cycle-step.k-kirmizi { border-top-color: var(--bad); }
-    .cycle-step.k-yesil { border-top-color: var(--accent); }
-    .cycle-step.k-mor { border-top-color: var(--purple); }
-    .phase-tag { font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; background: rgba(242,184,75,.18); color: var(--warn); border: 1px solid rgba(242,184,75,.4); margin-left: 6px; }
-    .koc button, .koc input { min-height: 44px; }
-    .koc .row button { flex: 1; text-align: left; }
-    .koc-soru { font-size: 22px; padding: 12px 0; overflow-x: auto; }
-    .koc-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
-    .koc-btns button { flex: 1 1 auto; }
-    .koc-mesaj, .koc-cozum, .koc-ozet { background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 4px 12px; margin: 8px 0; overflow-x: auto; }
-    .koc-mesaj p, .koc-cozum p, .koc-ozet p { margin: 8px 0; }
-    .koc-adim-bilgi { color: var(--muted); font-size: 13px; margin-left: 6px; }
-    .koc-soru-metin { font-size: 17px; line-height: 1.6; margin: 10px 0; }
-    .koc-secenek { width: 100%; }
-    .koc-secenek:disabled { cursor: default; opacity: 0.78; }
-    .koc-secenek.elenen { background: rgba(240,123,106,0.12); border-color: var(--bad); text-decoration: line-through; }
-    .koc-secenek.dogru { background: rgba(79,209,176,0.16); border-color: var(--accent); font-weight: 600; opacity: 1; }
-  </style>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <nav>
-      <button data-view="bugun">Bugün <span id="badge"></span></button>
-      <button data-view="dersler">Dersler</button>
-      <button data-view="testler">Testler</button>
-      <button data-view="defter">Yanlış Defteri</button>
-      <button data-view="denemeler">Denemeler</button>
-      <button data-view="plan">Plan</button>
-      <button data-view="koc">Matematik Koçu</button>
-    </nav>
-  </header>
-  <main id="main"></main>
-  <footer>
-    <button class="ghost" id="export">Yedeği indir</button>
-    <label>Yedek yükle <input type="file" id="import" accept="application/json" hidden></label>
-  </footer>
+  <div class="notebook-shell paper-grain">
+    <header>
+      <div class="nb-topbar">
+        <span class="nb-brand">Academish</span>
+        <button type="button" id="theme-toggle" class="ghost theme-btn" aria-label="Gündüz ve gece defteri arasında geçiş yap">
+          <span class="icon-moon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>Gece</span>
+          <span class="icon-sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>Gündüz</span>
+        </button>
+      </div>
+      <nav>
+        <button data-view="bugun">Bugün <span id="badge"></span></button>
+        <button data-view="dersler">Dersler</button>
+        <button data-view="testler">Testler</button>
+        <button data-view="defter">Yanlış Defteri</button>
+        <button data-view="denemeler">Denemeler</button>
+        <button data-view="plan">Plan</button>
+        <button data-view="koc">Matematik Koçu</button>
+      </nav>
+    </header>
+    <main id="main"></main>
+    <footer>
+      <button class="ghost" id="export">Yedeği indir</button>
+      <label>Yedek yükle <input type="file" id="import" accept="application/json" hidden></label>
+    </footer>
+  </div>
   <script src="srs.js"></script>
   <script src="data.js"></script>
   <script src="quiz-data.js"></script>

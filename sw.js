@@ -1,7 +1,8 @@
-const CACHE = 'academish-v12';
+const CACHE = 'academish-v14';
 const ASSETS = [
   '/',
   '/index.html',
+  '/styles.css',
   '/manifest.json',
   '/app.js',
   '/data.js',
