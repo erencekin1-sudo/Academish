@@ -326,7 +326,8 @@
   function sablonKarti(a, soru, esc, konuObj, k) {
     const t = G.get(a.sablon);
     const ornek = t.girdiOrnek || '3/4';
-    const baslik = konuObj ? esc(konuObj.ad) + ' <small>' + esc(t.ad) + ' · zorluk ' + esc(a.zorluk) + '</small>'
+    const baslik = konuObj
+      ? esc(konuObj.ad) + ' <small>' + (konuObj.ad !== t.ad ? esc(t.ad) + ' · ' : '') + 'zorluk ' + esc(a.zorluk) + '</small>'
       : esc(t.ad) + ' <small>zorluk ' + esc(a.zorluk) + '</small>';
     let html = '<section class="koc"><h3>' + baslik + '</h3>' +
       '<div class="koc-soru">' + MATH.html(soru.soruLatex) + '</div>';

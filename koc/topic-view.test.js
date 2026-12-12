@@ -59,6 +59,16 @@ const girisHtml = TV.view(giris, konular, esc);
 assert.ok(girisHtml.includes('önce') || girisHtml.includes('Önce'));
 assert.ok(girisHtml.includes('Yine de başla'));
 
+// Kimlikte hem " hem ' olan konu: giriş ekranındaki her data-konu özniteliği kaçırılmalı
+{
+  const kotu = konular.concat([{ id: 'a"b\'c', ad: 'Kötü', onkosullar: ['on-konu'], ozet: 'x', anlatim: [{ baslik: 'B', metin: 'm' }], calisilmisOrnekler: [], ipuclari: ['1', '2'], yanilgilar: [], sorular: [], soruTipleri: [] }]);
+  const liste = TV.view({ ustalik: {}, konu: null }, kotu, esc);
+  assert.ok(liste.includes('data-konu="a&quot;b&#39;c"'), 'liste: kimlik kaçırılmalı');
+  const g = TV.view(T.act({ ustalik: {}, aktif: null, sayac: 0 }, 'konuAc', { id: 'a"b\'c' }, kotu), kotu, esc);
+  assert.ok(g.includes('data-koc="konuBasla" data-konu="a&quot;b&#39;c"'), 'giriş: konuBasla kimliği kaçırılmalı');
+  assert.ok(!g.includes('data-konu="a"b'), 'ham tırnak öznitelikten kaçmamalı');
+}
+
 const girisTam = T.act({ ustalik: {}, aktif: null, sayac: 0 }, 'konuAc', { id: 'on-konu' }, konular);
 assert.ok(TV.view(girisTam, konular, esc).includes('Yine de başla'));
 

@@ -378,6 +378,12 @@ assert.doesNotThrow(() => U.view({ aktif: { sablon: 'yok' } }, esc));
   assert.ok(ku.aktif && ku.aktif.sablon === 'tam-sayi-toplama' && ku.aktif.konu === 'tam-sayilar');
   const kv = U.view(ku, esc, testKonular);
   assert.ok(kv.includes('Tam sayılar &lt;test&gt;') && kv.includes('ör. -12'));
+  // Konu adı şablon adından farklıysa ikisi de görünür; aynıysa ad tekrarlanmaz
+  assert.ok(kv.includes('Tam sayılarda toplama ve çıkarma · zorluk'), 'farklı adlar: şablon adı gösterilir');
+  const ayniAd = [Object.assign({}, testKonular[0], { ad: G.get('tam-sayi-toplama').ad })];
+  const kvAyni = U.view(ku, esc, ayniAd);
+  const adSayisi = kvAyni.split(G.get('tam-sayi-toplama').ad).length - 1;
+  assert.strictEqual(adSayisi, 1, 'aynı adlar: başlıkta ad tek kez geçmeli');
 
   const sGen = G.generate(ku.aktif.sablon, ku.aktif.tohum, ku.aktif.zorluk);
   const dogruDeger = String(sGen.cevap.n);
