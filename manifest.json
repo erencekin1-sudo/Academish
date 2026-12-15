@@ -1,7 +1,7 @@
 {
   "name": "Academish",
   "short_name": "Academish",
-  "description": "AGS tekrar ve kart çalışma uygulaması",
+  "description": "AGS (KPSS) çalışma uygulaması: günlük plan, aralıklı tekrar, soru bankaları ve Matematik Koçu",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#ECE8DF",

@@ -1,6 +1,6 @@
 # Matematik Koçu — Tasarım
 
-Durum: tasarım kullanıcı tarafından onaylandı; iskelet (motor, şablon, koç ekranı) uygulandı. İçerik aşaması henüz başlamadı.
+Durum: tasarım kullanıcı tarafından onaylandı; iskelet (motor, şablon, koç ekranı) ve konu ekranı uygulandı. İçerik aşaması sürüyor: Ünite 1–4 (22 konu) yazıldı, bkz. `docs/koc/mufredat-haritasi.md`.
 
 ## Niyet ve neden
 
@@ -126,12 +126,13 @@ Veri küçüktür, IndexedDB gerekmez.
 - `yardimli` bayrağı: çözüm (adım adım) gösterildikten sonra verilen cevaplar ustalığa sayılmaz; öğrenciye yeni soru önerilir. Bu yüzden 3. yanlıştan sonra yanlış merdiveni `adim`da biter.
 - Ustalık kazanılmış ama zorluk üst sınırın altındaysa `konuTamam` yerine bir üst zorluğa geçilir (`coach.js` değiştirilmedi, karar `ui.js`'te); "ustalaştın" yalnızca en üst zorlukta gösterilir. Usta öğrenci en üst zorlukta, orta öğrenci 2. zorlukta başlar.
 
-### Henüz yapılmadı (içerik aşaması)
+### Yapıldı (içerik aşaması)
 
-- Konu ekranı.
-- `sorular[]` için çoktan seçmeli çözücü.
-- Konu bazlı alıştırma karıştırıcı.
-- Ön koşula yönlendirme.
-- Konu bazlı ustalık.
+- Konu ekranı (`koc/topic.js`, `koc/topic-view.js`), ön koşula yönlendirme ve konu bazlı ustalık.
+- `sorular[]` için çoktan seçmeli çözücü ve konu bazlı alıştırma karıştırıcı.
 - Düz metinde `$…$` matematik kuralı ve `validate.js` içinde KaTeX ayrıştırma denetimi.
-- Konu tamamlanınca 1-3-7 / SM-2 sistemine bağlama.
+
+### Henüz yapılmadı
+
+- Konu tamamlanınca 1-3-7 / SM-2 sistemine (`srs.js`) bağlama.
+- Ünite 5–29 içeriği.
