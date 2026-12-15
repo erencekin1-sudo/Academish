@@ -4,3 +4,5 @@ Dersler/
 Ekran Resmi*
 kaynaklar.txt
 graphify-out/
+node_modules/
+.vercel/

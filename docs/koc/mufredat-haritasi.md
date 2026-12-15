@@ -1,10 +1,18 @@
-# Matematik Koçu — müfredat ve ön koşul haritası (taslak)
+# Matematik Koçu — müfredat ve ön koşul haritası
 
 Bu belge, koçun öğreteceği konuların sırasını ve ön koşul ilişkilerini gösterir. Konu listesi kullanıcının verdiği KPSS Matematik ders notlarının
 içindekiler sayfasından alındı; kitabın anlatımı, örnekleri ve soruları bu depoya **kopyalanmaz**. Koçun içeriği (anlatım, ipucu, yanılgı hatırlatması,
 şablonlu sorular) özgün olarak yazılır. Matematiksel kurallar ve yöntemler telif konusu değildir.
 
-Durum: **taslak**. Her ünitenin ön koşulları, o ünite okunup içerik yazılırken kesinleştirilir. Şu ana kadar yalnızca Ünite 1 incelendi.
+Durum: **Ünite 1–4 yazıldı** (22 konu, `koc/content/`). Kalan ünitelerin ön koşulları, içerik yazılırken kesinleştirilir; aşağıdaki tablo o zamana kadar taslaktır.
+
+| Ünite | Kapsam | Konu sayısı | Dosyalar |
+|-------|--------|-------------|----------|
+| 1 | Temel İşlemler | 10 | `01*.json` |
+| 2 | Temel Kavramlar | 3 | `02`, `03`, `04` |
+| 3 | Sayıların Çözümlenmesi | 4 | `05*.json` (faktöriyel dâhil) |
+| 4 | Doğal Sayılarda Bölme ve Bölünebilme | 5 | `06`–`10` |
+| 5–29 | — | henüz yok | — |
 
 | # | Ünite | Ön koşul (taslak) | Hesaplamalı soru şablonu uygun mu? |
 |---|-------|-------------------|------------------------------------|
@@ -40,9 +48,8 @@ Durum: **taslak**. Her ünitenin ön koşulları, o ünite okunup içerik yazıl
 
 ## Önerilen işleme sırası
 
-1. **Ünite 1 (Temel İşlemler)**: ilk konu. Ön koşulu yok, şablonları net (tam sayı toplama/çıkarma, çarpma/bölme işaretleri, üs, işlem sırası),
-   ve konu ekranı ile ön koşul yönlendirmesini uçtan uca denemeye uygun.
-2. Ünite 2-6: sayı kuramı ve rasyonel sayılar. Kesir motoru hazır olduğu için hızlı ilerler.
+1. ~~Ünite 1 (Temel İşlemler)~~ — tamamlandı.
+2. Ünite 2-4 tamamlandı; sıradaki: Ünite 5-6 (EBOB-EKOK ve rasyonel sayılar). Kesir motoru hazır olduğu için hızlı ilerler.
 3. Ünite 7-12: denklem, eşitsizlik, mutlak değer, üs-kök, çarpanlara ayırma.
 4. Ünite 13-21: problemler. Sözel içerik, elle yazılmış sorularla ve yanılgıya bağlı şıklarla.
 5. Ünite 22-29: kümeler, fonksiyonlar, kombinatorik ve geometri.
