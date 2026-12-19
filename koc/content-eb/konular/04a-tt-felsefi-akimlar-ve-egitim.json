@@ -230,6 +230,7 @@
     },
     {
       "id": "tt1-al-3",
+      "siralamaSabit": true,
       "rol": "alistirma",
       "altKavram": "varolusculuk",
       "soru": "Varoluşçu eğitim felsefesini dikkate alan bir öğrenci **I. Bireysellik, II. Seçim, III. Özgürlük** anahtar kavramlarından hangilerini seçebilir?",
@@ -249,6 +250,7 @@
     },
     {
       "id": "tt1-kt-1",
+      "siralamaSabit": true,
       "rol": "konuTesti",
       "altKavram": "idealizm",
       "soru": "İdealizm akımı dikkate alındığında aşağıdaki ifadelerden hangileri doğrudur?\nI. Öğrenciler doğruyu aramaya teşvik edilmelidir.\nII. Duyu organları aldatıcıdır, bu yüzden akıl işe koşulmalıdır.\nIII. Eğitimde sağlam ve kültürlü bir kişilik geliştirilmelidir.\nIV. Gerçek zihnin dışındadır ve var olan her şey maddi gerçekliktir.",

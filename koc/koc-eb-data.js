@@ -7411,6 +7411,7 @@ window.AGS_KOC_EB_DATA = {
         },
         {
           "id": "tt1-al-3",
+          "siralamaSabit": true,
           "rol": "alistirma",
           "altKavram": "varolusculuk",
           "soru": "Varoluşçu eğitim felsefesini dikkate alan bir öğrenci **I. Bireysellik, II. Seçim, III. Özgürlük** anahtar kavramlarından hangilerini seçebilir?",
@@ -7453,6 +7454,7 @@ window.AGS_KOC_EB_DATA = {
         },
         {
           "id": "tt1-kt-1",
+          "siralamaSabit": true,
           "rol": "konuTesti",
           "altKavram": "idealizm",
           "soru": "İdealizm akımı dikkate alındığında aşağıdaki ifadelerden hangileri doğrudur?\nI. Öğrenciler doğruyu aramaya teşvik edilmelidir.\nII. Duyu organları aldatıcıdır, bu yüzden akıl işe koşulmalıdır.\nIII. Eğitimde sağlam ve kültürlü bir kişilik geliştirilmelidir.\nIV. Gerçek zihnin dışındadır ve var olan her şey maddi gerçekliktir.",
@@ -10251,6 +10253,7 @@ window.AGS_KOC_EB_DATA = {
         },
         {
           "id": "gp2-kt-3",
+          "siralamaSabit": true,
           "rol": "konuTesti",
           "altKavram": "zpd-iskele",
           "soru": "Piaget ve Vygotsky'nin dil gelişim yönü karşılaştırması aşağıdakilerden hangisinde doğru verilmiştir?",
@@ -14726,6 +14729,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 421
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "KITAP PDF 421 cevap anahtarı (C) ile uyumlu."
           },
@@ -17886,6 +17890,7 @@ window.AGS_KOC_EB_DATA = {
         },
         {
           "id": "tet1-kt-4",
+          "siralamaSabit": true,
           "rol": "konuTesti",
           "altKavram": "ibni-sina-ogretim-turleri",
           "soru": "İbn-i Sina'nın **Tedibi Öğretim** olarak adlandırdığı eğitim türü aşağıdakilerden hangisidir?",
@@ -22172,6 +22177,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 459
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "KITAP PDF 461 cevap anahtarı (D) ile uyumlu."
           },
@@ -23737,6 +23743,7 @@ window.AGS_KOC_EB_DATA = {
         },
         {
           "id": "ut-etk-8",
+          "siralamaSabit": true,
           "konuId": "etk-meslek-ve-ogretmenlik-etigi",
           "altKavram": "etik-ve-yasa",
           "soru": "I. Kamu hizmetlerinde mesleki yozlaşmayı engellemek\nII. Eğitim süreçlerinde öğretmenlerin okul yöneticilerine karşı itaatini sağlamak\nIII. Kamu hizmetlerinde nezaketi ve saygıyı esas almak\nIV. Eğitim yöneticilerini hesap verebilir düzeye getirmek\nHangisi kamu hizmetlerindeki etik yönetmeliklerin amaçları arasında **değildir**?",

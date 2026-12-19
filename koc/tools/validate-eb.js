@@ -27,6 +27,9 @@ function metinDogrula(val, konum, e) {
   });
 }
 
+// Başka şıklara/yargılara gönderme yapan şıklar karıştırılırsa anlamını yitirir; siralamaSabit: true zorunlu.
+const SIRA_BAGIMLI_RE = /\b(hepsi|hiçbiri|ikisi de|her ikisi|yukarıdakilerin|yukarıdaki(ler)?)\b|^\s*Yalnız\s|^\s*(Yalnız\s+)?[IVX]+(\s*(,|ve|ile)\s*[IVX]+)*\s*\.?\s*$|^\s*[A-E]\s*(ve|,)\s*[A-E]\s*$/i;
+
 function kaynakNesnesiDogrula(kaynak, konum, e) {
   if (!nesne(kaynak)) {
     e(konum + '.kaynak bir nesne olmalı.');
@@ -90,6 +93,10 @@ function soruDogrula(s, konum, baglam, tumSoruIdleri, derslerMap, konularMap, e)
     if (s.dogrulama.durum === 'konuAnlatimiylaDogrulandi' && ks !== false) {
       e(konum + ': konuAnlatimiylaDogrulandi soruları kaynakSorusu: false ile etiketlenmeli.');
     }
+  }
+
+  if (!s.siralamaSabit && Array.isArray(s.secenekler) && s.secenekler.some((o) => nesne(o) && typeof o.metin === 'string' && SIRA_BAGIMLI_RE.test(o.metin))) {
+    e(konum + ': "hepsi / I ve II / ikisi de / yalnız…" türü sıraya bağımlı şık var; siralamaSabit: true olmalı.');
   }
 
   // Bağlamına göre konu / kavram / yanılgı kümesini çöz

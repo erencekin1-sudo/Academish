@@ -134,6 +134,15 @@ for (const x of [null, undefined, [], 'a', 42, {}]) {
   assert(!validateEb(pkt).some((m) => m.includes('kaynakSorusu')));
 }
 
+// "I ve II" / "hepsi" türü şık siralamaSabit gerektirir
+{
+  const pkt = gecerliPaket();
+  pkt.konular[0].sorular[0].secenekler[1].metin = 'I ve II';
+  assert(validateEb(pkt).some((m) => m.includes('siralamaSabit')));
+  pkt.konular[0].sorular[0].siralamaSabit = true;
+  assert(!validateEb(pkt).some((m) => m.includes('siralamaSabit')));
+}
+
 // buildEb dogrulanmadi: true soruları filtreler
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ags-eb-build-test-'));
 try {

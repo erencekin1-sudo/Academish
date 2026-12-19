@@ -231,7 +231,7 @@
       "soru": "I. Öğrencinin boyu ($150\\text{ cm}$)\nII. İki şehir arası uzaklık ($400\\text{ km}$)\nIII. Sınavdan alınan puan ($60$)\nIV. Zekâ testi puanı ($70$)\nYukarıdakilerden hangileri **eşit oranlı** ölçeğe örnektir?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 19, "basiliSayfa": 427, "pdfSayfa": 421 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (C) ile uyumlu." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (C) ile uyumlu." },
       "secenekler": [
         { "metin": "Yalnız I", "yanilgi": "aralikli-oranli-karisikligi" },
         { "metin": "I ve II" },

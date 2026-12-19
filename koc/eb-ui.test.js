@@ -142,5 +142,22 @@ st = res.state;
 assert.strictEqual(st.uniteTestSonuc['u-1'].net, 4.75);
 assert.strictEqual(st.uniteTestSonuc['u-1'].bos, 2);
 
+// 6) Şık karıştırma: sıra soru kimliğinden gelir, gösterilen harf karnede aynı kalır
+{
+  const btnler = (h) => [...h.matchAll(/data-opt="(\d)"><span class="mc-letter">(.)<\/span><span class="mc-text">(.*?)<\/span>/g)].map((m) => ({ opt: +m[1], harf: m[2], metin: m[3] }));
+  let t = EB.act(EB.normalize(null, D), 'testBasla', { tur: 'konuTesti', hedef: 'k-1', nowMs: 1 }, D).state;
+  const h1 = btnler(EB.view(t, esc, D)), h2 = btnler(EB.view(t, esc, D));
+  assert.deepStrictEqual(h1, h2);
+  assert.strictEqual(h1.length, 4);
+  assert.deepStrictEqual(h1.map((b) => b.harf), ['A', 'B', 'C', 'D']);
+  const yanlis = h1.find((b) => b.metin === 'Yanlış 1');
+  t = EB.act(t, 'testSec', { opt: yanlis.opt }, D).state;
+  t = EB.act(t, 'testBitir', { nowMs: 2, tarih: '2026-12-19' }, D).state;
+  const karne = EB.view(t, esc, D);
+  const hd = h1.find((b) => b.metin === 'Doğru şık');
+  assert(karne.includes('Senin cevabın: <b>' + yanlis.harf + ')</b> Yanlış 1'));
+  assert(karne.includes('Doğru cevap: <b>' + hd.harf + ')</b> Doğru şık'));
+}
+
 assert.doesNotThrow(() => JSON.stringify(st));
 console.log('eb-ui.test.js geçti');

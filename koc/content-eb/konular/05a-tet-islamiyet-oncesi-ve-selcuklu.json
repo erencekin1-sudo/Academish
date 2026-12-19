@@ -297,6 +297,7 @@
     },
     {
       "id": "tet1-kt-4",
+      "siralamaSabit": true,
       "rol": "konuTesti",
       "altKavram": "ibni-sina-ogretim-turleri",
       "soru": "İbn-i Sina'nın **Tedibi Öğretim** olarak adlandırdığı eğitim türü aşağıdakilerden hangisidir?",

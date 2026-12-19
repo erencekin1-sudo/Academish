@@ -70,12 +70,23 @@
     return null;
   }
 
-  function siralamaUret(q, no) {
+  // Şık sırası soru kimliğinden türeyen sabit tohumla karışır (alıştırma, konu/ünite testi, deneme aynı sırayı görür).
+  function idTohum(id) {
+    let h = 2166136261;
+    const t = String(id);
+    for (let i = 0; i < t.length; i++) { h ^= t.charCodeAt(i); h = Math.imul(h, 16777619); }
+    return (h >>> 0) + 1;
+  }
+
+  function siralamaUret(q) {
     const n = Array.isArray(q.secenekler) ? q.secenekler.length : 0;
     const indeksler = Array.from({ length: n }, (_, i) => i);
     if (q.siralamaSabit) return indeksler;
-    return RNG.create((no + 1) >>> 0).shuffle(indeksler);
+    return RNG.create(idTohum(q.id)).shuffle(indeksler);
   }
+
+  // Gösterimdeki harf: özgün şık indeksinin karışık sıradaki konumu.
+  const harfAl = (q, secIdx) => HARFLER[siralamaUret(q).indexOf(secIdx)] || '';
 
   function gecerliPermutasyon(arr, uzunluk) {
     if (!Array.isArray(arr) || arr.length !== uzunluk) return false;
@@ -110,7 +121,7 @@
     const n = q.secenekler.length;
     const siralama = q.siralamaSabit
       ? Array.from({ length: n }, (_, i) => i)
-      : (gecerliPermutasyon(s.siralama, n) ? s.siralama.slice() : siralamaUret(q, no));
+      : (gecerliPermutasyon(s.siralama, n) ? s.siralama.slice() : siralamaUret(q));
     const dogruPos = siralama.indexOf(q.dogru);
     const elenenSet = new Set();
     if (Array.isArray(s.elenen)) {
@@ -288,7 +299,7 @@
         mesaj: null,
         soru: {
           no,
-          siralama: siralamaUret(q, no),
+          siralama: siralamaUret(q),
           elenen: [],
           yanlis: 0,
           anlamadim: 0,
@@ -919,8 +930,8 @@
         r.yanlisDetay.forEach((item) => {
           html += '<div class="koc-mesaj">' +
             '<p><b>Soru ' + (item.idx + 1) + ':</b> ' + richMetin(item.soru.soru, esc) + '</p>' +
-            '<p><small>Senin cevabın: <b>' + esc(HARFLER[item.secilenIdx] || '') + ')</b> ' + richMetin(item.secilenMetin, esc) +
-            ' · Doğru cevap: <b>' + esc(HARFLER[item.soru.dogru] || '') + ')</b> ' + richMetin(item.dogruMetin, esc) + '</small></p>';
+            '<p><small>Senin cevabın: <b>' + esc(harfAl(item.soru, item.secilenIdx)) + ')</b> ' + richMetin(item.secilenMetin, esc) +
+            ' · Doğru cevap: <b>' + esc(harfAl(item.soru, item.soru.dogru)) + ')</b> ' + richMetin(item.dogruMetin, esc) + '</small></p>';
           if (item.yanilgi) {
             html += '<p><b>Karıştırılan kavram:</b> ' + esc(item.yanilgi.ad) + ' — ' + richMetin(item.yanilgi.hatirlatma, esc) + '</p>';
           } else if (item.yanilgiNotu) {
@@ -964,10 +975,11 @@
       (kaynakNot ? '<p class="muted" style="margin:6px 0 0"><small>' + esc(kaynakNot) + '</small></p>' : '') +
       '<div class="koc-soru-metin">' + satirlar(q.soru, esc) + '</div><div class="mc-opts">';
 
-    q.secenekler.forEach((opt, j) => {
+    siralamaUret(q).forEach((j, pos) => {
+      const opt = q.secenekler[j];
       const cls = 'koc-secenek mc-btn' + (j === secilen ? ' mc-ok' : '');
       html += '<button class="' + cls + '" data-eb="testSec" data-opt="' + j + '">' +
-        '<span class="mc-letter">' + esc(HARFLER[j] || String(j + 1)) + '</span>' +
+        '<span class="mc-letter">' + esc(HARFLER[pos] || String(pos + 1)) + '</span>' +
         '<span class="mc-text">' + richMetin(opt.metin, esc) + '</span></button>';
     });
     html += '</div><div class="q-bar">' +
