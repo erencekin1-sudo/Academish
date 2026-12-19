@@ -140,3 +140,33 @@ Tüm denemelerde **Q49–72 (24 Eğitimin Temelleri)** ve **Q73–80 (8 Mevzuat 
 - **Deneme 3:** `Q59` bent atfı (`c` yerine `b`); `Q60` MESEM 2016/3308 güncellik notu; `Q68` 25 Mayıs Türkiye Etik Günü (*Dünya* Etik Günü değil).
 - **Deneme 4:** `Q50` `"kurusunu"` → `"kursunu"`; `Q66` `"doğrulu"` → `"doğruluğu"` ve Toplumsal Sözleşme vs. Kural Etiği yakınlığı; `Q70` `"vi deo"` → `"video"`. (Not: `04-yargi-deneme-4.json` telif filtresi uyumu için özgün/özlü ifadelerle ama exact kavram, sayı, kanun/kuramcı ve cevap anahtarlarıyla yeniden ifade edildi.)
 - **Deneme 5:** `Q56` `"ısıtılmış tavuk"` belirsizliği; `Q67` `"Aşağıdakilerden açıklamalardan"` dizgi.
+
+---
+
+## Aşama 3 — Türk Millî Eğitim Sistemi ve Mevzuat (TAMAMLANDI — 19 Aralık 2026)
+
+**Genel derleme (`node koc/tools/build-eb.js`):** **18 ders**, **55 alt konu**, **18 ünite testi**, **5 tam deneme (32 soru; Deneme 1'de `dn1-q51` filtrelendiği için 31 soru)** — **849 doğrulanmış soru** (pakette `unverifiedInBundle = 0`), **36 doğrulanmamış soru** filtrelendi. Paket boyutu: **2,18 MB** (`2231 KB`, 3 MB sınırının altında). `sw.js`: `academish-v26` (**49/49** varlık diskte). `validate-eb: içerik temiz`, `16/16` koç testi ve `srs.test.js` yeşil.
+
+### Aşama 3 Ders Tablosu (Mevzuat — Sayı ve Madde Çift Doğrulamalı)
+| Sıra | Ders | Alt Konu | Alıştırma | Konu Testi | Ünite Testi | Doğrulanmayan |
+|---|---|---:|---:|---:|---:|---:|
+| 14 | Türk Millî Eğitim Sistemi | 2 | 6 | 16 | 12 | 1 |
+| 15 | T.C. Anayasası | 4 | 12 | 24 | 12 | 1 |
+| 16 | 1739 Sayılı Millî Eğitim Temel Kanunu | 3 | 11 | 25 | 12 | 1 |
+| 17 | 222 Sayılı İlköğretim ve Eğitim Kanunu | 2 | 7 | 17 | 10 | 2 |
+| 18 | 7528 Sayılı Öğretmenlik Mesleği Kanunu | 3 | 8 | 26 | 12 | 0 |
+| — | **Aşama 3 Ek (5 ders)** | **14** | **44** | **108** | **58** | **5** |
+
+### 5 Yargı Denemesi — Tam Sürüm (160/160 Kör Anahtar Eşleşmesi)
+Q73–80 Mevzuat yer tutucuları (`8 × 5 = 40` soru) `tc-anayasasi`, `kanun-1739-metk`, `kanun-222-ilkogretim` ve `kanun-7528-omk` derslerine bağlanarak dolduruldu (`mevzuatSayisi: 0`). Pass 2 kör anahtar okuması (`ham/egitim-bilimleri/deneme/anahtar_dogrulama.json`) ile **160/160 soruda `0` uyuşmazlık** doğrulandı.
+- Deneme 1: **31** doğrulanmış + **1** filtrelenmiş (`dn1-q51`)
+- Deneme 2–5: **32'şer** doğrulanmış (`0` filtrelenmiş)
+- **Toplam:** **159 doğrulanmış + 1 doğrulanmamış = 160 soru**
+
+### Öne Çıkan `[KITAP HATASI?]` ve Eski Hüküm Bulguları (Aşama 3)
+- **TMES (14):** s. 530 mükerrer Atatürk ilkesi, *Her yerde eğitim* / *Eğitim kampüsleri* eksik; s. 531 TTKB *karar* vs s. 533 *bilimsel danışma*; s. 542 KT S7 mükerrer şık; `SB T1 S1` `6–14` (`tmes1-kt-7` → `dogrulanmadi: true`).
+- **T.C. Anayasası (15):** KT S13 OHAL ilanı anahtarı `A` (*Genelkurmay Başkanı*) yerine doğrusu `C` (*Cumhurbaşkanı*) (`any3-kt-7` → `dogrulanmadi: true`); Anahtar Notlar'da `"6000"` milletvekili dizgi hatası (doğrusu `600`); m. 175 anayasa değişikliği çoğunlukları bu kesitte yok; eski ifadeler (*Adalet Bakanlığı Müsteşarı*, *askerî mahkeme*, *özürlüler*) not edildi.
+- **1739 s.K. (16):** Bölüm 5 başlığı atlanmış (adaylık/kariyer bu baskıda yok); `Maliye Bakanlığı` (güncel: *Hazine ve Maliye Bakanlığı*); *tüzük* ve *askerî liseler* tutarsızlığı; KT Q19 `2012-2013` anlatımda yok (`k1739b-kt-8` → `dogrulanmadi: true`); `MEVZUAT-CS` Q1–25 anahtar sayfası taramada eksik olduğundan `konuAnlatimiylaDogrulandi` (`kaynakSorusu: false`) kullanıldı.
+- **222 s.K. (17):** `MEVZUAT-CS` Teşkilat Q9 anahtarı `C` (*özel eğitim isteğe bağlı*) çelişkisi (`k222a-kt-10` → `dogrulanmadi: true`); KITAP KT Q4 para cezası (`250/400/100 TL`) çelişkisi (`k222b-kt-9` → `dogrulanmadi: true`); s. 610 yarım cümle dizgi hatası.
+- **7528 s.K. (18):** `p-622` sonunda *Anahtar Notlar* bitiyor (Konu Testi `p-616..619`'da tam 20 soru); KT S5 anahtar hatası (`A` yerine *yalnız II*); KT S19 başlık/ifade hatası; tablo başlığında `"AKADEMİK İZLEME VE YÖNLENDİRME KURULU"` / `"Baknın"` dizgi hataları.
+- **Deneme Q73–80 notları:** D1 Q80 bent atfı `(b)` yerine `(a)`; D2 Q74 *hükümeti denetleme* (eski ibare), Q75 *"okullar"* düşmüş; D4 Q79 `(ç)` bendi atlanmış, Q77 *özel idare/köy tüzel kişiliği*; D5 Q75 `"Mili"`, Q79 `23. 310` boşluk.
