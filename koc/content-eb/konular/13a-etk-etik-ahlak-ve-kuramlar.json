@@ -1,0 +1,392 @@
+{
+  "id": "etk-etik-ahlak-ve-kuramlar",
+  "dersId": "egitim-ve-ogretimde-etik",
+  "sira": 1,
+  "ad": "Etik, Ahlak, Etik Sistemleri ve Kuramlar",
+  "onkosullar": [],
+  "ozet": "Etik, ahlak üzerine felsefi ve kuramsal düşünme alanıdır; ahlak ise toplumda fiilen yaşanan yazısız kurallar ve uygulamalardır.\nEtik ilkeler dört başlıkta toplanır: hakkaniyet, insan hakları, faydacılık ve bireysellik.\nBeş etik sistem farklı doğruluk ölçütleri kullanır: amaçlanan sonuç etiği (sonuç), kural etiği (standartlar/yasalar/evrensel ilke), toplumsal sözleşme etiği (toplumun norm ve gelenekleri), kişisel etik (vicdan) ve sosyal yaşam etiği (sosyal ve ekolojik kurallar).\nEtik kuramlar teleolojik, deontolojik, erdem/karakter, sezgisel, kazuistik ve haklar temelli yaklaşımlardan oluşur; etik türleri ise normatif etik ve metaetik olarak incelenir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "509-514", "pdfSayfa": "494-499" },
+    { "kod": "KITAP", "basiliSayfa": "523-525", "pdfSayfa": "508-510" },
+    { "kod": "SB", "basiliSayfa": "78-87", "pdfSayfa": "76-85" }
+  ],
+  "kavramlar": [
+    {
+      "id": "etik-ahlak",
+      "ad": "Etik ve Ahlak",
+      "tanim": "Etik, ahlaki olanın özünü ve ilkelerini inceleyen soyut/kuramsal felsefe dalıdır; ahlak ise toplumda iyi–kötü, doğru–yanlış biçiminde fiilen yaşanan yazısız kurallar ve somut uygulamalardır.",
+      "karisir": ["normatif-metaetik"]
+    },
+    {
+      "id": "etik-ilkeler",
+      "ad": "Temel Etik İlkeler",
+      "tanim": "Etik felsefede yaklaşımları sistemleştiren dört temel ilkedir: hakkaniyet (tarafsız ve gerçeklere dayalı karar), insan hakları, faydacılık (herkes için iyi sonuç) ve bireysellik (uzun vadeli kişisel kazanç ve mağdur etmeme).",
+      "karisir": ["etik-sistemleri"]
+    },
+    {
+      "id": "etik-sistemleri",
+      "ad": "Etik Sistemleri",
+      "tanim": "Bir eylemin ahlaki doğruluğunu farklı ölçütlere dayandıran beş sistemdir: amaçlanan sonuç, kural, toplumsal sözleşme, kişisel ve sosyal yaşam etiği.",
+      "karisir": ["etik-kuramlar", "etik-ilkeler"]
+    },
+    {
+      "id": "etik-kuramlar",
+      "ad": "Etik Kuramlar",
+      "tanim": "Eylemi değerlendirme odağına göre ayrılan yaklaşımlardır: teleolojik (sonuç odaklı), deontolojik (ödev/ilke/niyet), erdem/karakter, sezgilere dayalı, kazuistik (örnek olaya dayalı) ve haklar temelli etik.",
+      "karisir": ["etik-sistemleri"]
+    },
+    {
+      "id": "normatif-metaetik",
+      "ad": "Normatif Etik ve Metaetik",
+      "tanim": "Normatif etik ideal olanı, nasıl yaşamamız ve hangi sorumlulukları taşımamız gerektiğini araştırır; metaetik ise ahlaki olgu, kavram ve yargıları çözümler, kural koymaz ve nasihat vermez.",
+      "karisir": ["etik-ahlak"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Etik, Ahlak ve Aralarındaki İlişki",
+      "metin": "Etik sözcüğünün iki kullanımı vardır: birincisi alışkanlık, töre ve gelenek; yaygın olan ikincisi ise kişinin eylem kurallarını ve değer ölçülerini sorgulayarak uygulayabilmesidir. Etik, ahlak üretmez; **ahlak üzerine konuşur** ve ahlaki yargıların ardındaki tutumları çözümler.\n**Ahlak**, doğal olarak oluşan, uzlaşım veya geleneklerle aktarılan ve toplumda düzen sağlayan yazısız kurallar bütünüdür; değişen toplumsal koşullar karşısında daha esnektir ve daha kolay değişebilir.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Etik", "Ahlak"],
+        "satirlar": [
+          ["Düzey", "Soyut, teorik, kuramsal, felsefi disiplin", "Somut, pratik, fiilen yaşanan olgu ve uygulama"],
+          ["Kapsam", "İlke, teori ve yargıların sorgulanması", "İyi–kötü, erdem–kusur, töre, gelenek ve davranışlar"],
+          ["Kitaptaki Benzetme", "Eğitim bilimleri (yöneticinin uygulamasını bilimsel değerlendirme)", "Okul yöneticisinin okuldaki fiili uygulaması"]
+        ]
+      },
+      "ornek": "Okul müdürünün disiplin kararlarını fiilen uygulaması **ahlak** iken, bu uygulamanın dayandığı ilkelerin eğitim bilimleri açısından kuramsal sorgulanması **etik**tir."
+    },
+    {
+      "baslik": "Dört Temel Etik İlke",
+      "metin": "Kitap, etik felsefeye değişik yaklaşımlar geliştiren kuramları dört temel etik ilkeye göre sistemleştirir. Soru kökünde kararın ölçütü sorulduğunda bu anahtar kelimelere odaklanmak yeterlidir.",
+      "tablo": {
+        "basliklar": ["Etik İlke", "Anahtar Ölçüt"],
+        "satirlar": [
+          ["Hakkaniyet", "Kararların tutarlı, tarafsız ve gerçeklere dayalı olması"],
+          ["İnsan Hakları", "Yaşamın kutsallığı ve dokunulmazlığı, kişisel bütünlük, vicdan özgürlüğü, hak eşitliği"],
+          ["Faydacılık", "Herkes için iyi sonuç; bir grubun çıkarı için başkalarına zarar vermeme"],
+          ["Bireysellik", "Uzun vadede maddi–manevi kişisel kazançları artırma, kişiyi mağdur etmeme"]
+        ]
+      }
+    },
+    {
+      "baslik": "Beş Etik Sistem",
+      "metin": "Kitap beş etik sistemi temsilcileri ve özet ölçütleriyle sınıflar. Özellikle **Kural Etiği**, **Toplumsal Sözleşme**, **Kişisel Etik** ve **Sosyal Yaşam Etiği** sıkça karşılaştırmalı sıralama sorularında çıkar.\n**Mill'in faydacılık ilkelerinde** (basılı s. 511) mutluluk tek amaçtır, ancak yalnızca eylemde bulunanın değil **herkesin** mutluluğudur ve toplam fayda alternatif eylemlerden büyük olmalıdır.",
+      "tablo": {
+        "basliklar": ["Etik Sistem", "Temsilci(ler)", "Doğruluk Ölçütü (Kitap Özeti)"],
+        "satirlar": [
+          ["Amaçlanan Sonuç Etiği", "Machiavelli, John Stuart Mill", "Eylemin amaçlanan sonuçları ve sağladığı fayda"],
+          ["Kural Etiği", "Immanuel Kant (1724–1804)", "Standartlar, yasalar ve evrensel ahlak ilkeleri ('başkalarını araç olarak görme')"],
+          ["Toplumsal Sözleşme Etiği", "Jean Jacques Rousseau (1712–1778)", "Belli bir toplumun normları, gelenekleri ve uzlaşıya dayalı hukuk kuralları"],
+          ["Kişisel Etik", "Martin Buber", "Kişinin vicdanı (yalnızca zekâ değil vicdan; Makyavelizme karşıt)"],
+          ["Sosyal Yaşam Etiği", "François-René de Chateaubriand (1768–1848)", "İnsanın diğer insanlarla ve doğadaki canlılarla ilişkilerindeki sosyal ve ekolojik kurallar"]
+        ]
+      },
+      "uyari": "Kitap s. 510'da Amaçlanan Sonuç Etiği altında Machiavelli ('hedefe giden yolda her şey mubahtır') ile Mill'in herkesin mutluluğunu hedefleyen faydacılığını birlikte verir; s. 512'deki özet kutuda ise Toplumsal Sözleşme'yi 'belli bir toplumun normları ve gelenekleri', Kural Etiği'ni 'standartlar ve yasalar' olarak özetler. Kitabın soruları bu şablonu esas alır."
+    },
+    {
+      "baslik": "Etik Kuramlar ve Etik Türleri",
+      "metin": "Kitap altı etik kuram ve iki etik türü (normatif etik ve metaetik) tanımlar. **Deontolojik** kuramda (Kant) eylemin sonucundan ziyade ilke, niyet ve evrenselleştirilebilirlik belirleyicidir. **Teleolojik** kuramda ise eylemi iyi ya da kötü yapan yalnızca sonuçlarıdır.\n**Normatif etik** üç temel sorunsal üzerinde yoğunlaşır: (1) Nasıl bir hayat yaşamalıyız? (2) Hangi amaçların peşine düşmeliyiz? (3) İnsan olduğumuz için bazı sorumluluklarımız var mıdır, varsa nelerdir? **Metaetik** ise kural koymaz; ahlaki olgu, kavram ve yargıları çözümler.",
+      "tablo": {
+        "basliklar": ["Kuram / Tür", "Temel Vurgu"],
+        "satirlar": [
+          ["Teleolojik (Sonuç Odaklı)", "Eylemi iyi veya kötü yapan, doğurduğu sonuçlardır"],
+          ["Deontolojik (Ödev Ahlakı)", "Kant; ilke, niyet, ödev ve evrenselleştirilebilirlik (sonuçtan bağımsız)"],
+          ["Erdem Ahlakı (Karakter)", "Adalet, dürüstlük, sadakat, fedakârlık gibi erdemleri karakter hâline getirme"],
+          ["Sezgilere Dayalı Etik", "Değerler evrensel ve nesneldir; ispata gerek kalmadan sezgilerle dolaysız kavranır"],
+          ["Kazuistik (Örnek Olay)", "Somut yaşantı ve örnek olaylardan genellemelere ulaşır ('uygulamalı etik')"],
+          ["Haklar Temeline Dayalı", "Etik ikilemler bireyin kişisel, sosyal ve siyasi haklarına göre çözülür"],
+          ["Normatif Etik", "İdeal olanı ve olması gerekeni araştırır; 3 temel sorunsalı vardır"],
+          ["Metaetik", "Ahlaki kavram ve yargıların anlamını ve kaynağını çözümler; nasihat vermez"]
+        ]
+      },
+      "uyari": "Kitap s. 514'te normatif etiği 'deontolojik ve teleolojik' diye anmasına karşın 2. maddede dizgi/kavram hatasıyla 'Teolojik etik (Tanrı inancı temelli)' yazmıştır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir soru kökünde 'Eylemin ahlaki doğruluğu kişinin vicdanıyla belirlenir' ve 'toplumun norm ve gelenekleri belirleyicidir' ifadeleri sırasıyla hangi etik sistemlere karşılık gelir?",
+      "adimlar": [
+        "İlk ifade bireyin içinden gelen **vicdan** sesini vurguladığı için **Kişisel Etik**tir (Martin Buber).",
+        "İkinci ifade kitabın s. 512 şablon özetinde doğrudan **Toplumsal Sözleşme Etiği**nin ölçütüdür."
+      ],
+      "cevap": "Kişisel Etik – Toplumsal Sözleşme Etiği"
+    },
+    {
+      "soru": "'Doğru neden doğrudur? Ahlak yargılarının kaynağı nedir?' sorularını inceleyen etik türü hangisidir?",
+      "adimlar": [
+        "Soru bize 'nasıl yaşamalıyız?' diye kural koymuyor; ahlaki kavram ve yargıların yapısını sorguluyor.",
+        "Kural koymayıp ahlaki yargıları çözümleyen disiplin **Metaetik**tir."
+      ],
+      "cevap": "Metaetik"
+    }
+  ],
+  "ipuclari": [
+    "Etik = soyut/kuramsal/felsefi düşünme; Ahlak = somut/pratik/yaşanan uygulama. Kitabın okul yöneticisi–eğitim bilimleri benzetmesini aklında tut.",
+    "Teleolojik = sonuç; Deontolojik = niyet/ödev/ilke (Kant); Kazuistik = somut örnek olay; Normatif = nasıl yaşamalıyız?; Metaetik = doğru neden doğrudur?"
+  ],
+  "yanilgilar": [
+    {
+      "id": "etik-ahlak-ters",
+      "ad": "Etik ile ahlakın soyut–somut rollerini ters çevirmek",
+      "neden": "Günlük dilde iki kavram eş anlamlı kullanıldığı için kuramsal olan etik ile pratik olan ahlak yer değiştiriliyor.",
+      "hatirlatma": "Etik, ahlak üzerine konuşan soyut/kuramsal felsefedir; ahlak ise yaşanan somut kurallar ve uygulamalardır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["etik-ahlak"]
+    },
+    {
+      "id": "etik-ilke-karisikligi",
+      "ad": "Dört temel etik ilkeyi birbiriyle karıştırmak",
+      "neden": "Hakkaniyet, faydacılık, insan hakları ve bireysellik ifadelerindeki ayırt edici odak noktaları kaçırılıyor.",
+      "hatirlatma": "Tarafsızlık/gerçek = Hakkaniyet; yaşam/vicdan özgürlüğü = İnsan hakları; herkes için iyi = Faydacılık; uzun vadeli kişisel kazanç = Bireysellik.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["etik-ilkeler"]
+    },
+    {
+      "id": "sistem-olcut-karisikligi",
+      "ad": "Etik sistemlerin doğruluk ölçütlerini karıştırmak",
+      "neden": "Kural, toplumsal sözleşme, kişisel, sonuç ve sosyal yaşam etiğinin temsilci ve ölçütleri birbirine karıştırılıyor.",
+      "hatirlatma": "Sonuç = Amaçlanan sonuç; Evrensel yasa/standart = Kural (Kant); Toplum normları = Toplumsal sözleşme (Rousseau); Vicdan = Kişisel (Buber); Doğa/canlılar = Sosyal yaşam (Chateaubriand).",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["etik-sistemleri"]
+    },
+    {
+      "id": "teleo-deonto-karisikligi",
+      "ad": "Teleolojik ve deontolojik kuramları karıştırmak",
+      "neden": "İkisinin de eylemin doğruluğunu ölçmesi nedeniyle sonuç odaklı olanla ilke/niyet odaklı olan yer değiştiriliyor.",
+      "hatirlatma": "Teleolojik = sonuç/fayda; Deontolojik = niyet/ödev/evrensel ilke (Kant); Kazuistik = örnek olay.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["etik-kuramlar"]
+    },
+    {
+      "id": "normatif-metaetik-karisikligi",
+      "ad": "Normatif etik ile metaetiği karıştırmak",
+      "neden": "İkisi de 'etik' soruları sorduğu için kural/ideal arayanla kavram çözümleyen ayırt edilemiyor.",
+      "hatirlatma": "'Nasıl yaşamalıyız?' = Normatif etik; 'Doğru neden doğrudur, kaynağı nedir?' = Metaetik.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["normatif-metaetik"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "etk1-al-1",
+      "rol": "alistirma",
+      "altKavram": "etik-ahlak",
+      "soru": "Aşağıdaki ifadelerin hangisinde **etik** ve **ahlak** arasında doğru bir ilişki kurulmuştur?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 12, "basiliSayfa": 525, "pdfSayfa": 510 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Ahlak, okul yöneticisinin bir uygulaması iken; etik, bu uygulamanın eğitim bilimsel, yani kuramsal soyut yönünü ifade eder." },
+        { "metin": "Ahlak, etiğin soyut ve felsefi disiplini iken; etik, bu tasarımın somut uygulamasıdır.", "yanilgi": "etik-ahlak-ters" },
+        { "metin": "Ahlak, etik olanı konu edinen bir felsefe dalıdır.", "yanilgi": "etik-ahlak-ters" },
+        { "metin": "Etik, ahlak felsefesinin yalnızca mesleki alandaki somut uygulaması iken; ahlak kuramsal modeldir.", "yanilgi": "etik-ahlak-ters" },
+        { "metin": "Etik, fiilen yaşanan olgu iken; ahlak, bu olgu üzerine felsefi düşünme alanıdır.", "yanilgi": "etik-ahlak-ters" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitap s. 510'daki benzetmeye göre **ahlak** yaşanan somut uygulama (yöneticinin uygulaması), **etik** ise onun kuramsal ve felsefi incelemesidir (eğitim bilimleri)."
+      ]
+    },
+    {
+      "id": "etk1-al-2",
+      "rol": "alistirma",
+      "altKavram": "etik-sistemleri",
+      "soru": "Faydacılık olarak bilinen, bir eylemi iyi kılan şeyin getirdiği fayda ve mutluluk olduğunu savunan, haz arama ve acıdan kaçma üzerine kurulu ve temsilcisi Mill olarak bilinen etik sistem aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "Etik T1", "soruNo": 1, "basiliSayfa": 78, "pdfSayfa": 76 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kural etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Toplumsal sözleşme etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kişisel etik", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Amaçlanan sonuç etiği" },
+        { "metin": "Sosyal yaşam etiği", "yanilgi": "sistem-olcut-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Faydacılık, haz arama/acıdan kaçma ve J. S. Mill vurguları doğrudan **amaçlanan sonuç etiği**ni tanımlar."
+      ]
+    },
+    {
+      "id": "etk1-al-3",
+      "rol": "alistirma",
+      "altKavram": "etik-kuramlar",
+      "soru": "Kural etik sistemi, aşağıdaki etik kuramlardan hangisinin görüşleriyle daha çok benzerlik gösterir?",
+      "kaynak": { "kod": "SB", "test": "Etik T2", "soruNo": 2, "basiliSayfa": 80, "pdfSayfa": 78 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Teleolojik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Deontolojik" },
+        { "metin": "Kazuistik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Realistik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Pragmatik", "yanilgi": "teleo-deonto-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kural etiği de **deontolojik (ödev ahlakı)** kuram da Immanuel Kant'ın evrensel ilke ve ödev vurgusuna dayanır."
+      ]
+    },
+    {
+      "id": "etk1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "etik-sistemleri",
+      "soru": "Etik ilkelerin şarta ve sonuçlara göre değerlendirilemeyeceğini, tüm zamanlarda geçerli evrensel erdem yasaları olduğunu ve 'Başkalarını kendi amaçlarını gerçekleştirmek için araç olarak görme' ilkesini öne süren etik sistem aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 3, "basiliSayfa": 523, "pdfSayfa": 508 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kişisel etik", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kural etiği" },
+        { "metin": "Amaçlanan sonuç etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Sosyal yaşam etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Toplumsal sözleşme etiği", "yanilgi": "sistem-olcut-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kant tarafından geliştirilen **Kural Etiği**, evrensel ve nesnel ilkeleri savunur; insanları amaçları için araç olarak görmemeyi emreder."
+      ]
+    },
+    {
+      "id": "etk1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "etik-ilkeler",
+      "siralamaSabit": true,
+      "soru": "I. Kararlar bir grubun çıkarı için başkalarına zarar vermemeli, herkes için iyi olmalıdır.\nII. Kararlar tutarlı, tarafsız ve gerçeklere dayalı olmalıdır.\nIII. Yaşamın kutsallığı, dokunulmazlığı ve vicdan özgürlüğü gözetilmelidir.\nIV. Eylemler uzun vadede maddi–manevi kişisel kazançları artırmalı, kişiyi mağdur etmemelidir.\nBu açıklamalar hangi etik ilkelere sırasıyla karşılık gelir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 9, "basiliSayfa": 524, "pdfSayfa": 509 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Hakkaniyet, İnsan hakları, Faydacılık, Bireysellik", "yanilgi": "etik-ilke-karisikligi" },
+        { "metin": "İnsan hakları, Faydacılık, Bireysellik, Hakkaniyet", "yanilgi": "etik-ilke-karisikligi" },
+        { "metin": "Faydacılık, Hakkaniyet, Bireysellik, İnsan hakları", "yanilgi": "etik-ilke-karisikligi" },
+        { "metin": "Bireysellik, Hakkaniyet, İnsan hakları, Bireysellik", "yanilgi": "etik-ilke-karisikligi" },
+        { "metin": "Faydacılık, Hakkaniyet, İnsan hakları, Bireysellik" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "I: herkes için iyi → **Faydacılık**; II: tutarlı ve tarafsız → **Hakkaniyet**; III: yaşamın dokunulmazlığı/vicdan özgürlüğü → **İnsan hakları**; IV: uzun vadeli kişisel kazanç → **Bireysellik**."
+      ]
+    },
+    {
+      "id": "etk1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "etik-sistemleri",
+      "siralamaSabit": true,
+      "soru": "I. Eylemin doğruluğu insanın vicdanıyla belirlenir.\nII. Eylemin doğruluğu toplumsal çevre ve doğa ekolojisiyle belirlenir.\nIII. Eylemin doğruluğu belli bir toplumun norm ve gelenekleriyle belirlenir.\nIV. Eylemin doğruluğu insanlığın uzlaştığı evrensel erdem yasalarıyla belirlenir.\nSırasıyla hangi etik sistemler açıklanmıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 525, "pdfSayfa": 510 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kural, Toplumsal Sözleşme, Sosyal Yaşam, Amaçlanan Sonuç", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kişisel, Sosyal Yaşam, Toplumsal Sözleşme, Kural" },
+        { "metin": "Amaçlanan Sonuç, Sosyal Yaşam, Toplumsal Sözleşme, Kural", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kural, Toplumsal Sözleşme, Amaçlanan Sonuç, Sosyal Yaşam", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kişisel, Sosyal Yaşam, Kural, Amaçlanan Sonuç", "yanilgi": "sistem-olcut-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Vicdan → **Kişisel etik**; çevre ve doğa ekolojisi → **Sosyal yaşam etiği**; toplum norm ve gelenekleri → **Toplumsal sözleşme etiği**; evrensel yasalar → **Kural etiği**."
+      ]
+    },
+    {
+      "id": "etk1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "etik-kuramlar",
+      "soru": "Somut yaşantılardan ve örnek olaylardan yola çıkılarak yapılan değerlendirmeler sonucunda oluşturulan etik yaklaşım aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 13, "basiliSayfa": 525, "pdfSayfa": 510 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Normatif etik", "yanilgi": "normatif-metaetik-karisikligi" },
+        { "metin": "Metaetik", "yanilgi": "normatif-metaetik-karisikligi" },
+        { "metin": "Kazuistik etik" },
+        { "metin": "Deontolojik etik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Teleolojik etik", "yanilgi": "teleo-deonto-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Somut yaşantı ve örnek olaylardan yola çıkıp genellemelere ulaşan ve 'uygulamalı etik' olarak da adlandırılan kuram **kazuistik etik**tir."
+      ]
+    },
+    {
+      "id": "etk1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "normatif-metaetik",
+      "soru": "'Ahlakın doğruları ne tür doğrulardır? Bu doğruların kaynağı nedir? Duyguların ve aklın ahlak bilgisindeki rolü nedir?' sorularıyla ilgilenen etik türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "Etik T1", "soruNo": 5, "basiliSayfa": 78, "pdfSayfa": 76 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Metaetik" },
+        { "metin": "Normatif etik", "yanilgi": "normatif-metaetik-karisikligi" },
+        { "metin": "Uygulamalı etik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Betimleyici etik", "yanilgi": "normatif-metaetik-karisikligi" },
+        { "metin": "Materyalist etik", "yanilgi": "normatif-metaetik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kural koymak yerine ahlaki doğruların doğasını, kaynağını ve kavramlarını çözümleyen etik türü **metaetik**tir."
+      ]
+    },
+    {
+      "id": "etk1-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "normatif-metaetik",
+      "soru": "Neyin doğru neyin yanlış olduğundan ziyade 'Doğru neden doğrudur? Yanlış neden yanlıştır?' diye sorgulayan ve irdeleyen etik türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "Etik T2", "soruNo": 4, "basiliSayfa": 80, "pdfSayfa": 78 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Normatif etik", "yanilgi": "normatif-metaetik-karisikligi" },
+        { "metin": "Uygulamalı etik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Betimleyici etik", "yanilgi": "normatif-metaetik-karisikligi" },
+        { "metin": "Metaetik" },
+        { "metin": "Realist etik", "yanilgi": "teleo-deonto-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ahlaki yargıların anlamını ve gerekçesini irdeleyen, nasihat vermeyen etik alanı **metaetik**tir."
+      ]
+    },
+    {
+      "id": "etk1-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "etik-ilkeler",
+      "soru": "Aşağıdakilerden hangisi etik ilkelerin geliştirilmesinde temel alınan yaklaşımlardan biri **değildir**?",
+      "kaynak": { "kod": "SB", "test": "Etik T4", "soruNo": 1, "basiliSayfa": 84, "pdfSayfa": 82 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Hakkaniyet", "yanilgi": "etik-ilke-karisikligi" },
+        { "metin": "İnsan hakları", "yanilgi": "etik-ilke-karisikligi" },
+        { "metin": "Sorumlu ilgi" },
+        { "metin": "Faydacılık", "yanilgi": "etik-ilke-karisikligi" },
+        { "metin": "Bireysellik", "yanilgi": "etik-ilke-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kitap s. 510'da dört temel etik ilke sıralanır: hakkaniyet, insan hakları, faydacılık ve bireysellik. **Sorumlu ilgi** bunlar arasında değildir."
+      ]
+    },
+    {
+      "id": "etk1-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "etik-kuramlar",
+      "soru": "Bir davranışın sonuçlarından ve sağlayacağı mutluluktan ziyade niyet, hak, ödev, yükümlülük ve koşulsuz uyulması gereken ilkelere göre değerlendirilmesi hangi etik kuramdır?",
+      "kaynak": { "kod": "SB", "test": "Etik T5", "soruNo": 8, "basiliSayfa": 87, "pdfSayfa": 85 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sezgici", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Pragmatistik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Kazuistik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Deontolojik" },
+        { "metin": "Teleolojik", "yanilgi": "teleo-deonto-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ödev, niyet ve koşulsuz ilke ölçütünü temel alan sonuçsalcı olmayan kuram **deontolojik (ödev ahlakı)** kuramdır."
+      ]
+    },
+    {
+      "id": "etk1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "normatif-metaetik",
+      "soru": "KITAP KT Soru 5 — 'ne derece tanrısallık (teolojik sonuçlar)' ifadesi içeren Normatif etik sorusu.",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 5, "basiliSayfa": 524, "pdfSayfa": 509 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "KITAP s. 514 ve KT S5'te 'teleolojik' (sonuç odaklı) kavramı yerine 'teolojik' (Tanrı inancı temelli) ifadesi kullanılmıştır; cevap anahtarı D (Normatif etik) olsa da terim hatası nedeniyle doğrudan doğrulanmış havuza alınmadı."
+    }
+  ]
+}

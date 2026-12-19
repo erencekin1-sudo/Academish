@@ -1,0 +1,246 @@
+{
+  "id": "od-hata-guvenirlik-gecerlik",
+  "dersId": "olcme-ve-degerlendirme",
+  "sira": 3,
+  "ad": "Hata Türleri, Güvenirlik, Geçerlik ve Kullanışlılık",
+  "onkosullar": ["od-temel-kavramlar-ve-olcekler"],
+  "ozet": "Üç hata türü: sabit (herkese aynı miktar; ortalamayı değiştirir, S'yi değiştirmez), sistematik (büyüklüğe/kişiye göre düzenli fark; yanlılık), tesadüfi (yönü/miktarı belirsiz; rastgele).\nÖnem sırası: Geçerlik > Güvenirlik > Kullanışlılık. Güvenirlik, geçerlik için ön koşuldur.\nSabit ve sistematik hatalar doğrudan geçerliği; tesadüfi hatalar doğrudan güvenirliği (dolaylı olarak geçerliği) düşürür.\nGeçerlik türleri: kapsam (belirtke tablosu), yapı (kuramsal bütünlük/psikolojik özellik), yordama (geleceği kestirme), görünüş (ilk bakış).",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "396-404", "pdfSayfa": "390-398" },
+    { "kod": "KITAP", "basiliSayfa": "424-431", "pdfSayfa": "418-425" }
+  ],
+  "kavramlar": [
+    {
+      "id": "sabit-hata",
+      "ad": "Sabit Hata",
+      "tanim": "Ölçümden ölçüme değişmeyen, herkese aynı yönde ve aynı miktarda karışan hatadır (herkese +10 puan, terazinin hep 100 g fazla tartması). Ortalamayı kaydırır, S'yi değiştirmez; geçerliği düşürür.",
+      "karisir": ["sistematik-hata", "tesadufi-hata"]
+    },
+    {
+      "id": "sistematik-hata",
+      "ad": "Sistematik (Sistemli) Hata",
+      "tanim": "Ölçülen büyüklüğe veya belirli kişilere göre düzenli artan/azalan hatadır (herkese %10 ekleme, yazı güzelliğine veya tanışıklığa göre yanlı puanlama). Doğrudan geçerliği düşürür.",
+      "karisir": ["sabit-hata", "tesadufi-hata"]
+    },
+    {
+      "id": "tesadufi-hata",
+      "ad": "Tesadüfi (Rastgele) Hata",
+      "tanim": "Miktarı, yönü ve kaynağı önceden bilinemeyen hatadır (dikkatsizlik, şans başarısı, optik okuma/toplama hatası, kaygı). Doğrudan güvenirliği düşürür.",
+      "karisir": ["sabit-hata", "sistematik-hata"]
+    },
+    {
+      "id": "guvenirlik",
+      "ad": "Güvenirlik",
+      "tanim": "Tekrarlı ölçümlerde tutarlı, kararlı, duyarlı ve objektif sonuçlar üretme derecesidir; tesadüfi hatadan arınıklığı gösterir. Alt boyutları: kararlılık, tutarlılık, duyarlılık, objektiflik.",
+      "karisir": ["gecerlik"]
+    },
+    {
+      "id": "gecerlik",
+      "ad": "Geçerlik",
+      "tanim": "Aracın ölçmeyi iddia ettiği özelliği başka değişkenleri karıştırmadan doğru ölçme ve amaca hizmet etme derecesidir. En önemli niteliktir.",
+      "karisir": ["guvenirlik", "kullanislilik"]
+    },
+    {
+      "id": "kapsam-yapi-yordama-gorunus",
+      "ad": "Kapsam / Yapı / Yordama / Görünüş Geçerliği",
+      "tanim": "Kapsam: konu/kazanım temsili; Yapı: kuramsal psikolojik yapı uyumu; Yordama: gelecekteki başarıyı kestirme; Görünüş: ilk bakışta ölçüyor görünme.",
+      "karisir": ["guvenirlik"]
+    },
+    {
+      "id": "kullanislilik",
+      "ad": "Kullanışlılık",
+      "tanim": "Ölçme aracının hazırlama, çoğaltma, uygulama ve puanlama bakımından ekonomik ve kolay olmasıdır."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Üç Hata Türü ve Psikometrik Etkisi",
+      "metin": "Ölçmeye karışan hatalar kaynak, yön ve düzenliliğe göre üçe ayrılır. **Sabit ve sistematik hatalar** doğrudan **geçerliği** düşürür; **tesadüfi hatalar** ise doğrudan **güvenirliği** (dolaylı olarak geçerliği) düşürür.",
+      "tablo": {
+        "basliklar": ["Hata Türü", "Düzen / Miktar", "Etkilediği Nitelik", "Tipik Örnek"],
+        "satirlar": [
+          ["Sabit", "Herkese aynı miktar ve aynı yön", "Geçerlik (S değişmez)", "Herkese +10 puan; hep 100 g fazla tartan terazi"],
+          ["Sistematik", "Büyüklüğe veya kişiye göre düzenli değişir", "Geçerlik (yanlılık)", "Herkese %10 ekleme; yazı güzelliğine göre puanlama"],
+          ["Tesadüfi", "Yönü ve miktarı belirsiz, rastgele", "Önce Güvenirlik", "Dikkatsizlik, şans, hastalık, optik okuma hatası"]
+        ]
+      }
+    },
+    {
+      "baslik": "Güvenirlik ve Alt Boyutları",
+      "metin": "Güvenirlik **tesadüfi hatadan arınıklık**tır. Dört alt boyutu vardır: **kararlılık** (zamanlar arası yakın sonuç), **tutarlılık** (maddelerin kendi içinde ve testin bütünüyle uyumu — KR-20 iç tutarlılığı), **duyarlılık** (birimin küçüklüğü; 25 soru 10 sorudan daha duyarlıdır) ve **objektiflik** (puanlamanın ölçmeciden bağımsız olması).\nObjektifliği artırmak için: isimleri kapatma, soru soru puanlama, cevap anahtarı kullanma ve çoklu puanlayıcı ortalaması alma uygulanır.",
+      "ornek": "Kamyon kantarının insan kütlesinde bakım sonrasında bile hep sıfır civarı göstermesi bir **duyarlılık** sorunudur (birim çok büyüktür)."
+    },
+    {
+      "baslik": "Geçerlik Türleri ve Süre Etkisi",
+      "metin": "Önem sırası **Geçerlik → Güvenirlik → Kullanışlılık** şeklindedir. Güvenirlik geçerlik için **ön koşul**dur ama tek başına yeterli değildir (çok kararlı bir araç yanlış özelliği ölçüyor olabilir).\nSüre yetersizliği boş kalan sorular nedeniyle kapsamı bozup doğrudan **geçerliği** düşürür; aşırı fazla süre kopya ve şans gibi etkilerle önce **güvenirliği** düşürür.",
+      "tablo": {
+        "basliklar": ["Geçerlik Türü", "Odak Sorusu", "Tipik Kanıt / Örnek"],
+        "satirlar": [
+          ["Kapsam Geçerliği", "Tüm konu ve kazanımları temsil ediyor mu?", "Belirtke tablosu; 10 üniteden yalnızca 5'ini sormamak"],
+          ["Yapı Geçerliği", "Örtük psikolojik yapıyı kuramsal olarak ölçüyor mu?", "Sesli çözdürme, bilenle bilmeyeni ayırma, madde bütünlüğü"],
+          ["Yordama Geçerliği", "Gelecekteki başarıyı doğru kestiriyor mu?", "Giriş sınavı puanı ile sonraki yıl/meslek başarısı korelasyonu"],
+          ["Görünüş Geçerliği", "İlk bakışta ölçtüğü şeyi ölçüyor gibi mi?", "Soru görünümünün alanla ilgili durması"]
+        ]
+      },
+      "uyari": "Kitap şemasında 'Uygunluk (halihazırlık) geçerliği' adı geçer ancak ayrı bir alt başlık açılmamıştır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen 44, 69 ve 84 puan alan öğrencilere +1 puan ekleyerek notları 45, 70 ve 85 yapmıştır. Bu hangi hata türüdür?",
+      "adimlar": [
+        "Eklenen +1 puan tüm sınıfa mı uygulanmış, yoksa yalnızca eşikteki belirli öğrencilere mi? Belirli kişilere uygulanmış.",
+        "Tüm ölçümlere aynı biçimde karışmadığı, belirli bir kural/kişi grubuna uygulandığı için **sistematik hata**dır."
+      ],
+      "cevap": "Sistematik (sistemli) hata"
+    },
+    {
+      "soru": "Bir öğretmen yazılı sınavında önceden duyurmadığı hâlde el yazısının güzelliğine ve sayfa düzenine puan vermektedir. Bu durum en çok neyi etkiler?",
+      "adimlar": [
+        "Ölçülmesi hedeflenen alan bilgisine amaç dışı başka özellik (yazı güzelliği) karıştırılıyor.",
+        "Bu durum doğrudan sınavın **geçerliğini** düşürür."
+      ],
+      "cevap": "Geçerlik düşer (sistematik hata)"
+    }
+  ],
+  "ipuclari": [
+    "Herkese aynı sabit sayı (+10) = Sabit hata; yüzde (%10) veya belirli gruba yanlılık = Sistematik hata; şans/dikkatsizlik = Tesadüfi hata.",
+    "Kapsam = belirtke tablosu/konu temsili; Yapı = psikolojik özellik & madde uyumu; Yordama = gelecek tahmin korelasyonu; Görünüş = ilk bakış."
+  ],
+  "yanilgilar": [
+    {
+      "id": "hata-turu-karisikligi",
+      "ad": "Sabit, sistematik ve tesadüfi hatayı karıştırmak",
+      "neden": "Herkese '+10 puan' ile herkese '%10 ekleme' aynı tür sanılıyor ya da yanlılık tesadüfi hata olarak etiketleniyor.",
+      "hatirlatma": "Sabit = herkese eşit miktar (+10); Sistematik = miktara/kişiye bağlı düzenli fark (%10, yanlılık); Tesadüfi = rastgele, yönü belirsiz hata.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["sabit-hata", "sistematik-hata", "tesadufi-hata"]
+    },
+    {
+      "id": "guvenirlik-gecerlik-karisikligi",
+      "ad": "Güvenirlik ile geçerliği karıştırmak",
+      "neden": "Hata karıştığında ya da yazı güzelliği puanlandığında bunun güvenirlikten önce geçerliği vurduğu gözden kaçıyor.",
+      "hatirlatma": "Sabit/sistematik hata ve amaç dışı özellik katma doğrudan geçerliği; tesadüfi hata, dikkatsizlik ve düşük duyarlılık önce güvenirliği düşürür.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["guvenirlik", "gecerlik"]
+    },
+    {
+      "id": "gecerlik-turleri-karisikligi",
+      "ad": "Kapsam, yapı, yordama ve görünüş geçerliğini karıştırmak",
+      "neden": "Geleceği kestirme (yordama), ilk bakış izlenimi (görünüş) ve konu temsili (kapsam) birbirinin yerine seçiliyor.",
+      "hatirlatma": "Kapsam = belirtke tablosu; Yapı = kuramsal bütünlük; Yordama = gelecek başarı tahmini; Görünüş = ölçüyor gibi görünme.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["kapsam-yapi-yordama-gorunus"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "od3-al-1",
+      "rol": "alistirma",
+      "altKavram": "sabit-hata",
+      "soru": "Bir öğretmenin sınav kağıtlarını puanlarken tüm öğrencilere aynı miktarda (ör. 5'er puan) eksik puan vermesi hangi hata türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 1, "basiliSayfa": 424, "pdfSayfa": 418 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sabit hata" },
+        { "metin": "Sistematik hata", "yanilgi": "hata-turu-karisikligi" },
+        { "metin": "Tesadüfi hata", "yanilgi": "hata-turu-karisikligi" },
+        { "metin": "Yordama hatası", "yanilgi": "gecerlik-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Miktar ve yön her öğrenci için sabit olduğu için bu bir **sabit hata**dır (ortalamayı düşürür, standart sapmayı değiştirmez)."
+      ]
+    },
+    {
+      "id": "od3-al-2",
+      "rol": "alistirma",
+      "altKavram": "kapsam-yapi-yordama-gorunus",
+      "soru": "Bir ölçme aracının ölçtüğünü iddia ettiği özelliği ilk bakışta ölçüyor gibi görünüp görünmediğinin incelenmesi hangi geçerlik türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 20, "basiliSayfa": 431, "pdfSayfa": 425 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 425 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yapı geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Yordama geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Görünüş geçerliği" },
+        { "metin": "Kapsam geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Aracın dışarıdan bakıldığında amaca uygun görünüp görünmemesi **görünüş geçerliği**dir; yapı geçerliği çalışması sayılmaz."
+      ]
+    },
+    {
+      "id": "od3-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "gecerlik",
+      "soru": "Bir coğrafya öğretmeninin önceden duyurmadığı hâlde yazılı sınavda yazı güzelliğine ve kağıt düzenine de puan vermesi sınavın özelliğini nasıl etkiler?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 19, "basiliSayfa": 431, "pdfSayfa": 425 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 425 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Ölçülen özelliğe başka özellikler karıştığı için geçerlik düşer." },
+        { "metin": "Tesadüfi hata arttığı için yalnızca kullanışlılık düşer.", "yanilgi": "guvenirlik-gecerlik-karisikligi" },
+        { "metin": "Kapsam genişlediği için geçerlik yükselir.", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Sabit hata eklendiği için güvenirlik sıfırlanır.", "yanilgi": "hata-turu-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Amaç dışı değişkenin (yazı güzelliği) puanlamaya katılması sistematik hata doğurur ve doğrudan **geçerliği** düşürür."
+      ]
+    },
+    {
+      "id": "od3-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "kapsam-yapi-yordama-gorunus",
+      "soru": "Bir dönem sonu sınavında tüm kritik kazanımların konu ve bilişsel beceri boyutunda dengeli biçimde örneklenmesi en çok hangi niteliği iyileştirir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 402, "pdfSayfa": 396 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 396 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İç tutarlılık", "yanilgi": "guvenirlik-gecerlik-karisikligi" },
+        { "metin": "Kararlılık", "yanilgi": "guvenirlik-gecerlik-karisikligi" },
+        { "metin": "Yordama geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Kapsam geçerliği" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Konu ve kazanımların belirtke tablosuyla dengeli temsili **kapsam geçerliğini** yükseltir."
+      ]
+    },
+    {
+      "id": "od3-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "guvenirlik",
+      "soru": "Aynı özellik için 10 soruluk test yerine 40 soruluk test kullanıldığında güvenirliğin yükselmesinin temel nedeni nedir?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 10, "basiliSayfa": 429, "pdfSayfa": 423 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 425 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Birim aralığının küçülmesiyle ölçmeye karışan tesadüfi hata payının azalması" },
+        { "metin": "Aritmetik ortalamanın kendiliğinden yükselmesi", "yanilgi": "guvenirlik-gecerlik-karisikligi" },
+        { "metin": "Sistematik hatanın kasten artırılması", "yanilgi": "hata-turu-karisikligi" },
+        { "metin": "Yordama katsayısının otomatik 1,00 olması", "yanilgi": "gecerlik-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Soru sayısı arttıkça aracın **duyarlılığı** yükselir ve tesadüfi hata payı küçüldüğü için **güvenirlik** artar."
+      ]
+    },
+    {
+      "id": "od3-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "kapsam-yapi-yordama-gorunus",
+      "soru": "Lise giriş sınavı puanının öğrencinin sonraki yıllardaki lise başarısını ne ölçüde doğru kestirdiğinin incelenmesi hangi geçerlik türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 13, "basiliSayfa": 430, "pdfSayfa": 424 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 425 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Görünüş geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Yordama geçerliği" },
+        { "metin": "Kapsam geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "KR-20 iç tutarlılığı", "yanilgi": "guvenirlik-gecerlik-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Gelecekte elde edilecek bir ölçüt puanını bugünkü testle kestirme gücü **yordama (kestirimsel) geçerliği**dir."
+      ]
+    }
+  ]
+}

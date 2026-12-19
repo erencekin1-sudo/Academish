@@ -1,0 +1,232 @@
+{
+  "id": "ut-egitim-ve-ogretimde-etik",
+  "dersId": "egitim-ve-ogretimde-etik",
+  "ad": "Eğitim ve Öğretimde Etik — Ünite Sonu Testi",
+  "aciklama": "Etik–ahlak ve kuramlar, mesleki ve öğretmenlik etiği ile iş hayatında etik dışı davranışlar ve etik liderlikten derlenmiş 12 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-etk-1",
+      "konuId": "etk-etik-ahlak-ve-kuramlar",
+      "altKavram": "etik-sistemleri",
+      "soru": "'Ben ilkelere uygun hareket ederim, Kant gibi düşünürüm; hayata bakış açım budur.' diyen bir kişinin aşağıdaki etik sistemlerden hangisine uygun hareket ettiği söylenebilir?",
+      "kaynak": { "kod": "SB", "test": "Etik T2", "soruNo": 1, "basiliSayfa": 80, "pdfSayfa": 78 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Amaçlanan sonuç etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Toplumsal sözleşme etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kişisel etik", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kural etiği" },
+        { "metin": "Sosyal yaşam etiği", "yanilgi": "sistem-olcut-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kant ve evrensel ilkeler vurgusu doğrudan **kural etiği**ne işaret eder."
+      ]
+    },
+    {
+      "id": "ut-etk-2",
+      "konuId": "etk-etik-ahlak-ve-kuramlar",
+      "altKavram": "etik-sistemleri",
+      "soru": "'Bir eylemin ahlaki doğruluğu belli bir toplumun normları ve gelenekleri tarafından belirlenir.' diyerek toplumsal sözleşme etiğini öne süren düşünür kimdir?",
+      "kaynak": { "kod": "SB", "test": "Etik T4", "soruNo": 5, "basiliSayfa": 84, "pdfSayfa": 82 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kant", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Mill", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Rousseau" },
+        { "metin": "Buber", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Chateaubriand", "yanilgi": "sistem-olcut-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kitapta **toplumsal sözleşme etiği**nin temsilcisi **Jean Jacques Rousseau** olarak verilir."
+      ]
+    },
+    {
+      "id": "ut-etk-3",
+      "konuId": "etk-etik-ahlak-ve-kuramlar",
+      "altKavram": "etik-sistemleri",
+      "soru": "Kişinin yaşamında uyması gereken sosyal ve ekolojik kuralları öne çıkaran, eylemin doğruluğunu diğer insanlar ve canlılarla ilişkilerde kurallara uyup uymamayla ölçen etik sistem hangisidir?",
+      "kaynak": { "kod": "SB", "test": "Etik T6", "soruNo": 4, "basiliSayfa": 88, "pdfSayfa": 86 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Amaçlanan sonuç etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Toplumsal sözleşme etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kural etiği", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Kişisel etik", "yanilgi": "sistem-olcut-karisikligi" },
+        { "metin": "Sosyal yaşam etiği" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "İnsanların birbirleriyle ve doğadaki diğer canlılarla ilişkilerindeki kuralları vurgulayan sistem Chateaubriand'ın **sosyal yaşam etiği**dir."
+      ]
+    },
+    {
+      "id": "ut-etk-4",
+      "konuId": "etk-etik-ahlak-ve-kuramlar",
+      "altKavram": "normatif-metaetik",
+      "soru": "'İyi nedir? Kötü nedir? Doğru nedir? Yanlış nedir? Ne yapmalı? Nasıl yaşamalı? Nasıl bir insan olmalı?' sorularına cevap arayan etik türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "Etik T6", "soruNo": 11, "basiliSayfa": 89, "pdfSayfa": 87 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kazuistik etik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Metaetik", "yanilgi": "normatif-metaetik-karisikligi" },
+        { "metin": "Uygulamalı etik", "yanilgi": "teleo-deonto-karisikligi" },
+        { "metin": "Normatif etik" },
+        { "metin": "Betimleyici etik", "yanilgi": "normatif-metaetik-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İdeal olanı ve nasıl yaşanması gerektiğini sorgulayan etik türü **normatif etik**tir."
+      ]
+    },
+    {
+      "id": "ut-etk-5",
+      "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+      "altKavram": "ogretmenlik-meslek-etigi",
+      "soru": "Kitaptaki öğretmenlik meslek etiği ilkelerine göre eğitimcinin bütün meslek üyelerine eşit ve adil davranarak örnek olması hangi ilke kapsamındadır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 520, "pdfSayfa": 505 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Meslektaşlara karşı etik davranışlar" },
+        { "metin": "Profesyonel sorumluluk", "yanilgi": "ogretmen-etik-karisikligi" },
+        { "metin": "Öğrencilere karşı etik davranışlar", "yanilgi": "ogretmen-etik-karisikligi" },
+        { "metin": "Aile ve topluma karşı etik davranışlar", "yanilgi": "ogretmen-etik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Diğer meslek üyelerine eşit, adil davranmak ve ilişkilerde örnek olmak **meslektaşlara karşı etik davranışlar** başlığına aittir."
+      ]
+    },
+    {
+      "id": "ut-etk-6",
+      "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+      "altKavram": "mesleki-etik-ilkeler",
+      "soru": "Bir meslek elemanının iyi bir eğitimden geçerek diploma veya belge alması ve toplumda yasal çerçevede 'uzman, yetkili, yeterli kişi' kimliği kazanması hangi mesleki etik ilkedir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 514, "pdfSayfa": 499 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Doğruluk", "yanilgi": "meslek-ilke-karisikligi" },
+        { "metin": "Yasallık", "yanilgi": "meslek-ilke-karisikligi" },
+        { "metin": "Yeterlik" },
+        { "metin": "Güvenilirlik", "yanilgi": "meslek-ilke-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Eğitim ve diploma/belge yoluyla uzman ve yetkili kimlik kazanmak **yeterlik** ilkesidir."
+      ]
+    },
+    {
+      "id": "ut-etk-7",
+      "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+      "altKavram": "is-hayati-ilkeler",
+      "soru": "İş hayatında yöneticilerin çalışanların her birini yalnızca insan olduğu için özel, biricik ve saygıdeğer görmesi hangi genel etik ilkeyi ifade eder?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 516, "pdfSayfa": 501 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Tutumluluk", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Hümanizm" },
+        { "metin": "Bağlılık", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Hukukun üstünlüğü", "yanilgi": "etik-yasa-ozdeslik" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çalışanı kumanda edilen bir araç değil değerli, yaratıcı ve biricik bir birey olarak gören ilke **hümanizm**dir."
+      ]
+    },
+    {
+      "id": "ut-etk-8",
+      "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+      "altKavram": "etik-ve-yasa",
+      "soru": "I. Kamu hizmetlerinde mesleki yozlaşmayı engellemek\nII. Eğitim süreçlerinde öğretmenlerin okul yöneticilerine karşı itaatini sağlamak\nIII. Kamu hizmetlerinde nezaketi ve saygıyı esas almak\nIV. Eğitim yöneticilerini hesap verebilir düzeye getirmek\nHangisi kamu hizmetlerindeki etik yönetmeliklerin amaçları arasında **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 16, "basiliSayfa": 526, "pdfSayfa": 511 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yalnız II" },
+        { "metin": "II ve IV", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "Yalnız IV", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "III ve IV", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "I, II ve III", "yanilgi": "etik-yasa-ozdeslik" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Etik yönetmelikler yöneticilere körü körüne itaati değil; yozlaşmayı önlemeyi, nezaket/saygıyı ve hesap verebilirliği amaçlar."
+      ]
+    },
+    {
+      "id": "ut-etk-9",
+      "konuId": "etk-okul-yonetimi-ve-etik-disi",
+      "altKavram": "etik-disi-davranislar",
+      "soru": "Üniversitede dekan olan Fatih Bey'in, çok çalışan ve görevini iyi yapan Osman Bey'i sürekli eleştirerek mesleğinden soğutması ve güven kaybına yol açması hangi etik dışı davranıştan kaynaklanır?",
+      "kaynak": { "kod": "SB", "test": "Etik T1", "soruNo": 7, "basiliSayfa": 79, "pdfSayfa": 77 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kayırma", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Ayrımcılık", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Yıldırma" },
+        { "metin": "Sömürü", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "İhmal", "yanilgi": "mobbing-ihmal-diger" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Sürekli eleştiriyle çalışanı yıldırma, soğutma ve güven kaybına uğratma **yıldırma (mobbing)** davranışıdır."
+      ]
+    },
+    {
+      "id": "ut-etk-10",
+      "konuId": "etk-okul-yonetimi-ve-etik-disi",
+      "altKavram": "etik-disi-davranislar",
+      "soru": "Aşağıdaki etik dışı davranışlardan hangisi psikolojik faktörlere bağlı **değildir**?",
+      "kaynak": { "kod": "SB", "test": "Etik T2", "soruNo": 12, "basiliSayfa": 81, "pdfSayfa": 79 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yıldırma", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Bencillik", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Yolsuzluk" },
+        { "metin": "İşkence", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Baskı", "yanilgi": "mobbing-ihmal-diger" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "**Yolsuzluk**, maddi veya siyasi menfaat karşılığında yetkinin hukuk dışı kullanımı olup psikolojik faktörden çok çıkar ve güç ilişkisine dayanır."
+      ]
+    },
+    {
+      "id": "ut-etk-11",
+      "konuId": "etk-okul-yonetimi-ve-etik-disi",
+      "altKavram": "rusvet-zimmet-yolsuzluk",
+      "soru": "Aşağıdaki etik dışı davranış ve kavram eşleştirmelerinden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "SB", "test": "Etik T3", "soruNo": 4, "basiliSayfa": 82, "pdfSayfa": 80 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğretmenin öğrenciye fatura ödetmesi – Sömürü", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Kendi arkadaşı olan öğretmene nöbet yazmaması – Ayrımcılık" },
+        { "metin": "Öğretmenin kendi dersini zorla istediği güne koydurmaya çalışması – Bencillik", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Bir velinin çocuğunu dersten geçirmesi için hediye teklif etmesi – Rüşvet", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Müdürün bir öğretmeni sürekli küçük düşürmesi – Yıldırma", "yanilgi": "mobbing-ihmal-diger" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yakın arkadaşı olan öğretmene ayrıcalık tanıyıp nöbet yazmamak ayrımcılık değil **kayırma**dır."
+      ]
+    },
+    {
+      "id": "ut-etk-12",
+      "konuId": "etk-okul-yonetimi-ve-etik-disi",
+      "altKavram": "rusvet-zimmet-yolsuzluk",
+      "soru": "Kitaba göre **zimmet** ile **rüşvet** arasındaki en temel fark aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 519, "pdfSayfa": 504 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Zimmette alıcı ve vericinin bulunmaması" },
+        { "metin": "Zimmetin yalnızca manevi çıkar içermesi", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Rüşvetin yolsuzluk sayılmaması", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Zimmetin bir tür mobbing olması", "yanilgi": "mobbing-ihmal-diger" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitap s. 519'da açıkça belirtildiği gibi zimmet bir yolsuzluktur ve rüşvetten farkı **bir alıcı ve vericinin olmaması**dır."
+      ]
+    }
+  ]
+}

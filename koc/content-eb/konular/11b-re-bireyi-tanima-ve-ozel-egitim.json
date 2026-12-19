@@ -1,0 +1,311 @@
+{
+  "id": "re-bireyi-tanima-ve-ozel-egitim",
+  "dersId": "rehberlik-ve-ozel-egitim",
+  "sira": 2,
+  "ad": "Mesleki Rehberlik Kuramları, Bireyi Tanıma ve Özel Eğitim",
+  "onkosullar": ["re-rehberlik-ilkeleri-ve-hizmetleri"],
+  "ozet": "Mesleki rehberlikte Ginzberg (geri dönülmez süreç: fantezi, geçici seçim, gerçekçi) ve Super (benlik algısı: büyüme, araştırma, yerleşme, koruma, çöküş) gelişimsel; Holland (6 kişilik tipi) tipoloji; Roe ise ihtiyaç ve anne-baba tutumları odaklıdır.\nBireyi tanıma teknikleri test teknikleri (maksimum performans: yetenek, başarı; davranış testleri: kişilik, ilgi, tutum) ve test dışı teknikler (gözlem, derecelendirme ölçekleri, anekdot, olay incelemesi, bibliyoterapi) olarak ayrılır. Yetenek, ilgi ve kişilik testlerini sadece uzmanlar uygulayıp yorumlar.\nÖzel eğitimde erken başlama, BEP, aile katılımı ve akranlardan ayırmama (kaynaştırma) esastır. İl düzeyinde koordinasyonu özel eğitim ve PDR hizmetleri birimi, tanılamayı ve ortam önerisini RAM, okul içi uygulamayı PDR servisi yürütür.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "491-493", "pdfSayfa": "479-481" },
+    { "kod": "KITAP", "basiliSayfa": "495", "pdfSayfa": "483" }
+  ],
+  "kavramlar": [
+    {
+      "id": "mesleki-gelisim-kuramlari",
+      "ad": "Gelişimsel Mesleki Rehberlik Kuramları",
+      "tanim": "Meslek seçimini zamana yayılan bir süreç olarak ele alan Ginzberg (geri dönülmez süreç) ve Super (benlik algısı odaklı yaşam boyu gelişim) kuramlarıdır.",
+      "karisir": ["tipoloji-ihtiyac-kuramlari"]
+    },
+    {
+      "id": "tipoloji-ihtiyac-kuramlari",
+      "ad": "Tipoloji ve İhtiyaç Kuramları (Holland, Roe)",
+      "tanim": "Holland belirli kişilik tiplerini (6 tip) mesleklerle eşleştirirken gelişimsel değildir; Roe ihtiyaç hiyerarşisi ve anne-baba tutumlarının meslek seçimine etkisini vurgular.",
+      "karisir": ["mesleki-gelisim-kuramlari"]
+    },
+    {
+      "id": "test-teknikleri",
+      "ad": "Bireyi Tanımada Test Teknikleri",
+      "tanim": "Maksimum performans testleri (yetenek ve standart/öğretmen yapımı başarı testleri) ile davranış testlerinden (kişilik, ilgi envanterleri, tutum testleri) oluşan ölçme araçlarıdır.",
+      "karisir": ["test-disi-teknikler"]
+    },
+    {
+      "id": "test-disi-teknikler",
+      "ad": "Bireyi Tanımada Test Dışı Teknikler",
+      "tanim": "Gözlem, derecelendirme ölçekleri, anekdot (vaka kaydı), olay (vaka) incelemesi ve bibliyoterapiden oluşan gözlem/kayıt ve anlatım odaklı tanıma teknikleridir.",
+      "karisir": ["test-teknikleri"]
+    },
+    {
+      "id": "ozel-egitim-yapilanma",
+      "ad": "Özel Eğitim İlkeleri ve Kurumsal Yapılanma",
+      "tanim": "Erken başlama, BEP, kaynaştırma ve aile katılımı ilkeleri doğrultusunda il birimi, Rehberlik ve Araştırma Merkezleri (RAM) ve okul PDR servisleri tarafından yürütülen özel eğitim sistemidir."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Mesleki Rehberlik Kuramları: Ginzberg, Super, Holland ve Roe",
+      "metin": "Kitap dört temel mesleki rehberlik kuramını öne çıkarır. **Ginzberg** ve **Super** süreci vurgulayan gelişimsel kuramlardır; **Holland** gelişim kuramcısı olmayıp kişilik tipleriyle meslekleri eşleştirir; **Roe** ise ihtiyaçların doyumu ve anne-baba tutumları üzerinde durur.",
+      "tablo": {
+        "basliklar": ["Kuram / Kuramcı", "Ana Fikir", "Dönemler / Tipler"],
+        "satirlar": [
+          ["Ginzberg", "Süreçtir ve geri dönülmezdir", "Fantezi (5-11) · Geçici seçim (11-17: İlgi, Yetenek, Değer, Geçiş) · Gerçekçi (17-23: Keşfetme, Billurlaşma, Belirleme)"],
+          ["Super", "Kişinin 'Benlik Algısı' ile ilgilidir", "Büyüme (0-14) · Araştırma (14-24: Deneme 14-17, Sınama ve İzleme 22-24) · Yerleşme (22-44) · Koruma (45-64) · Çöküş (65+)"],
+          ["Holland", "Tipoloji (gelişim kuramcısı değil)", "Gerçekçi, Araştırıcı, Artistik, Sosyal, Girişimci, Geleneksel"],
+          ["Roe", "İhtiyaçlar ve anne-baba tutumları", "Maslow'dan esinlenmiştir; bilme, anlama ve estetik ihtiyaçlara yer verir"]
+        ]
+      },
+      "uyari": "Kitapta Super'in Araştırma evresi (14-24) içinde 17-22 yaş aralığı eksiktir ve 22-24 aralığı Yerleşme evresi (22-44) ile çakışır. Roe bölümünde 'Moslow' yazım hatası vardır ve bilme-anlama-estetik ihtiyaçların kendini gerçekleştirmeden 'sonra' konduğu ifadesi standart hiyerarşiden farklıdır."
+    },
+    {
+      "baslik": "Bireyi Tanıma Teknikleri: Test ve Test Dışı Teknikler",
+      "metin": "Bireyin ilgi, yetenek, başarı ve kişilik özelliklerini nesnel biçimde saptamak için iki ana gruptaki tekniklerden yararlanılır. Test teknikleri kendi içinde **maksimum performans** ve **davranış** testleri diye ayrılır.",
+      "tablo": {
+        "basliklar": ["Kategori", "Alt Gruplar / Teknikler"],
+        "satirlar": [
+          ["Maksimum Performans Testleri", "1) Yetenek testleri · 2) Başarı testleri (standart ve öğretmen yapımı)"],
+          ["Davranış Testleri", "Kişilik testleri · İlgi envanterleri · Tutum testleri"],
+          ["Test Dışı Teknikler", "Gözlem · Derecelendirme ölçekleri · Anekdot (vaka kaydı) · Olay (vaka) incelemesi · Bibliyoterapi"]
+        ]
+      },
+      "uyari": "**Yetenek, İlgi ve Kişilik Testlerini sadece uzmanlar uygulayıp yorumlayabilir.**",
+      "ornek": "Bir rehber öğretmenin 9. sınıflara akademik benlik kavramı ölçeği uygulayarak seçmeli ders/alan belirlemelerine yardım etmesi, bireyi tanıma tekniğiyle **yöneltici** işlevi yerine getirmektir."
+    },
+    {
+      "baslik": "Özel Eğitimin Temel İlkeleri, Tanılama ve Uygulama Ortamları",
+      "metin": "Özel eğitimin **9 temel ilkesi** vardır: (1) İlgi, istek, yeterlilik ve yetenekler doğrultusunda hizmetten yararlanma, (2) **erken başlamak**, (3) sosyal-fiziksel çevreden mümkün olduğunca ayırmama, (4) amaç-muhteva-öğretim uyarlamalarıyla akranlarla birlikte eğitime öncelik verme, (5) kesintisiz rehabilitasyon için kurumlarla işbirliği, (6) **Bireyselleştirilmiş Eğitim Planı (BEP)** geliştirme ve uygulama, (7) **ailelerin her boyuta aktif katılımı**, (8) özel eğitim gerektiren bireylerin örgütlerinin görüşlerine önem verme, (9) toplumla etkileşim ve karşılıklı uyum.\n**Tanılama–Değerlendirme–Yerleştirme:** Her aşamada eğitsel performans ve gelişim alanları değerlendirilir, en uygun eğitim ortamına karar verilir ve ailenin görüşü alınarak katılımı sağlanır. **Erken çocukluk dönemi eğitimi** ailenin bilgilendirilmesi ve desteklenmesi temeline dayalı olarak evde ve kurumlarda yürütülür.",
+      "tablo": {
+        "basliklar": ["Uygulama Türü", "Temel Özellik"],
+        "satirlar": [
+          ["Kaynaştırma", "BEP doğrultusunda akranlarla birlikte her tür ve kademedeki genel okul/kurumlarda uygun yöntem ve tekniklerle eğitim"],
+          ["Özel Eğitim Okullarında Eğitim", "Benzer yetersizlikleri olan akranlarla ayrı okul veya kurumlarda, uygun kaynaştırma modelleriyle eğitim"]
+        ]
+      }
+    },
+    {
+      "baslik": "Özel Eğitim ve Rehberlikte Kurumsal Yapılanma",
+      "metin": "Özel eğitim ve rehberlik hizmetleri il, ilçe/bölge ve okul düzeyinde birbiriyle koordineli üç temel yapı üzerinden yürütülür. Okul servisleri, kendi bölgelerindeki RAM ve diğer ilgili kurumlarla işbirliği içinde çalışır.",
+      "tablo": {
+        "basliklar": ["Birim / Kurum", "Düzeyi", "Temel Görevi"],
+        "satirlar": [
+          ["Özel Eğitim, Rehberlik ve PDR Hizmetleri Birimi", "İl (İl MEM'e bağlı; müdür yrd./şube müdürü başkanlığında)", "İl düzeyinde düzenleme, koordineli yürütme, izleme ve değerlendirme"],
+          ["Rehberlik ve Araştırma Merkezi (RAM)", "Merkez ve nüfus/potansiyele göre ilçeler", "Okul PDR hizmetlerinin verimli yürütülmesini destekleme; özel eğitim gerektiren bireyleri inceleme, tanılama, en uygun eğitim ortamını önerme ve PDR sunma"],
+          ["PDR Hizmetleri Servisi", "Örgün ve yaygın eğitim kurumları (okul)", "Kurum öğrencilerine ve özel eğitim gerektiren bireylere ihtiyaçlarına göre hizmet sunma; RAM ile işbirliği"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Mesleki gelişimde 'geri dönülmezlik' vurgusu yapıp 11-17 yaş arasını İlgi, Yetenek, Değer ve Geçiş alt basamaklarıyla açıklayan kuramcı kimdir?",
+      "adimlar": [
+        "Gelişimsel mesleki rehberlik kuramcıları kitapta Ginzberg ve Super olarak verilmiştir.",
+        "Super benlik algısını ve yaşam boyu evreleri (0-65+) öne çıkarırken, **Ginzberg** mesleki seçimin geri dönülmez olduğunu vurgular.",
+        "5-11 Fantezi, **11-17 Geçici Seçim (İlgi, Yetenek, Değer, Geçiş)** ve 17-23 Gerçekçi dönem Ginzberg'e aittir."
+      ],
+      "cevap": "Ginzberg"
+    },
+    {
+      "soru": "Bir ilkokul öğrencisinin özel eğitim ihtiyacını resmi olarak inceleyip tanılayan ve yerleştirileceği en uygun eğitim ortamını öneren kurum hangisidir?",
+      "adimlar": [
+        "İl düzeyindeki birim politika, koordinasyon, izleme ve değerlendirme yapar.",
+        "Okuldaki PDR servisi öğrenciye hizmet sunar ve yönlendirme sürecinde bölge kurumuyla işbirliği yapar.",
+        "İnceleme, tanılama ve en uygun eğitim ortamını önerme görevi doğrudan **Rehberlik ve Araştırma Merkezi (RAM)** tarafından yürütülür."
+      ],
+      "cevap": "Rehberlik ve Araştırma Merkezi (RAM)"
+    }
+  ],
+  "ipuclari": [
+    "Bireyi tanıma sorularında **'sadece uzmanlar uygulayıp yorumlar'** kuralını hatırla: **Yetenek, İlgi ve Kişilik** testleri (başarı testleri bu üçlünün dışındadır).",
+    "Kurumsal yapılanmada **'inceleme, tanılama, ortam önerisi' = RAM**; **'il düzeyinde koordinasyon/izleme' = İl birimi**; **'okul içi uygulama' = PDR servisi**dir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "mesleki-kuram-karisikligi",
+      "ad": "Mesleki rehberlik kuramlarını karıştırmak",
+      "neden": "Ginzberg'in evreleri, Super'in benlik algısı, Holland'ın 6 kişilik tipi ve Roe'nun ihtiyaç/anne-baba tutumları birbirine karışıyor.",
+      "hatirlatma": "Ginzberg = geri dönülmez süreç (5-23); Super = benlik algısı (0-65+); Holland = gelişimsel değil, 6 tip; Roe = ihtiyaç + anne-baba tutumları.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["mesleki-gelisim-kuramlari", "tipoloji-ihtiyac-kuramlari"]
+    },
+    {
+      "id": "test-siniflama-hatasi",
+      "ad": "Test ve test dışı teknikleri karıştırmak",
+      "neden": "Derecelendirme ölçeği veya olay incelemesi test sanılıyor ya da kişilik/ilgi/tutum testleri maksimum performans testi grubuna konuyor.",
+      "hatirlatma": "Maksimum performans = yetenek ve başarı; davranış testi = kişilik, ilgi, tutum; test dışı = gözlem, derecelendirme ölçeği, anekdot, olay incelemesi, bibliyoterapi.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["test-teknikleri", "test-disi-teknikler"]
+    },
+    {
+      "id": "uzmanlik-kurali-ihlali",
+      "ad": "Uzman gerektiren testleri yanlış belirlemek",
+      "neden": "Öğretmen yapımı başarı testlerinin de yalnızca uzmanlarca uygulanacağı veya ilgi/kişilik testlerini herkesin yorumlayabileceği sanılıyor.",
+      "hatirlatma": "Kitap notuna göre **yetenek, ilgi ve kişilik testlerini sadece uzmanlar** uygulayıp yorumlayabilir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["test-teknikleri"]
+    },
+    {
+      "id": "kaynastirma-ayri-okul-karisikligi",
+      "ad": "Kaynaştırma ile özel eğitim okulu uygulamasını karıştırmak",
+      "neden": "BEP'in yalnızca ayrı özel eğitim okullarında uygulandığı veya kaynaştırmanın akranlardan ayrı yapıldığı düşünülüyor.",
+      "hatirlatma": "Kaynaştırma BEP doğrultusunda **akranlarla birlikte** genel okul/kurumlardadır; özel eğitim okulları ise **benzer yetersizliği olan akranlarla ayrı** okul/kurumlardadır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["ozel-egitim-yapilanma"]
+    },
+    {
+      "id": "kurum-gorev-karisikligi",
+      "ad": "İl birimi, RAM ve okul PDR servisinin görevlerini karıştırmak",
+      "neden": "Üç yapının da özel eğitim ve rehberlik alanında çalışması nedeniyle tanılama ve koordinasyon yetkileri karıştırılıyor.",
+      "hatirlatma": "İl MEM birimi = koordinasyon/izleme/değerlendirme; RAM = inceleme, tanılama, ortam önerme; Okul PDR servisi = kurum içi doğrudan hizmet.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["ozel-egitim-yapilanma"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "re2-al-1",
+      "rol": "alistirma",
+      "altKavram": "tipoloji-ihtiyac-kuramlari",
+      "soru": "Gelişim kuramcısı olmayıp belirli kişilik tiplerini (gerçekçi, araştırıcı, artistik, sosyal, girişimci, geleneksel) belirli mesleklerle ilişkilendiren kuramcı kimdir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Ginzberg", "yanilgi": "mesleki-kuram-karisikligi" },
+        { "metin": "Super", "yanilgi": "mesleki-kuram-karisikligi" },
+        { "metin": "Holland" },
+        { "metin": "Roe", "yanilgi": "mesleki-kuram-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Altı kişilik tipini (gerçekçi, araştırıcı, artistik, sosyal, girişimci, geleneksel) mesleklerle eşleştiren tipoloji kuramı **Holland**'a aittir."
+      ]
+    },
+    {
+      "id": "re2-al-2",
+      "rol": "alistirma",
+      "altKavram": "test-teknikleri",
+      "soru": "Aşağıdakilerden hangisi bireyi tanıma teknikleri içinde **maksimum performans testleri** grubunda yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yetenek testleri ve başarı testleri" },
+        { "metin": "Kişilik testleri ve ilgi envanterleri", "yanilgi": "test-siniflama-hatasi" },
+        { "metin": "Tutum testleri ve kişilik testleri", "yanilgi": "test-siniflama-hatasi" },
+        { "metin": "Derecelendirme ölçekleri ve anekdot", "yanilgi": "test-siniflama-hatasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitap tablosuna göre maksimum performans testleri **yetenek testleri** ile (standart ve öğretmen yapımı) **başarı testlerinden** oluşur."
+      ]
+    },
+    {
+      "id": "re2-al-3",
+      "rol": "alistirma",
+      "altKavram": "ozel-egitim-yapilanma",
+      "soru": "Özel eğitim gerektiren bireylerin hazırlanan **BEP** doğrultusunda **akranları ile birlikte** her tür ve kademedeki okul ve kurumlarda uygun yöntem ve tekniklerle eğitilmesine ne ad verilir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 493, "pdfSayfa": 481 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kaynaştırma" },
+        { "metin": "Özel eğitim okullarında eğitim", "yanilgi": "kaynastirma-ayri-okul-karisikligi" },
+        { "metin": "Erken çocukluk dönemi eğitimi", "yanilgi": "kaynastirma-ayri-okul-karisikligi" },
+        { "metin": "İl düzeyinde koordinasyon hizmeti", "yanilgi": "kurum-gorev-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Özel eğitim gerektiren öğrencilerin akranlarıyla birlikte genel eğitim kurumlarında BEP ile desteklenerek eğitilmesi **kaynaştırma** uygulamasıdır."
+      ]
+    },
+    {
+      "id": "re2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "test-teknikleri",
+      "soru": "9. sınıf öğrencilerine akademik benlik kavramı ölçeği uygulayarak ertesi yıl hangi alanda seçmeli ders alacaklarını isabetli biçimde belirlemelerine çalışan rehber öğretmen, bu bireyi tanıma tekniğiyle rehberliğin hangi işlevini yerine getirmektedir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 495, "pdfSayfa": 483 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Uyum sağlayıcı", "yanilgi": "kurum-gorev-karisikligi" },
+        { "metin": "Çare bulucu", "yanilgi": "kurum-gorev-karisikligi" },
+        { "metin": "Yöneltici" },
+        { "metin": "Sevk", "yanilgi": "kurum-gorev-karisikligi" },
+        { "metin": "Ayarlayıcı", "yanilgi": "kurum-gorev-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğrencinin bireyi tanıma tekniği sonuçlarına göre alan ve seçmeli derslere karar vermesine yardım etmek **yöneltici** işlevdir."
+      ]
+    },
+    {
+      "id": "re2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "mesleki-gelisim-kuramlari",
+      "soru": "Ginzberg'in mesleki gelişim kuramında **geçici seçim dönemi (11-17 yaş)** hangi dört alt evreden oluşur?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 491, "pdfSayfa": 479 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Keşfetme – Billurlaşma – Belirleme – Çöküş", "yanilgi": "mesleki-kuram-karisikligi" },
+        { "metin": "İlgi – Yetenek – Değer – Geçiş" },
+        { "metin": "Büyüme – Araştırma – Yerleşme – Koruma", "yanilgi": "mesleki-kuram-karisikligi" },
+        { "metin": "Gerçekçi – Araştırıcı – Artistik – Sosyal", "yanilgi": "mesleki-kuram-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Ginzberg'de 11-17 yaş arasındaki geçici seçim dönemi sırasıyla **İlgi, Yetenek, Değer ve Geçiş** alt basamaklarını içerir."
+      ]
+    },
+    {
+      "id": "re2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "test-teknikleri",
+      "soru": "Kitaptaki bireyi tanıma teknikleri notuna göre **sadece uzmanların** uygulayıp yorumlayabileceği üç araç grubu aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yetenek, İlgi ve Kişilik testleri" },
+        { "metin": "Öğretmen yapımı başarı testleri, Gözlem ve Anekdot", "yanilgi": "uzmanlik-kurali-ihlali" },
+        { "metin": "Başarı, Tutum ve Derecelendirme ölçekleri", "yanilgi": "uzmanlik-kurali-ihlali" },
+        { "metin": "Gözlem, Olay incelemesi ve Bibliyoterapi", "yanilgi": "test-siniflama-hatasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "s. 492'deki özel nota göre **yetenek, ilgi ve kişilik testlerini** yalnızca uzmanlar uygulayıp yorumlayabilir."
+      ]
+    },
+    {
+      "id": "re2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "test-disi-teknikler",
+      "soru": "Aşağıdakilerden hangisi bireyi tanımada **test dışı teknikler** arasında yer almaz?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Anekdot (vaka kaydı)", "yanilgi": "test-siniflama-hatasi" },
+        { "metin": "Bibliyoterapi", "yanilgi": "test-siniflama-hatasi" },
+        { "metin": "Olay (vaka) incelemesi", "yanilgi": "test-siniflama-hatasi" },
+        { "metin": "Tutum testleri" },
+        { "metin": "Derecelendirme ölçekleri", "yanilgi": "test-siniflama-hatasi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "**Tutum testleri**, test teknikleri altında (davranış testleri grubunda) yer alır. Diğer dört seçenek test dışı tekniktir."
+      ]
+    },
+    {
+      "id": "re2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "ozel-egitim-yapilanma",
+      "soru": "Okullardaki PDR hizmetlerinin verimli yürütülmesine katkı sağlamanın yanında, özel eğitim gerektiren bireyleri inceleyen, tanılayan ve yerleştirilebilecekleri en uygun eğitim ortamını öneren kurum hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 493, "pdfSayfa": 481 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Rehberlik ve Araştırma Merkezi (RAM)" },
+        { "metin": "Okul PDR hizmetleri servisi", "yanilgi": "kurum-gorev-karisikligi" },
+        { "metin": "İl özel eğitim ve PDR hizmetleri birimi", "yanilgi": "kurum-gorev-karisikligi" },
+        { "metin": "Özel eğitim okulu yönetimi", "yanilgi": "kaynastirma-ayri-okul-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Özel eğitim gerektiren bireylerin incelenmesi, tanılanması ve en uygun eğitim ortamının önerilmesi **RAM**'ın temel görevidir."
+      ]
+    }
+  ]
+}

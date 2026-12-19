@@ -1,0 +1,193 @@
+{
+  "id": "ut-egitimde-program-gelistirme",
+  "dersId": "egitimde-program-gelistirme",
+  "ad": "Eğitimde Program Geliştirme — Ünite Sonu Testi",
+  "aciklama": "Programın ögeleri, plan çeşitleri, Posner program türleri, kübik program, program nitelikleri, tasarım yaklaşımları ve Tyler–Taba modellerinden derlenmiş 10 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-pg-1",
+      "konuId": "pg-program-turleri-ve-ogeleri",
+      "altKavram": "posner-program-turleri",
+      "soru": "Bir öğretmen, öğrencilerin milli duygularını geliştirmek amacıyla resim yarışması düzenlemiştir. Bu uygulama Posner'in program türlerinden hangisine en uygundur?",
+      "kaynak": { "kod": "KITAP", "test": "Ö4", "soruNo": 4, "basiliSayfa": 244, "pdfSayfa": 241 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 241 örnek soru cevabı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Resmi", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "İşevuruk", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "İhmal edilen", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Ekstra" },
+        { "metin": "Örtük", "yanilgi": "ortuk-ekstra-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Resmi program dışında yer alan ancak öğretmen tarafından **planlı** olarak uygulanan sanatsal, sosyal, kültürel ve sportif etkinlikler **destekleyici (ekstra) program** kapsamındadır."
+      ]
+    },
+    {
+      "id": "ut-pg-2",
+      "konuId": "pg-program-turleri-ve-ogeleri",
+      "altKavram": "program-nitelikleri",
+      "soru": "Güneydoğu bölgesinde bir köyde öğretmenlik yapan Hüseyin, bölge ve köy özelliklerini dikkate alarak öğretim programlarının içeriğine ek uygulamalar eklemiş ve zümre toplantısında bu eklemeler kabul görmüştür. Bu uygulama eğitim programının aşağıdaki özelliklerinden hangisi ile daha çok ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö6", "soruNo": 6, "basiliSayfa": 245, "pdfSayfa": 242 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 242 örnek soru cevabı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bilimsellik", "yanilgi": "nitelik-karisikligi" },
+        { "metin": "Süreklilik", "yanilgi": "nitelik-karisikligi" },
+        { "metin": "Amaca uygunluk", "yanilgi": "nitelik-karisikligi" },
+        { "metin": "Ekonomiklik", "yanilgi": "nitelik-karisikligi" },
+        { "metin": "Esneklik" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Programın bireysel ihtiyaçlara, öğrenme hızlarına ve yerel koşullara göre uyarlanabilmesi **esneklik (elastiki)** özelliğidir."
+      ]
+    },
+    {
+      "id": "ut-pg-3",
+      "konuId": "pg-program-turleri-ve-ogeleri",
+      "altKavram": "posner-program-turleri",
+      "soru": "Türkiye'de Milli Eğitim Bakanlığı'na bağlı olarak müfredatın belirlenmesinde, eğitim politikalarının geliştirilmesinde görev alan ve resmi programı hazırlayan kurul aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 243, "pdfSayfa": 240 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Talim ve Terbiye Kurulu (TTK)" },
+        { "metin": "Zümre öğretmenler kurulu", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Okul aile birliği", "yanilgi": "oge-kurum-karisikligi" },
+        { "metin": "Sınıf rehberlik kurulu", "yanilgi": "plan-turu-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ülkemizde resmi programı hazırlayan ve müfredat kararlarında önemli rol oynayan MEB'e bağlı kurul **Talim ve Terbiye Kurulu (TTK)**dur."
+      ]
+    },
+    {
+      "id": "ut-pg-4",
+      "konuId": "pg-program-turleri-ve-ogeleri",
+      "altKavram": "program-plan-cesitleri",
+      "soru": "Aşağıdakilerden hangisi **ünitelendirilmiş yıllık planın** bölümlerinden biri **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 241, "pdfSayfa": 238 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Ünite adı ve öğrenme hedefleri", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "İçerik ve eğitim yöntemleri", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Zaman çizelgesi ve değerlendirme yöntemleri", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Okulun resmi olmayan örtük kuralları" },
+        { "metin": "Kaynaklar ve materyaller", "yanilgi": "plan-turu-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ünitelendirilmiş yıllık planın 7 bölümü: ünite adı, öğrenme hedefleri, içerik, eğitim yöntemleri, değerlendirme yöntemleri, zaman çizelgesi, kaynaklar ve materyallerdir.",
+        "Örtük kurallar yazılı olmayan örtük programın unsurudur."
+      ]
+    },
+    {
+      "id": "ut-pg-5",
+      "konuId": "pg-program-turleri-ve-ogeleri",
+      "altKavram": "kubik-program",
+      "soru": "Wragg'ın geliştirdiği **Kübik Program**da kültür, kişisel gelişim, sosyal yeterlikler ve estetik gibi ders programlarının karşısında yer alan sorunlar ve etki alanı hangi boyutta ele alınır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 244, "pdfSayfa": 241 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "1. Boyut (Yükseklik)", "yanilgi": "surec-urun-ve-boyut-karisikligi" },
+        { "metin": "2. Boyut (Genişlik)" },
+        { "metin": "3. Boyut (Derinlik)", "yanilgi": "surec-urun-ve-boyut-karisikligi" },
+        { "metin": "Örtük boyut", "yanilgi": "ortuk-ekstra-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kübik programda 1. boyut (yükseklik) ana disiplinler, **2. boyut (genişlik)** kültür, kişisel gelişim, sosyal yeterlikler ve estetik gibi etki alanları, 3. boyut (derinlik) ise öğrenme-öğretme yöntemleri ve stilleridir."
+      ]
+    },
+    {
+      "id": "ut-pg-6",
+      "konuId": "pg-tasarim-ihtiyac-ve-surec",
+      "altKavram": "konu-merkezli-tasarim",
+      "soru": "Konu merkezli tasarımlardan hangisi her konunun ayrı düşünme yollarıyla ve farklı yöntemlerle işlenerek öğrencinin eleştirel düşünme, problem çözme ve karar verme stratejilerini öğrenmesini hedefler?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Konu tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Disiplin (ders) tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Geniş alan tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Korelasyon tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Süreç tasarımı" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Konuların ayrı düşünme yolları ve farklı yöntemlerle işlenerek eleştirel düşünme, problem çözme ve karar verme becerilerini öne çıkaran alt tasarım **süreç tasarımı**dır."
+      ]
+    },
+    {
+      "id": "ut-pg-7",
+      "konuId": "pg-tasarim-ihtiyac-ve-surec",
+      "altKavram": "ogrenen-merkezli-tasarim",
+      "soru": "Geleneksel eğitim sistemini eleştiren, Pestalozzi gibi eğitimcilerin görüşlerinden etkilenen ve özellikle öğrencinin doğasına uygun bireysel gelişim ile özgürlük üzerinde duran tasarım aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yaşantı merkezli tasarım", "yanilgi": "ogrenen-alt-tasarim-karisikligi" },
+        { "metin": "Radikal (romantik) tasarım" },
+        { "metin": "Hümanistik (insancıl) tasarım", "yanilgi": "ogrenen-alt-tasarim-karisikligi" },
+        { "metin": "Disiplin tasarımı", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Geleneksel okulun yapısal kısıtlamalarını sorgulayıp Pestalozzi'nin etkisiyle doğaya uygun gelişim ve özgürlüğü savunan yaklaşım **radikal (romantik) tasarım**dır."
+      ]
+    },
+    {
+      "id": "ut-pg-8",
+      "konuId": "pg-tasarim-ihtiyac-ve-surec",
+      "altKavram": "ogrenen-merkezli-tasarim",
+      "soru": "Davranışçılığa karşı bir duruş sergileyen; bireyin kendini gerçekleştirme potansiyelini, içsel özelliklerini, duygularını ve düşüncelerini ön planda tutan öğrenen merkezli tasarım aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Hümanistik (insancıl) tasarım" },
+        { "metin": "Konu tasarımı", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Yaşantı merkezli tasarım", "yanilgi": "ogrenen-alt-tasarim-karisikligi" },
+        { "metin": "Çekirdek (core) tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kendini gerçekleştirme, içsel özellikler, duygu ve düşünceleri vurgulayıp davranışçılığa karşı duran yaklaşım **hümanistik (insancıl) tasarım**dır."
+      ]
+    },
+    {
+      "id": "ut-pg-9",
+      "konuId": "pg-tasarim-ihtiyac-ve-surec",
+      "altKavram": "sorun-merkezli-tasarim",
+      "soru": "Sorun merkezli tasarımlar kapsamında, öğrencilerin kazanması gereken temel bilgi, beceri ve değerlerin temelini oluşturan ve bir programın temel yapı taşlarını ifade eden tasarım aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yaşam şartları tasarımı", "yanilgi": "sorun-alt-tasarim-karisikligi" },
+        { "metin": "Çekirdek (core) tasarım" },
+        { "metin": "Toplumsal sorunlar yeniden kurmacılık", "yanilgi": "sorun-alt-tasarim-karisikligi" },
+        { "metin": "Korelasyon tasarımı", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğrencilerin kazanması gereken temel bilgi, beceri ve değerlerin temelini oluşturan sorun merkezli tasarım **çekirdek (core) tasarım**dır."
+      ]
+    },
+    {
+      "id": "ut-pg-10",
+      "konuId": "pg-tasarim-ihtiyac-ve-surec",
+      "altKavram": "taba-yaklasimi",
+      "soru": "Hem merkezi bir hedef odaklılığı hem de öğretmen ve öğrencilerin aktif biçimde sürece dâhil olduğu katılımcı bir tasarım anlayışını birleştiren model aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Tyler–Taba Modeli" },
+        { "metin": "Yalnızca Tyler'ın yaklaşımı", "yanilgi": "tyler-taba-karisikligi" },
+        { "metin": "Yalnızca Taba'nın yaklaşımı", "yanilgi": "tyler-taba-karisikligi" },
+        { "metin": "Konu merkezli tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Tyler'ın merkezi hedef odaklı yaklaşımı ile Taba'nın katılımcı, alt düzeyden yukarıya yaklaşımını birleştiren sentez **Tyler–Taba Modeli**dir."
+      ]
+    }
+  ]
+}

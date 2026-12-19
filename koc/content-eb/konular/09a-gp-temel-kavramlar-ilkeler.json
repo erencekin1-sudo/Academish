@@ -1,0 +1,231 @@
+{
+  "id": "gp-temel-kavramlar-ilkeler",
+  "dersId": "gelisim-psikolojisi",
+  "sira": 1,
+  "ad": "Gelişimin Temel Kavramları, Faktörleri ve İlkeleri",
+  "onkosullar": [],
+  "ozet": "Büyüme niceliksel artıştır (boy, kilo); olgunlaşma kalıtımsal programa bağlı biyolojik nitel değişimdir ve öğrenmenin ön koşuludur.\nHazırbulunuşluk; olgunlaşma + ön bilgi + istek/tutum + sağlık bütününü kapsar.\nKalıtım (genotip) potansiyel sınırlarını çizer; çevre etkileşimiyle gözlenen hâl fenotiptir.\nGelişimin temel ilkeleri: bütünlük, süreklilik/aşamalı sıra, yordanabilirlik (baştan ayağa, içten dışa, genelden özele), kalıtım–çevre etkileşimi, bireysel farklılık, kritik dönem ve nöbetleşe ilerleme.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "435-440", "pdfSayfa": "427-432" },
+    { "kod": "SB", "basiliSayfa": "21", "pdfSayfa": "19" }
+  ],
+  "kavramlar": [
+    {
+      "id": "buyume",
+      "ad": "Büyüme",
+      "tanim": "Boy, kilo, hacim ve organlarda görülen niceliksel (sayısal) artıştır. Yaklaşık ergenlik sonuna (~22 yaş) kadar sürer; yetişkinlikte kilo alma büyüme sayılmaz.",
+      "karisir": ["olgunlasma"]
+    },
+    {
+      "id": "olgunlasma",
+      "ad": "Olgunlaşma",
+      "tanim": "Kalıtımsal plana göre öğrenme ve deneyimden büyük ölçüde bağımsız gerçekleşen biyolojik nitel değişimdir (sinir-kas sistemi). Öğrenmenin ön koşuludur.",
+      "karisir": ["buyume", "hazirbulunusluk"]
+    },
+    {
+      "id": "hazirbulunusluk",
+      "ad": "Hazırbulunuşluk",
+      "tanim": "Bir öğrenme için biyolojik olgunlaşma, ön koşul bilgi, ilgi/istek/tutum ve sağlık açısından hazır olma durumudur.",
+      "karisir": ["olgunlasma"]
+    },
+    {
+      "id": "kritik-donem",
+      "ad": "Kritik Dönem",
+      "tanim": "Belirli gelişim alanlarında çevresel uyaranlara duyarlılığın en yüksek olduğu zaman aralığıdır; bu sürede destek verilmezse ileride telafisi zorlaşır."
+    },
+    {
+      "id": "genotip-fenotip",
+      "ad": "Genotip ve Fenotip",
+      "tanim": "Genotip doğuştan gelen genetik potansiyeldir; fenotip bu potansiyelin çevre ve yaşantılarla etkileşimi sonucu gözlemlenen hâlidir."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Büyüme, Olgunlaşma, Hazırbulunuşluk ve Öğrenme",
+      "metin": "Gelişim döllenmeden ölüme uzanan düzenli ve ileriye dönük süreçtir; gelişme ise bu sürecin ortaya çıkardığı üründür. Sınavlarda en sık **olgunlaşma** ile **hazırbulunuşluk** karıştırılır: bir beceriyi yapacak kas/sinir düzeyine gelmek olgunlaşmadır; bunu **ön bilgi, istek ve sağlıkla** birlikte hazır hâle getirmek hazırbulunuşluktur.",
+      "tablo": {
+        "basliklar": ["Kavram", "Özelliği", "Örnek"],
+        "satirlar": [
+          ["Büyüme", "Niceliksel (sayısal) artış", "Çocuğun boyunun 120 cm'den 130 cm'ye çıkması"],
+          ["Olgunlaşma", "Biyolojik nitel değişim, öğrenmeden bağımsız", "Makas tutabilecek küçük kas gelişimine ulaşma"],
+          ["Hazırbulunuşluk", "Olgunlaşma + ön bilgi + istek + sağlık", "Çarpma için hem zihnen hazır hem toplamayı biliyor ve istekli olma"],
+          ["Öğrenme", "Yaşantı sonucu kalıcı izli değişim", "Alıştırma yaparak bisiklet sürmeyi öğrenme"]
+        ]
+      },
+      "uyari": "Kitap s. 435 üst kutuda formülün sonu hatalı olarak '= Öğrenme' basılmıştır; içerik bağlamı '= Gelişim / Gelişme'dir."
+    },
+    {
+      "baslik": "Kalıtım, Çevre ve Zaman Faktörleri",
+      "metin": "**Kalıtım (genotip)** potansiyelin alt ve üst sınırını çizer; **çevre ve yaşantılar** bu potansiyelin ne kadarının gerçekleşeceğini belirler (**fenotip**). Ayrıca **kritik dönem** (duyarlı zaman aralığı), **tarihsel zaman** (yaşanan dönemin afet, teknoloji ve olay etkisi) ve **kuşak (bölük) etkisi** (benzer tarihte doğan grupların ortak tutumları) gelişimi biçimlendirir."
+    },
+    {
+      "baslik": "Gelişimin Yedi Temel İlkesi",
+      "metin": "Gelişim **bütündür** (bir alandaki sorun diğerini etkiler), **sürekli ve aşamalıdır** (sıra evrenseldir), **yordanabilir ve yönlüdür** (baştan ayağa, içten dışa, genelden özele), **kalıtım–çevre etkileşiminin ürünüdür**, **bireysel farklılıklar** içerir, **kritik dönemleri** vardır ve **nöbetleşe ilerler** (bir alan hızlanırken diğeri görece yavaşlar).",
+      "tablo": {
+        "basliklar": ["Yönelim İlkesi", "Anlamı"],
+        "satirlar": [
+          ["Baştan ayağa", "Önce baş-boyun, sonra gövde ve bacak kontrolü gelişir."],
+          ["İçten dışa", "Önce merkezî sinir sistemi ve iç organlar, sonra uç bölgeler gelişir."],
+          ["Genelden özele", "Önce büyük kas (kaba motor), sonra küçük kas (ince motor) beceriler gelişir."]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "6 yaşındaki bir çocuk kalem tutabilecek kas düzeyindedir ancak harfleri öğrenmeye karşı isteksiz ve yorgundur. Bu durumda hangi kavram eksiktir?",
+      "adimlar": [
+        "Kas gelişimi tamamlandığı için **olgunlaşma** vardır.",
+        "İstek, tutum ve fizyolojik durum (yorgunluk) **hazırbulunuşluk** bileşenleridir; dolayısıyla hazırbulunuşluk eksiktir."
+      ],
+      "cevap": "Hazırbulunuşluk"
+    },
+    {
+      "soru": "Bebeğin önce kollarını tümüyle savurarak nesneye uzanması, aylar sonra parmaklarıyla küçük bir boncuğu tutabilmesi gelişimin hangi ilkesidir?",
+      "adimlar": [
+        "Kaba motor (büyük kas) hareketten ince motor (küçük kas) harekete geçiş söz konusudur.",
+        "Bu durum **genelden özele** yönelim ilkesidir."
+      ],
+      "cevap": "Gelişim genelden özele ilerler"
+    }
+  ],
+  "ipuclari": [
+    "Salt boy/kilo artışı = büyüme; biyolojik kas/sinir yeterliği = olgunlaşma; olgunlaşma + ön bilgi + istek + sağlık = hazırbulunuşluk.",
+    "Bir alan hızlanırken diğerinin yavaşlaması 'nöbetleşe'; bir alandaki sorunun diğerini etkilemesi 'bütünlük' ilkesidir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "olgunlasma-hazirbulunusluk",
+      "ad": "Olgunlaşma ile hazırbulunuşluğu karıştırmak",
+      "neden": "Ön bilgi ve isteklilik gibi öğrenme öncesi koşullar salt biyolojik olgunlaşma sanılıyor.",
+      "hatirlatma": "Olgunlaşma yalnızca biyolojik (sinir-kas) yeterliktir; hazırbulunuşluk buna ön bilgi, ilgi/tutum ve sağlığı ekler.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["olgunlasma", "hazirbulunusluk"]
+    },
+    {
+      "id": "buyume-olgunlasma",
+      "ad": "Büyüme ile olgunlaşmayı karıştırmak",
+      "neden": "Fiziksel boy/kilo artışıyla işlevsel biyolojik yeterlik aynı şey sanılıyor.",
+      "hatirlatma": "Büyüme sayısal/niceliksel artıştır (boy, kg); olgunlaşma organların görevini yapabilecek niteliksel düzeye gelmesidir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["buyume", "olgunlasma"]
+    },
+    {
+      "id": "yonelim-ilkeleri",
+      "ad": "Baştan ayağa, içten dışa, genelden özele ilkelerini karıştırmak",
+      "neden": "Kaba motor–ince motor geçişi içten dışa ilkesiyle veya baş kontrolü genelden özele ilkesiyle karıştırılıyor.",
+      "hatirlatma": "Baş→ayak = dikey yön; iç organ→parmak/deri = merkez→uç; büyük kas→küçük kas = genelden özele.",
+      "ilgiliAdim": 2
+    }
+  ],
+  "sorular": [
+    {
+      "id": "gp1-al-1",
+      "rol": "alistirma",
+      "altKavram": "hazirbulunusluk",
+      "soru": "Bir öğrencinin yeni bir konuyu öğrenebilmesi için biyolojik olgunluğun yanı sıra gerekli ön bilgilere, ilgiye ve sağlığa sahip olmasını ifade eden kavram hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET T01", "soruNo": 7, "basiliSayfa": 21, "pdfSayfa": 19 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Büyüme", "yanilgi": "buyume-olgunlasma" },
+        { "metin": "Olgunlaşma", "yanilgi": "olgunlasma-hazirbulunusluk" },
+        { "metin": "Hazırbulunuşluk" },
+        { "metin": "Nöbetleşe ilerleme", "yanilgi": "yonelim-ilkeleri" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Olgunlaşma + ön öğrenme + ilgi/tutum + fizyolojik durumun tamamı **hazırbulunuşluk** kavramını oluşturur."
+      ]
+    },
+    {
+      "id": "gp1-al-2",
+      "rol": "alistirma",
+      "altKavram": "buyume",
+      "soru": "30 yaşındaki bir yetişkinin dengesiz beslenme nedeniyle 10 kg alması gelişim psikolojisine göre **büyüme** sayılır mı?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 435, "pdfSayfa": 427 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Evet, her türlü kilo artışı yaşam boyu büyümedir.", "yanilgi": "buyume-olgunlasma" },
+        { "metin": "Hayır, büyüme ergenlik sonuna (~22 yaş) dek sürer; yetişkinlikteki kilo artışı büyüme sayılmaz." },
+        { "metin": "Evet, çünkü yetişkinlikteki kilo artışı olgunlaşmadır.", "yanilgi": "buyume-olgunlasma" },
+        { "metin": "Hayır, çünkü bu hazırbulunuşluk artışını gösterir.", "yanilgi": "olgunlasma-hazirbulunusluk" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitaba göre büyüme döllenmeden ergenlik sonuna (~22 yaş) kadar sürer; yetişkinlikte kilo almak büyüme değildir."
+      ]
+    },
+    {
+      "id": "gp1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "olgunlasma",
+      "soru": "Çevresel uyaranlara en yüksek duyarlılığın görüldüğü ve bu aralıkta destek sağlanmazsa telafisi zor eksiklikler doğuran zaman dilimi hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 438, "pdfSayfa": 430 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kritik dönem" },
+        { "metin": "Genotip", "yanilgi": "buyume-olgunlasma" },
+        { "metin": "Büyüme hızı", "yanilgi": "buyume-olgunlasma" },
+        { "metin": "Hazırbulunuşluk", "yanilgi": "olgunlasma-hazirbulunusluk" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Belirli gelişim alanlarında çevresel etkilere en açık zaman aralığına **kritik dönem** denir."
+      ]
+    },
+    {
+      "id": "gp1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "genotip-fenotip",
+      "soru": "Doğuştan gelen genetik potansiyelin çevre ve yaşantılarla etkileşime girerek dışarıdan gözlenebilir hâle gelmesi aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 437, "pdfSayfa": 429 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Genotip", "yanilgi": "buyume-olgunlasma" },
+        { "metin": "Fenotip" },
+        { "metin": "Olgunlaşma", "yanilgi": "olgunlasma-hazirbulunusluk" },
+        { "metin": "Tarihsel zaman", "yanilgi": "yonelim-ilkeleri" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Genotip kalıtsal potansiyeldir; bunun çevreyle şekillenmiş gözlenebilir görünümü **fenotip**tir."
+      ]
+    },
+    {
+      "id": "gp1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "olgunlasma",
+      "soru": "Bebeğin önce başını ve boynunu tutabilmesi, ardından oturması ve en son yürümesi gelişimin hangi ilkesine örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 439, "pdfSayfa": 431 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Baştan ayağa" },
+        { "metin": "İçten dışa", "yanilgi": "yonelim-ilkeleri" },
+        { "metin": "Genelden özele", "yanilgi": "yonelim-ilkeleri" },
+        { "metin": "Nöbetleşe ilerleme", "yanilgi": "yonelim-ilkeleri" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kontrolün baştan gövdeye ve bacaklara doğru ilerlemesi **baştan ayağa** yönelim ilkesidir."
+      ]
+    },
+    {
+      "id": "gp1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "hazirbulunusluk",
+      "soru": "Bir çocuğun ilk iki yılda bedensel olarak çok hızlı büyürken dil gelişiminin görece yavaş kalması, ardından bedensel hız azalırken dil gelişiminin sıçrama yapması hangi ilkedir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 440, "pdfSayfa": 432 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Gelişim nöbetleşe ilerler." },
+        { "metin": "Gelişim içten dışadır.", "yanilgi": "yonelim-ilkeleri" },
+        { "metin": "Gelişimde büyüme yeterlidir.", "yanilgi": "buyume-olgunlasma" },
+        { "metin": "Gelişim yalnızca kalıtımla belirlenir.", "yanilgi": "olgunlasma-hazirbulunusluk" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bir gelişim alanının hızlandığı dönemde diğerinin görece yavaş seyretmesi **nöbetleşe ilerleme** ilkesidir."
+      ]
+    }
+  ]
+}

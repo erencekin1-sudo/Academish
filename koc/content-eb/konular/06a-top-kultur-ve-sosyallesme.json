@@ -1,0 +1,352 @@
+{
+  "id": "top-kultur-ve-sosyallesme",
+  "dersId": "egitimin-toplumsal-temelleri",
+  "sira": 1,
+  "ad": "Kültür, Toplumsallaşma ve Eğitimin Toplumsal İşlevleri",
+  "onkosullar": [],
+  "ozet": "Sosyoloji (toplumbilim), insanların birbiriyle ilişkilerini bilimsel yöntemle inceler; toplum ise bir arada yaşayan bireylerin oluşturduğu sosyal topluluktur.\nToplumsal yapı birey, sosyal grup, nüfusun fiziki yapı özellikleri, sosyal roller ve normlar-değerler-inançlar ögelerinden oluşur; sosyal ilişkiler işbirliği, rekabet, çatışma ve uzlaşma biçiminde görülür.\nToplumsallaşma doğumdan ölüme dek süren dinamik bir kültür öğrenme sürecidir; makro anlamda kültürü kuşaktan kuşağa aktarır, mikro anlamda kişiliği oluşturur.\nEğitim, sosyal değişmenin hem aracı hem sonucudur; açık işlevleri (sosyalleşme, kültür aktarımı, siyasal, ekonomik, toplumu dönüştürme, bireye yardım) yanında gizli işlevleri (siyasal bütünleşme, eş seçme, çevre-statü kazandırma, erken yaşta çocuk çalıştırmayı engelleme) de vardır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "281-283", "pdfSayfa": "278-280" },
+    { "kod": "SB", "basiliSayfa": "20-24", "pdfSayfa": "18-22" }
+  ],
+  "kavramlar": [
+    {
+      "id": "toplumsal-yapi",
+      "ad": "Toplumsal Yapı",
+      "tanim": "Bireyler, gruplar, etnik topluluklar, statü grupları, sınıflar, toplumsal cinsiyetler ve diğer sosyal kategoriler arasındaki sistematik ilişkiler bütünüdür.",
+      "karisir": ["sosyal-iliski", "sosyal-duzen-ve-degisme"]
+    },
+    {
+      "id": "sosyal-iliski",
+      "ad": "Sosyal İlişki ve Türleri",
+      "tanim": "Bir kişi ya da grubun kendi dışındaki birey ve grupların davranışlarını ve beklentilerini hesaba katarak sürdürdüğü etkileşimdir. İşbirliği, rekabet, çatışma ve uzlaşma olarak dört türde incelenir.",
+      "karisir": ["toplumsal-yapi"]
+    },
+    {
+      "id": "toplumsallasma",
+      "ad": "Toplumsallaşma",
+      "tanim": "Bireyin içinde yaşadığı toplumun ve etkileştiği grupların kültürünü doğumdan ölüme dek öğrenme sürecidir. Değer, tutum ve rollerin kazanılmasını sağlar.",
+      "karisir": ["kultur-ve-ekoloji"]
+    },
+    {
+      "id": "sosyal-duzen-ve-degisme",
+      "ad": "Sosyal Düzen ve Sosyal Değişme",
+      "tanim": "Sosyal düzen, toplumun sürdürülebilirliğini sağlayan norm, kural ve değerler bütünüdür; sosyal değişme ise kültürel, ekonomik, politik ve yapısal dönüşümleri ifade eder.",
+      "karisir": ["toplumsal-yapi"]
+    },
+    {
+      "id": "kultur-ve-ekoloji",
+      "ad": "Kültür ve Kültürel Ekoloji",
+      "tanim": "Sosyolojide kültür bir topluluğun tüm yaşam biçimidir. Kültürel ekoloji ise okulun fiziksel koşulları, yönetim olanakları ve iklim gibi çevre faktörlerinin eğitimdeki davranışları biçimlendirmesidir.",
+      "karisir": ["toplumsallasma"]
+    },
+    {
+      "id": "acik-islevler",
+      "ad": "Eğitimin Açık İşlevleri",
+      "tanim": "Toplumsal açık bir sistem olarak eğitimin planlı biçimde üstlendiği işlevlerdir: toplumsal sosyalleşme, kültürel mirası aktarma ve zenginleştirme, siyasal işlev, ekonomik işlev, toplumu dönüştürme ve bireye yardım.",
+      "karisir": ["gizli-islevler"]
+    },
+    {
+      "id": "gizli-islevler",
+      "ad": "Eğitimin Gizli İşlevleri",
+      "tanim": "Kitapta toplumsal açık bir sistem olarak eğitimin gizli işlevleri arasında toplumsal siyasal bütünleşmeyi sağlama, eş seçme, bireyin çevresini genişletme ve statü kazandırma ile erken yaşta çocuk çalıştırmayı engelleme sayılır.",
+      "karisir": ["acik-islevler"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Sosyoloji, Toplum ve Toplumsal Yapının Ögeleri",
+      "metin": "**Sosyoloji (toplumbilim)**, insanların birbiriyle ilişkilerini bilimsel yöntemle inceleyen disiplindir. Kurucusu olarak **Auguste Comte** anılır; fiziğin doğa yasalarını aradığı gibi sosyolojinin de toplumun yasalarını ortaya koyması gerektiğini savunmuştur. **Toplum (cemiyet)**, bir arada yaşayan bireylerin oluşturduğu sosyal topluluktur.\n**Toplum bilimi**, toplumları, toplumsal yapıları ve bireylerin toplumsal ortamdaki etkileşimlerini inceler; sosyoloji bu alanın ana disiplinlerinden biridir. **Toplumsal yapı**, bireyler, gruplar, etnik topluluklar, statü grupları, sınıflar ve toplumsal cinsiyetler arasındaki sistematik ilişkiler bütünüdür.",
+      "tablo": {
+        "basliklar": ["Toplumsal Yapı Ögesi", "Temel Açıklama"],
+        "satirlar": [
+          ["Birey", "Toplumun temel yapı taşıdır; etkileşimleri yapıyı şekillendirir"],
+          ["Sosyal Grup", "Belirli amaçlar doğrultusunda etkileşimde bulunan bireyler topluluğu"],
+          ["Nüfusun Fiziki Yapı Özellikleri", "Yaş, cinsiyet, ırk gibi demografik özellikler"],
+          ["Sosyal Roller", "Farklı birey ve grupların yerine getirmesi beklenen görev ve sorumluluklar"],
+          ["Normlar, Değer Yargıları ve İnançlar", "Toplumda kabul gören davranış biçimleri, etik anlayışlar ve kültürel inançlar"]
+        ]
+      }
+    },
+    {
+      "baslik": "Sosyal İlişki ve Sosyal İlişki Türleri",
+      "metin": "**Sosyal ilişki**, bir kişinin ya da grubun kendi dışındaki birey ve grupların davranış şekillerini ve beklentilerini hesaba katarak sürdürdüğü ilişkiye dayalı etkileşimdir. Kitap sosyal ilişki türlerini dört başlıkta sınıflar.",
+      "tablo": {
+        "basliklar": ["İlişki Türü", "Ayırt Edici Özellik"],
+        "satirlar": [
+          ["İşbirliği", "Ortak bir amacı gerçekleştirmek için maddi güç, enerji ve bilgiyi birleştirme"],
+          ["Rekabet", "Aynı hedefe ulaşmak için birbirleriyle yarışarak çaba sarf etme"],
+          ["Çatışma", "Birbirlerinin fikirlerini veya varlıklarını reddederek karşıt duruş sergileme"],
+          ["Uzlaşma", "Uyumlu biçimde en azından ortak bir çalışma düzeyine ulaşmayı sağlayan düzenleme"]
+        ]
+      },
+      "ornek": "Aynı proje için görev dağılımı yaparak çalışan öğrenciler **işbirliği**, en yüksek notu almak için yarışanlar **rekabet**, fikirleri tümüyle reddedenler **çatışma**, orta yolda buluşanlar **uzlaşma** sergiler."
+    },
+    {
+      "baslik": "Toplumsallaşma, Sosyal Düzen ve Sosyal Değişme",
+      "metin": "**Toplumsallaşma**, kişinin içinde yaşadığı toplumun ve etkileştiği grupların kültürünü öğrenme sürecidir. Doğumdan ölüme dek **hayat boyu** sürer ve **dinamiktir**; değerler, tutumlar ve roller ile iyi–kötü, doğru–yanlış, güzel–çirkin yargıları bu süreçle öğrenilir. **Makro anlamda** kültürün kuşaktan kuşağa aktarılmasını, **mikro anlamda** bireyin kişilik oluşumunu sağlar. **Aile** (çekirdek, geniş vb.) bu süreçte temel kurumdur.\n**Sosyal düzen**, davranışları düzenleyerek toplumun sürdürülebilirliğini sağlayan norm, kural ve değerler bütünüdür; temel unsurları **yasalar, etik değerler, gelenekler ve toplumsal sözleşmedir**. **Sosyal değişme** ise kültürel, ekonomik, politik ve yapısal dönüşümlerdir; eğitim bu değişimin **hem bir aracı hem de bir sonucu** olarak rol oynar."
+    },
+    {
+      "baslik": "Kültür ve Eğitim: Antropoloji ve Kültürel Ekoloji",
+      "metin": "Sosyolojik anlamda **kültür**, bir topluluğun tüm yaşam biçimidir ve **maddi** ile **manevi** ögeleriyle sosyal yapıyı etkiler. Eğitim ise okul, ev ve diğer toplumsal alanlarda gelişen ve yaşamayı öğrenme bağlamında toplumun tüm yaşamını kapsayan bir eylemdir.",
+      "tablo": {
+        "basliklar": ["Kültür–Eğitim Özelliği", "Eğitimdeki Yansıması"],
+        "satirlar": [
+          ["Kültürel farklılık", "Farklı toplumların ortak davranış kategorileri değişik biçimlerde görünür"],
+          ["Kültüre dayanma", "Bireyin kişilik gelişimi yetiştiği kültürle doğrudan ilişkilidir"],
+          ["Antropolojinin katkısı", "İlkel ve modern kültürlerin yöntemlerini inceleyip insanı ve kültürlemenin dinamiklerini tanımayı sağlar"],
+          ["Kültürel aktarım", "Eğitim; değerleri, normları ve bilgileri nesilden nesile taşır"],
+          ["Kültürel ekoloji", "Okul binası, sınıf düzeni, araç-gereç, yönetim olanakları ve iklim gibi çevre koşulları davranışı biçimlendirir"],
+          ["Öğretmeni anlama ve okul dışı deneyimler", "Eğitim antropolojisi öğretmen davranışını açıklar; okul dışı deneyimler de kültürel çevreyi oluşturur"]
+        ]
+      }
+    },
+    {
+      "baslik": "Eğitimin Açık ve Gizli İşlevleri",
+      "metin": "Kitaba göre çocuğu ilk eğiten kurum **aile**, ikinci kurum **okul**, üçüncü unsur ise **kültür**dür. Toplumsal açık bir sistem olarak eğitimin işlevleri **açık işlevler** ve **gizli işlevler** olmak üzere iki grupta verilir.",
+      "tablo": {
+        "basliklar": ["İşlev Grubu", "Kitapta Yer Alan İşlevler"],
+        "satirlar": [
+          ["Açık İşlevler", "Toplumsal sosyalleşmeyi sağlama · Kültürel mirası aktarma ve zenginleştirme · Siyasal işlev · Ekonomik işlev · Toplumu dönüştürme · Bireye yardım"],
+          ["Gizli İşlevler", "Toplumsal siyasal bütünleşmeyi sağlama · Eş seçme · Bireyin çevresini genişletme ve statü kazandırma · Erken yaşta çocuk çalıştırmayı engelleme"]
+        ]
+      },
+      "uyari": "Kitapta 'Siyasal işlev' açık işlevler arasında, 'Toplumsal siyasal bütünleşmeyi sağlama' ise gizli işlevler arasında verilmiştir. Sorularda bu kitap listesine dikkat edilmelidir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "İki okul takımı aynı turnuvayı kazanmak için birbirine karşı çaba gösteriyor; maç sonrasında ise sporcular birlikte saha temizliği yapıyor. Bu iki durum sırasıyla hangi sosyal ilişki türleridir?",
+      "adimlar": [
+        "Turnuvada aynı hedefe ulaşmak için yarışma durumu var: bu **rekabet**tir.",
+        "Saha temizliğinde ortak bir amaç için güç ve enerjiyi birleştirme var: bu **işbirliği**dir.",
+        "Karşılıklı fikir/varlık reddi olmadığı için çatışma elenir."
+      ],
+      "cevap": "Rekabet ve İşbirliği"
+    },
+    {
+      "soru": "Bir köy okulunda soğuk iklim koşulları nedeniyle ısınma olanaklarının yetersiz olması ve sınıf düzeninin darlığı öğrencilerin derse katılımını olumsuz etkilemektedir. Bu durum kitapta kültür–eğitim ilişkisi açısından hangi kavramla açıklanır?",
+      "adimlar": [
+        "Fiziksel çevre, okul binası, sınıf düzeni, araç-gereç ve iklim doğrudan vurgulanmaktadır.",
+        "Kitap bu etmenlerin eğitimdeki davranışları biçimlendirmesini **kültürel ekoloji** olarak tanımlar.",
+        "Salt okul dışı deneyim veya antropolojik kültür karşılaştırması değildir."
+      ],
+      "cevap": "Kültürel Ekoloji"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi toplumsal açık bir sistem olarak eğitimin gizli işlevlerinden biridir: (a) Üretken birey yetiştirme, (b) Kültürel mirası aktarma, (c) Eş seçme?",
+      "adimlar": [
+        "Üretken birey yetiştirme **ekonomik işlev**, kültürel mirası aktarma ise doğrudan **açık işlevler** arasındadır.",
+        "Eş seçme, bireyin çevresini genişletip statü kazanması ve çocuk çalıştırmayı engelleme **gizli işlevler**dendir."
+      ],
+      "cevap": "Eş seçme"
+    }
+  ],
+  "ipuclari": [
+    "Sosyal ilişki sorularında: güç birleştirme = **işbirliği**, aynı hedefe yarış = **rekabet**, karşıtlık/red = **çatışma**, ortak çalışma düzeyinde anlaşma = **uzlaşma**.",
+    "Toplumsallaşma yalnızca çocuklukta bitmez; doğumdan ölüme sürer. Makro düzeyde kültür aktarımı, mikro düzeyde kişilik oluşumudur.",
+    "Kültürel ekoloji anahtarları: **okul binası, sınıf düzeni, araç-gereç, yönetim olanakları ve iklim**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "isbirligi-uzlasma-karisikligi",
+      "ad": "İşbirliği ile uzlaşmayı karıştırmak",
+      "neden": "İkisi de olumlu etkileşim içerdiği için güç birleştirme ile ortak çalışma düzeyinde anlaşma aynı kavram sanılıyor.",
+      "hatirlatma": "İşbirliğinde ortak amaç için güç, enerji ve bilgi birleştirilir; uzlaşmada ise taraflar uyumlu biçimde en azından ortak bir çalışma düzeyine ulaşacak düzenleme yapar.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["sosyal-iliski"]
+    },
+    {
+      "id": "rekabet-catisma-karisikligi",
+      "ad": "Rekabet ile çatışmayı karıştırmak",
+      "neden": "Aynı hedefe yönelen yarışma durumu, karşı tarafın varlığını veya fikrini reddetme olan çatışma gibi algılanıyor.",
+      "hatirlatma": "Rekabet aynı hedef için yarışarak çaba sarf etmektir; çatışma ise karşı tarafın fikir veya varlığını reddederek karşıt duruş sergilemektir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["sosyal-iliski"]
+    },
+    {
+      "id": "toplumsallasma-tek-donem",
+      "ad": "Toplumsallaşmayı yalnızca çocukluk ve aileyle sınırlamak",
+      "neden": "Aile en temel kurum olduğu için sürecin yetişkinlikte ve diğer gruplarda bittiği varsayılıyor.",
+      "hatirlatma": "Toplumsallaşma doğumdan ölüme kadar hayat boyu süren dinamik bir süreçtir; aile en temel kurumdur ama tek aktör değildir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["toplumsallasma"]
+    },
+    {
+      "id": "kultur-ekoloji-sinirli-gorus",
+      "ad": "Kültür ve kültürel ekolojiyi yalnızca geleneklerle sınırlamak",
+      "neden": "Kültür sadece manevi değerler sanılarak okul binası, iklim, araç-gereç gibi maddi/fiziksel ögeler gözden kaçırılıyor.",
+      "hatirlatma": "Kültürel ekoloji; bina, sınıf düzeni, araç-gereç, yönetim olanakları ve iklim gibi fiziksel çevre koşullarının eğitimdeki davranışları biçimlendirmesidir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["kultur-ve-ekoloji"]
+    },
+    {
+      "id": "acik-gizli-islev-karisikligi",
+      "ad": "Eğitimin açık ve gizli işlevlerini karıştırmak",
+      "neden": "Ekonomik verimlilik veya kültür aktarımı gibi açık işlevler ile eş seçme, statü ve çocuk işçiliğini önleme gibi gizli işlevlerin sınırları karışıyor.",
+      "hatirlatma": "Kitapta ekonomik, kültürel aktarım, sosyalleşme, siyasal, dönüştürme ve bireye yardım **açık**; siyasal bütünleşme, eş seçme, çevre/statü kazandırma ve erken yaşta çocuk çalıştırmayı engelleme **gizli** işlevdir.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["acik-islevler", "gizli-islevler"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "top1-al-1",
+      "rol": "alistirma",
+      "altKavram": "sosyal-iliski",
+      "soru": "İki veya daha fazla grubun ortak bir amacı gerçekleştirmek için maddi güçlerini, enerjilerini ve bilgilerini birleştirerek birlikte hareket etmesi hangi sosyal ilişki türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 281, "pdfSayfa": 278 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "İşbirliği" },
+        { "metin": "Rekabet", "yanilgi": "rekabet-catisma-karisikligi" },
+        { "metin": "Çatışma", "yanilgi": "rekabet-catisma-karisikligi" },
+        { "metin": "Uzlaşma", "yanilgi": "isbirligi-uzlasma-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ortak amaç uğruna maddi güç, enerji ve bilginin birleştirilmesi **işbirliği** tanımıdır.",
+        "Uzlaşma ise en azından ortak çalışma düzeyine ulaşmayı sağlayan uyumlu düzenlemedir."
+      ]
+    },
+    {
+      "id": "top1-al-2",
+      "rol": "alistirma",
+      "altKavram": "toplumsallasma",
+      "soru": "Toplumsallaşma süreciyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 282, "pdfSayfa": 279 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Doğumdan ölüme kadar hayat boyu devam eder.", "yanilgi": "toplumsallasma-tek-donem" },
+        { "metin": "Dinamik bir süreçtir ve sürekli değişir.", "yanilgi": "toplumsallasma-tek-donem" },
+        { "metin": "Yalnızca çocukluk döneminde aile içinde tamamlanır." },
+        { "metin": "Makro anlamda kültürü aktarır, mikro anlamda kişilik oluşumuna katkı sunar.", "yanilgi": "toplumsallasma-tek-donem" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Toplumsallaşma hayat boyu sürer; aile en temel kurum olmakla birlikte süreç yalnızca çocuklukla ve aileyle sınırlı değildir."
+      ]
+    },
+    {
+      "id": "top1-al-3",
+      "rol": "alistirma",
+      "altKavram": "kultur-ve-ekoloji",
+      "soru": "Okul binasının fiziksel özellikleri, sınıf düzeni, araç-gereç, yönetim olanakları ve iklim gibi etkenlerin eğitim sürecindeki davranışları etkilemesi hangi kavramla ifade edilir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 282, "pdfSayfa": 279 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Sosyal düzen", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
+        { "metin": "Kültürel ekoloji" },
+        { "metin": "Eğitimin gizli işlevi", "yanilgi": "acik-gizli-islev-karisikligi" },
+        { "metin": "Sosyal rol", "yanilgi": "toplumsallasma-tek-donem" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Fiziksel çevre, okul yapısı ve iklimin eğitim davranışlarını biçimlendirmesi kitapta **kültürel ekoloji** olarak açıklanır."
+      ]
+    },
+    {
+      "id": "top1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "gizli-islevler",
+      "soru": "Aşağıdakilerden hangisi toplumsal açık bir sistem olarak eğitimin gizli işlevleri arasında **yer almaz**?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 283, "pdfSayfa": 280 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 280 (Basılı 283) örnek soru cevabı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Siyasal bütünleşme", "yanilgi": "acik-gizli-islev-karisikligi" },
+        { "metin": "Eş bulma", "yanilgi": "acik-gizli-islev-karisikligi" },
+        { "metin": "Statü kazandırma", "yanilgi": "acik-gizli-islev-karisikligi" },
+        { "metin": "Üretken bir birey olma" },
+        { "metin": "Çocuk yaşta çalışmayı önleme", "yanilgi": "acik-gizli-islev-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Üretken birey yetiştirme eğitimin **ekonomik** işlevidir ve kitapta açık işlevler arasında sayılır.",
+        "Diğer dört seçenek ise kitaptaki gizli işlevler listesinde yer alır."
+      ]
+    },
+    {
+      "id": "top1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "toplumsal-yapi",
+      "soru": "Sosyolojide yaş, cinsiyet ve ırk gibi demografik unsurlar toplumsal yapıyı oluşturan hangi öge kapsamında değerlendirilir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 281, "pdfSayfa": 278 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Sosyal roller", "yanilgi": "toplumsallasma-tek-donem" },
+        { "metin": "Nüfusun fiziki yapı özellikleri" },
+        { "metin": "Normlar, değer yargıları ve inançlar", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
+        { "metin": "Sosyal ilişki türleri", "yanilgi": "isbirligi-uzlasma-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yaş, cinsiyet ve ırk gibi demografik özellikler kitapta **nüfusun fiziki yapı özellikleri** başlığında tanımlanır."
+      ]
+    },
+    {
+      "id": "top1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "sosyal-duzen-ve-degisme",
+      "soru": "Toplumun sürdürülebilirliğini sağlayan sosyal düzenin temel unsurları arasında aşağıdakilerden hangisi **sayılmamıştır**?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 282, "pdfSayfa": 279 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yasalar", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
+        { "metin": "Etik değerler", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
+        { "metin": "Gelenekler", "yanilgi": "toplumsallasma-tek-donem" },
+        { "metin": "Toplumsal sözleşme", "yanilgi": "isbirligi-uzlasma-karisikligi" },
+        { "metin": "Bireysel rekabetin tamamen ortadan kaldırılması" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kitap sosyal düzenin temel unsurlarını **yasalar, etik değerler, gelenekler ve toplumsal sözleşme** olarak sıralar."
+      ]
+    },
+    {
+      "id": "top1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "sosyal-iliski",
+      "soru": "İki veya daha fazla insanın birbirlerinin fikirlerini veya varlıklarını reddederek karşıt bir duruş sergilemesi hangi sosyal ilişki türüne örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 281, "pdfSayfa": 278 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Rekabet", "yanilgi": "rekabet-catisma-karisikligi" },
+        { "metin": "İşbirliği", "yanilgi": "isbirligi-uzlasma-karisikligi" },
+        { "metin": "Çatışma" },
+        { "metin": "Uzlaşma", "yanilgi": "isbirligi-uzlasma-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Karşılıklı fikir/varlık reddi ve karşıt duruş **çatışma** olarak tanımlanır; rekabet ise aynı hedef için yarışmaktır."
+      ]
+    },
+    {
+      "id": "top1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "acik-islevler",
+      "soru": "Kitapta eğitimin toplumsal işlevleri bağlamında çocuğu ilk eğiten kurum, ikinci kurum ve üçüncü unsur aşağıdakilerden hangisinde doğru sırayla verilmiştir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 283, "pdfSayfa": 280 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Aile – Okul – Kültür" },
+        { "metin": "Okul – Aile – Kültür", "yanilgi": "toplumsallasma-tek-donem" },
+        { "metin": "Kültür – Okul – Aile", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
+        { "metin": "Aile – Kültür – Okul", "yanilgi": "acik-gizli-islev-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitapta açıkça çocuğu ilk eğiten kurum **aile**, ikinci kurum **okul**, üçüncü unsur ise **kültür** olarak belirtilir."
+      ]
+    },
+    {
+      "id": "top1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "gizli-islevler",
+      "soru": "SB Eğitimin Temelleri Test 02 Soru 12: Eğitimin açık ve gizli işlevleri ile bireysel/toplumsal/ekonomik/siyasi işlev sınırları.",
+      "kaynak": { "kod": "SB", "test": "Test 02", "soruNo": 12, "basiliSayfa": 24, "pdfSayfa": 22 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "SB indeksinde (09b-sb-bolum2-ilk.md) [KITAP HATASI?] olarak işaretlenmiştir: çok boyutlu düşünme kazandırmanın işlev sınıfı ile anahtar (E) arasındaki şık kurgusu tartışmalıdır."
+    }
+  ]
+}

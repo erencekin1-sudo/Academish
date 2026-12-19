@@ -1,0 +1,385 @@
+{
+  "id": "op-bilissel-ve-sosyal-ogrenme",
+  "dersId": "ogrenme-psikolojisi",
+  "sira": 2,
+  "ad": "Bilişsel ve Sosyal Öğrenme Kuramları",
+  "onkosullar": ["op-temel-kavramlar-ve-davraniscilik"],
+  "ozet": "Gestalt kuramında algı duyumun yorumlanmasıdır; algıda seçicilik, algıda değişmezlik, algısal set (zihinsel kurulum) ve algı yanılmaları (fiziksel/psikolojik illüzyon, fi olgusu, sanrı) temel kavramlardır.\nÖrgütlenme yasaları şekil-zemin, tamamlama, yakınlık, benzerlik, basitlik ve sürekliliktir.\nBilgiyi işleme modeli duyusal kayıt (4–5 s), kısa süreli bellek (5–9 birim, 20–30 s; kümeleme ve sürekli tekrar) ve uzun süreli bellek (sınırsız; örtük-açık tekrar, etkinlik, örgütleme, eklemleme ve bellek destekleyiciler) olarak işler.\nBellek destekleyiciler Loci, askı/kanca, ilk harf (akrostiş-akronim), bağ kurma ve anahtar sözcüktür; kitap 10 geri getirememe nedeni sıralar.\nKonu testi ayrıca Tolman'ın örtük öğrenmesi ile Bandura'nın sosyal öğrenmesi (doğrudan performansa dönüşmeme ve modelle benzerlik) arasındaki bağı vurgular.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "479-481", "pdfSayfa": "469-471" },
+    { "kod": "KITAP", "basiliSayfa": "483", "pdfSayfa": "473" }
+  ],
+  "kavramlar": [
+    {
+      "id": "algi-secicilik-degismezlik",
+      "ad": "Algıda Seçicilik, Değişmezlik ve Zihinsel Kurulum",
+      "tanim": "Algıda seçicilik dikkati önemli uyarıcıya odaklamaktır. Algıda değişmezlik koşullar değişse de ilk izlenimi korumaktır. Algısal set (zihinsel kurulum) beklenti, şema ve önyargıya göre algılamaktır.",
+      "karisir": ["algi-yanilmalari"]
+    },
+    {
+      "id": "algi-yanilmalari",
+      "ad": "Algı Yanılmaları (İllüzyon, Fi Olgusu, Sanrı)",
+      "tanim": "Fiziksel illüzyon evrenseldir (sudaki kırık sopa); psikolojik illüzyon özneldir (korkuya bağlı yanlış algı); fi olgusu hareketsiz nesneyi hareketli sanmadır; sanrı (halüsinasyon) olmayan şeyleri algılamadır.",
+      "karisir": ["algi-secicilik-degismezlik"]
+    },
+    {
+      "id": "sekil-zemin",
+      "ad": "Şekil–Zemin Yasası",
+      "tanim": "Algı öbeğinde öne çıkan öge şekil, geride kalan zemin olarak algılanır; bir öge aynı anda hem şekil hem zemin olamaz.",
+      "karisir": ["tamamlama-basitlik"]
+    },
+    {
+      "id": "tamamlama-basitlik",
+      "ad": "Tamamlama ve Basitlik Yasaları",
+      "tanim": "Tamamlama, zihnin eksik parçaları ve belirsizliği kapatmasıdır. Basitlik, uyarıcıların en yalın ve anlaşılır hâliyle algılanmasıdır.",
+      "karisir": ["sekil-zemin", "sureklilik"]
+    },
+    {
+      "id": "yakinlik-benzerlik",
+      "ad": "Yakınlık ve Benzerlik Yasaları",
+      "tanim": "Yakınlık, zaman veya mekân bakımından yakın unsurları birlikte algılamaktır. Benzerlik, renk/cinsiyet/şekil vb. ortak özellik taşıyanları bütün görmektir.",
+      "karisir": ["sureklilik"]
+    },
+    {
+      "id": "sureklilik",
+      "ad": "Süreklilik Yasası",
+      "tanim": "Kesintisiz biçimde algılanan uyarıcıların birbirine ait görünmesi ve olayların belli bir akış düzeninde devamlılığıdır.",
+      "karisir": ["yakinlik-benzerlik", "tamamlama-basitlik"]
+    },
+    {
+      "id": "duyusal-ksb",
+      "ad": "Duyusal Kayıt ve Kısa Süreli Bellek (KSB)",
+      "tanim": "Duyusal kayıt sınırsız kapasiteli ama 4–5 saniye sürelidir (dikkat/algıyla KSB'ye geçer). KSB 5–9 birimlik ve 20–30 saniyeliktir; kümeleme birim kapasitesini, sürekli tekrar süreyi artırır.",
+      "karisir": ["usb-kodlama"]
+    },
+    {
+      "id": "usb-kodlama",
+      "ad": "Uzun Süreli Bellek ve Kodlama (Eklemleme)",
+      "tanim": "USB hem kapasite hem süre bakımından sınırsızdır. Kodlama; etkinlik (aktif katılım), örgütleme (şema/hiyerarşi), eklemleme (yeni bilgiyi eskiyle ilişkilendirip yeniden yapılandırma) ve bellek destekleyicilerden oluşur.",
+      "karisir": ["duyusal-ksb", "bellek-destekleyiciler"]
+    },
+    {
+      "id": "bellek-destekleyiciler",
+      "ad": "Bellek Destekleyici İpuçları",
+      "tanim": "Kodlama ve hatırlamayı kolaylaştıran stratejilerdir: Loci (yerleşim/çivileme), askı/kanca, ilk harf (akrostiş–akronim), bağ kurma ve anahtar sözcük.",
+      "karisir": ["usb-kodlama", "geri-getirememe"]
+    },
+    {
+      "id": "geri-getirememe",
+      "ad": "Geri Getirememe Nedenleri",
+      "tanim": "Uzun süreli bellekte depolanan bilginin çağrılamaması nedenleridir: bozulma, bozucu etki (ket vurma), seri pozisyon etkisi, yanlış yerleştirme, karışma, yetersiz ipucu, bastırma, çarpıtma, bellek yitimi (amnezi) ve bilgiyi değiştirme.",
+      "karisir": ["bellek-destekleyiciler"]
+    },
+    {
+      "id": "sosyal-ortuk-ogrenme",
+      "ad": "Örtük Öğrenme ve Sosyal Öğrenme",
+      "tanim": "Tolman'ın örtük öğrenmesi ve Bandura'nın sosyal öğrenmesi, çaba harcamadan edinilip doğrudan performansa dönüşmeyen, ihtiyaç olduğunda ortaya çıkan öğrenmelerdir. Sosyal öğrenmede modelle benzerlik model almayı artırır.",
+      "karisir": ["usb-kodlama"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Gestalt Algı Süreçleri ve Algı Yanılmaları",
+      "metin": "Gestalt kuramına göre **algı**, duyu organlarına gelen verinin (duyumun) yorumlanmasıdır; öğrenme de algıdaki görece değişmedir. Birden çok uyarıcı içinden önemlisine odaklanmak **algıda seçicilik**, koşullar değişse de ilk izlenimi korumak **algıda değişmezlik**, şema/beklenti/önyargıya göre yorumlamak **algısal set (zihinsel kurulum)** kavramlarıyla açıklanır.",
+      "tablo": {
+        "basliklar": ["Algı Yanılması", "Kaynak / Özellik", "Kitap Örneği"],
+        "satirlar": [
+          ["Fiziksel İllüzyon", "Duyu organı özelliği; **evrenseldir**", "Su içindeki sopanın kırık görünmesi"],
+          ["Psikolojik İllüzyon", "Ruhsal koşullar; **özneldir**", "Şiddetli çizgi film sonrası topu tehlike sanma"],
+          ["Fi Olgusu (Görünürde Hareket)", "Fiziksel illüzyon türü; durağanı hareketli görme", "Yandaki otobüs kalkınca kendi otobüsünü gidiyor sanma"],
+          ["Sanrı (Halüsinasyon)", "Olmayan şeyin algılanması ('duyumsuz' algı)", "Gerçek dışsal uyarıcı olmadan algılama"]
+        ]
+      }
+    },
+    {
+      "baslik": "Gestalt Örgütlenme Yasaları",
+      "metin": "Zihin uyarıcıları tek tek değil örgütlü bütünler hâlinde algılar. Kitapta altı temel örgütlenme yasası davranışçı süreçler ve günlük örneklerle ilişkilendirilerek verilir.",
+      "tablo": {
+        "basliklar": ["Yasa", "Temel İlke", "Kitap Örneği / İlişki"],
+        "satirlar": [
+          ["Şekil–Zemin", "Öne çıkan şekil, geride kalan zemin; ikisi aynı anda olunamaz", "Gürültüde arkadaş sesini duyma; telefona odaklanınca öğretmen zemin olur"],
+          ["Tamamlama", "Zihin boşlukları ve eksikleri kapatır", "'Z-hin b-ş-l-k k-b-l etmez.' · eksik köpek resmi"],
+          ["Yakınlık", "Zaman/mekânda yakın olanlar birlikte algılanır", "Bitişiklik ve ÜDK ile bağlanır; sıra arkadaşına ön yargı"],
+          ["Benzerlik", "Ortak özellik taşıyanlar bütün görülür", "Uyarıcı genellemesiyle bağlanır; matematik öğretmenlerine aynı tutum"],
+          ["Basitlik", "En yalın, anlaşılır biçimde algılama", "Dil düzeyi ve telaffuz kolaylığı"],
+          ["Süreklilik", "Kesintisiz akış düzeninde devamlılık", "Yol çizgileri; sürekli okul değişimi; Bowlby aynı bakıcı"]
+        ]
+      }
+    },
+    {
+      "baslik": "Bilgiyi İşleme Modeli ve Bellek Depoları",
+      "metin": "Bilgi duyusal kayda gelir, **dikkat ve algı** ile kısa süreli belleğe (KSB) aktarılır, uygun tekrar ve **kodlama** ile uzun süreli belleğe (USB) yerleşir. USB'ye giren bilgi unutulmaz; ancak geri getirme sürecinde güçlük yaşanabilir.\n**Eklemleme**, yeni bilginin eski bilgilerle ilişkilendirilerek yeniden yapılandırılmasıdır (`A + B → C`).",
+      "tablo": {
+        "basliklar": ["Depo", "Birim Kapasitesi", "Süre", "Temel Stratejiler"],
+        "satirlar": [
+          ["Duyusal Kayıt", "Sınırsız", "4–5 saniye", "Dikkat ve algı ile seçme"],
+          ["Kısa Süreli Bellek (KSB)", "5–9 birim", "20–30 saniye", "Kümeleme (birim artırır), sürekli tekrar (süre artırır, hamdır)"],
+          ["Uzun Süreli Bellek (USB)", "Sınırsız", "Sınırsız", "Örtük-açık (anlamlı) tekrar; kodlama: etkinlik, örgütleme, eklemleme, bellek destekleyiciler"]
+        ]
+      },
+      "ornek": "Coğrafya öğretmeninin gölleri bölgelere göre sınıflaması **kümeleme**, en çok göl olan bölgeleri başa ve sona koyması **seri konum etkisi**dir."
+    },
+    {
+      "baslik": "Bellek Destekleyiciler ve Geri Getirememe Nedenleri",
+      "metin": "Yoğun ve sıralı bilgileri kalıcı kodlamak için beş bellek destekleyici yöntem kullanılır: **Loci (yerleşim/çivileme)** (bildik yer/nesne/kişiyle eşleme), **askı/kanca** (sayı/alfabe sırasına iliştirme), **ilk harf (akrostiş–akronim)**, **bağ kurma** (tiyatral imge) ve **anahtar sözcük** (yabancı dil).\nKitapta geri getirememe nedenleri on başlıkta özetlenir: bozulma, bozucu etki (ket vurma), seri pozisyon etkisi, yanlış yerleştirme, karışma, yetersiz ipucu/iz, bastırma, çarpıtma, bellek yitimi (amnezi) ve bilgiyi değiştirme.",
+      "tablo": {
+        "basliklar": ["Neden", "Kısa Açıklama", "Örnek"],
+        "satirlar": [
+          ["Bozulma", "Uzun süre kullanılmama", "Uzun süredir bakılmayan alan bilgisi"],
+          ["Seri Pozisyon Etkisi", "Baş/sonun ortadan iyi hatırlanması", "İstiklal Marşı'nın ilk kıtalarını okuyup sonunu unutma (öncelik)"],
+          ["Yetersiz İpucu / İz", "Kodlamada askı/kanca kullanılmaması", "7 maddelik listeyi numarasız ezberleme"],
+          ["Bastırma", "Rahatsız eden bilginin bilinçdışına itilmesi", "Özel hayatla kesişen dersten kaçınma"],
+          ["Çarpıtma", "Önyargılı hatırlama", "Düşük notları yüksek hatırlama"],
+          ["Bilgiyi Değiştirme", "Yeniden öğrenmede eklemlemenin gerçekleşmemesi", "Karşıt koşullanma ve zıt tepkiyi tam oturtamama"]
+        ]
+      }
+    },
+    {
+      "baslik": "Örtük Öğrenme ve Sosyal Öğrenme Bağlantısı",
+      "metin": "Konu testi (PDF 473 / Basılı 483), Tolman'ın **örtük öğrenmesi** ile Bandura'nın **sosyal öğrenmesi** arasındaki temel ortaklığa dikkat çeker: İkisinde de birey günlük yaşamda farkında olmadan veya doğrudan çaba harcamadan bilgi edinir; öğrenme **hemen performansa dönüşmez**, ihtiyaç doğduğunda ortaya çıkar.\nAyrıca sosyal öğrenmede **modelle benzerlik** önemlidir; okul öncesi/işlem öncesi dönem çocuklarının çizgi film kahramanlarını gerçek kahramanlardan daha fazla model alması benzerlik ilkesiyle açıklanır.",
+      "uyari": "Bu iki madde kitapta konu anlatımında ayrı başlık olarak açılmamış, bölüm sonu Konu Testi 6 ve 7. sorularda (PDF 473 / Basılı 483) doğrudan test edilmiştir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Yandaki otobüs hareket edince kendi otobüsümüzün hareket ettiğini sanmak ile loş ışıkta korkan bir çocuğun topunu tehlike nesnesi gibi görmesi hangi algı yanılmalarıdır?",
+      "adimlar": [
+        "İlk örnekte hareketsiz nesne hareket ediyormuş gibi algılanmaktadır; fiziksel illüzyonun bir türü olan **fi olgusu (görünürde hareket)** söz konusudur.",
+        "İkinci örnekte yanılma bireyin ruhsal durumundan (korkudan) kaynaklanır ve özneldir → **psikolojik illüzyon**."
+      ],
+      "cevap": "Fi olgusu – Psikolojik illüzyon"
+    },
+    {
+      "soru": "Okuduğu kitapta yeni edindiği bilgi `B` ile önceki bilgisi `A` birleşerek artık `A + B` değil, eski bilgiyi dönüştürmüş yepyeni bir bütün `C` oluşuyorsa hangi bellek ve süreç işlemektedir?",
+      "adimlar": [
+        "Bilgi geçici olarak tutulmamış, eski bilgilerle bütünleştirilip **yeniden yapılandırılmıştır**.",
+        "Kitabın Bilgiyi İşleme tablosunda bu süreç **uzun süreli bellek – eklemleme** olarak tanımlanır."
+      ],
+      "cevap": "Uzun süreli bellek – Eklemleme"
+    },
+    {
+      "soru": "Bir öğretmen 10 maddelik sıralı listeyi öğrencilerine sayı sırasına iliştirerek öğretiyor; bir başka öğretmen ise yabancı dil kelimelerini akılda kalıcı benzer seslerle ilişkilendiriyor. Bu yöntemler nelerdir?",
+      "adimlar": [
+        "Bilgiyi sayı/alfabe gibi sıralı hiyerarşik yapılara iliştirme → **askı / kanca** yöntemi.",
+        "Yeni yabancı dil kelime ve kavramlarını ses/anlam köprüleriyle öğretme → **anahtar sözcük** yöntemi."
+      ],
+      "cevap": "Askı / kanca – Anahtar sözcük"
+    }
+  ],
+  "ipuclari": [
+    "Fiziksel illüzyon **evrensel**, psikolojik illüzyon **öznel**, sanrı **duyumsuzdur**.",
+    "KSB'de **kümeleme** = birim sayısını artırır, **sürekli tekrar** = süreyi artırır (bilgi hâlâ hamdır).",
+    "`A + B → C` (eski bilgiyi değiştirip yeniden yapılandırma) = **USB – Eklemleme**.",
+    "Doğrudan performansa dönüşmeyip ihtiyaç anında ortaya çıkma = **örtük öğrenme** ile **sosyal öğrenme**nin ortak yönüdür."
+  ],
+  "yanilgilar": [
+    {
+      "id": "algi-yanilmasi-karisikligi",
+      "ad": "Fiziksel illüzyon, psikolojik illüzyon, fi olgusu ve sanrıyı karıştırmak",
+      "neden": "Tüm algı yanılmaları tek başlık altında düşünülüp kaynağın dışsal mı ruhsal mı yoksa duyumsuz mu olduğu ayrılmıyor.",
+      "hatirlatma": "Duyu özelliği/evrensel = fiziksel illüzyon; durağanın hareketi = fi olgusu; ruhsal/öznel = psikolojik illüzyon; uyarıcı yok = sanrı.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["algi-yanilmalari"]
+    },
+    {
+      "id": "gestalt-yasa-karisikligi",
+      "ad": "Yakınlık, benzerlik, süreklilik ve tamamlama yasalarını karıştırmak",
+      "neden": "Aynı senaryoda birden fazla çağrışım olduğu için kesintisiz akış, eksiklik kapatma ve zaman/mekân yakınlığı birbirinin yerine seçiliyor.",
+      "hatirlatma": "Boşluk kapatma = tamamlama; ortak özellik = benzerlik; zaman/mekânda yan yana olma = yakınlık; kesintisiz akış = süreklilik; öne çıkma = şekil-zemin.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["yakinlik-benzerlik", "sureklilik", "tamamlama-basitlik", "sekil-zemin"]
+    },
+    {
+      "id": "bellek-depo-kapasite",
+      "ad": "Duyusal kayıt, KSB ve USB özelliklerini karıştırmak",
+      "neden": "Kapasite/süre sınırları ve tekrar türleri (sürekli vs. anlamlı) birbirine kaydırılıyor.",
+      "hatirlatma": "Duyusal: sınırsız / 4–5 s. KSB: 5–9 birim / 20–30 s (kümeleme, sürekli tekrar). USB: sınırsız / sınırsız (eklemleme, örgütleme).",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["duyusal-ksb", "usb-kodlama"]
+    },
+    {
+      "id": "orgutleme-eklemleme-farki",
+      "ad": "Örgütleme ile eklemlemeyi (veya kodlama ile algıyı) karıştırmak",
+      "neden": "İkisi de USB kodlama süreci olduğu için eski bilgiyi yeniden yapılandırma vurgusu gözden kaçıyor.",
+      "hatirlatma": "Şema/hiyerarşi oluşturma = örgütleme; yeni girdiyi eski bilgiyle ilişkilendirip **yeniden yapılandırma** (`A+B→C`) = eklemleme.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["usb-kodlama"]
+    },
+    {
+      "id": "destekleyici-karisikligi",
+      "ad": "Bellek destekleyici stratejileri karıştırmak",
+      "neden": "Loci (yer/kişi), askı/kanca (sayı/alfabe) ve akrostiş (ilk harf) aynı ezber tekniği sanılıyor.",
+      "hatirlatma": "Yer/kişi = Loci; sayı/alfabe sırası = askı/kanca; ilk harfler = akrostiş/akronim; tiyatral imge = bağ kurma; yabancı dil = anahtar sözcük.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["bellek-destekleyiciler"]
+    },
+    {
+      "id": "geri-getirememe-karisikligi",
+      "ad": "Geri getirememe nedenlerini birbirine karıştırmak",
+      "neden": "Bastırma, bozulma, çarpıtma ve seri pozisyon etkisi gibi mekanizmalar 'unutma' olarak genelleniyor.",
+      "hatirlatma": "Kullanmama = bozulma; bilinçdışına itme = bastırma; önyargı = çarpıtma; baş/son iyi = seri pozisyon etkisi.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["geri-getirememe"]
+    },
+    {
+      "id": "sosyal-ortuk-karisikligi",
+      "ad": "Sosyal öğrenme ilkelerini ve örtük öğrenme benzerliğini karıştırmak",
+      "neden": "Modelle benzerlik ile öz yeterlilik/öz düzenleme veya içgörülü öğrenme ile örtük öğrenme ayrımı kaçırılıyor.",
+      "hatirlatma": "Doğrudan performansa dönüşmeme yönüyle örtük öğrenmeye benzeyen **sosyal öğrenmedir**; benzer karaktere yönelme **benzerliktir**.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["sosyal-ortuk-ogrenme"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "op2-al-1",
+      "rol": "alistirma",
+      "altKavram": "algi-yanilmalari",
+      "soru": "Bir çocuğun şiddet içerikli çizgi film izledikten sonra loş ışıkta kendi topunu tehlike yaratan bir nesne olarak algılaması aşağıdaki algı yanılmalarından hangisine örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 479, "pdfSayfa": 469 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Psikolojik illüzyon" },
+        { "metin": "Fiziksel illüzyon", "yanilgi": "algi-yanilmasi-karisikligi" },
+        { "metin": "Fi olgusu (görünürde hareket)", "yanilgi": "algi-yanilmasi-karisikligi" },
+        { "metin": "Sanrı (halüsinasyon)", "yanilgi": "algi-yanilmasi-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Gerçek bir dışsal uyarıcı (top) vardır, bu yüzden sanrı değildir.",
+        "Yanılma evrensel duyu özelliğinden değil bireyin o anki ruhsal koşulundan (korkusundan) kaynaklandığı için **psikolojik illüzyon**dur."
+      ]
+    },
+    {
+      "id": "op2-al-2",
+      "rol": "alistirma",
+      "altKavram": "duyusal-ksb",
+      "soru": "Bir coğrafya öğretmeninin Türkiye'deki gölleri tek tek yazmak yerine coğrafi bölgelere göre sınıflaması kısa süreli bellekte hangi işleve hizmet eder?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 480, "pdfSayfa": 470 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kümeleme ile birim kapasite sınırını artırmaya" },
+        { "metin": "Sürekli tekrar ile yalnızca duyusal kayıt süresini uzatmaya", "yanilgi": "bellek-depo-kapasite" },
+        { "metin": "Bozulma yoluyla gereksiz bilgileri silmeye", "yanilgi": "geri-getirememe-karisikligi" },
+        { "metin": "Duyusal kayıtta algı yanılmasını önlemeye", "yanilgi": "algi-yanilmasi-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bilgileri üst başlıklar altında gruplamak **kümelemedir** ve kısa süreli belleğin 5–9 birimlik kapasite sınırını artırır."
+      ]
+    },
+    {
+      "id": "op2-al-3",
+      "rol": "alistirma",
+      "altKavram": "bellek-destekleyiciler",
+      "soru": "Bir edebiyat öğretmeninin her öğrencisine bir yazar adı vererek dersi o yazarın kendisiymiş gibi anlatmalarını istemesi hangi bellek destekleyici yöntemdir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 481, "pdfSayfa": 471 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Loci (yerleşim / çivileme)" },
+        { "metin": "Askı / kanca", "yanilgi": "destekleyici-karisikligi" },
+        { "metin": "İlk harf (akrostiş–akronim)", "yanilgi": "destekleyici-karisikligi" },
+        { "metin": "Anahtar sözcük", "yanilgi": "destekleyici-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Öğrenilen malzemeyi bildik bir kişi, yer veya nesne adıyla ilişkilendirmek **Loci (yerleşim / çivileme)** yöntemidir."
+      ]
+    },
+    {
+      "id": "op2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "sosyal-ortuk-ogrenme",
+      "soru": "Tolman'ın örtük öğrenme olarak adlandırdığı ve ihtiyaç duyulduğunda ortaya çıkan öğrenme biçimine, doğrudan performansa dönüşmeyen yönüyle en çok benzeyen öğrenme türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 483, "pdfSayfa": 473 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bilgi işleme", "yanilgi": "sosyal-ortuk-karisikligi" },
+        { "metin": "İçgörüsel öğrenme", "yanilgi": "sosyal-ortuk-karisikligi" },
+        { "metin": "Hazır çözüm modelleri", "yanilgi": "sosyal-ortuk-karisikligi" },
+        { "metin": "Sosyal öğrenme" },
+        { "metin": "Metabilişsel öğrenme", "yanilgi": "sosyal-ortuk-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Gözlem yoluyla edinilen bilgiler hemen davranışa/performansa yansımayabilir; ihtiyaç olduğunda çağrılıp kullanılır. Bu yönüyle **sosyal öğrenme**, örtük öğrenmeye benzer."
+      ]
+    },
+    {
+      "id": "op2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "sosyal-ortuk-ogrenme",
+      "soru": "Sosyal öğrenme araştırmalarında işlem öncesi dönem çocuklarının gerçek kahramanlardan çok çizgi film kahramanlarını model aldığının görülmesi aşağıdaki ilke veya kavramlardan hangisiyle açıklanır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 7, "basiliSayfa": 483, "pdfSayfa": 473 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yetenek", "yanilgi": "sosyal-ortuk-karisikligi" },
+        { "metin": "Benzerlik" },
+        { "metin": "Öz yeterlilik inancı", "yanilgi": "sosyal-ortuk-karisikligi" },
+        { "metin": "Öz düzenleme", "yanilgi": "sosyal-ortuk-karisikligi" },
+        { "metin": "Amaca uygunluk", "yanilgi": "sosyal-ortuk-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Birey kendisiyle yaş, ilgi ve hayal dünyası bakımından örtüşen modelleri daha fazla örnek alır; bu durum **benzerlik** ilkesiyle açıklanır."
+      ]
+    },
+    {
+      "id": "op2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "sureklilik",
+      "soru": "Bazı albüm parçalarının sonunda sanatçı söylerken ses düzeyinin kademeli olarak kısılmasıyla şarkının sonlandırılmasının oluşturduğu algısal durum hangi yasayla açıklanır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 8, "basiliSayfa": 483, "pdfSayfa": 473 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Tamamlama", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Uzayda yakınlık", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Şekil–zemin ilişkisi", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Pragnanz", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Süreklilik" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Ses düzeyinin aşamalı olarak azalıp devam eden bir akış hâlinde son bulması kitap cevap anahtarında **süreklilik** yasasıyla açıklanır."
+      ]
+    },
+    {
+      "id": "op2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "yakinlik-benzerlik",
+      "soru": "Ambulans sirenle geçtikten kısa bir süre sonra aynı yolu izleyip korna çalan sivil bir araca, sürücülerin ambulansı izlediğini sanarak yol vermesi Gestalt kuramında en iyi hangisiyle açıklanır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 9, "basiliSayfa": 483, "pdfSayfa": 473 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Devamlılık", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Benzerlik", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Tamamlama", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Yakınlık" },
+        { "metin": "Şekil–zemin", "yanilgi": "gestalt-yasa-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ambulans ve sivil aracın zaman ve mekân bakımından birbirine çok yakın ilerlemesi sürücülerin iki uyarıcıyı ilişkili algılamasına yol açmıştır (**yakınlık**)."
+      ]
+    },
+    {
+      "id": "op2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "usb-kodlama",
+      "soru": "Yusuf'un önceki bilgileri A, yeni okuduğu kitaptan edindikleri B olsun; okuma sonrası toplam bilgisi artık `A + B` değil, eskileri değiştirip yeni bütün oluşturan `C` ise bu durum hangi bellek ve süreçle açıklanır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 483, "pdfSayfa": 473 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Uzun süreli bellek – örgütleme", "yanilgi": "orgutleme-eklemleme-farki" },
+        { "metin": "Uzun süreli bellek – eklemleme" },
+        { "metin": "İşleyen bellek – kodlama", "yanilgi": "bellek-depo-kapasite" },
+        { "metin": "İşleyen bellek – anlamlandırma", "yanilgi": "bellek-depo-kapasite" },
+        { "metin": "Duyusal bellek – algı", "yanilgi": "bellek-depo-kapasite" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yeni bilginin var olan eski bilgilerle ilişkilendirilerek onları değiştirmesi ve yeniden yapılandırılmış yeni bir bütün oluşturması **uzun süreli bellek – eklemleme**dir."
+      ]
+    }
+  ]
+}

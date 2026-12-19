@@ -1,0 +1,353 @@
+{
+  "id": "etk-okul-yonetimi-ve-etik-disi",
+  "dersId": "egitim-ve-ogretimde-etik",
+  "sira": 3,
+  "ad": "İş Hayatında Etik Dışı Davranışlar ve Okul Yöneticisinin Etik Liderliği",
+  "onkosullar": ["etk-meslek-ve-ogretmenlik-etigi"],
+  "ozet": "İş hayatında 16 etik dışı davranış başlığı tanımlanır: ayrımcılık (kurumsal ve açık), kayırma, rüşvet, mobbing (psikolojik baskı), sömürü/istismar, ihmal (TCK md. 230), bencillik, yolsuzluk, yaranma–dalkavukluk, şiddet, hakaret/küfür, bedensel ve cinsel taciz, kötü alışkanlıklar, yetkinin kötüye kullanımı, dedikodu ve zimmet.\nZimmet bir yolsuzluk türüdür; rüşvetten farkı alıcı ve vericinin bulunmamasıdır. Sömürüde mağdurun gönüllü rızası olsa bile sömürü niteliği değişmez.\nEtik ihlallerin sonuçları bireysel (iş/saygınlık/özsaygı kaybı), kurumsal (imaj, iş birliği, iletişim ve bağlılık kaybı) ve toplumsal (yozlaşmanın kurumsallaştırılması, değer kaybı, anomik davranışlar) olarak sınıflanır.\nOkul yöneticilerinin etik liderlik becerileri dört boyuttur: karar verme sürecinde etik, davranışsal etik, iletişim sürecinde etik ve örgüt iklimi oluşturma sürecinde etik.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "517-521", "pdfSayfa": "502-506" },
+    { "kod": "KITAP", "basiliSayfa": "523-526", "pdfSayfa": "508-511" },
+    { "kod": "SB", "basiliSayfa": "78-84", "pdfSayfa": "76-82" }
+  ],
+  "kavramlar": [
+    {
+      "id": "etik-disi-davranislar",
+      "ad": "Etik Dışı Davranışlar",
+      "tanim": "Çalışma ve kamu yaşamında ilke ihlali oluşturan eylemlerdir: ayrımcılık, kayırma, rüşvet, mobbing, sömürü, ihmal, bencillik, yolsuzluk, yaranma–dalkavukluk, şiddet, hakaret/küfür, bedensel ve cinsel taciz, kötü alışkanlıklar, yetkinin kötüye kullanımı, dedikodu ve zimmet.",
+      "karisir": ["ihlal-sonuclari"]
+    },
+    {
+      "id": "rusvet-zimmet-yolsuzluk",
+      "ad": "Rüşvet, Zimmet ve Yolsuzluk",
+      "tanim": "Rüşvet maddesel çıkar karşılığı ayrıcalıklı kamu işlemidir; zimmet kamu para/malının kişisel kullanımıdır (alıcı–verici yoktur); yolsuzluk ise maddi veya manevi (siyasi) menfaatle yetkinin hukuk dışı kullanımıdır.",
+      "karisir": ["etik-disi-davranislar"]
+    },
+    {
+      "id": "ihlal-sonuclari",
+      "ad": "Etik İhlallerin Sonuçları",
+      "tanim": "Etik dışı davranışların doğurduğu bireysel (iş, saygınlık, güven ve özsaygı kaybı), kurumsal (imaj zedelenmesi, iş birliği/iletişim/bağlılık kaybı) ve toplumsal (yozlaşmanın kurumsallaştırılması, değer kaybı, anomik davranışlar) etkilerdir.",
+      "karisir": ["etik-disi-davranislar"]
+    },
+    {
+      "id": "etik-liderlik-becerileri",
+      "ad": "Okul Yöneticilerinin Etik Liderlik Becerileri",
+      "tanim": "Okul yöneticisinin dört boyuttaki etik liderliğidir: karar verme sürecinde etik, davranışsal etik, iletişim sürecinde etik ve örgüt iklimi oluşturma sürecinde etik.",
+      "karisir": ["ihlal-sonuclari"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "İş Hayatında Etik Dışı Davranışlar",
+      "metin": "Kitap s. 517–519'da iş hayatındaki etik dışı davranışları 16 başlıkta tanımlar. **Ayrımcılık** ikiye ayrılır: kadın veya azınlıkların eşit temsil edilmemesi **kurumsal ayrımcılık**, cinsiyet veya ırka dayalı geleneksel ayrımcılık **açık ayrımcılık**tır.\n**Kötü alışkanlıklar** (okul, çocuk yuvası, yetiştirme yurdunda sigara, alkol, kumar vb.) kişisellikten çıkıp **kamu alanına taşınarak** çocuklara kötü model olma nedeniyle etik suç sayılır. **İhmal**, TCK md. 230'a atıfla görevin savsaklanması, geciktirilmesi veya geçerli neden olmadan üst buyruğunun yapılmamasıdır.",
+      "tablo": {
+        "basliklar": ["Davranış", "Ayırt Edici İpucu"],
+        "satirlar": [
+          ["Kayırma", "Aile/akrabalık gibi manevi etkileme araçlarıyla ayrıcalık tanıma"],
+          ["Rüşvet", "Para, mal, hediye gibi maddesel çıkar karşılığı ayrıcalıklı işlem"],
+          ["Zimmet", "Kamu para/malını kişisel kullanma (rüşvetten farkı: alıcı–verici yoktur)"],
+          ["Yolsuzluk", "Maddi veya manevi (siyasi) menfaatle yetkinin hukuk dışı kullanımı"],
+          ["Mobbing (Psikolojik Baskı)", "Eşit statü veya ast–üst arasında iş hayatından dışlamaya dönük sistematik manevi saldırı"],
+          ["Sömürü (İstismar)", "Çıkar lehine eşitsiz kullanım; gönüllü rıza olsa bile niteliği değişmez"],
+          ["İhmal", "Görevin savsaklanması/geciktirilmesi, üst buyruğunun geçerli neden olmadan yapılmaması"],
+          ["Yetkinin Kötüye Kullanımı", "Yasal yetkinin veriliş amacı dışında kişisel çıkar için kullanılması"],
+          ["Yaranma – Dalkavukluk", "Sahtekârca yöneticiye yaranmayı başarı bedeli görme"],
+          ["Şiddet / Hakaret / Taciz", "Fiziksel–yön değiştirmiş şiddet, sözlü şiddet (küfür) ve bedensel–cinsel taciz"]
+        ]
+      }
+    },
+    {
+      "baslik": "Etik Değerlere Uymayan Davranışların Sonuçları",
+      "metin": "Kitap s. 519'daki tablo sonuçları üç düzeye ayırır. Çoktan seçmeli sorularda özellikle **toplumsal** ve **kurumsal** sonuçların ayrımı test edilir.",
+      "tablo": {
+        "basliklar": ["Bireysel", "Kurumsal", "Toplumsal"],
+        "satirlar": [
+          ["İşini kaybetme, saygınlık ve güven kaybı", "Kurumsal saygınlık, müşteri ve imaj kaybı", "Yozlaşmanın kurumsallaştırılması"],
+          ["Toplumdan soyutlanma, özsaygı kaybı", "İş birliğinin ve grup etkililiğinin zayıflaması", "Etik değerlerin önemini yitirmesi"],
+          ["Kişisel benlik/imaj ve arkadaşlıkların bozulması", "Kurum içi iletişim ve örgütsel bağlılığın zayıflaması", "Anomik davranışların yaygınlaşması"]
+        ]
+      },
+      "uyari": "Kitap s. 519 tablosunda 'Anomik davranışların yaygınlaşması' ifadesi dizgi hatasıyla 'Anemik' yazılmıştır; SB Etik Test 2 S3'te doğru biçimi 'Anomik' olarak verilir."
+    },
+    {
+      "baslik": "Okul Yöneticilerinin Etik Liderlik Becerileri",
+      "metin": "Okul yöneticisinin etik liderliği dört boyutta gerçekleşir. **Toplumla ilişkilerin geliştirilmesi** ise liderlik becerileri başlığı altında değil, s. 521'deki *Eğitim Yönetiminde Etik* ilkeleri kutusunda yer alır.",
+      "tablo": {
+        "basliklar": ["Boyut", "Öne Çıkan Uygulamalar"],
+        "satirlar": [
+          ["1. Karar Verme Sürecinde Etik", "Sistemli çözüm, politik/dini/ekonomik kişisel kazançtan kaçınma, ortak kararları uygulama, sınırlarını bilme"],
+          ["2. Davranışsal Etik", "Dürüstlük, eşit muamele, sevgi–iyilik–özgürlük–hoşgörü–sorumluluk–yaşama saygı, dürüstlük kültürü"],
+          ["3. İletişim Sürecinde Etik", "Sağlıklı iletişim ağı, iş doyumu, çalışanların kendisini rahat ve doğru ifade edebilmesi"],
+          ["4. Örgüt İklimi Oluşturma Sürecinde Etik", "Çalışanlara sahip çıkma, net kültür ve vizyon, öğretmeyi özendirme, yüksek moral, güven–saygı–ilgi ve takım ruhu"]
+        ]
+      },
+      "ornek": "Kitap s. 521 kutusundaki dikkat çekici ilke: **'Herkes tarafından istenen doğru değildir'** ve etik konularda cesaret."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir okul müdürünün okulda bulunan bir top A4 kâğıdını evine götürüp kişisel işlerinde kullanması hangi etik dışı davranıştır?",
+      "adimlar": [
+        "İşlemde para/hediye karşılığı bir karşı tarafa ayrıcalık sağlama yoktur; yani rüşvet değildir.",
+        "Kamusal bir malın yasalara aykırı biçimde kişisel kullanımına alınması **zimmet**tir."
+      ],
+      "cevap": "Zimmet"
+    },
+    {
+      "soru": "Okul müdürünün öğretmeyi özendiren etkinlikler yapması, yüksek moral ile güven ve saygıya dayalı takım ruhunu oluşturması hangi etik liderlik boyutudur?",
+      "adimlar": [
+        "Soru karar prosedürünü veya yalnızca sözlü iletişim ağını değil, okulun genel moral ve güven atmosferini vurguluyor.",
+        "Dolayısıyla **Örgüt iklimi oluşturma sürecinde etik** boyutuna girer."
+      ],
+      "cevap": "Örgüt iklimi oluşturma sürecinde etik"
+    }
+  ],
+  "ipuclari": [
+    "Alıcı ve verici varsa → **Rüşvet**; kamu malını/parasını kendine alıyorsa → **Zimmet**; akraba/yakınlık/manevi bağ varsa → **Kayırma**.",
+    "Etik ihlalin **3 toplumsal sonucu**nu ezberle: Yozlaşmanın kurumsallaştırılması, etik değerlerin önemini yitirmesi, anomik davranışların yaygınlaşması."
+  ],
+  "yanilgilar": [
+    {
+      "id": "rusvet-zimmet-kayirma",
+      "ad": "Rüşvet, zimmet, kayırma ve yolsuzluğu karıştırmak",
+      "neden": "Hepsi kamu görevinin kötüye kullanımı ve çıkar sağlama içerdiği için ayırt edici kriter unutuluyor.",
+      "hatirlatma": "Maddesel çıkarla karşıya ayrıcalık = Rüşvet; kamu malını kendi kullanma (alıcı–verici yok) = Zimmet; manevi/akrabalık bağı = Kayırma.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["rusvet-zimmet-yolsuzluk"]
+    },
+    {
+      "id": "mobbing-ihmal-diger",
+      "ad": "Mobbing, ihmal, ayrımcılık ve kötü alışkanlıkları karıştırmak",
+      "neden": "Kurum içi olumsuz davranışların her biri psikolojik baskı veya genel ihlal gibi etiketleniyor.",
+      "hatirlatma": "Dışlamaya dönük sistematik manevi saldırı = Mobbing; görevi savsaklama = İhmal; bir gruba önyargı = Ayrımcılık; kötü model = Kamu alanına taşıma.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["etik-disi-davranislar"]
+    },
+    {
+      "id": "sonuc-duzeyi-karisikligi",
+      "ad": "Bireysel, kurumsal ve toplumsal sonuçları karıştırmak",
+      "neden": "Kurum içi iletişim, iş birliği ve örgütsel bağlılık kaybı toplumsal sonuç sanılıyor.",
+      "hatirlatma": "İletişim/iş birliği/bağlılık = Kurumsal; özsaygı/iş kaybı = Bireysel; yozlaşmanın kurumsallaştırılması ve anomik davranışlar = Toplumsal.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["ihlal-sonuclari"]
+    },
+    {
+      "id": "liderlik-boyut-karisikligi",
+      "ad": "Dört etik liderlik becerisi ile yönetim ilkelerini karıştırmak",
+      "neden": "S. 521 kutusundaki 'toplumla ilişkiler' ilkesi de dört etik liderlik becerisinden biri sanılıyor.",
+      "hatirlatma": "Dört beceri: Karar verme, Davranışsal, İletişim, Örgüt iklimi. (Moral/güven/takım ruhu = Örgüt iklimi.)",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["etik-liderlik-becerileri"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "etk3-al-1",
+      "rol": "alistirma",
+      "altKavram": "etik-disi-davranislar",
+      "soru": "İş hayatında gerek aynı statüdeki çalışanlar arasında gerekse ast–üst arasında kişiyi iş hayatından dışlamak için yapılan manevi şiddet içeren sistematik saldırılar aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 4, "basiliSayfa": 523, "pdfSayfa": 508 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Psikolojik baskı" },
+        { "metin": "Sömürü (istismar)", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Bencillik", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Taciz", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Ayrımcılık", "yanilgi": "mobbing-ihmal-diger" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitap s. 518'deki tanıma göre iş hayatından dışlama amaçlı sistematik manevi saldırılar **psikolojik şiddet ve baskı (yıldırma/mobbing)** olarak adlandırılır."
+      ]
+    },
+    {
+      "id": "etk3-al-2",
+      "rol": "alistirma",
+      "altKavram": "rusvet-zimmet-yolsuzluk",
+      "soru": "Kamu görevlilerinin para, mal, hediye gibi birtakım maddesel çıkarlar karşılığında kişi ya da zümrelere ayrıcalıklı bir kamu işlemi yürütmesi aşağıdaki etik dışı davranışlardan hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 20, "basiliSayfa": 526, "pdfSayfa": 511 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (E) ile uyumlu. (Kaynak KT S20'de 'kümelerine' dizgi hatası vardır; s. 518'deki 'zümrelere' esas alınmıştır.)" },
+      "secenekler": [
+        { "metin": "Ayrımcılık", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Kayırma", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Zimmet", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Yolsuzluk", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Rüşvet" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Para, mal veya hediye gibi maddesel çıkar karşılığı ayrıcalıklı kamu işlemi yapmak **rüşvet**tir."
+      ]
+    },
+    {
+      "id": "etk3-al-3",
+      "rol": "alistirma",
+      "altKavram": "etik-liderlik-becerileri",
+      "soru": "Bir okul müdürünün öğretmeyi özendirici etkinlikler yapması, öğretmen ve öğrencilerin yüksek moral ile güven ve saygıya dayalı ilişkiler geliştirip takım ruhu oluşturmasını sağlaması hangi etik liderlik becerisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 7, "basiliSayfa": 524, "pdfSayfa": 509 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Karar verme sürecinde etik", "yanilgi": "liderlik-boyut-karisikligi" },
+        { "metin": "Davranışsal etik", "yanilgi": "liderlik-boyut-karisikligi" },
+        { "metin": "İletişim sürecinde etik", "yanilgi": "liderlik-boyut-karisikligi" },
+        { "metin": "Örgüt iklimi oluşturma sürecinde etik" },
+        { "metin": "Mesleki davranış sürecinde etik", "yanilgi": "liderlik-boyut-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Öğretmeyi özendirme, yüksek moral, güven ve saygı ortamı kurma **örgüt iklimi oluşturma sürecinde etik** becerisini yansıtır."
+      ]
+    },
+    {
+      "id": "etk3-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "etik-disi-davranislar",
+      "soru": "Hangi nedenle olursa olsun görevin savsaklanması ve geciktirilmesi veya üstü tarafından verilen buyrukların geçerli bir neden olmadan yapılmaması hangi etik dışı davranıştır?",
+      "kaynak": { "kod": "SB", "test": "Etik T3", "soruNo": 3, "basiliSayfa": 82, "pdfSayfa": 80 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Dalkavukluk", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Sömürü", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Yıldırma", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "İhmal" },
+        { "metin": "Yolsuzluk", "yanilgi": "rusvet-zimmet-kayirma" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kitap s. 518'de TCK md. 230'a atıfla bu tanım doğrudan **ihmal** olarak verilmektedir."
+      ]
+    },
+    {
+      "id": "etk3-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "rusvet-zimmet-yolsuzluk",
+      "soru": "Bir okul müdürünün okulda bulunan bir top A4 kâğıdını kendi evine götürüp kullanması aşağıdaki etik dışı davranışlardan hangisiyle açıklanır?",
+      "kaynak": { "kod": "SB", "test": "Etik T3", "soruNo": 9, "basiliSayfa": 83, "pdfSayfa": 81 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Zimmet" },
+        { "metin": "İstismar", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Rüşvet", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Bencillik", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "İhmal", "yanilgi": "mobbing-ihmal-diger" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kamusal bir malın yasalara aykırı şekilde kişisel kullanımına alınması (alıcı–verici olmaksızın) **zimmet**tir."
+      ]
+    },
+    {
+      "id": "etk3-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "etik-disi-davranislar",
+      "soru": "Çevrimiçi grupta yaşanan olumsuz bir olay nedeniyle artık uzaktan ders yapmayacağını, yalnızca aynı şehirde yaşayan öğrencilere yüz yüze ders vereceğini söyleyen akademisyenin bu davranışı hangisidir?",
+      "kaynak": { "kod": "SB", "test": "Etik T1", "soruNo": 4, "basiliSayfa": 78, "pdfSayfa": 76 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bencillik", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "İstismar", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Yıldırma", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Yolsuzluk", "yanilgi": "rusvet-zimmet-kayirma" },
+        { "metin": "Ayrımcılık" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Diğer şehirlerdeki öğrencileri dışlayıp yalnızca aynı şehirde yaşayanlara hizmet sunmak **ayrımcılık** örneğidir."
+      ]
+    },
+    {
+      "id": "etk3-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "ihlal-sonuclari",
+      "soru": "Aşağıdakilerden hangisi etik dışı davranışların **toplumsal** bir sonucudur?",
+      "kaynak": { "kod": "SB", "test": "Etik T2", "soruNo": 3, "basiliSayfa": 80, "pdfSayfa": 78 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Anomik davranışların ortaya çıkması" },
+        { "metin": "İmajın zedelenmesi", "yanilgi": "sonuc-duzeyi-karisikligi" },
+        { "metin": "Saygınlığını yitirme", "yanilgi": "sonuc-duzeyi-karisikligi" },
+        { "metin": "Özsaygısını yitirme", "yanilgi": "sonuc-duzeyi-karisikligi" },
+        { "metin": "Kişisel benliğin zarar görmesi", "yanilgi": "sonuc-duzeyi-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "**Anomik davranışların yaygınlaşması** etik ihlallerin toplumsal sonucudur; diğerleri bireysel veya kurumsal sonuçlardır."
+      ]
+    },
+    {
+      "id": "etk3-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "etik-disi-davranislar",
+      "soru": "Okul, çocuk yuvası ve yetiştirme yurdu gibi kurum çalışanlarının sigara, alkol, kumar gibi kötü alışkanlıklarını görev esnasında kullanmalarının etik suç sayılması doğrudan hangisiyle ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 18, "basiliSayfa": 526, "pdfSayfa": 511 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yetkiyi kötüye kullanma", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Sömürü (istismar) ilişkisi geliştirme", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Görevini ihmal etme", "yanilgi": "mobbing-ihmal-diger" },
+        { "metin": "Kamu alanına taşıma" },
+        { "metin": "Hizmeti bencilce yerine getirme", "yanilgi": "mobbing-ihmal-diger" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kitap s. 519'da kötü alışkanlıkların kişisellikten çıkıp **kamu alanına taşınarak** çocuklara kötü model olması vurgulanır."
+      ]
+    },
+    {
+      "id": "etk3-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "ihlal-sonuclari",
+      "soru": "Aşağıdakilerden hangisi etik değerlerin ihlali nedeniyle gelişen **toplumsal** sonuçlar kapsamında değerlendirilebilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 19, "basiliSayfa": 526, "pdfSayfa": 511 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Çalışma arkadaşlarıyla ilişkilerin bozulması", "yanilgi": "sonuc-duzeyi-karisikligi" },
+        { "metin": "Yozlaşmanın kurumsallaştırılması" },
+        { "metin": "Örgütsel bağlılığın zayıflaması", "yanilgi": "sonuc-duzeyi-karisikligi" },
+        { "metin": "Grup çalışmalarının etkililiğini yitirmesi", "yanilgi": "sonuc-duzeyi-karisikligi" },
+        { "metin": "Kurum içi iletişimin zarar görmesi", "yanilgi": "sonuc-duzeyi-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "**Yozlaşmanın kurumsallaştırılması** toplumsal sonuçtur; arkadaşlık ilişkileri bireysel, örgütsel bağlılık/grup/iletişim kaybı kurumsal sonuçlardır."
+      ]
+    },
+    {
+      "id": "etk3-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "etik-liderlik-becerileri",
+      "soru": "Aşağıdakilerden hangisi kitapta sıralanan okul yöneticilerinin **dört etik liderlik becerisi** kapsamında yer almaz?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 15, "basiliSayfa": 526, "pdfSayfa": 511 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Örgüt iklimi oluşturma sürecinde", "yanilgi": "liderlik-boyut-karisikligi" },
+        { "metin": "Karar verme sürecinde", "yanilgi": "liderlik-boyut-karisikligi" },
+        { "metin": "Davranışsal etik", "yanilgi": "liderlik-boyut-karisikligi" },
+        { "metin": "İletişim sürecinde", "yanilgi": "liderlik-boyut-karisikligi" },
+        { "metin": "Toplumla ilişkilerin geliştirilmesi sürecinde" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Dört etik liderlik becerisi karar verme, davranışsal, iletişim ve örgüt iklimidir. **Toplumla ilişkilerin geliştirilmesi** s. 521'deki genel yönetim ilkeleri kutusunda geçer."
+      ]
+    },
+    {
+      "id": "etk3-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "etik-disi-davranislar",
+      "soru": "SB Etik Test 4 Soru 3 — Etik dışı davranma nedeni olamaz ('Çok özgeç olması' dizgisi).",
+      "kaynak": { "kod": "SB", "test": "Etik T4", "soruNo": 3, "basiliSayfa": 84, "pdfSayfa": 82 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "E seçeneğinde 'Çok özgeç olması' dizgi hatası bulunduğundan ('özgeci' olmalı) doğrudan havuza alınmadı."
+    },
+    {
+      "id": "etk3-unv-2",
+      "rol": "konuTesti",
+      "altKavram": "etik-liderlik-becerileri",
+      "soru": "KITAP KT Soru 6 — Okula etik davranışların yerleştirilmesi kapsamında değerlendirilemez.",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 524, "pdfSayfa": 509 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Soru bölüm ana metninde açıkça anlatılmayan yönetmelik maddelerine dayandığından (cevap anahtarı C: Etik yaptırımlar oluşturma) doğrulanmadı."
+    }
+  ]
+}

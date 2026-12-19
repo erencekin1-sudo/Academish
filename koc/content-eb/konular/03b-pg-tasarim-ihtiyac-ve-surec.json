@@ -1,0 +1,320 @@
+{
+  "id": "pg-tasarim-ihtiyac-ve-surec",
+  "dersId": "egitimde-program-gelistirme",
+  "sira": 2,
+  "ad": "Program Tasarımı Yaklaşımları ve Tyler–Taba Modeli",
+  "onkosullar": ["pg-program-turleri-ve-ogeleri"],
+  "ozet": "Program tasarımı yaklaşımları üç ana grupta toplanır: Konu Merkezli (konu, disiplin, geniş alan, korelasyon, süreç), Öğrenen Merkezli (öğrenci merkezli, yaşantı merkezli, radikal/romantik, hümanistik) ve Sorun Merkezli (yaşam şartları, çekirdek/core, toplumsal sorunlar yeniden kurmacılık).\nTyler'ın yaklaşımı merkeziyetçi ve dışarıdan belirlenen hedeflere dayalı 4 temel sorudan oluşur; Taba ise alt düzeyden yukarıya katılımcı bir süreçle gereksinim analizinden başlayarak 5 aşama önerir.\nTyler–Taba Modeli bu iki anlayışı birleştirerek hem merkezi hedef odaklılığı hem de öğretmen/öğrenci katılımını sağlar.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "246-248", "pdfSayfa": "243-245" },
+    { "kod": "SB", "basiliSayfa": "8", "pdfSayfa": "6" }
+  ],
+  "kavramlar": [
+    {
+      "id": "konu-merkezli-tasarim",
+      "ad": "Konu Merkezli Tasarım",
+      "tanim": "İçeriği ön planda tutan en yaygın tasarımdır (Sönmez, 2012). Konular aşamalı olarak basitten karmaşığa düzenlenir. Alt türleri: konu, disiplin (ders), geniş alan, korelasyon ve süreç tasarımı.",
+      "karisir": ["ogrenen-merkezli-tasarim", "sorun-merkezli-tasarim"]
+    },
+    {
+      "id": "ogrenen-merkezli-tasarim",
+      "ad": "Öğrenen Merkezli Tasarım",
+      "tanim": "Öğrencinin ilgi, ihtiyaç, yetenek ve bireysel farklılıklarını merkeze alır. Alt türleri: öğrenci merkezli, yaşantı merkezli, radikal (romantik) ve hümanistik (insancıl) tasarım.",
+      "karisir": ["konu-merkezli-tasarim", "sorun-merkezli-tasarim"]
+    },
+    {
+      "id": "sorun-merkezli-tasarim",
+      "ad": "Sorun Merkezli Tasarım",
+      "tanim": "Toplumun sorunlarını çözmeye çalışan, problem çözme, proje tabanlı öğrenme ve örnek olaya başvuran yaklaşımdır. Alt türleri: yaşam şartları, çekirdek (core) ve toplumsal sorunlar yeniden kurmacılık.",
+      "karisir": ["ogrenen-merkezli-tasarim", "konu-merkezli-tasarim"]
+    },
+    {
+      "id": "tyler-yaklasimi",
+      "ad": "Tyler'ın Yaklaşımı",
+      "tanim": "Dışarıdan belirlenen hedeflere dayalı merkeziyetçi yaklaşımdır. Dört temel soru: amaçlar ne olmalı, öğrenciler nasıl ulaşabilir, öğretim stratejileri nelerdir, değerlendirme nasıl yapılmalıdır?",
+      "karisir": ["taba-yaklasimi"]
+    },
+    {
+      "id": "taba-yaklasimi",
+      "ad": "Taba'nın Yaklaşımı ve Tyler–Taba Modeli",
+      "tanim": "Taba, öğretmen ve okul topluluğunun katıldığı alt düzeyden yukarıya 5 aşamalı (gereksinim analiziyle başlayan) bir süreç önerir. Tyler–Taba Modeli iki yaklaşımı birleştirir.",
+      "karisir": ["tyler-yaklasimi"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Konu Merkezli Tasarım ve Alt Tasarımları",
+      "metin": "Eğitim programı tasarımı mimari bir planlamaya benzetilir ve eğitim felsefesinden yararlanılır. **Konu merkezli tasarım** (Sönmez, 2012) en yaygın tasarımdır; kazanımlar içeriğe göre düzenlenir, konular **aşamalı** olarak **basitten karmaşığa** sıralanır ve çoğunlukla ders kitabının doğrudan anlatımı/tekrarı biçiminde uygulanır.",
+      "tablo": {
+        "basliklar": ["Alt Tasarım", "Temel Özelliği", "Kitaptaki Örnek"],
+        "satirlar": [
+          ["Konu Tasarımı", "Konular detaylı, öğretmen merkezli, anlatım ve sunuş yoluyla işlenir", "—"],
+          ["Disiplin (Ders) Tasarımı", "Konular birleştirilerek ayrı dersler oluşturulur", "Kimya, Coğrafya, Tarih"],
+          ["Geniş Alan Tasarımı", "Dersler birleşerek yeni bir bütün oluşturur", "İlkokulda Hayat Bilgisi (Sosyal Bilgiler, Fen, Sağlık, Kültür vb.)"],
+          ["Korelasyon Tasarımı", "Bir konunun farklı derslerde sarmal/disiplinler arası işlenmesi", "Okul kuralları: Hayat Bilgisi + Türkçe hikâye + Görsel Sanatlar resim"],
+          ["Süreç Tasarımı", "Her konunun ayrı düşünme yolları ve farklı yöntemlerle işlenmesi", "Eleştirel düşünme, problem çözme, karar verme stratejileri"]
+        ]
+      },
+      "ornek": "Matematikte doğal sayılar → toplama/çıkarma → çarpma/bölme sırasıyla ders kitabını izleyip tekrarlarla pekiştirme **konu merkezli tasarım**dır."
+    },
+    {
+      "baslik": "Öğrenen Merkezli Tasarım ve Alt Tasarımları",
+      "metin": "Öğrencinin ilgi, ihtiyaç, yetenek ve bireysel farklılıklarını merkeze alır; öğrenmeyi bireyin gelişimsel sürecine uygun desteklemeyi ve öğrenciye aktif rol vermeyi amaçlar.",
+      "tablo": {
+        "basliklar": ["Alt Tasarım", "Odak Noktası"],
+        "satirlar": [
+          ["Öğrenci (Çocuk) Merkezli Tasarım", "Bireysel ihtiyaç, ilgi ve öğrenme tarzları; aktif katılım"],
+          ["Yaşantı Merkezli Tasarım", "Öğrencinin kendi deneyim ve yaşantılarından yola çıkarak planlama"],
+          ["Radikal (Romantik) Tasarımlar", "Geleneksel sistemi eleştirme; öğrencinin doğasına uygun gelişim ve özgürlük (Pestalozzi etkisi)"],
+          ["Hümanistik (İnsancıl) Tasarım", "Kendini gerçekleştirme ve potansiyel; davranışçılığa karşı, içsel özellik, duygu ve düşünceler"]
+        ]
+      },
+      "uyari": "Kitapta basılı 246. sayfada dizgi hatasıyla 'Hümantik' yazılmıştır; doğru yazım **Hümanistik (İnsancıl) tasarım**dır."
+    },
+    {
+      "baslik": "Sorun Merkezli Tasarım ve Alt Tasarımları",
+      "metin": "Toplumun sorunlarını çözmeye çalışır; **problem çözme**, **proje tabanlı öğrenme** ve **örnek olay** yöntemlerine başvurur. Sosyal, geleneksel ve kültürel değerlerin güçlendirilmesi amaçlanır.",
+      "tablo": {
+        "basliklar": ["Alt Tasarım", "Temel Vurgu"],
+        "satirlar": [
+          ["Yaşam Şartları Tasarımı", "Günlük yaşamın sorunlarını çözmeye yönelik problem çözme becerileri (ör. Güncel Olaylar Köşesi)"],
+          ["Çekirdek (Core) Tasarım", "Öğrencilerin kazanması gereken temel bilgi, beceri ve değerlerin temeli"],
+          ["Toplumsal Sorunlar Yeniden Kurmacılık", "Okul sorunlarla ilgilenen değil sorunları çözen kurum olmalı; toplumun iyileşmesi"]
+        ]
+      }
+    },
+    {
+      "baslik": "Tyler, Hilda Taba ve Tyler–Taba Modelleri",
+      "metin": "Program geliştirme sürecinde Tyler ve Taba farklı yönlerden ilerler; **Tyler–Taba Modeli** bu iki yaklaşımı birleştirerek hem merkezi hedef odaklılık hem de katılımcı tasarım anlayışı oluşturur.",
+      "tablo": {
+        "basliklar": ["Model", "Tasarım Yönü", "Temel Sorular / Aşamalar"],
+        "satirlar": [
+          ["Tyler", "Merkeziyetçi (dışarıdan belirlenen hedefler; yönetici, uzman, öğretmen ekibi)", "1. Amaçlar ne olmalıdır? 2. Öğrenciler bu amaçlara nasıl ulaşabilir? 3. Öğretim stratejileri nelerdir? 4. Değerlendirme nasıl yapılmalıdır?"],
+          ["Taba", "Katılımcı, alt düzeyden yukarıya (öğretmen ve okul topluluğu)", "1. Gereksinimlerin analiz edilmesi, 2. Amaçların belirlenmesi, 3. İçeriğin oluşturulması, 4. Öğrenme deneyimlerinin planlanması, 5. Değerlendirme stratejilerinin geliştirilmesi"],
+          ["Tyler–Taba", "İkisinin sentezi", "Toplumsal/bireysel ihtiyaçlara dayalı, belirli hedeflerle organize edilen katılımcı model"]
+        ]
+      },
+      "uyari": "Bu kitap bölümünde (basılı 240–249) ayrı bir ihtiyaç belirleme teknikleri alt başlığı yer almaz; gereksinim analizi yalnızca Taba yaklaşımının ilk aşaması olarak sunulur."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Hayat Bilgisi dersinin Sosyal Bilgiler, Fen, Sağlık ve Kültür konularını tek çatı altında toplaması ile 'okul kuralları' konusunun Hayat Bilgisi, Türkçe ve Görsel Sanatlar derslerinde birlikte ele alınması sırasıyla hangi konu merkezli alt tasarımlardır?",
+      "adimlar": [
+        "Birden çok dersin birleşerek tek bir bütün ders oluşturması → **Geniş alan tasarımı**.",
+        "Tek bir konunun ayrı ayrı var olan farklı derslerde ilişkilendirilerek işlenmesi → **Korelasyon tasarımı**."
+      ],
+      "cevap": "Geniş alan tasarımı – Korelasyon tasarımı"
+    },
+    {
+      "soru": "Bir program geliştirme ekibi işe öğretmen ve okul topluluğunun katılımıyla toplumun ve öğrencilerin gereksinimlerini analiz ederek başlıyor; ardından amaç, içerik, öğrenme deneyimleri ve değerlendirme stratejilerini oluşturuyor. Bu yaklaşım hangisine aittir?",
+      "adimlar": [
+        "Katılımcı ve alt düzeyden yukarıya ilerleme ile ilk adımın **gereksinimlerin analiz edilmesi** olması **Taba'nın yaklaşımı**nı işaret eder.",
+        "Merkeziyetçi 4 temel soruyla ilerleyen yaklaşım ise Tyler'a aittir."
+      ],
+      "cevap": "Taba'nın yaklaşımı"
+    }
+  ],
+  "ipuclari": [
+    "Dersler birleşip yeni bir ders olduysa **Geniş Alan**; dersler ayrı kalıp aynı konu hepsinde işlendiyse **Korelasyon**.",
+    "Tyler = **merkeziyetçi, 4 soru**; Taba = **katılımcı, alt düzeyden yukarıya, gereksinim analiziyle başlayan 5 aşama**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "konu-ogrenen-sorun-karisikligi",
+      "ad": "Konu, öğrenen ve sorun merkezli ana aileleri karıştırmak",
+      "neden": "Ders kitabı/aşamalı konu sırası, öğrenci ilgisi ve toplumsal sorun çözme vurguları ayrıştırılmıyor.",
+      "hatirlatma": "**Konu merkezli** = içerik/aşamalılık; **Öğrenen merkezli** = ilgi, ihtiyaç ve deneyim; **Sorun merkezli** = günlük/toplumsal sorun çözme.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["konu-merkezli-tasarim", "ogrenen-merkezli-tasarim", "sorun-merkezli-tasarim"]
+    },
+    {
+      "id": "genis-alan-korelasyon-karisikligi",
+      "ad": "Geniş alan ile korelasyon tasarımını karıştırmak",
+      "neden": "İkisi de birden fazla alanla ilgili olduğu için derslerin birleşmesi ile konunun farklı derslere yayılması ayrılmıyor.",
+      "hatirlatma": "**Geniş alan**: dersler birleşir (Hayat Bilgisi). **Korelasyon**: dersler ayrıdır ama aynı konu farklı derslerde işlenir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["konu-merkezli-tasarim"]
+    },
+    {
+      "id": "ogrenen-alt-tasarim-karisikligi",
+      "ad": "Öğrenen merkezli alt tasarımları birbirine karıştırmak",
+      "neden": "Öğrenci merkezli, yaşantı merkezli, radikal (romantik) ve hümanistik tasarımların hepsi bireye odaklı olduğu için ayırt edici kavramları kaçırılıyor.",
+      "hatirlatma": "**Yaşantı** = kendi deneyimleri; **Radikal/Romantik** = geleneksel sisteme eleştiri, doğa ve özgürlük (Pestalozzi); **Hümanistik** = kendini gerçekleştirme, davranışçılığa karşı duruş.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["ogrenen-merkezli-tasarim"]
+    },
+    {
+      "id": "sorun-alt-tasarim-karisikligi",
+      "ad": "Sorun merkezli alt tasarımları karıştırmak",
+      "neden": "Yaşam şartları, çekirdek (core) ve yeniden kurmacılık tasarımlarının vurgu düzeyleri karıştırılıyor.",
+      "hatirlatma": "**Yaşam şartları** = günlük yaşam sorun çözme; **Çekirdek (core)** = temel bilgi, beceri ve değerlerin temeli; **Yeniden kurmacılık** = okul sorunları çözen ve toplumu iyileştiren kurum.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["sorun-merkezli-tasarim"]
+    },
+    {
+      "id": "tyler-taba-karisikligi",
+      "ad": "Tyler ile Taba yaklaşımlarını ters eşleştirmek",
+      "neden": "İki yaklaşım ortak Tyler–Taba modelinde birleştiği için yön ve başlangıç adımı karıştırılıyor.",
+      "hatirlatma": "**Tyler** = merkeziyetçi, 4 temel soru. **Taba** = katılımcı, alt düzeyden yukarıya, ilk adımı **gereksinim analizi** olan 5 aşama.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["tyler-yaklasimi", "taba-yaklasimi"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "pg2-al-1",
+      "rol": "alistirma",
+      "altKavram": "konu-merkezli-tasarim",
+      "soru": "Öğretmen, ilkokul matematik müfredatındaki konuları basitten karmaşığa doğru düzenlemekte ve öğrencilerin bilgiyi aşamalı olarak öğrenmesini hedeflemektedir. Önce doğal sayılar, sonra toplama-çıkarma, ardından çarpma-bölme öğretilir. Öğretmen genellikle ders kitabını takip edip konuları doğrudan anlatır ve öğrencilerden tekrarlarla pekiştirmelerini bekler.\nBu uygulamada yararlanılan program yaklaşımı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 1, "basiliSayfa": 248, "pdfSayfa": 245 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Konu merkezli tasarım" },
+        { "metin": "Birey merkezli tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Sorun merkezli tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Öğrenen merkezli tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Çekirdek tasarımı", "yanilgi": "sorun-alt-tasarim-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Konuların aşamalı olarak basitten karmaşığa sıralanması, ders kitabının doğrudan anlatımı ve tekrar vurgusu **konu merkezli tasarım**ın temel göstergeleridir."
+      ]
+    },
+    {
+      "id": "pg2-al-2",
+      "rol": "alistirma",
+      "altKavram": "ogrenen-merkezli-tasarim",
+      "soru": "I. Çocuk merkezli tasarım\nII. Yaşantı merkezli tasarım\nIII. Romantik tasarım\nIV. Hümanist tasarım\nYukarıda ifade edilen özelliklerden hangileri öğrenen merkezli tasarımın ögeleridir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 2, "basiliSayfa": 248, "pdfSayfa": 245 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "I ve II", "yanilgi": "ogrenen-alt-tasarim-karisikligi" },
+        { "metin": "I ve IV", "yanilgi": "ogrenen-alt-tasarim-karisikligi" },
+        { "metin": "II, III ve IV", "yanilgi": "ogrenen-alt-tasarim-karisikligi" },
+        { "metin": "I, II ve IV", "yanilgi": "ogrenen-alt-tasarim-karisikligi" },
+        { "metin": "I, II, III ve IV" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kitaba göre öğrenen merkezli tasarımın dört alt türü: öğrenci (çocuk) merkezli, yaşantı merkezli, radikal (romantik) ve hümanistik (insancıl) tasarımdır."
+      ]
+    },
+    {
+      "id": "pg2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "sorun-merkezli-tasarim",
+      "soru": "Sinan Öğretmen derste teorik bilgilerle birlikte toplumsal sorunlara da eğilmektedir. Bu bağlamda sınıfta Güncel Olaylar Köşesi oluşturmuştur. Dersin sonuna doğru güncel sorunlara yönelik çözüm önerilerini sınıfta öğrencilerle paylaşır.\nYukarıda açıklamaları yapılan kavram aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 3, "basiliSayfa": 248, "pdfSayfa": 245 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Hümanistik", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Geniş alan", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Yaşam şartları" },
+        { "metin": "Yaşantı merkezli", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Çocuk merkezli", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Güncel/günlük yaşam sorunlarına yönelik çözüm önerileri geliştirmeyi amaçlayan tasarım, sorun merkezli tasarımlardan **yaşam şartları** tasarımıdır."
+      ]
+    },
+    {
+      "id": "pg2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "konu-merkezli-tasarim",
+      "soru": "İlkokulda Hayat Bilgisi dersi içerisinde Sosyal Bilgiler, Fen, Sağlık ve Kültür gibi alanların birleşerek tek bir bütün oluşturması hangi tasarım yaklaşımına örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Geniş alan tasarımı" },
+        { "metin": "Korelasyon tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Konu tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Yaşantı merkezli tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Yaşam şartları tasarımı", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Farklı derslerin birleşerek yeni ve bütüncül bir ders oluşturması **geniş alan tasarımı**dır."
+      ]
+    },
+    {
+      "id": "pg2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "konu-merkezli-tasarim",
+      "soru": "Hayat Bilgisi dersinde 'okul kuralları' işlendikten sonra Türkçe dersinde okul kurallarıyla ilgili bir hikâye okutulması ve Görsel Sanatlar dersinde aynı konuyla ilgili sulu boya resim yaptırılması hangi tasarıma örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Disiplin (ders) tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Geniş alan tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Korelasyon tasarımı" },
+        { "metin": "Süreç tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
+        { "metin": "Çekirdek (core) tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Dersler ayrı kalmakla birlikte tek bir konunun farklı dersler içinde ilişkilendirilerek (disiplinler arası) işlenmesi **korelasyon tasarımı**dır."
+      ]
+    },
+    {
+      "id": "pg2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "sorun-merkezli-tasarim",
+      "soru": "Okulun sorunlarla yalnızca ilgilenen değil, sorunları doğrudan çözen bir kurum olması gerektiğini ve toplumun iyileştirilmesini amaçladığını savunan tasarım yaklaşımı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yaşam şartları tasarımı", "yanilgi": "sorun-alt-tasarim-karisikligi" },
+        { "metin": "Çekirdek (core) tasarım", "yanilgi": "sorun-alt-tasarim-karisikligi" },
+        { "metin": "Toplumsal sorunlar yeniden kurmacılık tasarımı" },
+        { "metin": "Radikal (romantik) tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Süreç tasarımı", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Okulu toplumsal sorunları çözen ve toplumu iyileştiren kurum olarak konumlandıran sorun merkezli yaklaşım **toplumsal sorunlar yeniden kurmacılık tasarımı**dır."
+      ]
+    },
+    {
+      "id": "pg2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "taba-yaklasimi",
+      "soru": "Öğretmenlerin ve okul topluluğunun katılımıyla alt düzeyden yukarıya doğru ilerleyen ve ilk aşamasında toplumun ile öğrencilerin gereksinimlerini analiz etmeyi öneren program geliştirme yaklaşımı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Tyler'ın yaklaşımı", "yanilgi": "tyler-taba-karisikligi" },
+        { "metin": "Taba'nın yaklaşımı" },
+        { "metin": "Konu tasarımı", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Disiplin tasarımı", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
+        { "metin": "Radikal tasarım", "yanilgi": "konu-ogrenen-sorun-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Alt düzeyden yukarıya, katılımcı ve ilk adımı **gereksinimlerin analiz edilmesi** olan 5 aşamalı yaklaşım **Taba**'ya aittir."
+      ]
+    },
+    {
+      "id": "pg2-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "tyler-yaklasimi",
+      "soru": "Aşağıdakilerden hangisi Tyler'ın program geliştirme sürecinde dayandığı **dört temel sorudan** biri **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Programın amaçları ne olmalıdır?", "yanilgi": "tyler-taba-karisikligi" },
+        { "metin": "Öğrenciler bu amaçlara nasıl ulaşabilir?", "yanilgi": "tyler-taba-karisikligi" },
+        { "metin": "Öğretim stratejileri nelerdir?", "yanilgi": "tyler-taba-karisikligi" },
+        { "metin": "Gereksinimler hangi okul topluluğunca analiz edilmelidir?" },
+        { "metin": "Değerlendirme nasıl yapılmalıdır?", "yanilgi": "tyler-taba-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Tyler'ın 4 temel sorusu: (1) amaçlar ne olmalıdır, (2) öğrenciler bu amaçlara nasıl ulaşabilir, (3) öğretim stratejileri nelerdir, (4) değerlendirme nasıl yapılmalıdır.",
+        "Okul topluluğunun katılımıyla gereksinim analizi yapmak **Taba** yaklaşımının ilk aşamasıdır."
+      ]
+    }
+  ]
+}

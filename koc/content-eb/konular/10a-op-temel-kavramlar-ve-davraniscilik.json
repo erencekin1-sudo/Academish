@@ -1,0 +1,428 @@
+{
+  "id": "op-temel-kavramlar-ve-davraniscilik",
+  "dersId": "ogrenme-psikolojisi",
+  "sira": 1,
+  "ad": "Öğrenme Temelleri ve Davranışçı Kuramlar",
+  "onkosullar": [],
+  "ozet": "Geçmiş yaşantılar öğrenmeyi transfer (olumlu/olumsuz aktarım, ileriye etkin kolaylaştırma) ve ket vurma (ileriye/geriye bozucu etki) yoluyla etkiler; ket vurma yalnızca hafıza/sözel bilgilerde görülür.\nDavranışçı süreçlerde genelleme üçe ayrılır (uyarıcı, tepki, öğrenmenin genellemesi); ek koşullanma türleri birleşik, üst düzey ve duyusal ön koşullanmadır.\nSönme pekiştireç yokluğunda, alışma ise pekiştireç varken tepki azalmasıdır; duyarlılaşma alışmanın tersi, alışkanlık kazanma davranışın otomatikleşmesidir.\nOlumlu ve olumsuz pekiştirme davranışı artırırken I. ve II. tip ceza iticidir; kaçma klasik, kaçınma edimsel koşullanmayla oluşur.\nPekiştirme tarifeleri sürekli, sabit/değişken/artan aralıklı, sabit/değişken/artan oranlı ve katışık olarak sınıflanır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "473-478", "pdfSayfa": "463-468" },
+    { "kod": "KITAP", "basiliSayfa": "482-483", "pdfSayfa": "472-473" }
+  ],
+  "kavramlar": [
+    {
+      "id": "transfer-aktarim",
+      "ad": "Transfer (Aktarım)",
+      "tanim": "Bir alanda öğrenilen ilke ve becerilerin başka alanlara veya problem durumlarına uygulanmasıdır. Önceki öğrenme sonrakini kolaylaştırıyorsa olumlu aktarım (ileriye etkin kolaylaştırma), zorlaştırıyorsa olumsuz aktarımdır.",
+      "karisir": ["ket-vurma"]
+    },
+    {
+      "id": "ket-vurma",
+      "ad": "Ket Vurma (Bozucu Etki)",
+      "tanim": "Öğrenilen bir sözel bilginin önceki veya sonraki sözel bilgileri engellemesi, bozması ya da unutturmasıdır. Yalnızca hafızayla (bilişsel yapı) ilgilidir; psikomotor becerilerde görülmez.",
+      "karisir": ["transfer-aktarim"]
+    },
+    {
+      "id": "uyarici-tepkigenellemesi",
+      "ad": "Uyarıcı ve Tepki Genellemesi",
+      "tanim": "Uyarıcı genellemesi (tepkisel), koşullu uyarıcıya verilen tepkinin benzer uyarıcılara gösterilmesidir. Tepki genellemesi (edimsel), aynı ya da benzer uyarıcılara aynı amaçlı fakat farklı tepkiler üretilmesidir.",
+      "karisir": ["ogrenmenin-genellemesi"]
+    },
+    {
+      "id": "ogrenmenin-genellemesi",
+      "ad": "Öğrenmenin Genellemesi",
+      "tanim": "Bir uyarıcı ayırt edici uyarıcıya dönüştükten sonra ona gösterilen istemli (edimsel) tepkinin benzer başka uyarıcılara da verilmesidir.",
+      "karisir": ["uyarici-tepkigenellemesi"]
+    },
+    {
+      "id": "birlesik-ustduzey-duyusal",
+      "ad": "Birleşik, Üst Düzey ve Duyusal Koşullanma",
+      "tanim": "Birleşik koşullanmada birden fazla nötr uyarıcı koşulsuz uyarıcıyla aynı anda eşleşir; üst düzeyde mevcut koşullu uyarıcı koşulsuz yerine geçer; duyusal ön koşullanmada iki nötr uyarıcı başta koşulsuz uyarıcı olmadan eşleşir.",
+      "karisir": ["karsit-kosullanma"]
+    },
+    {
+      "id": "sonme-alisma",
+      "ad": "Sönme ve Alışma (Duyarsızlaşma)",
+      "tanim": "Sönmede pekiştireç kesildiği için tepki azalır ve biter. Alışmada ise pekiştireç varlığına rağmen tepki azalıp neredeyse yok olur. Duyarlılaşma alışmanın tersidir; alışkanlık kazanma davranışın otomatikleşmesidir.",
+      "karisir": ["karsit-kosullanma"]
+    },
+    {
+      "id": "karsit-kosullanma",
+      "ad": "Zıt Tepki ve Karşıt Koşullanma",
+      "tanim": "Guthrie'nin zıt tepki ilkesinde iki zıt uyarıcı eşzamanlı verilerek tepki karşıtına çevrilir. Karşıt koşullanma bunu ve zamanla koşullu uyarıcının karşıtının verilmesini kapsayan genel ilkedir.",
+      "karisir": ["sonme-alisma", "birlesik-ustduzey-duyusal"]
+    },
+    {
+      "id": "pekistirec-pekistirme",
+      "ad": "Pekiştireç ve Pekiştirme",
+      "tanim": "Pekiştireç, ortama eklendiğinde veya çıkarıldığında davranışı artıran ya da azaltan uyarıcı değişkendir. Olumlu pekiştirmede +PÇ eklenir, olumsuz pekiştirmede -PÇ ortamdan çıkarılır.",
+      "karisir": ["ceza-turleri", "donut"]
+    },
+    {
+      "id": "ceza-turleri",
+      "ad": "I. ve II. Tip Ceza",
+      "tanim": "Ceza her koşulda iticidir. I. tip cezada olumsuz pekiştireç (itici uyarıcı) ortama eklenir; II. tip cezada olumlu pekiştireç (hoşa giden uyarıcı) ortamdan çıkarılır. Ceza bazen kaçınma davranışlarını koşullayabilir.",
+      "karisir": ["pekistirec-pekistirme", "kacma-kacinma"]
+    },
+    {
+      "id": "kacma-kacinma",
+      "ad": "Kaçma ve Kaçınma",
+      "tanim": "Kaçma, cezaya/tehlikeye maruz kalındığında verilen klasik koşullanmalı tepkidir. Kaçınma, tehlikeye maruz kalmamak için önceden tedbir almaya dayalı edimsel koşullanmalı davranıştır.",
+      "karisir": ["ceza-turleri"]
+    },
+    {
+      "id": "pekistirme-tarifeleri",
+      "ad": "Pekiştirme Tarifeleri",
+      "tanim": "Pekiştirecin davranış sayısına (oranlı) veya geçen süreye (aralıklı) göre veriliş düzenidir. Sürekli, sabit/değişken/artan aralıklı, sabit/değişken/artan oranlı ve katışık tarifeleri içerir.",
+      "karisir": ["pekistirec-pekistirme"]
+    },
+    {
+      "id": "donut",
+      "ad": "Dönüt (Geri Bildirim)",
+      "tanim": "Öğrencinin performansına göre eksik olduğu ya da düzeltmesi gereken noktaların kendisine bildirilmesidir.",
+      "karisir": ["pekistirec-pekistirme"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Geçmiş Yaşantılar: Transfer (Aktarım) ve Ket Vurma",
+      "metin": "Transfer, bir alanda öğrenilen ilke veya becerinin farklı bir alana uygulanmasıdır. Psikomotor becerilerde de (bisiklet → motosiklet) zihinsel ilkelerde de (matematik → fizik) görülür.\nKet vurma ise transferden farklı olarak **yalnızca hafızayla ve sözel bilgilerle** ilgilidir; psikomotor becerilerde ket vurma oluşmaz. Eski sözel bilgi yeniyi engelliyorsa **ileriye ket vurma**, yeni sözel bilgi eskiyi bozuyorsa **geriye ket vurma** denir.",
+      "tablo": {
+        "basliklar": ["Kavram", "Alan", "Etki Yönü", "Kitap Örneği"],
+        "satirlar": [
+          ["Olumlu Aktarım", "Psikomotor / zihinsel", "Önceki → sonrakini kolaylaştırır", "Saz çalanın gitarı kolay öğrenmesi"],
+          ["İleriye Etkin Kolaylaştırma", "Olumlu aktarım", "Önceki öğrenme yeniyi destekler", "İngilizce bilenin Fransızcayı kolay öğrenmesi"],
+          ["Olumsuz Aktarım", "Psikomotor / benzer beceri", "Önceki alışkanlık yeniyi zorlaştırır", "Soldan direksiyon → sağdan direksiyon"],
+          ["İleriye Ket Vurma", "Yalnızca sözel hafıza", "Eski bilgi yeniyi engeller", "Yeni yıl başında eski tarihi yazma"],
+          ["Geriye Ket Vurma", "Yalnızca sözel hafıza", "Yeni bilgi eskiyi bozar", "Boşanınca evlilik soyadını yazma"]
+        ]
+      },
+      "uyari": "Kitapta bölüm girişindeki üst başlık 'Öğretmeyi Etkileyen Faktörler' olarak dizilmiştir; içerik öğrenmeyi etkileyen geçmiş yaşantıları kapsar."
+    },
+    {
+      "baslik": "Genelleme Türleri",
+      "metin": "Genelleme sorusunda önce sürecin klasik (tepkisel) mi yoksa edimsel (istemli) mi olduğuna bakılır. Tepkisel süreçte tek uyarıcı benzer uyarıcılara genişliyorsa **uyarıcı genellemesi**; edimsel süreçte aynı amaç için farklı tepkiler üretiliyorsa **tepki genellemesi**, ayırt edici uyarıcıya verilen istemli tepki benzer uyarıcılara taşınıyorsa **öğrenmenin genellemesi** söz konusudur.",
+      "tablo": {
+        "basliklar": ["Genelleme Türü", "Süreç", "Ne Değişir?", "Kitap Örneği"],
+        "satirlar": [
+          ["Uyarıcı Genellemesi", "Tepkisel (Klasik)", "Uyarıcılar benzerleşir (`U1, U2, U3`), tepki aynıdır", "Doktora şükran → tüm doktorlara saygı"],
+          ["Tepki Genellemesi", "Edimsel", "Uyarıcı aynı/benzerdir, aynı amaçlı **farklı tepkiler** verilir", "İlgi görmek için farklı zararlı davranışlar"],
+          ["Öğrenmenin Genellemesi", "Edimsel", "Ayırt edici uyarıcı benzer uyarıcılara taşınır, istemli tepki sürer", "Yalanla ödevden kurtulanın benzer durumlarda hep aynı yolu seçmesi"]
+        ]
+      }
+    },
+    {
+      "baslik": "Diğer Koşullanma Türleri",
+      "metin": "Nötr uyarıcıların birbirleriyle ve koşulsuz uyarıcıyla eşleşme **sırası** üç koşullanma türünü birbirinden kesin olarak ayırır. Soruyu okurken 'eşzamanlı mı?', 'biri zaten koşullu uyarıcı mıydı?', 'önce şoksuz/koşulsuz eşleşme var mı?' sorularını sor.",
+      "tablo": {
+        "basliklar": ["Koşullanma Türü", "Aşama Özeti", "Kritik İpucu"],
+        "satirlar": [
+          ["Birleşik Koşullanma", "I. `Işık + Çan → Şok → Korku` · II. ikisi de ayrı ayrı `→ Korku`", "Birden fazla nötr uyarıcı aynı anda koşulsuz uyarıcıyla eşleşir"],
+          ["Üst Düzey Koşullanma (ÜDK)", "I. `Işık → Korku` · II. `Çan + Işık → Korku` → `Çan → Korku`", "Mevcut koşullu uyarıcı, koşulsuz uyarıcı yerine kullanılır"],
+          ["Duyusal Ön Koşullanma (DÖK)", "I. `Işık – Çan` (koşulsuz yok) · II. `Işık → Şok → Korku` · III. `Çan → Korku`", "İlk aşamada koşulsuz uyarıcı olmadan iki nötr uyarıcı eşleşir"]
+        ]
+      },
+      "ornek": "Havuzda boğulurken kenardaki şezlong ve havluyu aynı anda gören birinin sonra ikisinden de korkması: **Birleşik koşullanma**."
+    },
+    {
+      "baslik": "Sönme, Alışma, Duyarlılaşma ve Alışkanlık Kazanma",
+      "metin": "Bu dört kavram genellikle aynı soruda çeldirici olarak birlikte verilir. İlk kontrol: **Pekiştireç ortamda var mı?** Pekiştireç kesildiyse tepkinin bitmesi **sönme**; pekiştireç varken tepki azalıyorsa **alışma (duyarsızlaşma)**; tepki giderek artıyorsa **duyarlılaşma**; davranış sorgulanmadan otomatikleştiyse **alışkanlık kazanmadır**.",
+      "tablo": {
+        "basliklar": ["Süreç", "Pekiştireç", "Tepki Yönü", "Kitap Örneği"],
+        "satirlar": [
+          ["Sönme", "Yok (kesilir)", "Azalır ve biter", "Etsiz zil sesinde salyanın kesilmesi; karşılıksız selamı bırakma"],
+          ["Alışma / Duyarsızlaşma", "Var (sürer)", "Azalır / yok olmaya yaklaşır", "Yeni ayakkabı acısına gün içinde alışma"],
+          ["Duyarlılaşma", "Uyarıcı sürer", "Artar (hassaslaşma)", "Ayakkabı rahatsızlığının dayanılmaz hâle gelmesi"],
+          ["Alışkanlık Kazanma", "Sürekli tekrar", "Otomatikleşir", "Çay yokken bile yatmadan ocağı kapatmaya yönelme"]
+        ]
+      }
+    },
+    {
+      "baslik": "Zıt Tepki, Karşıt Koşullanma ve Davranış Değiştirme",
+      "metin": "Guthrie'nin **zıt tepki** tezine göre birbiriyle rekabet eden iki zıt uyarıcı aynı anda bitişik verilirse koşullu tepki karşıtına döner (köpek + anne). **Karşıt koşullanma** hem zıt tepkiyi hem de koşullanma yaşantısından bir süre sonra koşullu uyarıcının karşıtının verilmesini kapsar (sevilmeyen öğretmenin yerine sevilen öğretmenin gelmesi).\nDavranış değiştirmede üç teknik sık karışır: **sistematik duyarsızlaştırma** (hafiften yoğuna adım adım maruz bırakma), **eşik yöntemi** (tepki eşiğini geçmeyecek şekilde yavaşça sunma) ve **kademeli yaklaşma** (hedef davranışı alt basamaklara bölüp yerinde pekiştirme).",
+      "uyari": "Kitap Basılı 476'daki zıt tepki açıklamasında 'köpek' yerine sehven 'yılan' ve yinelenen 'annesinin' dizgi hatası yer almıştır."
+    },
+    {
+      "baslik": "Pekiştirme, Ceza, Kaçma–Kaçınma ve Tarifeler",
+      "metin": "Pekiştirme her koşulda hoşa gider (davranışı artırır); ceza her koşulda iticidir. **Olumlu pekiştirme** ve **II. tip ceza** olumlu pekiştireci (`+PÇ`), **olumsuz pekiştirme** ve **I. tip ceza** olumsuz pekiştireci (`-PÇ`) kullanır.\n**Kaçma** cezaya maruz kalınca oluşan klasik tepki; **kaçınma** tehlikeye maruz kalmamak için tedbir almaya dayalı edimsel tepkidir (uyarıcı ayırt edicidir).",
+      "tablo": {
+        "basliklar": ["Tarife", "Kural", "Örnek", "Özellik"],
+        "satirlar": [
+          ["Sürekli", "Her davranışta", "Her soru çözümünde ödül", "Başlangıçta kazandırırken etkili"],
+          ["Sabit Aralıklı", "Belli zaman aralığında", "Her ayın 20'sinde burs", "Mola tarifesi; ara tepki önemsiz"],
+          ["Değişken Aralıklı", "Ortalama zamanlarda", "Müfettiş / nöbetçi subay baskını", "Zamanın her anını kontrol eder"],
+          ["Artan Aralıklı", "Süre sabit artırılır", "20 → 30 → 40 dk'da pekiştirme", "Sınırlı zamanda nitelik artırma"],
+          ["Sabit Oranlı", "Belli davranış sayısında", "Her 4 kitap özetinde ödül", "Statik kuralları kazandırma"],
+          ["Değişken Oranlı", "Ortalama davranış sayısında", "Ortalama 10 kitapta ödül", "En çok tepki üreten, yorucu tarife"],
+          ["Artan Oranlı", "Sayı sabit artırılır", "5 → 10 → 15 testte ödül", "Davranış dinamiği ve artışı"],
+          ["Katışık", "En az iki tarife tamamlanınca", "Ay başı bekleme + ATM işlemi", "Gerçek hayatta yaygın"]
+        ]
+      },
+      "uyari": "Kaynak uyarısı: Bu kitap tablosunda 'artan oranlı' tarife geçerli sayılırken Soru Bankası Test 02 Soru 11'de standart dışı tarife olarak elenmiştir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bilgisayarda iki parmakla yazmaya alışmış birinin on parmak yazmayı öğrenmekte zorlanması ile yeni evlenen birinin evlilik soyadı yerine kızlık soyadını yazması hangi kavramlardır?",
+      "adimlar": [
+        "İlk durum bir psikomotor beceri alanıdır; önceki alışkanlık yeni benzer öğrenmeyi zorlaştırmaktadır → **olumsuz aktarım**.",
+        "İkinci durum yalnızca sözel hafıza/bilgiyle ilgilidir; eski bilgi yeninin hatırlanmasını engellemektedir → **ileriye ket vurma**."
+      ],
+      "cevap": "Olumsuz aktarım – İleriye ket vurma"
+    },
+    {
+      "soru": "Eğitici önce def çalıp şok vererek ayıyı def sesine koşullandırır; daha sonra def çalarken türkü söylediğinde ayı tek başına türküye de zıplar. Bu süreç nedir?",
+      "adimlar": [
+        "Def sesi ilk aşamada zaten **koşullu uyarıcıya** dönüşmüştür.",
+        "İkinci aşamada koşulsuz uyarıcı (şok) yerine bu koşullu uyarıcı (def sesi) kullanılarak yeni bir nötr uyarıcı (türkü) koşullu hâle getirilmiştir.",
+        "Bu yapı **üst düzey koşullanmadır (ÜDK)**."
+      ],
+      "cevap": "Üst düzey koşullanma (ÜDK)"
+    },
+    {
+      "soru": "Bir kişinin ilk kez gittiği konserde müziği beğenmeyip rahatsız olması ve bir daha o konser salonuna gitmemesi hangi süreçlerle açıklanır?",
+      "adimlar": [
+        "Beğenilmeyen müzik ortamda itici uyarıcı (ceza) oluşturmuştur.",
+        "Konser sırasındaki anlık rahatsızlık cezaya maruz kalındığında oluşan **kaçma** tepkisidir.",
+        "Sonraki dönemlerde aynı salona bir daha gitmemek ise tedbir almaya dayalı **kaçınma** ve rahatlamanın verdiği **olumsuz pekiştirme**dir."
+      ],
+      "cevap": "Ceza, kaçma, kaçınma ve olumsuz pekiştirme"
+    }
+  ],
+  "ipuclari": [
+    "Psikomotor beceri zorlaşıyorsa **olumsuz aktarım**, sözel hafıza bilgisi karışıyorsa **ket vurma** seç.",
+    "Pekiştireç **yoksa** ve tepki bitiyorsa **sönme**; pekiştireç **varken** tepki azalıyorsa **alışma/duyarsızlaşma**.",
+    "İki nötr uyarıcı önce koşulsuz uyarıcı **olmadan** eşleşiyorsa **duyusal ön koşullanma**; koşulsuz uyarıcıyla **aynı anda** eşleşiyorsa **birleşik**; mevcut koşullu uyarıcı üzerinden kuruluyorsa **üst düzey** koşullanmadır.",
+    "Kaçma = tehlike **anında** klasik tepki; kaçınma = tehlikeden **önce** tedbir alan edimsel tepki."
+  ],
+  "yanilgilar": [
+    {
+      "id": "transfer-ket-vurma",
+      "ad": "Transfer (olumsuz aktarım) ile ket vurmayı karıştırmak",
+      "neden": "İki süreçte de önceki öğrenmenin yeniye olumsuz etkisi olduğu için psikomotor ve sözel bilgi ayrımı gözden kaçıyor.",
+      "hatirlatma": "Ket vurma yalnızca sözel bilgi/hafızada görülür; psikomotor beceride zorlanma olumsuz aktarımdır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["transfer-aktarim", "ket-vurma"]
+    },
+    {
+      "id": "ileri-geri-ket-ters",
+      "ad": "İleriye ve geriye ket vurmanın yönünü ters kurmak",
+      "neden": "Unutulan bilginin zamanı (eski/yeni) yerine etki eden bilginin zamanı baz alınıyor.",
+      "hatirlatma": "Eski bilgi yeniyi engelliyorsa **ileriye**, yeni bilgi eskiyi bozuyorsa **geriye** ket vurmadır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["ket-vurma"]
+    },
+    {
+      "id": "genelleme-turleri",
+      "ad": "Uyarıcı, tepki ve öğrenmenin genellemesini karıştırmak",
+      "neden": "Tüm durumlarda 'genelleme' kelimesi geçtiği için klasik/edimsel ayrımı ve neyin çoğaldığı (uyarıcı mı tepki mi) incelenmiyor.",
+      "hatirlatma": "Tepkiselde uyarıcı çoğalır → uyarıcı genellemesi; edimselde tepki çeşitlenir → tepki genellemesi; ayırt edici uyarıcıya istemli tepki taşınır → öğrenmenin genellemesi.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["uyarici-tepkigenellemesi", "ogrenmenin-genellemesi"]
+    },
+    {
+      "id": "kosullanma-asama-hatasi",
+      "ad": "Birleşik, üst düzey ve duyusal ön koşullanmayı karıştırmak",
+      "neden": "İki nötr uyarıcının yer aldığı her senaryo aynı koşullanma türü sanılıyor.",
+      "hatirlatma": "Eşleşme zamanına bak: aynı anda koşulsuzla → birleşik; mevcut koşulluyla → üst düzey; önce koşulsuz olmadan → duyusal ön koşullanma.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["birlesik-ustduzey-duyusal"]
+    },
+    {
+      "id": "sonme-alisma-karisikligi",
+      "ad": "Sönme, alışma, duyarlılaşma ve alışkanlığı karıştırmak",
+      "neden": "Hem sönmede hem alışmada tepki azaldığı için pekiştirecin ortamda bulunup bulunmadığı kontrol edilmiyor.",
+      "hatirlatma": "Pekiştireç yok = sönme; pekiştireç var ve tepki azalıyor = alışma; tepki artıyor = duyarlılaşma; otomatikleşme = alışkanlık.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["sonme-alisma"]
+    },
+    {
+      "id": "pekistirme-ceza-donut",
+      "ad": "Pekiştireç, ceza ve dönüt kavramlarını karıştırmak",
+      "neden": "Öğretmenin yönlendirici geri bildirimi pekiştireç sanılıyor veya cezanın her zaman davranışı tamamen sildiği düşünülüyor.",
+      "hatirlatma": "Pekiştireç davranış sıklığını değiştiren uyarıcıdır; dönüt performansa dair düzeltici bilgidir; ceza kaçınma davranışlarını da koşullayabilir.",
+      "ilgiliAdim": 5,
+      "karisanKavramlar": ["pekistirec-pekistirme", "ceza-turleri", "donut"]
+    },
+    {
+      "id": "tarife-karisikligi",
+      "ad": "Oranlı ve aralıklı pekiştirme tarifelerini karıştırmak",
+      "neden": "Sabit/değişken sözcükleri görülünce ölçütün 'davranış sayısı' mı yoksa 'geçen süre' mi olduğuna bakılmıyor.",
+      "hatirlatma": "Sayı/miktar/performans = **oranlı**; süre/zaman = **aralıklı**. Sabit = kesin, değişken = ortalama.",
+      "ilgiliAdim": 5,
+      "karisanKavramlar": ["pekistirme-tarifeleri"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "op1-al-1",
+      "rol": "alistirma",
+      "altKavram": "pekistirec-pekistirme",
+      "soru": "Bir davranışın ardından ortama eklenen ya da ortamdan kaldırılan uyarıcı, o davranışın gelecekte tekrarlanma olasılığını artırıyorsa bu uyarıcı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 478, "pdfSayfa": 468 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 468 örnek soru (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İpucu", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Pekiştireç" },
+        { "metin": "Dönüt", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Düzeltme", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Tepki", "yanilgi": "genelleme-turleri" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Ortama eklenip çıkarıldığında davranışın yapılma sıklığını ve olasılığını artıran (veya azaltan) uyarıcılara **pekiştireç** denir.",
+        "Dönüt ve düzeltme performansa ilişkin geri bildirim sunar; tepki ise organizmanın gösterdiği davranıştır."
+      ]
+    },
+    {
+      "id": "op1-al-2",
+      "rol": "alistirma",
+      "altKavram": "donut",
+      "soru": "Öğretmenin bir öğrenciye matematik sınavı sonucuna bakarak türev ve integral konularına daha fazla çalışması gerektiğini bildirmesi hangi kavramla açıklanır?",
+      "kaynak": { "kod": "KITAP", "test": "Ö3", "soruNo": 3, "basiliSayfa": 478, "pdfSayfa": 468 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 468 örnek soru (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Dönüt" },
+        { "metin": "İşaret", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "İpucu", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Pekiştirme", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Ceza", "yanilgi": "pekistirme-ceza-donut" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Sınav sonucuna dayalı olarak hangi konuya daha fazla çalışılması gerektiğinin söylenmesi geri bildirim yani **dönüt**tür."
+      ]
+    },
+    {
+      "id": "op1-al-3",
+      "rol": "alistirma",
+      "altKavram": "pekistirme-tarifeleri",
+      "soru": "Bir işverenin çalışanlarına prim usulüyle ve belirlenen performans/üretim miktarına dayalı olarak ücret ödeyeceğini duyurması hangi pekiştirme tarifesidir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö4", "soruNo": 4, "basiliSayfa": 478, "pdfSayfa": 468 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 468 örnek soru (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sabit oranlı" },
+        { "metin": "Sabit aralıklı", "yanilgi": "tarife-karisikligi" },
+        { "metin": "Değişken oranlı", "yanilgi": "tarife-karisikligi" },
+        { "metin": "Değişken aralıklı", "yanilgi": "tarife-karisikligi" },
+        { "metin": "Sürekli", "yanilgi": "tarife-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ölçüt zaman değil belirli performans/iş sayısı olduğundan tarife **oranlıdır**; kural önceden sabit biçimde belirlendiği için **sabit oranlı** pekiştirmedir."
+      ]
+    },
+    {
+      "id": "op1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "birlesik-ustduzey-duyusal",
+      "soru": "Bir reklamda makyaj ürününün hemen ardından sevilen ve güzel bulunan bir oyuncunun yüzü gösteriliyor; kısa bir izletimden sonra öğrencilerin ürüne karşı olumlu tutum geliştirdikleri görülüyor. Bu tepkisel koşullanma süreci aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 1, "basiliSayfa": 482, "pdfSayfa": 472 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 cevap anahtarı (E) ile uyumlu. Not: Değer koşullanması konu anlatımında ayrı başlık olarak açılmamıştır." },
+      "secenekler": [
+        { "metin": "Genelleme", "yanilgi": "genelleme-turleri" },
+        { "metin": "Birleşik koşullanma", "yanilgi": "kosullanma-asama-hatasi" },
+        { "metin": "Aracılı koşullanma", "yanilgi": "kosullanma-asama-hatasi" },
+        { "metin": "Duyusal ön koşullanma", "yanilgi": "kosullanma-asama-hatasi" },
+        { "metin": "Değer koşullanması" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Nötr bir ürünün hoşa giden bir uyarıcıyla (sevilen oyuncunun yüzü) eşleştirilmesi sonucu ürüne olumlu tutum/değer aktarılması **değer koşullanması**dır."
+      ]
+    },
+    {
+      "id": "op1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "birlesik-ustduzey-duyusal",
+      "soru": "Yıllar önce havuzda boğulma tehlikesi geçirirken havuz kenarındaki şezlong, havlu ve terlikleri aynı anda gören bir kişinin, daha sonra mağazada şezlong ve plaj havlusu gördüğünde aynı boğulma korkusunu yaşaması hangi süreçtir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 2, "basiliSayfa": 482, "pdfSayfa": 472 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Üst düzey koşullanma", "yanilgi": "kosullanma-asama-hatasi" },
+        { "metin": "Duyusal ön koşullanma", "yanilgi": "kosullanma-asama-hatasi" },
+        { "metin": "Birleşik koşullanma" },
+        { "metin": "İtici uyarıcıya koşullanma", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Tepki genellemesi", "yanilgi": "genelleme-turleri" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Birden fazla nötr uyarıcı (şezlong, havlu, terlik) koşulsuz uyarıcıyla (boğulma tehlikesi) **aynı anda** eşleşip birlikte koşullu uyarıcıya dönüştüğü için **birleşik koşullanma**dır."
+      ]
+    },
+    {
+      "id": "op1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "ceza-turleri",
+      "soru": "Ödevini yapmadığında azarlanan bir öğrencinin bir süre sonra ödev yapmama nedenleri konusunda yalan söylemeye başlaması ceza ile ilgili hangi yargıyı örneklendirir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 4, "basiliSayfa": 482, "pdfSayfa": 472 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Ceza, bireyi cezadan kaçınmasına yol açan yeni davranışlara da koşullayabilir." },
+        { "metin": "Ceza davranışı tamamen ortadan kaldırmaz, yalnızca geçici olarak baskılar.", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Ceza bireye ne yapması gerektiğini değil, ne yapmaması gerektiğini öğretir.", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Ceza hedeflenen davranış dışındaki istendik davranışları da bastırabilir.", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Ceza olumsuz tutumları karşıt koşullayabilir.", "yanilgi": "sonme-alisma-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Öğrenci azarlanmaktan (cezadan) kurtulmak için yeni ve istenmedik bir kaçınma davranışı olan **yalan söylemeyi** edinmiştir."
+      ]
+    },
+    {
+      "id": "op1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "ket-vurma",
+      "soru": "Önce bir kavramın Arapça karşılığını, ardından İngilizce karşılığını ezberleyen bir öğrencinin sınavda Arapça karşılıkları kolayca yazıp İngilizce karşılıkları karıştırdığı için hatırlayamaması hangi durumdur?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 474, "pdfSayfa": 464 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "İleriye ket vurma" },
+        { "metin": "Geriye ket vurma", "yanilgi": "ileri-geri-ket-ters" },
+        { "metin": "Olumsuz aktarım", "yanilgi": "transfer-ket-vurma" },
+        { "metin": "İleriye etkin kolaylaştırma", "yanilgi": "transfer-ket-vurma" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Sözel hafızadaki **eski bilgi** (Arapça karşılıklar), **yeni bilginin** (İngilizce karşılıklar) hatırlanmasını engellediği için **ileriye ket vurma** söz konusudur."
+      ]
+    },
+    {
+      "id": "op1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "sonme-alisma",
+      "soru": "Selam verdiği hâlde hiçbir karşılık alamayan bir kişinin zamanla selam vermekten tamamen vazgeçmesi ile ilk giyildiğinde acı veren ayakkabının gün içinde artık eskisi kadar rahatsız etmemesi sırasıyla hangi kavramlardır?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 475, "pdfSayfa": 465 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Sönme – Alışma (duyarsızlaşma)" },
+        { "metin": "Alışma – Sönme", "yanilgi": "sonme-alisma-karisikligi" },
+        { "metin": "Sönme – Duyarlılaşma", "yanilgi": "sonme-alisma-karisikligi" },
+        { "metin": "Alışkanlık kazanma – Alışma", "yanilgi": "sonme-alisma-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Karşılık (pekiştireç) olmadığı için selamın bitmesi **sönme**; ayakkabı acısı (uyarıcı/pekiştireç) sürdüğü hâlde tepkinin azalması **alışma (duyarsızlaşma)**dır."
+      ]
+    },
+    {
+      "id": "op1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "sonme-alisma",
+      "soru": "KITAP KT Soru 3: Sürekli övülerek söz alma alışkanlığı kazandırılan öğrencilerin dönem sonuna doğru tekrar söz almadan konuşması — sönme değişkeni.",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 3, "basiliSayfa": 482, "pdfSayfa": 472 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Soru kökünde pekiştirmenin ne zaman/nasıl kesildiği belirtilmemiştir; sürekli pekiştirme sönmeye karşı en zayıf direnci ürettiğinden kitap anahtarı D ('Pekiştirme sayısı') kavramsal olarak tartışmalıdır."
+    },
+    {
+      "id": "op1-unv-2",
+      "rol": "konuTesti",
+      "altKavram": "uyarici-tepkigenellemesi",
+      "soru": "KITAP KT Soru 5: Thorndike'ın Gestalt'ın 'genel ilkeler öğrenilir' düşüncesine karşı eleştirisi.",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 5, "basiliSayfa": 482, "pdfSayfa": 472 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kök metinde 'Trohndike' dizgi hatası vardır ve kitap anahtarı A ('Çağrışımsal geçiş') vermiştir; ancak Thorndike'ın genel ilkeler yerine U–T bağlarını vurgulayan ana kuramı C ('Bağlaşımcılık') olduğundan cevap anahtarı çelişkilidir."
+    }
+  ]
+}

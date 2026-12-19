@@ -1,0 +1,366 @@
+{
+  "id": "tet-islamiyet-oncesi-ve-selcuklu",
+  "dersId": "turk-egitim-tarihi",
+  "sira": 1,
+  "ad": "İslamiyet Öncesi, Karahanlı ve Selçuklu Döneminde Eğitim",
+  "onkosullar": [],
+  "ozet": "Türk eğitim tarihi, İslamiyet'in kabulü ve Cumhuriyet'in ilanı dönüm noktaları esas alınarak üç ana döneme ayrılır: İlk Türk Devletleri, İslamiyet'in Kabulünden Sonraki Dönem ve Cumhuriyet Dönemi.\nHunlarda göçebe/askerî yaşam ve onlu sistem; Göktürklerde 38 harfli alfabe ile Orhun Yazıtları; Uygurlarda yerleşik hayata geçiş, matbaa ve mabetlerin eğitim amaçlı kullanımı öne çıkar.\nTalas Savaşı (751) sonrası İslamiyet'i kabul eden ilk Türk devleti Karahanlılarda mektep, medrese, ribat, tekke-zaviye gibi kurumlar kurulmuş; Farabi, İbn-i Sina, Kaşgarlı Mahmut, Yusuf Has Hacip ve Ahmet Yesevi önemli eserler vermiştir.\nSelçuklularda Nizamiye Medreseleri, Ahilik (Ahi Evran) ve Atabeylik ön plana çıkar; Nizamülmülk, Mevlâna, Yunus Emre, Nasrettin Hoca, Hacı Bektaş-ı Veli ve Aşık Paşa toplumun eğitimine katkı sunmuştur.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "262-270", "pdfSayfa": "259-267" },
+    { "kod": "KITAP", "basiliSayfa": "278-280", "pdfSayfa": "275-277" },
+    { "kod": "SB", "basiliSayfa": "41", "pdfSayfa": "39" },
+    { "kod": "SB", "basiliSayfa": "45", "pdfSayfa": "43" }
+  ],
+  "kavramlar": [
+    {
+      "id": "orhun-yazitlari",
+      "ad": "Orhun Yazıtları",
+      "tanim": "Göktürk döneminin yazılı eğitim ve tarih kaynağıdır. Bilge Kağan, Kültigin ve Tonyukuk adına dikilmiş dört taş anıttan oluşur; Yolluğ Tigin tarafından yazılmış, 1893'te Wilhelm Thomsen tarafından okunmuştur ve günümüzde Moğolistan sınırları içindedir.",
+      "karisir": ["alp-gazi-veli"]
+    },
+    {
+      "id": "alp-gazi-veli",
+      "ad": "Alp, Gazi ve Veli Tipi",
+      "tanim": "Türk eğitim tarihinde yetiştirilmek istenen ideal insan modelleridir: İslamiyet öncesi yiğit ve savaşçı **alp**; İslamiyet sonrası din için mücadele eden bilge ve cesur **gazi** ile halkın hakkını koruyup İslamiyet'i yayan **veli**.",
+      "karisir": ["orhun-yazitlari"]
+    },
+    {
+      "id": "medrese-icazetname",
+      "ad": "Medrese ve İcazetname",
+      "tanim": "İlk örnekleri Karahanlılarda görülen, Selçuklularda sistemli ve kalıcı hâle gelen örgün eğitim kurumudur. Vakıflarla parasız işletilir; öğrencilerine suhte/softa, hocalarına müderris, mezuniyet belgesine icazetname denir.",
+      "karisir": ["ahilik", "atabeylik"]
+    },
+    {
+      "id": "ahilik",
+      "ad": "Ahilik",
+      "tanim": "Selçuklularda Ahi Evran'ın kurduğu, mesleki becerinin yanında ahlaki ve karakter eğitimini de veren yaygın eğitim ve esnaf örgütlenmesidir. Yamaklık, çıraklık, kalfalık ve ustalık aşamalarından oluşur.",
+      "karisir": ["medrese-icazetname", "atabeylik"]
+    },
+    {
+      "id": "atabeylik",
+      "ad": "Atabeylik",
+      "tanim": "Selçuklularda ortaya çıkan, 'lala' kavramına benzer biçimde şehzadelerin bebeklikten itibaren eğitiminden sorumlu kurumsal görevdir. Öncelik askerî eğitimdedir; ilk taşıyan kişi Nizamülmülk'tür.",
+      "karisir": ["medrese-icazetname", "ahilik"]
+    },
+    {
+      "id": "karahanli-selcuklu-dusunurleri",
+      "ad": "Karahanlı ve Selçuklu Düşünürleri",
+      "tanim": "Türk-İslam dünyasının eğitim ve kültür hayatına yön veren bilgin ve mutasavvıflardır (Farabi, İbn-i Sina, Kaşgarlı Mahmut, Yusuf Has Hacip, Ahmet Yesevi, Nizamülmülk, Mevlâna, Yunus Emre, Nasrettin Hoca, Hacı Bektaş-ı Veli, Aşık Paşa).",
+      "karisir": ["ibni-sina-ogretim-turleri"]
+    },
+    {
+      "id": "ibni-sina-ogretim-turleri",
+      "ad": "İbn-i Sina'nın Öğretim Türleri",
+      "tanim": "İbn-i Sina'nın tanımladığı altı öğretim yaklaşımıdır: Zihni (örnekle açıklama), Sınai (araç-gereç), Telkini (tekrar), Tedibi (öğüt/nasihat), Taklidi (güvenilir hocayı benimseme) ve Tenbihi (çevre olaylarının neden-etkisi).",
+      "karisir": ["karahanli-selcuklu-dusunurleri"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "İslamiyet Öncesi Türk Devletlerinde Eğitim",
+      "metin": "Türk eğitim tarihi, iki büyük kırılma noktası olan **İslamiyet'in kabulü** ve **Cumhuriyet'in ilanı**na göre üç döneme ayrılır. İlk Türk devletlerinde yaşam biçimi, töre, sözlü edebiyat (şiir, atasözü) ve mesleki eğitim belirleyicidir; tarihte bilinen ilk Türk hükümdarı Teoman, ilk devlet Asya Hun Devleti'dir.\nHunlarda ve Göktürklerde örgün eğitim kurumlarının kesin varlığına dair delil yoktur; **Uygurlarla birlikte yerleşik hayat**, matbaa ve ibadethanelerin eğitim mekânı olarak kullanılması kurumsallaşmayı başlatmıştır. Bu dönemde Türk toplulukları esir yabancı memurlar, Çinli prensesler, çeviriler, sığınan düşünürler, tüccarlar ve diplomatlar yoluyla dış kültürlerden de etkilenmiştir.",
+      "tablo": {
+        "basliklar": ["Devlet", "Eğitimin Ayırt Edici Özellikleri", "Alfabe / İnanış"],
+        "satirlar": [
+          ["Hunlar (Mete Han)", "Onlu askerî sistem; toplumsal dayanışma, maden işleme, ok-yay yapımı, hayvancılık ve halı dokuma; şaman/kam törenleri", "Gök Tanrı ve Şamanizm"],
+          ["Göktürkler", "38 harfli alfabe ile yazılı kültür; Orhun Yazıtları (4 taş anıt, Yolluğ Tigin, 1893 Thomsen, Moğolistan)", "Göktürk alfabesi; Gök Tanrı ve Şamanizm"],
+          ["Uygurlar", "Yerleşik hayat ve planlı/örgün eğitime geçiş; kâtiplik/danışmanlık/elçilik; mabetlerde kütüphane ve matbaa kullanımı", "Uygur alfabesi; Budizm ve Manihaizm"]
+        ]
+      },
+      "uyari": "Kitaptaki inanışlar tablosunda ayrıca Macarlar ve Bulgarlar Hristiyanlık, Hazarlar ise Musevilik ile eşleştirilir."
+    },
+    {
+      "baslik": "İslamiyet'in Kabulü ve İdeal İnsan Tipi",
+      "metin": "Talas Savaşı (751), Abbasiler ile Çinliler arasındaki hâkimiyet mücadelesinde Türk boylarının (Karluk, Yağma, Çiğil) İslamiyet'i tanımasını sağlamıştır. İlk Müslüman Türk devleti Karahanlılardır. İslamiyet öncesinde ve sonrasında hedeflenen insan modeli toplumun yaşam biçimine ve değerlerine göre dönüşmüştür.",
+      "tablo": {
+        "basliklar": ["Dönem", "İdeal İnsan Tipi", "Temel Özellikler"],
+        "satirlar": [
+          ["İslamiyet Öncesi", "Alp", "Yiğit, korkusuz, faziletli, kahraman, savaşçı ve toplumu derleyip toparlayan tip"],
+          ["İslamiyet Sonrası", "Gazi", "Gaza şevkiyle İslam'ı yaymak için mücadele eden, cesur, bilge ve önder tip"],
+          ["İslamiyet Sonrası", "Veli", "Yöneticilere karşı halkı savunan, yeni fethedilen yerlerde İslamiyet'i yayan tip"]
+        ]
+      },
+      "ornek": "Göçebe ve savaşçı yaşam biçiminde **sanatkârlık** ideal insanın temel özelliği değildir; sanat yerleşik hayata geçişle öne çıkar."
+    },
+    {
+      "baslik": "Karahanlılarda Eğitim Kurumları ve Düşünürler",
+      "metin": "Karahanlılarda (840–1212) Satuk Buğra Han'ın Müslüman olup Abdülkerim adını almasıyla İslamlaşma hızlanmıştır. Uygur ve Arap alfabeleri birlikte kullanılmış; Arapça ve Farsça eserler Türkçeye çevrilmiştir.\n**Örgün kurumlar:** Mektepler (cami yanında 6–7 yaş, 4–5 yıl temel okuma-yazma ve din/pozitif bilgi) ve Medreseler (Türklerdeki ilk örnekleri). **Yaygın kurumlar:** Ribat (hangah-kervansaray), cami-mescit vaazları, tekke-zaviyeler (büyük merkezde tekke, küçükte zaviye) ve kütüphanelerdir.",
+      "tablo": {
+        "basliklar": ["Düşünür", "Eser / Unvan", "Eğitime Özgü Görüşü"],
+        "satirlar": [
+          ["Farabi (870–950)", "Muallim-i Sani; bilim sınıflaması", "Aile reisi ve devlet başkanı sorumludur; kolaydan başlanmalı, sohbet/tartışma yapılmalı; dengeli disiplin"],
+          ["İbn-i Sina (980–1037)", "Avicenna; El-Kanun Fi't-Tıb", "Eğitim 6'da başlar, 14'e kadar baskısız sürer; toplu eğitim, deney-gözlem ve 6 öğretim türü"],
+          ["Kaşgarlı Mahmut (1008–1105)", "Divan-ı Lugati't-Türk (1072–1077)", "İlk Türkçe sözlük/dil bilgisi (7500+ kelime); dil ve kültürün ayrılmazlığı"],
+          ["Yusuf Has Hacip (1017–1077)", "Kutadgu Bilig (1070, Has Hacip)", "Olgun insan, ahlak, hukuk, devlet töresi yanında matematik, geometri, tıp ve yazıyı teşvik"],
+          ["Ahmet Yesevi (1093–1156)", "Divân-ı Hikmet / Yesevilik", "Halkın anlayacağı sade dille İslamiyet'i ve tasavvufu sevdirme ve yayma"]
+        ]
+      }
+    },
+    {
+      "baslik": "Selçuklularda Eğitim Kurumları ve Düşünürler",
+      "metin": "Selçuklular, medreseleri kalıcı ve sistemli kampüslere dönüştürerek **Nizamiye Medreseleri**ni kurmuştur. Medreseler vakıflarla parasız işletilir, yoksul öğrencilerin barınma ve iaşesi karşılanır, dinî bilimlerin yanında pozitif bilimler de okutulur ve mezunlara **icazetname** verilirdi.\nYaygın eğitimde **Ahilik** (Ahi Evran) yaparak-yaşayarak öğrenmeyle meslek ve ahlak kazandırır; yamaklık → çıraklık → kalfalık → ustalık kademelerinden geçilir ve siyasi otorite denetimi yoktur. **Atabeylik** ise şehzadelerin bebeklikten itibaren ağırlıkla askerî ve ardından kültürel eğitimini üstlenen kurumdur (ilk atabey: Nizamülmülk).",
+      "tablo": {
+        "basliklar": ["Düşünür", "Eser / Kurum", "Eğitim Vurgusu"],
+        "satirlar": [
+          ["Nizamülmülk", "Siyasetnâme; Nizamiye Medreseleri", "Görev dağılımında adalet, liyakat ve bilime/âlimlere verilen değer"],
+          ["Mevlâna", "Mesnevi, Divân (Mevlevilik)", "Sevgi, hoşgörü; her insan eğitilebilir, zekâ ve yetenek gözetilmeli"],
+          ["Yunus Emre", "Divân (Taptuk Emre dergâhı)", "Irk, din, dil ayrımı yapmama; eğitimin amacı insanın kendini tanıması"],
+          ["Nasrettin Hoca", "Fıkralar (Akşehir)", "Güldürürken düşündürme, iyimserlik, eleştirme ve eleştirilmeyi kabullenme"],
+          ["Hacı Bektaş-ı Veli", "Dört Kapı Öğretisi, Makâlât, Fevâidnâme", "Hoşgörü; bilgi mutlaka uygulanmalı (Kapıkulu Ocakları benimsedi)"],
+          ["Aşık Paşa", "Garibnâme (Kırşehir)", "Türkçeye sahip çıkma ve halkı ahlaki konularda aydınlatma"]
+        ]
+      },
+      "ornek": "İbn-i Sina'nın altı öğretim türü: **Zihni** (neden-örnekle anlatma), **Sınai** (araç-gereç), **Telkini** (tekrar/şiir), **Tedibi** (öğüt/nasihat), **Taklidi** (öğretmeni aynen benimseme), **Tenbihi** (çevre olaylarının neden-etkisi)."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir ilk Türk devletinde yerleşik hayata geçildiği, kendi alfabesinin ve matbaasının kullanıldığı ve mabetlerin kütüphane olarak değerlendirildiği belirtiliyorsa bu devlet hangisidir?",
+      "adimlar": [
+        "Yerleşik hayat ve kurumsal/örgün eğitime geçiş ipucu doğrudan Uygurları işaret eder.",
+        "Matbaanın kitap çoğaltmada kullanılması ve ibadethanelerin eğitim/kütüphane mekânı olması Hunlar ve Göktürklerde yoktur.",
+        "Dolayısıyla yanıt Uygurlar olmalıdır."
+      ],
+      "cevap": "Uygurlar"
+    },
+    {
+      "soru": "Selçuklu kurumlarından hangisi 'bürokrat yetiştirmek' amacıyla değil, şehzadeleri eğitmek amacıyla kurulmuştur?",
+      "adimlar": [
+        "Bürokrat ve üst düzey yönetici yetiştirmek medreselerin (özellikle Nizamiye Medreselerinin) temel işlevidir.",
+        "Ahilik mesleki ve ahlaki esnaf örgütlenmesidir; tekke-zaviyeler dinî ve tasavvufi eğitim verir.",
+        "Atabeylik ise şehzadelerin bebeklikten itibaren askerî ve kültürel eğitiminden sorumlu kurumdur."
+      ],
+      "cevap": "Atabeylik"
+    }
+  ],
+  "ipuclari": [
+    "Orhun Yazıtları = Göktürk (38 harf, 4 taş anıt, Yolluğ Tigin, 1893 Thomsen, **Moğolistan**). Matbaa + yerleşik hayat + mabet-kütüphane = **Uygur**. Onlu sistem = **Hun (Mete Han)**.",
+    "Karahanlı ve Selçuklu düşünürlerini eserleriyle eşleştirirken **Garibnâme → Aşık Paşa**, **Kutadgu Bilig → Yusuf Has Hacip**, **Divan-ı Lugati't-Türk → Kaşgarlı Mahmut**, **Siyasetnâme → Nizamülmülk** kalıplarını koru."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ilk-turk-devlet-karisikligi",
+      "ad": "Hun, Göktürk ve Uygur eğitim özelliklerini karıştırmak",
+      "neden": "İlk Türk devletlerinin üçünün de bozkır/alfabe/yerleşiklik özellikleri birbirine atfediliyor.",
+      "hatirlatma": "Hun = onlu askerî sistem ve kesin örgün kurum yokluğu; Göktürk = 38 harf + Orhun Yazıtları (Moğolistan); Uygur = yerleşik hayat + matbaa + mabetlerin kütüphane olarak kullanımı.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["orhun-yazitlari"]
+    },
+    {
+      "id": "dusunur-eser-karisikligi",
+      "ad": "Karahanlı ve Selçuklu düşünürlerini veya eserlerini karıştırmak",
+      "neden": "Yakın dönemlerde yaşayan düşünürlerin eserleri ya da insan/hoşgörü vurguları birbiriyle yer değiştiriliyor.",
+      "hatirlatma": "Farabi (Muallim-i Sani), İbn-i Sina (El-Kanun Fi't-Tıb), Kaşgarlı Mahmut (Divan-ı Lugati't-Türk), Yusuf Has Hacip (Kutadgu Bilig), Nizamülmülk (Siyasetnâme), Aşık Paşa (Garibnâme), Yunus Emre (kendini tanıma/ayrım yapmama).",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["karahanli-selcuklu-dusunurleri"]
+    },
+    {
+      "id": "selcuklu-kurum-karisikligi",
+      "ad": "Medrese, Ahilik ve Atabeylik işlevlerini karıştırmak",
+      "neden": "Selçuklu kurumlarının hedef kitleleri (yönetici adayı, esnaf, şehzade) birbirine karıştırılıyor.",
+      "hatirlatma": "Medrese = örgün yükseköğretim/bürokrat/icazetname; Ahilik = meslek+ahlak esnaf örgütü (Ahi Evran); Atabeylik = şehzade eğitimi (lala benzeri).",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["medrese-icazetname", "ahilik", "atabeylik"]
+    },
+    {
+      "id": "ibni-sina-tur-karisikligi",
+      "ad": "İbn-i Sina'nın altı öğretim türünü karıştırmak",
+      "neden": "Zihni, sınai, telkini, tedibi, taklidi ve tenbihi terimlerinin gündelik çağrışımları birbirine benzetiliyor.",
+      "hatirlatma": "Zihni = neden-örnek açıklama; Sınai = araç-gereç; Telkini = tekrar; Tedibi = öğüt/nasihat; Taklidi = aynen benimseme; Tenbihi = çevre olayları.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["ibni-sina-ogretim-turleri"]
+    },
+    {
+      "id": "ideal-insan-donem-karisikligi",
+      "ad": "Alp, gazi ve veli ideal insan tiplerinin dönemini karıştırmak",
+      "neden": "İslamiyet öncesi ve sonrası ideal insan nitelikleri birbirine aktarılıyor.",
+      "hatirlatma": "İslamiyet öncesi göçebe/savaşçı = Alp; İslamiyet sonrası = Gazi ve Veli. Sanatkârlık bu dönemlerin ortak temel ölçütü değildir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["alp-gazi-veli"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "tet1-al-1",
+      "rol": "alistirma",
+      "altKavram": "alp-gazi-veli",
+      "soru": "Orduda onlu sisteme geçen, zor yaşam şartları ve bağımsızlık isteğiyle savaşçı özellikler geliştiren ve örgün eğitim kurumlarının varlığını gösteren bir kanıt bulunmayan Orta Asya Türk toplumu aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 3, "basiliSayfa": 278, "pdfSayfa": 275 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Göktürkler", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "Hunlar" },
+        { "metin": "Karahanlılar", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "Selçuklular", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Bulgarlar", "yanilgi": "ilk-turk-devlet-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Onlu askerî sistem **Mete Han** döneminde **Hunlar**da ortaya çıkmıştır.",
+        "Bu dönemde yazılı/örgün kurum kanıtı yoktur; toplumsal, askerî, mesleki ve dinî eğitim öne çıkar."
+      ]
+    },
+    {
+      "id": "tet1-al-2",
+      "rol": "alistirma",
+      "altKavram": "orhun-yazitlari",
+      "soru": "Yerleşik yaşama geçişin eğitim anlayışlarını etkilediği, kendilerine ait alfabelerinin bulunduğu ve mabetlerin aynı zamanda kütüphane olarak kullanıldığı Orta Asya Türk toplumu aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 4, "basiliSayfa": 278, "pdfSayfa": 275 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Göktürkler", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "Hunlar", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "Karahanlılar", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "Uygurlar" },
+        { "metin": "Macarlar", "yanilgi": "ilk-turk-devlet-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Yerleşik hayat, Uygur alfabesi, matbaa ve ibadethanelerin kütüphane/eğitim mekânı olarak kullanılması **Uygurlar**ın ayırt edici özelliğidir."
+      ]
+    },
+    {
+      "id": "tet1-al-3",
+      "rol": "alistirma",
+      "altKavram": "orhun-yazitlari",
+      "soru": "Orhun Yazıtları ile ilgili aşağıdaki yargılardan hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 263, "pdfSayfa": 260 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Ö1 cevap anahtarı (A — Yalnız V) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Göktürk alfabesiyle yazılmıştır.", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "Üç kişi adına dikilmiş dört taş anıttan oluşmaktadır.", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "İlk defa Wilhelm Thomsen tarafından 1893 yılında okunmuştur.", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "Türk dili ve tarihi açısından en önemli kaynaklardandır.", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "Günümüzde Rusya Federasyonu sınırları içinde bulunmaktadır." }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Orhun Yazıtları günümüzde Rusya Federasyonu değil **Moğolistan** sınırları içinde yer almaktadır.",
+        "Diğer dört bilgi kitap anlatımıyla birebir örtüşmektedir."
+      ]
+    },
+    {
+      "id": "tet1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "karahanli-selcuklu-dusunurleri",
+      "soru": "Aşağıdaki Karahanlı dönemi bilim insanı ve düşünürleri ile eser eşleştirmelerinden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Ö3", "soruNo": 3, "basiliSayfa": 267, "pdfSayfa": 264 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Ö3 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İbn-i Sina — El-Kanun Fi't-Tıb", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Kaşgarlı Mahmut — Divânü Lügati't-Türk", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Farabi — Garibnâme" },
+        { "metin": "Balasagunlu Yusuf — Kutadgu Bilig", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Ahmet Yesevi — Divân-ı Hikmet", "yanilgi": "dusunur-eser-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "**Garibnâme**, Farabi'ye değil Selçuklu döneminde yaşamış **Aşık Paşa**ya ait bir eserdir."
+      ]
+    },
+    {
+      "id": "tet1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "orhun-yazitlari",
+      "soru": "Kendilerine ait alfabeleri bulunan ve halka hitaben öğüt verme amaçlı kitabeler diken Orta Asya eski Türk toplumu aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 5, "basiliSayfa": 278, "pdfSayfa": 275 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Hunlar", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "Karahanlılar", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "Uygurlar", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "Karamanoğulları", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Göktürkler" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "38 harfli kendi alfabesiyle halka ve liderlere seslenen Orhun Yazıtları **Göktürkler**e aittir."
+      ]
+    },
+    {
+      "id": "tet1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "atabeylik",
+      "soru": "Selçuklu dönemi eğitim kurumlarına ilişkin aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 8, "basiliSayfa": 279, "pdfSayfa": 276 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (E — Yalnız IV) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Medreseler: Örgün yükseköğretim kurumlarıdır.", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Ahi ocakları: Mesleki eğitim veren yaygın eğitim kurumlarıdır.", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Tekkeler: Dinî ve tasavvufi eğitim yapılan yerlerdir.", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Atabeylikler: Bürokrat yetiştirmek için eğitim yapan kurumlardır." }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "**Atabeylik**, bürokrat yetiştirme kurumu değil, **şehzadelerin** bebeklikten itibaren eğitiminden sorumlu görevdir (ilk atabey: Nizamülmülk)."
+      ]
+    },
+    {
+      "id": "tet1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "ibni-sina-ogretim-turleri",
+      "soru": "İbn-i Sina'nın **Tedibi Öğretim** olarak adlandırdığı eğitim türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 15, "basiliSayfa": 280, "pdfSayfa": 277 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğretmenin genel bir konuyu nedenleriyle örnekler vererek açıkça anlatmasıdır.", "yanilgi": "ibni-sina-tur-karisikligi" },
+        { "metin": "Öğretmenin testere, rende gibi araç-gereçleri kullanmasını öğretmesidir.", "yanilgi": "ibni-sina-tur-karisikligi" },
+        { "metin": "Öğretmenin öğüt ve nasihat yoluyla gerçekleştirdiği öğretimdir." },
+        { "metin": "Öğretmenin söylediklerinin aynen ve hemen benimsenmesidir.", "yanilgi": "ibni-sina-tur-karisikligi" },
+        { "metin": "Öğretmenin çevredeki olayların neden ve etkilerini öğretmesidir.", "yanilgi": "ibni-sina-tur-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "**Tedibi öğretim**, öğüt ve nasihat yoluyla gerçekleştirilen öğretimdir.",
+        "Diğer seçenekler sırasıyla Zihni (A), Sınai (B), Taklidi (D) ve Tenbihi (E) öğretimi tanımlar."
+      ]
+    },
+    {
+      "id": "tet1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "karahanli-selcuklu-dusunurleri",
+      "soru": "Tüm insanlara seslenerek ırk, din, dil ayrımı yapılmamasını isteyen; insanın her yerde aynı değerde yüce bir varlık olduğunu ve eğitimin temel amacının insanın kendini tanıması olduğunu savunan düşünür kimdir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö4", "soruNo": 4, "basiliSayfa": 270, "pdfSayfa": 267 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Ö4 cevap anahtarı (A) ile uyumlu; kaynakta D şıkkında 'Nizmülmülk' dizgi hatası vardır." },
+      "secenekler": [
+        { "metin": "Yunus Emre" },
+        { "metin": "Hacı Bektaş-ı Veli", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Mevlâna", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Nizamülmülk", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Aşık Paşa", "yanilgi": "dusunur-eser-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Irk, din, dil ayrımı yapmaması ve eğitimin temel amacını **insanın kendini tanıması** olarak ifade etmesi **Yunus Emre**'nin kitapta vurgulanan görüşleridir."
+      ]
+    },
+    {
+      "id": "tet1-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "ahilik",
+      "soru": "Türkiye Yüzyılı Maarif Modeli'nin yetkin ve erdemli bireyler yetiştirme hedefiyle paralel olarak; Selçuklu ve Osmanlı dönemlerinde sanat, ticaret ve ekonomi gibi meslek alanlarının yanında ahlaki olgunluğu da esas alan örgütlenme aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET-T12", "soruNo": 12, "basiliSayfa": 45, "pdfSayfa": 43 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İdadi", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Rüştiye", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Ahilik" },
+        { "metin": "Medrese", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Maarif-i Umumiye Mektebi", "yanilgi": "selcuklu-kurum-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ahi Evran'ın kurduğu **Ahilik**, mesleki eğitimin yanında karakter, dürüstlük ve ahlaki olgunluğu birlikte kazandıran esnaf örgütlenmesidir."
+      ]
+    },
+    {
+      "id": "tet1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "alp-gazi-veli",
+      "soru": "KITAP KT5 Soru 7 — İlk Türk devletlerindeki eğitim anlayışına dair I–III öncüllerinin doğruluk/yanlışlık değerlendirmesi.",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 7, "basiliSayfa": 279, "pdfSayfa": 276 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "I. öncüldeki 'Her toplum, eğitim sistemini başka toplumlardan etkilenerek oluşturur' ifadesi mutlak genelleme nedeniyle tartışmalıdır ve I–II öncülleri doğrudan 'ilk Türk devletleri dönemindeki eğitim anlayışı' soru köküyle zayıf bağlantılıdır."
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "id": "et-program-ve-planlama",
+  "dersId": "egitimin-temelleri",
+  "sira": 2,
+  "ad": "Açık Sistem, Program Türleri ve Öğretimi Planlama",
+  "onkosullar": ["et-temel-kavramlar-ve-turler"],
+  "ozet": "Eğitim açık bir sistemdir: girdi (öğrenci, öğretmen, program, bütçe), işlem/süreç (yöntem, etkinlik), çıktı (öğrenme/davranış) ve dönüt.\nEğitim programı tüm ders ve sınıfları; öğretim programı bir dersin tüm sınıflarını; ders programı ise bir sınıfın tek dersini kapsar.\nProgramın dört temel ögesi: hedefler (2005 sonrası kazanım, TYMM'de öğrenme çıktısı), içerik, öğretim süreçleri ve değerlendirme.\nÖğrenme bireydeki kalıcı izli değişim, öğretme ise öğrenmeyi kılavuzlama eylemidir; planlı öğretmeye öğretim denir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "225-228", "pdfSayfa": "222-225" },
+    { "kod": "KITAP", "basiliSayfa": "229-230", "pdfSayfa": "226-227" },
+    { "kod": "SB", "basiliSayfa": "5-6", "pdfSayfa": "3-4" }
+  ],
+  "kavramlar": [
+    {
+      "id": "acik-sistem-egitim",
+      "ad": "Açık Sistem (Girdi–İşlem–Çıktı–Dönüt)",
+      "tanim": "Eğitimin çevresiyle etkileşen dört ögeli yapısıdır: kaynaklar girdi, öğretim yöntemleri işlem, elde edilen davranışlar çıktı, sistemin kendini düzeltme bilgisi ise dönüttür."
+    },
+    {
+      "id": "ogrenme",
+      "ad": "Öğrenme",
+      "tanim": "Bireyin kendi yaşantıları sonucu oluşan (planlı veya kendiliğinden) nispeten kalıcı izli davranış değişikliğidir.",
+      "karisir": ["ogretme", "ogretim"]
+    },
+    {
+      "id": "ogretme",
+      "ad": "Öğretme",
+      "tanim": "Öğrenmenin gerçekleşmesi için rehberlik etme, yönlendirme ve uygun koşulları düzenleme eylemidir.",
+      "karisir": ["ogrenme", "ogretim"]
+    },
+    {
+      "id": "ogretim",
+      "ad": "Öğretim",
+      "tanim": "Eğitimin daha dar, planlı, okul veya kurum temelli ve öğretmen kılavuzluğunda yürütülen bilgi-beceri kazandırma boyutudur.",
+      "karisir": ["ogretme", "ogrenme"]
+    },
+    {
+      "id": "program-turleri",
+      "ad": "Eğitim / Öğretim / Ders Programı",
+      "tanim": "Kapsayıcılık sırası en genişten en dara: eğitim programı (tüm ders ve sınıflar) → öğretim programı (bir dersin tüm sınıfları) → ders programı (tek sınıf ve tek ders)."
+    },
+    {
+      "id": "hedef-kazanim-cikti",
+      "ad": "Hedef / Kazanım / Öğrenme Çıktısı",
+      "tanim": "Bireyde gözlenmesi kararlaştırılan istendik özellikler bütünüdür. 2005 sonrasında kazanım, Türkiye Yüzyılı Maarif Modeli'nde öğrenme çıktısı olarak adlandırılır."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Açık Sistem Olarak Eğitim",
+      "metin": "Eğitim çevreden etkilenen ve çevreyi etkileyen açık bir sistemdir. Sınavlarda en sık **girdi** ile **işlem (süreç)** ögeleri birbirine karıştırılır: öğretime başlamadan önce elde bulunan hazırbulunuşluk, öğretim programı, bütçe, öğretmen ve fiziksel donanım girdidir; derste fiilen kullanılan yöntem, teknik ve etkinlikler ise işlemdir.",
+      "tablo": {
+        "basliklar": ["Sistem Ögesi", "İşlevi", "Tipik Örnekler"],
+        "satirlar": [
+          ["Girdi", "Sürece dâhil edilen başlangıç kaynakları", "Öğrenci hazırbulunuşluğu, cinsiyet, öğretmen, program, maliyet/bütçe"],
+          ["İşlem (Süreç)", "Girdilerin davranışa dönüştürüldüğü etkinlikler", "Derste kullanılan yöntem-teknik, soru-cevap, rehberlik uygulamaları"],
+          ["Çıktı", "Süreç sonunda elde edilen ürün", "Kazanılan bilgi-beceri, mezuniyet, sınav performansı"],
+          ["Dönüt", "Eksik ve başarı hakkında sisteme geri bildirim", "Değerlendirme sonuçlarına göre program veya yöntemin güncellenmesi"]
+        ]
+      }
+    },
+    {
+      "baslik": "Program Türleri ve Temel Ögeler",
+      "metin": "Programlar toplumun ihtiyaç ve felsefesine uygun hazırlanır. Dört temel ögeden oluşur: **hedefler** (niçin? — felsefi temel), **içerik** (ne? — konu alanı temeli), **öğretim süreçleri** (nasıl? — psikolojik temel) ve **değerlendirme** (ne kadar?).\nTürkiye Yüzyılı Maarif Modeli'nde 'hedef/kazanım' yerine yetkinlik ve performans odaklı **öğrenme çıktısı** kavramı benimsenmiştir.",
+      "tablo": {
+        "basliklar": ["Program Türü", "Kapsamı", "Örnek"],
+        "satirlar": [
+          ["Eğitim Programı", "Tüm sınıflar ve tüm dersler (+ okul içi/dışı etkinlik)", "Bir okulun yıllık genel eğitim çerçevesi"],
+          ["Öğretim Programı", "Tek bir dersin tüm sınıf düzeyleri", "1–8. sınıflar Matematik dersi programı"],
+          ["Ders Programı", "Yalnızca tek bir sınıfın tek dersi", "6. sınıf Fen Bilimleri ders programı"]
+        ]
+      },
+      "ornek": "Öğretmenin programdaki konuları bölgesel özelliklere ve öğrencilerin gerçek yaşam ihtiyaçlarına göre uyarlaması programın **esneklik** ve **işlevsellik** özellikleridir."
+    },
+    {
+      "baslik": "Öğretim Etkinliklerini Planlama ve SMART İlkeleri",
+      "metin": "Etkili öğretim planlaması yedi adımda yürütülür: (1) Bilişsel, duyuşsal ve psikomotor dengeli amaç belirleme, (2) İçeriği **yakından uzağa, basitten karmaşığa, somuttan soyuta** sıralama, (3) Uygun yöntem-teknik seçme, (4) Görsel-işitsel ve teknolojik materyal hazırlama, (5) Destekleyici öğrenme ortamı kurma, (6) Dikkat süresine uygun zamanlama (başlangıç-gelişme-kapanış), (7) Süreç ve sonuç odaklı değerlendirmeyi birlikte planlama.",
+      "uyari": "Amaç yazımında **SMART** ilkeleri gözetilir: Spesifik (açık/özel), Ölçülebilir, Ulaşılabilir, İlgili ve Zamanlı."
+    },
+    {
+      "baslik": "Öğrenme, Öğretme ve Öğretim Ayrımı",
+      "metin": "Bu üç kavram günlük dilde birbirinin yerine kullanılsa da sınavda net biçimde ayrılır: **Öğrenme** bireyin kendisinde oluşan kalıcı izli değişimdir. **Öğretme** öğrenmeyi kılavuzlama eylemidir (ailede plansız da olabilir). **Öğretim** ise öğretmenin planlı, sistematik ve kurum temelli biçimde yürütülmesidir.",
+      "tablo": {
+        "basliklar": ["Kavram", "Özne / Kimde?", "Planlılık ve Kapsam"],
+        "satirlar": [
+          ["Öğrenme", "Öğrenen bireyde değişim", "Planlı veya plansız oluşabilir"],
+          ["Öğretme", "Kılavuzlayan kişi (ebeveyn, usta, öğretmen)", "Planlı ya da gündelik olabilir"],
+          ["Öğretim", "Kurum / öğretmen rehberliğinde süreç", "Daima planlı, dar ve hedef odaklı"],
+          ["Eğitim", "Tüm yaşam boyu gelişim", "En geniş; formal ve informal tüm süreçler"]
+        ]
+      },
+      "ornek": "Ayrıca kitapta zorunlu eğitimin **2012–2013** itibarıyla **12 yıla** çıktığı, temel eğitim kayıtlarının ulusal adres veri tabanıyla **e-Okul** üzerinden yapıldığı ve çalışanlara görev odaklı verilen eğitimin **hizmet içi eğitim** olduğu vurgulanır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen 'Öğrencilerimin hazırbulunuşluğunu ölçtüm, ders kitabını seçtim ve derste istasyon tekniğini uyguladım' demiştir. Bu unsurlardan hangisi eğitimin işlem (süreç) ögesidir?",
+      "adimlar": [
+        "Hazırbulunuşluk ve ders kitabı derse başlamadan önce mevcut olan kaynaklardır → **Girdi**.",
+        "İstasyon tekniğinin uygulanması öğrenme yaşantısının fiilen yürütülmesidir → **İşlem (Süreç)**."
+      ],
+      "cevap": "İstasyon tekniğini uygulama"
+    },
+    {
+      "soru": "'Tüm sınıflarda okutulan tek bir dersin kapsamı' ile 'tek bir sınıfın tek dersi' ifadeleri sırasıyla hangi program türleridir?",
+      "adimlar": [
+        "En geniş kapsam (tüm sınıflar + tüm dersler) eğitim programıdır.",
+        "Tek ders ama tüm sınıflar → **Öğretim programı**.",
+        "Tek sınıf ve tek ders → **Ders programı**."
+      ],
+      "cevap": "Öğretim programı – Ders programı"
+    }
+  ],
+  "ipuclari": [
+    "Girdi–işlem sorusunda 'Bu şey dersten önce masada mıydı, yoksa ders anında yapılan bir etkinlik mi?' diye sor.",
+    "Öğrenme = bireydeki sonuç/değişim; öğretme = yönlendirme eylemi; öğretim = planlı ve kurumsal öğretme; hedef = baştan kararlaştırılan istendik özellik."
+  ],
+  "yanilgilar": [
+    {
+      "id": "girdi-islem-karisikligi",
+      "ad": "Girdi ile işlem (süreç) ögesini karıştırmak",
+      "neden": "Ders planında adı geçtiği için derste kullanılan yöntem ve teknikler girdi sanılıyor.",
+      "hatirlatma": "Hazırbulunuşluk, bütçe ve öğretim programı girdidir; derste fiilen uygulanan yöntem, teknik ve etkinlikler işlem (süreç) ögesidir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["acik-sistem-egitim"]
+    },
+    {
+      "id": "program-kapsam-ters",
+      "ad": "Eğitim, öğretim ve ders programının kapsam sırasını karıştırmak",
+      "neden": "Öğretim programı ile eğitim programının kapsayıcılığı yer değiştiriliyor.",
+      "hatirlatma": "Genişten dara: Eğitim Programı (tüm ders + tüm sınıf) → Öğretim Programı (tek ders + tüm sınıf) → Ders Programı (tek ders + tek sınıf).",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["program-turleri"]
+    },
+    {
+      "id": "ogrenme-ogretme-ogretim",
+      "ad": "Öğrenme, öğretme ve öğretimi birbirinin yerine kullanmak",
+      "neden": "Süreç (öğretme), bireysel değişim (öğrenme) ve planlı kurumsal uygulama (öğretim) ayrıştırılmıyor.",
+      "hatirlatma": "Öğrenme = değişimin kendisi, öğretme = kılavuzlama eylemi, öğretim = planlı ve kurumsal süreçtir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["ogrenme", "ogretme", "ogretim"]
+    },
+    {
+      "id": "hedef-yasanti-karisikligi",
+      "ad": "Hedef (kazanım) ile yaşantı kavramını karıştırmak",
+      "neden": "İstendik davranış değişikliğinin aracı olan yaşantı, ulaşılmak istenen hedefle karıştırılıyor.",
+      "hatirlatma": "Yaşantı bireyin çevreyle etkileşimidir; hedef (TYMM'de öğrenme çıktısı) ise bireyde gözlenmesi kararlaştırılan istendik özelliktir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["hedef-kazanim-cikti"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "et2-al-1",
+      "rol": "alistirma",
+      "altKavram": "acik-sistem-egitim",
+      "soru": "Eğitim açık bir sistem olarak girdi, işlem (süreç), çıktı ve dönüt ögelerinden oluşur. Buna göre aşağıdakilerden hangisi eğitimin **girdi** unsurlarından biri değildir?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 4, "basiliSayfa": 5, "pdfSayfa": 3 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrencinin hazırbulunuşluk düzeyi", "yanilgi": "girdi-islem-karisikligi" },
+        { "metin": "Öğretim programı", "yanilgi": "girdi-islem-karisikligi" },
+        { "metin": "Eğitimin maliyeti için ayrılan bütçe", "yanilgi": "girdi-islem-karisikligi" },
+        { "metin": "Derste uygulanan öğretim yöntemi" },
+        { "metin": "Öğrencinin bireysel özellikleri", "yanilgi": "girdi-islem-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Derste uygulanan öğretim yöntemi girdi değil, öğrenmenin gerçekleştirildiği **işlem (süreç)** ögesidir.",
+        "Diğer seçenekler öğretim süreci öncesinde sisteme giren kaynaklardır."
+      ]
+    },
+    {
+      "id": "et2-al-2",
+      "rol": "alistirma",
+      "altKavram": "ogretme",
+      "soru": "Öğrenmenin gerçekleşmesi için uygun ortamı düzenleyip süreci kılavuzlama ve yönlendirme etkinliği aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 1, "basiliSayfa": 229, "pdfSayfa": 226 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 227 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrenme", "yanilgi": "ogrenme-ogretme-ogretim" },
+        { "metin": "Öğretme" },
+        { "metin": "Yaşantı", "yanilgi": "hedef-yasanti-karisikligi" },
+        { "metin": "Kazanım", "yanilgi": "hedef-yasanti-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğrenmeyi kılavuzlama ve yönlendirme eylemine **öğretme** denir.",
+        "Öğrenme bireydeki kalıcı izli değişimdir; kazanım/hedef ise ulaşılması beklenen özelliktir."
+      ]
+    },
+    {
+      "id": "et2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "program-turleri",
+      "soru": "I. Tüm sınıflarda tek bir dersi kapsar.\nII. Tek bir sınıfta tek bir dersi kapsar.\nIII. Tüm sınıfları ve tüm dersleri kapsar.\nYukarıdaki tanımlar sırasıyla hangi program türleridir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 10, "basiliSayfa": 6, "pdfSayfa": 4 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitim programı – Ders programı – Öğretim programı", "yanilgi": "program-kapsam-ters" },
+        { "metin": "Öğretim programı – Eğitim programı – Ders programı", "yanilgi": "program-kapsam-ters" },
+        { "metin": "Ders programı – Eğitim programı – Öğretim programı", "yanilgi": "program-kapsam-ters" },
+        { "metin": "Öğretim programı – Ders programı – Eğitim programı" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Tek ders / tüm sınıflar = Öğretim programı; tek ders / tek sınıf = Ders programı; tüm dersler / tüm sınıflar = Eğitim programı."
+      ]
+    },
+    {
+      "id": "et2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "hedef-kazanim-cikti",
+      "soru": "Bireyin eğitim süreci sonunda kazanmış olması kararlaştırılan bilgi, beceri, tutum ve değer gibi istendik özelliklerin bütününe ne ad verilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 10, "basiliSayfa": 230, "pdfSayfa": 227 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 227 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yaşantı", "yanilgi": "hedef-yasanti-karisikligi" },
+        { "metin": "Öğretme", "yanilgi": "ogrenme-ogretme-ogretim" },
+        { "metin": "İşlem (süreç)", "yanilgi": "girdi-islem-karisikligi" },
+        { "metin": "Hedef (kazanım / öğrenme çıktısı)" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ulaşılması kararlaştırılan istendik özellikler bütünü **hedef** (2005 sonrası kazanım, TYMM'de öğrenme çıktısı) olarak tanımlanır."
+      ]
+    },
+    {
+      "id": "et2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "ogrenme",
+      "soru": "Bireyin kendi yaşantıları yoluyla bilgi ve davranışında meydana gelen nispeten kalıcı izli değişim aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 3, "basiliSayfa": 230, "pdfSayfa": 227 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 227 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrenme" },
+        { "metin": "Öğretme", "yanilgi": "ogrenme-ogretme-ogretim" },
+        { "metin": "Hedef", "yanilgi": "hedef-yasanti-karisikligi" },
+        { "metin": "Öğretim programı", "yanilgi": "program-kapsam-ters" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bireyde yaşantı sonucu oluşan kalıcı izli değişim **öğrenme**dir; öğretme dışsal kılavuzlama eylemidir."
+      ]
+    },
+    {
+      "id": "et2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "program-turleri",
+      "soru": "Bir öğretmenin programda yer alan konuları öğrencilerin ilgi ve ihtiyaçlarına, bölgenin koşullarına ve günlük yaşam yararlılığına göre yeniden uyarlaması programın hangi iki özelliğini gösterir?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 11, "basiliSayfa": 6, "pdfSayfa": 4 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İşlevsellik ve esneklik" },
+        { "metin": "Ekonomiklik ve girdi odaklılık", "yanilgi": "girdi-islem-karisikligi" },
+        { "metin": "Kapsayıcılık ve ders programı olma", "yanilgi": "program-kapsam-ters" },
+        { "metin": "Bilimsellik ve katı değişmezlik", "yanilgi": "program-kapsam-ters" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Gerçek yaşamda işe yararlık **işlevsellik**, yerel koşullara ve öğrenci ihtiyacına uyarlanabilme **esneklik** ilkesidir."
+      ]
+    }
+  ]
+}

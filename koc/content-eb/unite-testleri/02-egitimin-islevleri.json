@@ -1,0 +1,153 @@
+{
+  "id": "ut-egitimin-islevleri",
+  "dersId": "egitimin-islevleri",
+  "ad": "Eğitimin İşlevleri — Ünite Sonu Testi",
+  "aciklama": "Açık ve gizli işlevler, sistem ögeleri ve çeşitleri, toplumsal-ekonomik-siyasal-bireysel işlevler ile eğitim-kültür ilişkisinden derlenmiş 8 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-ei-1",
+      "konuId": "ei-acik-ve-gizli-islevler",
+      "altKavram": "acik-islevler",
+      "soru": "Eğitimin açık işlevlerini gizli (kapalı) işlevlerinden ayıran en temel özellik aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 231, "pdfSayfa": 228 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Bilinçli ve planlı biçimde tanımlanıp müfredatlarda doğrudan yer alması" },
+        { "metin": "Yalnızca istenmeyen yan etki olarak kendiliğinden ortaya çıkması", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Yalnızca toplumsal eşitsizlikleri derinleştirmeye odaklanması", "yanilgi": "gizli-esitsizlik-bireysel" },
+        { "metin": "Hiçbir toplumsal aktör tarafından organize edilmemesi", "yanilgi": "acik-gizli-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Açık işlevler eğitimciler ve politika yapıcılarca bilinçli olarak planlanır, net tanımlanır ve okul müfredatlarında doğrudan yer alır."
+      ]
+    },
+    {
+      "id": "ut-ei-2",
+      "konuId": "ei-acik-ve-gizli-islevler",
+      "altKavram": "gizli-islevler",
+      "soru": "Devlet okulları ile özel okullar arasındaki kalite farkının sınıfsal ayrımcılığı pekiştirmesi ve gizli müfredatla toplumsal cinsiyet rollerinin içselleştirilmesi hangi işlev türüne örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 231, "pdfSayfa": 228 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Açık — siyasal işlev", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Açık — ekonomik işlev", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Kapalı (gizli) işlev" },
+        { "metin": "Yalnızca bireysel (eş bulma) işlev", "yanilgi": "gizli-esitsizlik-bireysel" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bu etkiler doğrudan hedeflenmediği hâlde eğitim sisteminin yapıları ve gizli müfredat aracılığıyla dolaylı biçimde oluştuğu için **kapalı (gizli) işlev** kapsamındadır."
+      ]
+    },
+    {
+      "id": "ut-ei-3",
+      "konuId": "ei-acik-ve-gizli-islevler",
+      "altKavram": "sistem-islem",
+      "soru": "Eğitim sisteminde öğretim yöntemleri, bilişsel-duyuşsal-psikomotor öğrenme süreçleri, öğretmen-öğrenci etkileşimi ve akıllı tahta kullanımı hangi öge altında yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 235, "pdfSayfa": 232 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Girdi (Input)", "yanilgi": "girdi-islem-cikti-karisikligi" },
+        { "metin": "İşlem (Process)" },
+        { "metin": "Çıktı (Output)", "yanilgi": "girdi-islem-cikti-karisikligi" },
+        { "metin": "Dönüt (Feedback)", "yanilgi": "girdi-islem-cikti-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğrenme-öğretme faaliyetlerinin yürütüldüğü, girdilerin işlendiği merkez aşama **İşlem (Process)** ögesidir."
+      ]
+    },
+    {
+      "id": "ut-ei-4",
+      "konuId": "ei-acik-ve-gizli-islevler",
+      "altKavram": "acik-sistem",
+      "soru": "Kitaptaki sistem çeşitleri sınıflamasına göre **okul sistemi** ve **matematiksel bir model** sırasıyla hangi sistem türlerine örnek verilir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 236, "pdfSayfa": 233 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Açık sistem – Kapalı sistem" },
+        { "metin": "Kapalı sistem – Açık sistem", "yanilgi": "sistem-turleri-karisikligi" },
+        { "metin": "Doğal sistem – Yarı açık sistem", "yanilgi": "sistem-turleri-karisikligi" },
+        { "metin": "Yarı açık sistem – Doğal sistem", "yanilgi": "sistem-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Çevresiyle sürekli etkileşim hâlinde olan okul sistemi **açık sistem**e; soyut ve çevreyle etkileşimi sınırlı/yok olan matematiksel model ise **kapalı sistem**e örnek verilir."
+      ]
+    },
+    {
+      "id": "ut-ei-5",
+      "konuId": "ei-toplumsal-ekonomik-siyasi",
+      "altKavram": "toplumsal-islev",
+      "soru": "Biyolojik bir varlık olarak doğan bireyin toplumun inanç, değer yargıları, davranış kalıpları ve ilişki biçimlerini eğitim yoluyla öğrenerek sosyal varlık hâline gelmesi eğitimin hangi işlevidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 232, "pdfSayfa": 229 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Ekonomik işlev", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Siyasal işlev", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Sosyal (toplumsal) işlev" },
+        { "metin": "Bireysel işlev", "yanilgi": "bireysel-ekonomik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bireyin toplumun bir üyesi hâline getirilmesi süreci olan **sosyalleştirme**, eğitimin **sosyal (toplumsal) işlevinin** başında gelir."
+      ]
+    },
+    {
+      "id": "ut-ei-6",
+      "konuId": "ei-toplumsal-ekonomik-siyasi",
+      "altKavram": "ekonomik-islev",
+      "soru": "Aşağıdakilerden hangisi eğitimin **ekonomik işlevleri** arasında yer almaz?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 232, "pdfSayfa": 229 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kalkınma için nitelikli iş gücü yetiştirmek", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Mesleği olmayanlara mesleki bilgi ve beceri kazandırmak", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Tüketici davranışlarını geliştirmek", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Stresle başa çıkma ve duygusal zekâyı güçlendirmek" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Stresle başa çıkma, duygusal zekâyı geliştirme ve mental sağlığı güçlendirme eğitimin ekonomik değil **bireysel işlevidir** (s.234)."
+      ]
+    },
+    {
+      "id": "ut-ei-7",
+      "konuId": "ei-toplumsal-ekonomik-siyasi",
+      "altKavram": "siyasal-islev",
+      "soru": "Öğrencilerin seçimler, yasalar ve kamu politikaları hakkında bilinçlendirilerek oy kullanma ve görüş ifade etme haklarını etkin biçimde kullanmalarının desteklenmesi eğitimin hangi işlevidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 233, "pdfSayfa": 230 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Siyasal işlev" },
+        { "metin": "Toplumsal (sosyal) işlev", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Ekonomik işlev", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Bireysel işlev", "yanilgi": "bireysel-ekonomik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Siyasal sistemin işleyişi, seçimler, yasalar, kamu politikaları ve siyasal katılım haklarının öğretilmesi **siyasal işlev** kapsamındadır."
+      ]
+    },
+    {
+      "id": "ut-ei-8",
+      "konuId": "ei-toplumsal-ekonomik-siyasi",
+      "altKavram": "gelisiguzel-kulturleme",
+      "soru": "Günlük yaşamda arkadaş grupları, komşuluk ilişkileri ve sosyal medya paylaşımları aracılığıyla herhangi bir planlı program olmadan farkında olmadan kültürel ögelerin öğrenilmesi aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 237, "pdfSayfa": 234 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kasıtlı kültürleme", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Zoraki kültürleme", "yanilgi": "kulturleme-turleri-karisikligi" },
+        { "metin": "Gelişigüzel kültürleme" },
+        { "metin": "Kültür şoku", "yanilgi": "kulturleme-turleri-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Plansız, yapılandırılmamış, günlük etkileşim ve informal yollarla farkında olmadan gerçekleşen öğrenme **gelişigüzel kültürlemedir**."
+      ]
+    }
+  ]
+}

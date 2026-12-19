@@ -1,0 +1,416 @@
+{
+  "id": "pg-program-turleri-ve-ogeleri",
+  "dersId": "egitimde-program-gelistirme",
+  "sira": 1,
+  "ad": "Programın Ögeleri, Plan Çeşitleri ve Program Türleri",
+  "onkosullar": [],
+  "ozet": "Program geliştirme; hedef, içerik, eğitim durumları ve değerlendirme ögeleri arasındaki dinamik, denencel ve sürekli iyileştirilen ilişkiler bütünüdür.\nPlan çeşitleri genişten dara: eğitim programı, öğretim programı (temel fark: 'ders' kavramı), ders programı, ünitelendirilmiş yıllık plan (ve özel gereksinimliler/özel yetenekliler için BÖP) ve ders planı (farklılaştırılmış öğretim dâhil 8 unsur).\nPosner'in beş program türü: Resmi (TTK onaylı), Uygulanan (işevuruk), Öğretisiz (geçersiz/ihmal edilen), Destekleyici (ekstra — planlı ders dışı) ve Örtük (gizli müfredat — plansız, okul iklimi).\nWragg'ın Kübik Programı yükseklik (disiplinler), genişlik (sorunlar/etki alanı) ve derinlik (öğrenme-öğretme/stiller) boyutlarından oluşur; iyi bir program işlevsel, esnek, uygulanabilir ve çerçeve özelliktedir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "240-245", "pdfSayfa": "237-242" },
+    { "kod": "KITAP", "basiliSayfa": "248-249", "pdfSayfa": "245-246" },
+    { "kod": "SB", "basiliSayfa": "5-9", "pdfSayfa": "3-7" }
+  ],
+  "kavramlar": [
+    {
+      "id": "programin-ogeleri",
+      "ad": "Programın Dört Ögesi",
+      "tanim": "Hedef (kazandırılmak istenen bilgi, beceri, tutum, değer), içerik (bilgiler ve konular), eğitim durumları (yöntem, teknik, araç-materyal) ve değerlendirme (hedefe ulaşma ve program etkinliğini ölçme)."
+    },
+    {
+      "id": "program-plan-cesitleri",
+      "ad": "Program ve Plan Çeşitleri",
+      "tanim": "Eğitim programı (en geniş öğrenme yaşantıları düzeneği), öğretim programı ('ders' odaklı alt küme), ders programı (gün/saat takvimi), ünitelendirilmiş yıllık plan (yıllık yol haritası), BÖP (bireyselleştirilmiş öğretim planı) ve ders planı (ayrıntılı ders içi rehber).",
+      "karisir": ["posner-program-turleri"]
+    },
+    {
+      "id": "farklilastirilmis-ogretim",
+      "ad": "Farklılaştırılmış Öğretim",
+      "tanim": "Ders planının sekizinci unsurudur; öğrencilerin bireysel ihtiyaç, ilgi, yetenek, öğrenme hızı ve stillerine göre materyal, yöntem ve etkinliklerin uyarlanmasıdır."
+    },
+    {
+      "id": "posner-program-turleri",
+      "ad": "Posner'in Program Türleri",
+      "tanim": "Resmi (TTK onaylı), uygulanan/işevuruk (öğretmenin fiilen uyguladığı), öğretisiz/geçersiz/ihmal edilen (atlanan), destekleyici/ekstra (planlı ders dışı) ve örtük (plansız, informal okul iklimi).",
+      "karisir": ["ortuk-program", "program-plan-cesitleri"]
+    },
+    {
+      "id": "ortuk-program",
+      "ad": "Örtük Program (Gizli Müfredat)",
+      "tanim": "Resmi ve yazılı olmayan, okul iklimi, kültürü, kuralları ve öğretmen tavırları yoluyla informal olarak kazanılan; olumlu veya olumsuz olabilen değer, norm ve tutumlardır.",
+      "karisir": ["posner-program-turleri"]
+    },
+    {
+      "id": "kubik-program",
+      "ad": "Kübik Program (Wragg)",
+      "tanim": "Programın yükseklik (ana disiplinler), genişlik (derslerin karşısındaki sorunlar, kültür, sosyal yeterlikler, estetik) ve derinlik (öğrenme-öğretme, motivasyon, stiller) olmak üzere üç boyutunu temsil eden modeldir."
+    },
+    {
+      "id": "program-nitelikleri",
+      "ad": "Programlarda Aranan Nitelikler",
+      "tanim": "İşlevsellik (yaşam becerileri ve güncellik), esneklik/elastiki (bireysel ve yerel uyarlama), toplum ve devlete göre şekillenme, çerçeve özelliği ve uygulanabilirlik (ülke gerçekleriyle örtüşme)."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Program Geliştirme ve Programın Dört Ögesi",
+      "metin": "Program geliştirme, hedeflere ulaşmak için öğrenme deneyimlerinin tasarlanması, uygulanması, değerlendirilmesi ve **denencel** yapıyla sürekli iyileştirilmesidir. Programın dört ögesi birbirinden bağımsız değil, karşılıklı ve **dinamik etkileşim** içindedir.",
+      "tablo": {
+        "basliklar": ["Öge", "Tanım ve Kapsam"],
+        "satirlar": [
+          ["Hedef", "Öğrencilere kazandırılmak istenen bilgi, beceri, tutum ve değerler"],
+          ["İçerik", "Belirlenen hedeflere ulaşmayı sağlayacak bilgiler ve konular bütünü"],
+          ["Eğitim durumları", "İçeriğin nasıl sunulacağı; öğretim yöntem, teknik, araç ve materyaller"],
+          ["Değerlendirme", "Hedeflere ulaşma düzeyini ve programın etkinliğini ölçen araç ve yöntemler"]
+        ]
+      },
+      "ornek": "Okul bir kurum/ortam unsurudur; programın dört temel ögesi (hedef, içerik, eğitim durumları, değerlendirme) arasında yer almaz."
+    },
+    {
+      "baslik": "Program ve Plan Çeşitleri",
+      "metin": "Öğretim sürecini düzenleyen program ve planlar kapsam ile ayrıntı düzeyine göre farklılaşır. Eğitim programı en geniş çerçevedir; **öğretim programı** onun alt kümesi olup temel farkı **\"ders\"** kavramıdır.",
+      "tablo": {
+        "basliklar": ["Tür", "İşlevi / Kapsamı", "Temel Bileşenler"],
+        "satirlar": [
+          ["Eğitim Programı", "Tüm öğrenme yaşantıları düzeneği; en geniş kapsam", "Hedef, içerik, yöntem, değerlendirme ve geri bildirim uyumu"],
+          ["Öğretim Programı", "Belirli bir dersin öğretimine yönelik plan", "İçerik, hedef, yöntem, materyal, değerlendirme, zamanlama"],
+          ["Ders Programı", "Hangi dersin hangi gün ve saatte işleneceğini gösteren takvim", "Dersin öğretmeni, sınıfı, gün/saat ve materyal"],
+          ["Ünitelendirilmiş Yıllık Plan", "Yıl/dönem boyunca konuların sırasını düzenleyen yol haritası", "7 bölüm: Ünite adı, hedefler, içerik, yöntem, değerlendirme, zaman çizelgesi, kaynak-materyal"],
+          ["BÖP (Bireyselleştirilmiş Öğretim Planı)", "Özel gereksinimli ve özel yetenekli öğrenciler için bireysel plan", "Yıllık plan yerine bireyin hızı ve ihtiyaçlarına uyarlanmış hedefler/materyaller"],
+          ["Ders Planı", "Ders içi işleyişi belirleyen ayrıntılı rehber", "8 unsur: Başlık/amaç, hedefler, yöntem-teknik, içerik/adımlar, materyal, zaman, değerlendirme, farklılaştırılmış öğretim"]
+        ]
+      },
+      "ornek": "Öğrenme güçlüğü yaşayan öğrenci için kısa metinli etkinlik hazırlamak ders planındaki **farklılaştırılmış öğretim** unsuruna örnektir.",
+      "uyari": "Ders planı resmi programdan değiştirmeden aynen uygulanmaz. Hazırlanırken hedefler/öğrenme çıktıları, öğrenci ihtiyaçları, içerik ve kaynaklar, yöntemler, etkinlikler, zaman yönetimi, fırsat eşitliği, sınıf yönetimi ve teknolojik araçlar gözetilir."
+    },
+    {
+      "baslik": "Posner'in Beş Program Türü",
+      "metin": "Posner, resmi metin ile sınıfta ve okulda gerçekten yaşanan öğrenmeleri beş program türüyle ayırt eder. Türkiye'de resmi programı Milli Eğitim Bakanlığı'na bağlı **Talim ve Terbiye Kurulu (TTK)** hazırlar.",
+      "tablo": {
+        "basliklar": ["Program Türü", "Temel Özellik", "Örnek"],
+        "satirlar": [
+          ["Resmi Program", "Devlet/otorite onaylı, yazılı müfredat (TTK)", "MEB onaylı öğretim programları"],
+          ["Uygulanan (İşevuruk)", "Öğretmenin resmi programı sınıfta fiilen farklı düzeyde uygulaması", "Eski program alışkanlıklarını sürdürerek ders işleme"],
+          ["Öğretisiz (Geçersiz / İhmal Edilen)", "Resmi programda olup atlanan veya eksik bırakılan konular", "Sınavda çıkmıyor diye ya da imkânsızlık yüzünden atlanan deney"],
+          ["Destekleyici (Ekstra)", "Resmi program dışında **planlı** sosyal, kültürel, sanatsal, sportif etkinlik", "Hafta sonu kursları, resim yarışması"],
+          ["Örtük (Gizli Müfredat)", "Yazılı olmayan, **plansız**, okul iklimi/kültürü ve öğretmen tavrıyla informal kazanılan öğrenmeler", "Pano görselleri, cinsiyete göre farklı beklenti ve uyarılar"]
+        ]
+      },
+      "uyari": "**Ekstra** ve **örtük** programı ayırmanın anahtarı **planlılık**tır: Öğretmenin milli duyguları geliştirmek için **resim yarışması** düzenlemesi planlı olduğundan **ekstra**; okul panosundaki yazılar ve öğretmen tutumlarından doğan öğrenmeler plansız olduğundan **örtük** programdır."
+    },
+    {
+      "baslik": "Ders Tasarımı (Posner) ve Kübik Program (Wragg)",
+      "metin": "Posner'e göre ders tasarımında **süreç** bir veya birden fazla olaydan oluşurken **ürün** süreç sonunda üretilen sonuçtur (ör. fen projesi üründür; onu oluştururken yapılan işlemler süreçtir). Program **\"neyin\"**, hedefler **\"niçin\"**, öğretim planı **\"nasıl\"** öğrenileceğini belirtir; kapsayıcılık sırası **program → ders tasarımı → öğretim**dir.\nWragg'ın **Kübik Program**ı ise disiplinler arası ve çok boyutlu bir harita sunar.",
+      "tablo": {
+        "basliklar": ["Kübik Program Boyutu", "Kapsadığı Alan"],
+        "satirlar": [
+          ["1. Boyut (Yükseklik)", "Başlıca ana dersler/disiplinler (ana dil, matematik, fen bilimleri vb.)"],
+          ["2. Boyut (Genişlik)", "Derslerin karşısındaki sorunlar ve etki alanı (kültür, kişisel gelişim, sosyal yeterlikler, estetik)"],
+          ["3. Boyut (Derinlik)", "Öğrenme, öğretme, motivasyon, çağrışım, gözlem, taklit, keşif ve öğrenme stilleri/yöntemleri"]
+        ]
+      }
+    },
+    {
+      "baslik": "Programlarda Aranan Nitelikler",
+      "metin": "Etkili bir eğitim programının akademik içeriğin yanında yaşamla bağ kurması, uyarlanabilir olması ve ülke koşullarıyla örtüşmesi beklenir.",
+      "tablo": {
+        "basliklar": ["Nitelik", "Açıklama", "İpucu / Örnek"],
+        "satirlar": [
+          ["İşlevsellik", "Akademik bilgi yanında günlük yaşam, mesleki beceri, problem çözme ve eleştirel düşünme kazandırması", "Mezunun okul/iş yaşamına hazırlıksız olması işlevsellik sorunudur"],
+          ["Esneklik (Elastiki)", "Bireysel ihtiyaç, ilgi, öğrenme hızı ve yerel koşullara uyarlanabilme; zaman/yer ve seçim imkânı", "Köy öğretmeninin bölgeye göre ek uygulama yapması, proje seçtirme"],
+          ["Toplum ve Devlete Göre Şekillenme", "Toplumun ihtiyaç, değer, kültürüne ve devlet politikalarına uygun tasarlanma", "Her toplumun özgün dinamiklerini yansıtma"],
+          ["Çerçeve Özelliği", "Nelerin öğretileceğini bir kalıp olarak ortaya koyma", "Genel çizgileri belirleyip detayı uygulamaya bırakma"],
+          ["Uygulanabilirlik", "Ülkenin sosyal, ekonomik, kültürel ve bilimsel gerçekleriyle örtüşme", "Koşullarla gerçekçi uyum"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen, okulundaki öğrencilerin milli duygularını geliştirmek için hafta sonu resim yarışması düzenliyor; diğer yandan okul panosunda ülkeye hizmet etmiş kişilerin fotoğrafları sergileniyor. Bu iki durum Posner'in hangi program türlerine girer?",
+      "adimlar": [
+        "Resim yarışması resmi programda yoktur ama öğretmen tarafından **planlı** olarak yürütülen sanatsal/kültürel bir etkinliktir → **Destekleyici (Ekstra) program**.",
+        "Okul panosundaki fotoğraf ve yazıların doğrudan öğretim yapılmadan okul ortamı ve kültürüyle öğrencileri etkilemesi plansız ve informaldir → **Örtük program**."
+      ],
+      "cevap": "Yarışma: Ekstra program · Pano: Örtük program"
+    },
+    {
+      "soru": "Bir köy öğretmeni bölge koşullarına uygun ek etkinlikler ekliyor; bir başka öğretmen ise fakültede aldığı eğitimin gerçek okul yaşamının gerisinde kaldığını fark ediyor. Bu iki durum sırasıyla hangi program nitelikleriyle ilgilidir?",
+      "adimlar": [
+        "Yerel koşullara ve öğrenci ihtiyaçlarına göre programa ekleme yapabilme **esneklik (elastiki)** özelliğidir.",
+        "Programın güncel çalışma ve günlük yaşamda işe yaramaması ise **işlevsellik** eksikliğidir."
+      ],
+      "cevap": "Esneklik – İşlevsellik"
+    }
+  ],
+  "ipuclari": [
+    "Ekstra mı, örtük mü? Etkinlik resmi program dışında **planlı** ise ekstra; okul iklimi, pano veya öğretmen tavrıyla **plansız** oluşuyorsa örtüktür.",
+    "İşlevsellik = 'Gerçek yaşamda işe yarıyor mu?'; Esneklik = 'Öğrenci hızına ve yerel koşullara göre uyarlanabiliyor mu?'."
+  ],
+  "yanilgilar": [
+    {
+      "id": "oge-kurum-karisikligi",
+      "ad": "Programın dört ögesine kurumsal unsurları dâhil etmek",
+      "neden": "Okul ortamı eğitim sürecinin parçası olduğu için hedef, içerik, eğitim durumları ve değerlendirme ögeleri arasına katılıyor.",
+      "hatirlatma": "Programın dört temel ögesi yalnızca **hedef, içerik, eğitim durumları ve değerlendirme**dir; okul bu ögelerden biri değildir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["programin-ogeleri"]
+    },
+    {
+      "id": "plan-turu-karisikligi",
+      "ad": "Program ve plan türlerinin kapsam ve esneklik özelliklerini karıştırmak",
+      "neden": "Öğretim programı, eğitim programı, ders programı, yıllık plan, BÖP ve ders planının odak düzeyleri birbirine geçiriliyor.",
+      "hatirlatma": "Öğretim programının temel farkı **ders** kavramıdır; ders planı resmi programdan aynen kopyalanmaz, öğrenci ihtiyacına göre uyarlanır (farklılaştırılmış öğretim).",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["program-plan-cesitleri", "farklilastirilmis-ogretim"]
+    },
+    {
+      "id": "posner-tur-karisikligi",
+      "ad": "Resmi, işevuruk ve öğretisiz programları karıştırmak",
+      "neden": "Yazılı metin ile öğretmenin fiili uygulaması veya atladığı konular ayrıştırılmıyor.",
+      "hatirlatma": "**Resmi** = TTK onaylı yazılı metin; **İşevuruk (uygulanan)** = öğretmenin fiilen farklı uygulaması; **Öğretisiz (ihmal edilen)** = resmi programda olup atlanan konular.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["posner-program-turleri"]
+    },
+    {
+      "id": "ortuk-ekstra-karisikligi",
+      "ad": "Destekleyici (ekstra) program ile örtük programı karıştırmak",
+      "neden": "İkisi de resmi müfredatın dışında görüldüğü için planlılık ölçütü gözden kaçırılıyor.",
+      "hatirlatma": "Planlı yarışma, gezi ve hafta sonu kursu **ekstra**; plansız, yazılı olmayan okul iklimi, pano ve öğretmen tavrı **örtük** programdır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["ortuk-program", "posner-program-turleri"]
+    },
+    {
+      "id": "surec-urun-ve-boyut-karisikligi",
+      "ad": "Kübik programı veya süreç–ürün ayrımını diğer program türleriyle karıştırmak",
+      "neden": "Disiplinler arası üç boyutlu yaklaşım (yükseklik-genişlik-derinlik) tek boyutlu program türleriyle eşleniyor.",
+      "hatirlatma": "**Kübik program (Wragg)** disiplinler arası bağlantı kurarak bilişsel yanında duyuşsal/sosyal alana ve öğrenme stillerine katkı sağlar.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["kubik-program"]
+    },
+    {
+      "id": "nitelik-karisikligi",
+      "ad": "İşlevsellik ile esneklik ve uygulanabilirliği karıştırmak",
+      "neden": "Hepsi 'iyi program' özelliği olduğu için gerçek yaşam yararı ile bireysel/yerel uyarlama ayrılmıyor.",
+      "hatirlatma": "**İşlevsellik** = güncel yaşam ve meslek becerisine katkı; **Esneklik** = öğrenci hızı, ilgi ve yerel koşullara göre uyarlama/seçme.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["program-nitelikleri"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "pg1-al-1",
+      "rol": "alistirma",
+      "altKavram": "programin-ogeleri",
+      "soru": "Aşağıdakilerden hangisi bir programın ögeleri ile ilişkili **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 240, "pdfSayfa": 237 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 237 örnek soru cevabı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Hedef", "yanilgi": "oge-kurum-karisikligi" },
+        { "metin": "Eğitim durumu", "yanilgi": "oge-kurum-karisikligi" },
+        { "metin": "İçerik", "yanilgi": "oge-kurum-karisikligi" },
+        { "metin": "Okul" },
+        { "metin": "Değerlendirme", "yanilgi": "oge-kurum-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Programın dört temel ögesi **hedef**, **içerik**, **eğitim durumları** ve **değerlendirme**dir.",
+        "**Okul** bir eğitim kurumudur; programın ögelerinden biri değildir."
+      ]
+    },
+    {
+      "id": "pg1-al-2",
+      "rol": "alistirma",
+      "altKavram": "farklilastirilmis-ogretim",
+      "soru": "Öğretmen ders planı hazırlarken öğrenme güçlüğü yaşayan öğrencisine yönelik kısa metinli etkinlikler hazırlamaktadır. Aşağıdakilerden hangisi ders planında öğretmenin amacını yansıtmaktadır?",
+      "kaynak": { "kod": "KITAP", "test": "Ö2", "soruNo": 2, "basiliSayfa": 242, "pdfSayfa": 239 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 239 örnek soru cevabı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrenme hedefleri", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Öğretim yöntemleri", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Ders içeriği", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Ders araç gereçleri", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Farklılaştırılmış öğretim" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Dersin öğrencilerin bireysel ihtiyaçlarına, güçlüklerine ve öğrenme hızlarına göre uyarlanması **farklılaştırılmış öğretim**dir.",
+        "Bu unsur ders planının sekiz temel ögesinden biridir."
+      ]
+    },
+    {
+      "id": "pg1-al-3",
+      "rol": "alistirma",
+      "altKavram": "ortuk-program",
+      "soru": "Bir okulun panosuna ülkeye hizmet etmiş kişilerin yaptıklarını içeren yazıların ve fotoğrafların asılması program türlerinden hangisine girmektedir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö3", "soruNo": 3, "basiliSayfa": 244, "pdfSayfa": 241 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 241 örnek soru cevabı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Resmi", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "İşevuruk", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "İhmal edilen", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Ekstra", "yanilgi": "ortuk-ekstra-karisikligi" },
+        { "metin": "Örtük" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Okul ortamında ve panolarda doğrudan ders anlatımı olmadan değer ve rol model aktarımı **örtük program** kapsamında yer alır."
+      ]
+    },
+    {
+      "id": "pg1-al-4",
+      "rol": "alistirma",
+      "altKavram": "program-nitelikleri",
+      "soru": "Öğretmenlik bölümünden mezun olan Aysun, bir özel okulda işe başladığında fakültede anlatılanlar ile okul yaşamının birbirinden farklılık gösterdiğini, fakültede öğrendiklerinin güncel yaşamın gerisinde kaldığını düşünmektedir. Buna göre Aysun'un mezun olduğu programın aşağıdaki özelliklerinden hangisinde sorun olduğu düşünülebilir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö5", "soruNo": 5, "basiliSayfa": 245, "pdfSayfa": 242 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 242 örnek soru cevabı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Esneklik", "yanilgi": "nitelik-karisikligi" },
+        { "metin": "Genel olma", "yanilgi": "nitelik-karisikligi" },
+        { "metin": "İşlevsellik" },
+        { "metin": "Uygulayıcıya yardımcı olma", "yanilgi": "nitelik-karisikligi" },
+        { "metin": "Uygulanabilir olma", "yanilgi": "nitelik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Programın güncel yaşama ve mesleki çalışmalara katkı sunabilmesi **işlevsellik** özelliğidir.",
+        "Örnekte program güncel okul yaşamının gerisinde kaldığı için işlevsellik sorunu vardır."
+      ]
+    },
+    {
+      "id": "pg1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "ortuk-program",
+      "soru": "Erkek öğrencilerin disiplinsiz davranışları 'çocukça' görülerek hafif cezalar verilirken kız öğrenciler aynı davranış için daha sert uyarılır. Matematik ve fen derslerinde erkek öğrencilere daha fazla rehberlik sağlanırken kız öğrencilerden sözel derslerde başarı beklenir; sınıfta kızların sessiz ve kibar olması beklenip erkeklerin hareketliliği tolere edilir.\nYukarıda örnekleri verilen program türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 4, "basiliSayfa": 248, "pdfSayfa": 245 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Resmi program", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Uygulamadaki program", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Örtük program" },
+        { "metin": "İhmal edilen program", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Ekstra program", "yanilgi": "ortuk-ekstra-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yazılı olmayan, öğretmen tutumları ve okul iklimiyle aktarılan bu değer ve beklenti farkları **örtük program**a örnektir (olumsuz yönü)."
+      ]
+    },
+    {
+      "id": "pg1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "program-nitelikleri",
+      "soru": "Bir matematik dersi için öğrenciler gerçek dünyadan bir problemi çözmek üzere kendi projelerini seçer. Bazı öğrenciler bina maliyetlerini hesaplayan bir model oluştururken diğerleri bir tarım arazisinin verimliliğini analiz edebilir.\nYukarıda bahsedilen etkinlikler Posner'in program analizine göre hangisinin kapsamında değerlendirilmelidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 5, "basiliSayfa": 248, "pdfSayfa": 245 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Ekonomiklik – Uygulamadaki program", "yanilgi": "nitelik-karisikligi" },
+        { "metin": "Esneklik – Örtük program", "yanilgi": "ortuk-ekstra-karisikligi" },
+        { "metin": "İşlevsellik – Resmi program", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Uygulanabilirlik – Ekstra program", "yanilgi": "ortuk-ekstra-karisikligi" },
+        { "metin": "Esneklik – Uygulamadaki program" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Öğrencilere kendi projelerini seçme imkânı verilmesi programın **esneklik** özelliğini, bunun sınıf içinde öğretmen tarafından gerçekleştirilen hâli ise **uygulamadaki (işevuruk) program**ı gösterir."
+      ]
+    },
+    {
+      "id": "pg1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "posner-program-turleri",
+      "soru": "Bir okulda öğretmenler resmi programda yazandan farklı olarak ders programı uygulamaktadırlar. Bu uygulama hangi program türü ile ilişkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 6, "basiliSayfa": 249, "pdfSayfa": 246 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İşevuruk" },
+        { "metin": "Öğretisiz", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Destekleyici", "yanilgi": "ortuk-ekstra-karisikligi" },
+        { "metin": "Örtük", "yanilgi": "ortuk-ekstra-karisikligi" },
+        { "metin": "Kübik", "yanilgi": "surec-urun-ve-boyut-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Resmi programdaki konuların öğretmenler tarafından farklı düzey ve biçimde fiilen uygulanması **uygulanan (işevuruk) program**dır."
+      ]
+    },
+    {
+      "id": "pg1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "kubik-program",
+      "soru": "Derslerin tek başına verilmesinden çok disiplinler arası bir bağlantı kurularak bilişsel özelliklerin yanı sıra duyuşsal alana da katkı sağlanması amaçlanmaktadır.\nYukarıda verilen açıklama hangi program ile ilişkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 7, "basiliSayfa": 249, "pdfSayfa": 246 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Resmi", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Kübik" },
+        { "metin": "İşevuruk", "yanilgi": "posner-tur-karisikligi" },
+        { "metin": "Örtük", "yanilgi": "ortuk-ekstra-karisikligi" },
+        { "metin": "Destekleyici", "yanilgi": "ortuk-ekstra-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Wragg'ın **kübik program**ı ana disiplinler (yükseklik), sorunlar/sosyal yeterlikler/estetik (genişlik) ve öğrenme-öğretme stilleri (derinlik) boyutlarını birlikte ele alır."
+      ]
+    },
+    {
+      "id": "pg1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "program-plan-cesitleri",
+      "soru": "Özel gereksinimli ve özel yetenekli bireylerin eğitimlerinde uygulanan program türü aşağıdakilerden hangisinde doğru verilmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 8, "basiliSayfa": 249, "pdfSayfa": 246 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (C) ile uyumlu ancak konu anlatımıyla (B: BÖP) çelişiyor." },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "[KITAP HATASI?] Basılı 242 / PDF 239 konu anlatımında bu tanım birebir 'Bireyselleştirilmiş Öğretim Planı (BÖP)' başlığı altında verilmiştir (B seçeneği); ancak KT3 cevap anahtarı C ('Bireyselleştirilmiş eğitim planı') olarak basılmıştır.",
+      "secenekler": [
+        { "metin": "Öğretim planı", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Bireyselleştirilmiş öğretim planı", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Bireyselleştirilmiş eğitim planı" },
+        { "metin": "Destekleyici program", "yanilgi": "ortuk-ekstra-karisikligi" },
+        { "metin": "Destek eğitim programı", "yanilgi": "plan-turu-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kitap cevap anahtarı **C (Bireyselleştirilmiş eğitim planı)** vermektedir.",
+        "Ancak basılı 242. sayfadaki konu anlatımında aynı tanım **Bireyselleştirilmiş Öğretim Planı (BÖP)** adıyla geçtiğinden madde çelişkilidir ve doğrulanmamış olarak işaretlenmiştir."
+      ]
+    },
+    {
+      "id": "pg1-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "program-plan-cesitleri",
+      "soru": "Ders planına ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 9, "basiliSayfa": 249, "pdfSayfa": 246 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Dersin sonunda öğrencilerin hangi bilgi, beceri veya değerleri kazanacağı belirlenmeli", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Konuya ilgi uyandırmak için etkileyici bir başlangıç yapılmalı", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Ders planında farklı yöntemler kullanılmalı", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Ders planı resmi programdan değiştirmeden uygulanmalı" },
+        { "metin": "Ders için kullanılacak araç ve gereçler önceden hazırlanmalı", "yanilgi": "plan-turu-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ders planı öğrenci düzeyleri, ihtiyaçları ve farklılaştırılmış öğretim dikkate alınarak hazırlanır; resmi programdan **değiştirmeden** uygulanması beklenmez."
+      ]
+    },
+    {
+      "id": "pg1-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "program-plan-cesitleri",
+      "soru": "İstendik/hedeflenen davranışların gerçekleştirilmesi için ders düzeyinde plan yapılması, derslerin öğretimine yönelik faaliyetlerdir.\nYukarıda açıklaması yapılan program türü aşağıdakilerden hangisinde doğru verilmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "KT3", "soruNo": 10, "basiliSayfa": 249, "pdfSayfa": 246 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 246 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitim programı", "yanilgi": "plan-turu-karisikligi" },
+        { "metin": "Kazanım", "yanilgi": "oge-kurum-karisikligi" },
+        { "metin": "Öğretim çıktısı", "yanilgi": "oge-kurum-karisikligi" },
+        { "metin": "Öğretim programı" },
+        { "metin": "Resmi program", "yanilgi": "posner-tur-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Eğitim programından temel farkı **\"ders\"** kavramı olan ve istendik davranışların derslerin öğretimine yönelik faaliyetlerle düzenlendiği program **öğretim programı**dır."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "id": "ei-acik-ve-gizli-islevler",
+  "dersId": "egitimin-islevleri",
+  "sira": 1,
+  "ad": "Açık ve Gizli İşlevler ile Sistem Olarak Eğitim",
+  "onkosullar": [],
+  "ozet": "Eğitimin açık işlevleri toplum ve eğitim sistemi tarafından bilinçli ve planlı biçimde belirlenen, müfredatlarda doğrudan yer alan hedeflerdir (bireysel, toplumsal, ekonomik, siyasal).\nGizli (kapalı) işlevler doğrudan hedeflenmeyen, eğitim sürecinin dolaylı veya istenmeyen yan etkileridir (sosyoekonomik uçurum, toplumsal cinsiyet kalıpları, doğal uyum, iş gücü rol dağılımı ve eş bulma gibi bireysel sonuçlar).\nEğitim bir sistem olarak dört ögeden oluşur: girdi (input), işlem (process), çıktı (output) ve dönüt (feedback).\nKitapta sistemler beş grupta sınıflanır: açık, yarı açık (dönütü yetersiz), kapalı, doğal ve yapay sistemler.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "231", "pdfSayfa": "228" },
+    { "kod": "KITAP", "basiliSayfa": "234-236", "pdfSayfa": "231-233" },
+    { "kod": "KITAP", "basiliSayfa": "238-239", "pdfSayfa": "235-236" }
+  ],
+  "kavramlar": [
+    {
+      "id": "acik-islevler",
+      "ad": "Açık İşlevler",
+      "tanim": "Eğitim sisteminin ve toplumun net biçimde tanımladığı, bilinçli ve planlı hedefleridir. Okul müfredatlarında ve eğitim programlarında doğrudan yer alır; bireysel, toplumsal, ekonomik ve siyasal olmak üzere dört başlıkta ele alınır.",
+      "karisir": ["gizli-islevler"]
+    },
+    {
+      "id": "gizli-islevler",
+      "ad": "Gizli (Kapalı) İşlevler",
+      "tanim": "Doğrudan belirli bir hedef olarak yazılmamış, eğitim sürecinin dolaylı veya istenmeyen yan etkileri olarak ortaya çıkan işlevleridir. Toplumsal eşitsizlikleri pekiştirebildiği gibi eş bulma gibi bireysel sonuçlar da doğurabilir.",
+      "karisir": ["acik-islevler"]
+    },
+    {
+      "id": "sistem-girdi",
+      "ad": "Girdi (Input)",
+      "tanim": "Eğitim sistemine dışarıdan sağlanan kaynaklar ve gerekliliklerdir: insan kaynakları, fiziksel kaynaklar, maddi kaynaklar, bilgi/müfredat ve sosyoekonomik faktörler.",
+      "karisir": ["sistem-islem", "sistem-cikti"]
+    },
+    {
+      "id": "sistem-islem",
+      "ad": "İşlem (Process)",
+      "tanim": "Girdilerin işlenmesi sürecidir; öğretim yöntemleri, öğrenme süreçleri (bilişsel, duyuşsal, psikomotor), öğretmen-öğrenci etkileşimi, yönetim-organizasyon ve teknoloji kullanımını kapsar.",
+      "karisir": ["sistem-girdi", "sistem-cikti"]
+    },
+    {
+      "id": "sistem-cikti",
+      "ad": "Çıktı (Output)",
+      "tanim": "İşlem süreci sonunda elde edilen ürün ve sonuçlardır: akademik başarı, diploma oranları, problem çözme-eleştirel düşünme becerileri, toplumsal katkı, ekonomik sonuçlar ve kişisel gelişim.",
+      "karisir": ["sistem-girdi", "sistem-donut"]
+    },
+    {
+      "id": "sistem-donut",
+      "ad": "Dönüt (Feedback)",
+      "tanim": "Çıktıların değerlendirilmesi ve sisteme geri bildirim sağlanması sürecidir; performans analizleri, müfredat ve yöntem güncellemeleri, politikaların yeniden şekillendirilmesi ve toplumsal katkı analizini içerir.",
+      "karisir": ["sistem-cikti"]
+    },
+    {
+      "id": "acik-sistem",
+      "ad": "Açık Sistem",
+      "tanim": "Çevresiyle sürekli etkileşim hâlinde olan, çevreden girdi alıp çıktı üreten sistemdir (ör. okul sistemi).",
+      "karisir": ["yari-acik-sistem"]
+    },
+    {
+      "id": "yari-acik-sistem",
+      "ad": "Yarı Açık Sistem",
+      "tanim": "Girdisi yeterli düzeyde olduğu hâlde dönütü bulunmayan ya da yetersiz kalan sistem türüdür.",
+      "karisir": ["acik-sistem"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Açık İşlevler (Bilinçli ve Planlı)",
+      "metin": "**Açık işlevler**, eğitim sisteminin hedeflerinin toplum tarafından net biçimde tanımlandığı, bilinçli ve planlı işlevlerdir. Genellikle okul müfredatlarında, eğitim programlarında ve toplumsal beklentilerde doğrudan yer alır; eğitimciler ve politika yapıcılar tarafından organize edilir.\nTemel yönleri: bilgi-beceri ve yetenek geliştirme (matematik, fen, edebiyat vb.), nitelikli iş gücü yetiştirme ve özgürlük, eşitlik, adalet gibi demokratik ilkelerle bilinçli vatandaşlar yetiştirmedir. Açık işlevler dört başlık altında toplanır: **bireysel, toplumsal, ekonomik ve siyasal**.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Açık İşlevler", "Gizli (Kapalı) İşlevler"],
+        "satirlar": [
+          ["Bilinç / Plan", "Bilinçli, planlı ve doğrudan tanımlanmış", "Bilinçsiz, dolaylı ve amaçlanmamış"],
+          ["Görünürlük", "Müfredat ve programlarda açıkça yazılı", "Gizli müfredat ve etkileşimlerde örtük"],
+          ["Sorumlu Aktörler", "Eğitimciler, politika yapıcılar", "Belirli bir planlayıcısı yok; sistem yapısından doğar"],
+          ["Sonuç Yönü", "Beklenen bireysel/toplumsal hedefler", "Çoğu zaman istenmeyen yan etkiler (eşitsizlik) veya dolaylı sonuçlar (eş bulma)"]
+        ]
+      }
+    },
+    {
+      "baslik": "Gizli (Kapalı) İşlevler ve Eşitsizlik Ayrımı",
+      "metin": "Kitap gizli işlevleri doğrudan tanımlanmamış, eğitim sürecinin **istenmeyen ya da farkında olmadan ortaya çıkan dolaylı etkileri** olarak açıklar. Dört temel görünüm sıralanır:\n1. **Sosyoekonomik uçurumun derinleşmesi:** Devlet okulları ile özel okullar arasındaki kalite farkının sınıfsal ayrımcılığı pekiştirmesi.\n2. **Toplumsal normlara doğal uyum:** Disiplin kuralları ve grup çalışmalarındaki iş birliğinin denetleme amacı gütmeden toplumsal düzeni sürdürmesi.\n3. **Toplumsal cinsiyet kalıpları:** Gizli müfredatın bireylere farkında olmadan cinsiyet rollerini içselleştirmesi.\n4. **İş gücü yapısına göre rol dağılımı:** Mesleklere hazırlarken toplumsal rol dağılımını iş gücü taleplerine göre dolaylı biçimde şekillendirmesi.",
+      "ornek": "Okul müdürlerinin hep erkeklerden seçilmesi, başarısız öğrencilerin geziye götürülmemesi veya özel eğitim sınıfının bodrum katında olması **toplumsal eşitsizliğe** yol açan gizli işlev örnekleridir. Öğretmenlerin bir kursta tanışıp evlenmesi (**eş bulma**) de gizli işlevdir ancak toplumsal eşitsizlik değil **bireysel** bir sonuçtur.",
+      "uyari": "Kitapta bu kavram s.231'de '2. Kapalı İşlevler', s.234'te ise '3. Eğitimin Gizli İşlevleri (kapalı işlevler)' başlığıyla iki kez ayrı numarayla ele alınmıştır; ikisi aynı kategoriyi ifade eder."
+    },
+    {
+      "baslik": "Bir Sistem Olarak Eğitim: Dört Temel Öge",
+      "metin": "Sistem, belirli bir amaç doğrultusunda bir araya gelen etkileşimli parçalardan oluşan ve parçalarının toplamından daha fazlasını ifade eden düzenli bir bütündür. Eğitim sistemi dört aşamalı döngüyle analiz edilir.",
+      "tablo": {
+        "basliklar": ["Öge", "Tanım", "Kitaptaki Somut Örnekler"],
+        "satirlar": [
+          ["Girdi (Input)", "Sisteme dışarıdan sağlanan kaynaklar", "Öğretmen-öğrenci-yönetici, okul/derslik/kütüphane, bütçe, teknoloji/araç-gereç, bilgi ve müfredat, aile desteği ve sosyoekonomik durum"],
+          ["İşlem (Process)", "Girdilerin işlendiği öğrenme-öğretme süreci", "Öğretim yöntemleri, bilişsel-duyuşsal-psikomotor öğrenme, etkileşim, yönetim/disiplin/zaman yönetimi, online ders ve akıllı tahta"],
+          ["Çıktı (Output)", "İşlem sonucu elde edilen ürün ve sonuçlar", "Sınav başarısı, diploma oranları, problem çözme ve eleştirel düşünme, toplumsal katkı, iş gücüne katılım, özgüven ve motivasyon"],
+          ["Dönüt (Feedback)", "Çıktıların değerlendirilip sisteme geri bildirilmesi", "Performans analizleri, öğretmen/veli görüşleri, müfredat ve yöntem güncellemesi, altyapı yatırımı, politika yenileme, mezun etkisi analizi"]
+        ]
+      }
+    },
+    {
+      "baslik": "Sistem Çeşitleri",
+      "metin": "Kitap sistemleri çevreyle etkileşim, dönüt yeterliliği ve oluşum biçimine göre beş grupta sınıflar. Bir okul veya eğitim sistemi hem çevreyle etkileşimli olduğu için **açık**, hem de insan tarafından oluşturulduğu için **yapay** sistemdir.",
+      "tablo": {
+        "basliklar": ["Sistem Çeşidi", "Temel Özellik", "Örnek"],
+        "satirlar": [
+          ["Açık Sistem", "Çevresiyle sürekli etkileşim hâlindedir; girdi alır ve çıktı üretir.", "Okul sistemi"],
+          ["Yarı Açık Sistem", "Dönütü bulunmayan ya da yetersiz olan sistemdir; girdisi yeterlidir.", "—"],
+          ["Kapalı Sistem", "Çevresiyle etkileşimi sınırlı veya yoktur; soyut/teoriktir.", "Matematiksel model"],
+          ["Doğal Sistemler", "Kendiliğinden var olan sistemlerdir.", "Ekosistemler"],
+          ["Yapay Sistemler", "İnsan tarafından oluşturulan sistemlerdir.", "Bilgisayar sistemi, eğitim sistemi"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir ilkokulda öğrencilere müfredat dışında, özel eğitim sınıfının bodrum katında tutulması yoluyla farklılaştırılmış bir mesaj verilmesi ve aynı okulda iki öğretmenin tanışıp evlenmesi eğitimin hangi işlev kapsamında nasıl ayrılır?",
+      "adimlar": [
+        "İkisi de programda yazılı bilinçli hedefler değildir; bu yüzden ikisi de **gizli (kapalı) işlev** kapsamındadır.",
+        "Özel eğitim sınıfının bodrum katına yerleştirilmesi dezavantaj yarattığı için **toplumsal eşitsizliğe** örnek oluşturur.",
+        "İki öğretmenin tanışıp evlenmesi (**eş bulma**) gizli işlevdir ancak eşitsizliğe yol açan bir örnek değildir; bireysel ve dolaylı bir sonuçtur."
+      ],
+      "cevap": "İkisi de gizli işlevdir; ancak yalnızca ilki toplumsal eşitsizlik örneğidir, ikincisi bireysel (eş bulma) sonuçtur."
+    },
+    {
+      "soru": "Bir lisede müfredat, laboratuvar ve öğretmenler; grup çalışmaları ve akıllı tahta kullanımı; diploma oranları ve problem çözme becerileri; mezun izleme sonrası müfredatın güncellenmesi sırasıyla sistemin hangi ögeleridir?",
+      "adimlar": [
+        "Sisteme dışarıdan sağlanan kaynaklar (müfredat, laboratuvar, öğretmenler) → **Girdi**.",
+        "Öğrenme-öğretme etkinlikleri ve teknoloji kullanımı (grup çalışması, akıllı tahta) → **İşlem**.",
+        "Süreç sonunda oluşan ürün ve beceriler (diploma oranları, problem çözme) → **Çıktı**.",
+        "Çıktıları değerlendirip sisteme düzeltme olarak geri verme (mezun izleme ve müfredat güncelleme) → **Dönüt**."
+      ],
+      "cevap": "Girdi → İşlem → Çıktı → Dönüt"
+    }
+  ],
+  "ipuclari": [
+    "Bir sonuç okul programında yazılı hedef değilse gizli işlevdir; ama her gizli işlev eşitsizlik değildir (eş bulma bireysel bir gizli işlevdir).",
+    "Sistem sorularında 'dışarıdan sağlanan kaynak mı (girdi)?', 'uygulama/etkileşim mi (işlem)?', 'elde edilen ürün mü (çıktı)?', 'iyileştirme için geri bildirim mi (dönüt)?' sırasıyla test et."
+  ],
+  "yanilgilar": [
+    {
+      "id": "acik-gizli-karisikligi",
+      "ad": "Açık işlev ile gizli (kapalı) işlevi karıştırmak",
+      "neden": "Okul ortamında ortaya çıkan her etki bilinçli ve planlı bir hedef sanılıyor.",
+      "hatirlatma": "Açık işlevler müfredatta açıkça tanımlanır ve planlıdır; gizli (kapalı) işlevler doğrudan hedeflenmeyen dolaylı sonuçlardır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["acik-islevler", "gizli-islevler"]
+    },
+    {
+      "id": "gizli-esitsizlik-bireysel",
+      "ad": "Her gizli işlevi toplumsal eşitsizlik sanmak",
+      "neden": "Gizli işlevlerin sıkça eşitsizlik üreten örneklerle anlatılması nedeniyle eş bulma gibi bireysel sonuçlar da eşitsizlik grubuna katılıyor.",
+      "hatirlatma": "Eş bulma da gizli işlevdir ancak toplumsal eşitsizliğe değil bireysel/dolaylı etkileşime örnektir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["gizli-islevler"]
+    },
+    {
+      "id": "girdi-islem-cikti-karisikligi",
+      "ad": "Sistem ögelerini (girdi, işlem, çıktı, dönüt) karıştırmak",
+      "neden": "Müfredat dışarıdan sağlanan kaynak (girdi) olduğu hâlde süreçle, akademik başarı sonuç (çıktı) olduğu hâlde girdiyle karıştırılıyor.",
+      "hatirlatma": "Müfredat ve kaynaklar = Girdi; öğretim yöntemleri ve sınıf içi süreç = İşlem; akademik başarı ve diploma = Çıktı; değerlendirme ve güncelleme = Dönüt.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["sistem-girdi", "sistem-islem", "sistem-cikti", "sistem-donut"]
+    },
+    {
+      "id": "sistem-turleri-karisikligi",
+      "ad": "Açık, yarı açık, kapalı, doğal ve yapay sistemleri karıştırmak",
+      "neden": "Dönüt eksikliği bulunan yarı açık sistem ile çevreyle etkileşimi olmayan kapalı sistem bir tutuluyor.",
+      "hatirlatma": "Açık = çevreyle sürekli etkileşim; Yarı açık = girdi yeterli ama dönüt yok/yetersiz; Kapalı = çevreyle etkileşim sınırlı/yok; Doğal = kendiliğinden; Yapay = insan yapımı.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["acik-sistem", "yari-acik-sistem"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "ei1-al-1",
+      "rol": "alistirma",
+      "altKavram": "gizli-islevler",
+      "soru": "Aşağıdakilerden hangisi eğitimin gizli (kapalı) işlevleri arasında **toplumsal eşitsizliklere** örnek değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 234, "pdfSayfa": 231 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 231 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Okul müdürlerinin erkeklerden seçilmesi", "yanilgi": "gizli-esitsizlik-bireysel" },
+        { "metin": "Başarısız öğrencilerin geziye götürülmemesi", "yanilgi": "gizli-esitsizlik-bireysel" },
+        { "metin": "Ailesinden getirdiği inancın dışında farklı bir inanç eğitimini almak zorunda kalınması", "yanilgi": "gizli-esitsizlik-bireysel" },
+        { "metin": "Öğretmenlerin bir hizmet içi eğitim kursunda tanışıp evlenmesi" },
+        { "metin": "Özel eğitim sınıfının bodrum katında konuşlandırılması", "yanilgi": "gizli-esitsizlik-bireysel" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "**Eş bulma**, eğitimin gizli (kapalı) işlevlerinden biridir ancak toplumsal eşitsizliğe değil bireysel bir sonuca örnektir.",
+        "Diğer dört seçenek yasal bir zemin olmasa da toplumsal eşitsizliğe yol açan gizli öğrenmeleri yansıtır."
+      ]
+    },
+    {
+      "id": "ei1-al-2",
+      "rol": "alistirma",
+      "altKavram": "acik-islevler",
+      "soru": "Aşağıdakilerden hangisi eğitimin işlevleri arasında **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 234, "pdfSayfa": 231 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 231 örnek soru (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitimin siyasal işlevleri", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Eğitimin toplumsal işlevleri", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Eğitimin bireysel işlevleri", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Eğitimin ekonomik işlevleri", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Eğitimin coğrafi işlevleri" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kitaba göre eğitimin dört açık işlevi **bireysel, toplumsal, ekonomik ve siyasal** işlevlerdir.",
+        "'Eğitimin coğrafi işlevleri' bu sınıflamada yer almaz."
+      ]
+    },
+    {
+      "id": "ei1-al-3",
+      "rol": "alistirma",
+      "altKavram": "gizli-islevler",
+      "soru": "Aşağıdakilerden hangisi kitapta eğitimin **kapalı (gizli) işlevlerine** örnek olarak verilen durumlardan biridir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 231, "pdfSayfa": 228 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Matematik ve fen bilimleri dersleriyle bilgi ve beceri geliştirme", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Mesleki eğitim programlarıyla nitelikli iş gücü yetiştirme", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Gizli müfredat yoluyla toplumsal cinsiyet kalıp ve rollerinin farkında olmadan içselleştirilmesi" },
+        { "metin": "Demokratik ilkelerin eğitim programlarında açıkça planlanıp öğretilmesi", "yanilgi": "acik-gizli-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Gizli müfredatın bireylere farkında olmadan toplumsal cinsiyet kalıplarını içselleştirmesi, kitapta doğrudan **kapalı (gizli) işlev** örneği olarak verilir.",
+        "Diğer seçeneklerin tamamı müfredatta bilinçli ve planlı yer alan açık işlevlerdir."
+      ]
+    },
+    {
+      "id": "ei1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "acik-islevler",
+      "soru": "I. Öğretim sürecinde kasıtlı etkinlikler yer alır.\nII. Birey kendiliğinden öğrenir.\nIII. Sınıflarda yaş grupları farklıdır.\nIV. Zaman ve mekân sınırı vardır.\nYukarıda ifade edilen özelliklerden hangileri **formal eğitim** ile ilişkilidir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 2, "basiliSayfa": 238, "pdfSayfa": 235 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 236 KT2 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "I ve II", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "I ve IV" },
+        { "metin": "II ve III", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "II ve IV", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "III ve IV", "yanilgi": "acik-gizli-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Formal eğitimde kasıtlı ve planlı etkinlikler yürütülür (I) ve belirli zaman ile mekân sınırı vardır (IV).",
+        "Kendiliğinden öğrenme (II) informal eğitime aittir; sınıflarda yaş gruplarının farklılığı formal eğitimin belirleyici ölçütü değildir."
+      ]
+    },
+    {
+      "id": "ei1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "sistem-girdi",
+      "soru": "Aşağıdakilerden hangisi eğitim sistemine dışarıdan sağlanan kaynaklardan (girdilerden) **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 4, "basiliSayfa": 238, "pdfSayfa": 235 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 236 KT2 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Akademik başarı" },
+        { "metin": "İnsan kaynağı", "yanilgi": "girdi-islem-cikti-karisikligi" },
+        { "metin": "Fiziksel kaynak", "yanilgi": "girdi-islem-cikti-karisikligi" },
+        { "metin": "Maddi kaynak", "yanilgi": "girdi-islem-cikti-karisikligi" },
+        { "metin": "Müfredat", "yanilgi": "girdi-islem-cikti-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İnsan kaynağı, fiziksel kaynak, maddi kaynak ve müfredat s.235'te doğrudan **Girdi (Input)** altında sayılır.",
+        "**Akademik başarı** (sınav sonuçları, diploma oranları) ise işlem sonunda elde edilen **Çıktı (Output)** ögesidir."
+      ]
+    },
+    {
+      "id": "ei1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "sistem-donut",
+      "soru": "Öğrenci performans analizleri ile veli görüşleri doğrultusunda müfredatın güncellenmesi ve öğretim yöntemlerinin geliştirilmesi, eğitim sisteminin hangi ögesidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 235, "pdfSayfa": 232 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Girdi (Input)", "yanilgi": "girdi-islem-cikti-karisikligi" },
+        { "metin": "İşlem (Process)", "yanilgi": "girdi-islem-cikti-karisikligi" },
+        { "metin": "Çıktı (Output)", "yanilgi": "girdi-islem-cikti-karisikligi" },
+        { "metin": "Dönüt (Feedback)" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Çıktıların değerlendirilmesi, performans analizleri, veli görüşleri ve bunlara dayanarak müfredat/yöntem güncellemesi yapılması **Dönüt (Feedback)** ögesidir."
+      ]
+    },
+    {
+      "id": "ei1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "yari-acik-sistem",
+      "soru": "Girdisi yeterli düzeyde olduğu hâlde dönütü bulunmayan ya da yetersiz olan sistem türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 236, "pdfSayfa": 233 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Açık sistem", "yanilgi": "sistem-turleri-karisikligi" },
+        { "metin": "Yarı açık sistem" },
+        { "metin": "Kapalı sistem", "yanilgi": "sistem-turleri-karisikligi" },
+        { "metin": "Doğal sistem", "yanilgi": "sistem-turleri-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitapta dönütü bulunmayan ya da yetersiz olan, girdisi ise yeterli düzeyde bulunan sistem **yarı açık sistem** olarak tanımlanır."
+      ]
+    },
+    {
+      "id": "ei1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "acik-islevler",
+      "soru": "Eğitim politikalarının, müfredatların, öğretim yöntemlerinin ve genel eğitim sisteminin önceden belirlenmiş hedefler doğrultusunda düzenlenmesi ve uygulanması anlamındaki Türk eğitim sistemi ilkesi aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 9, "basiliSayfa": 239, "pdfSayfa": 236 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 236 KT2 cevap anahtarı (B) ile uyumlu. Not: Türk eğitim sisteminin ilkeleri s.231-237 anlatımında yer almadan KT2'de sorulmuştur." },
+      "secenekler": [
+        { "metin": "Laiklik", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Planlılık" },
+        { "metin": "Bilimsellik", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Demokrasi eğitimi", "yanilgi": "acik-gizli-karisikligi" },
+        { "metin": "Atatürk milliyetçiliği", "yanilgi": "acik-gizli-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Eğitim politikalarının, müfredatların ve yöntemlerin önceden belirlenmiş hedefler doğrultusunda düzenlenmesi ve uygulanması **planlılık** ilkesidir."
+      ]
+    },
+    {
+      "id": "ei1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "gizli-islevler",
+      "soru": "KITAP KT2 Soru 3 — mükerrer 'Yaygın eğitim' şıkları ve 'Sargın eğitim' dizgisi.",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 3, "basiliSayfa": 238, "pdfSayfa": 235 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "B ve D seçeneklerinin ikisi de mükerrer 'Yaygın eğitim' olarak basılmıştır; cevap anahtarındaki E seçeneği 'Sargın eğitim' dizgi/kavram hatasıdır ve metin aslında toplumsal uyum/sosyalleşme sürecini tarif etmektedir."
+    },
+    {
+      "id": "ei1-unv-2",
+      "rol": "konuTesti",
+      "altKavram": "acik-islevler",
+      "soru": "KITAP KT2 Soru 5 — soru kökünün cevabı doğrudan sızdırması.",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 5, "basiliSayfa": 238, "pdfSayfa": 235 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Madde kökünün üçüncü cümlesinde doğrudan 'Yaygın eğitim, sadece okullarda değil...' ifadesi geçerek doğru yanıt (B: Yaygın eğitim) sızdırılmıştır."
+    }
+  ]
+}

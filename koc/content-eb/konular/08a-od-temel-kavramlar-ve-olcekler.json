@@ -1,0 +1,265 @@
+{
+  "id": "od-temel-kavramlar-ve-olcekler",
+  "dersId": "olcme-ve-degerlendirme",
+  "sira": 1,
+  "ad": "Ölçme Türleri, Sıfır ve Ölçekler",
+  "onkosullar": [],
+  "ozet": "Ölçme, bir niteliği gözlemleyip sayı veya sembolle ifade etme işlemidir; sonuçtaki sayı/sembol ölçümdür, puanlama ilkesi ise ölçme kuralıdır.\nÜç ölçme türü vardır: doğrudan (aracı yok), dolaylı (göstergeyle) ve türetilmiş (en az iki değişkenli formülle; her türetilmiş ölçme dolaylıdır).\nMutlak sıfır gerçek yokluğu gösterir (oranlı ölçek), tanımlanmış/bağıl sıfır ise uzlaşımsal başlangıç noktasıdır (aralıklı ölçek).\nDört ölçek en az bilgiden en çok bilgiye: sınıflama → sıralama → eşit aralıklı → eşit oranlı.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "385-391", "pdfSayfa": "379-385" },
+    { "kod": "KITAP", "basiliSayfa": "424-427", "pdfSayfa": "418-421" }
+  ],
+  "kavramlar": [
+    {
+      "id": "dogrudan-olcme",
+      "ad": "Doğrudan (Temel) Ölçme",
+      "tanim": "Özelliğin araya başka bir değişken girmeden doğrudan gözlenmesidir; ölçülen özellik ile aracın niteliği aynıdır (cetvelle boy, öğrenci sayısı, teraziyle kütle).",
+      "karisir": ["dolayli-olcme", "turetilmis-olcme"]
+    },
+    {
+      "id": "dolayli-olcme",
+      "ad": "Dolaylı (Göstergeyle) Ölçme",
+      "tanim": "Doğrudan gözlenemeyen özelliğin ilişkili bir gösterge üzerinden ölçülmesidir (termometreyle sıcaklık, testle bilgi/zekâ/tutum).",
+      "karisir": ["dogrudan-olcme", "turetilmis-olcme"]
+    },
+    {
+      "id": "turetilmis-olcme",
+      "ad": "Türetilmiş Ölçme",
+      "tanim": "Ölçülmüş en az iki değişken arasında matematiksel işlem/formül kurarak yeni değer elde etmektir (hız = yol/zaman, nüfus yoğunluğu = kişi/alan). Her türetilmiş ölçme dolaylıdır.",
+      "karisir": ["dolayli-olcme", "dogrudan-olcme"]
+    },
+    {
+      "id": "mutlak-sifir",
+      "ad": "Mutlak (Doğal/Gerçek) Sıfır",
+      "tanim": "Ölçülen özelliğin gerçekten hiç bulunmadığını ifade eder (boy, ağırlık, hız, süre, nesne sayısı). Eşit oranlı ölçeklerde bulunur.",
+      "karisir": ["bagil-sifir"]
+    },
+    {
+      "id": "bagil-sifir",
+      "ad": "Tanımlanmış (Bağıl/Göreli) Sıfır",
+      "tanim": "Gerçek yokluk değil, uzmanlarca seçilmiş başlangıç noktasıdır ($0^\\circ\\text{C}$, rakım, takvim, test/zekâ puanı). Eşit aralıklı ölçeklerde bulunur.",
+      "karisir": ["mutlak-sifir"]
+    },
+    {
+      "id": "olcek-turleri",
+      "ad": "Dört Ölçek Düzeyi",
+      "tanim": "Sınıflama (etiket/kategori), sıralama (büyük-küçük), eşit aralıklı (toplama-çıkarma, bağıl sıfır) ve eşit oranlı (tüm aritmetik işlemler ve oranlama, mutlak sıfır)."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Ölçme, Ölçüm ve Ölçme Kuralı",
+      "metin": "Bir niteliği gözlemleyip sayı veya sembollerle ifade etme işlemi **ölçme**, bu işlemin sonunda elde edilen sayı ya da sembol **ölçüm** (örn. `90 puan`, `168 cm`), niteliğin hangi miktarına ne değer verileceğini önceden belirleyen kural ise **ölçme kuralı**dır (örn. `her soru 5 puan`, `4 yanlış 1 doğruyu götürür`).\nAyrıca deneysel araştırmada araştırmacının değiştirdiği neden **bağımsız değişken**, sonucun etkilendiği özellik **bağımlı değişken**dir."
+    },
+    {
+      "baslik": "Doğrudan, Dolaylı ve Türetilmiş Ölçme",
+      "metin": "Doğrudan ölçmede özellik ile araç aynı niteliktedir. Dolaylı ölçmede gözlenemeyen özellik bir göstergeyle ölçülür. Türetilmiş ölçmede ise önceden ölçülmüş en az iki değişken formülle birleştirilir; bu yüzden **her türetilmiş ölçme aynı zamanda dolaylı ölçmedir**.",
+      "tablo": {
+        "basliklar": ["Ölçme Türü", "Ayırt Edici Soru", "Kitaptaki Örnekler"],
+        "satirlar": [
+          ["Doğrudan (Temel)", "Araya başka değişken giriyor mu? Hayır", "Cetvelle boy, kefeli teraziyle kütle, öğrenci sayısı, yazım hatası sayısı"],
+          ["Dolaylı (Göstergeyle)", "Başka bir özellik gösterge mi? Evet", "Termometreyle sıcaklık, dinamometreyle ağırlık, testle zekâ/bilgi/tutum"],
+          ["Türetilmiş", "En az iki değişken formülle mi bağlanıyor? Evet", "Hız = Yol/Zaman, Nüfus yoğunluğu, Alan, Başarı notu (%40 vize + %60 final)"]
+        ]
+      },
+      "uyari": "Etiket fiyatını okuma örneği tartışmalı olsa da kitapta doğrudan ölçme başlığı altında verilmiştir."
+    },
+    {
+      "baslik": "Sıfır Türleri ve Birim Türleri",
+      "metin": "Bir ölçmede `0` değeri 'özellik hiç yok' anlamındaysa **mutlak sıfır**, yalnızca bir referans noktasıysa **tanımlanmış (bağıl) sıfır**dır. Benzer biçimde birim de doğal (kardeş sayısı, oda sayısı) ya da tanımlanmış/yapay (metre, saat, puan, lira) olabilir.",
+      "tablo": {
+        "basliklar": ["Özellik", "Mutlak (Gerçek) Sıfır", "Tanımlanmış (Bağıl) Sıfır"],
+        "satirlar": [
+          ["Anlamı", "Özelliğin gerçek yokluğu", "Uzlaşımsal başlangıç noktası"],
+          ["Kat/Oran Yorumu", "Anlamlı (40 kg, 20 kg'ın iki katıdır)", "Anlamsız (40 °C, 20 °C'nin iki katı değildir)"],
+          ["Bulunduğu Ölçek", "Eşit oranlı ölçek", "Eşit aralıklı ölçek"],
+          ["Tipik Örnekler", "Boy, ağırlık, süre, hız, öğrenci sayısı", "Sıcaklık (°C), deniz seviyesi yüksekliği, zekâ/sınav puanı, takvim"]
+        ]
+      }
+    },
+    {
+      "baslik": "Ölçek Türleri (En Az Bilgiden En Çok Bilgiye)",
+      "metin": "Sayıların taşıdığı anlam ve izin verdiği işlemler ölçek düzeyini belirler. Eğitimde en sık **sıralama** ve **eşit aralıklı** ölçekler kullanılır.",
+      "tablo": {
+        "basliklar": ["Ölçek", "Sıfır / Oran", "İzin Verilen İşlemler", "Örnekler"],
+        "satirlar": [
+          ["1. Sınıflama", "Sıfır yok / Oran yok", "Frekans, mod, yüzde (aritmetik işlem yok)", "Cinsiyet, meslek, şube (4-A), plaka"],
+          ["2. Sıralama", "Sıfır yok / Oran yok", "Frekans, mod, medyan, yüzdelik (aritmetik yok)", "Başarı sırası, boy sırası"],
+          ["3. Eşit Aralıklı", "Bağıl sıfır / Oran yok", "Ortalama, medyan, mod, S, varyans (+ ve − var)", "Zekâ, tutum, başarı puanı, °C, takvim"],
+          ["4. Eşit Oranlı", "Mutlak sıfır / Oran var", "Tüm istatistikler (+, −, ×, ÷ var)", "Boy, ağırlık, süre, yaş, kilometre"]
+        ]
+      },
+      "uyari": "Kitap tablosunda 'Oran vermek anlamlı mı?' yerine 'Oran vermek önemli mi?' yazılmış olsa da kastettiği matematiksel anlamlılıktır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir ülkenin nüfus yoğunluğunu hesaplamak, sınıftaki öğrencileri saymak ve bir öğrencinin zekâ düzeyini testle belirlemek sırasıyla hangi ölçme türleridir?",
+      "adimlar": [
+        "Nüfus yoğunluğu = Kişi sayısı / Yüz ölçümü (iki değişkenin formülü) → **Türetilmiş**.",
+        "Sınıftaki öğrencileri saymak (doğal birim, aracısız) → **Doğrudan**.",
+        "Zekâ düzeyini test tepkileri üzerinden ölçmek → **Dolaylı**."
+      ],
+      "cevap": "Türetilmiş – Doğrudan – Dolaylı"
+    },
+    {
+      "soru": "Oda sıcaklığı ($20^\\circ\\text{C}$), 100 üzerinden sınav puanı ($70$) ve koşu süresi ($14\\text{ sn}$) ölçümlerinden hangisi eşit oranlı ölçek düzeyindedir?",
+      "adimlar": [
+        "$0^\\circ\\text{C}$ ısının yokluğunu göstermez (bağıl sıfır) → Eşit aralıklı.",
+        "Sınavdan `0` almak bilginin hiç olmadığını göstermez (bağıl sıfır) → Eşit aralıklı.",
+        "`0 saniye` geçen sürenin gerçekten yokluğunu gösterir (mutlak sıfır) → **Eşit oranlı**."
+      ],
+      "cevap": "Koşu süresi ($14\\text{ sn}$)"
+    }
+  ],
+  "ipuclari": [
+    "Ölçme türünde önce formül var mı diye bak (türetilmiş), yoksa doğrudan gözleniyor mu diye bak (doğrudan), ikisi de değilse dolaylıdır.",
+    "Aralıklı ile oranlı ölçeği ayırmanın tek anahtarı: 'Sıfır gerçekten yokluk mu, yoksa başlangıç noktası mı?' (ve 'iki katı demek anlamlı mı?')."
+  ],
+  "yanilgilar": [
+    {
+      "id": "dolayli-turetilmis-karisikligi",
+      "ad": "Doğrudan, dolaylı ve türetilmiş ölçmeyi karıştırmak",
+      "neden": "İki değişkenin bölünmesiyle/çarpılmasıyla yapılan hesaplama ile tek göstergeli ölçüm veya doğrudan sayım birbirine karışıyor.",
+      "hatirlatma": "Formülle iki değişken birleşiyorsa türetilmiş; gözlenmeyen özellik tek göstergeyle ölçülüyorsa dolaylı; araya araç girmiyorsa doğrudandır.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["dogrudan-olcme", "dolayli-olcme", "turetilmis-olcme"]
+    },
+    {
+      "id": "aralikli-oranli-karisikligi",
+      "ad": "Eşit aralıklı ile eşit oranlı ölçeği karıştırmak",
+      "neden": "İkisinde de eşit birim aralığı ve sayı bulunduğu için bağıl sıfırlı sıcaklık/sınav puanı oranlı ölçek sanılıyor.",
+      "hatirlatma": "Mutlak (gerçek yokluk) sıfırı varsa oranlı (boy, kütle, süre); tanımlanmış sıfır varsa eşit aralıklıdır (puan, °C, zekâ).",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["mutlak-sifir", "bagil-sifir"]
+    },
+    {
+      "id": "olcme-olcut-karisikligi",
+      "ad": "Ölçme kuralı, ölçüm ve ölçme işlemini karıştırmak",
+      "neden": "Puan ağırlığı kuralı veya ulaşılan sayı doğrudan ölçme işleminin kendisiyle karıştırılıyor.",
+      "hatirlatma": "Ölçme = süreç, ölçüm = elde edilen sayı/sembol, ölçme kuralı = hangi miktara kaç puan verileceğidir.",
+      "ilgiliAdim": 0
+    },
+    {
+      "id": "siniflama-siralama-karisikligi",
+      "ad": "Sınıflama ve sıralama ölçeklerinde aritmetik işlem yapılabileceğini sanmak",
+      "neden": "Plaka, şube veya sıra numarası gibi sayısal görünümlü etiketler toplanabilir sanılıyor.",
+      "hatirlatma": "Sınıflama ve sıralama ölçeklerinde toplama, çıkarma, çarpma ve bölme yapılamaz; aritmetik (+/−) ilk kez eşit aralıklı ölçekte başlar.",
+      "ilgiliAdim": 3
+    }
+  ],
+  "sorular": [
+    {
+      "id": "od1-al-1",
+      "rol": "alistirma",
+      "altKavram": "dolayli-olcme",
+      "soru": "Aşağıdakilerden hangisi **dolaylı (göstergeyle)** ölçmeye örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 388, "pdfSayfa": 382 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 382 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bir aracın yolculuktaki ortalama hızının hesaplanması", "yanilgi": "dolayli-turetilmis-karisikligi" },
+        { "metin": "Bir öğrencinin dakikada okuduğu kelime sayısının sayılması", "yanilgi": "dolayli-turetilmis-karisikligi" },
+        { "metin": "Bir öğrencinin zekâ düzeyinin testle belirlenmesi" },
+        { "metin": "Bir ülkenin nüfus yoğunluğunun hesaplanması", "yanilgi": "dolayli-turetilmis-karisikligi" },
+        { "metin": "Yazılı metindeki yazım hatalarının sayılması", "yanilgi": "dolayli-turetilmis-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ortalama hız ve nüfus yoğunluğu formüle dayalı **türetilmiş**; kelime ve yazım hatası sayımı **doğrudan** ölçmedir.",
+        "Zekâ doğrudan gözlenemediği için test tepkileri üzerinden **dolaylı** ölçülür."
+      ]
+    },
+    {
+      "id": "od1-al-2",
+      "rol": "alistirma",
+      "altKavram": "mutlak-sifir",
+      "soru": "Aşağıdaki özelliklerden hangisinin ölçülmesinde **eşit oranlı** ölçek kullanılır?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 14, "basiliSayfa": 426, "pdfSayfa": 420 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Oda sıcaklığının santigrat derece ile ölçülmesi", "yanilgi": "aralikli-oranli-karisikligi" },
+        { "metin": "Öğrencilerin eğitim düzeyinin sınıflanması", "yanilgi": "siniflama-siralama-karisikligi" },
+        { "metin": "Bir koşunun tamamlanma süresinin ölçülmesi" },
+        { "metin": "Derse yönelik tutum ölçeği puanı", "yanilgi": "aralikli-oranli-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Süre gerçek yokluk bildiren mutlak sıfıra ($0\\text{ sn}$) sahip olduğu için **eşit oranlı** ölçektir.",
+        "Sıcaklık ($^\\circ\\text{C}$) ve tutum puanı bağıl sıfırlı olduğundan eşit aralıklıdır."
+      ]
+    },
+    {
+      "id": "od1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "bagil-sifir",
+      "soru": "Başlangıç noktasının gerçek yokluğu değil uzmanlarca belirlenen göreli bir sıfırı ifade ettiği ve toplama-çıkarma yapılabilen ölçek türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 6, "basiliSayfa": 424, "pdfSayfa": 418 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sınıflama ölçeği", "yanilgi": "siniflama-siralama-karisikligi" },
+        { "metin": "Sıralama ölçeği", "yanilgi": "siniflama-siralama-karisikligi" },
+        { "metin": "Eşit aralıklı ölçek" },
+        { "metin": "Eşit oranlı ölçek", "yanilgi": "aralikli-oranli-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Tanımlanmış (bağıl) sıfır, eşit aralık ve toplama-çıkarma izni (çarpma-bölme yok) **eşit aralıklı ölçeğe** aittir."
+      ]
+    },
+    {
+      "id": "od1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "dolayli-olcme",
+      "soru": "Aşağıdakilerden hangisinde dolaylı ölçme söz konusudur?",
+      "kaynak": { "kod": "KITAP", "test": "Ö2", "soruNo": 2, "basiliSayfa": 388, "pdfSayfa": 382 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 382 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kulüpteki öğrenci sayısının sayılması", "yanilgi": "dolayli-turetilmis-karisikligi" },
+        { "metin": "Bir ürünün kefeli teraziyle tartılması", "yanilgi": "dolayli-turetilmis-karisikligi" },
+        { "metin": "Hava sıcaklığının cıvalı termometreyle belirlenmesi" },
+        { "metin": "İki nokta arasının adımlanması", "yanilgi": "dolayli-turetilmis-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Sıcaklık cıvanın genleşmesi göstergesi üzerinden ölçüldüğü için **dolaylı ölçme**dir."
+      ]
+    },
+    {
+      "id": "od1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "olcek-turleri",
+      "soru": "I. Öğrencinin boyu ($150\\text{ cm}$)\nII. İki şehir arası uzaklık ($400\\text{ km}$)\nIII. Sınavdan alınan puan ($60$)\nIV. Zekâ testi puanı ($70$)\nYukarıdakilerden hangileri **eşit oranlı** ölçeğe örnektir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 19, "basiliSayfa": 427, "pdfSayfa": 421 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yalnız I", "yanilgi": "aralikli-oranli-karisikligi" },
+        { "metin": "I ve II" },
+        { "metin": "II ve III", "yanilgi": "aralikli-oranli-karisikligi" },
+        { "metin": "III ve IV", "yanilgi": "aralikli-oranli-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Boy ve mesafe gerçek sıfıra sahip olduğundan eşit oranlıdır; sınav puanı ve zekâ testi puanı bağıl sıfırlı olduğundan eşit aralıklıdır."
+      ]
+    },
+    {
+      "id": "od1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "dogrudan-olcme",
+      "soru": "Bir sınavda 'Her doğru yanıt 5 puandır; 4 yanlış 1 doğruyu götürür' ifadesi ölçme sürecinde hangi kavramla adlandırılır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 388, "pdfSayfa": 382 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Ölçüm", "yanilgi": "olcme-olcut-karisikligi" },
+        { "metin": "Ölçme kuralı" },
+        { "metin": "Değerlendirme", "yanilgi": "olcme-olcut-karisikligi" },
+        { "metin": "Türetilmiş ölçme", "yanilgi": "dolayli-turetilmis-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Niteliğin hangi miktarına hangi puanın verileceğini önceden tanımlayan ifade **ölçme kuralı**dır."
+      ]
+    }
+  ]
+}

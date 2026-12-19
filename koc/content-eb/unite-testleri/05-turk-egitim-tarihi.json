@@ -1,0 +1,234 @@
+{
+  "id": "ut-turk-egitim-tarihi",
+  "dersId": "turk-egitim-tarihi",
+  "ad": "Türk Eğitim Tarihi — Ünite Sonu Testi",
+  "aciklama": "İslamiyet öncesi, Karahanlı, Selçuklu, Osmanlı ve Cumhuriyet dönemi eğitim sistemi ile reformlarından dengeli biçimde seçilmiş 12 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-tet-1",
+      "konuId": "tet-islamiyet-oncesi-ve-selcuklu",
+      "altKavram": "alp-gazi-veli",
+      "soru": "Türk eğitim tarihi, İslamiyet'in kabulü ve Cumhuriyet'in ilanı esas alınarak üç döneme ayrılır. Bu üç dönem sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 2, "basiliSayfa": 278, "pdfSayfa": 275 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İslamiyet'in Kabulünden Önceki Dönem – İslamiyet'in Kabulünden Sonraki Dönem – Osmanlı Dönemi", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "İlkçağ – Ortaçağ – Yeniçağ", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "Eski Türk Devletleri Dönemi – Müslüman Türk Devletleri Dönemi – 20. yy. Dönemi", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "İlk Türk Devletleri Dönemi – İslamiyet'in Kabulünden Sonraki Dönem – Cumhuriyet Dönemi" },
+        { "metin": "İlk Türk Devletleri Dönemi – Osmanlı Dönemi – Türkiye Cumhuriyeti Devleti Dönemi", "yanilgi": "ideal-insan-donem-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kitap Türk eğitim tarihini üç ana döneme ayırır: **İlk Türk Devletleri Dönemi**, **İslamiyet'in Kabulünden Sonraki Dönem** ve **Cumhuriyet Dönemi**."
+      ]
+    },
+    {
+      "id": "ut-tet-2",
+      "konuId": "tet-islamiyet-oncesi-ve-selcuklu",
+      "altKavram": "alp-gazi-veli",
+      "soru": "Aşağıdakilerden hangisi eski Türk toplumlarında yetiştirilmek istenen ideal insan tipinde bulunması gereken temel özelliklerden biri **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "Ö2", "soruNo": 2, "basiliSayfa": 265, "pdfSayfa": 262 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Ö2 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Cesaretli olmak", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "Sanatkâr olmak" },
+        { "metin": "Ahlaklı olmak", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "Savaşçı olmak", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "Güçlü olmak", "yanilgi": "ideal-insan-donem-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Göçebe/yarı göçebe yaşam tarzında alp, gazi ve veli tiplerinde cesaret, savaşçılık, güç ve ahlak öne çıkar; **sanatkâr olmak** yerleşik hayata geçiş sonrasında gelişmeye başlamıştır."
+      ]
+    },
+    {
+      "id": "ut-tet-3",
+      "konuId": "tet-islamiyet-oncesi-ve-selcuklu",
+      "altKavram": "orhun-yazitlari",
+      "soru": "İlk Türk devletleri dönemindeki eğitim anlayışıyla ilgili aşağıdaki yargılardan hangisi doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 6, "basiliSayfa": 279, "pdfSayfa": 276 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (A — Yalnız I) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Türklerin yerleşik hayata geçmeleri, eğitim anlayışlarını da etkilemiştir." },
+        { "metin": "Hunlar, Çin eğitim sistemini doğrudan model alarak örgün okullar açmıştır.", "yanilgi": "ilk-turk-devlet-karisikligi" },
+        { "metin": "İslamiyet'in kabulünden sonraki dönemde destanlar, ilk Türk halk eğitiminin tek aracı olmuştur.", "yanilgi": "ideal-insan-donem-karisikligi" },
+        { "metin": "Göktürklerde hiçbir yazılı eğitim kaynağı günümüze ulaşmamıştır.", "yanilgi": "ilk-turk-devlet-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Uygurlarla birlikte **yerleşik hayata geçiş**, eğitimin kurumsallaşmasını ve eğitim anlayışını doğrudan etkilemiştir.",
+        "Hunlarda örgün okul kanıtı ve Çin sistemini doğrudan model alma bilgisi yoktur; Göktürklerde Orhun Yazıtları yazılı kaynaktır."
+      ]
+    },
+    {
+      "id": "ut-tet-4",
+      "konuId": "tet-islamiyet-oncesi-ve-selcuklu",
+      "altKavram": "medrese-icazetname",
+      "soru": "Selçuklu Devleti zamanında kurumsallaşan ve daha sonra Osmanlı Devleti'ne aktarılan eğitim kurumları aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET-T11", "soruNo": 5, "basiliSayfa": 41, "pdfSayfa": 39 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sıbyan Mektepleri", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Küttaplar", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Medreseler" },
+        { "metin": "Acemi Oğlan Kışlaları", "yanilgi": "selcuklu-kurum-karisikligi" },
+        { "metin": "Enderun Mektebi", "yanilgi": "selcuklu-kurum-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Selçuklularda **Nizamiye Medreseleri**yle kalıcı ve sistemli hâle gelen **medreseler**, Osmanlı örgün eğitim sisteminin de temel kurumlarından biri olmuştur."
+      ]
+    },
+    {
+      "id": "ut-tet-5",
+      "konuId": "tet-osmanli-egitim-sistemi",
+      "altKavram": "enderun-ve-askeri",
+      "soru": "Selçuklu ve Osmanlı dönemi eğitimine ilişkin aşağıdaki yargılardan hangisi **tümüyle** doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 10, "basiliSayfa": 279, "pdfSayfa": 276 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (E — I, II ve III) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Selçuklu'da şehzade eğitmenine Atabey, Osmanlı'da geleneksel ilkokula Sıbyan Mektebi, yönetici yetiştiren saray okuluna Enderun denir." },
+        { "metin": "Selçuklu'da şehzade eğitmenine Müderris, Osmanlı'da geleneksel ilkokula Rüştiye, saray okuluna Sıbyan Mektebi denir.", "yanilgi": "kademe-sira-karisikligi" },
+        { "metin": "Osmanlı'da geleneksel ilkokula Darülfünun, yönetici yetiştiren saray okuluna Sahn-ı Seman denir.", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Osmanlı'da kadı yetiştiren yükseköğretim kurumuna Enderun, ilkokula İdadi denir.", "yanilgi": "osmanli-kurum-islev" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "KT5 Soru 10'daki üç öncülün tamamı doğrudur: Selçuklu şehzade eğitmeni **Atabey**, Osmanlı geleneksel ilkokulu **Sıbyan Mektebi**, devlet adamı/yönetici yetiştiren saray okulu **Enderun**dur."
+      ]
+    },
+    {
+      "id": "ut-tet-6",
+      "konuId": "tet-osmanli-egitim-sistemi",
+      "altKavram": "tanzimat-ogretmen-ve-nizamname",
+      "soru": "1848 yılında rüştiyelere medrese dışından öğretmen yetiştirmek amacıyla açılan Türkiye'nin **ilk öğretmen okulu** aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 272, "pdfSayfa": 269 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Darülmuallimin-i Rüştiye" },
+        { "metin": "Darülmuallimin-i Sıbyan", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "Darülmuallimin-i Ali", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "Galatasaray Sultanisi", "yanilgi": "kademe-sira-karisikligi" },
+        { "metin": "Darüşşafaka", "yanilgi": "tanzimat-mesrutiyet-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Türkiye'nin ilk öğretmen okulu 1848'de açılan **Darülmuallimin-i Rüştiye**dir. (Darülmuallimin-i Sıbyan 1868'de, Darülmuallimin-i Ali 1874'te açılmıştır.)"
+      ]
+    },
+    {
+      "id": "ut-tet-7",
+      "konuId": "tet-osmanli-egitim-sistemi",
+      "altKavram": "osmanli-medreseleri",
+      "soru": "Fatih Sultan Mehmet döneminde İstanbul'da iki ana bölüm ve her bölümde sekiz medreseden oluşacak biçimde kurularak diğer medreselere sistem modeli olan kurum hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 270, "pdfSayfa": 267 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Süleymaniye Medreseleri", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Sahn-ı Seman Medreseleri" },
+        { "metin": "Darüttıp", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Medresetülkudat", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Darülhadis", "yanilgi": "osmanli-kurum-islev" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Fatih Sultan Mehmet tarafından kurulan, orta ve yükseköğretim düzeyinde iki ana bölüm ve her bölümde sekiz medreseden oluşan kurum **Sahn-ı Seman Medreseleri**dir. (Süleymaniye Kanuni dönemindedir.)"
+      ]
+    },
+    {
+      "id": "ut-tet-8",
+      "konuId": "tet-osmanli-egitim-sistemi",
+      "altKavram": "tanzimat-ogretmen-ve-nizamname",
+      "soru": "II. Meşrutiyet döneminde 1915 yılında Darülmuallimat'a bağlı olarak Müslüman-Türk anaokulu öğretmenleri yetiştirmek amacıyla açılan kurum aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 273, "pdfSayfa": 270 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Ana Muallime Mektebi" },
+        { "metin": "Kuleli Askerî İdadisi", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "Darüşşafaka", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "Darülfünun", "yanilgi": "kademe-sira-karisikligi" },
+        { "metin": "Mekteb-i Mülkiye", "yanilgi": "tanzimat-mesrutiyet-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "1915'te Darülmuallimat'a bağlı açılan ve 4–5 yaş okul öncesi eğitimine öğretmen yetiştiren kurum **Ana Muallime Mektebi**dir."
+      ]
+    },
+    {
+      "id": "ut-tet-9",
+      "konuId": "tet-cumhuriyet-donemi-ve-reformlar",
+      "altKavram": "heyet-i-ilmiye",
+      "soru": "Sultani adının liseye çevrilmesi ve ortaokul-lise bölümlemesinin 3+3 (6 yıl) olarak düzenlenmesi sırasıyla hangi toplantılarda kararlaştırılmıştır?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 276, "pdfSayfa": 273 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "I. Heyet-i İlmiye (1923) – II. Heyet-i İlmiye (1924)" },
+        { "metin": "II. Heyet-i İlmiye (1924) – III. Heyet-i İlmiye (1925)", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "I. Millî Eğitim Şûrası (1939) – IV. Millî Eğitim Şûrası (1949)", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "XIII. Millî Eğitim Şûrası (1990) – XV. Millî Eğitim Şûrası (1996)", "yanilgi": "sura-heyet-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "1923 **I. Heyet-i İlmiye**de sultani adı liseye çevrilmiş; 1924 **II. Heyet-i İlmiye**de ortaokul ve lise ayrılarak 3+3 (toplam 6 yıl) düzenine geçilmiştir."
+      ]
+    },
+    {
+      "id": "ut-tet-10",
+      "konuId": "tet-cumhuriyet-donemi-ve-reformlar",
+      "altKavram": "zorunlu-egitim-reformlari",
+      "soru": "İlkokul ve ortaokul ibarelerinin birleştirilerek **kesintisiz 8 yıllık eğitim** ve 'ilköğretim okulu' ibaresinin uygulamaya geçildiği yıl aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 275, "pdfSayfa": 272 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "1983", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "1997" },
+        { "metin": "2005", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "2012", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "2016", "yanilgi": "sure-kronoloji-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitaptaki kronolojiye göre 1996 XV. MEŞ'in ardından **1997**'de kesintisiz 8 yıllık eğitim uygulanmış ve ayrı ilkokul/ortaokul ibareleri yerine **'ilköğretim okulu'** kullanılmıştır."
+      ]
+    },
+    {
+      "id": "ut-tet-11",
+      "konuId": "tet-cumhuriyet-donemi-ve-reformlar",
+      "altKavram": "zorunlu-egitim-reformlari",
+      "soru": "Türkiye'de ortaöğretim süresinin **4 yıla** çıkarıldığı yıl ve mesleki-teknik eğitimde **eklemli (modüler)** yapıya geçilmesini öngören şûra aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 276, "pdfSayfa": 273 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "2005 — XV. Millî Eğitim Şûrası (1996)" },
+        { "metin": "1997 — XIII. Millî Eğitim Şûrası (1990)", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "2012 — XVII. Millî Eğitim Şûrası (2006)", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "1973 — IV. Millî Eğitim Şûrası (1949)", "yanilgi": "sura-heyet-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Mesleki ve teknik eğitimde eklemli (modüler) yapı **1996 XV. MEŞ**te kararlaştırılmış, ortaöğretim süresi ise **2005** yılında 4 yıla çıkarılmıştır."
+      ]
+    },
+    {
+      "id": "ut-tet-12",
+      "konuId": "tet-cumhuriyet-donemi-ve-reformlar",
+      "altKavram": "cumhuriyet-ilkeleri",
+      "soru": "Aşağıdakilerden hangisi Cumhuriyet dönemi eğitiminin üç temel ilkesi arasında yer **almaz**?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 274, "pdfSayfa": 271 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Millî olma", "yanilgi": "ilke-felsefe-karisikligi" },
+        { "metin": "Çağdaş olma", "yanilgi": "ilke-felsefe-karisikligi" },
+        { "metin": "Laik olma", "yanilgi": "ilke-felsefe-karisikligi" },
+        { "metin": "Yalnızca kuramsal ve ezbere dayalı olma" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Cumhuriyet döneminin üç temel ilkesi **millî**, **çağdaş** ve **laik** olmasıdır. Ayrıca Atatürk'ün eğitim felsefesi işe yarar, uygulamalı, bilime dayalı ve üretken birey yetiştirmeyi hedefler."
+      ]
+    }
+  ]
+}

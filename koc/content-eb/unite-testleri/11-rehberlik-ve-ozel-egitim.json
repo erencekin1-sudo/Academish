@@ -1,0 +1,188 @@
+{
+  "id": "ut-rehberlik-ve-ozel-egitim",
+  "dersId": "rehberlik-ve-ozel-egitim",
+  "ad": "Rehberlik ve Özel Eğitim — Ünite Sonu Testi",
+  "aciklama": "Rehberliğin ilkeleri, hizmetleri, danışma kuramları, Kapsamlı PDR, mesleki gelişim kuramları, bireyi tanıma teknikleri ve özel eğitimden derlenmiş 10 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-re-1",
+      "konuId": "re-rehberlik-ilkeleri-ve-hizmetleri",
+      "altKavram": "ogrenci-kisilik-hizmetleri",
+      "soru": "Rehberlik ve psikolojik danışma hizmetlerinin 9 alt hizmet alanının merkezinde aşağıdakilerden hangisi yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 487, "pdfSayfa": 475 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Psikolojik danışma" },
+        { "metin": "Oryantasyon", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Müşavirlik (konsültasyon)", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Araştırma ve değerlendirme", "yanilgi": "hizmet-turu-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitap s. 487'ye göre 9 PDR hizmet alanının merkezinde **psikolojik danışma** hizmeti yer alır."
+      ]
+    },
+    {
+      "id": "ut-re-2",
+      "konuId": "re-rehberlik-ilkeleri-ve-hizmetleri",
+      "altKavram": "rehberlik-ilkeleri",
+      "soru": "Rehberliğin amaçları ile ilkeleri düşünüldüğünde aşağıdakilerden hangisi doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 488, "pdfSayfa": 476 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Rehberliğin amacı ve ilkeleri değişmez; içerik ve konuları bölgenin ve okulun ihtiyacına göre değişebilir." },
+        { "metin": "Rehberliğin ilkeleri her okulun kendi imkanlarına göre tamamen yeniden yazılır.", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "Rehberliğin nihai amacı yalnızca öğrencinin ders notlarını yükseltmektir.", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "Rehberliğin birincil amacı çevre imkanlarını, ikincil amacı kendini tanımaktır.", "yanilgi": "ilke-sinir-yanilgisi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Rehberliğin amaçları (birincil: kendini tanıma, ikincil: çevreyi tanıma, nihai: kendini gerçekleştirme) ve ilkeleri değişmez; içerik ve konular okul ve bölge ihtiyaçlarına göre değişebilir."
+      ]
+    },
+    {
+      "id": "ut-re-3",
+      "konuId": "re-rehberlik-ilkeleri-ve-hizmetleri",
+      "altKavram": "psikolojik-danisma-kuramlari",
+      "soru": "Aşağıdaki psikolojik danışma yaklaşımı – temsilci/teknik eşleştirmelerinden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 489, "pdfSayfa": 477 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Akılcı-Rasyonel – Ellis (ABCDE tekniği)", "yanilgi": "kuram-model-karisikligi" },
+        { "metin": "Gestalt – F. Perls (boş sandalye tekniği)", "yanilgi": "kuram-model-karisikligi" },
+        { "metin": "Psikanalitik – Sigmund Freud (serbest çağrışım, rüya analizi)", "yanilgi": "kuram-model-karisikligi" },
+        { "metin": "Davranışçı – C. Rogers (koşulsuz kabul ve empati)" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Koşulsuz kabul, saygı, empati ve tutarlılık **Hümanistik** yaklaşımın (Maslow, C. Rogers) ilkeleridir; Davranışçı yaklaşımın temsilcileri Pavlov ve Skinner'dir."
+      ]
+    },
+    {
+      "id": "ut-re-4",
+      "konuId": "re-rehberlik-ilkeleri-ve-hizmetleri",
+      "altKavram": "kapsamli-pdr",
+      "soru": "MEB'de **2006-2007** eğitim döneminden itibaren uygulanan **Kapsamlı PDR programı** için aşağıdakilerden hangisi söylenemez?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 489, "pdfSayfa": 477 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Gelişimsel rehberlik modelinin uygulamaya dönük yönünü oluşturur.", "yanilgi": "pdr-surec-karisikligi" },
+        { "metin": "Sınıf etkinliklerinden sınıf rehber öğretmenleri sorumludur.", "yanilgi": "pdr-surec-karisikligi" },
+        { "metin": "Psikolojik danışmanın rolü ve görevinden çok programın içeriğine odaklanılır.", "yanilgi": "pdr-surec-karisikligi" },
+        { "metin": "Okul rehberlik ve psikolojik danışma programının kendisiyle tamamen aynı anlama gelir." }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "s. 490'daki uyarıya göre Kapsamlı PDR programı, okul rehberlik ve psikolojik danışma programının tamamı değil, yalnızca bir parçasıdır."
+      ]
+    },
+    {
+      "id": "ut-re-5",
+      "konuId": "re-rehberlik-ilkeleri-ve-hizmetleri",
+      "altKavram": "ogrenci-kisilik-hizmetleri",
+      "soru": "Okul rehberlik uzmanının öğrenciye yardımcı olmak amacıyla aile, öğretmen ve idare personeli ile işbirliği yapması hangi PDR alt hizmetidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 487, "pdfSayfa": 475 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Oryantasyon", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Müşavirlik (Konsültasyon)" },
+        { "metin": "İzleme", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Özel yetiştirme", "yanilgi": "hizmet-turu-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "s. 487'deki uyarıya göre öğrenci dışındaki kişilerle (aile, öğretmen, idare) öğrenci yararına işbirliği yapılması **müşavirlik (konsültasyon)** hizmetidir."
+      ]
+    },
+    {
+      "id": "ut-re-6",
+      "konuId": "re-bireyi-tanima-ve-ozel-egitim",
+      "altKavram": "mesleki-gelisim-kuramlari",
+      "soru": "Mesleki gelişimi bir süreç olarak ele alan ve kişinin **'Benlik Algısı'** ile ilişkilendiren kuramcı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 491, "pdfSayfa": 479 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Super" },
+        { "metin": "Ginzberg", "yanilgi": "mesleki-kuram-karisikligi" },
+        { "metin": "Holland", "yanilgi": "mesleki-kuram-karisikligi" },
+        { "metin": "Roe", "yanilgi": "mesleki-kuram-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Mesleki gelişimi yaşam boyu evrelerle ve kişinin **benlik algısıyla** açıklayan kuram **Super**'e aittir."
+      ]
+    },
+    {
+      "id": "ut-re-7",
+      "konuId": "re-bireyi-tanima-ve-ozel-egitim",
+      "altKavram": "tipoloji-ihtiyac-kuramlari",
+      "soru": "İhtiyaçlar sıralamasından etkilenen ve **anne-baba tutumlarının** meslek seçimi üzerinde etkili olduğunu savunan kuramcı kimdir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Roe" },
+        { "metin": "Holland", "yanilgi": "mesleki-kuram-karisikligi" },
+        { "metin": "Parsons", "yanilgi": "mesleki-kuram-karisikligi" },
+        { "metin": "Ginzberg", "yanilgi": "mesleki-kuram-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Maslow'un ihtiyaçlarından esinlenip anne-baba tutumlarının meslek seçimindeki rolünü vurgulayan kuram **Roe**'ya aittir."
+      ]
+    },
+    {
+      "id": "ut-re-8",
+      "konuId": "re-bireyi-tanima-ve-ozel-egitim",
+      "altKavram": "test-disi-teknikler",
+      "soru": "Aşağıdakilerden hangisi **davranış testleri** grubunda değil, **test dışı teknikler** grubunda yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kişilik testleri", "yanilgi": "test-siniflama-hatasi" },
+        { "metin": "İlgi envanterleri", "yanilgi": "test-siniflama-hatasi" },
+        { "metin": "Tutum testleri", "yanilgi": "test-siniflama-hatasi" },
+        { "metin": "Anekdot (vaka kaydı)" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kişilik, ilgi ve tutum araçları davranış testleri grubundadır; **anekdot (vaka kaydı)** ise test dışı bir tekniktir."
+      ]
+    },
+    {
+      "id": "ut-re-9",
+      "konuId": "re-bireyi-tanima-ve-ozel-egitim",
+      "altKavram": "ozel-egitim-yapilanma",
+      "soru": "Özel eğitimin temel ilkelerine göre aşağıdakilerden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Özel eğitime erken başlamak esastır.", "yanilgi": "kaynastirma-ayri-okul-karisikligi" },
+        { "metin": "Bireyselleştirilmiş eğitim planı (BEP) geliştirilip uygulanması esastır.", "yanilgi": "kaynastirma-ayri-okul-karisikligi" },
+        { "metin": "Ailelerin sürecin her boyutuna aktif katılımı sağlanır.", "yanilgi": "kurum-gorev-karisikligi" },
+        { "metin": "Özel eğitim gerektiren bireylerin öncelikle sosyal ve fiziksel çevrelerinden tamamen ayrılması hedeflenir." }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Özel eğitim hizmetleri bireyleri sosyal ve fiziksel çevrelerinden **mümkün olduğu kadar ayırmadan** planlanır ve diğer bireylerle birlikte eğitilmelerine öncelik verilir."
+      ]
+    },
+    {
+      "id": "ut-re-10",
+      "konuId": "re-bireyi-tanima-ve-ozel-egitim",
+      "altKavram": "ozel-egitim-yapilanma",
+      "soru": "Her ilde milli eğitim müdürlüğüne bağlı olarak müdür yardımcısı veya şube müdürü başkanlığında kurulan; ildeki özel eğitim ve PDR hizmetlerinin **düzenlenmesi, koordinasyonu, izlenmesi ve değerlendirilmesinden** sorumlu yapı hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 493, "pdfSayfa": 481 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Özel eğitim, rehberlik ve psikolojik danışma hizmetleri birimi" },
+        { "metin": "Rehberlik ve araştırma merkezi (RAM)", "yanilgi": "kurum-gorev-karisikligi" },
+        { "metin": "Okul PDR hizmetleri servisi", "yanilgi": "kurum-gorev-karisikligi" },
+        { "metin": "Erken çocukluk dönemi aile desteği", "yanilgi": "kaynastirma-ayri-okul-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İl düzeyindeki düzenleme, koordinasyon, izleme ve değerlendirme görevi il MEM'e bağlı **özel eğitim, rehberlik ve psikolojik danışma hizmetleri birimine** aittir."
+      ]
+    }
+  ]
+}

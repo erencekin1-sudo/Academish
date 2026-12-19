@@ -1,0 +1,329 @@
+{
+  "id": "de-deger-kavrami-ve-siniflamalar",
+  "dersId": "degerler-egitimi",
+  "sira": 1,
+  "ad": "Değer Kavramı, Okul Yapısı ve Sınıflamalar",
+  "onkosullar": [],
+  "ozet": "Değerler doğuştan getirilemez; çevre ve sosyal etkileşimle kazanılır, eğitim ise bu süreçte çevresel bir destektir.\nTürkiye'de 2010–2011'de ve 18. Millî Eğitim Şurası'nda öne çıkan değerler eğitimi; Medya Okuryazarlığı, Sosyal Bilgiler, Vatandaşlık ve Din Kültürü ve Ahlak Bilgisi dersleriyle ilişkilendirilir.\nDeğerin kavramsal tanımı evrenseldir; ancak içeriği, toplumsal kurum bağlantıları ve ülkelerdeki adlandırması (karakter, ahlak, değerler eğitimi) değişir.\nOkulda değerler eğitimini fiziksel yapı, sosyal yapı, idari yapı ve okul kültürü (örtük program) etkiler; rekabetin ise değerler eğitiminde eğitsel değeri yoktur.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "499-500", "pdfSayfa": "485-486" },
+    { "kod": "KITAP", "basiliSayfa": "503-506", "pdfSayfa": "489-492" }
+  ],
+  "kavramlar": [
+    {
+      "id": "deger-tanimi-ve-kapsami",
+      "ad": "Değer ve Değerler Eğitimi",
+      "tanim": "Değerler; karar vermede, kararları haklı göstermede ve insan/olay/durumları değerlendirmede kullanılan ölçüt, ilke, ideal ve tutumlardır. Değerler eğitimi yalnızca ahlaki alanı değil inanç, düşünce, eylem, vatandaşlık, çevre, siyaset ve bilim alanlarını da kapsar.",
+      "karisir": ["evrensel-toplumsal-deger"]
+    },
+    {
+      "id": "evrensel-toplumsal-deger",
+      "ad": "Evrensel ve Toplumsal Boyut",
+      "tanim": "Değer kavramının tanımı her toplumda aynı olup evrenseldir; dürüstlük, saygı, adalet, sorumluluk ve vatandaşlık birçok ülkede ortaktır. Buna karşılık değerlerin içeriği, toplumsal kurumlarla bağı ve ülkelerdeki kavramsal adlandırması (ABD'de karakter, Arap ülkelerinde ahlak, Avustralya ve Türkiye'de değerler eğitimi) farklılaşır.",
+      "karisir": ["deger-tanimi-ve-kapsami"]
+    },
+    {
+      "id": "okul-yapisi-ve-kultur",
+      "ad": "Okulun Yapısal Özellikleri ve Kültürü",
+      "tanim": "Okulda değerler eğitimini dört öge etkiler: fiziksel yapı (öğrenci sayısı, büyüklük), sosyal yapı (sosyoekonomik düzey), idari yapı (karar alma, yönetim şekli) ve okul kültürü (ahlaki değerler ve sosyal ilişkiler/örtük program). Kitaba göre toplumun dünya görüşü okul dışında kaldığı için doğrudan etkiye sahip değildir.",
+      "karisir": ["deger-egitimi-turleri"]
+    },
+    {
+      "id": "deger-egitimi-turleri",
+      "ad": "Eğitim Türlerinde Değerler Eğitimi",
+      "tanim": "Okulda planlı programlı yapılan değerler eğitimi örgün; okul yanında/dışında kurslarla yapılan yaygın; kasıtlı davranış değişikliği amaçlayan formal; farkında olmadan edinilen değer bilgisi ise informal eğitimdir.",
+      "karisir": ["okul-yapisi-ve-kultur"]
+    },
+    {
+      "id": "degerler-egitimi-akimlari",
+      "ad": "Değerler Eğitimi Akımları",
+      "tanim": "Kitapta dört ana akım ve içerikleri verilir: Değer Gerçekleştirme (kendini bilme, özsaygı, karar alma), Karakter Eğitimi (empati, saygı, cesaret, iş ahlakı), Vatandaşlık Eğitimi (haklar-sorumluluklar, demokratik sistem, anlaşmazlık çözme) ve Ahlak Eğitimi (adalet, ahlaki bilgi/muhakeme/eğilim).",
+      "karisir": ["deger-tanimi-ve-kapsami"]
+    },
+    {
+      "id": "kuresel-vatandaslik-ve-ilkeler",
+      "ad": "Özsaygı, Rekabet Yasağı ve Küresel Vatandaşlık",
+      "tanim": "Değerler eğitiminde öncelikle öğrencinin özsaygısı güçlendirilmelidir; empati ve özdisiplin diğer değerlerin ön koşuludur. Rekabet ve emsallerle kıyaslamanın eğitsel değeri yoktur. Küresel vatandaşlık; demokratik paylaşım, iş birliği, özerk birey olma ve çok kültürlülüğü benimsemeye dayanır.",
+      "karisir": ["evrensel-toplumsal-deger"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Doğuşu, Amacı ve İlgili Dersler",
+      "metin": "Küreselleşme ve sorunları **Küresel Vatandaşlık** kavramını öne çıkarmıştır. Türkiye'de **2010–2011** yıllarında belirginleşen değerler eğitimi, **18. Millî Eğitim Şurası**nda okul öncesinden yükseköğretime, medya okuryazarlığından sivil kuruluşlara kadar ele alınmıştır. Okul öncesi ve ilköğretimde uygulanan **Yaşayan Değerler Eğitimi Programı**, dünyadaki gelişmelerin Türkiye'ye yansımalarındandır.\nMEB'e göre değerler eğitimi; toplumsal hayatı oluşturan, insanları bağlayan, gelişme ve huzuru sağlayan, risk ve tehditlerden koruyan ahlaki, insani, sosyal ve manevi değerlerin tüm bireylere kazandırılmasıdır. Değerler **doğuştan getirilemez**; sosyal etkileşim ve çevresel destekle kazanılır.",
+      "uyari": "Kitap, eğitim sürecinin tüm bileşenleriyle açık veya örtük olarak değer yansıtmasını 'değerlerin eğitimde yaptığımız her şeye sinmesi' şeklinde niteler. Türkiye'de bu kapsamdaki dersler **Medya Okuryazarlığı, Sosyal Bilgiler, Vatandaşlık ve Din Kültürü ve Ahlak Bilgisi**dir (Tarih bu listede yoktur)."
+    },
+    {
+      "baslik": "Değerin Tanımı ve Evrensel–Toplumsal Ayrımı",
+      "metin": "Kitap değeri üç ana açıdan tanımlar: (1) karar verme ve değerlendirmede kullanılan ölçütler, (2) kabul edilip tercih edilen fikir, alışkanlık, ilke, kural ve yargılar, (3) kişisel bütünlük ve kimlikle ilişkili yaşamsal tutumlar. Değerler yalnızca ahlaki değil; inanç, düşünce, vatandaşlık, çevre, siyaset ve bilim alanlarını da kapsar.\n**Sınav tuzağı:** Değerlerin kavramsal tanımı her toplumda aynı olup **evrenseldir**; ancak içerik, toplumsal kurumlarla bağ ve ülkelerin kullandığı adlandırmalar farklılaşır. Ayrıca **rekabet, yarışma ve emsallerle kıyaslama** değerler eğitiminin ruhuyla çelişir.",
+      "tablo": {
+        "basliklar": ["Ülke / Bölge", "Öne Çıkan Kavram"],
+        "satirlar": [
+          ["ABD", "Karakter eğitimi"],
+          ["Arap ülkeleri", "Ahlak eğitimi"],
+          ["Avustralya ve Türkiye", "Değerler eğitimi"]
+        ]
+      },
+      "ornek": "Dürüstlük, saygı, adil olma, sorumluluk ve vatandaş olma değerleri birçok ülkede ortaktır; UNESCO bu alanda tavsiye ve telkinde bulunan uluslararası kuruluşlardandır. Empati–özdisiplin diğer değer alanlarının ön koşuludur; öğrencide öncelikle **özsaygı** güçlendirilmelidir."
+    },
+    {
+      "baslik": "Okul Yapısı, Örtük Program ve Eğitim Türleri",
+      "metin": "Değerler eğitiminde program temelli çalışmalarla yetinilmeyip tüm okulu ve çevreyi kapsayan **okul temelli yaklaşım** izlenmelidir. Okulda değerler eğitimini etkileyen dört yapısal özellik vardır. Kitaba göre toplumun felsefesi ya da dünya görüşü okulun dışında kaldığı için okul içi değerler eğitiminde doğrudan bir etkiye sahip değildir.",
+      "tablo": {
+        "basliklar": ["Okul Özelliği / Eğitim Türü", "Kitaptaki Anlamı"],
+        "satirlar": [
+          ["Okulun fiziksel yapısı", "Öğrenci sayısı ve okulun büyüklüğü"],
+          ["Okulun sosyal yapısı", "Öğrenci ve öğretmenlerin sosyoekonomik düzeyi"],
+          ["Okulun idari yapısı", "Okulda karar alma ve yönetim şekli"],
+          ["Okul kültürü", "Okulun ahlaki değerleri ve sosyal ilişkileri (örtük program)"],
+          ["Yaygın eğitim", "Okul yanında veya dışında kurs etkinlikleriyle değerler eğitimi"],
+          ["Örgün eğitim", "Okullarda planlı programlı değerler eğitimi"],
+          ["İnformal eğitim", "Farkında olmadan değerler hakkında bilgi sahibi olma"],
+          ["Formal eğitim", "Kasıtlı olarak davranış değişikliği amaçlanan değerler eğitimi"]
+        ]
+      },
+      "uyari": "Toplumsal değerler eğitiminin temel amacı, bireylerin toplumsal değişim değerler sistemine uyum sağlamasıdır. Ücret ve gelir dengesizlikleri ise sosyal adalet değerlerinin temel gelişim kaynağı olmuştur."
+    },
+    {
+      "baslik": "Dört Değerler Eğitimi Akımı ve Öğretim Kademeleri",
+      "metin": "Değerler eğitiminde bugüne kadar dört önemli akım öne çıkmıştır. Ayrıca okul öncesi dönemde ahlaki, toplumsal ve bireysel değer alanları birlikte desteklenir; çocuğun ahlaki dünyası **pozitif adalet, otorite, sorumluluk ve suçlama** alanlarıyla ilgilenir.",
+      "tablo": {
+        "basliklar": ["Akım", "Öne Çıkan Öğretim İçerikleri"],
+        "satirlar": [
+          ["1. Değer Gerçekleştirme", "Kendini bilme, eleştirel/yaratıcı düşünme, karar alma, özsaygı (onur), iletişim ve sosyal beceriler"],
+          ["2. Karakter Eğitimi", "Empati ve hoşgörü, azimli-tutumlu olma, saygı, cesaret, sadakat, iş ahlakı, şefkat, disiplin"],
+          ["3. Vatandaşlık Eğitimi", "Eleştirel düşünme, anlaşmazlıkları çözme, iletişim, haklar-sorumluluklar, tarihi/demokratik sistem bilgisi, takdir, iş birliği"],
+          ["4. Ahlak Eğitimi", "Adalet ve etik, şefkat, fedakârlık, kendini kontrol, ahlaki bilgi, ahlaki muhakeme (tersine roller), ahlaki eğilimler ve alışkanlıklar"]
+        ]
+      },
+      "ornek": "**Okul öncesinde değer öğretimi 4 yolla yapılır:** doğrudan öğretim, gözlem, öğretmen rehberliğinde katılım ve özdeğerlendirme. **İlkokulda** sorumluluk, sevgi-saygı-hoşgörü, doğruluk-dürüstlük, yardımseverlik, bilimsellik ve demokratik değerler kazandırılabilir. **Küresel vatandaşlık değişkenleri:** demokratik paylaşım, iş birlikli çalışma, özerk birey olma, çok kültürlülük."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen sınıfta 'Kim daha fazla sorumluluk alırsa ödül tablosunda birinci olacak' diyerek öğrencileri birbiriyle yarıştırmaktadır. Kitaba göre bu uygulama neden hatalıdır?",
+      "adimlar": [
+        "Kitapta rekabetin değerler sistemindeki yeri doğrudan sorgulanır.",
+        "Yarışma, rekabet alanı oluşturma ve emsallerle kıyaslama değerler eğitiminin ruhuyla çelişir.",
+        "Bu nedenle sorumluluk altında rekabet ortamı kurmanın eğitsel bir değeri yoktur."
+      ],
+      "cevap": "Rekabet ve emsallerle kıyaslamanın değerler eğitiminde eğitsel değeri yoktur."
+    },
+    {
+      "soru": "Okulda yürütülen dört faaliyet şunlardır: (I) belediye kursunda empati atölyesi, (II) okulda yıllık programlı değerler eğitimi, (III) akranlardan farkında olmadan saygı öğrenme, (IV) kasıtlı davranış değişikliği hedefleyen değerler eğitimi. Bunlar sırasıyla hangi eğitim türleridir?",
+      "adimlar": [
+        "Okul dışı kurs etkinlikleri **yaygın** eğitimdir.",
+        "Okulda planlı ve programlı süreç **örgün** eğitimdir.",
+        "Bireyin farkında olmadan edinmesi **informal**, kasıtlı davranış değişikliği amaçlaması ise **formal** eğitimdir."
+      ],
+      "cevap": "Yaygın – Örgün – İnformal – Formal"
+    }
+  ],
+  "ipuclari": [
+    "'Kavramsal tanım' ile 'ülkelerdeki adlandırma / içerik' farkına dikkat: tanım evrenseldir; içerik ve adlandırma (karakter, ahlak, değerler eğitimi) değişir.",
+    "Kitaptaki 4 ders listesini ezberle: Medya Okuryazarlığı, Sosyal Bilgiler, Vatandaşlık, Din Kültürü ve Ahlak Bilgisi (Tarih yoktur).",
+    "Okul dışı etken tuzağı: Toplumun dünya görüşü kitapta okul içi değerler eğitiminde doğrudan etmen sayılmaz; okulun fiziksel, sosyal, idari yapısı ve örtük kültürü sayılır."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ortak-kavram-sanisi",
+      "ad": "Tüm ülkelerde değerler eğitimi için aynı kavramın kullanıldığını sanmak",
+      "neden": "Değer tanımının evrensel olmasından ve bazı değerlerin ortaklığından hareketle adlandırmanın da evrensel olduğu düşünülüyor.",
+      "hatirlatma": "Değerin kavramsal tanımı evrenseldir ama adlandırma değişir: ABD'de karakter eğitimi, Arap ülkelerinde ahlak eğitimi, Avustralya ve Türkiye'de değerler eğitimi kullanılır.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["deger-tanimi-ve-kapsami", "evrensel-toplumsal-deger"]
+    },
+    {
+      "id": "okul-disi-dogrudan-etki",
+      "ad": "Toplumun dünya görüşünü okul içi değerler eğitiminde doğrudan etken sanmak",
+      "neden": "Genel sosyolojik etkileşim nedeniyle toplumun felsefesinin okulu doğrudan belirleyen 4 ögeden biri olduğu sanılıyor.",
+      "hatirlatma": "Kitap okul içi 4 etmeni fiziksel yapı, sosyal yapı (sosyoekonomik düzey), idari yapı (yönetim şekli) ve okul kültürü (örtük program) olarak sayar; toplumun dünya görüşü okul dışı kalır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["okul-yapisi-ve-kultur"]
+    },
+    {
+      "id": "ders-listesi-karisikligi",
+      "ad": "Tarih dersini kitaptaki değerler eğitimi dersleri listesinde sanmak",
+      "neden": "Tarih dersinin içerik olarak değerlerle ilişkili görünmesi nedeniyle dörtlü listede yer aldığı düşünülüyor.",
+      "hatirlatma": "Kitabın UYARI kutusunda yalnızca Medya Okuryazarlığı, Sosyal Bilgiler, Vatandaşlık ve Din Kültürü ve Ahlak Bilgisi sayılır.",
+      "ilgiliAdim": 0
+    },
+    {
+      "id": "egitim-turu-karisikligi",
+      "ad": "Yaygın, örgün, informal ve formal eşleştirmesini karıştırmak",
+      "neden": "Kasıtlı olma ölçütü (formal) ile okul içi planlılık (örgün) ve okul dışı kurslar (yaygın) birbirinin yerine konuyor.",
+      "hatirlatma": "Okul dışı kurs = yaygın, okulda planlı program = örgün, farkında olmadan = informal, kasıtlı davranış değişikliği = formal.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["deger-egitimi-turleri"]
+    },
+    {
+      "id": "rekabet-ve-ozsaygi-tuzagi",
+      "ad": "Rekabetin değer kazandırdığını veya suçlamanın özsaygıdan önce geldiğini sanmak",
+      "neden": "Yarışmanın motivasyonu artırdığı ya da doğrudan eleştirinin değer öğrettiği varsayılıyor.",
+      "hatirlatma": "Kitaba göre değerler eğitiminde rekabetin ve emsallerle kıyaslamanın eğitsel değeri yoktur; öğrenciye öncelikle özsaygısını güçlendirecek destek verilmelidir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["kuresel-vatandaslik-ve-ilkeler"]
+    },
+    {
+      "id": "akim-icerik-karisikligi",
+      "ad": "Dört değerler eğitimi akımının öğretim içeriklerini karıştırmak",
+      "neden": "Karakter, vatandaşlık, ahlak ve değer gerçekleştirme akımlarında benzer erdem sözcükleri geçiyor.",
+      "hatirlatma": "Değer Gerçekleştirme = özsaygı/karar alma; Karakter = empati/cesaret/sadakat/iş ahlakı; Vatandaşlık = hak-sorumluluk/anlaşmazlık çözme; Ahlak = adalet/ahlaki bilgi-muhakeme-eğilim.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["degerler-egitimi-akimlari"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "de1-al-1",
+      "rol": "alistirma",
+      "altKavram": "deger-egitimi-turleri",
+      "soru": "I. Okulun yanında ya da dışında kurs etkinlikleri şeklinde yapılan değerler eğitimi faaliyetleridir.\nII. Okullarda yapılan planlı programlı değerler eğitimi faaliyetleridir.\nIII. Bireyin farkında olmadan değerler hakkında bilgi sahibi olmasıdır.\nIV. Değerler eğitimi vermekle bireylerde kasıtlı olarak davranış değişikliği amaçlanır.\nYukarıdaki özelliklere sahip eğitim türleri sırasıyla hangisinde doğru verilmiştir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 9, "basiliSayfa": 506, "pdfSayfa": 492 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yaygın – Örgün – İnformal – Formal" },
+        { "metin": "Formal – Yaygın – İnformal – Örgün", "yanilgi": "egitim-turu-karisikligi" },
+        { "metin": "Örgün – İnformal – Yaygın – Formal", "yanilgi": "egitim-turu-karisikligi" },
+        { "metin": "Yaygın – Formal – Örgün – İnformal", "yanilgi": "egitim-turu-karisikligi" },
+        { "metin": "İnformal – Yaygın – Formal – Örgün", "yanilgi": "egitim-turu-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitaba göre (Basılı 500): okul dışı/yanı kurslar **yaygın**, okulda planlı program **örgün**, farkında olmadan edinim **informal**, kasıtlı davranış değişikliği amacı **formal** eğitimdir."
+      ]
+    },
+    {
+      "id": "de1-al-2",
+      "rol": "alistirma",
+      "altKavram": "deger-tanimi-ve-kapsami",
+      "soru": "Aşağıda okullarda resmî öğretimi yapılan ya da okul dışı informal yollarla kazanılan alanlardan hangisi kitapta doğrudan değerler eğitimi kapsamında sayılmamıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 8, "basiliSayfa": 506, "pdfSayfa": 492 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Medya okuryazarlığı", "yanilgi": "ders-listesi-karisikligi" },
+        { "metin": "Din Kültürü ve Ahlak Bilgisi", "yanilgi": "ders-listesi-karisikligi" },
+        { "metin": "Tarih" },
+        { "metin": "Sosyal Bilgiler", "yanilgi": "ders-listesi-karisikligi" },
+        { "metin": "Vatandaşlık", "yanilgi": "ders-listesi-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kitapta (Basılı 499 UYARI) Türkiye'de değerler eğitimi kapsamında **Medya Okuryazarlığı, Sosyal Bilgiler, Vatandaşlık ve Din Kültürü ve Ahlak Bilgisi** dersleri sayılır; **Tarih** bu listede yer almaz."
+      ]
+    },
+    {
+      "id": "de1-al-3",
+      "rol": "alistirma",
+      "altKavram": "degerler-egitimi-akimlari",
+      "soru": "Kitaptaki değerler eğitimi akımları tablosuna göre; anlaşmazlıkları çözme, haklar ve sorumluluklar, tarihi ve demokratik sistemi anlama ile kültür çeşitliliğini takdir etme içerikleri hangi akım altında yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Değer Gerçekleştirme", "yanilgi": "akim-icerik-karisikligi" },
+        { "metin": "Karakter Eğitimi", "yanilgi": "akim-icerik-karisikligi" },
+        { "metin": "Vatandaşlık Eğitimi" },
+        { "metin": "Ahlak Eğitimi", "yanilgi": "akim-icerik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Haklar ve sorumluluklar, anlaşmazlıkları çözme, tarihi/demokratik sistemi anlama, kültür çeşitliliğini takdir etme ve iş birliği becerileri **Vatandaşlık Eğitimi** akımının öğretim içerikleridir."
+      ]
+    },
+    {
+      "id": "de1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "evrensel-toplumsal-deger",
+      "soru": "Değerler ve değerler eğitimi ile ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 4, "basiliSayfa": 505, "pdfSayfa": 491 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Değerler ilgili oldukları toplumsal kurum ve içerik açısından farklılaşırlar.", "yanilgi": "ortak-kavram-sanisi" },
+        { "metin": "Değerler eğitimi kapsamında vatandaşlık değerleri birçok ülkede ortaktır.", "yanilgi": "ortak-kavram-sanisi" },
+        { "metin": "Değerler eğitimi sosyal kültüre göre değişiklik gösterebilir.", "yanilgi": "ortak-kavram-sanisi" },
+        { "metin": "Bütün ülkelerde değerler eğitimi için ortak kavramlar kullanılır." },
+        { "metin": "Değerlerin kazanımında değerler eğitimi, ilgili bireylere verilen çevresel bir destektir.", "yanilgi": "ortak-kavram-sanisi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Değerin kavramsal tanımı evrensel olsa da ülkelerde kullanılan kavramlar ortak değildir: ABD'de karakter eğitimi, Arap ülkelerinde ahlak eğitimi, Avustralya ve Türkiye'de değerler eğitimi öne çıkar."
+      ]
+    },
+    {
+      "id": "de1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "okul-yapisi-ve-kultur",
+      "soru": "Kitaba göre aşağıdakilerden hangisi okulda değerler eğitimini doğrudan etkileyebilecek özelliklerden biri **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 7, "basiliSayfa": 506, "pdfSayfa": 492 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Okulun fiziksel yapısı", "yanilgi": "okul-disi-dogrudan-etki" },
+        { "metin": "Toplumun dünya görüşü" },
+        { "metin": "Öğretmenlerin sosyoekonomik özellikleri", "yanilgi": "okul-disi-dogrudan-etki" },
+        { "metin": "Okulun yönetim şekli", "yanilgi": "okul-disi-dogrudan-etki" },
+        { "metin": "Müfredat dışı örtük değerler", "yanilgi": "okul-disi-dogrudan-etki" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitap (Basılı 504), okulun fiziksel, sosyal, idari yapıları ve örtük değerlerini okul içi etmen sayar; **toplumun felsefesi ya da dünya görüşü** okulun dışında kaldığı için doğrudan etkiye sahip değildir diye belirtir."
+      ]
+    },
+    {
+      "id": "de1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "kuresel-vatandaslik-ve-ilkeler",
+      "soru": "Sınıfta arkadaşlarına söz hakkı vermeyip hep kendisi konuşmak isteyen öğrencisini 'Çok bencilsin, hep arkadaşlarının hakkını çiğniyorsun' gibi ifadelerle eleştiren bir öğretmenin, aşağıdaki etkinliklerin hangisini **öncelikli olarak** gerçekleştirmeden suçlamaya gittiği söylenebilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 506, "pdfSayfa": 492 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kişisel eğilimlerin açığa çıkarılması için fırsat eğitimi işe koşulmamıştır.", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
+        { "metin": "Olumlu ve olumsuz duygular bir arada verilerek zıt koşullanma gerçekleştirilmemiştir.", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
+        { "metin": "Aklı etik ilkelerde kullanma becerisi etkinlikleri gerçekleştirilmemiştir.", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
+        { "metin": "Öğrencinin özsaygısını güçlendirme içerikli duyuşsal eğitim çalışmaları yapılmamıştır." },
+        { "metin": "Çocuğun suçlandığı değerle ilgili görsel ya da model yaşantılar sunulmamıştır.", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kitapta (Basılı 504) 'Değerler eğitiminde, öğrencinin **öncelikli olarak özsaygısının** güçlendirilmesi gerekir' vurgusu yer alır. Suçlayıcı ifadeler yerine önce özsaygıyı güçlendiren çalışmalar yapılmalıdır."
+      ]
+    },
+    {
+      "id": "de1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "kuresel-vatandaslik-ve-ilkeler",
+      "soru": "Değerler eğitiminde öğrencilerinde sorumluluk bilinci oluşturmak isteyen bir öğretmenin aşağıdakilerden hangisini işe koşmasının eğitsel bir değeri **yoktur**?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 11, "basiliSayfa": 506, "pdfSayfa": 492 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (B) ile uyumlu; kaynak B şıkkındaki 'sorumluluk alnında' dizgi hatası 'alanında' olarak düzeltildi." },
+      "secenekler": [
+        { "metin": "Sorumluluk ile ilgili panel, münazara gibi tartışma etkinlikleri düzenleme", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
+        { "metin": "Öğrencilerin emsalleriyle sorumluluk alanında rekabet ortamları hazırlama" },
+        { "metin": "Sorumluluk içerikli çizgi filmler, belgeseller izletme", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
+        { "metin": "Öğrencilerle birlikte sorumluluk aşılayan kurallar oluşturma", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
+        { "metin": "Sınıfın düzenlenmesi ve temizlenmesiyle ilgili öğrencilere görevler verme", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitaba göre (Basılı 500) yarışma, rekabet alanı oluşturma ve emsallerle kıyaslama değerler eğitiminin ruhuyla çelişir; bu nedenle eğitsel bir değeri yoktur."
+      ]
+    },
+    {
+      "id": "de1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "kuresel-vatandaslik-ve-ilkeler",
+      "soru": "Kitaba göre aşağıdakilerden hangisi **küresel vatandaşlığın** temel değişkenleri arasında yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 504, "pdfSayfa": 490 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yalnızca yerel rekabet ortamı kurma", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
+        { "metin": "Demokratik paylaşım, iş birlikli çalışma, özerk birey olma ve çok kültürlülüğü benimseme" },
+        { "metin": "Tüm ülkelerde tek tip kavramsal adlandırma kullanma", "yanilgi": "ortak-kavram-sanisi" },
+        { "metin": "Yalnızca ahlaki değerlerle sınırlı okul dışı etkinlikler", "yanilgi": "okul-disi-dogrudan-etki" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitap (Basılı 504) küresel vatandaşlığın temel değişkenlerini **demokratik paylaşım, iş birlikli çalışma ortamları, özerk birey olabilme ve çok kültürlülüğü benimseyebilme** olarak sıralar."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "egitimin-temelleri",
+    "ad": "Eğitimin Temelleri",
+    "sira": 1,
+    "aciklama": "Eğitimin tanımı, amaçları, türleri, açık sistem yapısı ve program kavramları."
+  },
+  {
+    "id": "egitimin-islevleri",
+    "ad": "Eğitimin İşlevleri",
+    "sira": 2,
+    "aciklama": "Eğitimin açık ve gizli işlevleri ile toplumsal, ekonomik, siyasi ve bireysel işlevleri."
+  },
+  {
+    "id": "egitimde-program-gelistirme",
+    "ad": "Eğitimde Program Geliştirme",
+    "sira": 3,
+    "aciklama": "Program türleri, ögeleri, tasarım yaklaşımları, ihtiyaç belirleme ve geliştirme süreci."
+  },
+  {
+    "id": "egitimin-teorik-temelleri",
+    "ad": "Eğitimin Teorik Temelleri",
+    "sira": 4,
+    "aciklama": "Felsefi akımlar, eğitim felsefeleri ve temel kuramsal yaklaşımlar."
+  },
+  {
+    "id": "turk-egitim-tarihi",
+    "ad": "Türk Eğitim Tarihi",
+    "sira": 5,
+    "aciklama": "İslamiyet öncesi, Selçuklu, Osmanlı ve Cumhuriyet dönemi eğitim sistemi ve reformlar."
+  },
+  {
+    "id": "egitimin-toplumsal-temelleri",
+    "ad": "Eğitimin Toplumsal Temelleri",
+    "sira": 6,
+    "aciklama": "Kültür, sosyalleşme, toplumsal hareketlilik, değişim ve toplumsal kurumlar."
+  },
+  {
+    "id": "ogretim-yontem-ve-teknikleri",
+    "ad": "Öğretim Yöntem ve Teknikleri",
+    "sira": 7,
+    "aciklama": "Öğretim ilkeleri, stratejiler, yöntemler, teknikler, modeller, materyal ve teknolojiler."
+  },
+  {
+    "id": "olcme-ve-degerlendirme",
+    "ad": "Ölçme ve Değerlendirme",
+    "sira": 8,
+    "aciklama": "Ölçme ve ölçek türleri, değerlendirme, hata-güvenirlik-geçerlik, araçlar ve temel istatistik."
+  },
+  {
+    "id": "gelisim-psikolojisi",
+    "ad": "Gelişim Psikolojisi",
+    "sira": 9,
+    "aciklama": "Gelişim ilkeleri, bilişsel-dil gelişimi, ahlak gelişimi, kişilik kuramları ve savunma mekanizmaları."
+  },
+  {
+    "id": "ogrenme-psikolojisi",
+    "ad": "Öğrenme Psikolojisi",
+    "sira": 10,
+    "aciklama": "Öğrenmenin temel kavramları, davranışçı, bilişsel ve sosyal öğrenme kuramları."
+  },
+  {
+    "id": "rehberlik-ve-ozel-egitim",
+    "ad": "Rehberlik ve Özel Eğitim",
+    "sira": 11,
+    "aciklama": "Rehberlik ilkeleri, hizmet alanları, bireyi tanıma teknikleri ve özel eğitim."
+  },
+  {
+    "id": "degerler-egitimi",
+    "ad": "Değerler Eğitimi",
+    "sira": 12,
+    "aciklama": "Değer kavramı, sınıflamalar, değerler eğitimi yaklaşımları ve uygulamaları."
+  },
+  {
+    "id": "egitim-ve-ogretimde-etik",
+    "ad": "Eğitim ve Öğretimde Etik",
+    "sira": 13,
+    "aciklama": "Etik-ahlak ayrımı, etik kuramlar, öğretmenlik meslek etiği ve okul yönetiminde etik."
+  }
+]

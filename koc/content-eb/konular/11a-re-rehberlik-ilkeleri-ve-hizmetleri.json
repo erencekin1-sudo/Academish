@@ -1,0 +1,390 @@
+{
+  "id": "re-rehberlik-ilkeleri-ve-hizmetleri",
+  "dersId": "rehberlik-ve-ozel-egitim",
+  "sira": 1,
+  "ad": "Rehberliğin Temelleri, İlkeleri, Modelleri ve Hizmetleri",
+  "onkosullar": [],
+  "ozet": "Çağdaş örgün eğitim; öğretim, yönetim ve öğrenci kişilik hizmetlerinden (ÖKH) oluşur. PDR hizmetlerinin 9 alt alanının merkezinde psikolojik danışma bulunur.\nRehberliğin birincil amacı kendini tanıma, ikincil amacı çevre imkanlarını tanıma, nihai amacı kendini gerçekleştirmedir; amaç ve ilkeler değişmez, içerik ihtiyaca göre değişir.\n2006-2007'den itibaren uygulanan Kapsamlı PDR programı dört süreçten oluşur: grup rehberliği, bireysel planlama, müdahale hizmetleri ve sistem desteği.\nRehberlik işlevlerine göre yediye (ayarlayıcı, tamamlayıcı, yöneltici, önleyici, geliştirici, uyum sağlayıcı, kriz yönelimli/iyileştirici), problem alanlarına göre üçe (mesleki, eğitsel, kişisel-sosyal) ayrılır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "487-491", "pdfSayfa": "475-479" },
+    { "kod": "KITAP", "basiliSayfa": "494-495", "pdfSayfa": "482-483" }
+  ],
+  "kavramlar": [
+    {
+      "id": "ogrenci-kisilik-hizmetleri",
+      "ad": "Öğrenci Kişilik Hizmetleri (ÖKH)",
+      "tanim": "Çağdaş eğitim anlayışında öğretim ve yönetimin yanında yer alan; sağlık, sosyal yardım, sosyal-kültürel, özel yetiştirme, özel eğitim ve PDR hizmetlerinden oluşan bütüncül destek alanıdır.",
+      "karisir": ["rehberlik-ilkeleri"]
+    },
+    {
+      "id": "rehberlik-ilkeleri",
+      "ad": "Rehberliğin Amaçları ve İlkeleri",
+      "tanim": "Gönüllülük, gizlilik, bireysel farklılıklara saygı, esneklik, toplumsal sorumluluk, demokratik-insancıl anlayış, öğrenci merkezlilik, süreklilik, eğitimin parçası olma ve herkesle işbirliğini esas alan değişmez ilkelerdir.",
+      "karisir": ["ogrenci-kisilik-hizmetleri", "psikolojik-danisma-kuramlari"]
+    },
+    {
+      "id": "psikolojik-danisma-kuramlari",
+      "ad": "Rehberlik Modelleri ve Danışma Kuramları",
+      "tanim": "Parsons, Brewer, Klinik, Karar Verme ve Gelişimsel rehberlik modelleri ile Hümanistik, Davranışçı, Psikanalitik, Bilişsel, Akılcı-Rasyonel (ABCDE) ve Gestalt danışma yaklaşımlarını kapsar.",
+      "karisir": ["rehberlik-ilkeleri"]
+    },
+    {
+      "id": "kapsamli-pdr",
+      "ad": "Kapsamlı PDR Programı",
+      "tanim": "Gelişimsel rehberlik modelinin uygulamaya dönük yüzü olarak 2006-2007'de MEB'de başlatılan; grup rehberliği, bireysel planlama, müdahale hizmetleri ve sistem desteğinden oluşan ardışık-esnek programdır.",
+      "karisir": ["rehberlik-islevleri"]
+    },
+    {
+      "id": "rehberlik-islevleri",
+      "ad": "İşlevlerine Göre Rehberlik",
+      "tanim": "Ayarlayıcı, tamamlayıcı, yöneltici, önleyici, geliştirici, uyum sağlayıcı ve kriz yönelimli (iyileştirici-düzeltici) olmak üzere rehberlik hizmetlerinin amaca ve duruma göre aldığı işlevlerdir.",
+      "karisir": ["kapsamli-pdr", "problem-alanlari"]
+    },
+    {
+      "id": "problem-alanlari",
+      "ad": "Problem (Konu) Alanlarına Göre Rehberlik",
+      "tanim": "Rehberliğin mesleki (meslek fikri, çalışma tutumu), eğitsel (okula uyum, güdülenme, ders/alan seçimi, sınav kaygısı) ve kişisel-sosyal (kendini kabul, özgüven, benlik kavramı, sosyalleşme) alanlarıdır.",
+      "karisir": ["rehberlik-islevleri"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Çağdaş Eğitim Anlayışı ve Öğrenci Kişilik Hizmetleri",
+      "metin": "Klasik eğitim anlayışı yalnızca öğretim ve yönetimden oluşurken **çağdaş örgün eğitim**, bunlara **Öğrenci Kişilik Hizmetleri (ÖKH)** boyutunu ekler. Amaç bireyin bir bütün halinde gelişmesi ve kendini gerçekleştirmesidir; birey hem kendisi hem de toplum için yetiştirilir.\n**PDR'nin 9 alt hizmeti:** Psikolojik danışma, bireyi tanıma, bilgi toplama ve yayma, yönlendirme ve yerleştirme, oryantasyon, müşavirlik (konsültasyon), araştırma ve değerlendirme, izleme, çevre ve veliyle ilişkiler.",
+      "tablo": {
+        "basliklar": ["ÖKH Alanı", "Temel Kapsam"],
+        "satirlar": [
+          ["Sağlık Hizmetleri", "Öğrencilerin sağlığını korumaya yönelik her türlü hizmet"],
+          ["Sosyal Yardım Hizmetleri", "Burs, kredi, beslenme ve okula ulaşım kolaylıkları"],
+          ["Sosyal ve Kültürel Hizmetler", "Sportif, sanatsal ve kültürel etkinliklerin planlanması ve yürütülmesi"],
+          ["Özel Yetiştirme Hizmetleri", "Öğrenim başarısını destekleme, özel yetenekleri ortaya çıkarma"],
+          ["Özel Eğitim Hizmetleri", "Normal eğitimden yararlanamayan engelli ve üstün yetenekli öğrencilere hizmet"],
+          ["Rehberlik ve Psikolojik Danışma", "Kendini ve çevreyi tanıma, potansiyeli kullanma odaklı profesyonel yardım"]
+        ]
+      },
+      "uyari": "9 PDR hizmet alanının merkezinde **psikolojik danışma** yer alır. **Müşavirlik (konsültasyon)** uzmanların öğrenci dışındaki kişilerle (aile, öğretmen, idare) işbirliği yapması; **oryantasyon** ise okula yeni başlayanlara okulu ve olanaklarını tanıtmasıdır."
+    },
+    {
+      "baslik": "Rehberliğin Amaçları, İlkeleri ve Ortaya Çıkış Faktörleri",
+      "metin": "Rehberliğin **birincil amacı** bireyin kendini tanıması, **ikincil amacı** çevre imkanlarını tanıması, **nihai (asıl) amacı** ise tam olarak kendini gerçekleştirmesidir.\n**10 temel ilke:** (1) Gönüllülük, (2) Gizlilik, (3) Bireysel farklılıklara saygı, (4) İhtiyaca dönüklük ve esneklik, (5) Toplumsal sorumluluk, (6) İnsan haklarına dayalı demokratik-insancıl anlayış, (7) Öğrenci merkezlilik, (8) Süreklilik, (9) Eğitimin ayrılmaz parçası olma, (10) Öğrenciyle ilgili herkesin ortak anlayış ve işbirliği içinde çalışması.",
+      "tablo": {
+        "basliklar": ["Faktör Türü", "Kitapta Belirtilen Etkenler"],
+        "satirlar": [
+          ["Sosyo-Kültürel ve Ekonomik", "Hızlı değişimler ve uyum güçlüğü, çekirdek-modern aileye geçiş, nitelikli insan gücü ihtiyacı, göç, savaş"],
+          ["Felsefi", "Demokratik fikir ve düşüncelerin gelişmesi, demokrasinin eğitime etkisi"],
+          ["Psikolojik", "Bireysel farklılıklara verilen önemin artması, psikometrideki değişmeler"]
+        ]
+      },
+      "uyari": "Rehberliğin amacı ve ilkeleri değişmez; içerik ve konuları bölgenin ve okulun ihtiyaçlarına göre değişebilir. Not: s. 488'deki gizlilik örnek sorusu (cevap anahtarı A) hayati tehlike (E) ve izin (D) istisnalarıyla çelişki içerdiği için doğrulanmamış olarak işaretlenmiştir."
+    },
+    {
+      "baslik": "Rehberlik Modelleri ve Psikolojik Danışma Kuramları",
+      "metin": "Kitap beş rehberlik modeli sıralar: **Parsons** (bireyi ve mesleği tanı, uygun meslekle buluştur), **Eğitimle Kaynaştırılmış / Brewer** (bilgi verme ve ders olarak okutma; eğitimdeki ilk model), **Klinik / Özellik-Faktör** (Parsons'tan esinlenmiş, uzman baskın), **Karar Vermeye Yardım Süreci** ve **Gelişimsel / Kapsamlı Model** (kalıtım-çevre, gelişim dönem ve görevleri esas).",
+      "tablo": {
+        "basliklar": ["Danışma Kuramı", "Temsilci(ler)", "Temel İlke / Teknik"],
+        "satirlar": [
+          ["Hümanistik (Danışandan Hız Alan)", "Maslow, C. Rogers", "Koşulsuz kabul, saygı, empati, tutarlılık"],
+          ["Davranışçı", "Pavlov, Skinner", "Çevresel koşullar, pekiştireçler, öğrenme yaşantıları"],
+          ["Psikanalitik", "Sigmund Freud", "Bilinç dışı dürtü, bastırılmış duygular; serbest çağrışım, rüya analizi"],
+          ["Bilişsel", "J. Piaget (kitap ifadesi)", "Bilişsel süreçler ve şemaların değişimi"],
+          ["Akılcı-Rasyonel", "Ellis", "Yanlış düşünceler ve inançlar; **ABCDE** tekniği"],
+          ["Gestalt", "F. Perls", "Bütüncül algı; **boş sandalye** tekniği"]
+        ]
+      },
+      "uyari": "Kitap tablosunda Maslow adı 'Maslov' yazılmıştır. Ayrıca bilişsel danışma yaklaşımının temsilcisi kitapta 'J. Piaget' olarak verilmiştir (klinik bilişsel danışmada genellikle Beck öne çıkar)."
+    },
+    {
+      "baslik": "Kapsamlı PDR Programı ve Süreçleri",
+      "metin": "İyileştirici, kriz yönelimli, önleyici ve gelişimsel yaklaşımların bütünleştirilmesiyle **2006-2007** eğitim döneminden itibaren MEB'de uygulanmaya başlanmıştır. Gelişimsel rehberlik modelinin uygulamaya dönük yüzüdür; tüm öğrencilere yöneliktir, ardışık ve esnek bir müfredata sahiptir ve danışman rolünden çok program içeriğine odaklanır.\nSınıf etkinliklerinden **sınıf rehber öğretmenleri** (çerçeveyle sınırlı), uzmanlık gerektiren uygulamalardan **psikolojik danışmanlar** sorumludur; etkinlik sırası uzman onayı olmadan değiştirilmez.",
+      "tablo": {
+        "basliklar": ["Kapsamlı PDR Süreci", "Özelliği ve Sorumlusu"],
+        "satirlar": [
+          ["Grup Rehberliği", "Anaokulundan ortaöğretim sonuna ardışık-gelişimsel grup etkinlikleri (sınıf rehber öğretmeni)"],
+          ["Bireysel Planlama", "Kendini tanıma, plan yapma, bilgi verme, yerleştirme, izleme (aile ve personel katılımıyla)"],
+          ["Müdahale Hizmetleri", "Acil ihtiyaçlar ve problemler; bireysel/grupla psikolojik danışma, konsültasyon, akran desteği"],
+          ["Sistem Desteği", "Rehber öğretmenin donanımını geliştirmek için sistem desteği alması"]
+        ]
+      },
+      "uyari": "Kapsamlı PDR programı okul rehberlik ve psikolojik danışma programının tamamı değil, sadece bu programın bir parçasıdır."
+    },
+    {
+      "baslik": "İşlevlerine, Problem Alanlarına ve Kademelere Göre Rehberlik",
+      "metin": "Rehberlik işlevleri yedi başlıkta toplanır: **ayarlayıcılık** (programı gelişime göre planlama), **tamamlayıcılık** (rehberliği derste buluşturma, gelişim psikolojisinden yararlanma), **yönelticilik** (karar verme ve yönlendirme için bilgilendirme), **önleyicilik** (olası uyum sorunlarına tedbir), **geliştiricilik** (gelişim dönemine özgü nitelikleri destekleme), **uyum sağlayıcılık** (yeni ortama oryantasyon) ve **kriz yönelimli (iyileştirici-düzeltici)** (kritik sorunlara odaklanma).\n**Öğretim kademelerine göre:** Okul öncesinde oyun/grup ve temel ihtiyaçlar; ilköğretimde kişilik ve ayrışmaya başlayan ilgi-yetenekler; ortaöğretimde ergenlik, gelişimsel rehberlik ve aile-akran işbirliği; yükseköğretimde (18-22 yaş) mesleki derinleşme ve 1982 sonrası kurulan **Mediko sosyal, Sağlık, Kültürel ve Spor İşleri Dairesi** öne çıkar.",
+      "tablo": {
+        "basliklar": ["Problem Alanı", "Odak Noktaları"],
+        "satirlar": [
+          ["Mesleki", "Meslek fikrinin oluşması, iş yapma ve üretmeye ilişkin olumlu tutumlar"],
+          ["Eğitsel", "Okula uyum, öğrenmeye güdülenme, başarı becerileri, alan/ders seçimi, sınav kaygısı"],
+          ["Kişisel-Sosyal", "Kendini kabul, özgüven, olumlu benlik kavramı, sosyalleşme"]
+        ]
+      },
+      "ornek": "Eczacı olmak isteyen lise 2. sınıf öğrencisine **alan ve ders seçimi** konusunda yardım etmek, 'eczacı' sözcüğüne rağmen mesleki değil **eğitsel** problem alanına girer."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Matematik öğretmeni soyut kavramları anlatmakta zorlandığını danışmana sorduğunda, danışmanın öğrencilerin gelişim özelliklerine göre somut örneklerle anlatmasını önermesi hangi işlevdir?",
+      "adimlar": [
+        "Orada acil bir kriz veya yeni ortama alışma durumu var mı? Hayır.",
+        "Danışman, gelişim psikolojisi bilgisinden yararlanarak öğretmenin dersi daha etkili işlemesine katkı sağlıyor.",
+        "Kitaptaki tanıma göre 'rehberliği derste öğrenciyle buluşturmak ve gelişim psikolojisinden yararlanmak' **tamamlayıcı rehberlik** işlevidir."
+      ],
+      "cevap": "Tamamlayıcı işlev"
+    },
+    {
+      "soru": "Bir okulda şiddet, zorbalık ve depresyon konularında lise son sınıf öğrencilerine konferans salonunda bilgilendirme toplantısı yapılması hangi rehberlik türüdür?",
+      "adimlar": [
+        "Kişisel duygusal tedavi amaçlı derinlemesine bir oturum mu? Hayır, bilgilendirme toplantısıdır.",
+        "Kalabalık bir öğrenci grubuna yönelik yapılandırılmış bilgi ve farkındalık etkinliğidir.",
+        "Bu nedenle grupla psikolojik danışma değil **grupla rehberlik**tir."
+      ],
+      "cevap": "Grupla rehberlik"
+    }
+  ],
+  "ipuclari": [
+    "Problem alanı sorularında meslek adı geçse bile yardımın yönüne bak: **alan/ders seçimi veya sınav kaygısı** ise **eğitsel**, **mesleğe yönelme/iş tutumu** ise **mesleki**, **özgüven/benlik algısı** ise **kişisel-sosyal**dir.",
+    "**Grupla rehberlik** bilgilendirici ve geniştir (konferans, sınıf etkinliği); **grupla psikolojik danışma** ise öfke kontrolü, iletişim ve sosyal beceri gibi duygusal/kişilerarası sorunları olan küçük gruplara yöneliktir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "hizmet-turu-karisikligi",
+      "ad": "ÖKH veya PDR alt hizmetlerini birbirine karıştırmak",
+      "neden": "Müşavirlik (konsültasyon), oryantasyon, bilgi toplama-yayma veya grupla rehberlik ile grupla psikolojik danışmanın hedef kitle ve amaçları karıştırılıyor.",
+      "hatirlatma": "Müşavirlik öğrenci dışındakilerle işbirliğidir; oryantasyon yeni ortamı tanıtmadır; grupla psikolojik danışma duyuşsal/ilişkisel sorunlara odaklanır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["ogrenci-kisilik-hizmetleri"]
+    },
+    {
+      "id": "ilke-sinir-yanilgisi",
+      "ad": "Rehberlik ilkelerini yanlış yorumlamak",
+      "neden": "Gönüllülük, gizlilik, özerklik ve herkesle işbirliği ilkelerinin somut okul durumlarındaki karşılıkları birbirine karışıyor.",
+      "hatirlatma": "Öğrencinin sorunu kendisinin çözmesi için cesaretlendirilmesi **özerklik**, servis şoförü/aile/öğretmen gibi paydaşlarla ortak adım atılması **işbirliği** ilkesidir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["rehberlik-ilkeleri"]
+    },
+    {
+      "id": "kuram-model-karisikligi",
+      "ad": "Rehberlik modelleri ile psikolojik danışma kuramlarını karıştırmak",
+      "neden": "Hümanistik, Akılcı-Rasyonel, Gestalt gibi danışma yaklaşımlarının teknikleri ve temsilcileri karıştırılıyor.",
+      "hatirlatma": "ABCDE = Ellis (Akılcı-Rasyonel); boş sandalye = Perls (Gestalt); koşulsuz kabul/empati/tutarlılık = Rogers-Maslow (Hümanistik).",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["psikolojik-danisma-kuramlari"]
+    },
+    {
+      "id": "pdr-surec-karisikligi",
+      "ad": "Kapsamlı PDR süreçlerini ve sorumluluklarını karıştırmak",
+      "neden": "Grup rehberliği, bireysel planlama, müdahale hizmetleri ve sistem desteğinin kime yönelik olduğu ayırt edilemiyor.",
+      "hatirlatma": "Sınıf rehber öğretmeni grup rehberliği etkinliklerini yürütür; uzmanlık gerektiren müdahale uygulamaları psikolojik danışmana aittir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["kapsamli-pdr"]
+    },
+    {
+      "id": "islev-karisikligi",
+      "ad": "Rehberlik işlevlerini karıştırmak",
+      "neden": "Tamamlayıcı, yöneltici, ayarlayıcı, önleyici, uyum sağlayıcı ve krize müdahale işlevlerinin ayırt edici anahtarları karışıyor.",
+      "hatirlatma": "Derste gelişim bilgisiyle destek = Tamamlayıcı; alan/ders yönlendirmesi = Yöneltici; ani şiddet/panik = Krize müdahale; yeni ortama alışma = Uyum sağlayıcı.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["rehberlik-islevleri"]
+    },
+    {
+      "id": "problem-alani-karisikligi",
+      "ad": "Problem alanlarını (eğitsel, mesleki, kişisel-sosyal) karıştırmak",
+      "neden": "Soru kökündeki 'eczacı' gibi meslek sözcüklerine ya da sınav kaygısındaki duygu vurgusuna bakarak yanlış alan seçiliyor.",
+      "hatirlatma": "Alan/ders seçimi ve sınav kaygısı = Eğitsel; benlik değeri ve özgüven = Kişisel-Sosyal; meslek fikri ve çalışma tutumu = Mesleki.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["problem-alanlari"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "re1-al-1",
+      "rol": "alistirma",
+      "altKavram": "problem-alanlari",
+      "soru": "Gelecekte eczacı olmayı hedefleyen 10. sınıf öğrencisine **alan ve ders seçimi** konusunda destek verilmesi rehberliğin hangi problem alanıyla ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 491, "pdfSayfa": 479 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 491 örnek soru cevabı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitsel" },
+        { "metin": "Mesleki", "yanilgi": "problem-alani-karisikligi" },
+        { "metin": "Kişisel-Sosyal", "yanilgi": "problem-alani-karisikligi" },
+        { "metin": "Müşavirlik", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Araştırma ve değerlendirme", "yanilgi": "hizmet-turu-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kökte meslek adı ('eczacı') geçse de yapılan rehberlik doğrudan **alan ve ders seçimine** yöneliktir.",
+        "Bu nedenle hizmet **eğitsel** problem alanının konusudur."
+      ]
+    },
+    {
+      "id": "re1-al-2",
+      "rol": "alistirma",
+      "altKavram": "rehberlik-islevleri",
+      "soru": "Soyut kavramları anlatmakta zorlandığını belirten bir matematik öğretmenine, psikolojik danışmanın bu yaş düzeyindeki öğrenciler için somut örnekler kullanmasını önermesi ve başarının artması rehberliğin hangi işlevidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 1, "basiliSayfa": 494, "pdfSayfa": 482 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Önleyici", "yanilgi": "islev-karisikligi" },
+        { "metin": "Uyum sağlayıcı", "yanilgi": "islev-karisikligi" },
+        { "metin": "Tamamlayıcı" },
+        { "metin": "Geliştirici", "yanilgi": "islev-karisikligi" },
+        { "metin": "İyileştirici", "yanilgi": "islev-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Rehberliğin derste öğrenciyle buluşması ve eğitim hedeflerine ulaşmak için gelişim psikolojisi bilgisinden yararlanılması **tamamlayıcı rehberlik** işlevidir."
+      ]
+    },
+    {
+      "id": "re1-al-3",
+      "rol": "alistirma",
+      "altKavram": "rehberlik-ilkeleri",
+      "soru": "Öğrencilerin argo konuşmalarının servis araçlarında dinletilen müzikten kaynaklandığını belirleyen okul rehber öğretmeninin, servis şoförleriyle görüşerek yaşa uygun müzik dinletilmesini istemesi hangi ilkeyle ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 9, "basiliSayfa": 495, "pdfSayfa": 483 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Özerklik ilkesi", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "Öğrenciyi merkeze alma", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "İnsana saygı", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "Bilgilendirme yoluyla özgür karar verme", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "Öğrenciyle ilgili herkesle işbirliği içinde ortak çalışma esastır." }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Servis şoförleri de öğrencinin çevresindeki paydaşlardandır; sorun çözümü için onlarla ortak hareket edilmesi **herkesle işbirliği** ilkesinin gereğidir."
+      ]
+    },
+    {
+      "id": "re1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "rehberlik-islevleri",
+      "soru": "Bir velinin ders sırasında sınıfa girip öğretmene bıçakla saldırmasına tanık olan ve panik yaşayan öğrencilere psikolojik danışmanın sunacağı yardım rehberliğin hangi işlevidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 2, "basiliSayfa": 494, "pdfSayfa": 482 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İyileştirici", "yanilgi": "islev-karisikligi" },
+        { "metin": "Önleyici", "yanilgi": "islev-karisikligi" },
+        { "metin": "Ayarlayıcı", "yanilgi": "islev-karisikligi" },
+        { "metin": "Krize müdahale" },
+        { "metin": "Tamamlayıcı", "yanilgi": "islev-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Beklenmedik ve kritik bir şiddet olayının ardından akut panik yaşayan öğrencilere hemen verilen destek **krize müdahale** işlevidir."
+      ]
+    },
+    {
+      "id": "re1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "problem-alanlari",
+      "soru": "Veli toplantısında öğretmenlerinin kendisi hakkında olumsuz konuştuğunu duyan bir ortaokul öğrencisinin 'ben başarılı biri değilmişim, iyi bir insan olamayacağım' demesi rehberliğin hangi problem alanıyla ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 3, "basiliSayfa": 494, "pdfSayfa": 482 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kişisel-Sosyal" },
+        { "metin": "Mesleki", "yanilgi": "problem-alani-karisikligi" },
+        { "metin": "Eğitsel", "yanilgi": "problem-alani-karisikligi" },
+        { "metin": "Tamamlayıcı", "yanilgi": "islev-karisikligi" },
+        { "metin": "Çare bulucu", "yanilgi": "islev-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Öğrencinin kendilik değerini sorgulaması, kendini kabul ve olumlu benlik kavramı oluşturması **kişisel-sosyal** problem alanına girer."
+      ]
+    },
+    {
+      "id": "re1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "problem-alanlari",
+      "soru": "Derslerde başarılı olduğu hâlde özellikle sayısal sınavlarda heyecanlanıp bildiklerini yanlış yapan bir öğrencinin sınav kaygısını azaltmaya yönelik yardım hangi problem alanına daha uygundur?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 4, "basiliSayfa": 494, "pdfSayfa": 482 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kişisel-Sosyal", "yanilgi": "problem-alani-karisikligi" },
+        { "metin": "Eğitsel" },
+        { "metin": "Mesleki", "yanilgi": "problem-alani-karisikligi" },
+        { "metin": "Tamamlayıcı", "yanilgi": "islev-karisikligi" },
+        { "metin": "İyileştirici", "yanilgi": "islev-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Sınav sırasındaki kaygının doğrudan akademik başarıyı düşürmesi nedeniyle destek **eğitsel** problem alanı kapsamında değerlendirilir."
+      ]
+    },
+    {
+      "id": "re1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "kapsamli-pdr",
+      "soru": "Lise son sınıf öğrencilerini konferans salonuna toplayan psikolojik danışmanın şiddet, zorbalık ve depresyon gibi konular hakkında bilgilendirme toplantısı yapması hangi rehberlik türüne örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 5, "basiliSayfa": 494, "pdfSayfa": 482 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Grupla psikolojik danışma", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Bilgi toplama ve yayma", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Konsültasyon", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Grupla rehberlik" },
+        { "metin": "Eğitsel rehberlik", "yanilgi": "problem-alani-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Geniş bir öğrenci grubuna yönelik önleyici ve bilgilendirici toplantı **grupla rehberlik** çalışmasıdır."
+      ]
+    },
+    {
+      "id": "re1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "ogrenci-kisilik-hizmetleri",
+      "soru": "Arkadaşlarıyla iletişim sorunu yaşayan, öfkesini kontrol edemeyen, içe kapanık ve sosyal becerisi zayıf olan öğrenciler için öncelikle hangi rehberlik hizmeti verilmelidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 7, "basiliSayfa": 495, "pdfSayfa": 483 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Grup rehberliği", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Bireysel psikolojik danışma", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Grupla psikolojik danışma" },
+        { "metin": "Bireysel rehberlik", "yanilgi": "hizmet-turu-karisikligi" },
+        { "metin": "Yönlendirici rehberlik", "yanilgi": "islev-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Benzer kişilerarası iletişim ve öfke kontrolü güçlüğü yaşayan birden çok öğrenciye etkileşimli ve terapötik ortam sunan hizmet **grupla psikolojik danışma**dır."
+      ]
+    },
+    {
+      "id": "re1-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "rehberlik-ilkeleri",
+      "soru": "Dersini anlamadığı için öğretmeniyle kendi yerine rehber öğretmenin konuşmasını isteyen bir lise öğrencisinin, kısa süreli görüşmeyle cesaretlendirilerek sorunu kendisinin konuşması için desteklenmesi hangi ilkeyle ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 8, "basiliSayfa": 495, "pdfSayfa": 483 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 495 cevap anahtarı (D) ile uyumlu; not: s. 488 ilkeler listesinde özerklik ayrı madde olarak yazılmamıştır." },
+      "secenekler": [
+        { "metin": "Öğrenciyle ilgili herkesle işbirliği içinde çalışılmalıdır.", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "Rehberlik hizmetlerinde gönüllülük esastır.", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "Öğrenci kendi kararını kendisi vermelidir.", "yanilgi": "ilke-sinir-yanilgisi" },
+        { "metin": "Rehberlikte özerklik esastır." },
+        { "metin": "Eğitimin merkezinde öğrenci bulunmalıdır.", "yanilgi": "ilke-sinir-yanilgisi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Öğrencinin kendi adına sorumluluk alıp çözüm sürecini bizzat yürütmesini desteklemek **özerklik** ilkesidir."
+      ]
+    },
+    {
+      "id": "re1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "rehberlik-ilkeleri",
+      "soru": "KITAP s. 488 Örnek Soru — Rehberliğin gizlilik ilkesine ilişkin doğru ifade sorusu.",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 488, "pdfSayfa": 476 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kitap cevap anahtarı A şıkkını doğru kabul etmesine karşın hayati tehlike/öz kıyım (E) ve öğrencinin izni (D) gizliliğin standart istisnalarıdır. Ayrıca B'de 'Öğrerci' dizgi hatası ve C'de istismar bildirim yükümlülüğüne aykırı ifade bulunduğundan çelişkilidir."
+    },
+    {
+      "id": "re1-unv-2",
+      "rol": "konuTesti",
+      "altKavram": "psikolojik-danisma-kuramlari",
+      "soru": "KITAP s. 495 KT Soru 10 — 'Başkası olma kendin ol' sözünün danışandan hız alan kuramdaki iletişim ilkesi.",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 495, "pdfSayfa": 483 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Cevap anahtarı A (Saydamlık) vermektedir; ancak s. 489 tablosunda 'Saydamlık' geçmez (Koşulsuz Kabul, Saygı, Empati, Tutarlılık geçer) ve Türk PDR literatüründe Saydamlık (A) ile Bağdaşım (C) sıklıkla aynı kavramın (congruence/genuineness) karşılığı olarak kullanıldığı için şık çakışması vardır."
+    }
+  ]
+}

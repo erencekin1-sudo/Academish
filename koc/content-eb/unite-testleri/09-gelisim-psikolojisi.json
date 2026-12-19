@@ -1,0 +1,188 @@
+{
+  "id": "ut-gelisim-psikolojisi",
+  "dersId": "gelisim-psikolojisi",
+  "ad": "Gelişim Psikolojisi — Ünite Sonu Testi",
+  "aciklama": "Gelişim ilkeleri, bilişsel-dil gelişimi, ahlak gelişimi, Freud/Erikson ve savunma mekanizmalarından derlenmiş 10 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-gp-1",
+      "konuId": "gp-temel-kavramlar-ilkeler",
+      "altKavram": "olgunlasma",
+      "soru": "Bir çocuğun 10 aylıkken henüz desteksiz yürüyememesi, sinir-kas sistemi yeterli düzeye ulaşmadığı için gerçekleşiyorsa bu hangi kavramla açıklanır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 435, "pdfSayfa": 427 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Olgunlaşma eksikliği" },
+        { "metin": "Yalnızca büyüme eksikliği", "yanilgi": "buyume-olgunlasma" },
+        { "metin": "Öğrenme yaşantısı eksikliği", "yanilgi": "olgunlasma-hazirbulunusluk" },
+        { "metin": "Kuşak etkisi", "yanilgi": "yonelim-ilkeleri" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yürüme gibi temel biyolojik becerilerde ön koşul sinir-kas sisteminin **olgunlaşma**sıdır."
+      ]
+    },
+    {
+      "id": "ut-gp-2",
+      "konuId": "gp-temel-kavramlar-ilkeler",
+      "altKavram": "buyume",
+      "soru": "Bir çocuğun önce omuz ve kol hareketlerini, sonra parmak ucu ince hareketlerini kontrol etmesi hangi ilkeye örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 439, "pdfSayfa": 431 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Gelişim genelden özele ilerler." },
+        { "metin": "Gelişim baştan ayağadır.", "yanilgi": "yonelim-ilkeleri" },
+        { "metin": "Gelişim nöbetleşe ilerler.", "yanilgi": "yonelim-ilkeleri" },
+        { "metin": "Gelişim yalnızca büyümedir.", "yanilgi": "buyume-olgunlasma" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Büyük kas (genel) kontrolden küçük kas (özel) kontrole geçiş **genelden özele** ilkesidir."
+      ]
+    },
+    {
+      "id": "ut-gp-3",
+      "konuId": "gp-bilissel-ve-dil-gelisimi",
+      "altKavram": "nesne-surekliligi",
+      "soru": "Görüş alanından çıkan bir oyuncağı örttüğümüzde bebeğin örtüyü kaldırıp oyuncağı araması hangi kazanımdır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 443, "pdfSayfa": 435 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Nesne sürekliliği" },
+        { "metin": "Korunum", "yanilgi": "piaget-donem-karisikligi" },
+        { "metin": "Tersine çevirme", "yanilgi": "piaget-donem-karisikligi" },
+        { "metin": "Özümseme", "yanilgi": "ozumseme-uyumsama-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Duyusal motor dönemde (8–18 ay) kazanılan bu bellek başlangıcı **nesne sürekliliği**dir."
+      ]
+    },
+    {
+      "id": "ut-gp-4",
+      "konuId": "gp-bilissel-ve-dil-gelisimi",
+      "altKavram": "zpd-iskele",
+      "soru": "Vygotsky'de yetişkinin başlangıçta yoğun destek verip çocuk beceriyi kazandıkça desteği kademeli azaltmasına ne ad verilir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 449, "pdfSayfa": 441 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yapı iskelesi (iskele yöntemi)" },
+        { "metin": "Özümseme", "yanilgi": "ozumseme-uyumsama-karisikligi" },
+        { "metin": "Benmerkezci konuşma", "yanilgi": "dil-kavram-karisikligi" },
+        { "metin": "Dekalaj", "yanilgi": "piaget-donem-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kademeli destek çekme yöntemi Vygotsky'nin **yapı iskelesi** kavramıdır."
+      ]
+    },
+    {
+      "id": "ut-gp-5",
+      "konuId": "gp-bilissel-ve-dil-gelisimi",
+      "altKavram": "icsel-konusma",
+      "soru": "Çocuğun 'çok yüksek sesli konuştuğu için yağmur yağdı' gibi neden-sonuç bağı kopuk iki cümleyi bağlaçla yan yana getirmesi hangi kavramdır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 467, "pdfSayfa": 459 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 461 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bitiştirme (juxtaposition)" },
+        { "metin": "Sözel senkretizm", "yanilgi": "dil-kavram-karisikligi" },
+        { "metin": "Yansıtıcı dil", "yanilgi": "dil-kavram-karisikligi" },
+        { "metin": "İçsel konuşma", "yanilgi": "dil-kavram-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Neden-sonuç ilişkisi kurmadan ifadeleri kopuk/ters biçimde bağlaçla yan yana getirmek **bitiştirme**dir."
+      ]
+    },
+    {
+      "id": "ut-gp-6",
+      "konuId": "gp-ahlak-gelisimi",
+      "altKavram": "gelenek-oncesi",
+      "soru": "Öğretmen sınıfta değilken kuralları bozan, ancak öğretmen varken 'ceza almamak için' sessiz oturan öğrenci Kohlberg'de hangi evrededir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 451, "pdfSayfa": 443 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "İtaat ve ceza" },
+        { "metin": "Yasa ve düzen", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "İyi çocuk olma", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "Sosyal sözleşme", "yanilgi": "bes-alti-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Otorite yokken kuralı çiğneyip yalnızca cezadan kaçmak için uymak **1. evre itaat ve ceza**dır."
+      ]
+    },
+    {
+      "id": "ut-gp-7",
+      "konuId": "gp-ahlak-gelisimi",
+      "altKavram": "disa-bagli-vs-otonom",
+      "soru": "Oyun kurallarının tüm oyuncuların anlaşmasıyla değiştirilebileceğini savunan çocuk Piaget'nin hangi ahlak dönemindedir?",
+      "kaynak": { "kod": "KITAP", "test": "Tablo Özeti", "basiliSayfa": 451, "pdfSayfa": 443 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Ahlaki gerçeklik (dışa bağlı)", "yanilgi": "niyet-sonuc-karisikligi" },
+        { "metin": "Ahlaki görecelik (otonom ahlak)" },
+        { "metin": "İtaat ve ceza", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "Geleneksel düzey", "yanilgi": "bes-alti-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kuralların uzlaşmayla değişebileceğini kavramak Piaget'nin **ahlaki görecelik (otonom)** dönemidir."
+      ]
+    },
+    {
+      "id": "ut-gp-8",
+      "konuId": "gp-kisilik-gelisimi-ve-savunma",
+      "altKavram": "erikson-krizleri",
+      "soru": "İlkokul yıllarında (6–12 yaş) öğretmenin öğrencileri birbirleriyle kıyaslamak yerine bireysel çabalarını desteklemesi Erikson'un hangi krizini olumlu çözmeye yardım eder?",
+      "kaynak": { "kod": "KITAP", "test": "Tablo Özeti", "basiliSayfa": 457, "pdfSayfa": 449 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Başarıya karşı aşağılık (yetersizlik)" },
+        { "metin": "Temel güvene karşı güvensizlik", "yanilgi": "freud-erikson-karisikligi" },
+        { "metin": "Özerkliğe karşı kuşku ve utanç", "yanilgi": "freud-erikson-karisikligi" },
+        { "metin": "Girişimciliğe karşı suçluluk", "yanilgi": "freud-erikson-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "6–12 yaş okul çağı Erikson'da **başarıya karşı aşağılık (yetersizlik)** krizidir."
+      ]
+    },
+    {
+      "id": "ut-gp-9",
+      "konuId": "gp-kisilik-gelisimi-ve-savunma",
+      "altKavram": "psikoseksuel-donemler",
+      "soru": "Aşırı katı tuvalet eğitimi sonucunda ileride aşırı titizlik, cimrilik ve inatçılık görülmesi Freud'a göre hangi döneme saplanmayla ilişkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Tablo Özeti", "basiliSayfa": 454, "pdfSayfa": 446 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Oral dönem", "yanilgi": "freud-erikson-karisikligi" },
+        { "metin": "Anal dönem (anal tutucu kişilik)" },
+        { "metin": "Fallik dönem", "yanilgi": "freud-erikson-karisikligi" },
+        { "metin": "Gizil (latent) dönem", "yanilgi": "freud-erikson-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Katı tuvalet eğitimi **anal dönem**de tutucu kişilik özelliklerine (aşırı düzenlilik, cimrilik, inat) yol açabilir."
+      ]
+    },
+    {
+      "id": "ut-gp-10",
+      "konuId": "gp-kisilik-gelisimi-ve-savunma",
+      "altKavram": "yansitma-vs-yon-degistirme",
+      "soru": "Çok sevdiği bir yakınının ölüm haberini sanki yabancı birinin başından geçmiş gibi hiçbir duygu göstermeden soğukkanlıca anlatan bireyin savunma mekanizması hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Tablo Özeti", "basiliSayfa": 461, "pdfSayfa": 453 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "İzolasyon (yalıtım / duygusal soyutlama)" },
+        { "metin": "Yansıtma", "yanilgi": "yansitma-yon-degistirme" },
+        { "metin": "Ödünleme", "yanilgi": "odunleme-yuceltme" },
+        { "metin": "Yüceltme", "yanilgi": "odunleme-yuceltme" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Olayın kendisini kabul edip ona eşlik eden acı verici duyguyu ayırmak **izolasyon (yalıtım)** mekanizmasıdır."
+      ]
+    }
+  ]
+}

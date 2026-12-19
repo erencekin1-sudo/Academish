@@ -1,0 +1,190 @@
+{
+  "id": "ut-olcme-ve-degerlendirme",
+  "dersId": "olcme-ve-degerlendirme",
+  "ad": "Ölçme ve Değerlendirme — Ünite Sonu Testi",
+  "aciklama": "Ölçme türleri, ölçekler, değerlendirme, hata-güvenirlik-geçerlik, araçlar ve temel istatistikten derlenmiş 10 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-od-1",
+      "konuId": "od-temel-kavramlar-ve-olcekler",
+      "altKavram": "turetilmis-olcme",
+      "soru": "Bir aracın gittiği yolu geçen süreye bölerek ortalama hızını bulmak hangi ölçme türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 387, "pdfSayfa": 381 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Doğrudan ölçme", "yanilgi": "dolayli-turetilmis-karisikligi" },
+        { "metin": "Türetilmiş ölçme (aynı zamanda dolaylı)" },
+        { "metin": "Ölçme kuralı", "yanilgi": "olcme-olcut-karisikligi" },
+        { "metin": "Sınıflama ölçeği", "yanilgi": "siniflama-siralama-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İki ölçülmüş değişken (yol ve zaman) arasında bölme işlemiyle yeni değer elde edildiği için **türetilmiş ölçme**dir."
+      ]
+    },
+    {
+      "id": "ut-od-2",
+      "konuId": "od-temel-kavramlar-ve-olcekler",
+      "altKavram": "olcek-turleri",
+      "soru": "Aşağıdaki ölçek çiftlerinden hangisinde toplama ve çıkarma işlemleri matematiksel olarak yapılabilir?",
+      "kaynak": { "kod": "KITAP", "test": "Ölçek Tablosu", "basiliSayfa": 391, "pdfSayfa": 385 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Sınıflama ve sıralama", "yanilgi": "siniflama-siralama-karisikligi" },
+        { "metin": "Eşit aralıklı ve eşit oranlı" },
+        { "metin": "Yalnızca sınıflama", "yanilgi": "siniflama-siralama-karisikligi" },
+        { "metin": "Yalnızca sıralama", "yanilgi": "siniflama-siralama-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Eşit birim aralığına sahip **eşit aralıklı** ve **eşit oranlı** ölçeklerde toplama ve çıkarma yapılabilir; çarpma-bölme ise yalnızca eşit oranlıda anlamlıdır."
+      ]
+    },
+    {
+      "id": "ut-od-3",
+      "konuId": "od-degerlendirme-turleri",
+      "altKavram": "bagil-degerlendirme",
+      "soru": "Bir derste öğrencilerin başarı durumlarının sınıfın aritmetik ortalaması ve standart sapması dikkate alınarak belirlenmesi hangi değerlendirme türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 9, "basiliSayfa": 425, "pdfSayfa": 419 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bağıl değerlendirme" },
+        { "metin": "Mutlak değerlendirme", "yanilgi": "mutlak-bagil-karisikligi" },
+        { "metin": "Biçimlendirici (izleme) değerlendirme", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Tanıma-yerleştirme", "yanilgi": "amac-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ölçüt sınıfın ortalamasına ve grubun dağılımına dayandığı için **bağıl (norm dayalı) değerlendirme**dir."
+      ]
+    },
+    {
+      "id": "ut-od-4",
+      "konuId": "od-degerlendirme-turleri",
+      "altKavram": "mutlak-degerlendirme",
+      "soru": "Meslek standartlarına göre belirlenmiş sabit kesme puanını aşan mezunlara çalışma sertifikası verilmesi amacına ve ölçüte göre nedir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö2", "soruNo": 2, "basiliSayfa": 395, "pdfSayfa": 389 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 389 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Tanıma-yerleştirme – Bağıl", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Biçimlendirme – Mutlak", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Değer biçme – Mutlak" },
+        { "metin": "Değer biçme – Bağıl", "yanilgi": "mutlak-bagil-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Program sonunda yeterlik belgesi verme **değer biçme (summatif)**, sabit kesme puanı kullanma **mutlak** ölçüttür."
+      ]
+    },
+    {
+      "id": "ut-od-5",
+      "konuId": "od-hata-guvenirlik-gecerlik",
+      "altKavram": "sistematik-hata",
+      "soru": "Bir sınavda öğrencilere puanlarının %10'u kadar ek puan verilmesi hangi hata türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 396, "pdfSayfa": 390 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Sabit hata", "yanilgi": "hata-turu-karisikligi" },
+        { "metin": "Sistematik hata" },
+        { "metin": "Tesadüfi hata", "yanilgi": "hata-turu-karisikligi" },
+        { "metin": "Duyarlılık artışı", "yanilgi": "guvenirlik-gecerlik-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Eklenen miktar öğrencinin puanına göre düzenli biçimde değiştiği için (50'ye +5, 80'e +8) **sistematik hata**dır."
+      ]
+    },
+    {
+      "id": "ut-od-6",
+      "konuId": "od-hata-guvenirlik-gecerlik",
+      "altKavram": "guvenirlik",
+      "soru": "Bir kantarda insan kütlesinin sıfır civarında çıkması ve bakım sonrasında yine aynı sonucun alınması en çok hangi özelliği örneklendirir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 399, "pdfSayfa": 393 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 393 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Duyarlılık" },
+        { "metin": "Yordama geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Kapsam geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Kullanışlılık", "yanilgi": "guvenirlik-gecerlik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kantarın birimi çok büyük olduğu için küçük farkları ayırt edememektedir; bu durum **duyarlılık** eksikliğidir."
+      ]
+    },
+    {
+      "id": "ut-od-7",
+      "konuId": "od-hata-guvenirlik-gecerlik",
+      "altKavram": "kapsam-yapi-yordama-gorunus",
+      "soru": "Bir sınavda belirtke tablosu kullanılmadan 10 üniteden yalnızca 5'inin sorulması öncelikle hangi geçerlik türünü düşürür?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 401, "pdfSayfa": 395 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kapsam geçerliği" },
+        { "metin": "Yordama geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Görünüş geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
+        { "metin": "Kararlılık", "yanilgi": "guvenirlik-gecerlik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Davranış evreninin ve ünitelerin yeterince örneklenmemesi doğrudan **kapsam geçerliğini** düşürür."
+      ]
+    },
+    {
+      "id": "ut-od-8",
+      "konuId": "od-araclar-ve-istatistik",
+      "altKavram": "kontrol-rubrik-dereceleme",
+      "soru": "Bir performansın yalnızca işlem basamaklarının yapılıp yapılmadığını 'Evet / Hayır' biçiminde kaydeden ancak niteliğin düzeyini göstermeyen araç hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 419, "pdfSayfa": 413 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kontrol listesi" },
+        { "metin": "Dereceleme ölçeği", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Portfolyo", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Çoktan seçmeli test", "yanilgi": "arac-ozellik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "**Kontrol listesi** davranışın varlığını/yokluğunu kaydeder; düzeyi gösteren araç dereceleme ölçeği veya rubriktir."
+      ]
+    },
+    {
+      "id": "ut-od-9",
+      "konuId": "od-araclar-ve-istatistik",
+      "altKavram": "gruplandirilmis-ortalama",
+      "soru": "Bir sınıfta puan aralıkları `10-20` ($f=1$), `21-31` ($f=3$), `32-42` ($f=1$) ise dağılımın **modu** ve **ranjı** sırasıyla kaçtır?",
+      "kaynak": { "kod": "KITAP", "test": "Formül Uygulaması", "basiliSayfa": 423, "pdfSayfa": 417 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "Xo: 15, 26, 37. Mod = 26 (f=3); Ranj = 37-15 = 22." },
+      "secenekler": [
+        { "metin": "Mod $= 26$ · Ranj $= 22$" },
+        { "metin": "Mod $= 3$ · Ranj $= 22$", "yanilgi": "grup-bolme-hatasi" },
+        { "metin": "Mod $= 26$ · Ranj $= 32$", "yanilgi": "grup-bolme-hatasi" },
+        { "metin": "Mod $= 15$ · Ranj $= 11$", "yanilgi": "grup-bolme-hatasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Orta noktalar ($X_o$): `15`, `26`, `37`.",
+        "En yüksek frekans ($f=3$) `21-31` aralığındadır → Mod $= 26$.",
+        "Gruplandırılmış ranj $= X_{o,\\max} - X_{o,\\min} = 37 - 15 = 22$."
+      ]
+    },
+    {
+      "id": "ut-od-10",
+      "konuId": "od-araclar-ve-istatistik",
+      "altKavram": "medyan-mod-ranj",
+      "soru": "Bir testten elde edilen puan dağılımında **standart sapmanın ($S$) çok büyük** olması aşağıdakilerden hangisini gösterir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 423, "pdfSayfa": 417 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Grubun heterojen olduğunu ve bilenle bilmeyenin iyi ayrıldığını" },
+        { "metin": "Tüm öğrencilerin aynı puanı aldığını", "yanilgi": "medyan-siralama-hatasi" },
+        { "metin": "Testin ayırt ediciliğinin çok düşük olduğunu", "yanilgi": "medyan-siralama-hatasi" },
+        { "metin": "Ranjın sıfır olduğunu", "yanilgi": "grup-bolme-hatasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Standart sapma büyüdükçe öğrenciler arası farklılaşma artar; grup **heterojendir** ve ayırt edicilik **yüksektir**."
+      ]
+    }
+  ]
+}

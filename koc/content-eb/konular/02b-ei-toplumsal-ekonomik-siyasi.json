@@ -1,0 +1,336 @@
+{
+  "id": "ei-toplumsal-ekonomik-siyasi",
+  "dersId": "egitimin-islevleri",
+  "sira": 2,
+  "ad": "Toplumsal, Ekonomik, Siyasal ve Bireysel İşlevler ile Kültür",
+  "onkosullar": ["ei-acik-ve-gizli-islevler"],
+  "ozet": "Eğitimin dört açık işlevi toplumsal (sosyalleştirme, normlara uyum, fırsat eşitliği, kültürel miras), ekonomik (nitelikli iş gücü, üretkenlik, kalkınma, tüketici bilinci), siyasal (millî ve siyasal bilinç, lider yetiştirme, demokrasi, hukuk, katılım) ve bireysel (yetenek keşfi, yaratıcılık, eleştirel düşünme, kariyer ve mental sağlık) boyutlardan oluşur.\nEğitim ile kültür karşılıklı dinamik etkileşim içindedir: kültür müfredatı, yöntemleri ve dili etkiler; eğitim kültürel aktarım, değişim-yenilik ve çeşitliliğe saygıyı destekler.\nKültürleme; zoraki, gelişigüzel (informal) ve kasıtlı (planlı) biçimlerde gerçekleşir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "232-234", "pdfSayfa": "229-231" },
+    { "kod": "KITAP", "basiliSayfa": "236-239", "pdfSayfa": "233-236" }
+  ],
+  "kavramlar": [
+    {
+      "id": "toplumsal-islev",
+      "ad": "Toplumsal (Sosyal) İşlev",
+      "tanim": "Biyolojik varlık olarak doğan bireyi sosyalleştirerek norm, değer ve rol kalıplarını öğretme; toplumsal düzeni koruma, fırsat eşitliğini ve kültürel mirası destekleme işlevidir.",
+      "karisir": ["siyasal-islev"]
+    },
+    {
+      "id": "ekonomik-islev",
+      "ad": "Ekonomik İşlev",
+      "tanim": "Ülkenin kalkınması ve ekonomik gücü için nitelikli iş gücü yetiştirme, mesleki beceri kazandırma, üretkenliği artırma ve bilinçli tüketici davranışlarını geliştirme işlevidir.",
+      "karisir": ["bireysel-islev"]
+    },
+    {
+      "id": "siyasal-islev",
+      "ad": "Siyasal İşlev",
+      "tanim": "Toplumun varlığını ve bütünlüğünü koruma, millî ve siyasal bilinç kazandırma, lider seçme ve eğitme, demokrasi-hukuk-insan haklarını öğretme ve siyasal katılımı teşvik etme işlevidir.",
+      "karisir": ["toplumsal-islev"]
+    },
+    {
+      "id": "bireysel-islev",
+      "ad": "Bireysel İşlev",
+      "tanim": "Bireyin yetenek ve yaratıcılığını keşfetme, zihinsel-duygusal-sosyal gelişimini, problem çözme ve eleştirel düşünmesini, kimlik oluşumunu, stresle başa çıkmasını ve ilgi-yeteneğine uygun meslek seçimini destekleme işlevidir.",
+      "karisir": ["ekonomik-islev"]
+    },
+    {
+      "id": "kulturleme",
+      "ad": "Kültürleme",
+      "tanim": "Bireyin doğduğu veya içinde yaşadığı toplumun kültürünü öğrenme, benimseme ve içselleştirme sürecidir; erken çocuklukta başlar ve yaşam boyu sürer.",
+      "karisir": ["zoraki-kulturleme", "gelisiguzel-kulturleme"]
+    },
+    {
+      "id": "zoraki-kulturleme",
+      "ad": "Zoraki Kültürleme",
+      "tanim": "Birey ya da grubun kendi iradesi dışında başka bir kültürün değer, norm ve davranışlarını benimsemeye zorlanmasıdır; kültürel kimliği tehdit edip çatışmaya yol açabilir.",
+      "karisir": ["kulturleme"]
+    },
+    {
+      "id": "gelisiguzel-kulturleme",
+      "ad": "Gelişigüzel Kültürleme",
+      "tanim": "Yapılandırılmış bir program olmadan günlük yaşam etkileşimleri ve informal yollarla farkında olmadan gerçekleşen kültürleme sürecidir (ör. sosyal medya paylaşımları).",
+      "karisir": ["kasitli-kulturleme"]
+    },
+    {
+      "id": "kasitli-kulturleme",
+      "ad": "Kasıtlı Kültürleme",
+      "tanim": "Belirli kültürel değer, norm, inanç veya davranışı öğretmek amacıyla planlı ve yapılandırılmış biçimde yürütülen kültürleme sürecidir.",
+      "karisir": ["gelisiguzel-kulturleme"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Toplumsal (Sosyal) ve Siyasal İşlevler",
+      "metin": "**Toplumsal (Sosyal) işlevin** başında **sosyalleştirme** gelir: biyolojik varlık olan birey, toplumun inanç, değer yargıları, davranış kalıpları ve ilişki biçimlerini eğitimle öğrenerek sosyal varlık hâline gelir. Ayrıca toplumsal düzeni koruma, fırsat eşitliği ve toplumsal adalet, kültürel mirasın korunması ile etik ve sosyal açıdan sorumlu vatandaş yetiştirme bu başlığa girer.\n**Siyasal işlev** ise sınıfsal, bölgesel, siyasi bölücülük, ayrımcılık ve kutuplaşmayı önleyerek mevcut varlığı korur; **siyasal ve millî bilinç** kazandırır, **liderlerin seçilmesi ve eğitilmesini** sağlar. Demokrasi, insan hakları, özgürlük, eşitlik, seçim-yasa-kamu politikaları bilgisi, siyasal katılım (oy kullanma, görüş ifade etme), hukuka saygı ve siyasal ideolojilerin aktarımı bu işlevin temel ögeleridir.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Toplumsal (Sosyal) İşlev", "Siyasal İşlev"],
+        "satirlar": [
+          ["Merkez Kavram", "Sosyalleştirme ve toplumsal normlara uyum", "Siyasal/millî bilinç, bütünlük ve demokratik katılım"],
+          ["Temel Örnekler", "Toplumsal düzen, kültürel miras, fırsat eşitliği, hoşgörü ve çeşitlilik", "Lider seçme-eğitme, oy kullanma, yasalar ve hukuk, bölücülüğü önleme"],
+          ["Aktarım Odağı", "Toplumsal değerler, etik ve sosyal sorumluluk", "Demokrasi, insan hakları, siyasal ideolojiler"]
+        ]
+      }
+    },
+    {
+      "baslik": "Ekonomik ve Bireysel İşlevler",
+      "metin": "**Ekonomik işlev**, ülkenin ekonomik gücünü artırmak ve kalkınmasını sağlamak için **nitelikli iş gücü** yetiştirmeyi amaçlar. Mesleği olmayanlara beceri kazandırma, mesleği olanlara yeni bilgi-beceri sunma (ör. hizmetiçi eğitim), üretkenliği ve toplumsal refahı yükseltme, yenilikçi/verimli çalışma ile **tüketici davranışlarını geliştirme** ekonomik işlevin parçalarıdır.\n**Bireysel işlev**, öğrencinin kendi yeteneklerini keşfedip geliştirmesine, yaratıcılığını artırmasına, kendini tanımasına ve potansiyelini en üst düzeye çıkarmasına odaklanır. Özgüven, problem çözme, eleştirel düşünme, ilgi-yeteneğe uygun meslek seçimi, kimlik oluşturma, stresle başa çıkma, duygusal zekâ ve mental sağlık bireysel işlev kapsamındadır.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Ekonomik İşlev", "Bireysel İşlev"],
+        "satirlar": [
+          ["Soru Kökü Odağı", "Ülke kalkınması, iş gücü, üretkenlik, maaş/istihdam, tüketici bilinci", "Yetenek keşfi, yaratıcılık, özgüven, analitik düşünme, mental sağlık"],
+          ["Meslek Boyutu", "Piyasanın ihtiyaç duyduğu nitelikli iş gücünü ve yüksek gelirli istihdamı sağlamak", "Bireyin ilgi ve yeteneğine uygun meslek seçip kendini gerçekleştirmesi"]
+        ]
+      }
+    },
+    {
+      "baslik": "Eğitim ve Kültür İlişkisi",
+      "metin": "Eğitim ile kültür karşılıklı dinamik etkileşim içindeki iki temel toplumsal unsurdur.\n**Kültürün eğitime etkisi:** müfredatın şekillenmesi (ör. tarih dersleriyle kültürel miras), eğitim yöntemlerinin kültüre göre farklılaşması (bireyci kültürde bireysel başarı, toplulukçu kültürde grup çalışması ve iş birliği) ve dilin en önemli taşıyıcı olması.\n**Eğitimin kültüre etkisi:** kültürel aktarım (değer, norm, gelenekler), kültürel değişim ve yenilik (ör. geleneksel toplumlarda cinsiyet eşitliği gibi yeni değerler) ve kültürel çeşitliliğe saygı yoluyla toplumsal uyum ve barış."
+    },
+    {
+      "baslik": "Kültürleme Türleri",
+      "metin": "Kitap kültürlemeyi dört temel biçimde ele alır. Sınavlarda özellikle planlı (**kasıtlı**) ile plansız (**gelişigüzel**) ayrımı ve baskıya dayalı **zoraki kültürleme** ayırt edici olur.",
+      "tablo": {
+        "basliklar": ["Kavram", "Ayırt Edici Özellik", "Kitap Örneği / Bağlam"],
+        "satirlar": [
+          ["Kültürleme", "İçinde yaşanılan toplumun kültürünü öğrenme, benimseme, içselleştirme", "Erken çocukluktan itibaren yaşam boyu"],
+          ["Zoraki Kültürleme", "Kendi iradesi dışında başka kültürün değer/normlarını benimsemeye zorlanma", "Güçlü kültürün zayıf kültür üzerindeki baskısı"],
+          ["Gelişigüzel Kültürleme", "Plansız, yapılandırılmamış, günlük etkileşim ve informal yoldan öğrenme", "Sosyal medya paylaşımları, arkadaş/komşuluk ilişkileri"],
+          ["Kasıtlı Kültürleme", "Planlı ve yapılandırılmış öğretimle değer/norm/davranış aktarma veya değiştirme", "Ulusal eğitim, askeri eğitim, aile içi eğitim, dini eğitim"]
+        ]
+      },
+      "uyari": "KT2'de ayrıca 'kültür şoku' (farklı kültürde beklenmedik kurallar karşısında stres/düzensizlik hissetme) ve 'kültürleşme' (iki kültürü birden içselleştirme) kavramları da sorulmuştur; bu iki terim s.236–237 anlatımında ayrı başlıkla tanımlanmamıştır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğrencinin mühendislik diploması alarak yüksek gelirli ve daha fazla istihdam olanağı sunan işlerde çalışabilmesi neden bireysel değil ekonomik işlevdir?",
+      "adimlar": [
+        "Bireysel işlev yetenek keşfi, özgüven, eleştirel düşünme, duygusal zekâ ve kişisel potansiyelin gelişimine odaklanır.",
+        "Yüksek gelirli istihdam, daha yüksek maaş ve iş gücü piyasasına katılım doğrudan ekonomik sonuçları ve ekonomik gücü ifade eder.",
+        "Bu nedenle örnek **ekonomik işleve** aittir (KT2 S8)."
+      ],
+      "cevap": "Ekonomik işlev (bireysel işleve örnek değildir)."
+    },
+    {
+      "soru": "Ulusal eğitim programları, askeri eğitim ve sosyal medya paylaşımlarından hangisi gelişigüzel kültürlemeye örnektir?",
+      "adimlar": [
+        "Planlı ve yapılandırılmış bir hedef var mı diye kontrol et.",
+        "Ulusal eğitim programları ve askeri eğitim planlıdır → **kasıtlı kültürleme**.",
+        "Sosyal medya paylaşımları plansız, günlük etkileşimlerle ve informal biçimde etki eder → **gelişigüzel kültürleme**."
+      ],
+      "cevap": "Sosyal medya paylaşımları"
+    }
+  ],
+  "ipuclari": [
+    "Lider yetiştirme, millî bilinç, oy kullanma, yasalar ve bölücülüğü önleme = **siyasal işlev**; sosyalleştirme, normlara uyum ve toplumsal düzen = **toplumsal işlev**.",
+    "Kültürleme sorusunda 'planlı-yapılandırılmış mı?' sorusu kasıtlı ile gelişigüzeli; 'baskı/irade dışı mı?' sorusu zoraki kültürlemeyi ayırır."
+  ],
+  "yanilgilar": [
+    {
+      "id": "bireysel-ekonomik-karisikligi",
+      "ad": "Bireysel işlev ile ekonomik işlevi karıştırmak",
+      "neden": "Kişinin meslek sahibi olup gelir elde etmesi bireye yarar sağladığı için bireysel işlev sanılıyor.",
+      "hatirlatma": "Yüksek gelir, istihdam, üretkenlik ve tüketici bilinci ekonomik işlevdir; yetenek keşfi, özgüven, yaratıcılık ve mental sağlık bireysel işlevdir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["bireysel-islev", "ekonomik-islev"]
+    },
+    {
+      "id": "toplumsal-siyasal-karisikligi",
+      "ad": "Toplumsal (sosyal) işlev ile siyasal işlevi karıştırmak",
+      "neden": "Toplumsal bütünlük, eşitlik ve yurttaşlık vurgularının her iki başlıkta da yer alması karıştırılıyor.",
+      "hatirlatma": "Sosyalleştirme ve normlara uyum = toplumsal işlev; lider seçme-eğitme, millî/siyasal bilinç, seçim-yasa-hukuk ve siyasal katılım = siyasal işlev.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["toplumsal-islev", "siyasal-islev"]
+    },
+    {
+      "id": "kasitli-gelisiguzel-kulturleme",
+      "ad": "Kasıtlı kültürleme ile gelişigüzel kültürlemeyi karıştırmak",
+      "neden": "Sosyal medya veya günlük çevre etkisi yaygın olduğu için planlı bir eğitim süreci sanılıyor.",
+      "hatirlatma": "Ulusal, askeri, dini ve aile içi eğitim kitapta kasıtlı kültürleme; sosyal medya paylaşımları ise plansız/informal gelişigüzel kültürlemedir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["kasitli-kulturleme", "gelisiguzel-kulturleme"]
+    },
+    {
+      "id": "kulturleme-turleri-karisikligi",
+      "ad": "Kültürleme, zoraki kültürleme, kültürleşme ve kültür şokunu karıştırmak",
+      "neden": "Kökte 'kültür' sözcüğü geçen her göç veya uyum örneği tek bir kavrama indirgeniyor.",
+      "hatirlatma": "Zoraki = irade dışı baskı; Kültürleşme = iki kültürü birden benimseme/karşılıklı etkileşim; Kültür şoku = yabancı kültürde beklenmedik kurallarla yaşanan stres.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["kulturleme", "zoraki-kulturleme"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "ei2-al-1",
+      "rol": "alistirma",
+      "altKavram": "toplumsal-islev",
+      "soru": "Aşağıdakilerden hangisi eğitimin **toplumsal işlevini** içermektedir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 232, "pdfSayfa": 229 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 229 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kabul gören toplumsal normları reddetmek", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Toplumsal kuralları görmezden gelmek", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Kişisel gelişime odaklanmak", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Toplumsal normlara adapte olabilmek" },
+        { "metin": "Ülke ekonomisine katkıda bulunmak", "yanilgi": "bireysel-ekonomik-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Toplumsal normlara adapte olabilme, eğitimin temel **toplumsal (sosyal) işlevidir**.",
+        "Kişisel gelişim bireysel işleve, ülke ekonomisine katkı ise ekonomik işleve girer."
+      ]
+    },
+    {
+      "id": "ei2-al-2",
+      "rol": "alistirma",
+      "altKavram": "kasitli-kulturleme",
+      "soru": "Aşağıdakilerden hangisi **kasıtlı kültürleme** değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 237, "pdfSayfa": 234 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 234 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Ulusal eğitim programları", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Askeri eğitim", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Sosyal medya paylaşımları" },
+        { "metin": "Aile içi eğitim", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Dini eğitim", "yanilgi": "kasitli-gelisiguzel-kulturleme" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Sosyal medya paylaşımları plansız ve kendiliğinden gerçekleştiği için **gelişigüzel kültürlemeye** örnektir.",
+        "Diğer seçenekler kitapta kasıtlı kültürleme kapsamında verilmiştir."
+      ]
+    },
+    {
+      "id": "ei2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "toplumsal-islev",
+      "soru": "Bir okulda öğrencilere farklı etnik kökenlere sahip kişilere saygı gösterme ve toplumsal çeşitliliği kabul etme konusunda eğitim verilmesi; ayrıca cinsiyet eşitliği ve kadın hakları üzerine eğitimlerle bireylerin toplumda eşit yer alabileceğinin pekiştirilmesi eğitimin hangi işleviyle ilişkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 6, "basiliSayfa": 238, "pdfSayfa": 235 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 236 KT2 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitimin ekonomik işlevi", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Eğitimin siyasal işlevi", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Eğitimin toplumsal işlevi" },
+        { "metin": "Eğitimin gizli işlevi", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Eğitimin bireysel işlevi", "yanilgi": "bireysel-ekonomik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Hoşgörülü ve uyumlu bireyler yetiştirme, toplumsal çeşitliliğe saygı ve fırsat eşitliği vurgusu **eğitimin toplumsal işlevi** ile ilişkilidir."
+      ]
+    },
+    {
+      "id": "ei2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "bireysel-islev",
+      "soru": "Aşağıdakilerden hangisi eğitimin **bireysel işlevine** örnek olamaz?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 8, "basiliSayfa": 239, "pdfSayfa": 236 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 236 KT2 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Resim dersleriyle sanatsal yetenekleri keşfedip potansiyeli ve özgüveni artırmak", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Matematik dersinde karmaşık problemleri çözerek analitik düşünme becerisi geliştirmek", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Grup projelerinde etkili iletişim, liderlik, empati ve iş birliği becerilerini geliştirmek", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Etik derslerinde dürüstlük, adalet ve saygı değerlerini öğrenmek", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Mühendislik diplomasıyla yüksek gelirli işlerde daha fazla istihdam ve yüksek maaş olanağına sahip olmak" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Yüksek gelirli işler, istihdam olanağı ve yüksek maaş doğrudan **ekonomik işlev** kapsamındadır; bireysel işleve örnek değildir."
+      ]
+    },
+    {
+      "id": "ei2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "kulturleme",
+      "soru": "Bir Türk ailesi Almanya'ya göç ettikten sonra çocukları Almanca öğrenip Alman kültürüne uyum sağlarken, aile büyükleri evde Türk gelenek ve göreneklerini yaşatır; çocuklar ise iki kültürü birden içselleştirerek hem Türk hem Alman kültürünü benimser. Bu örnek hangi kavramla ifade edilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 7, "basiliSayfa": 239, "pdfSayfa": 236 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 236 KT2 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kültürleşme" },
+        { "metin": "Kültürel emperyalizm", "yanilgi": "kulturleme-turleri-karisikligi" },
+        { "metin": "Kültürel asimilasyon", "yanilgi": "kulturleme-turleri-karisikligi" },
+        { "metin": "Kültürel şok", "yanilgi": "kulturleme-turleri-karisikligi" },
+        { "metin": "Kültür transferi", "yanilgi": "kulturleme-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İki farklı kültürle etkileşim sonucunda her iki kültürün de benimsenmesi **kültürleşme** olarak ifade edilir."
+      ]
+    },
+    {
+      "id": "ei2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "kulturleme",
+      "soru": "Türk kültüründe zamanın daha esnek olduğunu bilen Hasan, Amerika'da her şeyin belirli zaman dilimine sıkı sıkıya bağlı olduğunu ve randevulara tam uyulmasının beklendiğini gözlemler. Başlangıçta bu durum onu stresli ve düzensiz hissettirir. Bu örnekte hangi kavrama vurgu yapılmıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 1, "basiliSayfa": 238, "pdfSayfa": 235 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 236 KT2 cevap anahtarı (A) ile uyumlu. Not: Kültür şoku s.236-237 metninde ayrı başlıkla tanımlanmadan KT2'de sorulmuştur." },
+      "secenekler": [
+        { "metin": "Kültür şoku" },
+        { "metin": "Zoraki kültürleme", "yanilgi": "kulturleme-turleri-karisikligi" },
+        { "metin": "Kasıtlı kültürleme", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Gelişigüzel kültürleme", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Kültürlenme", "yanilgi": "kulturleme-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Farklı bir kültürün beklenmedik zaman ve davranış kurallarıyla karşılaşınca başlangıçta yaşanan stres ve düzensizlik hissi **kültür şoku** örneğidir."
+      ]
+    },
+    {
+      "id": "ei2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "ekonomik-islev",
+      "soru": "Kurumlarda çalışan bireylerin işlerini daha verimli ve etkili yapabilmeleri için alanlarındaki güncel gelişmeleri, yenilikleri ve teknolojileri öğrenip mesleki yeterliliklerini artırmalarını amaçlayan eğitim programı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 10, "basiliSayfa": 239, "pdfSayfa": 236 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 236 KT2 cevap anahtarı (B) ile uyumlu. Formal eğitim üst kategori olsa da en doğrudan karşılık hizmetiçi eğitimdir." },
+      "secenekler": [
+        { "metin": "Örgün eğitim", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Hizmetiçi eğitim" },
+        { "metin": "Formal eğitim", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "İnformal eğitim", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Sistemli eğitim", "yanilgi": "bireysel-ekonomik-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çalışmakta olan bireylerin mesleki bilgi, beceri ve yetkinliklerini güncellemek için düzenlenen program **hizmetiçi eğitimdir** (mesleği olanlara yeni bilgi-beceri sunarak ekonomik işleve hizmet eder)."
+      ]
+    },
+    {
+      "id": "ei2-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "siyasal-islev",
+      "soru": "Topluma millî ve siyasal bilinç kazandırmak, bölücülük ve kutuplaşmayı önlemek, liderlerin seçilmesi ve eğitilmesini sağlamak eğitimin hangi işlevinin kapsamındadır?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 233, "pdfSayfa": 230 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Toplumsal (sosyal) işlev", "yanilgi": "toplumsal-siyasal-karisikligi" },
+        { "metin": "Ekonomik işlev", "yanilgi": "bireysel-ekonomik-karisikligi" },
+        { "metin": "Siyasal işlev" },
+        { "metin": "Bireysel işlev", "yanilgi": "bireysel-ekonomik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Millî/siyasal bilinç kazandırma, bölücülüğü önleyerek toplumun varlığını koruma ve liderlerin seçilmesi-eğitilmesi kitapta doğrudan **siyasal işlev** altında sıralanır."
+      ]
+    },
+    {
+      "id": "ei2-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "zoraki-kulturleme",
+      "soru": "Güçlü bir kültürün baskısıyla bir birey ya da grubun kendi iradesi dışında başka bir kültürün değer, norm ve davranışlarını benimsemeye zorlanması hangi kavramdır?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 236, "pdfSayfa": 233 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Zoraki kültürleme" },
+        { "metin": "Gelişigüzel kültürleme", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Kasıtlı kültürleme", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
+        { "metin": "Kültürleşme", "yanilgi": "kulturleme-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kendi iradesi dışında ve baskı yoluyla başka bir kültürün normlarını benimsemeye zorlanma **zoraki kültürleme** olarak tanımlanır; kültürel kimliği tehdit eder."
+      ]
+    }
+  ]
+}

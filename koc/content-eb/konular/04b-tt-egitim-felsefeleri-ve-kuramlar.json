@@ -1,0 +1,360 @@
+{
+  "id": "tt-egitim-felsefeleri-ve-kuramlar",
+  "dersId": "egitimin-teorik-temelleri",
+  "sira": 2,
+  "ad": "Eğitim Felsefeleri ve Türk Eğitim Düşüncesi",
+  "onkosullar": ["tt-felsefi-akimlar-ve-egitim"],
+  "ozet": "Dört temel eğitim felsefesi geleneksel (daimicilik, esasicilik) ve çağdaş (ilerlemecilik, yeniden kurmacılık) olmak üzere iki eksende incelenir.\nDaimicilik evrensel ve değişmeyen gerçeklerle akıl-ahlak gelişimini; esasicilik disiplinli çalışmayla temel bilgi ve kültürel miras aktarımını öne çıkarır.\nİlerlemecilik pragmatizme dayanarak öğrenciyi, problem çözmeyi ve iş birliğini merkeze alır; yeniden kurmacılık ise toplumsal sorunları çözüp toplumu yeniden inşa etmeyi hedefler.\nTürk eğitim tarihinde Hunlar, Göktürkler ve Uygurlardan sonra Prens Sabahattin, Emrullah Efendi, Ziya Gökalp, İsmail Hakkı Baltacıoğlu, Mustafa Satı, Mustafa Necati, Hasan-Âli Yücel ve Hilmi Ziya Ülken önemli izler bırakmıştır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "252-257", "pdfSayfa": "249-254" },
+    { "kod": "KITAP", "basiliSayfa": "260-261", "pdfSayfa": "257-258" },
+    { "kod": "SB", "basiliSayfa": "29-36", "pdfSayfa": "27-34" }
+  ],
+  "kavramlar": [
+    {
+      "id": "daimicilik",
+      "ad": "Daimicilik",
+      "tanim": "İnsan doğasının ve evrensel gerçeklerin değişmediğini savunan; akıl temelli entelektüel eğitim, klasik eserler ve ahlaki/disiplinli birey yetiştirmeyi öne çıkaran eğitim felsefesidir.",
+      "karisir": ["esasicilik"]
+    },
+    {
+      "id": "esasicilik",
+      "ad": "Esasicilik",
+      "tanim": "Temelinde idealizm ve realizm bulunan, toplumu değiştirmeden kültürel mirası ve zamanla sınanmış temel bilgi-becerileri disiplinli çalışma ve öğretmen otoritesiyle aktaran eğitim hareketidir.",
+      "karisir": ["daimicilik"]
+    },
+    {
+      "id": "ilerlemecilik",
+      "ad": "İlerlemecilik",
+      "tanim": "Pragmatizme dayanan; öğrenci merkezli, aktif katılım, problem çözme, proje, iş birliği ve bireysel farklılıkları esas alan çağdaş eğitim felsefesidir.",
+      "karisir": ["yeniden-kurmacilik"]
+    },
+    {
+      "id": "yeniden-kurmacilik",
+      "ad": "Yeniden Kurmacılık",
+      "tanim": "İlerlemeciliğin devamı olarak görülen; toplumsal sorunlar karşısında eskimiş değerlerin yerine yenilerini kurmayı, topluma liderlik edip onu yeniden inşa etmeyi amaçlayan yaklaşımdır.",
+      "karisir": ["ilerlemecilik"]
+    },
+    {
+      "id": "tuba-agaci",
+      "ad": "Tuba Ağacı Teorisi",
+      "tanim": "Emrullah Efendi'nin eğitim reformlarının alttan değil yükseköğretimden (yukarıdan) başlatılıp zamanla alt kademeleri iyileştirmesi gerektiğini savunan yaklaşımıdır.",
+      "karisir": ["turk-egitim-tarihi-figurleri"]
+    },
+    {
+      "id": "hars-medeniyet",
+      "ad": "Hars ve Medeniyet Ayrımı",
+      "tanim": "Ziya Gökalp'in milli kültürü (hars) ile evrensel bilim ve tekniği (medeniyet) ayırarak eğitimde ikisi arasında denge kurulmasını savunduğu kavram ikilisidir.",
+      "karisir": ["turk-egitim-tarihi-figurleri"]
+    },
+    {
+      "id": "baltacioglu-ilkeleri",
+      "ad": "Baltacıoğlu'nun 5 İlkesi",
+      "tanim": "İsmail Hakkı Baltacıoğlu'nun gerçek insan yetiştirmek için belirlediği kişilik, ortam, çalışma, verim (sosyal değer taşıyan ürün) ve başlatma ilkeleridir.",
+      "karisir": ["turk-egitim-tarihi-figurleri"]
+    },
+    {
+      "id": "turk-egitim-tarihi-figurleri",
+      "ad": "Türk Eğitim Düşünürleri",
+      "tanim": "Prens Sabahattin, Emrullah Efendi, Ziya Gökalp, İsmail Hakkı Baltacıoğlu, Mustafa Satı, Mustafa Necati, Hasan-Âli Yücel ve Hilmi Ziya Ülken'in Türk eğitimine katkılarıdır.",
+      "karisir": ["tuba-agaci", "hars-medeniyet", "baltacioglu-ilkeleri"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Geleneksel Eğitim Felsefeleri: Daimicilik ve Esasicilik",
+      "metin": "**Daimicilik**, Aristoteles, Platon ve Thomas Aquinas gibi klasik düşünürlerden etkilenir; insanın en iyi yönünü akıl sayar ve evrensel, değişmeyen gerçekler ile klasik eserlere dayalı entelektüel/ahlaki eğitim sunar. Özgürlükten çok disiplin ve terbiyeyi öne çıkarır.\n**Esasicilik** doğrudan bir eğitim hareketi olarak doğmuştur ve temelinde **idealizm** ile **realizm** vardır. Amacı toplumu değiştirmeden kültürel mirası ve zamanla sınanmış temel bilgileri aktarmaktır. Öğretmen sınıfta otoritedir; öğrenme sıkı çalışma, zorlama ve disiplin ister.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Daimicilik", "Esasicilik"],
+        "satirlar": [
+          ["Köken", "Klasik Batı felsefesi (Platon, Aristoteles, Aquinas)", "Doğrudan eğitim hareketi (idealizm + realizm)"],
+          ["Temel Amaç", "Evrensel gerçekler, akıl ve ahlak eğitimi", "Kültürel mirası ve temel bilgi-beceriyi aktarma"],
+          ["İçerik", "Değişmeyen değerler ve klasik eserler", "Zamanla sınanmış, kalıcı temel konular"],
+          ["Disiplin", "Akıl ve ahlaki terbiye", "Sıkı çalışma, zorlama, öz disiplin, öğretmen otoritesi"]
+        ]
+      }
+    },
+    {
+      "baslik": "Çağdaş Eğitim Felsefeleri: İlerlemecilik ve Yeniden Kurmacılık",
+      "metin": "**İlerlemecilik**, pragmatizmin değişim ilkesine dayanır; öğrenciyi merkeze alır, araştırmayı, problem çözmeyi, projeyi ve iş birliğini öne çıkarır. Rekabet değil demokratik ortam ve bireysel farklılıklara uygun çeşitlilik esastır.\n**Yeniden Kurmacılık**, ilerlemeciliğin devamıdır. Krizler ve hızlı değişim karşısında sadece uyum sağlamak yetmez; eskimiş değerlerin yerine yenilerini koymak ve toplumu yeniden inşa etmek gerekir. Kitap, bu yaklaşımı F. Varış'tan (1987) aktararak bir gelişme değil **'atlama'** olarak niteler.",
+      "tablo": {
+        "basliklar": ["Eğitim Felsefesi", "Eğilim", "Anahtar İşaret"],
+        "satirlar": [
+          ["Daimicilik", "Geleneksel", "Değişmeyen insan doğası, evrensel gerçek, klasik eser"],
+          ["Esasicilik", "Geleneksel", "Temel bilgi, kültürel miras aktarımı, sıkı disiplin, uzman öğretmen"],
+          ["İlerlemecilik", "Çağdaş", "Öğrenci merkezli, problem çözme, iş birliği, 'okul yaşamın kendisidir'"],
+          ["Yeniden Kurmacılık", "Çağdaş", "Toplumsal reform, sorun merkezli tasarım, topluma liderlik"]
+        ]
+      },
+      "uyari": "Kitap Yeniden Kurmacılık için en bilinen temsilciyi John Dewey olarak yazar ve aynı sayfada 'yeniden oluşturmacılık' adını da kullanır. Literatürde ise kurucu temsilci genellikle Theodore Brameld olarak anılır."
+    },
+    {
+      "baslik": "İlk Türk Devletlerinde Eğitim",
+      "metin": "İlk Türk topluluklarının eğitim anlayışı yaşam koşullarıyla doğrudan bağlantılıdır: göçebe Hunlarda savaş ve liderlik, Göktürklerde yazılı kültür ve **Orhun Abideleri**, yerleşik hayata geçen Uygurlarda ise Maniheizm, bürokratik meslekler ve yazı/matbaa öne çıkar.",
+      "tablo": {
+        "basliklar": ["Topluluk", "Yaşam Tarzı", "Öne Çıkan Eğitim Özellikleri"],
+        "satirlar": [
+          ["Hunlar", "Göçebe, savaşçı", "Savaş/liderlik, 'alp' tipi (cesur, kahraman, bilge), töre, Şamanlar"],
+          ["Göktürkler (552–745)", "Töre + yazılı kültür", "Orhun Abideleri: Kültigin (732), Bilge Kağan (735), Tonyukuk"],
+          ["Uygurlar (745–840)", "Yerleşik, Maniheizm", "14 harfli Soğd alfabesi, kâtiplik/bürokrasi, erken matbaa (Bossert, 1937)"]
+        ]
+      }
+    },
+    {
+      "baslik": "Türk Toplumunun Eğitim Düşüncesini Etkileyen Kişiler",
+      "metin": "Osmanlı son dönemi ve Cumhuriyet yıllarında pek çok düşünür ve bakan, bireycilikten milli kültüre, yukarıdan aşağıya reformdan Köy Enstitülerine kadar Türk eğitim düşüncesine yön vermiştir.",
+      "tablo": {
+        "basliklar": ["İsim", "Ayırt Edici Katkı / Kavram"],
+        "satirlar": [
+          ["Prens Sabahattin", "Bireycilik, özgürlük, merkeziyetçilik eleştirisi"],
+          ["Emrullah Efendi", "Tuba Ağacı Teorisi (reformun yükseköğretimden başlaması); merkezi, laik, bilimsel eğitim"],
+          ["Ziya Gökalp", "Hars (milli kültür) ve medeniyet (evrensel bilim-teknik) dengesi"],
+          ["İsmail Hakkı Baltacıoğlu", "5 ilke: Kişilik, Ortam, Çalışma, Verim, Başlatma"],
+          ["Mustafa Satı", "Dârülmuallimîn reformu, Fenn-i Terbiye, öğretmenleri 'ordu'ya benzetme"],
+          ["Mustafa Necati", "Maarif Vekili (1925–1929), Harf İnkılabı süreci ve Millet Mektepleri"],
+          ["Hasan-Âli Yücel", "Bütünsel/sentetik reform; Köy Enstitüleri (temeli 1938, kuruluş 1940)"],
+          ["Hilmi Ziya Ülken", "Batı ve İslam düşüncesini sentezleyen Türk kültürüne özgü bakış"]
+        ]
+      },
+      "uyari": "Kitap Köy Enstitüleri çözümünde (s. 257) yasa numarasını '3802' olarak yazmıştır; doğru kanun numarası **3803**'tür (17 Nisan 1940)."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen dersinde konu merkezli, zamanla sınanmış temel bilgileri aktarmakta, sıkı çalışma ve öz disiplini vurgulayarak sınıftaki uzman otoritesini korumaktadır. Bu yaklaşım hangi eğitim felsefesine uyar?",
+      "adimlar": [
+        "Öğrenciyi ve değişimi değil, temel bilgiyi ve öğretmen otoritesini öne çıkardığı için gelenekseldir (ilerlemecilik ve yeniden kurmacılık elenir).",
+        "Klasik eserler/evrensel akıldan çok zamanla sınanmış temel bilgi, kültürel miras ve disiplinli çalışma vurgulandığından cevap **esasicilik**tir."
+      ],
+      "cevap": "Esasicilik"
+    },
+    {
+      "soru": "Bir eğitim bakanı ilköğretimden önce yükseköğretim ve üniversite reformuna öncelik verilmesi gerektiğini, iyileşmenin buradan alt kademelere yayılacağını savunuyorsa hangi teoriyle hareket etmektedir?",
+      "adimlar": [
+        "Reformun yukarıdan (yükseköğretimden) aşağıya doğru yayılmasını öngören teori **Tuba Ağacı Teorisi**dir.",
+        "Bu teoriyi II. Meşrutiyet Maarif Nazırı **Emrullah Efendi** savunmuştur."
+      ],
+      "cevap": "Emrullah Efendi — Tuba Ağacı Teorisi"
+    }
+  ],
+  "ipuclari": [
+    "Daimicilik ile Esasicilik karıştığında: 'evrensel değişmeyen insan doğası ve klasik eserler' = Daimicilik; 'kültürel miras, temel beceri, sıkı disiplin ve uzman öğretmen' = Esasicilik.",
+    "İlerlemecilik 'okul yaşamın ta kendisi, aktif öğrenci, iş birliği' der; Yeniden Kurmacılık bir adım öteye geçip 'toplumu değiştirme ve reform liderliği' ister."
+  ],
+  "yanilgilar": [
+    {
+      "id": "daimicilik-esasicilik-karisikligi",
+      "ad": "Daimicilik ile esasiciliği karıştırmak",
+      "neden": "Her ikisi de geleneksel olduğu için temel bilgi/disiplin ile klasik eser/evrensel doğa vurguları birbirine karışıyor.",
+      "hatirlatma": "Daimicilik klasik eserler ve değişmeyen evrensel gerçeklere; esasicilik kültürel miras, temel bilgi ve sınıf disiplinine odaklanır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["daimicilik", "esasicilik"]
+    },
+    {
+      "id": "ilerlemecilik-yeniden-kurmacilik-karisikligi",
+      "ad": "İlerlemecilik ile yeniden kurmacılığı karıştırmak",
+      "neden": "İkisi de pragmatizme ve problem çözmeye dayandığı için bireysel/demokratik öğrenme ile toplumsal reform ayrımı silikleşiyor.",
+      "hatirlatma": "İlerlemecilik sınıf içi demokratik problem çözmeyi ve öğrenciyi merkeze alır; yeniden kurmacılık ise toplumsal değişim ve reform liderliğini hedefler.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["ilerlemecilik", "yeniden-kurmacilik"]
+    },
+    {
+      "id": "geleneksel-cagdas-ters",
+      "ad": "Geleneksel ve çağdaş eğitim felsefesi ilkelerini ters eşleştirmek",
+      "neden": "Olumsuz soru köklerinde ('uygun değildir', 'beklenmez') zıt akımın ilkesi gözden kaçabiliyor.",
+      "hatirlatma": "Değişmez doğa, katı disiplin ve öğretmen merkezi gelenekseldir (daimici/esasici); aktif öğrenci, iş birliği ve değişim çağdaştır (ilerlemeci/yeniden kurmacı).",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["esasicilik", "ilerlemecilik"]
+    },
+    {
+      "id": "turk-egitimci-karisikligi",
+      "ad": "Türk eğitim düşünürlerinin kavramlarını karıştırmak",
+      "neden": "II. Meşrutiyet ve Cumhuriyet dönemi figürlerinin tümü reformist olduğu için kimin hangi teoriyi/kurumu savunduğu karışıyor.",
+      "hatirlatma": "Emrullah Efendi = Tuba Ağacı; Ziya Gökalp = hars-medeniyet; Baltacıoğlu = 5 ilke; Satı Bey = öğretmen 'ordu' benzetmesi; Mustafa Necati = Millet Mektepleri; Hasan-Âli Yücel = Köy Enstitüleri.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["tuba-agaci", "hars-medeniyet", "baltacioglu-ilkeleri", "turk-egitim-tarihi-figurleri"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "tt2-al-1",
+      "rol": "alistirma",
+      "altKavram": "esasicilik",
+      "soru": "Bir öğretmen adayı, sorulan soruya 'yeni nesillere temel bilgileri ve kültürel değerleri aktarmak' yanıtını vererek tam puan almıştır. Buna göre adaya hangi eğitim felsefesi sorulmuştur?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek 1", "soruNo": 1, "basiliSayfa": 253, "pdfSayfa": 250 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 250 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Daimicilik", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "İlerlemecilik", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "Pragmatizm", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "Esasicilik" },
+        { "metin": "Yeniden kurmacılık", "yanilgi": "geleneksel-cagdas-ters" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Temel bilgi-becerileri ve kültürel mirası koruyup yeni kuşaklara aktarmak **esasicilik**in (özcülük) temel amacıdır."
+      ]
+    },
+    {
+      "id": "tt2-al-2",
+      "rol": "alistirma",
+      "altKavram": "ilerlemecilik",
+      "soru": "Eğitim-öğretim sürecinde merkezde öğrenci vardır ve öğrenmeyi öğrenme esastır. Öğretmen öğrencilerin ilgi-ihtiyaçlarını dikkate alır, rekabete izin vermez; öğrenciler iş birliğiyle problem çözmeye odaklanır. Bu görüşü savunan eğitim felsefesi hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET T5", "soruNo": 7, "basiliSayfa": 30, "pdfSayfa": 28 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Esasicilik", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "İlerlemecilik" },
+        { "metin": "Daimicilik", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "Varoluşçuluk", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Yeniden kurmacılık", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğrenci merkezlilik, öğrenmeyi öğrenme, rekabet yerine iş birliği ve problem çözme **ilerlemecilik**in temel özellikleridir."
+      ]
+    },
+    {
+      "id": "tt2-al-3",
+      "rol": "alistirma",
+      "altKavram": "esasicilik",
+      "soru": "Öğretim sürecinde disiplinin çok önemli bir yer tuttuğu, bu nedenle öğrencilere kendini disiplin altına alma becerisinin öğretildiği eğitim felsefesi hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET T6", "soruNo": 4, "basiliSayfa": 31, "pdfSayfa": 29 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Daimicilik", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "Esasicilik" },
+        { "metin": "Yeniden kurmacılık", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "Varoluşçuluk", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "İlerlemecilik", "yanilgi": "geleneksel-cagdas-ters" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Sıkı çalışma, öğretmen otoritesi ve öz disiplin becerisi **esasicilik**in belirgin özelliğidir."
+      ]
+    },
+    {
+      "id": "tt2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "ilerlemecilik",
+      "soru": "Bir öğretmen demokratik yaşamı kavratmak için proje çalışması planlamış, yaşamda karşılaşılabilecek sorunlara dayalı sınama durumları kurmuş ve projeyi sürece dayalı değerlendirmiştir. Bu uygulama hangi eğitim felsefesine uygundur?",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 1, "basiliSayfa": 260, "pdfSayfa": 257 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 258 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İlerlemecilik" },
+        { "metin": "Esasicilik", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "Daimicilik", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "Varoluşçuluk", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Gerçeklik (Realizm)", "yanilgi": "geleneksel-cagdas-ters" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Demokratik ortam, proje tabanlı öğrenme ve yaşam sorunlarına dayalı süreç değerlendirmesi **ilerlemecilik**in doğrudan yansımasıdır."
+      ]
+    },
+    {
+      "id": "tt2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "yeniden-kurmacilik",
+      "soru": "Yeniden kurmacılık eğitim felsefesinin ağırlıklı olarak benimsediği bir eğitim programına ilişkin aşağıdaki ifadelerden hangisi uygun **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 3, "basiliSayfa": 260, "pdfSayfa": 257 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 258 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Program tasarımında sorun merkezli tasarım yaklaşımı hâkimdir.", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Öğrencilerin eleştirel düşünme ve araştırma becerileri geliştirilir.", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "İçerik topluma ilişkin problem, beklenti ve ihtiyaçlara göre yapılandırılır.", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Programın amacı, toplumsal değerleri benimseyen ve topluma uyumlu bireyler yetiştirmektir." },
+        { "metin": "Öğretimsel konular problem çözme teknikleriyle ele alınır.", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Yeniden kurmacılık mevcut topluma uyum sağlayan değil, eskiyen değerleri sorgulayıp toplumu dönüştüren ve yeniden inşa eden bireyler yetiştirmeyi amaçlar."
+      ]
+    },
+    {
+      "id": "tt2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "daimicilik",
+      "soru": "Daimici bir öğretmen aşağıdaki ifadelerden hangisini göz önünde **bulundurmaz**?",
+      "kaynak": { "kod": "SB", "test": "ET T7", "soruNo": 8, "basiliSayfa": 34, "pdfSayfa": 32 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İnsanın doğasının değişmez olduğunu", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "Klasik eserlerin okutulması gerektiğini", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "Sağlam karakterli ve doğru insanlar yetiştirilmesi gerektiğini", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "Entelektüel eğitim verilmesi gerektiğini", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "Herkesin eşit ve aynı biçimde eğitilmesi gerektiğini" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Daimicilik değişmeyen insan doğası, klasik eserler, sağlam karakter ve entelektüel eğitimi vurgular; herkesin eğitilmesi ilkesini esas almaz."
+      ]
+    },
+    {
+      "id": "tt2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "tuba-agaci",
+      "soru": "Emrullah Efendi'nin 'Tuba Ağacı Nazariyesi' olarak bilinen yaklaşımında eğitim reformlarının öncelikle nereden başlatılması savunulmuştur?",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 9, "basiliSayfa": 261, "pdfSayfa": 258 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 258 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Anaokulu", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "İlkokul", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Ortaöğretim", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Yükseköğretim" },
+        { "metin": "Askeri okul", "yanilgi": "turk-egitimci-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Tuba Ağacı Teorisi tersine bir reform yapısı önerir: değişim **yükseköğretimden** başlamalı ve zamanla alt kademeleri iyileştirmelidir."
+      ]
+    },
+    {
+      "id": "tt2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "turk-egitim-tarihi-figurleri",
+      "soru": "Öğretmenleri birer asker gibi görerek eğitimdeki rollerinin disiplinli, dayanışma içinde ve kolektif sorumlulukla yerine getirilmesi gerektiğini vurgulayan eğitimci kimdir?",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 10, "basiliSayfa": 261, "pdfSayfa": 258 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 258 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Emrullah Efendi", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Hilmi Ziya Ülken", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Satı Bey" },
+        { "metin": "Hasan-Âli Yücel", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Mustafa Necati", "yanilgi": "turk-egitimci-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğretmenleri **'ordu'**ya benzeten ve Dârülmuallimîn reformlarıyla *Fenn-i Terbiye* eserini ortaya koyan isim **Mustafa Satı (Satı Bey)**dir."
+      ]
+    },
+    {
+      "id": "tt2-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "turk-egitim-tarihi-figurleri",
+      "soru": "Atatürk'ün 1924 yılındaki davetiyle Türkiye'ye gelip hazırladığı raporda eğitimin demokrasinin işlemesi için önemli bir ön koşul olduğunu vurgulayan düşünür kimdir?",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 7, "basiliSayfa": 261, "pdfSayfa": 258 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 258 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "J. A. Comenius", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "John Dewey" },
+        { "metin": "J. J. Rousseau", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "J. H. Pestalozzi", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "J. F. Herbart", "yanilgi": "turk-egitimci-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "1924 yılında Türkiye'ye davet edilerek demokratik ve pragmatist eğitim raporu hazırlayan düşünür **John Dewey**'dir."
+      ]
+    },
+    {
+      "id": "tt2-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "yeniden-kurmacilik",
+      "soru": "KITAP KT4 Soru 2: Piyasa ihtiyaçları ve okulun topluma liderliği sorusunda kökte 'piyasa ürünü satmalı' dizgi/ifade bozukluğu.",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 2, "basiliSayfa": 260, "pdfSayfa": 257 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "[KITAP HATASI?] Soru kökünde 'piyasa ürünü satmalı' şeklinde anlamı bozuk/garip bir dizgi ifadesi yer almaktadır; cevap anahtarı D (Yeniden kurmacılık) olmakla birlikte doğrudan alınmadı."
+    }
+  ]
+}

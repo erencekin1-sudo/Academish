@@ -1,0 +1,350 @@
+{
+  "id": "top-sosyal-hareketlilik-ve-kurumlar",
+  "dersId": "egitimin-toplumsal-temelleri",
+  "sira": 2,
+  "ad": "Sosyal Hareketlilik ve Eğitimin Kurumsal Temelleri",
+  "onkosullar": ["top-kultur-ve-sosyallesme"],
+  "ozet": "Eğitim, toplumsal bağlamının yanında bireysel, hukuksal, ekonomik ve politik kurumlarla da biçimlenir.\nHukuksal temelde Anayasa, kanunlar, yönetmelikler/tüzükler, mahkeme kararları, uluslararası sözleşmeler ve hukuk doktrini yer alır; 1982 Anayasası Madde 42, BM İnsan Hakları Bildirgesi Md. 26 ve Çocuk Hakları Sözleşmesi Md. 28–29 eğitim hakkını güvenceye alır.\nEkonomik temelde eğitim yatırımları ekonomik kalkınmaya ve bireylerin **sosyal hareketliliğine** katkı sağlar; doğrudan ve dolaylı maliyetler ayrımı önemlidir.\nPolitik temelde devlet ('kurumlar kurumu'), iktidar (Max Weber), siyasi partiler ve baskı grupları (vakıf, dernek, sendika) eğitim politikalarını ve fırsat eşitliğini şekillendirir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "283-288", "pdfSayfa": "280-285" },
+    { "kod": "KITAP", "basiliSayfa": "292-293", "pdfSayfa": "289-290" },
+    { "kod": "SB", "basiliSayfa": "23-27", "pdfSayfa": "21-25" }
+  ],
+  "kavramlar": [
+    {
+      "id": "bireysel-temel",
+      "ad": "Eğitimin Bireysel Temeli",
+      "tanim": "Öğrencilerin yeteneklerini keşfetmeleri ve geliştirmeleri, yaratıcılıklarını artırmaları, hayata hazırlanmaları ve kendileriyle barışık yaşam sürmeleri üzerine kurulu işlev boyutudur.",
+      "karisir": ["egitim-politikasi-firsat-esitligi"]
+    },
+    {
+      "id": "hukuki-dayanaklar",
+      "ad": "Eğitimin Hukuki Dayanakları",
+      "tanim": "Eğitim alanındaki yasal metinlerin dayandığı altı kaynaktır: Anayasa, kanunlar, yönetmelikler ve tüzükler, mahkeme kararları, uluslararası sözleşmeler ve hukuk doktrini.",
+      "karisir": ["egitim-hakki-belgeleri"]
+    },
+    {
+      "id": "egitim-hakki-belgeleri",
+      "ad": "Eğitim Hakkı ve Uluslararası Metinler",
+      "tanim": "1982 Anayasası Madde 42, 10 Aralık 1948 BM İnsan Hakları Bildirgesi Madde 26 ve 20 Kasım 1989 Çocuk Hakları Sözleşmesi (Türkiye onayı: 1990) Madde 28–29 eğitim hakkının temel metinleridir.",
+      "karisir": ["hukuki-dayanaklar"]
+    },
+    {
+      "id": "egitim-maliyeti",
+      "ad": "Eğitim Maliyeti (Doğrudan ve Dolaylı)",
+      "tanim": "Bir eğitim programını veya sistemi yürütmek için yapılan harcamalardır. Kitapta doğrudan maliyetler (maaş, materyal, bina, burs) ve dolaylı maliyetler (aile harcamaları ve fırsat maliyeti) olarak ayrılır.",
+      "karisir": ["sosyal-hareketlilik"]
+    },
+    {
+      "id": "sosyal-hareketlilik",
+      "ad": "Ekonomik Kalkınma ve Sosyal Hareketlilik",
+      "tanim": "Eğitim yatırımlarının ülkenin ekonomik kalkınmasına (ulusal gelirde kalıcı artış / büyüme) ve bireylerin sosyal hareketliliğine katkı sağlamasıdır.",
+      "karisir": ["egitim-maliyeti"]
+    },
+    {
+      "id": "politika-ve-baski-gruplari",
+      "ad": "Politika, Devlet ve Baskı Grupları",
+      "tanim": "Politika, devleti ve toplumu yönetme çabasıdır; devlet 'kurumlar kurumu'dur. Vakıf, dernek ve sendika gibi baskı grupları hükümetin eğitim politikalarını demokratik yollarla etkiler.",
+      "karisir": ["egitim-politikasi-firsat-esitligi"]
+    },
+    {
+      "id": "egitim-politikasi-firsat-esitligi",
+      "ad": "Eğitim Politikası ve Fırsat Eşitliği",
+      "tanim": "Tüm yurttaşlara fırsat eşitliği ile bütünleşmiş refah ve zenginlik sağlamayı amaçlayan eğitim düzenlemeleridir. Sosyo-ekonomik şartlar, mekânsal farklar, cinsiyet rolleri ve engellilik fırsat eşitliğini etkiler.",
+      "karisir": ["politika-ve-baski-gruplari", "bireysel-temel"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Eğitimin Bireysel Temelleri ve Genel İşlev Çerçevesi",
+      "metin": "Kitap eğitimin genel işlevlerini **bireysel, toplumsal, ekonomik ve siyasal** olmak üzere dört ana başlıkta toplar. Bireysel açıdan eğitim, öğrencinin kendi yeteneklerini keşfedip geliştirmesine, akademik ve akademik olmayan bilgi–beceriler kazanmasına, yaratıcılığını artırmasına ve kendisiyle barışık yaşam sürmesine yardımcı olur.\nBirey açısından üç temel amaç öne çıkar: **bireye kişilik kazandırmak**, **bireyde demokrasi bilincini oluşturmak ve geliştirmek** ve **bireyin yaşama ve topluma uyum yeteneğini güçlendirmek**."
+    },
+    {
+      "baslik": "Eğitimin Hukuksal Temelleri ve Uluslararası Belgeler",
+      "metin": "**Hukuk**, toplumu düzenleyen ve devletin yaptırım gücünü belirleyen yasaların bütünüdür; diğer anlamı *haklar*dır. Hukuki metinlerin altı yasal dayanağı vardır: **Anayasa, kanunlar, yönetmelikler ve tüzükler, mahkeme kararları, uluslararası sözleşmeler** (iç hukukla çelişmedikçe) ve **hukuk doktrini**.",
+      "tablo": {
+        "basliklar": ["Belge", "Tarih / Madde", "Öne Çıkan Hüküm"],
+        "satirlar": [
+          ["1982 Anayasası", "Madde 42 (5 fıkra/madde)", "Herkesin eğitim hakkı vardır; devlet gözetim/denetiminde yapılır; ilköğretim parasız ve zorunludur; yükseköğretim kanunla düzenlenir; fırsat eşitliği ve devletin pozitif yükümlülüğü esastır"],
+          ["İnsan Hakları Bildirgesi", "10 Aralık 1948, BM, Md. 26", "Temel eğitim ücretsiz/zorunlu; teknik/mesleki eğitim erişilebilir, yükseköğretim yeteneğe göre; kişilik gelişimi, insan hakları, barış; ilk adımlarda aile sorumluluğu"],
+          ["Çocuk Hakları Sözleşmesi", "20 Kasım 1989 (TR: 1990), Md. 28–29", "Md. 28: Zorunlu-ücretsiz eğitim, okul dışında da ortam. Md. 29: Kişilik/yetenek/kapasite gelişimi, saygı-hoşgörü, insan hakları ve çevre duyarlılığı"],
+          ["Tevhid-i Tedrisat Kanunu", "3 Mart 1924, 430 sayılı Kanun", "Medreseler kapatılarak tüm okulların MEB'e bağlanması, laik ve bilimsel tek çatı altında eğitim"]
+        ]
+      },
+      "uyari": "Kitapta eski terminolojiyle 'Yönetmelikler ve Tüzükler' başlığı yer alır; ayrıca Anayasa maddesinde 'B r ülkenin' dizgi hatası mevcuttur."
+    },
+    {
+      "baslik": "Eğitimin Ekonomik Temelleri, Maliyet ve Sosyal Hareketlilik",
+      "metin": "**Ekonomik büyüme**, bir ülkenin ulusal gelirinde kalıcı artıştır (Hesapçıoğlu, 1984). 1960'larda gelişen eğitim ekonomisi, eğitimi bir **üretim faktörü** olarak ele alır. Eğitim–ekonomi ilişkisi sekiz boyutta özetlenir: **üretime katkı, eğitim maliyeti, eğitim harcamaları, gelir yaratma etkisi (mikro/makro), arz-talep ilişkisi, verimlilik, mal olma özelliği ve finansman**.\nEğitim yatırımları ülkelerin ekonomik kalkınmasına ve bireylerin **sosyal hareketliliğine** önemli katkılar sağlar; optimal düzeyde yarar için verimliliğin artırılması gerekir. Sanayi devrimi öncesinde avcılık, toplayıcılık, tarım ve zanaat informal öğrenilirken sanayi devrimiyle **endüstri** formal eğitimle (yaygın ve meslek okullarında) öğretilmeye başlanmıştır.",
+      "tablo": {
+        "basliklar": ["Maliyet Türü", "Kitapta Sıralanan Kalemler"],
+        "satirlar": [
+          ["Doğrudan Maliyetler", "Öğretmen maaşları · Eğitim materyalleri (kitap, teknoloji, yazılım) · Okul binaları ve altyapı · Öğrencilere sağlanan burs ve maddi destekler"],
+          ["Dolaylı Maliyetler", "Ailelerin çocuklarını eğitime göndermek için yaptığı harcamalar · Çocukların eğitimde oldukları sürede çalışamayarak yarattıkları fırsat maliyeti"]
+        ]
+      },
+      "uyari": "Kitap 'ailelerin çocuklarını eğitime göndermek için yaptığı harcamaları' dolaylı maliyet altında verir; eğitim ekonomisi literatüründe ise fiilî aile harcamaları doğrudan (özel) maliyet, yalnızca vazgeçilen kazanç (fırsat maliyeti) dolaylı maliyettir."
+    },
+    {
+      "baslik": "Politika, Devlet, İktidar ve Baskı Grupları",
+      "metin": "*Politika* sözcüğü halkla ilişkili anlamına gelen *politikos*tan (Aristoteles), Türkçe karşılığı *siyaset* ise *seyis*ten gelir; Yılmaz (2004) politikayı devleti ve toplumu yönetme çabası olarak tanımlar. **H. Lasswell**, politikayı kimin, neyi, ne zaman, nasıl elde ettiğini belirleyen faaliyet sayar.\n**Devlet**, hukuki normlar sistemi ve *kurumlar kurumu*dur. **Max Weber** iktidarı, bir iradenin ona karşı gelme durumunda dahi devleti yönetme becerisi olarak tanımlar. Siyasi partilerin yanında **baskı grupları** (vakıf, dernek, sendika gibi STK'lar) demokratik yollarla politikaları etkilemeye çalışır.",
+      "tablo": {
+        "basliklar": ["Oluşturulma Türü", "Kaynağı ve Açıklaması"],
+        "satirlar": [
+          ["Örgüt yönetiminin belirlediği politika", "Örgüt amaçlarına en yakın yöneticilerce kendilerine ve astlarına yön vermek için belirlenir"],
+          ["Başvuru üzerine saptanan politika", "Özel durumlarda ilgili yöneticilerin üst yöneticiye başvurmasıyla ortaya çıkar"],
+          ["Dış baskı ile oluşturulan politika", "Hükümet, meslek kuruluşları, işçi ve işveren sendikalarının baskısıyla oluşur"]
+        ]
+      }
+    },
+    {
+      "baslik": "Eğitim Politikası, Fırsat Eşitliği ve Küreselleşme",
+      "metin": "Eğitim politikasının temel amacı tüm yurttaşlara **fırsat eşitliği ile bütünleşmiş refah ve zenginlik** sağlamaktır (Polat, 2009). Fırsat eşitliğini etkileyen başlıca unsurlar **sosyo-ekonomik şartlar, mekânsal farklar, toplumsal cinsiyet rolleri** ile **engellilik türü ve oranı**dır. Kamu finansmanında **şeffaflık** ve **hesap verebilirlik** temel kavramlardır.\nTürk Millî Eğitiminin Genel Amaçlarında dengeli kişilik vurgusu öne çıkar; **Hasan Ali Yücel**'e göre eğitimin gayesi *iyi vatandaş ve iyi insan* yetiştirmektir. Eğitim ayrıca siyasal işlev (demokratik bilinç, vatandaşlık bilgisi, seçme-seçilme) ve felsefik işlev (*Eğitimde kaybedilecek hiçbir fert yoktur*) üstlenir. Küreselleşme ve **Avrupa Birliği (AB)** kriterleri ile uluslararası sözleşmeler özellikle **özel eğitim** ve bireysel farklılıklara yönelik politikaları güçlendirmiştir.",
+      "ornek": "Okula başlama yaşının 66 aya çekilmesi üzerine 1. sınıf programının gözden geçirilmesi toplumsal ya da ekonomik değil **psikolojik** (gelişimsel) temelle ilgilidir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir ilde işçi ve işveren sendikalarının ortak talebi üzerine mesleki eğitim yönetmeliğinde değişikliğe gidilmesi, oluşturulma türüne göre hangi politika türüdür?",
+      "adimlar": [
+        "Politika değişikliği örgüt yöneticilerinin kendi kararı veya bir alt yöneticinin başvurusuyla mı çıktı? Hayır.",
+        "Meslek kuruluşları ile işçi ve işveren sendikalarının baskısıyla oluşmuştur.",
+        "Dolayısıyla **dış baskı ile oluşturulan politika** türüdür."
+      ],
+      "cevap": "Dış baskı ile oluşturulan politika"
+    },
+    {
+      "soru": "1989 tarihli Çocuk Hakları Sözleşmesi'nde Türkiye'nin onay yılı ve eğitim hakkına ayrılan temel maddeler hangileridir?",
+      "adimlar": [
+        "Sözleşme 20 Kasım 1989'da BM Genel Kurulunda kabul edilmiştir.",
+        "Türkiye bu sözleşmeyi **1990** yılında onaylamıştır.",
+        "Eğitimle ilgili temel hükümler **Madde 28** (zorunlu-ücretsiz eğitim hakkı) ve **Madde 29**'da (kişilik, hoşgörü, insan hakları ve çevre duyarlılığı) yer alır."
+      ],
+      "cevap": "Onay: 1990 · Maddeler: 28 ve 29"
+    },
+    {
+      "soru": "Eğitime ayrılan öğretmen maaşları, okul binası yatırımları ve öğrencinin okulda olduğu süre boyunca çalışamayarak vazgeçtiği gelir nasıl sınıflanır?",
+      "adimlar": [
+        "Öğretmen maaşları ve okul binaları **doğrudan maliyet**tir.",
+        "Öğrencinin çalışamaması nedeniyle oluşan fırsat maliyeti **dolaylı maliyet**tir."
+      ],
+      "cevap": "Maaş ve bina = Doğrudan maliyet · Fırsat maliyeti = Dolaylı maliyet"
+    }
+  ],
+  "ipuclari": [
+    "Hukuki tarih/sayı eşleştirme: **430** Tevhid-i Tedrisat (1924) · **1982** Anayasa Md. **42** · **1948** BM İnsan Hakları Md. **26** · **1989/1990** Çocuk Hakları Md. **28–29**.",
+    "Sanayi devrimi eşiği: avcılık, toplayıcılık, tarım, zanaat = **informal**; **endüstri** = **formal** eğitim.",
+    "Yaş ve gelişim düzeyi nedeniyle program güncelleme sorulursa (ör. 66 ay), çeldirici toplumsal olsa bile doğru yanıt **psikolojik** temeldir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "bireysel-toplumsal-ayrimi",
+      "ad": "Bireysel temel ile toplumsal/politik temeli karıştırmak",
+      "neden": "Bireysel amaçlarda da demokrasi bilinci ve topluma uyum geçtiği için tüm ifadeler tek kategoriye yığılıyor.",
+      "hatirlatma": "Yetenek keşfi, yaratıcılık ve kendisiyle barışık yaşam **bireysel**; fırsat eşitliği ve yurttaşlık politikaları **politik/toplumsal** boyuttadır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["bireysel-temel", "egitim-politikasi-firsat-esitligi"]
+    },
+    {
+      "id": "hukuk-belge-karisikligi",
+      "ad": "Ulusal ve uluslararası eğitim hakkı belgelerini/maddelerini karıştırmak",
+      "neden": "Madde numaraları ve kabul yılları (Md. 42, Md. 26, Md. 28–29; 1924, 1948, 1989/1990) birbiriyle yer değiştiriyor.",
+      "hatirlatma": "1982 Anayasası = **Md. 42** · BM İnsan Hakları (1948) = **Md. 26** · Çocuk Hakları (1989, TR 1990) = **Md. 28–29** · Tevhid-i Tedrisat = **430 sayılı** (3 Mart 1924).",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["hukuki-dayanaklar", "egitim-hakki-belgeleri"]
+    },
+    {
+      "id": "dogrudan-dolayli-maliyet",
+      "ad": "Doğrudan maliyet ile dolaylı (fırsat) maliyeti karıştırmak",
+      "neden": "Burs ve altyapı ile çalışamayarak vazgeçilen gelir aynı maliyet türü sanılıyor; ayrıca kitaptaki aile harcamaları sınıflaması kafa karıştırıyor.",
+      "hatirlatma": "Maaş, materyal, bina ve burs **doğrudan maliyet**tir; çalışamama kaynaklı fırsat maliyeti **dolaylı maliyet**tir (kitapta aile gönderme harcamaları da dolaylı altında verilmiştir).",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["egitim-maliyeti"]
+    },
+    {
+      "id": "ekonomik-formal-informal",
+      "ad": "Sanayi öncesi ve sonrası ekonomik faaliyetlerin eğitim türünü karıştırmak",
+      "neden": "Zanaat ve tarımın da her zaman okulda öğretildiği varsayılıyor.",
+      "hatirlatma": "Sanayi devrimine kadar avcılık, toplayıcılık, tarım ve zanaat **informal**; sanayi devrimiyle **endüstri** formal (yaygın ve meslek okulları) eğitimle öğretilmiştir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["sosyal-hareketlilik"]
+    },
+    {
+      "id": "politika-olusturma-turu",
+      "ad": "Oluşturulma türüne göre politika türlerini karıştırmak",
+      "neden": "Örgüt içi yönetici başvurusu ile sendika/meslek kuruluşu baskısı birbirine karışıyor.",
+      "hatirlatma": "Yöneticilerin doğrudan koyduğu = **örgüt yönetiminin**; üst yöneticiye danışmayla = **başvuru üzerine**; hükümet/sendika/meslek kuruluşu etkisiyle = **dış baskı ile** oluşturulan politika.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["politika-ve-baski-gruplari"]
+    },
+    {
+      "id": "psikolojik-toplumsal-temel-karisikligi",
+      "ad": "Gelişim yaşı temelli kararları toplumsal temel sanmak",
+      "neden": "Okula başlama yaşı gibi toplumu da etkileyen kararların program geliştirmede doğrudan toplumsal temele ait olduğu düşünülüyor.",
+      "hatirlatma": "Öğrencinin yaşı, gelişim düzeyi ve hazırbulunuşluğu nedeniyle programda yapılan değişiklikler **psikolojik** temelle ilgilidir.",
+      "ilgiliAdim": 4
+    }
+  ],
+  "sorular": [
+    {
+      "id": "top2-al-1",
+      "rol": "alistirma",
+      "altKavram": "egitim-hakki-belgeleri",
+      "soru": "1982 Türkiye Cumhuriyeti Anayasası'nda eğitim hakkı hangi maddede düzenlenmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 284, "pdfSayfa": 281 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Madde 26", "yanilgi": "hukuk-belge-karisikligi" },
+        { "metin": "Madde 28", "yanilgi": "hukuk-belge-karisikligi" },
+        { "metin": "Madde 42" },
+        { "metin": "Madde 29", "yanilgi": "hukuk-belge-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Eğitim hakkı 1982 Anayasası'nın **Madde 42** hükmünde düzenlenmiştir.",
+        "Madde 26 BM İnsan Hakları Bildirgesi'ne; Madde 28 ve 29 Çocuk Hakları Sözleşmesi'ne aittir."
+      ]
+    },
+    {
+      "id": "top2-al-2",
+      "rol": "alistirma",
+      "altKavram": "egitim-maliyeti",
+      "soru": "Aşağıdakilerden hangisi kitapta **doğrudan eğitim maliyetleri** arasında sayılan kalemlerden biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 286, "pdfSayfa": 283 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Öğretmen maaşları", "yanilgi": "dogrudan-dolayli-maliyet" },
+        { "metin": "Eğitim materyalleri (kitap, teknoloji, yazılım)", "yanilgi": "dogrudan-dolayli-maliyet" },
+        { "metin": "Okul binaları ve altyapı", "yanilgi": "dogrudan-dolayli-maliyet" },
+        { "metin": "Öğrencilerin eğitim süresinde çalışamayarak yarattıkları fırsat maliyeti" },
+        { "metin": "Öğrencilere sağlanan burslar veya maddi destekler", "yanilgi": "dogrudan-dolayli-maliyet" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Çocukların eğitimde oldukları sürede çalışamayarak yarattıkları **fırsat maliyeti** dolaylı maliyetler arasında yer alır.",
+        "Diğer dört seçenek doğrudan maliyet kalemleridir."
+      ]
+    },
+    {
+      "id": "top2-al-3",
+      "rol": "alistirma",
+      "altKavram": "politika-ve-baski-gruplari",
+      "soru": "Max Weber'e göre 'bir iradenin ona karşı gelme durumunda dahi devleti yönetme becerisi' aşağıdaki kavramlardan hangisini tanımlar?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 287, "pdfSayfa": 284 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Hukuk doktrini", "yanilgi": "hukuk-belge-karisikligi" },
+        { "metin": "İktidar" },
+        { "metin": "Dış baskı politikası", "yanilgi": "politika-olusturma-turu" },
+        { "metin": "Fırsat maliyeti", "yanilgi": "dogrudan-dolayli-maliyet" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Max Weber **iktidarı**, bir iradenin ona karşı gelme durumunda dahi devleti yönetme becerisi olarak tanımlar."
+      ]
+    },
+    {
+      "id": "top2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "hukuki-dayanaklar",
+      "soru": "Türkiye'de eğitim ve öğretimin birleştirilmesi ve tüm okulların Millî Eğitim Bakanlığına bağlanması aşağıdakilerden hangisiyle gerçekleşmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 2, "basiliSayfa": 285, "pdfSayfa": 282 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 282 (Basılı 285) örnek soru cevabı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "1739 sayılı Millî Eğitim Temel Kanunu", "yanilgi": "hukuk-belge-karisikligi" },
+        { "metin": "1921 Anayasası (Teşkilatı Esasiye)", "yanilgi": "hukuk-belge-karisikligi" },
+        { "metin": "I. Heyet-i İlmiye toplantısı", "yanilgi": "hukuk-belge-karisikligi" },
+        { "metin": "2. Millî Eğitim Şurası", "yanilgi": "hukuk-belge-karisikligi" },
+        { "metin": "430 sayılı Tevhid-i Tedrisat Kanunu" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "3 Mart 1924 tarihinde kabul edilen **430 sayılı Tevhid-i Tedrisat Kanunu** ile medreseler kapatılmış ve tüm eğitim kurumları MEB çatısı altında birleştirilmiştir."
+      ]
+    },
+    {
+      "id": "top2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "sosyal-hareketlilik",
+      "soru": "Aşağıdaki ekonomik faaliyetlerden hangisi formal eğitim ile öğretilmektedir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 3, "basiliSayfa": 286, "pdfSayfa": 283 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 283 (Basılı 286) örnek soru cevabı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Avcılık", "yanilgi": "ekonomik-formal-informal" },
+        { "metin": "Toplayıcılık", "yanilgi": "ekonomik-formal-informal" },
+        { "metin": "Tarım", "yanilgi": "ekonomik-formal-informal" },
+        { "metin": "Zanaat", "yanilgi": "ekonomik-formal-informal" },
+        { "metin": "Endüstri" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Sanayi devrimine kadar avcılık, toplayıcılık, tarım ve zanaat informal yollardan öğrenilmiştir; sanayi devrimiyle **endüstri** yaygın ve meslek okullarında formal eğitimle öğretilmeye başlanmıştır."
+      ]
+    },
+    {
+      "id": "top2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "egitim-politikasi-firsat-esitligi",
+      "soru": "Okula başlama yaşının 66 aya çekilmesiyle birlikte ilkokul 1. sınıf öğretim programlarının gözden geçirilmesine ihtiyaç duyulmuştur. Buna göre programda yapılması gereken değişiklikler, program geliştirmenin hangi kuramsal temeliyle ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT6", "soruNo": 1, "basiliSayfa": 292, "pdfSayfa": 289 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 290 (Basılı 293) KT6 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Psikolojik" },
+        { "metin": "Tarihî", "yanilgi": "hukuk-belge-karisikligi" },
+        { "metin": "Ekonomik", "yanilgi": "ekonomik-formal-informal" },
+        { "metin": "Felsefi", "yanilgi": "bireysel-toplumsal-ayrimi" },
+        { "metin": "Toplumsal", "yanilgi": "psikolojik-toplumsal-temel-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "66 ay okula başlama yaşı doğrudan öğrencilerin gelişim düzeyi ve hazırbulunuşluğunu ilgilendirdiğinden programın **psikolojik** temeliyle bağlantılıdır."
+      ]
+    },
+    {
+      "id": "top2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "egitim-politikasi-firsat-esitligi",
+      "soru": "Kitaba göre eğitimde fırsat eşitliğini etkileyen başlıca unsurlar arasında aşağıdakilerden hangisi **yer almaz**?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 287, "pdfSayfa": 284 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Sosyo-ekonomik şartlar", "yanilgi": "bireysel-toplumsal-ayrimi" },
+        { "metin": "Mekânsal farklar", "yanilgi": "bireysel-toplumsal-ayrimi" },
+        { "metin": "Toplumsal cinsiyet rolleri", "yanilgi": "bireysel-toplumsal-ayrimi" },
+        { "metin": "Engellilik türü ve oranı", "yanilgi": "bireysel-toplumsal-ayrimi" },
+        { "metin": "Okulların yalnızca tarihi doktrinlere göre yönetilmesi" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kitapta fırsat eşitliğini etkileyen başlıca unsurlar **sosyo-ekonomik şartlar, mekânsal farklar, toplumsal cinsiyet rolleri ile engellilik türü ve oranı** olarak sıralanır."
+      ]
+    },
+    {
+      "id": "top2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "politika-ve-baski-gruplari",
+      "soru": "Özel durumlarda ilgili yöneticilerin gereğinin yapılması için bir üst yöneticiye başvurması sonucunda ortaya çıkan politika türü aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 287, "pdfSayfa": 284 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Örgüt yönetiminin belirlediği politika", "yanilgi": "politika-olusturma-turu" },
+        { "metin": "Başvuru üzerine saptanan politika" },
+        { "metin": "Dış baskı ile oluşturulan politika", "yanilgi": "politika-olusturma-turu" },
+        { "metin": "Uluslararası sözleşme politikası", "yanilgi": "hukuk-belge-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Özel durumlarda ilgili yöneticilerin üst yöneticiye başvurmasıyla oluşan politika türü **başvuru üzerine saptanan politika**dır."
+      ]
+    },
+    {
+      "id": "top2-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "egitim-politikasi-firsat-esitligi",
+      "soru": "KITAP KT6 Sorular 2–10 (Basılı 292–293 / PDF 289–290): Toplumsal temeller yerine gelişim ve öğrenme psikolojisi kapsamındaki sorular.",
+      "kaynak": { "kod": "KITAP", "test": "KT6", "soruNo": 2, "basiliSayfa": 292, "pdfSayfa": 289 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "KT6 başlığı Eğitimin Toplumsal Temelleri üstbilgisi altında yer alsa da 2–10. sorular kritik dönem, gizil öğrenme, sosyal öğrenme, Geştalt, insancıl yaklaşım, Maslow ve genç yetişkinlik görevlerini ölçmektedir (6. soruda ayrıca üretici düşünme şık kurgusu tartışmalıdır)."
+    }
+  ]
+}

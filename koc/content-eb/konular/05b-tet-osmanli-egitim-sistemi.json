@@ -1,0 +1,352 @@
+{
+  "id": "tet-osmanli-egitim-sistemi",
+  "dersId": "turk-egitim-tarihi",
+  "sira": 2,
+  "ad": "Osmanlı Eğitim Sistemi, Tanzimat ve II. Meşrutiyet",
+  "onkosullar": ["tet-islamiyet-oncesi-ve-selcuklu"],
+  "ozet": "Klasik Osmanlı örgün eğitiminde sivil kurumlar (Sıbyan Mektebi, Medreseler, Sahn-ı Seman, Süleymaniye) ile askerî kurumlar (Acemi Ocağı, Yeniçeri Ocağı, Enderun) yer alır; yaygın eğitim sahaflar, loncalar, kıraathaneler ve rasathanelerle sürdürülür.\nTanzimat Dönemi'nde Batı tarzı okullar, ilk öğretmen okulu (1848 Darülmuallimin-i Rüştiye), kız rüştiyeleri (1859), Darülfünun (1863/1869), Galatasaray Sultanisi (1868), Maarif-i Umumiye Nizamnamesi (1869), mülki idadiler (1874) ve zorunlu ilköğretim (1876 Kanunuesasi) hayata geçmiştir.\nSon dönemde Osmanlıcılık, İslamcılık, Batıcılık ve Türkçülük akımları ile Tuba Ağacı (Emrullah Efendi — yükseköğretimden) ve Kiraz Ağacı (Satı Bey — ilköğretimden) nazariyeleri tartışılmıştır.\nII. Meşrutiyet'te 1912 Darülfünun Nizamnamesi, 1913 Geçici İlköğretim Kanunu (6 yıl) ve 1915 Ana Muallime Mektebi (okul öncesi) önemli adımlardır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "270-274", "pdfSayfa": "267-271" },
+    { "kod": "KITAP", "basiliSayfa": "278-280", "pdfSayfa": "275-277" },
+    { "kod": "SB", "basiliSayfa": "39", "pdfSayfa": "37" },
+    { "kod": "SB", "basiliSayfa": "42", "pdfSayfa": "40" }
+  ],
+  "kavramlar": [
+    {
+      "id": "sibyan-mektebi",
+      "ad": "Sıbyan Mektebi",
+      "tanim": "Mahalle veya taş mektep olarak da bilinen, 5–6 yaş kız ve erkek çocuklara 4 yıl Kur'an okuma, temel matematik ve sonraları yazı öğreten Osmanlı'nın en alt örgün eğitim kademesidir. Zorunlu değildir ve giderleri vakıf/halk tarafından karşılanır.",
+      "karisir": ["rustiye-idadi-sultani", "osmanli-medreseleri"]
+    },
+    {
+      "id": "osmanli-medreseleri",
+      "ad": "Sahn-ı Seman ve Süleymaniye Medreseleri",
+      "tanim": "Müderris yevmiyelerine göre (yirmili–altmışlı) ve uzmanlık alanına göre (Darülhadis, Medresetülkudat, Darüttıp) ayrılan Osmanlı medreselerinin zirve örnekleridir. Sahn-ı Seman Fatih, Süleymaniye Kanuni döneminde kurulmuştur.",
+      "karisir": ["enderun-ve-askeri", "sibyan-mektebi"]
+    },
+    {
+      "id": "enderun-ve-askeri",
+      "ad": "Acemi Ocağı, Yeniçeri Ocağı ve Enderun",
+      "tanim": "Devşirme/pençik sistemiyle beslenen klasik Osmanlı askerî-idari kurumlarıdır. Acemi Ocağı temel eğitim verir; yetenekliler devletin yönetici sınıfını yetiştiren saray okulu Enderun'a, diğerleri Yeniçeri Ocağı'na gönderilir.",
+      "karisir": ["osmanli-medreseleri"]
+    },
+    {
+      "id": "rustiye-idadi-sultani",
+      "ad": "Rüştiye, İdadi ve Sultani",
+      "tanim": "Tanzimat ve II. Meşrutiyet döneminin modern okul kademeleridir: Rüştiye ilköğretimin ikinci kademesi (ortaokul; askerî ve mülki), İdadi rüştiye üstü 3 yıllık lise öncesi/ortaöğretim kurumu, Sultani (ilki 1868 Galatasaray Sultanisi) bugünkü lise düzeyindeki kurumdur.",
+      "karisir": ["sibyan-mektebi", "tanzimat-ogretmen-ve-nizamname"]
+    },
+    {
+      "id": "tanzimat-ogretmen-ve-nizamname",
+      "ad": "Darülmuallimin ve Maarif-i Umumiye Nizamnamesi",
+      "tanim": "1848 Darülmuallimin-i Rüştiye Türkiye'nin ilk öğretmen okuludur. Ardından 1868'de Darülmuallimin-i Sıbyan, 1874'te Darülmuallimin-i Ali açılmış; 1869 Maarif-i Umumiye Nizamnamesi genel eğitim düzenini kurmuştur.",
+      "karisir": ["rustiye-idadi-sultani"]
+    },
+    {
+      "id": "tuba-ve-kiraz-agaci",
+      "ad": "Tuba Ağacı ve Kiraz Ağacı Nazariyeleri",
+      "tanim": "Osmanlı'nın son döneminde eğitim reformunun nereden başlayacağını tartışan iki görüştür. Emrullah Efendi'nin Tuba Ağacı Nazariyesi yükseköğretimden (yukarıdan), Satı Bey'in Kiraz Ağacı Nazariyesi ilköğretimden (aşağıdan) başlanmasını savunur.",
+      "karisir": ["fikir-akimlari"]
+    },
+    {
+      "id": "fikir-akimlari",
+      "ad": "Osmanlı'da Eğitim ve Fikir Akımları",
+      "tanim": "Devletin kurtuluşu için eğitimi araç gören dört akımdır: Osmanlıcılık (ortak vatandaşlık), İslamcılık (II. Abdülhamit, din eğitimi), Batıcılık (dinden bağımsız ve yeni pedagoji), Türkçülük (Ziya Gökalp, millî eğitim ve Türklük bilinci).",
+      "karisir": ["tuba-ve-kiraz-agaci"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Klasik Osmanlı Örgün ve Yaygın Eğitim Kurumları",
+      "metin": "Osmanlı klasik örgün eğitimi **sivil** (sıbyan mektepleri ve medreseler) ve **askerî** (Acemi Ocağı, Yeniçeri Ocağı, Enderun) olmak üzere iki koldan yürütülmüştür. Medreseler müderris yevmiyesine göre **yirmili, otuzlu, kırklı, ellili, altmışlı**; ihtisas alanına göre **Darülhadis** (din), **Medresetülkudat** (kadılık) ve **Darüttıp** (tıp) olarak ayrılmıştır.\n**Yaygın eğitim kurumları** ise sahaflar (kitapçılar), loncalar (usta-çırak), kıraathaneler (Oğuzname, Battal Gazi, Nasrettin Hoca, Leyla ve Mecnun, Keloğlan okunan yerler) ve rasathanelerdir (ilk Osmanlı rasathanesi: Takiyüddin'in İstanbul Rasathanesi; 1868 Rasathane-i Amire → 1982 Kandilli Rasathanesi).",
+      "tablo": {
+        "basliklar": ["Kurum", "Tür / Dönem", "Temel İşlev ve Özellikler"],
+        "satirlar": [
+          ["Sıbyan Mektebi", "Örgün – Sivil (İlk)", "Mahalle/taş mektep; 5–6 yaş kız-erkek, 4 yıl, zorunlu değil; Kur'an ve temel matematik"],
+          ["Sahn-ı Seman", "Örgün – Sivil (Fatih)", "Orta ve yükseköğretimde iki ana bölüm, her bölümde 8 medrese; diğer medreselere model"],
+          ["Süleymaniye", "Örgün – Sivil (Kanuni)", "7 medrese; tıp, tabiat, riyaziye, heyet, astronomi, felsefe, botanik; külliye içinde hastane, imarethane, tabhane"],
+          ["Acemi Ocağı", "Örgün – Askerî (I. Murat)", "Gelibolu; pençik/devşirme çocuklara temel askerî/bedenî eğitim; yetenekliler Enderun'a, diğerleri Yeniçeri'ye"],
+          ["Yeniçeri Ocağı", "Örgün – Askerî (I. Murat)", "Padişah/saray koruması ve savaş; topçular, humbaracılar, cebeciler"],
+          ["Enderun", "Örgün – Saray/Askerî", "XVIII. yy'a dek devlet yönetiminin merkezi; seçkin devşirmelerden imparatorluğun yönetici sınıfını yetiştirme"]
+        ]
+      },
+      "uyari": "Kitaptaki çözümlü örnek soruda (basılı 271) medreselerin bozulma nedenleri şöyle sıralanır: öğretim elemanı seçiminde adaletsizlik, dünyadaki gelişmelerin izlenememesi, öğrenci seçim usulünün bozulması ve babadan oğula geçen **beşik ulemalığı**. Batı'dan öğretim elemanı getirilmesi bu nedenlerden biri değildir."
+    },
+    {
+      "baslik": "Tanzimat Dönemi Okulları ve Düzenlemeleri",
+      "metin": "Tanzimat Dönemi'nde geleneksel eğitim anlayışı yerini Batı tarzı, çağdaş ve bilimsel yaklaşıma bırakmaya başlamıştır. Kadın eğitimine önem verilmiş, **falaka kaldırılmış**, ilk öğretmen okulları açılmış, sivil örgün mesleki-teknik eğitimin (Baytar, Orman, Mekteb-i Maarif-i Adliye, Sanayi, Cevri Kalfa, Kız Sarayı mektepleri) temelleri atılmıştır. Ayrıca yabancı okullar (Saint Benoit, Notre Dame de Sion, Saint Joseph, Robert Koleji, Amerikan Kız Koleji) faaliyet göstermiştir.",
+      "tablo": {
+        "basliklar": ["Yıl", "Kurum / Düzenleme", "Kademe ve Önemi"],
+        "satirlar": [
+          ["1845", "Mekteb-i Fünun-ı İdadiye", "Ortaöğretim; daha sonra Kuleli Askerî İdadisi adını aldı"],
+          ["1847", "İlköğretim Talimatnamesi", "Sıbyan mekteplerinde yazı öğretimi; ödül-disiplin ve müfettiş görevlendirilmesi"],
+          ["1848", "Darülmuallimin-i Rüştiye", "Türkiye'nin ilk öğretmen okulu (rüştiyelere medrese dışı öğretmen)"],
+          ["1859", "Kız rüştiyeleri", "İlköğretim 2. kademe; askerî ve mülki rüştiyeler (mülki → memur, askerî → üst askerî eğitim)"],
+          ["1863 / 1869", "Darülfünun (İstanbul)", "Yükseköğretim; 1865'te ara verildi, 1869'da Hukuk, Edebiyat, Riyaziye ile yeniden açıldı"],
+          ["1868", "Darülmuallimin-i Sıbyan & Galatasaray Sultanisi", "Yeni tip sıbyan öğretmeni; ortaöğretimde 'sultani' adlı ilk okul (Fransızca bilen Osmanlı vatandaşı)"],
+          ["1869", "Maarif-i Umumiye Nizamnamesi", "500 evi geçen kasabalarda rüştiye; sıbyan diplomalısı rüştiyeye sınavsız kabul"],
+          ["1873", "Darüşşafaka", "Kimsesiz çocuklara ortaöğretim"],
+          ["1874", "Mülki idadiler & Darülmuallimin-i Ali", "Rüştiye üstü 3 yıl (tebaayı kaynaştırma); idadi öğretmeni yetiştirme"],
+          ["1876", "Kanunuesasi", "İlköğretim zorunlu hâle getirildi"]
+        ]
+      }
+    },
+    {
+      "baslik": "Fikir Akımları ve İki Eğitim Nazariyesi",
+      "metin": "Osmanlı'nın son döneminde devletin kurtuluşu için eğitimi merkeze alan dört fikir akımı ve reformun başlangıç noktasını tartışan **Tuba Ağacı** ile **Kiraz Ağacı** nazariyeleri öne çıkmıştır.",
+      "tablo": {
+        "basliklar": ["Akım / Nazariye", "Öne Çıkan İsim / Dönem", "Temel Eğitim Tezi"],
+        "satirlar": [
+          ["Osmanlıcılık", "Tanzimat sonrası", "Farklı din/millet çocuklarını aynı çatı altında eğiterek Osmanlı milleti bilinci kurmak"],
+          ["İslamcılık", "II. Abdülhamit (1876–1909)", "İslam birliğini güçlendirme, daha fazla din eğitimi (Balkan Savaşı'nda etkisi azaldı)"],
+          ["Batıcılık", "Son dönem aydınları", "Eğitimin dinden bağımsızlaşması ve yeni pedagojik yaklaşımlar"],
+          ["Türkçülük", "Ziya Gökalp", "Millî eğitim, Türklük bilinci ve Türk dünyası hakkında bilgilendirme"],
+          ["Tuba Ağacı Nazariyesi", "Emrullah Efendi", "Islahata yukarıdan (yükseköğretimden) başlanmalı"],
+          ["Kiraz Ağacı Nazariyesi", "Satı Bey", "Islahata aşağıdan (ilköğretimden) başlanmalı"]
+        ]
+      },
+      "ornek": "Kökleri yukarıda dalları yerde olan cennet ağacı benzetmesi **Tuba Ağacı (Emrullah Efendi)**; kökleri aşağıda olan gerçek ağaç benzetmesi **Kiraz Ağacı (Satı Bey)**dir."
+    },
+    {
+      "baslik": "II. Meşrutiyet Döneminde Kademelere Göre Gelişmeler",
+      "metin": "II. Meşrutiyet döneminde okul öncesinden yükseköğretime kadar kurumsal reform girişimleri yapılmış ancak dönemin siyasi, sosyal ve ekonomik şartları istenen sonuçların tam alınmasını zorlaştırmıştır.",
+      "tablo": {
+        "basliklar": ["Kademe", "Önemli Düzenleme ve Kurumlar"],
+        "satirlar": [
+          ["Okul Öncesi", "1915'te Darülmuallimat'a bağlı Ana Muallime Mektebi (4–5 yaş); resmî/özel anaokullarına izin; dinî/millî hikâyeler, oyun, el işi"],
+          ["İlköğretim", "1913 Geçici İlköğretim Kanunu: zorunlu ve 6 yıl; drama/tiyatro ile ezberden uzaklaşma denemesi"],
+          ["Ortaöğretim", "Rüştiyeler kasabalara yayıldı; idadiler sultani adını aldı ve 7 yıl oldu; kız/erkek yatılı okullar açıldı"],
+          ["Yükseköğretim", "1912 Darülfünun Nizamnamesi: yurt dışından hocalar, branşlaşma; buna rağmen bilim üreten kuruma dönüşemedi"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir eğitimci 'Zayıf ve işlevsiz bir ilköğretimden sonra iyi bir ortaöğretim veya yükseköğretim mümkün değildir' diyorsa hangi nazariyeyi ve kimliğini savunmaktadır?",
+      "adimlar": [
+        "Reformun aşağıdan (temelden/ilköğretimden) başlaması gerektiği vurgulanıyor.",
+        "Yükseköğretimden başlamayı savunan Emrullah Efendi'nin Tuba Ağacı Nazariyesi elenir.",
+        "İlköğretimden başlamayı savunan görüş **Satı Bey'in Kiraz Ağacı Nazariyesi**dir."
+      ],
+      "cevap": "Kiraz Ağacı Nazariyesi — Satı Bey"
+    },
+    {
+      "soru": "Tanzimat döneminde rüştiyelere medrese dışından öğretmen yetiştirmek amacıyla 1848'de açılan Türkiye'nin ilk öğretmen okulu hangisidir?",
+      "adimlar": [
+        "1868'de açılan Darülmuallimin-i Sıbyan sıbyan öğretmenleri, 1874'te açılan Darülmuallimin-i Ali idadi öğretmenleri içindir.",
+        "1848'de açılan ilk öğretmen okulu **Darülmuallimin-i Rüştiye**dir."
+      ],
+      "cevap": "Darülmuallimin-i Rüştiye"
+    }
+  ],
+  "ipuclari": [
+    "Emrullah Efendi → **Tuba Ağacı** (kök yukarıda = **yükseköğretim**); Satı Bey → **Kiraz Ağacı** (kök aşağıda = **ilköğretim**).",
+    "Osmanlı kademelerini küçükten büyüğe ezberle: **Sıbyan Mektebi → Rüştiye (ortaokul) → İdadi / Sultani (lise düzeyi) → Darülfünun (üniversite)**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "kademe-sira-karisikligi",
+      "ad": "Sıbyan, Rüştiye, İdadi, Sultani ve Darülfünun sırasını karıştırmak",
+      "neden": "Rüştiye'nin lise, idadi/sultani'nin ortaokul ya da sıbyanın üst kademe olduğu sanılıyor.",
+      "hatirlatma": "Küçükten büyüğe doğru sıra: Sıbyan Mektebi (ilkokul) → Rüştiye (ortaokul / ilköğretim 2. kademe) → İdadi / Sultani (lise düzeyi) → Darülfünun (yükseköğretim).",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["sibyan-mektebi", "rustiye-idadi-sultani"]
+    },
+    {
+      "id": "tuba-kiraz-ters",
+      "ad": "Tuba Ağacı ile Kiraz Ağacı Nazariyelerini ters eşleştirmek",
+      "neden": "Emrullah Efendi ile Satı Bey'in hangi ağaç metaforunu ve hangi başlangıç kademesini savunduğu karıştırılıyor.",
+      "hatirlatma": "Tuba Ağacı = Emrullah Efendi = yukarıdan (yükseköğretimden) başlama. Kiraz Ağacı = Satı Bey = aşağıdan (ilköğretimden) başlama.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["tuba-ve-kiraz-agaci"]
+    },
+    {
+      "id": "osmanli-kurum-islev",
+      "ad": "Medrese, Enderun ve klasik yaygın kurumların işlevini karıştırmak",
+      "neden": "Kadılık/ilmî görev veren medrese ile devşirme yönetici yetiştiren Enderun aynı işlevde görülüyor.",
+      "hatirlatma": "Medrese = dinî+pozitif bilim, müderris, kadılık/icazetname; Enderun = saray içi seçkin devşirme yöneticiler; Tekke-Zaviye = dinî/tasavvufi yaygın eğitim.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["osmanli-medreseleri", "enderun-ve-askeri"]
+    },
+    {
+      "id": "fikir-akimlari-karisikligi",
+      "ad": "Osmanlıcılık, İslamcılık, Batıcılık ve Türkçülüğü karıştırmak",
+      "neden": "Dört akımın eğitimdeki temel vurgusu (ortak vatandaşlık, din eğitimi, dinden bağımsız pedagoji, millî/Türklük bilinci) birbirine karışıyor.",
+      "hatirlatma": "Osmanlıcılık = tüm tebaa ortak eğitim; İslamcılık = II. Abdülhamit/din eğitimi; Batıcılık = laik/yeni pedagoji; Türkçülük = Ziya Gökalp/millî eğitim.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["fikir-akimlari"]
+    },
+    {
+      "id": "tanzimat-mesrutiyet-karisikligi",
+      "ad": "Tanzimat ve II. Meşrutiyet okullarını/tarihlerini karıştırmak",
+      "neden": "1848/1868/1869/1876 Tanzimat düzenlemeleri ile 1912/1913/1915 II. Meşrutiyet adımları birbirine karıştırılıyor.",
+      "hatirlatma": "1848 Darülmuallimin-i Rüştiye, 1868 Galatasaray Sultanisi, 1869 Maarif-i Umumiye Nizamnamesi (Tanzimat); 1913 6 yıllık zorunlu ilköğretim ve 1915 Ana Muallime Mektebi (II. Meşrutiyet).",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["tanzimat-ogretmen-ve-nizamname"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "tet2-al-1",
+      "rol": "alistirma",
+      "altKavram": "sibyan-mektebi",
+      "soru": "Osmanlı Devleti'ndeki örgün eğitim anlayışı göz önünde bulundurulduğunda aşağıdakilerden hangisi daha alt bir eğitim kademesini oluşturmaktadır?",
+      "kaynak": { "kod": "SB", "test": "ET-T10", "soruNo": 5, "basiliSayfa": 39, "pdfSayfa": 37 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Rüştiye", "yanilgi": "kademe-sira-karisikligi" },
+        { "metin": "Sultani", "yanilgi": "kademe-sira-karisikligi" },
+        { "metin": "Sıbyan Mektebi" },
+        { "metin": "İdadi", "yanilgi": "kademe-sira-karisikligi" },
+        { "metin": "Darülfünun", "yanilgi": "kademe-sira-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Osmanlı örgün eğitim kademelerinin sırası: **Sıbyan Mektebi** (ilkokul) → Rüştiye (ortaokul) → İdadi/Sultani (lise düzeyi) → Darülfünun (üniversite).",
+        "En alt kademe Sıbyan Mektebidir."
+      ]
+    },
+    {
+      "id": "tet2-al-2",
+      "rol": "alistirma",
+      "altKavram": "tuba-ve-kiraz-agaci",
+      "soru": "Osmanlı Devleti'nin son dönemlerinde, ilköğretimden başlayacak reformların kısa sürede sonuç vermeyeceğini, bu nedenle eğitimin planlanmasına yükseköğretimden başlanılması gerektiğini savunan eğitimci aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 1, "basiliSayfa": 278, "pdfSayfa": 275 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Satı Bey", "yanilgi": "tuba-kiraz-ters" },
+        { "metin": "Ziya Gökalp", "yanilgi": "fikir-akimlari-karisikligi" },
+        { "metin": "Emrullah Efendi" },
+        { "metin": "Mustafa Necati", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "Hasan Ali Yücel", "yanilgi": "tanzimat-mesrutiyet-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yükseköğretimden başlanmasını savunan **Tuba Ağacı Nazariyesi** **Emrullah Efendi**ye aittir."
+      ]
+    },
+    {
+      "id": "tet2-al-3",
+      "rol": "alistirma",
+      "altKavram": "fikir-akimlari",
+      "soru": "Yeni nesillerin Türklük ve Türk dünyası hakkında bilgilendirilmesini öngören ve eğitimin 'millî' olması gerektiğini savunan fikir akımı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö6", "soruNo": 6, "basiliSayfa": 274, "pdfSayfa": 271 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Ö6 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Osmanlıcılık", "yanilgi": "fikir-akimlari-karisikligi" },
+        { "metin": "İslamcılık", "yanilgi": "fikir-akimlari-karisikligi" },
+        { "metin": "Batıcılık", "yanilgi": "fikir-akimlari-karisikligi" },
+        { "metin": "Türkçülük" },
+        { "metin": "Milliyetçilik", "yanilgi": "fikir-akimlari-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ziya Gökalp başta olmak üzere aydınların savunduğu, Türklük bilincini ve millî eğitimi öne çıkaran akım **Türkçülük**tür."
+      ]
+    },
+    {
+      "id": "tet2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "osmanli-medreseleri",
+      "soru": "Osmanlı eğitim sisteminde özellikle dinî ve pozitif bilimlerin birlikte öğretildiği, müderrislerin ders verdiği ve öğrencilerin kadılık gibi devlet görevlerine hazırlandığı kurum aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET-T11", "soruNo": 12, "basiliSayfa": 42, "pdfSayfa": 40 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sıbyan Mektebi", "yanilgi": "kademe-sira-karisikligi" },
+        { "metin": "Enderun Mektebi", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Medrese" },
+        { "metin": "Darülfünun", "yanilgi": "kademe-sira-karisikligi" },
+        { "metin": "Tekke ve Zaviye", "yanilgi": "osmanli-kurum-islev" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Müderrislerin görev yaptığı, dinî ve pozitif bilimlerin birlikte okutulduğu ve kadılık (Medresetülkudat) gibi uzmanlık alanlarını içeren kurum **Medrese**dir."
+      ]
+    },
+    {
+      "id": "tet2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "rustiye-idadi-sultani",
+      "soru": "Osmanlı dönemi eğitimi ile ilgili aşağıdaki yargılardan hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 11, "basiliSayfa": 279, "pdfSayfa": 276 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (A — Yalnız IV) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kuruluş döneminde mesleki eğitim ve dayanışma amaçlı kurulan teşkilat loncadır.", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Tekke ve zaviyeler dinî eğitim veren yaygın eğitim kurumları arasındadır.", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Fatih Sultan Mehmet tarafından kurulan yükseköğretim kurumu Sahn-ı Seman Medreseleridir.", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Yenileşme Döneminde kurulan ve bugünkü liseler seviyesinde eğitim veren kurumlara Rüştiye adı verilmiştir." }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "**Rüştiye**, lise değil **ilköğretimin ikinci kademesi (ortaokul)** düzeyindedir. Lise düzeyindeki kurumlar idadi (sonradan sultani) olarak adlandırılmıştır."
+      ]
+    },
+    {
+      "id": "tet2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "tuba-ve-kiraz-agaci",
+      "soru": "Osmanlı Devleti'nin son yıllarında ortaya atılan **Kiraz Ağacı Nazariyesi** aşağıdakilerden hangisine aittir?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 12, "basiliSayfa": 280, "pdfSayfa": 277 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Emrullah Efendi", "yanilgi": "tuba-kiraz-ters" },
+        { "metin": "Satı Bey" },
+        { "metin": "Mustafa Necati", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "İsmail Hakkı Baltacıoğlu", "yanilgi": "tuba-kiraz-ters" },
+        { "metin": "Ziya Gökalp", "yanilgi": "fikir-akimlari-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Islahatın aşağıdan, yani ilköğretimden başlatılmasını savunan **Kiraz Ağacı Nazariyesi**, **Satı Bey**e aittir."
+      ]
+    },
+    {
+      "id": "tet2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "osmanli-medreseleri",
+      "soru": "Aşağıdakilerden hangisi Osmanlı döneminde medreselerin bozulma nedenlerinden biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö5", "soruNo": 5, "basiliSayfa": 271, "pdfSayfa": 268 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Ö5 cevap anahtarı (E) ile uyumlu; konu metninde ayrı liste yerine örnek soru üzerinden verilmiştir." },
+      "secenekler": [
+        { "metin": "Öğretim elemanlarının seçiminde yaşanan adaletsizlik", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Dünyadaki gelişmelerin takip edilememesi", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Öğrenci seçim usulünün bozulması", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Babadan oğula geçen âlimlik sisteminin (beşik ulemalığı) ortaya çıkması", "yanilgi": "osmanli-kurum-islev" },
+        { "metin": "Batı'dan öğretim elemanlarının getirilmesi" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kitaptaki çözümlü örnek soruya göre adaletsiz seçimler, dünyadaki gelişmelerin izlenememesi, öğrenci seçim usulünün bozulması ve beşik ulemalığı bozulma nedenleridir; Batı'dan öğretim elemanı getirilmesi bu nedenlerden değildir."
+      ]
+    },
+    {
+      "id": "tet2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "tanzimat-ogretmen-ve-nizamname",
+      "soru": "Tanzimat Dönemi'nde 1869 yılında çıkarılan ve 500 evi geçen kasabalarda rüştiye açılmasını, sıbyan mektebini bitirip diploma alanların rüştiyeye sınavsız kabul edilmesini öngören genel düzenleme aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 272, "pdfSayfa": 269 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "İlköğretim Talimatnamesi (1847)", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "Maarif-i Umumiye Nizamnamesi (1869)" },
+        { "metin": "Kanunuesasi (1876)", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "Geçici İlköğretim Kanunu (1913)", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
+        { "metin": "Darülfünun Nizamnamesi (1912)", "yanilgi": "tanzimat-mesrutiyet-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "1869 **Maarif-i Umumiye Nizamnamesi**, eğitimle ilgili genel düzenlemeleri yaparak 500 evi geçen kasabalarda rüştiye açılmasını ve sıbyan diplomalılarının rüştiyeye sınavsız geçişini öngörmüştür."
+      ]
+    },
+    {
+      "id": "tet2-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "tanzimat-ogretmen-ve-nizamname",
+      "soru": "KITAP KT5 Soru 9 — Osmanlı'da eğitimde yenileşmeyi zorunlu kılan nedenler (D: Merkezî yapının bozuk olması).",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 9, "basiliSayfa": 279, "pdfSayfa": 276 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Cevap anahtarı D ('Merkezî yapının bozuk olması') vermektedir ancak ifade tarihsel açıdan belirsizdir ve merkezî otorite sorunları genel olarak yenileşme bağlamıyla tartışmalı biçimde örtüşmektedir."
+    }
+  ]
+}

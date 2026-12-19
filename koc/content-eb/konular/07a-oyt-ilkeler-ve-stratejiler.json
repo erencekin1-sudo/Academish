@@ -1,0 +1,515 @@
+{
+  "id": "oyt-ilkeler-ve-stratejiler",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 1,
+  "ad": "Öğretim İlkeleri, Modeller ve Stratejiler",
+  "onkosullar": [],
+  "ozet": "Öğretim ilkeleri, eğitim durumlarının hedeflere ulaşacak biçimde düzenlenmesini sağlar; temel çiftler öğrenciye görelik–düzeye uygunluk, somuttan soyuta–açıklık, hayatilik–transfer, bilinenden bilinmeyene–basitten karmaşığa ve yakından uzağa–bugünden geçmişe eksenlerinde gruplanır.\nÖğrenme kuramları (davranışçılık, bilişselcilik, yapılandırmacılık) çeşitli öğretim modellerine temel oluşturur: Carroll (Okulda Öğrenme), Skinner (Programlı Öğretim), Bloom (Tam Öğrenme), Gagne (Öğretim Durumları ve 5 öğrenme ürünü), Gardner (Çoklu Zekâ), Kolb (Yaşantısal Öğrenme), yapılandırmacılık/5E ve proje temelli öğrenme.\nÖğretim stratejileri üçe ayrılır: Sunuş yoluyla (Ausubel, tümdengelim), Buluş yoluyla (Bruner, tümevarım) ve Araştırma-İnceleme yoluyla (J. Dewey, tümdengelim + tümevarım).",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "297-325", "pdfSayfa": "292-320" }
+  ],
+  "kavramlar": [
+    {
+      "id": "ogretim-ilkeleri",
+      "ad": "Öğretim İlkeleri",
+      "tanim": "Eğitim durumlarının hedefe görelik başta olmak üzere öğrencinin düzeyine, yaşamına, ön bilgilerine, çevresine ve somut yaşantılara uygun biçimde düzenlenmesine rehberlik eden temel ilkelerdir.",
+      "karisir": ["ogretim-stratejileri"]
+    },
+    {
+      "id": "okulda-ogrenme",
+      "ad": "Okulda Öğrenme Modeli (Carroll)",
+      "tanim": "Gerekli zaman ve nitelikli öğretim sağlandığında her öğrencinin öğrenebileceğini savunan modeldir; 3'ü öğrenciye (yetenek, öğretimden yararlanma, sebat), 2'si öğretim sürecine (fırsat, öğretimin niteliği) ait 5 ögeye dayanır.",
+      "karisir": ["tam-ogrenme"]
+    },
+    {
+      "id": "programli-ogretim",
+      "ad": "Programlı Öğretim (Skinner)",
+      "tanim": "Davranışçı temelli, özel öğretim materyalleriyle bireysel hızda yürütülen; küçük adımlar, anında dönüt-düzeltme ve pekiştirmeye dayalı bireyselleştirilmiş öğretim yaklaşımıdır.",
+      "karisir": ["tam-ogrenme"]
+    },
+    {
+      "id": "tam-ogrenme",
+      "ad": "Tam Öğrenme Modeli (Bloom)",
+      "tanim": "Öğrencilerin hazırbulunuşluğuna uygun nitelikte öğretim hizmeti ve yeterli zaman sağlandığında sınıfın büyük çoğunluğunun (%75–90; en az %70 ölçütü) hedeflere ulaşacağını savunan modeldir.",
+      "karisir": ["okulda-ogrenme", "programli-ogretim", "is-birlikli-ogrenme"]
+    },
+    {
+      "id": "gagne-ogrenme-urunleri",
+      "ad": "Gagne'nin Öğretim Durumları ve Öğrenme Ürünleri",
+      "tanim": "Davranışçı ve bilişsel yaklaşımların sentezidir; sözel bilgiler, zihinsel beceriler, bilişsel stratejiler, tutumlar ve psiko-motor beceriler olmak üzere 5 öğrenme alanı ile işaretle öğrenmeden problem çözmeye 8 aşamalı hiyerarşiyi içerir."
+    },
+    {
+      "id": "is-birlikli-ogrenme",
+      "ad": "İş Birlikli (Kubaşık) Öğrenme",
+      "tanim": "Öğrencilerin ortak amaç doğrultusunda küçük heterojen gruplarda, görev paylaşımı ve karşılıklı sorumlulukla birlikte öğrendiği yaklaşımdır. Akran öğretimi ve tutor desteği de bu paylaşım kültürünü besler.",
+      "karisir": ["tam-ogrenme"]
+    },
+    {
+      "id": "coklu-zeka",
+      "ad": "Çoklu Zekâ Kuramı (Gardner)",
+      "tanim": "Zekâyı tekil ve sabit değil, geliştirilebilir ve çoğul (8 alan) bir problem çözme/ürün üretme kapasitesi olarak gören; öğretimde farklı zekâ alanlarını işe koşan ve değerlendirmede portfolyoyu öne çıkaran yaklaşımdır."
+    },
+    {
+      "id": "yapilandirmacilik-5e",
+      "ad": "Yapılandırmacılık ve 5E Modeli",
+      "tanim": "Bilginin öğrencinin ön bilgileri ve yaşantılarıyla etkin biçimde yapılandırıldığını savunan yaklaşımdır. 5E modeli; Giriş (Girme), Keşfetme, Açıklama, Detaylandırma (Derinleştirme) ve Değerlendirme aşamalarından oluşur.",
+      "karisir": ["proje-temelli-ogrenme", "ogretim-stratejileri"]
+    },
+    {
+      "id": "proje-temelli-ogrenme",
+      "ad": "Proje Temelli Öğrenme",
+      "tanim": "Gerçek yaşam senaryoları üzerinde disiplinler arası araştırma yaparak somut ve özgün bir ürün/performans ortaya koymayı hedefleyen, süreç ve ürünün birlikte değerlendirildiği öğrenci merkezli yaklaşımdır.",
+      "karisir": ["yapilandirmacilik-5e"]
+    },
+    {
+      "id": "yasantisal-ogrenme",
+      "ad": "Yaşantısal Öğrenme (Kolb)",
+      "tanim": "Öğrenmeyi yaşantının zihinsel dönüşümü olarak gören ve dört öğrenme biçimi (somut yaşantı, yansıtıcı gözlem, soyut kavramsallaştırma, aktif yaşantı) tanımlayan modeldir."
+    },
+    {
+      "id": "ogretim-stratejileri",
+      "ad": "Öğretim Stratejileri (Sunuş, Buluş, Araştırma-İnceleme)",
+      "tanim": "Dersin işlenişinde benimsenen genel öğretim yoludur: Sunuş (Ausubel, tümdengelim), Buluş (Bruner, tümevarım) ve Araştırma-İnceleme (J. Dewey, bilimsel yöntem / problem çözme).",
+      "karisir": ["yapilandirmacilik-5e", "ogretim-ilkeleri"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Öğretim İlkeleri ve Uygulama Esasları",
+      "metin": "Tüm öğretim ilkelerinin üst çatısı **hedefe görelik**tir: seçilen tüm etkinlikler kazandırılacak hedeflere hizmet etmelidir. Kitap, pek çok ilkeyi birbirini tamamlayan çiftler hâlinde sunar.\nSağlıklı sınıf içi iletişimde öğrencilere isimle hitap etme, bireysel farklılıklara dikkat etme, güvenli ifade ortamı oluşturma, materyalle aktif ders işleme ve dengeli göz teması (uzun süre dikme veya kaçırma olumsuz ileti verir) öne çıkar.",
+      "tablo": {
+        "basliklar": ["İlke", "Temel Açıklama", "İlişkili Çift / Eksen"],
+        "satirlar": [
+          ["Hedefe Görelik", "Eğitim durumları hedeflere hizmet etmeli ve ulaşılabilir olmalıdır", "Üst çatı ilke"],
+          ["Öğrenciye Görelik / Düzeyine Uygunluk", "Gelişim, ilgi-isteklere ve hazırbulunuşluğa uygunluk", "Genel → Özel"],
+          ["Somuttan Soyuta / Açıklık", "Materyal/nesne ile somutlaştırma; net dil ve konuyla doğrudan karşılaşma", "Materyal kullanımı"],
+          ["Hayatilik / Transfer Edebilme", "Yaşamı ilgilendiren içerik; bilgiyi benzer ve yeni problemlerde kullanma", "Hayat ↔ Sınıf"],
+          ["Bilinenden Bilinmeyene / Basitten Karmaşığa", "Ön bilgilerden yeniye; ön koşul ve zorluk sırasına göre hiyerarşi", "Ön bilgi / Aşamalı"],
+          ["Yakından Uzağa / Bugünden Geçmişe", "Yaşantı, yer ve zaman bakımından yakından uzağa; günümüzden geçmişe", "Zaman ve çevre"],
+          ["Uygulanabilirlik", "Yaparak-yaşayarak ve etkin katılımla öğrenme", "Etkin katılım"],
+          ["Tümdengelim (B.P.B)", "Ana başlıklardan alt başlıklara (bütünden parçaya) düzenleme", "İçerik sıralama"],
+          ["Güncellik / Anlamlılık", "Aktüel olaylarla bağ kurma; konunun işe yararlığını gösterip güdüleme", "Güdüleme"],
+          ["Ekonomiklik / Bütünlük", "Zaman-emek-materyal tasarrufu; bireyin tüm yönleriyle bütüncül gelişimi", "Verim / Bütünsellik"]
+        ]
+      },
+      "ornek": "Sayı kavramını (soyut) fasulye taneleriyle (somut) eşleştirmek **somuttan soyuta**; gerçek yaşam problemleri için örnek olay kullanmak **hayatilik**; çocuğun yakın çevresinden başlayıp uzak çevreye gitmek **yakından uzağa** ilkesidir."
+    },
+    {
+      "baslik": "Davranışçı Modeller: Carroll, Skinner, Keller, Glasser ve Tam Öğrenme",
+      "metin": "Öğretmen önce temel kuram/yaklaşımı, sonra yöntemi, en son uygulama biçimi olan tekniği seçer. **Carroll'un Okulda Öğrenme Modeli** `Öğrenme derecesi = Öğrenme için harcanan süre / Öğrenme için gerekli süre` ilişkisine dayanır ve 5 öge içerir: **öğrenci nitelikleri** (yetenek, öğretimden yararlanma, sebat) ve **öğretim süreci** (fırsat, öğretimin niteliği).\n**Bloom'un Tam Öğrenme Modeli** öğrencilerin iki temel özelliğini (**hazırbulunuşluk** ve **öğrenme hızı**) merkeze alır. Üniteler hâlinde belirlenen kazanımlarda başarı standardı en az **%70** kabul edilir; diagnostik değerlendirmeyle eksikler giderilir, öğretim sonrası izleme (formatif) testi yapılır. Standarda ulaşamayanlara **ilave (tamamlayıcı) öğretim** (birebir öğretim, tekrar, farklı yöntem/örnek, küçük homojen gruplar, programlı öğretim, eğitsel oyun, ödev), ileri düzeydekilere **zenginleştirilmiş öğretim** uygulanır. Tüm sınıf standardı geçince sonraki üniteye geçilir ve birkaç ünite sonrası summatif sınav yapılır.",
+      "tablo": {
+        "basliklar": ["Model (Kuramcı)", "Ayırt Edici Özellikler"],
+        "satirlar": [
+          ["Okulda Öğrenme (Carroll)", "3 öğrenci ögesi + 2 süreç ögesi; gerekli süre ve nitelikli öğretim"],
+          ["Programlı Öğretim (Skinner)", "Bireysel hız, küçük adımlar, özel materyal, anında dönüt-düzeltme ve pekiştirme"],
+          ["Bireyselleştirilmiş Öğretim (Keller)", "Öğrencinin kendi başına öğrenmesi; 3–5 kişilik küçük gruplar veya bireysel etkinlik"],
+          ["Temel Öğretim (Glasser)", "4 öge: hedef saptama, giriş davranışı, ortam seçimi, değerlendirme"],
+          ["Tam Öğrenme (Bloom)", "En az %70 ölçütü; diagnostik + formatif + tamamlayıcı/zenginleştirici öğretim; rekabet yok"]
+        ]
+      },
+      "uyari": "Tam öğrenmede tamamlayıcı (ek) öğretim **homojen** küçük gruplarla yapılır; **iş birlikli çalışma yaptırılmaz**. Ayrıca kitap s. 308'de Programlı Öğretim tablosunun son maddesinde 'rekabetçi (at yarışları gibi)' ifadesi yer alır; aynı tablonun bireysel hız vurgusuyla çeliştiği için dikkat edilmelidir."
+    },
+    {
+      "baslik": "Gagne'nin Öğretim Durumları ve Öğrenme Ürünleri",
+      "metin": "Gagne'nin **Öğretim Durumları (Öğretim Etkinlikleri) Modeli** davranışçı ve bilişsel yaklaşımların sentezidir; bu nedenle kitabın kuram şemasında hem davranışçılık hem bilişselcilik altında gösterilir. Gagne öğrenmeyi etkileyen iç ve dış faktörleri inceler ve öğretme-öğrenme sürecinde **5 temel öğrenme alanı (ürünü)** tanımlar.\nZihinsel beceriler kendi içinde 8 aşamalı hiyerarşiden oluşur: en basit öğrenme **işaretle öğrenme**, en karmaşık öğrenme ise **problem çözme**dir.",
+      "tablo": {
+        "basliklar": ["Öğrenme Ürünü", "Kapsamı / Örneği"],
+        "satirlar": [
+          ["Sözel Beceriler (Bilgiler)", "Terimler, isimler, olgular, semboller (Bloom'un bilme düzeyi)"],
+          ["Bilişsel (Zihinsel) Beceriler", "Sembol/kavramlarla etkileşim; işaretle öğrenmeden problem çözmeye 8 basamak"],
+          ["Bilişsel Stratejiler", "Dikkat, algılama, depolama, geri çağırma, yeniden örgütleme ve transfer"],
+          ["Tutumlar", "Uyaran/olaya olumlu-olumsuz eğilim (öz güven, uygun ortam ve çabayı ödüllendirmeyle gelişir)"],
+          ["Psiko-motor Beceriler", "Doğru, hızlı ve düzgün kas hareketleri (yazma, resim, spor)"]
+        ]
+      }
+    },
+    {
+      "baslik": "İş Birlikli Öğrenme (Akran ve Tutor) ile Çoklu Zekâ (Gardner)",
+      "metin": "**İş birlikli (kubaşık) öğrenmede** (Slavin, Vygotsky, Dewey, Bandura, Piaget, Kagan) öğrenciler küçük heterojen gruplarda ortak amaç için birlikte çalışır; rekabet değil dayanışma esastır ('Birimiz hepimiz, hepimiz birimiz için'). Rekabetçi ortamlar daha çok **başarılı öğrencileri** güdüler.\n**Akran (yaşıt) öğretimi** iki türdür: (1) yaşların çaprazlanması (abla/ağabey desteği) ve (2) yaşıtların öğretimi (aynı sınıf ikili çalışma). **Tutor desteği** ise birkaç yıl ilerideki öğrenci ya da yetişkinin ('acemi öğretmen') bireysel yardım sunmasıdır.\n**Çoklu Zekâ Kuramı** (Gardner) zekânın sabit/tekil değil geliştirilebilir/çoğul olduğunu savunur. Temel sayıltısı 'her çocuğun bir veya birkaç alanda gelişim potansiyeline sahip olması'dır. Değerlendirmede ağırlıkla **portfolyo** kullanılır; öğretmen tek bir baskın zekâ alanına odaklanmak yerine birçok zekâ alanını işe koşan etkinlikler düzenler.",
+      "tablo": {
+        "basliklar": ["Zekâ Alanı", "Öne Çıkan Özellik / Etkinlik"],
+        "satirlar": [
+          ["Mantıksal / Matematiksel", "Akıl yürütme, hipotez, deney, bulmaca, sınıflama, satranç"],
+          ["Sözel / Dilsel", "Yazılı-sözlü ifade, hikâye, makale, beyin fırtınası, kelime oyunu"],
+          ["Bedensel / Kinestetik", "Beden kontrolü, rol oynama, drama, dans, spor, simülasyon, mikro öğretim"],
+          ["Görsel / Uzamsal", "Resim, grafik, üç boyutlu algılama, zihinde canlandırma, yön bulma"],
+          ["Müziksel / Ritimsel", "Ritim, ton, şarkı söyleme, ıslık, enstrüman çalma"],
+          ["Sosyal / Bireylerarası", "İş birlikli öğrenme, akran öğretimi, iletişim, empati ve sempati"],
+          ["Bireysel / Öze Dönük", "Kendini tanıma, öz saygı, bireysel hedef ve proje çalışmaları"],
+          ["Doğacı", "Doğaya duyarlılık, gezi-gözlem, çevre projesi, bitki/hayvan besleme"]
+        ]
+      }
+    },
+    {
+      "baslik": "Yapılandırmacılık, 5E Modeli, Proje Temelli ve Kolb",
+      "metin": "**Yapılandırmacılık** (Piaget, Bruner, Vygotsky, Dewey, Gestalt, Glasersfeld) ilerlemecilik ve yeniden kurmacılık felsefesine dayanır. Bilgi 'işleyen hipotezler'dir; ikincil kaynaklar (ders kitabı, öğretmen anlatımı) yerine **birincil kaynaklar** (gerçek ortam, deney, ham veri, gözlem) öne çıkar. Buluş yolundan farkı: buluşta öğrenci nesnel gerçeklere ulaşır; yapılandırmacılıkta kendi öznel anlamını oluşturur.\n**Proje Temelli Öğrenme** (Dewey, Bruner, Kilpatrick) gerçek yaşam sorunları üzerinde disiplinler arası araştırma yaparak somut/özgün ürün oluşturmaya dayanır ('Okul yaşamın kendisidir'); süreç ve ürün birlikte değerlendirilir.\nDiğer çağdaş yaklaşımlar: **Aktif Öğrenme** (Good — öğrenme sorumluluğu öğrencide), **Tematik Öğretim** (tek kavram/tema etrafında disiplinler arası bütünlük), **Kuantum Öğrenme** (bütüncül kendini gerçekleştirme, öznel gerçeklik), **Basamaklı Öğretim** (Nunley — Bloom temelli C, B, A basamak görevleri) ve **Kolb'un Yaşantısal Öğrenmesi** (somut yaşantı, yansıtıcı gözlem, soyut kavramsallaştırma, aktif yaşantı).",
+      "tablo": {
+        "basliklar": ["5E Aşaması", "Öğretmen / Öğrenci Rolü"],
+        "satirlar": [
+          ["1. Giriş (Girme)", "İlgi ve merak uyandırma, soru sorma, ön bilgileri ortaya çıkarma"],
+          ["2. Keşfetme", "Doğrudan talimat olmadan hipotez kurma, test etme, tartışma ve gözlem"],
+          ["3. Açıklama", "Öğrencinin kendi ifadesi ve kanıt sunumu; öğretmenin formal kavramları vermesi"],
+          ["4. Detaylandırma (Derinleştirme)", "Yeni kavram ve becerileri yeni ama benzer durumlara uygulama"],
+          ["5. Değerlendirme", "Açık uçlu sorular, gözlem, öz/akran değerlendirme, kavram değişimi kanıtları"]
+        ]
+      },
+      "ornek": "Kolb'a göre **'nasıl'** ve **'neden'** sorularına yanıt arayan, dikkatle izleyip düşünen öğrenci **yansıtıcı gözlem** biçimindedir."
+    },
+    {
+      "baslik": "Öğretim Stratejileri: Sunuş, Buluş ve Araştırma-İnceleme",
+      "metin": "Stratejiler, dersin genel yaklaşımını ve düşünme yönünü belirler. **Sunuş yolunda** (Ausubel) öğretmen başta **ön organize edici bilgiler** vererek yeni bilgiye temel oluşturur ve anlamlı öğrenmeyi hedefler. **Buluş yolunda** (Bruner) öğrenciler örnek ve ipuçlarıyla ilke/genellemeye kendileri ulaşır. **Araştırma-İnceleme yolunda** (J. Dewey) ise öğrenciler bilimsel yöntemin 5 aşamasını izler: problemin hissedilmesi → tanımlanması → hipotez (denence) kurulması → verilerin toplanması ve analizi → hipotezlerin sınanması ve sonuca varılması.",
+      "tablo": {
+        "basliklar": ["Özellik", "Sunuş Yolu (Ausubel)", "Buluş Yolu (Bruner)", "Araştırma-İnceleme (Dewey)"],
+        "satirlar": [
+          ["Hedef Alanı", "Bilme / Kavrama", "Kavrama, Analiz, Değerlendirme", "Uygulama, Analiz, Sentez, Değerlendirme"],
+          ["Düşünme Yolu", "Tümdengelim (genelden özele)", "Tümevarım (özelden genele)", "Tümdengelim ve Tümevarım"],
+          ["Yöntemler", "Anlatım, Soru-Cevap", "Tartışma, Örnek Olay, Problem Çözme, Beyin Fırtınası, Deney", "Problem Çözme, Proje Temelli, Beyin Fırtınası, Deney"],
+          ["Öğrenci Rolü", "Önce pasif dinleyici, sonra aktif", "Aktif katılımcı, ilke/tanıma ulaşır", "Küçük bilim insanı gibi problem çözer"],
+          ["Kullanım Aşaması", "Dersin giriş bölümü", "Dersin işleniş (geliştirme) bölümü", "Dersin sonuç bölümü"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Matematik dersinde öğrencilerin büyük bölümü ön bilgiler eksik olduğu için konuyu anlamamakta, öğretmen ise tüm öğrencilerin öğrenmesini istemektedir. Hangi model uygundur?",
+      "adimlar": [
+        "Ön bilgiler (giriş davranışları) eksik mi? Evet — diagnostik belirleme ve tamamlama gerekir.",
+        "Sınıfın tamamına yönelik hedef başarı standardı (%70) ve ek/tamamlayıcı öğretim hangi modelin merkezindedir? Bloom'un Tam Öğrenme Modeli.",
+        "Bu nedenle önerilecek model **Tam Öğrenme**dir."
+      ],
+      "cevap": "Tam Öğrenme Modeli"
+    },
+    {
+      "soru": "Isı iletkenliği konusuna başlarken öğretmen 'Evde kaynayan çorbayı karıştırırken elin yanmaması için metal mi tahta kaşık mı tercih edilir?' diye sorarak tartışma başlatır. Bu etkinlik 5E'nin hangi aşamasıdır?",
+      "adimlar": [
+        "Öğretmen doğrudan bilgi vermek ya da deney tasarlatmak yerine günlük yaşam sorusuyla merak uyandırmakta ve ön bilgileri harekete geçirmektedir.",
+        "Hipotez test etme ve çözüm bulma aşaması olsaydı Keşfetme olurdu.",
+        "İlgi çekme ve ön bilgi yoklama **Giriş (Girme)** aşamasıdır."
+      ],
+      "cevap": "Giriş (Girme) aşaması"
+    },
+    {
+      "soru": "Bir öğretmen önce 'bitkiler' konusunun temel kavramlarını, örnek ve örnek olmayan durumlarını açıklayıp ardından öğrencileri bahçeye çıkararak yaprak toplayıp sınıflandırmalarını istiyor. Hangi ikili kullanılmıştır?",
+      "adimlar": [
+        "İlk bölümde öğretmenin kavramları ve örnekleri/örnek olmayanları organize biçimde açıklaması **Sunuş yolu** stratejisidir.",
+        "İkinci bölümde öğrencilerin bahçede sorumluluk alarak doğrudan yapıp sınıflandırması **Aktif öğrenme** yaklaşımıdır."
+      ],
+      "cevap": "Sunuş yoluyla – Aktif öğrenme"
+    }
+  ],
+  "ipuclari": [
+    "Soru kökünde 'en az %70', 'ek/tamamlayıcı öğretim', 'homojen küçük grup' geçiyorsa **Tam Öğrenme**; 'yetenek + öğretimden yararlanma + sebat + fırsat + öğretimin niteliği' geçiyorsa **Carroll** seç.",
+    "Strateji ayrımında düşünme yönüne bak: **Genelden özele = Sunuş (Ausubel)**, **Özelden genele = Buluş (Bruner)**, **Denence/hipotez kurma + problem çözme = Araştırma-İnceleme (Dewey)**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ilke-ciftleri-karisikligi",
+      "ad": "Öğretim ilkelerini birbiriyle karıştırmak",
+      "neden": "Hayatilik ile somuttan soyuta, yakından uzağa ile basitten karmaşığa ya da öğrenciye görelik ile açıklık arasındaki ince farklar gözden kaçıyor.",
+      "hatirlatma": "Materyal/nesne = Somuttan soyuta; gerçek yaşam problemi = Hayatilik; yakın çevre/zaman = Yakından uzağa; ilgi-gelişim/düzey = Öğrenciye görelik.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["ogretim-ilkeleri"]
+    },
+    {
+      "id": "tam-ogrenme-isbirlikli-tuzagi",
+      "ad": "Tam öğrenmede tamamlayıcı öğretimi iş birlikli/rekabetçi sanmak",
+      "neden": "Küçük grup ifadesi geçince hemen iş birlikli öğrenme akla geliyor.",
+      "hatirlatma": "Tam öğrenmede tamamlayıcı öğretim **homojen** küçük gruplarla yapılır, iş birlikli çalışma yaptırılmaz ve rekabet yoktur.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["tam-ogrenme", "is-birlikli-ogrenme"]
+    },
+    {
+      "id": "programli-tam-karisikligi",
+      "ad": "Programlı öğretim, Carroll ve tam öğrenmeyi/kuramcılarını karıştırmak",
+      "neden": "Üçü de davranışçı/zaman-dönüt vurgulu olduğu için kuramcıları (Skinner, Carroll, Bloom) ve temel vurgu alanları karışıyor.",
+      "hatirlatma": "Skinner = Programlı (bireysel hız/materyal); Carroll = Okulda Öğrenme (5 öge, süre oranı); Bloom = Tam Öğrenme (%70, tüm sınıf).",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["programli-ogretim", "tam-ogrenme", "okulda-ogrenme"]
+    },
+    {
+      "id": "gagne-urun-karisikligi",
+      "ad": "Gagne'nin öğrenme ürünlerini ve kuram konumunu karıştırmak",
+      "neden": "Gagne'nin bilişsel stratejileri ile zihinsel becerileri ya da yalnızca tek bir kurama ait olduğu sanılabiliyor.",
+      "hatirlatma": "Gagne davranışçı + bilişsel sentezdir; en basit öğrenme işaretle, en karmaşık öğrenme problem çözmedir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["gagne-ogrenme-urunleri"]
+    },
+    {
+      "id": "coklu-zeka-tekil-tuzagi",
+      "ad": "Zekâyı tekil, sabit veya yalnızca baskın alana göre öğretilir sanmak",
+      "neden": "Eski zekâ anlayışıyla yeni çoklu zekâ anlayışı karıştırılıyor.",
+      "hatirlatma": "Gardner'a göre zekâ çoğul ve geliştirilebilirdir; tek bir baskın alana değil, birçok zekâ alanına hitap eden zenginleştirilmiş etkinlikler düzenlenir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["coklu-zeka"]
+    },
+    {
+      "id": "yapilandirmaci-5e-karisikligi",
+      "ad": "5E aşamalarını veya yapılandırmacılık ile proje/buluş ayrımını karıştırmak",
+      "neden": "Giriş ile Keşfetme soruları ve yapılandırmacılığın öznel bilgi vurgusu birbirine karışıyor.",
+      "hatirlatma": "Giriş (Girme) = merak ve ön bilgi; Keşfetme = hipotez ve deney; Proje = somut ürün ve disiplinler arası senaryo.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["yapilandirmacilik-5e", "proje-temelli-ogrenme"]
+    },
+    {
+      "id": "kolb-stilleri-karisikligi",
+      "ad": "Kolb'un dört öğrenme biçimini birbiriyle karıştırmak",
+      "neden": "Hissederek/düşünerek algılama ile izleyerek/yaparak işleme ayrımı unutuluyor.",
+      "hatirlatma": "Hissederek = Somut yaşantı; izleyerek ('nasıl/neden') = Yansıtıcı gözlem; düşünerek/kuram = Soyut kavramsallaştırma; yaparak-yaşayarak = Aktif yaşantı.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["yasantisal-ogrenme"]
+    },
+    {
+      "id": "strateji-karisikligi",
+      "ad": "Sunuş, buluş ve araştırma-inceleme stratejilerini karıştırmak",
+      "neden": "Ön organize edici, tümevarım/tümdengelim ve bilimsel yöntem aşamalarının hangi stratejiye ait olduğu karıştırılıyor.",
+      "hatirlatma": "Sunuş = Ausubel, tümdengelim, ön organize edici; Buluş = Bruner, tümevarım; Araştırma-İnceleme = Dewey, denence kurma ve problem çözme.",
+      "ilgiliAdim": 5,
+      "karisanKavramlar": ["ogretim-stratejileri"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt1-al-1",
+      "rol": "alistirma",
+      "altKavram": "ogretim-ilkeleri",
+      "soru": "Bir sınıf öğretmeni, ilkokula yeni başlayan öğrencilerinin zihinlerinde sayı kavramını oluşturmalarına yardım etmek için fasulye taneleri ile oluşturduğu kümelerle rakamları eşleştirmiştir. Öğretmen hangi öğretim ilkesini kullanmıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 299, "pdfSayfa": 294 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 299 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Açıklık", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Bilimsellik", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Bilinenden bilinmeyene", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Somuttan soyuta" },
+        { "metin": "Hedefe görelik", "yanilgi": "ilke-ciftleri-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Sayı kavramı soyuttur; fasulye taneleri ise somut materyaldir.",
+        "Soyut bir kavramı somut nesnelerle eşleştirerek öğretmek **somuttan soyuta** ilkesidir."
+      ]
+    },
+    {
+      "id": "oyt1-al-2",
+      "rol": "alistirma",
+      "altKavram": "tam-ogrenme",
+      "soru": "Tam öğrenme uygulamalarında öğrenciler arasındaki öğrenme hızı ve düzeyi farklılıklarını azaltmak için tamamlayıcı öğrenme etkinliklerine yer verilir. Aşağıdakilerden hangisi bu tamamlayıcı öğrenmeler için önerilen yöntemler arasında yer almaz?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 307, "pdfSayfa": 302 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 307 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Ek süre içinde öncekinden farklı bir yöntemle yapılan öğretim", "yanilgi": "programli-tam-karisikligi" },
+        { "metin": "Programlı öğretim olanaklarından yararlanarak yapılan öğretim", "yanilgi": "programli-tam-karisikligi" },
+        { "metin": "Konuyu farklı bir öğretim tekniği ile tekrar anlatma", "yanilgi": "programli-tam-karisikligi" },
+        { "metin": "Öğrenme eksikliklerini iş birlikli çalışmalarla giderme" },
+        { "metin": "Eğitsel oyunlarla öğretim yapma", "yanilgi": "programli-tam-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Tam öğrenme yaklaşımında tamamlayıcı (ek) öğretim **homojen** oluşturulan küçük gruplarla yürütülür; **iş birlikli çalışma** yaptırılmaz.",
+        "İş birlikli öğrenme ise heterojen gruplarla gerçekleştirilir."
+      ]
+    },
+    {
+      "id": "oyt1-al-3",
+      "rol": "alistirma",
+      "altKavram": "yapilandirmacilik-5e",
+      "soru": "Isı iletkenliği ve yalıtım konusunu işleyen öğretmen, öğrencilere evde kaynayan çorbayı karıştırırken elin yanmaması için metal veya tahta kaşıktan hangisinin tercih edilmesi gerektiğini sorar ve nedenlerini paylaşmalarını sağlar. Bu etkinlik 5E modelinin hangi aşamasını en iyi ifade eder?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 318, "pdfSayfa": 313 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 318 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Keşfetme", "yanilgi": "yapilandirmaci-5e-karisikligi" },
+        { "metin": "Derinleştirme (Detaylandırma)", "yanilgi": "yapilandirmaci-5e-karisikligi" },
+        { "metin": "Girme (Giriş)" },
+        { "metin": "Açıklama", "yanilgi": "yapilandirmaci-5e-karisikligi" },
+        { "metin": "Değerlendirme", "yanilgi": "yapilandirmaci-5e-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Soru öğrencilerin dikkatini çekmeyi, merak uyandırmayı ve ön bilgilerini harekete geçirmeyi amaçlamaktadır.",
+        "Bu rol 5E modelinin **Giriş (Girme)** aşamasına aittir."
+      ]
+    },
+    {
+      "id": "oyt1-al-4",
+      "rol": "alistirma",
+      "altKavram": "ogretim-stratejileri",
+      "soru": "Sunuş yoluyla öğretim stratejisine göre, dersin başında öğrencilere 'ön organize edici bilgiler' verilmesinin en önemli gerekçesi aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 324, "pdfSayfa": 319 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 324 örnek soru (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrencileri motive etme", "yanilgi": "strateji-karisikligi" },
+        { "metin": "Yeni bilgiye temel oluşturma" },
+        { "metin": "Öğrencileri düşündürme", "yanilgi": "strateji-karisikligi" },
+        { "metin": "Grupla çalışmayı teşvik etme", "yanilgi": "tam-ogrenme-isbirlikli-tuzagi" },
+        { "metin": "Orijinal fikir üretmelerini sağlama", "yanilgi": "strateji-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Ön organize ediciler, öğrencinin daha önce karşılaşmadığı konu hakkında ön bilgi edinmesini sağlayan örgütleyicilerdir.",
+        "Yeni bilgiler bu yapı sayesinde ön bilgilerle bağlandığı için temel gerekçe **yeni bilgiye temel oluşturma**dır."
+      ]
+    },
+    {
+      "id": "oyt1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "ogretim-ilkeleri",
+      "soru": "Derslerinde işlenen konuları gerçek yaşam problemleriyle ilişkilendirmek amacıyla örnek olay yöntemine yer veren bir öğretmenin öncelikle göz önünde bulundurduğu öğretim ilkesi aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 298, "pdfSayfa": 293 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 298 örnek soru (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Somuttan soyuta", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Hayatilik" },
+        { "metin": "Tümdengelimsel", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Ekonomiklik", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Bütünlük", "yanilgi": "ilke-ciftleri-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Konuların yaşamın içinden seçilmesi ve gerçek yaşam problemleriyle ilişkilendirilmesi **hayatilik (yaşama yakınlık)** ilkesinin gereğidir."
+      ]
+    },
+    {
+      "id": "oyt1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "ogretim-ilkeleri",
+      "soru": "Çocuğun içinde yaşadığı çevre onun öğrenme sürecini etkiler; öğretim stratejileri belirlenirken bu çevreye dikkat edilmeli ve öğrenme sürecinde etkin olarak işe koşulmalıdır. Bu ifade hangi öğretim ilkesiyle doğrudan ilişkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 2, "basiliSayfa": 298, "pdfSayfa": 293 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 298 örnek soru (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Basitten karmaşığa", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Somuttan soyuta", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Ekonomiklik", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Açıklık", "yanilgi": "ilke-ciftleri-karisikligi" },
+        { "metin": "Yakından uzağa" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Çevreyle ilişkilendirilen öğretimde etkinlikler yaşantı, yer ve zaman bakımından yakın olandan uzak olana doğru düzenlenir (**yakından uzağa**)."
+      ]
+    },
+    {
+      "id": "oyt1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "okulda-ogrenme",
+      "soru": "Beş ögesi bulunan öğrenme modelinin üçü öğrenci niteliklerine (yetenek, öğretimden yararlanma, sebat), ikisi ise öğretme sürecine (fırsat, öğretimin niteliği) aittir. Öğrenme düzeyi, etkin öğrenmede geçen sürenin gerekli süreye oranıdır. Bu model aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 2, "basiliSayfa": 307, "pdfSayfa": 302 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 307 örnek soru (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Carroll'un okulda öğrenme modeli" },
+        { "metin": "Slavin'in etkili öğretim modeli", "yanilgi": "programli-tam-karisikligi" },
+        { "metin": "Gagne'nin öğretim modeli", "yanilgi": "gagne-urun-karisikligi" },
+        { "metin": "Skinner'in programlı öğrenme modeli", "yanilgi": "programli-tam-karisikligi" },
+        { "metin": "Glaser'in temel öğretme modeli", "yanilgi": "programli-tam-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "3 öğrenci niteliği ve 2 öğretim süreci ögesi ile harcanan/gerekli süre oranı doğrudan **Carroll'un okulda öğrenme modeli**ne aittir."
+      ]
+    },
+    {
+      "id": "oyt1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "tam-ogrenme",
+      "soru": "Aşağıda verilen öğretme modeli ve bu modelin kuramcısı eşleştirmelerinden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 3, "basiliSayfa": 306, "pdfSayfa": 301 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 306 örnek soru (C) ile uyumlu; B şıkkındaki 'Ausebel' dizgi hatası 'Ausubel' olarak düzeltildi." },
+      "secenekler": [
+        { "metin": "Temel Öğrenme Modeli – Glaser", "yanilgi": "programli-tam-karisikligi" },
+        { "metin": "Anlamlı Öğrenme Modeli – Ausubel", "yanilgi": "strateji-karisikligi" },
+        { "metin": "Tam Öğrenme Modeli – A. Bandura" },
+        { "metin": "Buluş Yoluyla Öğrenme Modeli – Bruner", "yanilgi": "strateji-karisikligi" },
+        { "metin": "Programlı Öğrenme Modeli – Skinner", "yanilgi": "programli-tam-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Tam Öğrenme Modeli A. Bandura'ya değil **B. Bloom**'a aittir.",
+        "Diğer dört eşleştirme doğrudur."
+      ]
+    },
+    {
+      "id": "oyt1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "is-birlikli-ogrenme",
+      "soru": "Öğrenciler arasında rekabet yaratan, yarışmaya dayalı bir öğrenme ortamının aşağıdaki öğrenci gruplarından hangisinde motivasyonun artmasına neden olması en çok beklenir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 309, "pdfSayfa": 304 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 309 örnek soru (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Çekingen öğrenciler", "yanilgi": "tam-ogrenme-isbirlikli-tuzagi" },
+        { "metin": "Başarılı öğrenciler" },
+        { "metin": "Başarısız öğrenciler", "yanilgi": "tam-ogrenme-isbirlikli-tuzagi" },
+        { "metin": "Orta düzeydeki öğrenciler", "yanilgi": "tam-ogrenme-isbirlikli-tuzagi" },
+        { "metin": "Gölge öğrenciler", "yanilgi": "tam-ogrenme-isbirlikli-tuzagi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yarışmacı/rekabetçi ortamda 'en iyi olma' ön plandadır ve bu ortam daha çok **başarılı öğrencileri** güdüler."
+      ]
+    },
+    {
+      "id": "oyt1-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "proje-temelli-ogrenme",
+      "soru": "Elif Öğretmen, sınıfta bir grubun gribe yakalanması üzerine 'Sağlığını koruma sorumluluğunu üstlenir.' kazanımı için öğrencilerden gribin sebepleri, yayılması, tedavisi ve korunma yolları hakkında araştırma yapmalarını, bulgularına eleştirel düşüncelerini katarak sınıfta paylaşmalarını ister. Bu çalışma hangisine örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 321, "pdfSayfa": 316 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 321 örnek soru (D) ile uyumlu; kökteki 'çribin' dizgi hatası 'gribin' olarak düzeltildi." },
+      "secenekler": [
+        { "metin": "Fikir taraması", "yanilgi": "yapilandirmaci-5e-karisikligi" },
+        { "metin": "Örnek olay", "yanilgi": "yapilandirmaci-5e-karisikligi" },
+        { "metin": "Görüşme", "yanilgi": "yapilandirmaci-5e-karisikligi" },
+        { "metin": "Proje" },
+        { "metin": "Konuşma halkası", "yanilgi": "yapilandirmaci-5e-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Gerçek yaşamda karşılaşılan bir sorunun araştırılması, eleştirel düşünceyle bulgu ve özgün ürün oluşturulup sınıfta paylaşılması **proje temelli öğrenme**dir."
+      ]
+    },
+    {
+      "id": "oyt1-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "yasantisal-ogrenme",
+      "soru": "Ayşe, derste anlatılanları dikkatlice düşünen ve sezgi yoluyla çok iyi anlayan bir öğrencidir. Öğrendiklerinin özünü kavrayarak 'ne' sorusundan çok 'nasıl' ve 'neden' sorularına yanıt aramaktadır. Kolb'a göre Ayşe hangi öğrenme biçimindedir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 322, "pdfSayfa": 317 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 322 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Uzamsal öğrenme", "yanilgi": "coklu-zeka-tekil-tuzagi" },
+        { "metin": "Eklemleme", "yanilgi": "kolb-stilleri-karisikligi" },
+        { "metin": "Somut yaşantı", "yanilgi": "kolb-stilleri-karisikligi" },
+        { "metin": "Yansıtıcı gözlem" },
+        { "metin": "Soyut kavramsallaştırma", "yanilgi": "kolb-stilleri-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kolb'a göre izleyerek/dikkatle düşünerek öğrenen ve **'nasıl'** ile **'neden'** sorularına yanıt arayan öğrenci **yansıtıcı gözlem** stilindedir."
+      ]
+    },
+    {
+      "id": "oyt1-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "ogretim-stratejileri",
+      "soru": "Araştırma-inceleme yoluyla öğretme stratejisine göre aşağıdakilerden hangisinde denence (hipotez) kurma ve denenceyi doğrulama aşaması kullanılır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 3, "basiliSayfa": 325, "pdfSayfa": 320 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 325 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Çember tartışma", "yanilgi": "strateji-karisikligi" },
+        { "metin": "Laboratuvar", "yanilgi": "strateji-karisikligi" },
+        { "metin": "Problem çözme" },
+        { "metin": "Örnek olay", "yanilgi": "strateji-karisikligi" },
+        { "metin": "Zıt panel", "yanilgi": "strateji-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "J. Dewey'in araştırma-inceleme stratejisi bilimsel yönteme dayalı **problem çözme** aşamalarını (hissetme, tanımlama, denence kurma, veri toplama/analiz, denenceyi sınama) izler."
+      ]
+    },
+    {
+      "id": "oyt1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "coklu-zeka",
+      "soru": "KITAP s. 313 Örnek Soru 1'deki 'Bedensel' (D) ve 'Kinestetik' (E) şık çakışması.",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 313, "pdfSayfa": 308 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Doğru cevap C (Sosyal) olsa da s. 312'deki tabloda tek bir zekâ alanı ('Bedensel / Kinestetik Zekâ') olarak verilen ifade soruda iki ayrı seçenek (D ve E) biçiminde yazıldığı için denetim kaydı olarak ayrıldı."
+    }
+  ]
+}

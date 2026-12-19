@@ -1,0 +1,258 @@
+{
+  "id": "gp-bilissel-ve-dil-gelisimi",
+  "dersId": "gelisim-psikolojisi",
+  "sira": 2,
+  "ad": "Bilişsel ve Dil Gelişimi (Piaget & Vygotsky)",
+  "onkosullar": ["gp-temel-kavramlar-ilkeler"],
+  "ozet": "Piaget'de uyum: mevcut şemayla açıklama özümseme (genelleme benzeri), yeni şema kurma/değiştirme uyumsama (ayırt etme benzeri), birlikte ilişkilendirme örgütleme.\n4 dönem: Duyusal Motor (0–2, nesne sürekliliği), İşlem Öncesi (2–6, benmerkezcilik, odaktan uzaklaşamama, korunum yok), Somut İşlemler (6–11, korunum, tersine çevirme, somut mantık), Soyut İşlemler (11–18, hipotetik, kombinasyonel, ergen benmerkezciliği).\nVygotsky: Yakınsak Gelişim Alanı (bireysel vs. destekle yapabilme), yapı iskelesi, gelişim yönü toplumdan bireye ve dil dıştan içe.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "441-450", "pdfSayfa": "433-442" },
+    { "kod": "KITAP", "basiliSayfa": "465-469", "pdfSayfa": "457-461" }
+  ],
+  "kavramlar": [
+    {
+      "id": "ozumseme-uyumsama",
+      "ad": "Özümseme ve Uyumsama",
+      "tanim": "Özümseme yeni durumu eski şemayla açıklamadır; uyumsama şema yetersiz kalınca yeni şema kurma veya eskiyi değiştirmedir."
+    },
+    {
+      "id": "nesne-surekliligi",
+      "ad": "Nesne Sürekliliği",
+      "tanim": "Duyusal motor dönemin (8–18 ay) kazanımıdır; görüş alanından çıkan nesnenin hâlâ var olduğunu bilip aramaktır."
+    },
+    {
+      "id": "odaktan-uzaklasma-korunum",
+      "ad": "Odaktan Uzaklaşma ve Korunum",
+      "tanim": "İşlem öncesinde tek boyuta takılma (odaklanma) korunumu engeller; somut işlemlerde çok boyutlu bakış (odaktan uzaklaşma), tersine çevirme ve korunum kazanılır."
+    },
+    {
+      "id": "zpd-iskele",
+      "ad": "Yakınsak Gelişim Alanı (ZPD) ve İskele",
+      "tanim": "Vygotsky'ye göre çocuğun tek başına yapabildikleri ile yetişkin/akran yardımıyla yapabildikleri arasındaki fark ZPD'dir; desteğin kademeli çekilmesi yapı iskelesidir.",
+      "karisir": ["icsel-konusma"]
+    },
+    {
+      "id": "icsel-konusma",
+      "ad": "İçsel Konuşma vs. Monolog",
+      "tanim": "Vygotsky'de içsel konuşma yardım yerine sorunu kendi içinde çözmeye dönük yönlendirmedir; Piaget'de monolog ise benmerkezci sesli konuşmadır.",
+      "karisir": ["zpd-iskele", "sozel-senkretizm"]
+    },
+    {
+      "id": "sozel-senkretizm",
+      "ad": "Sözel Senkretizm ve Bitiştirme",
+      "tanim": "Sözel senkretizm ilgisiz ögelerin zorlama birleştirilmesidir (örn. atasözünü sözlük anlamıyla çarpıtma); bitiştirme ise neden-sonuç bağı kurmadan cümleleri yan yana getirmedir.",
+      "karisir": ["icsel-konusma"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Piaget'nin Uyum Süreçleri",
+      "metin": "Zihin yeni durumla karşılaşınca önce mevcut şemasıyla anlamaya çalışır (**özümseme** — davranışçılıktaki genellemeye benzer). Şema yetersiz kalırsa dengesizlik oluşur ve zihin yeni şema kurar ya da eskiyi değiştirir (**uyumsama** — ayırt etmeye benzer). İkisini birleştirip şemaları sınıflama ve ilişkilendirme ise **örgütleme**dir."
+    },
+    {
+      "baslik": "Piaget'nin Dört Bilişsel Gelişim Dönemi",
+      "metin": "Dönemlerin sırası evrenseldir; kazanımlar birikimli ilerler.",
+      "tablo": {
+        "basliklar": ["Dönem (Yaş)", "Temel Kazanımlar ve Sınırlılıklar"],
+        "satirlar": [
+          ["Duyusal Motor (0–2)", "Reflekslerden amaçlı davranışa, döngüsel tepkiler (1/2/3), ertelenmiş taklit, nesne sürekliliği (8–18 ay)"],
+          ["İşlem Öncesi (2–6)", "Sembolik oyun, benmerkezcilik, odaklanma, özelden özele akıl yürütme, animizm, yapaycılık, korunum yokluğu"],
+          ["Somut İşlemler (6–11)", "Odaktan uzaklaşma, empati, tersine çevirme, çok yönlü sınıflama, korunum (dekalaj: farklı yaşlarda)"],
+          ["Soyut İşlemler (11–18)", "Hipotetik, kombinasyonel, analojik, göreceli düşünme ve ergen benmerkezciliği (hayali seyirci, kişisel efsane, omnipotent)"]
+        ]
+      },
+      "uyari": "Kitap s. 446'da bilimsel düşünme maddesine animizm cümlesinin bir parçası dizgi hatasıyla yapışmıştır; ayrıca s. 445'teki dekalaj tanımı yarım kalmıştır."
+    },
+    {
+      "baslik": "Vygotsky ve Piaget Karşılaştırması",
+      "metin": "Vygotsky öğrenmede sosyo-kültürel çevreyi, yetişkin ve akran etkileşimini merkeze alır (**ZPD** ve **yapı iskelesi**). İki kuramcının en kritik farkı gelişim ve dilin yönüdür.",
+      "tablo": {
+        "basliklar": ["Boyut", "Piaget", "Vygotsky"],
+        "satirlar": [
+          ["Bilişsel Gelişim Yönü", "Bireyden topluma", "Toplumdan bireye"],
+          ["Dil Gelişim Yönü", "İçten dışa (benmerkezci → toplumsal)", "Dıştan içe (toplumsal → özel → içsel)"],
+          ["Zekâ Ölçütü", "Bireyin tek başına yapabildiği", "Tek başına + destekle yapabildiği (ZPD)"]
+        ]
+      }
+    },
+    {
+      "baslik": "Dil Gelişimi Kavramları",
+      "metin": "**Benmerkezci dil** başkasının bakışını gözetmeyen konuşmadır; **monolog** kendi kendine sesli konuşmadır. **İçsel konuşma** sorunu çözmeye dönük zihinsel planlamadır. **Sözel senkretizm** uyumsuz ögeleri zorlayarak bağdaştırmadır; **bitiştirme** neden-sonuç kurmadan ifadeleri yan yana koymaktır; **yansıtıcı dil** karşıdakinden anlayış bekleyerek duygu ifade etmektir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Köpeğe alışık bir çocuk ilk kez gördüğü kediyi 'köpek' diye çağırırsa (I), sonradan kedinin miyavladığını ve farklı olduğunu fark edip yeni bir kategori kurarsa (II) bu süreçler sırasıyla nedir?",
+      "adimlar": [
+        "I: Yeni uyarıcıyı mevcut köpek şemasıyla açıkladı → **Özümseme**.",
+        "II: Eski şemanın yetmediğini görüp yeni kedi şeması kurdu → **Uyumsama**."
+      ],
+      "cevap": "I: Özümseme · II: Uyumsama"
+    },
+    {
+      "soru": "Öğretmeninin çözdürdüğü soru-cevap stratejisini daha sonra sınavda kendi kendine zihninde tekrarlayarak problemi çözen öğrenci Vygotsky'nin hangi kavramını gösterir?",
+      "adimlar": [
+        "Başlangıçta sosyal etkileşimle öğrenilen strateji bireyselleşip içe alınmıştır.",
+        "Vygotsky'de bu içselleştirilmiş kendi kendine rehberlik **içsel konuşma (içsel dil)**dır."
+      ],
+      "cevap": "İçsel konuşma"
+    }
+  ],
+  "ipuclari": [
+    "Piaget: bireyden topluma / içten dışa; Vygotsky: toplumdan bireye / dıştan içe.",
+    "Dönem sorusunda 'korunum/tersine çevirme yok + benmerkezcilik' = İşlem Öncesi; 'somut mantık + korunum var' = Somut İşlemler; 'olasılık/değişken kontrolü/kişisel efsane' = Soyut İşlemler."
+  ],
+  "yanilgilar": [
+    {
+      "id": "piaget-donem-karisikligi",
+      "ad": "Piaget'nin dönemlerini ve özelliklerini karıştırmak",
+      "neden": "Korunum, nesne sürekliliği, hipotetik veya kombinasyonel düşünme yanlış dönemlere yerleştiriliyor.",
+      "hatirlatma": "Nesne sürekliliği = Duyusal motor; odaklanma/animizm/özelden özele = İşlem öncesi; korunum/tersine çevirme = Somut; hipotetik/kombinasyonel = Soyut.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["nesne-surekliligi", "odaktan-uzaklasma-korunum"]
+    },
+    {
+      "id": "piaget-vygotsky-yon",
+      "ad": "Piaget ve Vygotsky'nin gelişim/dil yönünü ters kurmak",
+      "neden": "Kimin toplumdan bireye, kimin bireyden topluma gittiği karıştırılıyor.",
+      "hatirlatma": "Piaget: bireyden topluma, içten dışa. Vygotsky: toplumdan bireye, dıştan içe (toplumsal → özel → içsel).",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["zpd-iskele", "icsel-konusma"]
+    },
+    {
+      "id": "ozumseme-uyumsama-karisikligi",
+      "ad": "Özümseme ile uyumsamayı karıştırmak",
+      "neden": "Eski şemayı kullanmak ile şemayı yenilemek birbirine karışıyor.",
+      "hatirlatma": "Mevcut şemaya ekleme/genelleme = Özümseme; şemayı değiştirme veya yeni şema kurma = Uyumsama.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["ozumseme-uyumsama"]
+    },
+    {
+      "id": "dil-kavram-karisikligi",
+      "ad": "İçsel konuşma, monolog, senkretizm ve bitiştirmeyi karıştırmak",
+      "neden": "Tüm erken çocukluk konuşma biçimleri aynı başlık altında toplanıyor.",
+      "hatirlatma": "Senkretizm = ilgisiz kavramı zorlama birleştirme; bitiştirme = kopuk/ters neden-sonuç; içsel konuşma = problem çözmek için içselleşen dil.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["icsel-konusma", "sozel-senkretizm"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "gp2-al-1",
+      "rol": "alistirma",
+      "altKavram": "icsel-konusma",
+      "soru": "Öğretmeniyle birlikte çalışırken öğrendiği çözüm stratejisini daha sonra tek başına oturup kendi kendine yönlendirerek kullanan bir öğrenci, Vygotsky'ye göre hangi kavramı sergilemektedir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 9, "basiliSayfa": 467, "pdfSayfa": 459 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 461 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Özümseme", "yanilgi": "ozumseme-uyumsama-karisikligi" },
+        { "metin": "Yakınsak gelişim alanı", "yanilgi": "piaget-vygotsky-yon" },
+        { "metin": "Sözel senkretizm", "yanilgi": "dil-kavram-karisikligi" },
+        { "metin": "İçsel konuşma (içsel dil)" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Sosyal yardımla öğrenilen stratejinin birey tarafından içselleştirilip kendi çözümüne rehberlik etmesi **içsel konuşma**dır."
+      ]
+    },
+    {
+      "id": "gp2-al-2",
+      "rol": "alistirma",
+      "altKavram": "odaktan-uzaklasma-korunum",
+      "soru": "İki özdeş oyun hamurundan biri parçalara ayrıldığında ağırlığının azaldığını düşünen bir çocukta Piaget'ye göre hangi beceri henüz gelişmemiştir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 2, "basiliSayfa": 465, "pdfSayfa": 457 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 461 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Nesne sürekliliği", "yanilgi": "piaget-donem-karisikligi" },
+        { "metin": "Odaktan uzaklaşma" },
+        { "metin": "Benmerkezci düşünme", "yanilgi": "piaget-donem-karisikligi" },
+        { "metin": "Özelden özele akıl yürütme", "yanilgi": "piaget-donem-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Parça sayısına (tek boyuta) takılmak odaklanmadır; soru henüz **gelişmeyen** beceriyi sorduğu için yanıt **odaktan uzaklaşma**dır."
+      ]
+    },
+    {
+      "id": "gp2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "sozel-senkretizm",
+      "soru": "Bir çocuğun atasözünü mecaz anlamıyla değil, kendi somut ve ilgisiz yaşantılarıyla zorlama biçimde bağdaştırarak yorumlaması aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö4", "soruNo": 4, "basiliSayfa": 450, "pdfSayfa": 442 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 442 örnek soru (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sözel senkretizm (bağdaştırma)" },
+        { "metin": "İçsel konuşma", "yanilgi": "dil-kavram-karisikligi" },
+        { "metin": "Yansıtıcı dil", "yanilgi": "dil-kavram-karisikligi" },
+        { "metin": "Kombinasyonel düşünme", "yanilgi": "piaget-donem-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İlgisiz ögelerin veya mecazi anlamın kişisel/somut şemayla zorlama birleştirilmesi **sözel senkretizm**dir."
+      ]
+    },
+    {
+      "id": "gp2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "nesne-surekliligi",
+      "soru": "Kendini dış dünyadan ayırt etmeye başlama, amaçlı davranışa geçiş ve döngüsel tepkiler Piaget'nin hangi dönemine aittir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 20, "basiliSayfa": 469, "pdfSayfa": 461 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 461 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Duyusal-motor dönem (0–2)" },
+        { "metin": "İşlem öncesi dönem (2–6)", "yanilgi": "piaget-donem-karisikligi" },
+        { "metin": "Somut işlemler dönemi (6–11)", "yanilgi": "piaget-donem-karisikligi" },
+        { "metin": "Soyut işlemler dönemi (11–18)", "yanilgi": "piaget-donem-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Refleksten amaçlı davranışa geçiş, döngüsel tepkiler ve nesne sürekliliği **duyusal-motor dönem** özellikleridir."
+      ]
+    },
+    {
+      "id": "gp2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "zpd-iskele",
+      "soru": "Piaget ve Vygotsky'nin dil gelişim yönü karşılaştırması aşağıdakilerden hangisinde doğru verilmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "Karşılaştırma Tablosu", "basiliSayfa": 449, "pdfSayfa": 441 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Piaget: içten dışa · Vygotsky: dıştan içe" },
+        { "metin": "Piaget: dıştan içe · Vygotsky: içten dışa", "yanilgi": "piaget-vygotsky-yon" },
+        { "metin": "İkisi de yalnızca içten dışa", "yanilgi": "piaget-vygotsky-yon" },
+        { "metin": "İkisi de yalnızca toplumdan bireye", "yanilgi": "piaget-vygotsky-yon" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Piaget benmerkezci dilden toplumsal dile (**içten dışa**); Vygotsky toplumsal dilden özel ve içsel dile (**dıştan içe**) ilerler."
+      ]
+    },
+    {
+      "id": "gp2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "odaktan-uzaklasma-korunum",
+      "soru": "Bir problemdeki tüm değişkenleri aynı anda kontrol edip olası tüm birleşimleri birlikte değerlendirme becerisi hangi düşünme türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 18, "basiliSayfa": 469, "pdfSayfa": 461 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 461 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sezgisel düşünme", "yanilgi": "piaget-donem-karisikligi" },
+        { "metin": "Özelden özele akıl yürütme", "yanilgi": "piaget-donem-karisikligi" },
+        { "metin": "Kombinasyonel (birleştirici) düşünme" },
+        { "metin": "Benmerkezci düşünme", "yanilgi": "piaget-donem-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Değişkenleri ve tüm alt şemaları birlikte örgütleyip olasılıkları bir arada değerlendirme **kombinasyonel düşünme**dir."
+      ]
+    },
+    {
+      "id": "gp2-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "odaktan-uzaklasma-korunum",
+      "soru": "KITAP Konu Testi Soru 7 (Ay'da yerçekimi varsayımsal sorusu).",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 7, "basiliSayfa": 466, "pdfSayfa": 458 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kaynak soruda bilimsel hata var (Ay'da yerçekimi yokmuş gibi kurgulanmış; gerçekte Dünya'nın yaklaşık 1/6'sı kadardır)."
+    }
+  ]
+}

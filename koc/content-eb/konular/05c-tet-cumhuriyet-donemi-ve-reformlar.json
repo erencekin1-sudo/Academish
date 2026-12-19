@@ -1,0 +1,309 @@
+{
+  "id": "tet-cumhuriyet-donemi-ve-reformlar",
+  "dersId": "turk-egitim-tarihi",
+  "sira": 3,
+  "ad": "Cumhuriyet Dönemi Eğitim Sistemi ve Reformlar",
+  "onkosullar": ["tet-osmanli-egitim-sistemi"],
+  "ozet": "Cumhuriyet döneminde eğitimin üç temel ilkesi **millî**, **çağdaş** ve **laik** olmasıdır; Atatürk'ün eğitim felsefesi bilimi, millî değerleri, köylünün aydınlanmasını ve işe yarar/uygulamalı yetiştirmeyi esas alır.\n3 Mart 1924 tarihli 430 sayılı Tevhid-i Tedrisat Kanunu ile mahalle mektepleri ve medreseler kapatılmış, tüm okullar MEB'e bağlanmış ve karma eğitime geçilmiştir; 1 Kasım 1928'de yeni Türk harfleri kabul edilmiştir.\nİlköğretim 1923'te 6 yıl, 1924'te 5 yıl, 1926'da şehirde 5/köyde 3 yıl, 1939 I. MEŞ'te köyde de 5 yıl olmuş; kitap tablosuna göre 1983'te 8 yıla çıkarılmış, 1997'de kesintisiz 8 yıl ('ilköğretim okulu') ve 2012'de 4+4+4 kademeli 12 yıl olarak düzenlenmiştir.\nOrtaöğretimde 1923'te sultani adı lise olmuş, 1924'te 3+3'e inmiş, 2005'te 4 yıla çıkarılmış ve 2012'de 12 yıllık zorunlu sistemin üçüncü kademesi olmuştur.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "274-280", "pdfSayfa": "271-277" },
+    { "kod": "SB", "basiliSayfa": "42", "pdfSayfa": "40" },
+    { "kod": "SB", "basiliSayfa": "44", "pdfSayfa": "42" }
+  ],
+  "kavramlar": [
+    {
+      "id": "tevhid-i-tedrisat",
+      "ad": "Tevhid-i Tedrisat Kanunu",
+      "tanim": "3 Mart 1924'te kabul edilen 430 sayılı Öğretim Birliği Yasasıdır. Mahalle mektepleri ve medreseler kapatılmış; subay okulları dışında tüm okullar Millî Eğitim Bakanlığına bağlanmıştır.",
+      "karisir": ["harf-inkilabi", "cumhuriyet-ilkeleri"]
+    },
+    {
+      "id": "harf-inkilabi",
+      "ad": "Yeni Türk Harfleri (1928)",
+      "tanim": "1 Kasım 1928'de yeni Türk harflerinin kabulüdür. Ardından okuma-yazma kursları, halkevleri, tiyatrolar ve kitaplıklar açılarak yaygın okuryazarlık seferberliği yürütülmüştür.",
+      "karisir": ["tevhid-i-tedrisat"]
+    },
+    {
+      "id": "cumhuriyet-ilkeleri",
+      "ad": "Cumhuriyet Eğitiminin Temel İlkeleri",
+      "tanim": "Eğitim sisteminin millî (birleştirici, dil ve yöntemde millî), çağdaş (toplumsal yaşamın, ülke ve çağın gereklerine uygun) ve laik olması ilkeleri ile Atatürk'ün bilim, köy ve üretkenlik odaklı eğitim felsefesidir.",
+      "karisir": ["tevhid-i-tedrisat"]
+    },
+    {
+      "id": "heyet-i-ilmiye",
+      "ad": "Heyet-i İlmiye Kararları (1923–1925)",
+      "tanim": "I. (1923), II. (1924) ve III. (1925) Heyet-i İlmiye toplantılarıyla ilköğretim süresi (6→5 yıl), sultani adının liseye çevrilmesi, ortaokul-lise ayrımı (3+3) ve gündüzlü ortaokullarda karma eğitim kararlaştırılmıştır.",
+      "karisir": ["maarif-teskilati-1926"]
+    },
+    {
+      "id": "maarif-teskilati-1926",
+      "ad": "Maarif Teşkilatına Dair Kanun ve I. MEŞ",
+      "tanim": "1926 Maarif Teşkilatına Dair Kanun ilköğretimi şehirde 5, köyde 3 yıl belirlemiş ve ortaöğretim okul türlerini sınıflamıştır. 1939 I. Millî Eğitim Şûrası ise köy okullarını da 5 yıla çıkarmıştır.",
+      "karisir": ["heyet-i-ilmiye", "zorunlu-egitim-reformlari"]
+    },
+    {
+      "id": "zorunlu-egitim-reformlari",
+      "ad": "Zorunlu Eğitim Süre Değişimleri (1983–2012)",
+      "tanim": "Kitap kronolojisine göre 1983 düzenlemesiyle 8 yıla çıkan ilköğretim, 1996 XV. MEŞ ve 1997 düzenlemesiyle kesintisiz 8 yıl ('ilköğretim okulu') olmuş; 2005'te ortaöğretim 4 yıla, 2012'de zorunlu eğitim 4+4+4 kademeli 12 yıla çıkarılmıştır.",
+      "karisir": ["maarif-teskilati-1926"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Cumhuriyet Dönemi İlkeleri, Tevhid-i Tedrisat ve Atatürk'ün Eğitim Felsefesi",
+      "metin": "Cumhuriyet döneminde eğitim **millî** (birleştirici, dil ve yöntemde millî), **çağdaş** (ülke ve çağın gereklerine uygun) ve **laik** olmak üzere üç temel ilkeye dayandırılmıştır.\n**3 Mart 1924'te 430 sayılı Tevhid-i Tedrisat (Öğretim Birliği) Kanunu** kabul edilerek mahalle mektepleri ve medreseler kapatılmış, subay okulları dışındaki tüm okullar MEB'e bağlanmış, yabancı dilde öğretim yapan okulların çoğu kapatılmıştır. Kız-erkek karma eğitime başlanmış, ilköğretim zorunlu ve parasız hâle getirilmiştir. **1 Kasım 1928**'de yeni Türk harfleri kabul edilmiş; okuma-yazma kursları, halkevleri, tiyatrolar ve kitaplıklar açılmıştır.\n**Atatürk'ün eğitim felsefesi:** En gerçek yol gösterici bilim ve fendir; eğitim hurafe ve yabancı düşüncelerden uzak, millî ve vatansever olmalıdır; köylü bilgiden yoksun bırakılmamalıdır; birey hem cehaletten kurtulmalı hem de sosyal-ekonomik hayatta etkili, işe yarar ve üretken olmalıdır.",
+      "uyari": "SB Test 11 Soru 8'e göre 1924 yılı gelişmeleri arasında Tevhid-i Tedrisat Kanunu, öğretim birliği, Şeriye ve Evkaf Vekâletinin kaldırılması ve John Dewey'in ziyareti sayılır; **tekke ve zaviyelerin kapatılması** 1924'e ait değildir."
+    },
+    {
+      "baslik": "İlköğretimin Gelişim Kronolojisi (1923–2012)",
+      "metin": "Cumhuriyet boyunca ilköğretim süresi, köy-kent eşitliği ve zorunluluk kapsamı aşamalı olarak genişletilmiştir.",
+      "tablo": {
+        "basliklar": ["Tarih", "Düzenleme / Kurul", "Temel Değişiklik"],
+        "satirlar": [
+          ["1923", "I. Heyet-i İlmiye", "İlköğretim 6 yıla çıkarıldı; küçük köyler için yatılı bölge okulları"],
+          ["1924", "II. Heyet-i İlmiye & Anayasa", "İlköğretim 5 yıla indirildi; Anayasa'da zorunlu ve parasız oldu"],
+          ["1926", "Maarif Teşkilatına Dair Kanun", "Şehir okulları 5 yıl, köy okulları 3 yıl; gündüzlü/yatılı okul türleri"],
+          ["1939", "I. Millî Eğitim Şûrası", "Köy okulları da 5 yıla çıkarıldı (3 sınıftan 5 sınıfa)"],
+          ["1968", "Birleştirilmiş sınıf", "Uygulama başladı"],
+          ["1973", "Millî Eğitim Temel Kanunu", "Genel, mesleki ve teknik eğitim çerçevesi (kitap notu aşağıda)"],
+          ["1983", "Yasal düzenleme", "İlköğretim 8 yıla çıkarıldı (6–14 yaş, kız-erkek zorunlu ve parasız); 'temel eğitim' yerine 'ilköğretim'"],
+          ["1996", "Taşımalı / YİBO & XV. MEŞ", "5–6 yaş okul öncesinin ilköğretime alınması, kesintisiz 8 yıl, uzun vadede 18 yaş hedefi, öğrenci merkezli yaklaşım"],
+          ["1997", "Kesintisiz 8 yıllık eğitim", "İlkokul ve ortaokul yerine 'ilköğretim okulu' ibaresi"],
+          ["2006", "XVII. MEŞ", "Zorunlu eğitimin 12 yıla çıkarılması çalışmaları başladı"],
+          ["2012", "4+4+4 sistemi", "İlkokul ve ortaokul ayrıldı; kademeli 12 yıl zorunlu eğitim (ilköğretim çağı 6–13 yaş)"]
+        ]
+      },
+      "uyari": "Kitap hem tabloda (basılı 275) hem Ö8'de (basılı 276) **1983**'ü 'zorunlu ilköğretimin 8 yıla çıktığı yıl' olarak verir; **1997**'de ise kesintisiz 8 yıllık eğitim ve 'ilköğretim okulu' ibaresini ayrı satırda sunar. Ayrıca kitap `1973 METK` ilköğretim satırında 'en az 3 yıllık' ifadesini yazmıştır (dizgi/başlık karışıklığı ihtimaline dikkat edin)."
+    },
+    {
+      "baslik": "Ortaöğretimin Gelişim Kronolojisi (1923–2016)",
+      "metin": "Ortaöğretim kademesinde Cumhuriyet'in ilk yıllarında isim ve süre düzenlemeleri yapılmış; 1973 METK, 1990/1996 şûraları, 2005 ve 2012 düzenlemeleriyle bugünkü çok programlı ve zorunlu yapıya ulaşılmıştır.",
+      "tablo": {
+        "basliklar": ["Tarih", "Düzenleme / Kurul", "Temel Değişiklik"],
+        "satirlar": [
+          ["1923", "I. Heyet-i İlmiye", "Sultani adı liseye çevrildi"],
+          ["1924", "II. Heyet-i İlmiye", "Ortaokul-lise ayrıldı; 3+3 (7→6 yıl); öğretmen okulları 5 yıl; kız liseleri tam sınıflı"],
+          ["1925", "III. Heyet-i İlmiye", "Liseler belirli merkezlerde çoğaltıldı; gündüzlü ortaokullarda karma eğitim"],
+          ["1926", "Maarif Teşkilatına Dair Kanun", "Lise, ortaokul, ilköğretmen, köy ilköğretmen ve teknik/meslek okulları sınıflaması"],
+          ["1949", "IV. Millî Eğitim Şûrası", "Lise ders konularının 4 yıllık teşkilata göre düzenlenmesi"],
+          ["1973", "METK", "Çeşitli programlı liseler; az nüfuslu yerlerde çok programlı liseler"],
+          ["1990", "XIII. MEŞ", "12–17 yaş iki kademe: I. kademe (12–14), II. kademe (15–17, lise); fen/öğretmen lisesi gibi adlandırmalar"],
+          ["1996", "XV. MEŞ", "Mesleki-teknikte eklemli (modüler) yapı; 9. sınıf sonunda ilgiye göre yönlendirme"],
+          ["2005", "Süre düzenlemesi", "Ortaöğretim 4 yıla çıkarıldı"],
+          ["2012", "4+4+4 sistemi", "Zorunlu eğitim kademeli 12 yıl"],
+          ["2016", "Tanım güncellemesi", "İlköğretime dayalı 4 yıllık zorunlu örgün/yaygın genel, mesleki, teknik kurumlar ve mesleki eğitim merkezleri"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Köy okullarının 3 yıldan 5 yıla çıkarılarak şehir ilkokullarıyla süre eşitliğinin sağlandığı kurul hangisidir?",
+      "adimlar": [
+        "1926 Maarif Teşkilatına Dair Kanun köy okullarını 3 yıl, şehir okullarını 5 yıl belirlemişti.",
+        "Köy okullarını da 5 yıla çıkaran ve 3 sınıflı köy okullarını 5 sınıflı yapan karar **1939 I. Millî Eğitim Şûrası**nda alınmıştır."
+      ],
+      "cevap": "I. Millî Eğitim Şûrası (1939)"
+    },
+    {
+      "soru": "Sultani adının liseye çevrilmesi ve ortaokul-lisenin 3+3 olarak ayrılması hangi toplantılarda gerçekleşmiştir?",
+      "adimlar": [
+        "1923 **I. Heyet-i İlmiye**: Sultani adı liseye çevrildi.",
+        "1924 **II. Heyet-i İlmiye**: Ortaokul ve lise ayrıldı; öğrenim süresi 7 yıldan 6 yıla (3+3) indirildi."
+      ],
+      "cevap": "1923 I. Heyet-i İlmiye ve 1924 II. Heyet-i İlmiye"
+    }
+  ],
+  "ipuclari": [
+    "Cumhuriyet'in ilk yıllarındaki üç kritik tarih: **3 Mart 1924** (430 sayılı Tevhid-i Tedrisat), **1926** (Maarif Teşkilatına Dair Kanun: köy 3, şehir 5), **1 Kasım 1928** (Yeni Türk Harfleri).",
+    "Zorunlu eğitim süre kronolojisi: **1923** (6) → **1924** (5) → **1926** (şehir 5/köy 3) → **1939** (hepsi 5) → **1983** (kitaba göre 8 yıl) → **1997** (kesintisiz 8 yıl) → **2005** (ortaöğretim 4) → **2012** (4+4+4, 12 yıl)."
+  ],
+  "yanilgilar": [
+    {
+      "id": "tevhid-harf-karisikligi",
+      "ad": "1924 Tevhid-i Tedrisat ile diğer Cumhuriyet düzenlemelerini karıştırmak",
+      "neden": "Erken Cumhuriyet reformlarının tarihleri ve kanun numaraları birbirine karıştırılıyor.",
+      "hatirlatma": "430 sayılı Tevhid-i Tedrisat = 3 Mart 1924 (öğretim birliği, MEB'e bağlanma); Yeni Türk Harfleri = 1 Kasım 1928; Tekke ve zaviyelerin kapatılması 1924 değildir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["tevhid-i-tedrisat", "harf-inkilabi"]
+    },
+    {
+      "id": "sure-kronoloji-karisikligi",
+      "ad": "İlköğretim ve ortaöğretim süre değişim yıllarını karıştırmak",
+      "neden": "1923/1924/1926/1939/1983/1997/2005/2012 tarihlerindeki süreler yer değiştiriliyor.",
+      "hatirlatma": "1923=6, 1924=5 (lise 3+3), 1926=köy 3/şehir 5, 1939=köy de 5, 1983=kitaba göre 8, 1997=kesintisiz 8, 2005=lise 4, 2012=4+4+4 (12 yıl).",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["heyet-i-ilmiye", "maarif-teskilati-1926", "zorunlu-egitim-reformlari"]
+    },
+    {
+      "id": "sura-heyet-karisikligi",
+      "ad": "Heyet-i İlmiye kararları ile Millî Eğitim Şûrası kararlarını karıştırmak",
+      "neden": "1923–1925 arası Heyet-i İlmiye kararlarıyla sonraki I., IV., XIII., XV., XVII. MEŞ kararları birbirine atfediliyor.",
+      "hatirlatma": "Heyet-i İlmiye (1923–1925) = sultani→lise, 3+3, karma ortaokul. I. MEŞ (1939) = köy 5 yıl; IV. MEŞ (1949) = 4 yıllık lise konuları; XIII. MEŞ (1990) = 12–17 yaş iki kademe; XV. MEŞ (1996) = kesintisiz 8 yıl + modüler mesleki eğitim.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["heyet-i-ilmiye", "maarif-teskilati-1926"]
+    },
+    {
+      "id": "ilke-felsefe-karisikligi",
+      "ad": "Cumhuriyet eğitiminin temel ilkelerini karıştırmak",
+      "neden": "Millî, çağdaş ve laik ilkelerinin ya da Atatürk'ün eğitim felsefesindeki vurguların sınırları belirsiz kalıyor.",
+      "hatirlatma": "Üç temel ilke: millî (birleştirici), çağdaş (güncel/toplumsal ihtiyaç), laik. Atatürk'ün felsefesi bilim/fen, köyün aydınlanması ve uygulamalı/üretken insan yetiştirmeyi vurgular.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["cumhuriyet-ilkeleri"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "tet3-al-1",
+      "rol": "alistirma",
+      "altKavram": "tevhid-i-tedrisat",
+      "soru": "3 Mart 1924'te çıkarılan ve Türkiye'de eğitim-öğretim işlerini düzenleyen temel yasa aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 13, "basiliSayfa": 280, "pdfSayfa": 277 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İlköğretim ve Eğitim Kanunu", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "Millî Eğitim Temel Kanunu", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "Tevhid-i Tedrisat Kanunu" },
+        { "metin": "Teşkilat-ı Esasiye Kanunu", "yanilgi": "tevhid-harf-karisikligi" },
+        { "metin": "Devlet Memurları Kanunu", "yanilgi": "tevhid-harf-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "3 Mart 1924'te kabul edilerek öğretim birliğini sağlayan temel yasa **Tevhid-i Tedrisat Kanunu**dur."
+      ]
+    },
+    {
+      "id": "tet3-al-2",
+      "rol": "alistirma",
+      "altKavram": "zorunlu-egitim-reformlari",
+      "soru": "Zorunlu eğitimin kademeli olarak 12 yıla çıkarılması (4+4+4) hangi yıl gerçekleşmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 14, "basiliSayfa": 280, "pdfSayfa": 277 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT5 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "1998", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "2002", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "2006", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "2012" },
+        { "metin": "2014", "yanilgi": "sure-kronoloji-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İlkokul ve ortaokulun ayrılarak kademeli **12 yıllık (4+4+4)** zorunlu eğitime geçilmesi **2012** yılında gerçekleşmiştir. (2006 XVII. MEŞ'te yalnızca çalışmalar başlamıştı.)"
+      ]
+    },
+    {
+      "id": "tet3-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "tevhid-i-tedrisat",
+      "soru": "Türkiye'de eğitim ve öğretimin birleştirilmesi ve tüm okulların Millî Eğitim Bakanlığına bağlanması aşağıdakilerden hangisiyle gerçekleşmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö7", "soruNo": 7, "basiliSayfa": 275, "pdfSayfa": 272 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Ö7 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "1739 sayılı Millî Eğitim Temel Kanunu ile", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "1921 Anayasası (Teşkilat-ı Esasiye) ile", "yanilgi": "tevhid-harf-karisikligi" },
+        { "metin": "I. Heyet-i İlmiye toplantısı ile", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "2. Millî Eğitim Şûrası ile", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "430 sayılı Tevhid-i Tedrisat Kanunu ile" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Öğretim birliğini sağlayan ve subay okulları dışındaki tüm okulları MEB'e bağlayan düzenleme **430 sayılı Tevhid-i Tedrisat Kanunu**dur."
+      ]
+    },
+    {
+      "id": "tet3-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "zorunlu-egitim-reformlari",
+      "soru": "2012 yılında Türkiye'de eğitim sisteminde yapılan önemli değişikliğin en belirgin özelliği aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET-T12", "soruNo": 9, "basiliSayfa": 44, "pdfSayfa": 42 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Zorunlu eğitimin 12 yıla çıkarılması" },
+        { "metin": "Yükseköğretime giriş sınavının kaldırılması", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "Yapılandırmacı eğitim anlayışına geçilmesi", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "Sadece özel okulların eğitim vermesi", "yanilgi": "ilke-felsefe-karisikligi" },
+        { "metin": "İlköğretimin süresinin 5 yıl olarak kalması", "yanilgi": "sure-kronoloji-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "2012 düzenlemesinin temel özelliği zorunlu eğitimin 4+4+4 biçiminde kademeli **12 yıla** çıkarılmasıdır."
+      ]
+    },
+    {
+      "id": "tet3-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "tevhid-i-tedrisat",
+      "soru": "1924 yılı Türk eğitim tarihinde önemli gelişmelerin yaşandığı bir yıldır. Aşağıdakilerden hangisi bu yılda olan gelişmelerden biri değildir?",
+      "kaynak": { "kod": "SB", "test": "ET-T11", "soruNo": 8, "basiliSayfa": 42, "pdfSayfa": 40 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (A) ile uyumlu. Not: KITAP yalnızca 3 Mart 1924 Tevhid-i Tedrisat Kanunu'nu detaylandırır; diğer seçenekler SB sorusunda yer almaktadır." },
+      "secenekler": [
+        { "metin": "Tekke ve zaviyelerin kapatılması" },
+        { "metin": "Tevhid-i Tedrisat Kanunu'nun çıkarılması", "yanilgi": "tevhid-harf-karisikligi" },
+        { "metin": "Eğitim-öğretimde birliğin sağlanması", "yanilgi": "tevhid-harf-karisikligi" },
+        { "metin": "Şeriye ve Evkaf Vekâletinin kaldırılması", "yanilgi": "tevhid-harf-karisikligi" },
+        { "metin": "John Dewey'in ülkemizi ziyareti", "yanilgi": "tevhid-harf-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "SB cevap anahtarına göre Tevhid-i Tedrisat Kanunu, öğretim birliği, Şeriye ve Evkaf Vekâletinin kaldırılması ve John Dewey'in ziyareti 1924 yılı gelişmelerindendir.",
+        "**Tekke ve zaviyelerin kapatılması** 1924 yılı gelişmesi değildir."
+      ]
+    },
+    {
+      "id": "tet3-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "zorunlu-egitim-reformlari",
+      "soru": "Kitaptaki kronolojiye göre zorunlu ilköğretim, Millî Eğitim Temel Kanunu'nda yapılan değişiklikle hangi yılda 8 yıla çıkarılmıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Ö8", "soruNo": 8, "basiliSayfa": 276, "pdfSayfa": 273 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Ö8 cevap anahtarı (B) ve basılı 275 tablosuyla uyumlu. Not: Kitap 1983'ü 8 yıla çıkış, 1997'yi ise kesintisiz 8 yıllık eğitim olarak ayrı satırlarda verir." },
+      "secenekler": [
+        { "metin": "1973", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "1983" },
+        { "metin": "1996", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "1997", "yanilgi": "sure-kronoloji-karisikligi" },
+        { "metin": "2006", "yanilgi": "sura-heyet-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitap hem tabloda (s. 275) hem çözümlü örnek soruda (s. 276) **1983** yılında yapılan yasal düzenlemeyle ilköğretimin 8 yıla çıkarıldığını belirtir; **1997**'yi ise kesintisiz 8 yıl ve 'ilköğretim okulu' ibaresi olarak ayırır."
+      ]
+    },
+    {
+      "id": "tet3-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "maarif-teskilati-1926",
+      "soru": "1926 Maarif Teşkilatına Dair Kanun'la 3 yıl olarak belirlenen köy okullarının da 5 yıla çıkarılması aşağıdaki hangi şûrada kararlaştırılmıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 275, "pdfSayfa": 272 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "I. Millî Eğitim Şûrası (1939)" },
+        { "metin": "IV. Millî Eğitim Şûrası (1949)", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "XIII. Millî Eğitim Şûrası (1990)", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "XV. Millî Eğitim Şûrası (1996)", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "XVII. Millî Eğitim Şûrası (2006)", "yanilgi": "sura-heyet-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Üç sınıflı köy okullarının sınıf sayısının beşe ve eğitim süresinin **5 yıla** çıkarılması **1939 I. Millî Eğitim Şûrası**nda kararlaştırılmıştır."
+      ]
+    },
+    {
+      "id": "tet3-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "harf-inkilabi",
+      "soru": "Cumhuriyet döneminde 1 Kasım 1928'de gerçekleştirilen ve ardından okuma-yazma kursları, halkevleri, tiyatrolar ve kitaplıkların açılmasını sağlayan reform aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 274, "pdfSayfa": 271 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yeni Türk harflerinin kabulü" },
+        { "metin": "Tevhid-i Tedrisat Kanunu'nun kabulü", "yanilgi": "tevhid-harf-karisikligi" },
+        { "metin": "Sultani adının liseye çevrilmesi", "yanilgi": "sura-heyet-karisikligi" },
+        { "metin": "Maarif Teşkilatına Dair Kanun", "yanilgi": "tevhid-harf-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "**1 Kasım 1928**'de yeni Türk harflerinin kabulüyle yaygın eğitim kapsamında okuma-yazma kursları, halkevleri, tiyatrolar ve kitaplıklar açılmıştır."
+      ]
+    }
+  ]
+}

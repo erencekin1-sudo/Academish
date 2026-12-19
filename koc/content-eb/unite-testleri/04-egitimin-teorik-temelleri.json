@@ -1,0 +1,196 @@
+{
+  "id": "ut-egitimin-teorik-temelleri",
+  "dersId": "egitimin-teorik-temelleri",
+  "ad": "Eğitimin Teorik Temelleri — Ünite Sonu Testi",
+  "aciklama": "Felsefenin alanları, felsefi akımlar, eğitim düşünürleri, dört eğitim felsefesi ve Türk eğitim düşüncesinden derlenmiş 10 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-tt-1",
+      "konuId": "tt-felsefi-akimlar-ve-egitim",
+      "altKavram": "idealizm",
+      "soru": "Bir yargının doğruluğunun diğer yargılarla tutarlı olmasına bağlı olduğunu, sezgisel düşünme ile Sokratik yöntemin önemli olduğunu ve eğitimin insanı bilinçli-özgür biçimde üst ideale yöneltmesi gerektiğini savunan felsefi akım hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET T9", "soruNo": 4, "basiliSayfa": 37, "pdfSayfa": 35 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Pragmatizm", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "Natüralizm", "yanilgi": "naturalizm-idealizm-karisikligi" },
+        { "metin": "Varoluşçuluk", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "Realizm", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "İdealizm" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Tutarlılık ölçütü, sezgisel düşünme, Sokratik yöntem ve manevi/zihinsel gerçeklik vurgusu **idealizm**in özellikleridir."
+      ]
+    },
+    {
+      "id": "ut-tt-2",
+      "konuId": "tt-felsefi-akimlar-ve-egitim",
+      "altKavram": "sokratik-yontem",
+      "soru": "Tarihte ilk resimli ders kitabı olarak bilinen ve görsel unsurlarla öğrenmeyi kolaylaştıran **Orbis Pictus** adlı eseri hangi düşünür kaleme almıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek", "basiliSayfa": 258, "pdfSayfa": 255 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 255 örnek soru (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "J. A. Comenius" },
+        { "metin": "J. Locke", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. J. Rousseau", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. H. Pestalozzi", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. F. Herbart", "yanilgi": "dusunur-eser-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "*Didactica Magna* ve ilk resimli ders kitabı *Orbis Pictus*, 'Milletlerin Öğretmeni' olarak anılan **J. A. Comenius**'a aittir."
+      ]
+    },
+    {
+      "id": "ut-tt-3",
+      "konuId": "tt-felsefi-akimlar-ve-egitim",
+      "altKavram": "pragmatizm",
+      "soru": "Öğrenciyi merkeze alan, yaparak-yaşayarak öğrenme ile problem çözme ve proje yöntemlerini esas alan yapılandırmacı eğitim anlayışı aşağıdaki ikiliden hangisiyle paralellik gösterir?",
+      "kaynak": { "kod": "SB", "test": "ET T5", "soruNo": 3, "basiliSayfa": 29, "pdfSayfa": 27 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Pragmatizm – İlerlemecilik" },
+        { "metin": "Varoluşçuluk – Yeniden kurmacılık", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "İdealizm – Daimicilik", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "Realizm – Esasicilik", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "Natüralizm – İdealizm", "yanilgi": "naturalizm-idealizm-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yaparak-yaşayarak öğrenme ve problem çözme, felsefi akım olarak **pragmatizm**e ve eğitim felsefesi olarak **ilerlemecilik**e karşılık gelir."
+      ]
+    },
+    {
+      "id": "ut-tt-4",
+      "konuId": "tt-felsefi-akimlar-ve-egitim",
+      "altKavram": "ontoloji",
+      "soru": "Felsefenin 'evrende gerçekten ne vardır?' sorusunu sorarak hem somut hem soyut varlıkların doğasını ve kategorilerini inceleyen dalı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 250, "pdfSayfa": 247 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Epistemoloji (Bilgi felsefesi)", "yanilgi": "felsefe-alan-karisikligi" },
+        { "metin": "Aksiyoloji (Değer felsefesi)", "yanilgi": "felsefe-alan-karisikligi" },
+        { "metin": "Ontoloji (Varlık felsefesi)" },
+        { "metin": "Etik ve estetik inceleme", "yanilgi": "felsefe-alan-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Varlık ve gerçekliğin doğasını, somut ve soyut düzeylerini inceleyen temel felsefe dalı **ontoloji (varlık felsefesi)**dir."
+      ]
+    },
+    {
+      "id": "ut-tt-5",
+      "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+      "altKavram": "ilerlemecilik",
+      "soru": "İlerlemecilik eğitim felsefesi temel alınarak oluşturulan bir eğitim programına ilişkin aşağıdaki ifadelerden hangisi uygun **değildir**?",
+      "kaynak": { "kod": "SB", "test": "ET T5", "soruNo": 1, "basiliSayfa": 29, "pdfSayfa": 27 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bilgi edinmede problem çözme esastır.", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Programın merkezinde öğrenci vardır.", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Öğretim sürecinde çocuğa yaşamda karşılaşacağı durumlar sunulur.", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Öğrenci bilgiyi aktif olarak kendisi yapılandırır.", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "İnsan doğası değişmediği için eğitimin niteliği değiştirilmemelidir." }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "'İnsan doğası değişmez' vurgusu ilerlemeciliğe değil geleneksel **daimicilik** felsefesine aittir."
+      ]
+    },
+    {
+      "id": "ut-tt-6",
+      "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+      "altKavram": "esasicilik",
+      "soru": "Esasici eğitim anlayışının doğrularını kabul etmiş bir kişinin aşağıdaki ifadelerden hangisini söylemesi **beklenmez**?",
+      "kaynak": { "kod": "SB", "test": "ET T8", "soruNo": 7, "basiliSayfa": 36, "pdfSayfa": 34 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Katı disipline ihtiyaç vardır.", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "Öğretmen alanında uzman olmalıdır.", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "Okul yaşamın ta kendisidir." },
+        { "metin": "Öğretmen kültürel mirasın temsilcisidir.", "yanilgi": "daimicilik-esasicilik-karisikligi" },
+        { "metin": "Konu alanının çok iyi özümsenmesi gerekir.", "yanilgi": "daimicilik-esasicilik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "'Okul yaşamın ta kendisidir' ilkesi esasiciliğe değil **ilerlemecilik**e aittir."
+      ]
+    },
+    {
+      "id": "ut-tt-7",
+      "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+      "altKavram": "yeniden-kurmacilik",
+      "soru": "Bir öğrenci öğretmenine 'Ülkemizde de tüm insanlar birlikte hareket edip toplumu değiştirecek bir reform yapsa çok iyi yerlere gelmez mi?' demiştir. Öğretmeni bu soruyu hangi eğitim felsefesinin ilkeleriyle örnekleyebilir?",
+      "kaynak": { "kod": "SB", "test": "ET T7", "soruNo": 11, "basiliSayfa": 34, "pdfSayfa": 32 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Daimicilik", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "Esasicilik", "yanilgi": "geleneksel-cagdas-ters" },
+        { "metin": "İlerlemecilik", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Yeniden kurmacılık" },
+        { "metin": "Varoluşçuluk", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ortak hareketle toplumu değiştirecek reform fikri doğrudan **yeniden kurmacılık** eğitim felsefesine aittir."
+      ]
+    },
+    {
+      "id": "ut-tt-8",
+      "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+      "altKavram": "ilerlemecilik",
+      "soru": "İlerlemeci eğitim anlayışına sahip bir öğretmen dersini işlerken aşağıdaki kuram/yaklaşımlardan hangisini dikkate **almaz**?",
+      "kaynak": { "kod": "SB", "test": "ET T8", "soruNo": 1, "basiliSayfa": 35, "pdfSayfa": 33 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yapılandırmacılık", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Tam öğrenme" },
+        { "metin": "Farklılaştırılmış öğretim", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "Çoklu zekâ", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" },
+        { "metin": "İş birlikçi öğrenme", "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yapılandırmacılık, farklılaştırılmış öğretim, çoklu zekâ ve iş birlikçi öğrenme ilerlemecilikle uyumludur; **tam öğrenme** ise bu grupta yer almaz."
+      ]
+    },
+    {
+      "id": "ut-tt-9",
+      "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+      "altKavram": "turk-egitim-tarihi-figurleri",
+      "soru": "Temelleri 1938 sonunda atılan ve 17 Nisan 1940 tarihli yasayla kırsalda öğretmen yetiştirip köy kalkınmasına katkı vermek üzere kurulan Köy Enstitüleri kimin öncülüğünde başlatılmıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek", "basiliSayfa": 256, "pdfSayfa": 253 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 254 örnek soru çözümü (D) ile uyumlu. (Not: KITAP metni kanun no'yu 3802 yazmış, doğrusu 3803'tür.)" },
+      "secenekler": [
+        { "metin": "Emrullah Efendi", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Hilmi Ziya Ülken", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Satı Bey", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Hasan-Âli Yücel" },
+        { "metin": "Mustafa Necati", "yanilgi": "turk-egitimci-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Köy Enstitüleri projesi dönemin Millî Eğitim Bakanı **Hasan-Âli Yücel** öncülüğünde başlatılmıştır."
+      ]
+    },
+    {
+      "id": "ut-tt-10",
+      "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+      "altKavram": "hars-medeniyet",
+      "soru": "Ziya Gökalp'in Batılılaşmanın yalnız bilim-teknikle sınırlı kalması, milli öz değerlerin korunması gerektiğini savunurken kullandığı kavram ikilisi aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 255, "pdfSayfa": 252 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Hars (milli kültür) ve medeniyet (evrensel bilim ve teknik)" },
+        { "metin": "Tuba Ağacı ve merkezi maarif", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Kişilik ve ortam ilkesi", "yanilgi": "turk-egitimci-karisikligi" },
+        { "metin": "Ordu benzetmesi ve Fenn-i Terbiye", "yanilgi": "turk-egitimci-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "**Ziya Gökalp**, eğitimin hem milli kültürü (**hars**) koruyup geliştirmesi hem de evrensel bilim ve tekniği (**medeniyet**) benimsemesi gerektiğini savunmuştur."
+      ]
+    }
+  ]
+}

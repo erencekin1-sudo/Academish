@@ -1,0 +1,349 @@
+{
+  "id": "etk-meslek-ve-ogretmenlik-etigi",
+  "dersId": "egitim-ve-ogretimde-etik",
+  "sira": 2,
+  "ad": "Mesleki Etik, İş Etiği İlkeleri ve Öğretmenlik Meslek Etiği",
+  "onkosullar": ["etk-etik-ahlak-ve-kuramlar"],
+  "ozet": "Mesleki etik, bir meslek grubunun oluşturup koruduğu kurallar bütünüdür; üyeleri belirli davranışa zorlar, yetersiz/ilkesiz üyeleri dışlar ve meslek içi rekabeti düzenler.\nBeş mesleki etik ilke vardır: doğruluk, yasallık, yeterlik, güvenilirlik, mesleğe bağlılık ve sürekli gelişim.\nİş hayatında genel etik ilkeler arasında adalet, eşitlik (temel bireysel, kısmi, blokların eşitliği), tarafsızlık, sorumluluk, insan hakları, hümanizm, hukukun üstünlüğü, hoşgörü, tutumluluk ve yasa dışı emirlere karşı direnme yer alır.\nÖğretmenlik meslek etiği altı başlıkta toplanır: profesyonel sorumluluk, mesleki etik davranışlar, mesleki uygulama ve performans, meslektaşlara karşı, öğrencilere karşı, aile ve topluma karşı etik davranışlar.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "514-517", "pdfSayfa": "499-502" },
+    { "kod": "KITAP", "basiliSayfa": "520", "pdfSayfa": "505" },
+    { "kod": "KITAP", "basiliSayfa": "523-526", "pdfSayfa": "508-511" },
+    { "kod": "SB", "basiliSayfa": "78-84", "pdfSayfa": "76-82" }
+  ],
+  "kavramlar": [
+    {
+      "id": "mesleki-etik-ilkeler",
+      "ad": "Mesleki Etik İlkeleri",
+      "tanim": "Mesleğin işleyişini ve itibarını koruyan beş ilkedir: doğruluk, yasallık, yeterlik (diploma/uzmanlık), güvenilirlik (ilkesiz üyeleri ayırma, rekabeti düzenleme, idealleri koruma) ve mesleğe bağlılık–sürekli gelişim.",
+      "karisir": ["is-hayati-ilkeler"]
+    },
+    {
+      "id": "is-hayati-ilkeler",
+      "ad": "İş Hayatında Genel Etik İlkeler",
+      "tanim": "Çalışma yaşamında benimsenen temel ilkelerdir: adalet, eşitlik (temel bireysel, kısmi, blokların eşitliği), dürüstlük, tarafsızlık, sorumluluk, insan hakları, hümanizm, bağlılık, hukukun üstünlüğü, sevgi, hoşgörü, saygı, tutumluluk, demokrasi, açıklık, emeğin hakkını verme ve yasa dışı emirlere direnme.",
+      "karisir": ["mesleki-etik-ilkeler", "ogretmenlik-meslek-etigi"]
+    },
+    {
+      "id": "ogretmenlik-meslek-etigi",
+      "ad": "Öğretmenlik Meslek Etiği",
+      "tanim": "Öğretmenlerin profesyonel sorumluluk, mesleki etik davranışlar, mesleki uygulama ve performans ile meslektaş, öğrenci, aile ve topluma karşı yükümlülüklerini tanımlayan altı ilkedir.",
+      "karisir": ["mesleki-etik-ilkeler"]
+    },
+    {
+      "id": "etik-ve-yasa",
+      "ad": "Etik ve Yasa İlişkisi",
+      "tanim": "Yasallık hukukun üstünlüğünü sağlar ancak yasaların izin verdiği her davranış etik olmayabilir; etik olan tüm durumlar da yasalarla düzenlenmez ve yaptırımları yasadan farklıdır.",
+      "karisir": ["is-hayati-ilkeler"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Mesleki Etik, İşlevleri ve Beş Temel İlke",
+      "metin": "Mesleki etik, belirli bir meslek grubunun oluşturup koruduğu kurallar ve ilkeler bütünüdür. Üç temel özelliği vardır: üyelerine emrederek belirli biçimde davranmaya zorlar, yetersiz ve ilkesiz üyeleri dışlar, meslek içi rekabeti düzenler ve hizmet ideallerini korur.\nPaydaşlar açısından **toplum** için saygınlık ve güven; **hizmet alan** için şeffaflık ve hesap verebilirlik; **meslek** için uygulanabilir bir anlayış; **meslek üyeleri** için iç/dış baskılara karşı kalkan ve gri alanlarda karar desteği sağlar.",
+      "tablo": {
+        "basliklar": ["Mesleki Etik İlke", "Ayırt Edici Özellik"],
+        "satirlar": [
+          ["Doğruluk", "Doğru sözlü, güvenilir, dürüst, içten, adil ve tarafsız olma"],
+          ["Yasallık", "Çalışma yaşamını düzenleyen yasalara ve uluslararası standartlara uyma"],
+          ["Yeterlik", "Eğitim ve diploma/belgeyle 'uzman, yetkili, yeterli kişi' kimliği kazanma"],
+          ["Güvenilirlik", "Yetersiz/ilkesiz üyeleri ayırma, rekabeti düzenleme, mesleğin ideallerini koruma"],
+          ["Mesleğe Bağlılık ve Sürekli Gelişim", "İşi önemseme, kendini sürekli geliştirme, meslektaş gelişimine katkı"]
+        ]
+      }
+    },
+    {
+      "baslik": "İş Hayatında Genel Etik İlkeler ve Uygun Davranışın Sonuçları",
+      "metin": "İş hayatında adalet (görev ve ücretin pozisyona göre dağıtılması), dürüstlük ve doğruluk, **tarafsızlık/nesnel davranma** (politik, bölgesel, inançsal, ideolojik yansızlık), sorumluluk, insan hakları, **hümanizm** (çalışanı biricik ve saygıdeğer görme), bağlılık, hukukun üstünlüğü, sevgi, hoşgörü, saygı, **tutumluluk** (zaman, emek, maliyet verimliliği), demokrasi, olumlu insan ilişkileri, açıklık, hak ve özgürlükler, emeğin hakkını verme, **yasa dışı emirlere karşı direnme** ve hizmet standartlarını yükseltme öne çıkar.\nBu ilkelere uymak iş ortamında saygınlık, güvenirlik, iyi imaj, problem çözmede kolaylık, stratejik planlama desteği, sosyal sorumluluk, haksız rekabetin engellenmesi ve kabul görme sağlar.",
+      "tablo": {
+        "basliklar": ["Eşitlik Türü", "Açıklama ve Kitap Örneği"],
+        "satirlar": [
+          ["Temel Bireysel Eşitlik", "Eşit bireylerden oluşan tek sınıf vardır (ör. tüm yurttaşların bir oy hakkı)"],
+          ["Kısmi Eşitlik", "Bireylerin özellikleri farklıdır; her zaman işlevsel değildir (ör. tüccarla memurun farklı vergi ödemesi)"],
+          ["Blokların Eşitliği", "Kadın–erkek, yaşlı–genç gibi sınıflara dayalı eşitlik anlayışıdır"]
+        ]
+      }
+    },
+    {
+      "baslik": "Öğretmenlik Meslek Etiğinin Altı İlkesi",
+      "metin": "Kitap s. 520'de öğretmenlik meslek etiğini altı başlık altında özetler. Soru kökünde hangi paydaş veya davranış vurgulandığına dikkat ederek ayırmak gerekir.",
+      "tablo": {
+        "basliklar": ["İlke", "Temel Sorumluluk"],
+        "satirlar": [
+          ["1. Profesyonel Sorumluluk", "Her öğrencinin potansiyelini geliştirecek atmosferi yaratma; çalışma standartlarına ve etik ilkelere uyma"],
+          ["2. Mesleki Etik Davranışlar", "Dürüstlükte örnek olma, kişisel nitelikleri sergileme, yasalara uyma ve saygınlığı koruma"],
+          ["3. Mesleki Uygulama ve Performans", "Yeterli bulunduktan sonra performans sorumluluğunu üstlenip yeterlilikleri sürekli geliştirme"],
+          ["4. Meslektaşlara Karşı Etik Davranışlar", "Meslektaş ilişkilerinde örnek olma; tüm üyelere eşit ve adil davranma"],
+          ["5. Öğrencilere Karşı Etik Davranışlar", "Güven duyulan eğitimci olarak her öğrencinin etkili yurttaş olma potansiyelini geliştirme"],
+          ["6. Aile ve Topluma Karşı Etik Davranışlar", "Okulu geliştirmeye katkı sunan aileler ve toplum kesimleriyle iş birliği yapma"]
+        ]
+      },
+      "uyari": "Kitap Konu Testi'nde (KT S1, S14, S16, S17) bölüm kaynakçasında yer alan *Kamu Görevlileri Etik Davranış İlkeleri Yönetmeliği* kavramları (hediye yasağı, kamu hizmeti bilinci, yönetmelik amaçları) da sorulmuştur."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Mesleki kuruluşların yetersiz ve ilkesiz üyeleri meslekten ayırması, meslek içi rekabeti düzenlemesi ve mesleğin ideallerini koruması hangi mesleki etik ilkeyle ilgilidir?",
+      "adimlar": [
+        "Diploma/belge alma **Yeterlik**, yasalara uyma **Yasallık**, doğru sözlülük **Doğruluk**tur.",
+        "Kitap s. 515'te bu üç madde doğrudan **Güvenilirlik** ilkesi altında sıralanmıştır."
+      ],
+      "cevap": "Güvenilirlik"
+    },
+    {
+      "soru": "Trafikte durdurduğu hızlı sürücünün kendi oğlu olduğunu gören bir polisin ceza yazıp yazmamakta tereddüt etmesi hangi ilkenin ihlal riskidir?",
+      "adimlar": [
+        "Burada yakınlık/akrabalık ilişkisi nedeniyle nesnel davranamama riski vardır.",
+        "Bu durum doğrudan **Tarafsızlık** (nesnel davranma) ilkesine aykırıdır."
+      ],
+      "cevap": "Tarafsızlık"
+    }
+  ],
+  "ipuclari": [
+    "Üçlü maddeyi (yetersiz/ilkesiz üyeleri ayırmak + rekabeti düzenlemek + idealleri korumak) gördüğünde doğrudan **Güvenilirlik** seç.",
+    "Öğretmenlik meslek etiğinde: 'potansiyel geliştiren ortam + standartlar' = **Profesyonel sorumluluk**; 'etkili yurttaşlık' = **Öğrencilere karşı**; 'eşit/adil davranış' = **Meslektaşlara karşı**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "meslek-ilke-karisikligi",
+      "ad": "Beş mesleki etik ilkeyi karıştırmak",
+      "neden": "Yeterlik, güvenilirlik, doğruluk, yasallık ve sürekli gelişim benzer olumlu nitelikler gibi algılanıyor.",
+      "hatirlatma": "Diploma/uzmanlık = Yeterlik; ilkesiz üyeleri ayırma/rekabet = Güvenilirlik; kanun = Yasallık; dürüstlük = Doğruluk; kendini yenileme = Sürekli gelişim.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["mesleki-etik-ilkeler"]
+    },
+    {
+      "id": "esitlik-tarafsizlik-karisikligi",
+      "ad": "Eşitlik türleri ile tarafsızlık ve diğer iş ilkelerini karıştırmak",
+      "neden": "Adalet, eşitlik, tarafsızlık, hümanizm ve profesyonellik arasındaki küçük vurgu farkları gözden kaçıyor.",
+      "hatirlatma": "Yakınlık/siyasi yansızlık = Tarafsızlık; görev-ücret dengesi = Adalet; bireyi biricik görme = Hümanizm; tek oy = Temel bireysel eşitlik.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["is-hayati-ilkeler"]
+    },
+    {
+      "id": "ogretmen-etik-karisikligi",
+      "ad": "Öğretmenlik meslek etiğinin altı başlığını karıştırmak",
+      "neden": "Profesyonel sorumluluk ile öğrencilere veya meslektaşlara karşı sorumlulukların anahtar ifadeleri karıştırılıyor.",
+      "hatirlatma": "Çalışma standartları + potansiyel ortamı = Profesyonel sorumluluk; yasalara uyma/saygınlık = Mesleki etik davranışlar; etkili yurttaş = Öğrencilere karşı.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["ogretmenlik-meslek-etigi"]
+    },
+    {
+      "id": "etik-yasa-ozdeslik",
+      "ad": "Etik olan her şeyin yasalarla düzenlendiğini sanmak",
+      "neden": "Yasallık ilkesinden hareketle etik ile hukuk tamamen örtüşüyor sanılıyor.",
+      "hatirlatma": "Yasaların izin verdiği her şey etik değildir ve etiğin yaptırımı yasadan farklıdır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["etik-ve-yasa"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "etk2-al-1",
+      "rol": "alistirma",
+      "altKavram": "mesleki-etik-ilkeler",
+      "soru": "Yetersiz ve ilkesiz üyeleri meslekten ayırmak, meslek içi rekabeti düzenlemek ve mesleğin ideallerini korumak hangi mesleki etik ilkeye yöneliktir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 11, "basiliSayfa": 525, "pdfSayfa": 510 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yeterlik", "yanilgi": "meslek-ilke-karisikligi" },
+        { "metin": "Doğruluk", "yanilgi": "meslek-ilke-karisikligi" },
+        { "metin": "Yasallık", "yanilgi": "meslek-ilke-karisikligi" },
+        { "metin": "Güvenilirlik" },
+        { "metin": "Sürekli gelişim", "yanilgi": "meslek-ilke-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kitap s. 515'te meslek hayatında güvenilirliğin sağlanması bu üç ilke maddesiyle tanımlanır."
+      ]
+    },
+    {
+      "id": "etk2-al-2",
+      "rol": "alistirma",
+      "altKavram": "ogretmenlik-meslek-etigi",
+      "soru": "Bir öğretmenin çalışma standartlarına ve etik ilkelere uygun davranarak öğrencilerinin potansiyelini geliştirecek ortam ve koşullar oluşturması hangi öğretmenlik meslek etiği ilkesidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 8, "basiliSayfa": 524, "pdfSayfa": 509 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Profesyonel sorumluluk" },
+        { "metin": "Mesleki uygulama ve performans", "yanilgi": "ogretmen-etik-karisikligi" },
+        { "metin": "Meslektaşlara karşı etik davranışlar", "yanilgi": "ogretmen-etik-karisikligi" },
+        { "metin": "Öğrencilere karşı etik davranışlar", "yanilgi": "ogretmen-etik-karisikligi" },
+        { "metin": "Aile ve topluma karşı etik davranışlar", "yanilgi": "ogretmen-etik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitap s. 520'ye göre öğrencinin potansiyelini geliştiren atmosfer yaratmak ve çalışma standartlarına uymak **profesyonel sorumluluk**tur."
+      ]
+    },
+    {
+      "id": "etk2-al-3",
+      "rol": "alistirma",
+      "altKavram": "is-hayati-ilkeler",
+      "soru": "Polis olan Ali Bey trafikte hızlı giden aracı durdurunca şoförün kendi oğlu olduğunu fark eder ve ceza yazıp yazmamakta tereddüt yaşar. Bu durumda hangi ilkenin ihlal riski vardır?",
+      "kaynak": { "kod": "SB", "test": "Etik T1", "soruNo": 6, "basiliSayfa": 78, "pdfSayfa": 76 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Güven", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Tarafsızlık" },
+        { "metin": "Kaynakların etkili kullanımı", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Mesleki bağlılık", "yanilgi": "meslek-ilke-karisikligi" },
+        { "metin": "Dürüstlük", "yanilgi": "esitlik-tarafsizlik-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yakınlık duygusuyla ayrıcalıklı davranma ihtimali doğrudan **tarafsızlık (nesnel davranma)** ilkesini zedeler."
+      ]
+    },
+    {
+      "id": "etk2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "mesleki-etik-ilkeler",
+      "soru": "Bir öğretmen takdir yetkisini makul ölçülerde kullanıyor, göreviyle ilgili bilgi, beceri ve tutumları eksiksiz kazanmış bulunuyorsa hangi ilkeye uygun davranmış olur?",
+      "kaynak": { "kod": "SB", "test": "Etik T3", "soruNo": 8, "basiliSayfa": 83, "pdfSayfa": 81 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Adalet", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Eşitlik", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Tarafsızlık", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Profesyonellik" },
+        { "metin": "Kaynakların etkili kullanımı", "yanilgi": "esitlik-tarafsizlik-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Görevin gerektirdiği bilgi, beceri ve tutumlara sahip olarak takdir yetkisini makul biçimde kullanmak **profesyonellik** (mesleki yeterlik ve sorumluluk) göstergesidir."
+      ]
+    },
+    {
+      "id": "etk2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "etik-ve-yasa",
+      "soru": "Etik ve yasa ilişkisi göz önünde bulundurulduğunda aşağıdakilerden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "SB", "test": "Etik T4", "soruNo": 2, "basiliSayfa": 84, "pdfSayfa": 82 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yasalar bireyi niyetten sorumlu tutmaz.", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "Yasalar uygulanırken etik ilkeler dikkate alınmaz.", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "Yasaların izin verdiği her şey etik olmayabilir.", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "Etiğin yaptırımı yasadan farklıdır.", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "Etik olan durumlar yasalar tarafından düzenlenir." }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Her etik ilke ya da durum yasalarda düzenlenmez; etik yasal ve geleneksel kuralların üstünde daha geniş bir ilkeler alanıdır."
+      ]
+    },
+    {
+      "id": "etk2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "ogretmenlik-meslek-etigi",
+      "soru": "Öğretmenlik mesleğinin **en önemli** etik standardı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "Etik T4", "soruNo": 4, "basiliSayfa": 84, "pdfSayfa": 82 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 108 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İnsan onuruna saygı göstermesi" },
+        { "metin": "Mesleki yeterliğe sahip olması", "yanilgi": "meslek-ilke-karisikligi" },
+        { "metin": "Görevini iyi yapması", "yanilgi": "ogretmen-etik-karisikligi" },
+        { "metin": "Kendini sürekli geliştirmesi", "yanilgi": "meslek-ilke-karisikligi" },
+        { "metin": "Diğer meslektaşları ile etkileşimli olması", "yanilgi": "ogretmen-etik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İnsan hakları ve hümanizm temelinde **insan onuruna saygı** öğretmenlik mesleğinin en üst etik standardı olarak kabul edilir."
+      ]
+    },
+    {
+      "id": "etk2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "mesleki-etik-ilkeler",
+      "soru": "Astın üstüne mutlak itaati ve sıkı hiyerarşik düzen nedeniyle öğretmenleri yaratıcılık, değişim ve yeniliklere açık olma niteliklerinden mahrum bırakan geleneksel yönetim anlayışı en çok hangi etik sorunla ilişkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 17, "basiliSayfa": 526, "pdfSayfa": 511 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Profesyonel sorumluluk", "yanilgi": "ogretmen-etik-karisikligi" },
+        { "metin": "Mesleki saygınlık", "yanilgi": "ogretmen-etik-karisikligi" },
+        { "metin": "Sürekli gelişim" },
+        { "metin": "Hizmet ilişkilerinde saydamlık", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Öğretim sürecinde katılımcılık", "yanilgi": "esitlik-tarafsizlik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Değişim ve yeniliğe açık olma olanaklarının engellenmesi doğrudan **sürekli gelişim** ilkesiyle çelişir."
+      ]
+    },
+    {
+      "id": "etk2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "etik-ve-yasa",
+      "soru": "Kamu görevlisine yönelik hediye yasağı kapsamında aşağıdaki eylemlerden hangisi **değerlendirilemez**?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 1, "basiliSayfa": 523, "pdfSayfa": 508 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (E) ile uyumlu (Kaynakça md. 5 yönetmelik sorusu)." },
+      "secenekler": [
+        { "metin": "Görev yapılan kurumla iş ilişkisi olanlardan alınan borç ve krediler", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "Hizmetten yararlananların vereceği eşya, giysi, takı veya gıda türü hediyeler", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "İş veya hizmet ilişkisi bulunanlardan alınan burs, seyahat ve ücretsiz konaklama", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "Piyasa fiyatına göre makul olmayan bedellerle yapılan alım, satım ve kiralamalar", "yanilgi": "etik-yasa-ozdeslik" },
+        { "metin": "Finans kurumlarından piyasa koşullarına göre alınan krediler" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Finans kurumlarından piyasa koşullarına göre alınan krediler görevle bağlantılı ayrıcalık oluşturmadığından hediye yasağı dışındadır."
+      ]
+    },
+    {
+      "id": "etk2-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "is-hayati-ilkeler",
+      "soru": "Kamu görevlilerinin hizmetleri yerine getirirken sürekli gelişim, katılımcılık, saydamlık, tarafsızlık, dürüstlük, kamu yararını gözetme, hesap verebilirlik, öngörülebilirlik ve beyana güveni esas alması hangi yönetmelik ilkesidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 14, "basiliSayfa": 525, "pdfSayfa": 510 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP KT cevap anahtarı (B) ile uyumlu (Kaynakça md. 5 yönetmelik sorusu)." },
+      "secenekler": [
+        { "metin": "Hizmet standartlarına uyma", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Kamu hizmeti bilinci" },
+        { "metin": "Halka hizmet bilinci", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Amaç ve misyona bağlılık", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Saygınlık ve güven", "yanilgi": "meslek-ilke-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Saydamlık, hesap verebilirlik, öngörülebilirlik ve kamu yararını gözetme bütünlüğü **kamu hizmeti bilinci** ilkesini oluşturur."
+      ]
+    },
+    {
+      "id": "etk2-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "is-hayati-ilkeler",
+      "soru": "Kitapta verilen eşitlik anlayışlarına göre tüccar sınıfı ile memurların farklı vergiler ödemesi aşağıdaki eşitlik türlerinden hangisine örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 515, "pdfSayfa": 500 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Temel bireysel eşitlik", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Kısmi eşitlik" },
+        { "metin": "Blokların eşitliği", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
+        { "metin": "Kurumsal eşitlik", "yanilgi": "esitlik-tarafsizlik-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Toplumun bireyleri aynı özelliklere sahip olmadığı için tüccarla memurun farklı vergi ödemesi **kısmi eşitlik** örneğidir (tek oy hakkı temel bireysel, kadın–erkek gibi sınıflar blokların eşitliğidir)."
+      ]
+    },
+    {
+      "id": "etk2-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "ogretmenlik-meslek-etigi",
+      "soru": "SB Etik Test 1 Soru 8 — İzleme testi yaparak öğrenme eksikliklerini giderme sorusu.",
+      "kaynak": { "kod": "SB", "test": "Etik T1", "soruNo": 8, "basiliSayfa": 79, "pdfSayfa": 77 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Cevap anahtarı D (Öğrenme ortamı sağlama) verirken soru kökündeki izleme testi ve eksik giderme vurgusu E (Mesleki yeterlilik) seçeneğini de güçlü biçimde düşündürdüğünden doğrulanmadı."
+    },
+    {
+      "id": "etk2-unv-2",
+      "rol": "konuTesti",
+      "altKavram": "ogretmenlik-meslek-etigi",
+      "soru": "SB Etik Test 3 Soru 1 — Öğretmenlik meslek etik kodlarından biri değildir sorusu.",
+      "kaynak": { "kod": "SB", "test": "Etik T3", "soruNo": 1, "basiliSayfa": 82, "pdfSayfa": 80 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Soru, KITAP s. 520'deki altı öğretmenlik meslek etiği ilkesinden farklı bir sınıflamaya dayanmakta ve cevap anahtarı D (Saygı) tartışmalı olduğundan doğrulanmadı."
+    }
+  ]
+}

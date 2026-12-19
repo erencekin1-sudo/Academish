@@ -1,0 +1,190 @@
+{
+  "id": "ut-ogrenme-psikolojisi",
+  "dersId": "ogrenme-psikolojisi",
+  "ad": "Öğrenme Psikolojisi — Ünite Sonu Testi",
+  "aciklama": "Transfer ve ket vurma, genelleme/koşullanma türleri, pekiştirme ve ceza, Gestalt yasaları, bilgiyi işleme modeli ve sosyal öğrenmeden derlenmiş 10 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-op-1",
+      "konuId": "op-temel-kavramlar-ve-davraniscilik",
+      "altKavram": "ket-vurma",
+      "soru": "Biyoloji terimlerinin önce İngilizce, ardından Latince karşılıklarını ezberleyen bir öğrencinin bir hafta sonra Latincelerini hatırlarken İngilizcelerini hatırlayamaması aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 474, "pdfSayfa": 464 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Geriye ket vurma" },
+        { "metin": "İleriye ket vurma", "yanilgi": "ileri-geri-ket-ters" },
+        { "metin": "Olumsuz aktarım", "yanilgi": "transfer-ket-vurma" },
+        { "metin": "İleriye etkin kolaylaştırma", "yanilgi": "transfer-ket-vurma" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yeni öğrenilen sözel bilgi (Latince terimler), daha önce depolanmış eski sözel bilgiyi (İngilizce terimler) bozduğu için **geriye ket vurma**dır."
+      ]
+    },
+    {
+      "id": "ut-op-2",
+      "konuId": "op-temel-kavramlar-ve-davraniscilik",
+      "altKavram": "uyarici-tepkigenellemesi",
+      "soru": "Kulağına kaçan boncuğu özenle çıkararak acısını dindiren doktora şükran duyan bir öğrencinin daha sonra karşılaştığı tüm doktorlara saygı duyması hangi genelleme türüdür?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 474, "pdfSayfa": 464 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Uyarıcı genellemesi (tepkisel)" },
+        { "metin": "Tepki genellemesi (edimsel)", "yanilgi": "genelleme-turleri" },
+        { "metin": "Öğrenmenin genellemesi", "yanilgi": "genelleme-turleri" },
+        { "metin": "Alışma", "yanilgi": "sonme-alisma-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Tek bir koşullu uyarıcıya (ilgili doktor) verilen duygusal/koşullu tepki benzer tüm uyarıcılara (tüm doktorlar) gösterildiği için **uyarıcı genellemesi**dir."
+      ]
+    },
+    {
+      "id": "ut-op-3",
+      "konuId": "op-temel-kavramlar-ve-davraniscilik",
+      "altKavram": "birlesik-ustduzey-duyusal",
+      "soru": "Elektrik şoku verilmeden önce bir ayının yanında def çalınıp türkü söyleniyor; sonraki aşamada def sesi elektrik şokuyla eşleştiriliyor. Ayı en sonunda tek başına türkü sesine de zıplama tepkisi veriyorsa bu süreç nedir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 475, "pdfSayfa": 465 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Duyusal ön koşullanma" },
+        { "metin": "Üst düzey koşullanma", "yanilgi": "kosullanma-asama-hatasi" },
+        { "metin": "Birleşik koşullanma", "yanilgi": "kosullanma-asama-hatasi" },
+        { "metin": "Karşıt koşullanma", "yanilgi": "sonme-alisma-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İki nötr uyarıcı (def ve türkü) ilk aşamada koşulsuz uyarıcı **olmadan** eşleştirilmiştir; biri sonradan koşullanınca diğeri de tepki üretmiştir (**duyusal ön koşullanma**)."
+      ]
+    },
+    {
+      "id": "ut-op-4",
+      "konuId": "op-temel-kavramlar-ve-davraniscilik",
+      "altKavram": "kacma-kacinma",
+      "soru": "Bir bireyin karanlık bir sokakta saldırıya uğradığı anda yaşadığı korku ile o tarihten sonra aynı sokağa bir daha girmemesi sırasıyla hangi kavramlarla açıklanır?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 477, "pdfSayfa": 467 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Kaçma – Kaçınma" },
+        { "metin": "Kaçınma – Kaçma", "yanilgi": "pekistirme-ceza-donut" },
+        { "metin": "Sönme – Alışma", "yanilgi": "sonme-alisma-karisikligi" },
+        { "metin": "I. tip ceza – II. tip ceza", "yanilgi": "pekistirme-ceza-donut" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Saldırı anında verilen tepki klasik koşullanmalı **kaçma**, tehlikeye tekrar maruz kalmamak için sokağa girmemek ise edimsel koşullanmalı **kaçınma**dır."
+      ]
+    },
+    {
+      "id": "ut-op-5",
+      "konuId": "op-temel-kavramlar-ve-davraniscilik",
+      "altKavram": "pekistirme-tarifeleri",
+      "soru": "Hem ay başının gelmesini beklemeyi hem de ATM'de bir dizi sıralı işlem yapmayı gerektiren maaş alma düzeni aşağıdaki pekiştirme tarifelerinden hangisine örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 478, "pdfSayfa": 468 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Katışık" },
+        { "metin": "Sabit aralıklı", "yanilgi": "tarife-karisikligi" },
+        { "metin": "Değişken oranlı", "yanilgi": "tarife-karisikligi" },
+        { "metin": "Sürekli", "yanilgi": "tarife-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "En az iki farklı tarifenin (zaman bekleme + sıralı işlemler) tamamlanmasından sonra pekiştirmeye ulaşılması **katışık** tarifedir."
+      ]
+    },
+    {
+      "id": "ut-op-6",
+      "konuId": "op-bilissel-ve-sosyal-ogrenme",
+      "altKavram": "algi-yanilmalari",
+      "soru": "Duyu organlarının yapısal özelliklerinden kaynaklanan ve tüm insanlarda ortak (evrensel) olarak görülen su içindeki sopanın kırık algılanması hangi kavramdır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 479, "pdfSayfa": 469 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Fiziksel illüzyon" },
+        { "metin": "Psikolojik illüzyon", "yanilgi": "algi-yanilmasi-karisikligi" },
+        { "metin": "Sanrı (halüsinasyon)", "yanilgi": "algi-yanilmasi-karisikligi" },
+        { "metin": "Fi olgusu", "yanilgi": "algi-yanilmasi-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bireyin ruhsal hâlinden bağımsız, evrensel ve duyu organı özelliğine dayalı algı yanılması **fiziksel illüzyon**dur."
+      ]
+    },
+    {
+      "id": "ut-op-7",
+      "konuId": "op-bilissel-ve-sosyal-ogrenme",
+      "altKavram": "tamamlama-basitlik",
+      "soru": "Bir resim öğretmeninin bir tablonun büyük bölümünü kapatıp öğrencilerinden gördükleri parçadan hareketle resmin tamamını zihinlerinde oluşturmalarını istemesi hangi Gestalt yasasıdır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 479, "pdfSayfa": 469 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Tamamlama" },
+        { "metin": "Şekil–zemin", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Süreklilik", "yanilgi": "gestalt-yasa-karisikligi" },
+        { "metin": "Yakınlık", "yanilgi": "gestalt-yasa-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bilişsel belirsizliği azaltmak için zihnin eksik parçaları kapatıp bütün hâline getirmesi **tamamlama** yasasıdır."
+      ]
+    },
+    {
+      "id": "ut-op-8",
+      "konuId": "op-bilissel-ve-sosyal-ogrenme",
+      "altKavram": "duyusal-ksb",
+      "soru": "Bilgiyi işleme modelinde duyusal kayıt ve kısa süreli belleğin (KSB) tipik süre kapasiteleri sırasıyla aşağıdakilerden hangisidir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 480, "pdfSayfa": 470 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "4–5 saniye ve 20–30 saniye" },
+        { "metin": "20–30 saniye ve 4–5 saniye", "yanilgi": "bellek-depo-kapasite" },
+        { "metin": "Sınırsız ve 20–30 saniye", "yanilgi": "bellek-depo-kapasite" },
+        { "metin": "4–5 saniye ve sınırsız", "yanilgi": "bellek-depo-kapasite" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitabın Bilgiyi İşleme tablosuna göre duyusal kayıt **4–5 saniye**, kısa süreli bellek (5–9 birimlik hacimle) **20–30 saniye** bilgi saklar."
+      ]
+    },
+    {
+      "id": "ut-op-9",
+      "konuId": "op-bilissel-ve-sosyal-ogrenme",
+      "altKavram": "geri-getirememe",
+      "soru": "Üniversite mezunlarına birinci sınıfta aldıkları ders notları sorulduğunda yüksek notlarını doğru hatırlarken düşük notlarını olduğundan yüksek hatırlamaları hangi geri getirememe nedenidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 481, "pdfSayfa": 471 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Çarpıtma" },
+        { "metin": "Bastırma", "yanilgi": "geri-getirememe-karisikligi" },
+        { "metin": "Bozulma", "yanilgi": "geri-getirememe-karisikligi" },
+        { "metin": "Bellek yitimi (amnezi)", "yanilgi": "geri-getirememe-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Önyargı ve beklentilerin eşlik ettiği hatalı hatırlama geri getirememe nedenlerinden **çarpıtma**dır."
+      ]
+    },
+    {
+      "id": "ut-op-10",
+      "konuId": "op-bilissel-ve-sosyal-ogrenme",
+      "altKavram": "sosyal-ortuk-ogrenme",
+      "soru": "Sosyal öğrenme ile örtük öğrenme arasındaki ortak yön aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 483, "pdfSayfa": 473 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 473 KT Soru 6 ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrenilenin doğrudan performansa dönüşmeyip ihtiyaç olduğunda ortaya çıkması" },
+        { "metin": "Yalnızca fiziksel illüzyonlarla gerçekleşmesi", "yanilgi": "algi-yanilmasi-karisikligi" },
+        { "metin": "Yalnızca kısa süreli bellekte depolanması", "yanilgi": "bellek-depo-kapasite" },
+        { "metin": "Her aşamada mutlaka dışsal ödüle bağlı olması", "yanilgi": "sosyal-ortuk-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Hem örtük öğrenme (Tolman) hem sosyal öğrenme (Bandura) davranışa hemen dönüşmeyen, ihtiyaç anında kullanılan öğrenme biçimleridir."
+      ]
+    }
+  ]
+}

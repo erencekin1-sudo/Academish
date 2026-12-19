@@ -1,0 +1,249 @@
+{
+  "id": "od-araclar-ve-istatistik",
+  "dersId": "olcme-ve-degerlendirme",
+  "sira": 4,
+  "ad": "Ölçme Araçları ve Temel İstatistik Hesaplamaları",
+  "onkosullar": ["od-degerlendirme-turleri", "od-hata-guvenirlik-gecerlik"],
+  "ozet": "Geleneksel araçlar: yazılı (üst düzey, şans yok, puanlama öznel), sözlü (iletişim, kullanışlılık düşük), kısa cevaplı (kapsam yüksek, ezber riski), D-Y (şans %50 en yüksek), çoktan seçmeli (objektif, sentezde yetersiz).\nTamamlayıcı (süreç temelli) araçlar: portfolyo, performans, kontrol listesi (var/yok), dereceleme ölçeği (düzey), rubrik (açık ölçütlü puanlama).\nGruplandırılmış verilerde orta nokta $X_o$ ile ortalama $\\bar{X} = \\frac{\\sum (X_o \\cdot f)}{\\sum f}$, mod (en yüksek $f$'li aralığın $X_o$'su) ve ranj $X_{o,\\max} - X_{o,\\min}$ hesaplanır.\nDüzeltme formülü: $\\text{Puan} = D - \\frac{Y}{k-1}$ ($k$: seçenek sayısı).",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "409-423", "pdfSayfa": "403-417" },
+    { "kod": "KITAP", "basiliSayfa": "426-430", "pdfSayfa": "420-424" }
+  ],
+  "kavramlar": [
+    {
+      "id": "geleneksel-araclar",
+      "ad": "Geleneksel (Klasik) Araçlar",
+      "tanim": "Yazılı, sözlü, kısa cevaplı, doğru-yanlış ve çoktan seçmeli testlerdir; genellikle sonuç ve bilişsel alan odaklıdır.",
+      "karisir": ["tamamlayici-araclar"]
+    },
+    {
+      "id": "tamamlayici-araclar",
+      "ad": "Tamamlayıcı (Süreç Temelli) Araçlar",
+      "tanim": "Portfolyo, performans görevi, kontrol listesi, dereceleme ölçeği ve rubriktir; hem süreci hem ürünü gerçek yaşama yakın bağlamda ölçer.",
+      "karisir": ["geleneksel-araclar"]
+    },
+    {
+      "id": "kontrol-rubrik-dereceleme",
+      "ad": "Kontrol Listesi vs. Dereceleme Ölçeği vs. Rubrik",
+      "tanim": "Kontrol listesi yalnızca var/yok kaydeder; dereceleme ölçeği düzeyi (kötü-orta-iyi) belirtir; rubrik ise ölçüt ve düzeyleri açık tanımlarla puanlar (objektifliği artırır)."
+    },
+    {
+      "id": "gruplandirilmis-ortalama",
+      "ad": "Gruplandırılmış Veri Ortalaması",
+      "tanim": "Her aralığın orta noktası $X_o$ ile frekansı $f$ çarpılıp toplanır ve toplam kişi sayısına ($N = \\sum f$) bölünür."
+    },
+    {
+      "id": "medyan-mod-ranj",
+      "ad": "Medyan, Mod ve Ranj",
+      "tanim": "Mod en sık tekrar eden değerdir (gruplandırılmışta en yüksek $f$'li aralığın $X_o$'su); medyan sıralı dizinin ortasıdır; ranj en büyük ile en küçük arasındaki farktır."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Geleneksel Ölçme Araçlarının Karşılaştırması",
+      "metin": "Araç seçiminde temel ölçüt hedeflenen davranışın düzeyidir. Çoktan seçmeli testlerde şans başarısını azaltmak için düzeltme formülü kullanılır: $\\text{Düzeltilmiş Puan} = D - \\frac{Y}{k-1}$ ($k$: seçenek sayısı; 4 seçeneklide 3 yanlış 1 doğruyu götürür).",
+      "tablo": {
+        "basliklar": ["Araç", "Güçlü Yanı", "Sınırlılığı / Şans Başarısı"],
+        "satirlar": [
+          ["Yazılı Yoklama", "Üst düzey düşünme ve özgün anlatım; şans yok", "Az soru (düşük kapsam), puanlama öznel"],
+          ["Sözlü Yoklama", "İletişim/konuşma ve sondaj sorularıyla derinlik", "Kullanışlılık düşük, kaygı ve öznel puanlama"],
+          ["Kısa Cevaplı", "Geniş kapsam, nesnel puanlama, şans yok", "Üst düzeyde yetersiz, ezbere yöneltebilir"],
+          ["Doğru-Yanlış", "Çok soru, hızlı ve nesnel puanlama", "Şans başarısı en yüksek (%50 = 1/2)"],
+          ["Çoktan Seçmeli", "Kapsam ve güvenirlik yüksek, analiz edilebilir", "Hazırlama zor, sentezde yetersiz, şans var"]
+        ]
+      }
+    },
+    {
+      "baslik": "Tamamlayıcı Araçlar: Kontrol Listesi, Dereceleme ve Rubrik",
+      "metin": "**Portfolyo** öğrencinin süreç boyu seçilmiş ürün dosyasıdır (bireysel gelişimi izler, sıralama yapmaz). **Performans değerlendirme** ürün ve süreci birlikte yoklar. Puanlamada **kontrol listesi** yalnızca var/yok kaydederken, **dereceleme ölçeği** düzey gösterir; **rubrik (dereceli puanlama anahtarı)** ise ölçüt ve düzeyleri önceden tanımladığı için en çok **objektifliği** artırır."
+    },
+    {
+      "baslik": "Gruplandırılmış Verilerde Ortalama, Mod ve Ranj",
+      "metin": "Puanlar aralıklar hâlinde verildiğinde önce her aralığın orta noktası $X_o = \\frac{\\text{alt} + \\text{üst}}{2}$ hesaplanır:\n- **Aritmetik ortalama:** $\\bar{X} = \\frac{\\sum (X_o \\cdot f)}{\\sum f}$\n- **Mod (tepe değer):** Frekansı ($f$) en büyük olan aralığın orta noktası ($X_o$)\n- **Ranj:** En büyük aralığın orta noktası eksi en küçük aralığın orta noktası ($X_{o,\\max} - X_{o,\\min}$)",
+      "ornek": "Aralıklar `1-3` ($f=2$) ve `4-6` ($f=3$) olsun. $X_o$ değerleri `2` ve `5`'tir. Ortalama $= \\frac{2\\cdot 2 + 5\\cdot 3}{2+3} = \\frac{19}{5} = 3{,}8$; Mod $= 5$ ($f=3$ en büyük); Ranj $= 5 - 2 = 3$."
+    },
+    {
+      "baslik": "Medyan (Ortanca), Standart Sapma ve Korelasyon",
+      "metin": "**Medyan** bulmadan önce veriler mutlaka **küçükten büyüğe sıralanır**. Terim sayısı tekse ortadaki değer, çiftse ortadaki iki değerin ortalamasıdır. Uç değerlerden etkilenmez.\n**Standart sapma ($S$)** küçüldükçe grup homojenleşir ve ayırt edicilik düşer; büyüdükçe grup heterojenleşir ve ayırt edicilik artar. **$S=0$** ise tüm puanlar eşittir. **Korelasyon ($r$)** $-1 \\le r \\le +1$ arasındadır.",
+      "uyari": "Kitaptaki PDF 417 (Basılı 423) medyan örneği `2, 2, 4, 6, 5, 9` sırasız verilmiş ve sonucu hatalı olarak `4` yazmıştır. Doğrusu: sıralayınca `2, 2, 4, 5, 6, 9` olur ve medyan $\\frac{4+5}{2} = 4{,}5$ bulunur."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "5 seçenekli bir sınavda 32 doğru ve 8 yanlışı olan öğrencinin düzeltme formülüyle puanı kaçtır?",
+      "adimlar": [
+        "Seçenek sayısı $k = 5$ olduğundan $k - 1 = 4$'tür (4 yanlış 1 doğruyu götürür).",
+        "$\\text{Düzeltilmiş Puan} = 32 - \\frac{8}{4} = 32 - 2 = 30$ bulunur."
+      ],
+      "cevap": "$30$"
+    },
+    {
+      "soru": "Puan aralıkları `10-20` ($f=2$), `21-31` ($f=4$), `32-42` ($f=2$) olan dağılımda ortalama, mod ve ranj kaçtır?",
+      "adimlar": [
+        "Orta noktalar: $X_o$: $15$, $26$, $37$. Toplam kişi: $N = 2 + 4 + 2 = 8$.",
+        "Ortalama: $\\frac{15\\cdot 2 + 26\\cdot 4 + 37\\cdot 2}{8} = \\frac{30 + 104 + 74}{8} = \\frac{208}{8} = 26$.",
+        "En yüksek frekans $f=4$ olduğundan mod $= 26$; Ranj $= 37 - 15 = 22$."
+      ],
+      "cevap": "Ortalama $= 26$, Mod $= 26$, Ranj $= 22$"
+    }
+  ],
+  "ipuclari": [
+    "Medyan sorularında ilk adım daima küçükten büyüğe sıralamadır; sıralamayı atlamak sonucu bozar.",
+    "Gruplandırılmış verilerde toplamı frekans sayısına ($\\sum f$) böl, aralık sayısına bölme!"
+  ],
+  "yanilgilar": [
+    {
+      "id": "medyan-siralama-hatasi",
+      "ad": "Medyan bulurken diziyi sıralamamak veya ortalamayla karıştırmak",
+      "neden": "Veriler küçükten büyüğe dizilmeden ortadaki iki sayı alınıyor veya çift sayıda ortadaki iki sayının toplamı 2'ye bölünmüyor.",
+      "hatirlatma": "Önce küçükten büyüğe sırala! Terim sayısı çiftse ortadaki iki sayının toplamını 2'ye böl.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["medyan-mod-ranj"]
+    },
+    {
+      "id": "grup-bolme-hatasi",
+      "ad": "Gruplandırılmış ortalamada aralık sayısına bölmek veya frekansı unutmak",
+      "neden": "$X_o$ değerleri doğrudan toplanıp aralık sayısına bölünüyor, kişi sayıları ($f$) hesaba katılmıyor.",
+      "hatirlatma": "Formül $\\bar{X} = \\frac{\\sum (X_o \\cdot f)}{\\sum f}$'dir: her orta noktayı kendi frekansıyla çarp ve toplam kişi sayısına böl.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["gruplandirilmis-ortalama"]
+    },
+    {
+      "id": "arac-ozellik-karisikligi",
+      "ad": "Ölçme araçlarının özelliklerini ve rubriğin etkisini karıştırmak",
+      "neden": "Yazılı/kısa cevaplı/D-Y/çoktan seçmeli sınırları veya rubrik–kontrol listesi–dereceleme farkları karışıyor.",
+      "hatirlatma": "D-Y şans %50 en yüksek; yazılı üst düzey ama öznel; kontrol listesi var/yok; rubrik en çok objektifliği artırır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["geleneksel-araclar", "tamamlayici-araclar", "kontrol-rubrik-dereceleme"]
+    },
+    {
+      "id": "duzeltme-formulu-hatasi",
+      "ad": "Düzeltme formülünde k yerine k-1 kullanmamak",
+      "neden": "4 seçenekli sınavda yanlış sayısı 3 yerine 4'e bölünüyor (veya 5 seçeneklide 5'e).",
+      "hatirlatma": "Formül $D - \\frac{Y}{k-1}$'dir: 5 seçeneklide 4'e, 4 seçeneklide 3'e, D-Y testinde 1'e (ya da 2Y=1D) bölünür.",
+      "ilgiliAdim": 0
+    }
+  ],
+  "sorular": [
+    {
+      "id": "od4-al-1",
+      "rol": "alistirma",
+      "altKavram": "kontrol-rubrik-dereceleme",
+      "soru": "Dereceli puanlama anahtarı (rubrik) kullanılması ölçme aracının en çok hangi niteliğini iyileştirir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 422, "pdfSayfa": 416 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 416 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kapsam geçerliğini", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Görünüş geçerliğini", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Objektifliğini (puanlama güvenirliğini)" },
+        { "metin": "Kullanışlılığını (ekonomikliğini)", "yanilgi": "arac-ozellik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Rubrik ölçüt ve performans düzeylerini açıkça tanımladığı için farklı puanlayıcıların aynı puanı vermesini sağlar (**objektiflik**)."
+      ]
+    },
+    {
+      "id": "od4-al-2",
+      "rol": "alistirma",
+      "altKavram": "gruplandirilmis-ortalama",
+      "soru": "Bir dağılımda puan aralıkları `2-4` ($f=2$) ve `5-7` ($f=3$) olarak verilmiştir. Gruplandırılmış aritmetik ortalama ve ranj sırasıyla kaçtır?",
+      "kaynak": { "kod": "KITAP", "test": "Formül Uygulaması", "basiliSayfa": 423, "pdfSayfa": 417 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "Xo = 3 ve 6; (3*2 + 6*3)/5 = 24/5 = 4,8; Ranj = 6-3 = 3." },
+      "secenekler": [
+        { "metin": "Ortalama $= 4{,}8$ · Ranj $= 3$" },
+        { "metin": "Ortalama $= 4{,}5$ · Ranj $= 3$", "yanilgi": "grup-bolme-hatasi" },
+        { "metin": "Ortalama $= 12{,}0$ · Ranj $= 5$", "yanilgi": "grup-bolme-hatasi" },
+        { "metin": "Ortalama $= 4{,}8$ · Ranj $= 5$", "yanilgi": "grup-bolme-hatasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Orta noktalar: $X_o = \\frac{2+4}{2} = 3$ ve $\\frac{5+7}{2} = 6$.",
+        "Aritmetik ortalama: $\\frac{3\\cdot 2 + 6\\cdot 3}{2+3} = \\frac{6 + 18}{5} = \\frac{24}{5} = 4{,}8$.",
+        "Gruplandırılmış ranj: $X_{o,\\max} - X_{o,\\min} = 6 - 3 = 3$."
+      ]
+    },
+    {
+      "id": "od4-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "medyan-mod-ranj",
+      "soru": "Küçükten büyüğe sıralanmamış `2, 2, 4, 6, 5, 9` veri dizisinin **medyanı (ortancası)** kaçtır?",
+      "kaynak": { "kod": "KITAP", "test": "Sayısal Örnek", "basiliSayfa": 423, "pdfSayfa": 417 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "Kitap PDF 417'deki hatalı '4' yanıtı yerine matematiksel doğru hesap (4,5) verilmiştir." },
+      "secenekler": [
+        { "metin": "$4$", "yanilgi": "medyan-siralama-hatasi" },
+        { "metin": "$4{,}5$" },
+        { "metin": "$5$", "yanilgi": "medyan-siralama-hatasi" },
+        { "metin": "$9$", "yanilgi": "medyan-siralama-hatasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Önce dizi küçükten büyüğe sıralanır: `2, 2, 4, 5, 6, 9`.",
+        "Terim sayısı çift (6) olduğu için ortadaki iki sayının ortalaması alınır: $\\frac{4 + 5}{2} = 4{,}5$."
+      ]
+    },
+    {
+      "id": "od4-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "geleneksel-araclar",
+      "soru": "5 seçenekli çoktan seçmeli bir testte 28 doğru ve 12 yanlışı olan öğrencinin düzeltilmiş puanı kaçtır?",
+      "kaynak": { "kod": "KITAP", "test": "Formül Uygulaması", "basiliSayfa": 414, "pdfSayfa": 408 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "28 - 12/(5-1) = 28 - 3 = 25." },
+      "secenekler": [
+        { "metin": "$25$" },
+        { "metin": "$25{,}6$", "yanilgi": "duzeltme-formulu-hatasi" },
+        { "metin": "$24$", "yanilgi": "duzeltme-formulu-hatasi" },
+        { "metin": "$22$", "yanilgi": "duzeltme-formulu-hatasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Düzeltme formülü $D - \\frac{Y}{k-1}$: $k = 5$ olduğundan $28 - \\frac{12}{4} = 28 - 3 = 25$."
+      ]
+    },
+    {
+      "id": "od4-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "geleneksel-araclar",
+      "soru": "Çoktan seçmeli bir testte **şans başarısını** gidermede en etkili önlem aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 9, "basiliSayfa": 429, "pdfSayfa": 423 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 425 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Soruları yalnızca kolay düzeyde hazırlamak", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Düzeltme formülü (yanlışların doğruyu götürmesi) uygulamak" },
+        { "metin": "Sınav süresini çok kısaltmak", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Seçenek sayısını ikiye indirmek", "yanilgi": "duzeltme-formulu-hatasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Rastgele işaretlemeyle kazanılan şans puanını doğrudan dengeleyen en etkili yöntem **düzeltme formülü**dür."
+      ]
+    },
+    {
+      "id": "od4-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "geleneksel-araclar",
+      "soru": "Hazırlanması kolay, puanlaması güç ve öznel, üst düzey düşünme becerilerini ölçmeye elverişli ölçme aracı hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 7, "basiliSayfa": 429, "pdfSayfa": 423 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 425 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kısa cevaplı test", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Doğru-yanlış testi", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Çoktan seçmeli test", "yanilgi": "arac-ozellik-karisikligi" },
+        { "metin": "Yazılı yoklama (açık uçlu sınav)" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Açık uçlu yazılı yoklamalar üst düzey düşünmeyi ve özgün anlatımı ölçer; ancak puanlaması zaman alıcı ve özneldir."
+      ]
+    },
+    {
+      "id": "od4-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "medyan-mod-ranj",
+      "soru": "KITAP PDF 417'deki `2, 2, 4, 6, 5, 9` medyan örneğinin orijinal '4' yanıtı.",
+      "kaynak": { "kod": "KITAP", "test": "Sayısal Örnek", "basiliSayfa": 423, "pdfSayfa": 417 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kaynakta dizi küçükten büyüğe sıralanmamış ve (4+6)/2 = 4 şeklinde hatalı hesaplanmıştır; doğrusu 4,5 olup ayrı doğrulanmış soru olarak eklendi."
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "id": "ut-degerler-egitimi",
+  "dersId": "degerler-egitimi",
+  "ad": "Değerler Eğitimi — Ünite Sonu Testi",
+  "aciklama": "Değer kavramı, okul yapısı, değerler eğitimi akımları, felsefi temeller ve çağdaş yaklaşımlardan derlenmiş 8 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-de-1",
+      "konuId": "de-deger-kavrami-ve-siniflamalar",
+      "altKavram": "okul-yapisi-ve-kultur",
+      "soru": "Kitaptaki sınıflamaya göre okuldaki öğrenci sayısı ve okulun büyüklüğü ile karar alma ve yönetim şekli sırasıyla okulun hangi yapısal özellikleridir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 499, "pdfSayfa": 485 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Fiziksel yapı – İdari yapı" },
+        { "metin": "Sosyal yapı – Okul kültürü", "yanilgi": "okul-disi-dogrudan-etki" },
+        { "metin": "İdari yapı – Fiziksel yapı", "yanilgi": "okul-disi-dogrudan-etki" },
+        { "metin": "Okul kültürü – Sosyal yapı", "yanilgi": "okul-disi-dogrudan-etki" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitaba göre (Basılı 499–500): öğrenci sayısı ve okul büyüklüğü **fiziksel yapı**, sosyoekonomik düzey **sosyal yapı**, karar alma ve yönetim şekli **idari yapı**, ahlaki değerler ve sosyal ilişkiler ise **okul kültürü**dür."
+      ]
+    },
+    {
+      "id": "ut-de-2",
+      "konuId": "de-deger-kavrami-ve-siniflamalar",
+      "altKavram": "evrensel-toplumsal-deger",
+      "soru": "ABD, Arap ülkeleri ve Avustralya–Türkiye'de değerler eğitimi için daha sık kullanılan kavramlar sırasıyla aşağıdakilerden hangisidir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 500, "pdfSayfa": 486 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Ahlak eğitimi – Karakter eğitimi – Değerler eğitimi", "yanilgi": "ortak-kavram-sanisi" },
+        { "metin": "Karakter eğitimi – Ahlak eğitimi – Değerler eğitimi" },
+        { "metin": "Değerler eğitimi – Karakter eğitimi – Ahlak eğitimi", "yanilgi": "ortak-kavram-sanisi" },
+        { "metin": "Karakter eğitimi – Değerler eğitimi – Ahlak eğitimi", "yanilgi": "ortak-kavram-sanisi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitaba göre (Basılı 499–500): ABD'de **karakter eğitimi**, Arap ülkelerinde **ahlak eğitimi**, Avustralya ve Türkiye'de **değerler eğitimi** kavramları öne çıkar."
+      ]
+    },
+    {
+      "id": "ut-de-3",
+      "konuId": "de-deger-kavrami-ve-siniflamalar",
+      "altKavram": "degerler-egitimi-akimlari",
+      "soru": "Kendini bilme, eleştirel ve yaratıcı düşünme, karar alma becerileri ve özsaygı (onur) içerikleri kitaptaki hangi değerler eğitimi akımına aittir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Değer Gerçekleştirme" },
+        { "metin": "Karakter Eğitimi", "yanilgi": "akim-icerik-karisikligi" },
+        { "metin": "Vatandaşlık Eğitimi", "yanilgi": "akim-icerik-karisikligi" },
+        { "metin": "Ahlak Eğitimi", "yanilgi": "akim-icerik-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kendini bilme, eleştirel/yaratıcı düşünme, karar alma, özsaygı (onur), iletişim ve sosyal beceriler **Değer Gerçekleştirme** akımında listelenir."
+      ]
+    },
+    {
+      "id": "ut-de-4",
+      "konuId": "de-deger-kavrami-ve-siniflamalar",
+      "altKavram": "degerler-egitimi-akimlari",
+      "soru": "Kitaba göre okul öncesi dönemde çocuğun ahlaki dünyasını ilgilendiren üç alan aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Pozitif adalet, otorite, sorumluluk ve suçlama" },
+        { "metin": "Rekabet, ödül, emsallerle kıyaslama", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
+        { "metin": "Fiziksel yapı, sosyal yapı, idari yapı", "yanilgi": "okul-disi-dogrudan-etki" },
+        { "metin": "Örgün, yaygın ve informal eğitim", "yanilgi": "egitim-turu-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitapta (Basılı 503) okul öncesi dönemde çocuğun ahlaki dünyasını ilgilendiren üç alan **pozitif adalet, otorite, sorumluluk ve suçlama** olarak verilir."
+      ]
+    },
+    {
+      "id": "ut-de-5",
+      "konuId": "de-degerler-egitimi-yaklasimlari",
+      "altKavram": "felsefi-temeller",
+      "soru": "John Rawls'un **Sosyal Adalet** anlayışına göre aşağıdakilerden hangisi adil olanı tanımlar?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 501, "pdfSayfa": 487 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Değerlerin mutlak ve değiştirilemez olması", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "İnsana her durumda en fazla mutluluk veren davranışın seçilmesi", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "Toplumun en alt tabakasında olanların refahını ve iyiliğini artıracak şeyler" },
+        { "metin": "Yalnızca düzenli alıştırma ve disiplinle erdem kazanılması", "yanilgi": "felsefi-akim-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kitap tablosuna göre (Basılı 501) Rawls'un Sosyal Adalet tezi: **'Toplumun en alt tabakasında olanların refah seviyesini ve iyiliğini artıracak olan şeyler adildir.'**"
+      ]
+    },
+    {
+      "id": "ut-de-6",
+      "konuId": "de-degerler-egitimi-yaklasimlari",
+      "altKavram": "geleneksel-ve-telkin",
+      "soru": "Türkiye'deki geleneksel izcilik çalışmaları ve din eğitimi, kitaptaki hangi değer eğitimi yaklaşımının uygulama örnekleri olarak verilmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 501, "pdfSayfa": 487 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Geleneksel Karakter Eğitimi" },
+        { "metin": "Değer Belirginleştirme Yaklaşımı", "yanilgi": "telkin-geleneksel-karisikligi" },
+        { "metin": "Sosyal Alan Yaklaşımı", "yanilgi": "cagdas-uc-karisikligi" },
+        { "metin": "Bütünleştirici Etik Eğitim", "yanilgi": "cagdas-uc-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitapta (Basılı 501) Türkiye'deki geleneksel izcilik çalışmaları ve din eğitimi, **Geleneksel Karakter Eğitimi** uygulamalarına örnek olarak gösterilmiştir."
+      ]
+    },
+    {
+      "id": "ut-de-7",
+      "konuId": "de-degerler-egitimi-yaklasimlari",
+      "altKavram": "belirginlestirme-ve-analiz",
+      "soru": "İlerlemeci eğitim felsefesini temel alan, bir değer empoze etmekten kaçınarak bireyin kendi yaşam tecrübeleriyle özerk kimlik ve değer sistemi oluşturmasını öngören yaklaşım aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 502, "pdfSayfa": 488 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Telkin Yaklaşımı", "yanilgi": "telkin-geleneksel-karisikligi" },
+        { "metin": "Değer Belirginleştirme Yaklaşımı" },
+        { "metin": "Değer Analizi Yaklaşımı", "yanilgi": "sorgulama-analiz-belirginlestirme" },
+        { "metin": "Ahlaki Sorgulama Yaklaşımı", "yanilgi": "sorgulama-analiz-belirginlestirme" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İlerlemeci eğitim felsefesi, empoze etmekten kaçınma ve yaşam deneyimleriyle özerk kimlik yapılandırma **Değer Belirginleştirme Yaklaşımı**nın ayırt edici özellikleridir."
+      ]
+    },
+    {
+      "id": "ut-de-8",
+      "konuId": "de-degerler-egitimi-yaklasimlari",
+      "altKavram": "duyarlilik-ahlaki",
+      "soru": "Aşağıdakilerden hangisi akılcı değerler eğitimini eleştiren **Duyarlılık Ahlakı** yaklaşımının kitapta sayılan ahlak eğitimi bileşenleri arasında yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Model alma, diyalog, uygulama ve doğrulama" },
+        { "metin": "Tümdengelimsel anlatım, ödül ve pekiştirme", "yanilgi": "telkin-geleneksel-karisikligi" },
+        { "metin": "Duygusal olmadan mantıksal ayırt etme", "yanilgi": "duyarlilik-akilci-karisikligi" },
+        { "metin": "İkilemler üzerinden ahlak gelişim evresi ölçme", "yanilgi": "duyarlilik-akilci-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitaba göre (Basılı 503) Duyarlılık Ahlakı yaklaşımında ahlak eğitiminin dört bileşeni **model alma, diyalog, uygulama ve doğrulama**dır."
+      ]
+    }
+  ]
+}

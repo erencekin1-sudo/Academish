@@ -1,0 +1,345 @@
+{
+  "id": "et-temel-kavramlar-ve-turler",
+  "dersId": "egitimin-temelleri",
+  "sira": 1,
+  "ad": "Eğitimin Tanımı, Amaçları ve Türleri",
+  "onkosullar": [],
+  "ozet": "Eğitim, bireyin kendi yaşantılarıyla istendik yönde bilgi, beceri ve değer kazanmasını sağlayan yaşam boyu süreçtir.\nFelsefi akımlara göre eğitimin odağı değişir (idealizmde değer/karakter, realizmde kültürel aktarım, pragmatizmde yaşantıyla problem çözme, marksizmde doğayı dönüştüren üretim, natüralizmde doğal olgunlaşma).\nFormal eğitim (örgün ve yaygın) planlı-programlı ve denetimlidir; informal eğitim kendiliğinden, plansız gelişir ve olumsuz sonuç da doğurabilir.\nAydın'ın (1995) amaç sınıflaması dört boyuttan oluşur: entelektüel, toplumsal, kişisel ve verimlilik.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "219-224", "pdfSayfa": "216-221" },
+    { "kod": "KITAP", "basiliSayfa": "229-230", "pdfSayfa": "226-227" },
+    { "kod": "SB", "basiliSayfa": "5-9", "pdfSayfa": "3-7" }
+  ],
+  "kavramlar": [
+    {
+      "id": "formal-egitim",
+      "ad": "Formal Eğitim",
+      "tanim": "Önceden belirlenmiş amaç, müfredat, zaman ve mekân içinde uzman eğitmenlerce yürütülen, denetlenen planlı eğitim türüdür. Örgün ve yaygın eğitimi birlikte kapsar.",
+      "karisir": ["informal-egitim"]
+    },
+    {
+      "id": "informal-egitim",
+      "ad": "İnformal Eğitim",
+      "tanim": "Aile, çevre, medya ve günlük yaşam içinde kendiliğinden, plansız ve belgesiz gerçekleşen öğrenme sürecidir; olumlu olduğu kadar olumsuz davranış değişikliği de doğurabilir.",
+      "karisir": ["formal-egitim", "yaygin-egitim"]
+    },
+    {
+      "id": "orgun-egitim",
+      "ad": "Örgün Eğitim",
+      "tanim": "Okul çatısı altında belirli yaş gruplarına, kademeli (ön koşullu) biçimde ve sonunda diploma verilecek şekilde yürütülen formal eğitimdir.",
+      "karisir": ["yaygin-egitim"]
+    },
+    {
+      "id": "yaygin-egitim",
+      "ad": "Yaygın Eğitim",
+      "tanim": "Örgün sistem dışında, yaş sınırı esnek, genellikle gönüllü ve sertifikalı yürütülen planlı eğitimdir (halk eğitimi, meslek kursları, hizmet içi eğitim).",
+      "karisir": ["orgun-egitim", "informal-egitim"]
+    },
+    {
+      "id": "algin-egitim",
+      "ad": "Algın Eğitim",
+      "tanim": "Toplumsal kurumlar, kitle iletişim araçları ve yakın çevre etkileşimiyle toplumun tüm kesimlerine ulaşan kurumsal müfredat dışı bilgi ve davranış aktarımıdır.",
+      "karisir": ["yaygin-egitim"]
+    },
+    {
+      "id": "kulturleme-kulturlesme",
+      "ad": "Kültürleşme",
+      "tanim": "Farklı kültürlerin karşılaşması sonucu karşılıklı kültürel alışveriş ve değişimin yaşanmasıdır (tek yönlü aktarım olan kültürlemeden ve yok olma/benzeşme olan asimilasyondan ayrılır).",
+      "karisir": ["informal-egitim"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Eğitim, Felsefi Akımlar ve Yetkin-Erdemli İnsan",
+      "metin": "Eğitim yalnızca akademik bilgi aktarımı değil; karakter gelişimi, toplumsal uyum ve kültürel aktarımı da kapsayan yaşam boyu bir süreçtir. Kitap eğitimi ayrıca disiplin, sosyal hizmet, kazantı, öğrenim, sosyal kurum ve kasıtlı kültürleme aracı anlamlarıyla açıklar.\nTürkiye Yüzyılı Maarif Modeli, öğrenciyi zihinsel, duygusal, sosyal, fiziksel ve ahlaki boyutlarıyla bütüncül görür ve 'Yetkin ve Erdemli İnsan' anlayışını merkeze alır. Kitap bu modelde idealizm izlerinin daha baskın olduğunu belirtir.",
+      "tablo": {
+        "basliklar": ["Felsefi Akım", "Eğitimin Temel Odağı"],
+        "satirlar": [
+          ["İdealizm", "Özgür ve bilinçli çabayla mutlak değerlere, zihinsel ve ahlaki olgunluğa yönelme"],
+          ["Realizm", "Kültürel mirası yeni kuşaklara aktararak topluma ve nesnel gerçekliğe uyum sağlama"],
+          ["Pragmatizm", "Yaşantı temelli deneyimlerle bireyi yeniden inşa etme ve problem çözme becerisi"],
+          ["Marksizm", "Bireyi çok yönlü geliştirip doğayı dönüştüren üretken özne olarak yetiştirme"],
+          ["Natüralizm", "Doğuştan gelen özellikleri doğal olgunlaşma akışı içinde destekleme"]
+        ]
+      },
+      "uyari": "Kitapta 'eğitimin altı anlamı' denir ancak madde listesinde kasıtlı kültürleme aracı ayrı madde yerine sosyal hizmet içinde parantezle verildiği için 5 madde görünür."
+    },
+    {
+      "baslik": "Eğitimin Amaçları (Aydın, 1995)",
+      "metin": "Eğitim amaçları bireyi hem zihinsel açıdan hem de toplum, kişilik ve mesleki yaşam bakımından geliştirecek şekilde dört boyutta sınıflanır. Bir soru kökünde eleştirel düşünme veya yeni bilgi üretme öne çıkıyorsa entelektüel boyut; yurttaşlık veya iş birliği öne çıkıyorsa toplumsal boyut; sağlık, etik veya estetik öne çıkıyorsa kişisel boyut; mesleğe hazırlama veya bilinçli tüketici olma öne çıkıyorsa verimlilik boyutu seçilir.",
+      "tablo": {
+        "basliklar": ["Boyut", "Öne Çıkan Alt Ögeler"],
+        "satirlar": [
+          ["Entelektüel Boyut", "Bilgi edinme, iletişimle bilgi sağlama, yeni bilgi üretme, öğrenme merakı"],
+          ["Toplumsal Boyut", "İnsandan insana iş birliği, yurttaşlık ödevleri, ulusal bağlılık, küresel ilişkiler"],
+          ["Kişisel Boyut", "Fiziksel gelişim, duygusal-zihinsel sağlık, etik-ahlaki dürüstlük, estetik ve boş zaman"],
+          ["Verimlilik Boyutu", "Mesleki rehberlik, mesleğe hazırlama, ev ekonomisi, bilinçli tüketici yetiştirme"]
+        ]
+      }
+    },
+    {
+      "baslik": "Örgün, Yaygın ve Algın Eğitim",
+      "metin": "Örgün eğitim; okul öncesi (72 ay öncesi), ilkokul (6–10 yaş), ortaokul (10–14 yaş), ortaöğretim (en az 4 yıl) ve yükseköğretim (en az 2 yıl) kademelerinden oluşan, diploma odaklı eğitimdir.\nYaygın eğitim ise örgün sistem dışındaki her yaşa açık, esnek, yaşam boyu öğrenmeyi destekleyen planlı kurs ve seminerlerdir. Algın eğitim ise kitle iletişim araçları ve yakın çevre üzerinden kurumsal müfredat olmadan toplumun her kesimine ulaşan etkidir.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Örgün Eğitim", "Yaygın Eğitim"],
+        "satirlar": [
+          ["Süre ve Plan", "Yıllık/dönemlik, belirli zaman çizelgesi", "Esnek, yaşam boyu sürebilen"],
+          ["Belge", "Resmi diploma verilir", "Diploma yoktur; sertifika/katılım belgesi verilebilir"],
+          ["Yaş / Kitle", "Belirli yaş grupları (ağırlıkla 6–25 yaş)", "Her yaştan birey (özellikle yetişkinler)"],
+          ["Kademelilik", "Bir kademe diğerine ön koşuldur", "Ön koşul zorunluluğu yoktur, gönüllüdür"]
+        ]
+      }
+    },
+    {
+      "baslik": "Formal Eğitim ile İnformal Eğitim Ayrımı",
+      "metin": "Örgün ve yaygın eğitimin ikisi de **formal eğitim** çatısı altındadır; yani ikisi de planlı, programlı ve uzman rehberliğinde yürütülür. İnformal eğitim ise plansız, belgesiz, doğal ortamda kendiliğinden oluşan öğrenmedir.\nÖnemli tuzak: Okul bahçesinde bile bir çocuğun akranından küfür öğrenmesi okulda geçtiği hâlde **informal (ve istenmedik)** bir öğrenmedir; çünkü planlı ve amaçlı değildir.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Formal (Örgün + Yaygın)", "İnformal (Gayri Resmi)"],
+        "satirlar": [
+          ["Program", "Belirli müfredat ve hedefler vardır", "Plansız ve kendiliğinden gelişir"],
+          ["Yürütücü", "Uzman öğretmen / eğitmen", "Aile, akran, medya, internet, iş ortamı"],
+          ["Denetim", "Kurum/devlet denetimine tabi", "Dışsal resmi denetim yoktur"],
+          ["Sonuç Yönü", "İstendik davranış hedeflenir", "Olumlu veya olumsuz olabilir"]
+        ]
+      },
+      "ornek": "Halk eğitim merkezinde diksiyon kursu: **Formal – Yaygın**. Mutfakta anneden yemek yapmayı gözlemleyerek öğrenme: **İnformal**."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Belediyenin açtığı ücretsiz yazılım kursuna 35 yaşındaki bir çalışanın katılarak katılım belgesi alması hangi eğitim türüdür?",
+      "adimlar": [
+        "Planlı bir program ve eğitmen var mı? Evet — bu nedenle formal eğitimdir (informal elenir).",
+        "Belirli yaş kademesi, ön koşul ve resmi diploma var mı? Hayır — yetişkinlere açık, esnek ve sertifikalıdır.",
+        "Dolayısıyla bu etkinlik formal eğitim altında **yaygın eğitim** örneğidir."
+      ],
+      "cevap": "Formal – Yaygın Eğitim"
+    },
+    {
+      "soru": "Okul koridorunda teneffüste büyük sınıf öğrencisinden argo söz öğrenip evde kullanan birinci sınıf öğrencisinin bu öğrenmesi nasıl sınıflanır?",
+      "adimlar": [
+        "Mekân okul olsa da bu davranış planlı müfredatın ve öğretmenin hedefinin parçası mıdır? Hayır.",
+        "Plansız, kendiliğinden çevre etkileşimiyle oluştuğu için informal eğitimdir.",
+        "Ayrıca toplumca onaylanmayan bir davranış olduğundan eğitimin istendik niteliğine uymayan olumsuz bir öğrenmedir."
+      ],
+      "cevap": "İnformal ve istenmedik (olumsuz) öğrenme"
+    }
+  ],
+  "ipuclari": [
+    "Önce 'Planlı program ve uzman eğitmen var mı?' diye sor: Evet ise formal (örgün/yaygın), Hayır ise informaldir.",
+    "Formal içinde 'Resmi diploma ve birbirine ön koşul kademeler var mı?' sorusu örgün ile yaygın eğitimi kesin biçimde ayırır."
+  ],
+  "yanilgilar": [
+    {
+      "id": "yaygin-informal-karisikligi",
+      "ad": "Yaygın eğitim ile informal eğitimi karıştırmak",
+      "neden": "Yaygın eğitimin okul dışında yapılması nedeniyle plansız ve kendiliğinden (informal) olduğu sanılıyor.",
+      "hatirlatma": "Yaygın eğitim formaldir: halk eğitimi ve meslek kursları planlı, programlı ve eğitmenlidir. İnformal eğitim ise plansız ve kendiliğinden oluşur.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["yaygin-egitim", "informal-egitim"]
+    },
+    {
+      "id": "orgun-yaygin-karisikligi",
+      "ad": "Örgün eğitim ile yaygın eğitimi karıştırmak",
+      "neden": "İkisinin de formal eğitim olduğu unutulup diploma/kademe şartı yaygın eğitime veya gönüllülük örgün eğitime atfediliyor.",
+      "hatirlatma": "Örgün eğitim kademeli ve diplomalıdır; yaygın eğitim her yaşa açık, esnek ve sertifikalıdır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["orgun-egitim", "yaygin-egitim"]
+    },
+    {
+      "id": "mekan-tuzagi",
+      "ad": "Okulda geçen her öğrenmeyi formal/istendik sanmak",
+      "neden": "Mekân okul olunca öğrencinin akranlarından plansız kaptığı olumsuz davranışlar da formal eğitim sayılıyor.",
+      "hatirlatma": "Ölçüt mekân değil planlılık ve kasıtlılıktır. Okulda bile plansız öğrenilen olumsuz davranış informal ve istenmediktir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["formal-egitim", "informal-egitim"]
+    },
+    {
+      "id": "amac-boyut-karisikligi",
+      "ad": "Eğitimin amaç boyutlarını karıştırmak",
+      "neden": "Aydın'ın (1995) sınıflamasındaki entelektüel, toplumsal, kişisel ve verimlilik boyutlarının anahtar ipuçları birbirine karışıyor.",
+      "hatirlatma": "Bilgi/analiz = Entelektüel, yurttaşlık/iş birliği = Toplumsal, sağlık/etik/estetik = Kişisel, meslek/tüketici bilinci = Verimlilik.",
+      "ilgiliAdim": 1
+    },
+    {
+      "id": "kulturleme-kulturlesme",
+      "ad": "Kültürleşme ile tek yönlü kültürleme/asimilasyonu karıştırmak",
+      "neden": "Kültürleşme tek yönlü bir aktarım ya da kendi kültürünü tamamen terk etme sanılıyor.",
+      "hatirlatma": "Kültürleşme iki farklı kültürün karşılıklı etkileşimi ve alışverişidir; tek yönlü aktarım kültürleme, eskiyi bırakıp erime asimilasyondur.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["kulturleme-kulturlesme"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "et1-al-1",
+      "rol": "alistirma",
+      "altKavram": "formal-egitim",
+      "soru": "Aşağıdakilerden hangisi formal eğitimin ayırt edici özelliklerinden biridir?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 2, "basiliSayfa": 5, "pdfSayfa": 3 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Ulaşılacak hedeflerin önceden planlı biçimde belirlenmesi" },
+        { "metin": "Doğal yaşam akışında kendiliğinden ortaya çıkması", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "Belirli bir yer ve zaman çizelgesine bağlı olmaması", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "Süreç içinde ölçme ve değerlendirme yapılmaması", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "Resmi denetim dışında bireysel deneyimle sürmesi", "yanilgi": "yaygin-informal-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Formal eğitim (örgün + yaygın) önceden belirlenmiş hedef, program ve ölçme sürecine dayanır.",
+        "Diğer seçeneklerin tamamı plansız ve kendiliğinden gelişen informal eğitimin özellikleridir."
+      ]
+    },
+    {
+      "id": "et1-al-2",
+      "rol": "alistirma",
+      "altKavram": "orgun-egitim",
+      "soru": "Örgün ve yaygın eğitimi formal eğitim çatısı altında buluşturan ortak özellik aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T2", "soruNo": 3, "basiliSayfa": 7, "pdfSayfa": 5 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sonunda resmi diploma verilmesi", "yanilgi": "orgun-yaygin-karisikligi" },
+        { "metin": "Kademelerin birbirine ön koşul oluşturması", "yanilgi": "orgun-yaygin-karisikligi" },
+        { "metin": "Yalnızca belirli yaş gruplarına açık olması", "yanilgi": "orgun-yaygin-karisikligi" },
+        { "metin": "Planlı ve programlı bir süreçle yürütülmesi" },
+        { "metin": "Tamamen bireyin gönüllü isteğine bırakılması", "yanilgi": "orgun-yaygin-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Diploma, kademelilik ve belirli yaş grubu yalnızca örgün eğitime; tamamen isteğe bağlılık daha çok yaygın eğitime özgüdür.",
+        "İkisini birden formal yapan ortak temel özellik planlı ve programlı yürütülmeleridir."
+      ]
+    },
+    {
+      "id": "et1-al-3",
+      "rol": "alistirma",
+      "altKavram": "informal-egitim",
+      "soru": "Bir anaokulu öğrencisinin teneffüste sınıf arkadaşlarından olumsuz bir ifade duyup öğrenmesi ve bunu evde tekrarlaması nasıl değerlendirilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 7, "basiliSayfa": 230, "pdfSayfa": 227 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 227 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Okulda gerçekleştiği için örgün ve istendik öğrenme", "yanilgi": "mekan-tuzagi" },
+        { "metin": "Planlı rehberlikle edinilen yaygın eğitim çıktısı", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "Plansız ve istendik hedeflere uymayan olumsuz (informal) öğrenme" },
+        { "metin": "Yalnızca aile içi kasıtlı kültürleme ürünü", "yanilgi": "kulturleme-kulturlesme" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğrenme okul bahçesinde geçse de planlı bir programın amacı değildir; bu nedenle informaldir.",
+        "Olumsuz bir davranış değişikliği olduğu için eğitimin istendik niteliğiyle örtüşmez."
+      ]
+    },
+    {
+      "id": "et1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "orgun-egitim",
+      "soru": "Aşağıdakilerden hangisi örgün eğitimin özellikleri arasında yer almaz?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 3, "basiliSayfa": 5, "pdfSayfa": 3 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kademeler birbirine ön koşul niteliği taşır.", "yanilgi": "orgun-yaygin-karisikligi" },
+        { "metin": "Belirli hedefler ve müfredat doğrultusunda ilerler.", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "Başarıyla tamamlandığında diploma verilir.", "yanilgi": "orgun-yaygin-karisikligi" },
+        { "metin": "Katılım tamamen öğrencinin kendi ilgi ve gönüllü isteğine bağlıdır." },
+        { "metin": "Çoğunlukla belirli yaş gruplarını kapsar.", "yanilgi": "orgun-yaygin-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Örgün eğitim kademelidir ve büyük kısmı zorunlu eğitim kapsamındadır; tamamen gönüllülük esası yaygın eğitime aittir."
+      ]
+    },
+    {
+      "id": "et1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "yaygin-egitim",
+      "soru": "Aşağıdaki eğitim kavramı tanımlarından hangisi yanlıştır?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 12, "basiliSayfa": 6, "pdfSayfa": 4 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitim: Bireyde istendik yönde davranış değiştirme sürecidir.", "yanilgi": "mekan-tuzagi" },
+        { "metin": "Öğretim: Çoğunlukla okulda yürütülen planlı öğrenme-öğretme etkinlikleridir.", "yanilgi": "orgun-yaygin-karisikligi" },
+        { "metin": "Yaygın eğitim: Hiçbir plan ve programa bağlı olmadan kendiliğinden gerçekleşen süreçtir." },
+        { "metin": "Öğrenme: Yaşantılar sonucu oluşan nispeten kalıcı izli davranış değişikliğidir.", "yanilgi": "mekan-tuzagi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Plan ve programa bağlı olmadan kendiliğinden gerçekleşen eğitim türü yaygın değil **informal** eğitimdir.",
+        "Yaygın eğitim formal kapsamda olduğu için planlı ve programlıdır."
+      ]
+    },
+    {
+      "id": "et1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "kulturleme-kulturlesme",
+      "soru": "Farklı iki kültürden bireylerin bir araya gelerek birbirlerine kendi geleneksel yemeklerini öğretip karşılıklı benimsemeleri aşağıdaki kavramlardan hangisine örnektir?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 9, "basiliSayfa": 6, "pdfSayfa": 4 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kültürleşme" },
+        { "metin": "Tek yönlü kültürleme", "yanilgi": "kulturleme-kulturlesme" },
+        { "metin": "Kültürel asimilasyon (benzeşme)", "yanilgi": "kulturleme-kulturlesme" },
+        { "metin": "Örgün eğitim yoluyla aktarım", "yanilgi": "orgun-yaygin-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Karşılıklı kültürel alışveriş ve iki kültürün birbirini etkilemesi **kültürleşme** olarak tanımlanır."
+      ]
+    },
+    {
+      "id": "et1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "formal-egitim",
+      "soru": "Aydın'ın (1995) eğitim amaçları sınıflamasına göre eleştirel düşünme, bilgiyi analiz etme ve yeni bilgi üretme aşağıdaki boyutlardan hangisine aittir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 220, "pdfSayfa": 217 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 217 örnek soru (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Toplumsal boyut", "yanilgi": "amac-boyut-karisikligi" },
+        { "metin": "Entelektüel boyut" },
+        { "metin": "Kişisel boyut", "yanilgi": "amac-boyut-karisikligi" },
+        { "metin": "Verimlilik boyutu", "yanilgi": "amac-boyut-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bilgi edinme, iletişimle bilgi sağlama, yeni bilgi üretme ve öğrenmeye merak duyma **entelektüel boyutun** alt ögeleridir."
+      ]
+    },
+    {
+      "id": "et1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "yaygin-egitim",
+      "soru": "Üniversite eğitimine devam etme, mahalledeki komşu sohbetinden bir bilgi edinme ve halk eğitim merkezinde mesleki kursa katılma örnekleri sırasıyla hangi eğitim türlerindedir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "SB", "test": "ET-KK T2", "soruNo": 2, "basiliSayfa": 7, "pdfSayfa": 5 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Örgün – İnformal – Yaygın" },
+        { "metin": "Yaygın – İnformal – Örgün", "yanilgi": "orgun-yaygin-karisikligi" },
+        { "metin": "Örgün – Yaygın – İnformal", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "İnformal – Örgün – Yaygın", "yanilgi": "mekan-tuzagi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Üniversite kademeli ve diplomalı olduğu için örgün; komşu sohbeti plansız olduğu için informal; halk eğitim kursu esnek ve planlı olduğu için yaygındır."
+      ]
+    },
+    {
+      "id": "et1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "informal-egitim",
+      "soru": "SB Test 1 Soru 1'deki 'Sargın eğitim' dizgisi ve cevap anahtarı E şüphesi.",
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 1, "basiliSayfa": 5, "pdfSayfa": 3 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kaynak kökte 'Sargın eğitim' dizgi hatası vardır ve cevap anahtarı 'E (eğitim sonunda para kazanılması)' olarak verildiği için kavramsal olarak doğrulanamadı."
+    },
+    {
+      "id": "et1-unv-2",
+      "rol": "konuTesti",
+      "altKavram": "informal-egitim",
+      "soru": "KITAP KT1 Soru 6'daki 'Normal' şık dizgisi ve anlam bozukluğu.",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 6, "basiliSayfa": 229, "pdfSayfa": 226 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kaynak soru kökünde 'çocuğu babası' ve A seçeneğinde 'Normal' ('Nonformal' yerine) dizgi hatası bulunduğu için doğrudan alınmadı."
+    }
+  ]
+}

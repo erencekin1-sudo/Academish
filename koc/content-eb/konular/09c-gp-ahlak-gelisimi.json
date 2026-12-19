@@ -1,0 +1,227 @@
+{
+  "id": "gp-ahlak-gelisimi",
+  "dersId": "gelisim-psikolojisi",
+  "sira": 3,
+  "ad": "Ahlak Gelişimi (Piaget & Kohlberg)",
+  "onkosullar": ["gp-bilissel-ve-dil-gelisimi"],
+  "ozet": "Piaget'de ahlak iki dönemdir: dışa bağlı (ahlaki gerçeklik — kurallar değişmez, sonuç/zarar önemlidir) ve özerk/otonom (ahlaki görecelik — kurallar değişebilir, niyet önemlidir).\nKohlberg'in 3 düzey 6 evresi: Gelenek Öncesi (1. itaat-ceza, 2. saf çıkarcı), Geleneksel (3. iyi çocuk, 4. yasa ve düzen), Gelenek Sonrası (5. sosyal sözleşme, 6. evrensel ahlak).\nKritik ayrım: 5. evrede yasalar meşru/demokratik yollarla değişir; 6. evrede evrensel insanlık değerleri yasaların da üstündedir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "451-453", "pdfSayfa": "443-445" },
+    { "kod": "SB", "basiliSayfa": "21", "pdfSayfa": "19" }
+  ],
+  "kavramlar": [
+    {
+      "id": "disa-bagli-vs-otonom",
+      "ad": "Dışa Bağlı vs. Otonom Ahlak (Piaget)",
+      "tanim": "Dışa bağlı (ahlaki gerçeklik): kurallar değişmez, sonuca/zarara bakılır. Otonom (ahlaki görecelik): kurallar değişebilir, niyete bakılır."
+    },
+    {
+      "id": "gelenek-oncesi",
+      "ad": "Gelenek Öncesi Düzey (1 ve 2)",
+      "tanim": "1. İtaat ve ceza (cezadan kaçınma, otorite); 2. Saf çıkarcı / araçsal ilişkiler (kâr-zarar hesabı, karşılıklı çıkar).",
+      "karisir": ["geleneksel-duzey"]
+    },
+    {
+      "id": "geleneksel-duzey",
+      "ad": "Geleneksel Düzey (3 ve 4)",
+      "tanim": "3. İyi çocuk (grup/aile onayı, beğenilme); 4. Yasa ve düzen (kurallara ve yasalara sıkı bağlılık, toplumsal düzen).",
+      "karisir": ["gelenek-oncesi", "gelenek-sonrasi"]
+    },
+    {
+      "id": "gelenek-sonrasi",
+      "ad": "Gelenek Sonrası Düzey (5 ve 6)",
+      "tanim": "5. Sosyal sözleşme (yasa araçtır, meşru/demokratik yolla değişir); 6. Evrensel ahlak (insan yaşamı ve evrensel ilkeler yasaların üstündedir).",
+      "karisir": ["geleneksel-duzey"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Piaget'nin Ahlak Gelişimi: Niyet vs. Sonuç",
+      "metin": "Piaget'ye göre ahlaki yargı bilişsel gelişime paralel değişir. İşlem öncesindeki çocuk kuralları otoritece konmuş değişmez gerçek sanır ve verilen **zararın büyüklüğüne (sonuca)** bakar. Otonom dönemde ise kuralların anlaşmayla değişebileceğini kavrar ve **niyetin** önemini görür.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Ahlaki Gerçeklik (Dışa Bağlı)", "Ahlaki Görecelik (Otonom)"],
+        "satirlar": [
+          ["Kurallar", "Değişmez, kutsal, otorite koyar", "Esnek, grup uzlaşısıyla değişebilir"],
+          ["Yargı Ölçütü", "Somut sonuç / zararın büyüklüğü", "Niyet ve amaç"]
+        ]
+      }
+    },
+    {
+      "baslik": "Kohlberg'in 3 Düzey 6 Evresi",
+      "metin": "Kohlberg'de önemli olan **ne** yapıldığı değil, davranışın arkasındaki **neden/gerekçe**dir. Aynı eylem (ör. kurala uymak veya uymamak) gerekçesine göre farklı evrelere girebilir.",
+      "tablo": {
+        "basliklar": ["Düzey", "Evre", "Temel Gerekçe"],
+        "satirlar": [
+          ["Gelenek Öncesi", "1. İtaat ve Ceza", "Otoriteden korkma, cezadan kaçınma"],
+          ["Gelenek Öncesi", "2. Saf Çıkarcı (Araçsal)", "Kendi yararı, kâr-zarar, 'sen bana ben sana'"],
+          ["Geleneksel", "3. İyi Çocuk", "Yakın çevre/grup onayı, beğenilme, dışlanmama"],
+          ["Geleneksel", "4. Yasa ve Düzen", "Toplumsal düzen için kanuna koşulsuz bağlılık"],
+          ["Gelenek Sonrası", "5. Sosyal Sözleşme", "Yasa araçtır; meşru/demokratik yolla değişebilir"],
+          ["Gelenek Sonrası", "6. Evrensel Ahlak", "Evrensel insanlık ilkeleri ve vicdan her yasadan üstün"]
+        ]
+      }
+    },
+    {
+      "baslik": "En Sık Karıştırılan İkili: 5. Evre vs. 6. Evre",
+      "metin": "İkisi de gelenek sonrası düzeydedir ve yasaların kusursuz olmayabileceğini kabul eder. Fark şudur: **Sosyal sözleşme (5. evre)** yasanın yalnızca **meşru, demokratik ve hukuki yollarla** (seçim, referandum, çoğunluk kararı) değiştirilmesini savunur; **Evrensel ahlak (6. evre)** ise insan hakları ve yaşam hakkı söz konusu olduğunda düzen içi yolla sınırlı kalmaz."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Kırmızı ışıkta kimse yokken 'polise yakalanırım, ceza yerim' diyerek duran (I) ile 'kurallar toplum düzenini korur, uyulmalıdır' diyerek duran (II) sürücü hangi evrelerdedir?",
+      "adimlar": [
+        "I: Gerekçe ceza ve otorite korkusu → **1. İtaat ve ceza**.",
+        "II: Gerekçe düzeni ve yasayı koruma → **4. Yasa ve düzen**."
+      ],
+      "cevap": "I: İtaat ve ceza · II: Yasa ve düzen"
+    },
+    {
+      "soru": "Mutfağa yardım etmeye çalışırken yanlışlıkla 5 tabak kıran çocuk ile kasten 1 tabak kıran çocuk arasında kasten kıranın daha suçlu olduğunu söyleyen birey Piaget'de hangi dönemdedir?",
+      "adimlar": [
+        "Kırılan tabak sayısına (sonuca) değil, arkasındaki **niyete** bakmıştır.",
+        "Bu yargı **ahlaki görecelik (otonom ahlak)** dönemini gösterir."
+      ],
+      "cevap": "Otonom ahlak (ahlaki görecelik)"
+    }
+  ],
+  "ipuclari": [
+    "Kohlberg sorularında davranışa değil daima gerekçeye ('neden böyle yaptı?') bak.",
+    "Ceza korkusu = 1; çıkar = 2; çevre onayı = 3; yasa/düzen = 4; meşru yasa değişimi = 5; evrensel insanlık değeri = 6."
+  ],
+  "yanilgilar": [
+    {
+      "id": "davranis-gerekce-hatasi",
+      "ad": "Kohlberg'de gerekçeye değil eylemin kendisine bakmak",
+      "neden": "'Kurala uydu, o hâlde yasa ve düzendir' gibi kestirme çıkarımlar yapılıyor.",
+      "hatirlatma": "Kohlberg'de evreyi belirleyen davranış değil gerekçedir: aynı kurala ceza korkusuyla (1), çıkarla (2) veya düzen için (4) uyulabilir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["gelenek-oncesi", "geleneksel-duzey"]
+    },
+    {
+      "id": "bes-alti-karisikligi",
+      "ad": "Sosyal sözleşme (5) ile evrensel ahlak (6) evresini karıştırmak",
+      "neden": "İkisi de yasaları sorguladığı için meşru değişim ile yasa üstü evrensel ilke ayrımı kaçıyor.",
+      "hatirlatma": "5. evre yasayı demokratik/meşru yollarla değiştirmeyi savunur; 6. evre evrensel insanlık ilkelerini tüm yasaların üstüne koyar.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["gelenek-sonrasi"]
+    },
+    {
+      "id": "niyet-sonuc-karisikligi",
+      "ad": "Piaget'de dışa bağlı ile otonom ahlakı ters eşleştirmek",
+      "neden": "Sonuç odaklılık ile niyet odaklılık yer değiştiriliyor.",
+      "hatirlatma": "Dışa bağlı (ahlaki gerçeklik) = değişmez kural + sonuç/zarar; Otonom (ahlaki görecelik) = esnek kural + niyet.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["disa-bagli-vs-otonom"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "gp3-al-1",
+      "rol": "alistirma",
+      "altKavram": "gelenek-oncesi",
+      "soru": "Arkadaşına yalnızca 'sonra o da bana ödevini verir' beklentisiyle yardım eden bir öğrenci Kohlberg'e göre hangi evrededir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 451, "pdfSayfa": 443 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "İtaat ve ceza", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "Saf çıkarcı eğilim (araçsal ilişkiler)" },
+        { "metin": "İyi çocuk olma eğilimi", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "Sosyal sözleşme", "yanilgi": "bes-alti-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Karşılıklı menfaat ('sen bana ben sana') ve kâr-zarar hesabı **2. evre saf çıkarcı / araçsal ilişkiler**dir."
+      ]
+    },
+    {
+      "id": "gp3-al-2",
+      "rol": "alistirma",
+      "altKavram": "gelenek-sonrasi",
+      "soru": "Adaletsiz gördüğü bir yasanın mutlaka seçim, referandum ve hukuki süreçlerle değiştirilmesi gerektiğini savunan birey hangi evrededir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 452, "pdfSayfa": 444 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yasa ve düzen", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "Sosyal sözleşme" },
+        { "metin": "Evrensel ahlak ilkeleri", "yanilgi": "bes-alti-karisikligi" },
+        { "metin": "İyi çocuk eğilimi", "yanilgi": "davranis-gerekce-hatasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yasanın değişebilirliğini kabul edip değişimi mutlaka **meşru ve demokratik yollarla** sınırlayan bakış **5. evre sosyal sözleşme**dir."
+      ]
+    },
+    {
+      "id": "gp3-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "disa-bagli-vs-otonom",
+      "soru": "Piaget'ye göre ahlaki gerçeklik (dışa bağlı) dönemdeki bir çocuk bir davranışı değerlendirirken öncelikle hangisine bakar?",
+      "kaynak": { "kod": "KITAP", "test": "Tablo Özeti", "basiliSayfa": 451, "pdfSayfa": 443 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Somut sonuca ve zararın büyüklüğüne" },
+        { "metin": "Kişinin niyetine", "yanilgi": "niyet-sonuc-karisikligi" },
+        { "metin": "Toplumsal sözleşmeye", "yanilgi": "bes-alti-karisikligi" },
+        { "metin": "Grup içi demokratik karara", "yanilgi": "niyet-sonuc-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Dışa bağlı ahlakta kurallar değişmez kabul edilir ve **sonucun/zararın büyüklüğüne** bakılır; niyet otonom dönemde öne çıkar."
+      ]
+    },
+    {
+      "id": "gp3-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "geleneksel-duzey",
+      "soru": "Öğretmeninin ve arkadaşlarının gözünden düşmemek, 'aferin' almak için kurala uyan bir öğrenci Kohlberg'in hangi evresindedir?",
+      "kaynak": { "kod": "KITAP", "test": "Ödev Tablosu", "basiliSayfa": 453, "pdfSayfa": 445 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "İyi çocuk olma eğilimi" },
+        { "metin": "İtaat ve ceza", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "Saf çıkarcı eğilim", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "Evrensel ahlak", "yanilgi": "bes-alti-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yakın grubun takdirini, beğenisini ve sosyal onayını kazanma güdüsü **3. evre iyi çocuk**tur."
+      ]
+    },
+    {
+      "id": "gp3-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "geleneksel-duzey",
+      "soru": "Kişisel ilişkilerden bağımsız olarak kanunlara herkesin eksiksiz uyması gerektiğini, aksi hâlde toplumsal düzenin bozulacağını savunan yaklaşım hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET T01", "soruNo": 6, "basiliSayfa": 21, "pdfSayfa": 19 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 (E) ve KITAP s. 452 ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yasa ve düzen" },
+        { "metin": "Sosyal sözleşme", "yanilgi": "bes-alti-karisikligi" },
+        { "metin": "Saf çıkarcı eğilim", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "İtaat ve ceza", "yanilgi": "davranis-gerekce-hatasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Toplumsal düzenin korunması adına yasaları esnetilemez ve amaç olarak görmek **4. evre yasa ve düzen**dir."
+      ]
+    },
+    {
+      "id": "gp3-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "gelenek-sonrasi",
+      "soru": "Kohlberg'in evrelerinde insan yaşamı ve evrensel hakları yazılı yasaların da üstünde tutan düzey ve evre hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 452, "pdfSayfa": 444 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Gelenek öncesi – İtaat ve ceza", "yanilgi": "davranis-gerekce-hatasi" },
+        { "metin": "Geleneksel – Yasa ve düzen", "yanilgi": "bes-alti-karisikligi" },
+        { "metin": "Gelenek sonrası – Sosyal sözleşme", "yanilgi": "bes-alti-karisikligi" },
+        { "metin": "Gelenek sonrası – Evrensel ahlak ilkeleri" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Evrensel insanlık değerlerinin yasaların üstünde konumlanması **6. evre evrensel ahlak**tır."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "od-degerlendirme-turleri",
+  "dersId": "olcme-ve-degerlendirme",
+  "sira": 2,
+  "ad": "Ölçüt ve Amaca Göre Değerlendirme",
+  "onkosullar": ["od-temel-kavramlar-ve-olcekler"],
+  "ozet": "Değerlendirme, ölçümün bir ölçüt ile karşılaştırılıp değer yargısına ve karara ulaşılmasıdır.\nÖlçütüne göre: mutlak ölçüt gruptan bağımsızdır (örn. 60 puan, %70 başarı); bağıl ölçüt grubun ortalamasına, sıralamasına veya Z/T puanına dayanır.\nAmacına göre: tanıma-yerleştirme (diagnostik — başta), biçimlendirme-yetiştirme (formatif — süreçte eksik giderme) ve değer biçme (summatif — sonda not/mezuniyet kararı).",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "391-395", "pdfSayfa": "385-389" },
+    { "kod": "KITAP", "basiliSayfa": "425-426", "pdfSayfa": "419-420" }
+  ],
+  "kavramlar": [
+    {
+      "id": "mutlak-degerlendirme",
+      "ad": "Mutlak (Kriter Dayalı) Değerlendirme",
+      "tanim": "Gruptan bağımsız, önceden kesin belirlenen eşik/hedef puana göre karar vermektir (60 puanı geçen geçer, %80 doğruluk).",
+      "karisir": ["bagil-degerlendirme"]
+    },
+    {
+      "id": "bagil-degerlendirme",
+      "ad": "Bağıl (Norm Dayalı) Değerlendirme",
+      "tanim": "Kararın sınıf ortalaması, grup sıralaması, standart sapma veya Z/T puanı gibi grup performansına göre verilmesidir.",
+      "karisir": ["mutlak-degerlendirme"]
+    },
+    {
+      "id": "diagnostik",
+      "ad": "Tanıma-Yerleştirme (Diagnostik)",
+      "tanim": "Süreç başında ön öğrenmeleri, hazırbulunuşluğu ve ilgi-yetenekleri belirleyip uygun program/gruba yerleştirmek için yapılır.",
+      "karisir": ["formatif", "summatif"]
+    },
+    {
+      "id": "formatif",
+      "ad": "Biçimlendirme-Yetiştirme (Formatif)",
+      "tanim": "Öğretim süreci içinde öğrenme eksiklerini ve güçlüklerini belirleyip tamamlayıcı öğretimle gidermek için yapılan izleme değerlendirmesidir.",
+      "karisir": ["diagnostik", "summatif"]
+    },
+    {
+      "id": "summatif",
+      "ad": "Değer Biçme (Summatif)",
+      "tanim": "Dönem veya program sonunda erişilen başarıyı ölçüp not, geçti-kaldı ve mezuniyet kararı vermek için yapılır.",
+      "karisir": ["formatif", "diagnostik"]
+    },
+    {
+      "id": "olcut-vs-degerlendirme",
+      "ad": "Ölçüt ve Değerlendirme Ayrımı",
+      "tanim": "Ölçüt karşılaştırmada kullanılan eşik kuraldır (örn. 'en az 50 puan'); değerlendirme ise bu eşikle kıyaslayıp karar vermedir (örn. '80 alıp geçti')."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Ölçme, Ölçüt ve Değerlendirme Ayrımı",
+      "metin": "Ölçme yalnızca gözlemi sayıya/sembole döker ('Ali 80 aldı', 'ev 3. kattadır'). Ölçüt karar eşiğidir ('geçmek için en az 60 puan gerekir'). Değerlendirme ise ölçüm ile ölçütü karşılaştırıp yargıya varır ('Ali 80 aldığı için dersi geçti').",
+      "ornek": "Ödül verme, sınıf geçme ve takıma seçilme birer **değerlendirme**; boyu ölçmek veya puanı söylemek **ölçme**dir."
+    },
+    {
+      "baslik": "Ölçütüne Göre: Mutlak ve Bağıl Değerlendirme",
+      "metin": "Bir değerlendirmede öğrencinin başarısı **diğer öğrencilere göre değişmiyorsa mutlak**, sınıfın ortalamasına veya sıralamasına göre değişiyorsa **bağıl** ölçüt kullanılmıştır. Kontenjanlı seçimde mutlak ölçüt kullanılırsa hiç kimse eşiği aşamayabilir ve takım/kontenjan boş kalabilir.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Mutlak (Kritere Dayalı)", "Bağıl (Norma Dayalı)"],
+        "satirlar": [
+          ["Dayanak", "Hedef/kazanım, sabit puan/yüzde, soru sayısı", "Sınıf ortalaması, grup sırası, standart sapma, Z ve T puanı"],
+          ["Örnek", "100 sorudan en az 70 doğru yapan geçer", "Adayların en az %70'inden yüksek puan alan geçer"],
+          ["Kullanım Yeri", "Ehliyet, sertifika, izleme/formatif testler", "Yüksek kontenjanlı eleme, sıralama, seçme"]
+        ]
+      }
+    },
+    {
+      "baslik": "Amacına Göre: Diagnostik, Formatif, Summatif",
+      "metin": "Bu üç tür **ne zaman** ve **niçin** yapıldığına göre ayrılır. Dikkat: Bir sınav aynı anda hem amacına göre (ör. tanıma-yerleştirme) hem de ölçüte göre (ör. bağıl) sınıflanabilir.",
+      "tablo": {
+        "basliklar": ["Tür", "Zaman / Amaç", "Tipik Araçlar"],
+        "satirlar": [
+          ["Tanıma-Yerleştirme (Diagnostik)", "Başta: hazırbulunuşluk, ön koşul ve uygun gruba yerleştirme", "Seviye tespit, muafiyet, hazırbulunuşluk, yetenek testleri"],
+          ["Biçimlendirme-Yetiştirme (Formatif)", "Süreçte: eksik/yanılgı tespiti, dönüt ve tamamlayıcı öğretim", "Konu/izleme/ünite testleri, quiz, yaprak test, tarama"],
+          ["Değer Biçme (Summatif)", "Sonda: düzey belirleme, not, geçti-kaldı ve mezuniyet", "Vize, final, erişi/başarı testleri, yeterlilik sınavları"]
+        ]
+      },
+      "uyari": "Kitapta biçimlendirici değerlendirme için bir cümlede 'not kullanılmaz', hemen ardından 'motivasyon için not verilir' denerek çelişki oluşturulmuştur; temel sınav ilkesi formatif değerlendirmede not değil dönüt ve eksik tamamlamanın esas olduğudur."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir üniversite 80 kayıtlı öğrenciye sınav yapar; ilk 20'yi hazırlıktan muaf tutar, kalanları 20'şer kişilik ileri/orta/başlangıç gruplarına ayırır. Bu değerlendirme amacına ve ölçüte göre nedir?",
+      "adimlar": [
+        "Eğitim başında hazırbulunuşluğa göre muafiyet ve gruba ayırma → **Tanıma ve yerleştirme (diagnostik)**.",
+        "Karar sabit bir puana değil ilk 20 / sonraki 20 sıralamasına göre veriliyor → **Bağıl ölçüt**."
+      ],
+      "cevap": "Tanıma-yerleştirme ve bağıl değerlendirme"
+    },
+    {
+      "soru": "Bir öğrencinin yıl sonu sınav sonucuna göre bir üst sınıfa geçip geçemeyeceğine karar verilmesi hangi değerlendirme türüdür?",
+      "adimlar": [
+        "Dönem/yıl sonunda geçti-kaldı ve not kararı veriliyor → **Değer biçme (summatif)**.",
+        "Amaç öğrenme eksiğini tamamlamak değil sonuç düzeyini belgelendirmektir."
+      ],
+      "cevap": "Değer biçmeye dönük (summatif)"
+    }
+  ],
+  "ipuclari": [
+    "Soru kökünde 'ortalamayı geçmek, en yüksek %10, T/Z puanı, ilk 20' görüyorsan bağıl ölçüttür; sabit sayı/yüzde/kazanım görüyorsan mutlak ölçüttür.",
+    "Başta yerleştirme = Diagnostik; ortada eksik/dönüt = Formatif; sonda not/mezuniyet = Summatif."
+  ],
+  "yanilgilar": [
+    {
+      "id": "mutlak-bagil-karisikligi",
+      "ad": "Mutlak ve bağıl ölçütü karıştırmak",
+      "neden": "'%70 başarı' (mutlak) ile 'adayların %70'ini geçmek' (bağıl) gibi yüzde içeren ifadeler birbirine karışıyor.",
+      "hatirlatma": "Diğer öğrencilerin puanı sonucu değiştiriyorsa bağıl (sıra, ortalama, Z/T); değiştirmiyorsa mutlaktır (sabit eşik, %70 doğru).",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["mutlak-degerlendirme", "bagil-degerlendirme"]
+    },
+    {
+      "id": "amac-turleri-karisikligi",
+      "ad": "Diagnostik, formatif ve summatif türleri karıştırmak",
+      "neden": "Süreç içinde yapılan izleme testi ile dönem sonu not sınavı veya dönem başı seviye tespiti ayırt edilemiyor.",
+      "hatirlatma": "Başta = Tanıma-yerleştirme (diagnostik), süreçte eksik giderme = Biçimlendirme (formatif), sonda not/geçti-kaldı = Değer biçme (summatif).",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["diagnostik", "formatif", "summatif"]
+    },
+    {
+      "id": "olcme-degerlendirme-karisikligi",
+      "ad": "Ölçüm/ölçüt ifadesini değerlendirme sanmak",
+      "neden": "İçinde sayı geçen her cümle değerlendirme ya da karar cümlesi ölçme sanılıyor.",
+      "hatirlatma": "Yalnızca sayı/durum bildirmek ölçme; eşik koymak ölçüt; eşikle kıyaslayıp karar/yargı vermek değerlendirmedir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["olcut-vs-degerlendirme"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "od2-al-1",
+      "rol": "alistirma",
+      "altKavram": "bagil-degerlendirme",
+      "soru": "I. En az 70 T puanı almak\nII. Adayların en az %70'inden yüksek puan almak\nIII. 100 sorunun en az 70'ini doğru yanıtlamak\nYukarıdaki ölçütlerden hangileri **bağıl ölçüt**tür?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "Ö2", "soruNo": 2, "basiliSayfa": 392, "pdfSayfa": 386 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 386 örnek soru (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yalnız I", "yanilgi": "mutlak-bagil-karisikligi" },
+        { "metin": "Yalnız III", "yanilgi": "mutlak-bagil-karisikligi" },
+        { "metin": "I ve II" },
+        { "metin": "II ve III", "yanilgi": "mutlak-bagil-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "T puanı (grup ortalaması ve standart sapmasına dayalı) ile adayların %70'ini geçmek **bağıl** ölçüttür.",
+        "100 sorudan 70 doğru yapmak gruba bağlı olmadığı için **mutlak** ölçüttür."
+      ]
+    },
+    {
+      "id": "od2-al-2",
+      "rol": "alistirma",
+      "altKavram": "diagnostik",
+      "soru": "Yabancı dil hazırlık sınavında ilk 20 öğrenciyi muaf sayıp kalanları 20'şer kişilik düzey şubelerine ayırmak amacına ve ölçüte göre nasıl sınıflanır?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 394, "pdfSayfa": 388 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 388 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Biçimlendirme – Mutlak", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Değer biçme – Bağıl", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Tanıma-yerleştirme – Mutlak", "yanilgi": "mutlak-bagil-karisikligi" },
+        { "metin": "Tanıma-yerleştirme – Bağıl" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Süreç başında seviye belirleyip gruba yerleştirme → **tanıma-yerleştirme**.",
+        "İlk 20 gibi grup sıralaması kullanıldığı için → **bağıl ölçüt**."
+      ]
+    },
+    {
+      "id": "od2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "olcut-vs-degerlendirme",
+      "soru": "Aşağıdakilerden hangisi bir **ölçme** işlemine değil, **değerlendirme** işlemine örnektir?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 13, "basiliSayfa": 426, "pdfSayfa": 420 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Odanın sıcaklığının $22^\\circ\\text{C}$ olarak belirlenmesi", "yanilgi": "olcme-degerlendirme-karisikligi" },
+        { "metin": "Masaların uzunluğunun cetvelle ölçülmesi", "yanilgi": "olcme-degerlendirme-karisikligi" },
+        { "metin": "Kitaplıktaki kitapların sayılması", "yanilgi": "olcme-degerlendirme-karisikligi" },
+        { "metin": "Sınavda başarılı olan öğrenciye ödül verilmesi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Sıcaklık, uzunluk ve sayı belirleme birer ölçmedir; başarı eşiğine göre ödül verme bir yargı ve karar olduğundan **değerlendirme**dir."
+      ]
+    },
+    {
+      "id": "od2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "formatif",
+      "soru": "Aşağıdakilerden hangisi ünite sonlarında yapılan **biçimlendirme-yetiştirme (izleme)** testlerinin öncelikli amaçlarından biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 8, "basiliSayfa": 425, "pdfSayfa": 419 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrencileri başarı sırasına göre dizip dönem sonu notu vermek" },
+        { "metin": "Öğrenme eksiklerini ve yanılgılarını belirlemek", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Tamamlayıcı (ek) öğretim ihtiyacını saptamak", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Öğretim tasarımındaki aksaklıkları düzeltmek", "yanilgi": "amac-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Dönem sonu not ve başarı sıralaması biçimlendirici (formatif) değil **değer biçmeye dönük (summatif)** değerlendirmenin amacıdır."
+      ]
+    },
+    {
+      "id": "od2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "summatif",
+      "soru": "Yıl sonunda alınan sınav puanlarına bakarak öğrencinin bir üst sınıfa geçip geçemeyeceğine karar verilmesi aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 10, "basiliSayfa": 425, "pdfSayfa": 419 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 421 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Tanıma-yerleştirme (diagnostik)", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Biçimlendirme-yetiştirme (formatif)", "yanilgi": "amac-turleri-karisikligi" },
+        { "metin": "Değer biçmeye dönük (summatif)" },
+        { "metin": "Bağıl ölçme kuralı", "yanilgi": "mutlak-bagil-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğretim devresi sonunda geçti-kaldı ve mezuniyet kararı verme **değer biçmeye dönük (summatif)** değerlendirmedir."
+      ]
+    },
+    {
+      "id": "od2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "mutlak-degerlendirme",
+      "soru": "2000 öğrenci arasından 4 kişilik okul takımının seçileceği bir uygulamada **mutlak ölçüt** kullanılmasının olası sakıncası nedir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö1", "soruNo": 1, "basiliSayfa": 392, "pdfSayfa": 386 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 386 örnek soru (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eşiği geçen yeterli sayıda öğrenci bulunamayabilir." },
+        { "metin": "Sınıf ortalaması değişince herkes otomatik seçilir.", "yanilgi": "mutlak-bagil-karisikligi" },
+        { "metin": "Grup içi sıralama yapılması zorunlu hâle gelir.", "yanilgi": "mutlak-bagil-karisikligi" },
+        { "metin": "İzleme testlerinde kullanılamaz.", "yanilgi": "amac-turleri-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Mutlak ölçüt gruptan bağımsızdır; belirlenen eşik yüksek olursa hiç kimse ya da 4'ten az öğrenci aşabileceği için kontenjan boş kalabilir."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,324 @@
+{
+  "id": "de-degerler-egitimi-yaklasimlari",
+  "dersId": "degerler-egitimi",
+  "sira": 2,
+  "ad": "Felsefi Temeller ve Değer Eğitimi Yaklaşımları",
+  "onkosullar": ["de-deger-kavrami-ve-siniflamalar"],
+  "ozet": "Değerler eğitimine felsefi temel veren başlıca beş akım İdealizm, Realizm, Faydacılık (Pragmatizm), Ödev Ahlakı ve Sosyal Adalettir.\nDeğer eğitimi yaklaşımları felsefi temelleri, öğrenme kuramları, değer alanları ve bireye yükledikleri anlam bakımından ayrılır.\nGeleneksel Karakter Eğitimi ve Telkin Yaklaşımı öğretmen merkezli ve empoze edicidir; Çağdaş Karakter Eğitimi, Değer Belirginleştirme, Ahlaki Sorgulama (Kohlberg) ve Değer Analizi öğrenci merkezlidir.\nDuyarlılık Ahlakı (David Hume) duyuşsal etkileşimi öne çıkarıp akılcılığı eleştirir; Sosyal Alan Yaklaşımı duyarlı sınıf ortamı ve program bütünleşmesine, Bütünleştirici Etik Eğitim ise nörobilim ışığında çevreyle iş birliğine dayanır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "501-503", "pdfSayfa": "487-489" },
+    { "kod": "KITAP", "basiliSayfa": "505-506", "pdfSayfa": "491-492" }
+  ],
+  "kavramlar": [
+    {
+      "id": "felsefi-temeller",
+      "ad": "Felsefi Temeller (5 Akım)",
+      "tanim": "İdealizm (Sokrates, Platon): mutlak/evrensel değerler; Realizm (Aristoteles): gerçek yaşam bilgeliği ve alıştırma; Faydacılık/Pragmatizm (Bentham, J. Mill, Hume): sonuca/mutluluğa göre değerlendirme; Ödev Ahlakı (Kant): evrensel kural ölçütü; Sosyal Adalet (Rawls): en alt tabakanın refahı ve hakkaniyet.",
+      "karisir": ["geleneksel-ve-telkin"]
+    },
+    {
+      "id": "geleneksel-ve-telkin",
+      "ad": "Geleneksel Karakter Eğitimi ve Telkin",
+      "tanim": "Öğretmen merkezli iki yaklaşım: Geleneksel Karakter Eğitimi İdealizm ve Realizm'e dayanır, rol modeller ve alıştırmalarla değer empoze eder (izcilik, din eğitimi). Telkin Yaklaşımı ise tümdengelimsel olarak değeri doğrudan söyler; model, pekiştirme ve ödül kullanır (siyasal/ideolojik etkinliklerde sık).",
+      "karisir": ["cagdas-ve-yapilandirmaci", "belirginlestirme-ve-analiz"]
+    },
+    {
+      "id": "cagdas-ve-yapilandirmaci",
+      "ad": "Çağdaş Karakter ve Yapılandırmacı Ahlaki Eğitim",
+      "tanim": "Öğrenci merkezlidir; Dewey'in çocuk merkezlilik, iş birliği ve yaşayarak öğrenme ilkelerine dayanır. Yaşayan Değerler Eğitimi, demokratik atmosfer ve aktif öğrenmeyi temel alır. Yapılandırmacı ahlaki eğitim, diğer çağdaş yaklaşımların okul öncesinden sonra devamı niteliğindedir.",
+      "karisir": ["geleneksel-ve-telkin", "belirginlestirme-ve-analiz"]
+    },
+    {
+      "id": "belirginlestirme-ve-analiz",
+      "ad": "Değer Belirginleştirme ve Değer Analizi",
+      "tanim": "İkisi de öğrenci merkezlidir. Değer Belirginleştirme ilerlemecidir; değer empoze etmeden yaşam tecrübeleriyle özerk kimlik kurmaya odaklanır. Değer Analizi ise öğrencilerin duygusal olmadan, dikkat ve mantıksal düşünme yoluyla değer sorunlarını akılcı çözmesini hedefler.",
+      "karisir": ["ahlaki-sorgulama", "duyarlilik-ahlaki"]
+    },
+    {
+      "id": "ahlaki-sorgulama",
+      "ad": "Ahlaki Sorgulama (Bilişsel Gelişimsel)",
+      "tanim": "Kohlberg'in ahlak gelişim kuramına dayanır; öğrenci merkezlidir. Öykü ve ikilemler üzerinden tartışma, akıl yürütme ve muhakeme yaptırarak ahlak düzeyini geliştirmeyi amaçlar; düşünme süreci değerlerin kendisinden daha önemlidir.",
+      "karisir": ["belirginlestirme-ve-analiz", "duyarlilik-ahlaki"]
+    },
+    {
+      "id": "duyarlilik-ahlaki",
+      "ad": "Duyarlılık Ahlakı",
+      "tanim": "David Hume'un Duyuşsal Temelli felsefesine dayanır. Öğretmen rehberliğinde duygusal ve ahlaki sosyal etkileşim ağıyla duyuşsal etkilenmeyi merkeze alır; akılcı değerler eğitimini eleştirir. Bileşenleri: model alma, diyalog, uygulama ve doğrulamadır.",
+      "karisir": ["ahlaki-sorgulama", "sosyal-alan-ve-butunlestirici"]
+    },
+    {
+      "id": "sosyal-alan-ve-butunlestirici",
+      "ad": "Sosyal Alan ve Bütünleştirici Etik Eğitim",
+      "tanim": "Sosyal Alan Yaklaşımı, çocukların ihtiyaçlarına duyarlı sınıf ortamı ve ahlak eğitiminin programla bütünleştirilmesini öngörür. Bütünleştirici Etik Eğitim ise nörobilim gelişmeleri ışığında değer yaratan topluluklar ve çevre ile iş birliğini öngörür.",
+      "karisir": ["cagdas-ve-yapilandirmaci", "duyarlilik-ahlaki"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Değerler Eğitimine Felsefi Temel Veren 5 Akım",
+      "metin": "Değer eğitimi yaklaşımları; felsefi temelleri, etkilendikleri çağın öğrenme kuramları, temel aldıkları değer alanları ve bireye yükledikleri anlam bakımından ayrılır. Kitap başlıca beş felsefi akımı şu tabloyla özetler:",
+      "tablo": {
+        "basliklar": ["Felsefi Akım", "Temsilcileri", "Temel Tez", "Örnek"],
+        "satirlar": [
+          ["İdealizm", "Sokrates, Platon", "Değerler mutlak, içsel ve evrenseldir.", "Rol model taklidi, eleştirel sanat/edebiyat, iyiyi bilip sevme"],
+          ["Realizm", "Aristoteles", "Erdem gerçek yaşam bilgeliğiyle mümkündür.", "Düzenli alıştırma, disiplin, model aile ve öğretmen"],
+          ["Faydacılık (Pragmatizm)", "Bentham, James Mill, David Hume", "İyilik/kötülük davranışın sonucuna göre belirlenir.", "İnsana en fazla mutluluk veren şey doğrulanabilirdir"],
+          ["Ödev Ahlakı", "Immanuel Kant", "Evrensel kural olarak herkesin yapabileceğini yap.", "Başkasının yalanına hazır değilsen sen de yalan söyleme"],
+          ["Sosyal Adalet", "John Rawls", "En alt tabakanın refahını artıran adildir.", "Konumundan bağımsız adil ve hakkaniyetli seçim"]
+        ]
+      },
+      "uyari": "Kitap tablosunda 'Sokrates' yerine 'Sckrates' dizgisi vardır; ayrıca KT2'de Kant 'Eleştirel Akılcılık', Dewey ise 'Pragmatizm (Yararcılık)' ile eşleştirilmiştir. Sosyalizm (Marx/Engels) kitap tablosunda yer almaz."
+    },
+    {
+      "baslik": "Öğretmen Merkezli Yaklaşımlar: Geleneksel Karakter ve Telkin",
+      "metin": "**Geleneksel Karakter Eğitimi**, Sokrates ve Platon'un İdealizmine ile Aristoteles'in Realizmine dayanır. Öğretmen merkezlidir; ideal ve erdemli insan modelleri, edebiyat/sanat eserleri, düzenli alıştırmalar ve disiplin yoluyla değerler öğrencilere **empoze edilir**. Türkiye'deki geleneksel izcilik ve din eğitimi örnek olarak verilir.\n**Telkin Yaklaşımı** da öğretmen merkezli ve **tümdengelimseldir**. Benimsetilecek değerler doğrudan söylenir; model olma, pekiştirme ve ödüllendirme kullanılır. Siyasal, politik ve ideolojik etkinliklerde sıkça başvurulan yöntemdir.",
+      "ornek": "Telkin = doğrudan söyleme, ödül/pekiştirme, siyasal-ideolojik aktarım. Geleneksel Karakter = rol model, edebiyat/sanat, alıştırma, izcilik ve din eğitimi."
+    },
+    {
+      "baslik": "Öğrenci Merkezli Yaklaşımlar: Çağdaş Karakter, Belirginleştirme, Sorgulama ve Analiz",
+      "metin": "Bu yaklaşımların tümü **öğrenci merkezlidir** ancak kullandıkları odak ve yöntem farklıdır:",
+      "tablo": {
+        "basliklar": ["Yaklaşım", "Dayanak / Odak", "Ayırt Edici Özellik"],
+        "satirlar": [
+          ["Çağdaş Karakter Eğitimi", "Dewey (yaşayarak öğrenme, iş birliği)", "Yaşayan Değerler programı; demokratik, saygı ve güvene dayalı atmosfer; aktif öğrenme"],
+          ["Yapılandırmacı Ahlaki Eğitim", "Çağdaş öğretimin devamı", "Diğer çağdaş yaklaşımların okul öncesinden sonra bir devamı niteliğindedir"],
+          ["Değer Belirginleştirme", "İlerlemeci felsefe / özerk kimlik", "Değer empoze etmekten kaçınır; birey kendi yaşam tecrübeleriyle değer sistemi kurar"],
+          ["Ahlaki Sorgulama (Bilişsel Gelişimsel)", "Kohlberg / ahlaki ikilemler", "Öyküler ve tartışmayla muhakeme; düşünme süreci değerlerden daha önemlidir"],
+          ["Değer Analizi", "Mantıksal karar verme", "Duygusal olmadan, dikkat ve ayırt etmeyle değer sorunlarını akılcı çözme"]
+        ]
+      },
+      "uyari": "Kitap ana metninde Yapılandırmacı Ahlaki Eğitim 'okul öncesinden sonra bir devam' olarak tanımlanırken KT Soru 6 öncülünde 'okul öncesi eğitimde devamı' ifadesi geçer."
+    },
+    {
+      "baslik": "Duyuşsal ve Bütüncül Yaklaşımlar",
+      "metin": "**Duyarlılık Ahlakı**, **David Hume'un Duyuşsal Temelli** felsefesini esas alır. Öğretmen rehberliğinde duygusal ve ahlaki sosyal etkileşim ağıyla öğrencinin duyuşsal olarak etkilenmesini merkeze alır; ahlaki muhakeme gibi **akılcı değerler eğitimini eleştirir**. Bileşenleri: **model alma, diyalog, uygulama ve doğrulama**.\n**Sosyal Alan Yaklaşımı**, çocukların ihtiyaçlarına duyarlı sınıf ortamı yaratılması ve ahlak eğitiminin programla bütünleştirilmesini öngörür.\n**Bütünleştirici Etik Eğitim**, **nörobilim** gelişmeleri ışığında değer yaratan topluluklarla gelişimsel sistemler için çevreyle iş birliği yapılmasını öngörür.",
+      "ornek": "David Hume veya 'duyuşsal etkilenme / akılcılığa eleştiri' → **Duyarlılık Ahlakı**. 'Duyarlı sınıf ortamı + programla bütünleşme' → **Sosyal Alan**. 'Nörobilim + çevreyle iş birliği' → **Bütünleştirici Etik**."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Öğretmen, öğrencilerin önüne gerçek yaşamdan bir ahlaki ikilem koyup 'Siz olsaydınız ne yapardınız, gerekçeniz ne?' diye tartışma başlatıyor. Bu hangi yaklaşımdır?",
+      "adimlar": [
+        "Öğretmen değer empoze etmiyor; öğrenci merkezli tartışma ve akıl yürütme var.",
+        "İkilem/öykü üzerinden gerekçelendirme ve ahlaki muhakeme geliştirme doğrudan Kohlberg temelli yaklaşıma işaret eder.",
+        "Bu yaklaşım **Ahlaki Sorgulama (Bilişsel Gelişimsel)** yaklaşımıdır."
+      ],
+      "cevap": "Ahlaki Sorgulama (Bilişsel Gelişimsel) Yaklaşımı"
+    },
+    {
+      "soru": "Aynı sınıf içinde iki farklı etkinlik yapılıyor: (1) Değerleri duygusal etkiden arındırıp mantıksal adımlarla çözme; (2) Değer empoze etmeden öğrencinin kendi yaşam deneyiminden yola çıkıp özerk kimliğini belirlemesi. Bunlar hangileridir?",
+      "adimlar": [
+        "Duygusal olmadan akılcı ve mantıksal problem çözme, dikkat ve ayırt etme vurgusu **Değer Analizi** yaklaşımıdır.",
+        "Empozesiz, yaşam tecrübeleriyle kendini gerçekleştirme ve özerk kimlik kurma **Değer Belirginleştirme** yaklaşımıdır."
+      ],
+      "cevap": "(1) Değer Analizi, (2) Değer Belirginleştirme"
+    }
+  ],
+  "ipuclari": [
+    "Öğretmen merkezli + doğrudan söyleme/ödül/siyasal = Telkin; öğretmen merkezli + rol model/izcilik/din eğitimi/İdealizm-Realizm = Geleneksel Karakter.",
+    "Kohlberg + ikilem/öykü + süreç > değer = Ahlaki Sorgulama (Bilişsel Gelişimsel). Duygusal olmadan mantıksal karar = Değer Analizi. Empozesiz özerk kimlik = Değer Belirginleştirme.",
+    "David Hume + duyuşsal etkileşim + akılcılık eleştirisi = Duyarlılık Ahlakı. Nörobilim = Bütünleştirici Etik Eğitim."
+  ],
+  "yanilgilar": [
+    {
+      "id": "felsefi-akim-karisikligi",
+      "ad": "Beş felsefi akımın temsilcilerini ve tezlerini karıştırmak",
+      "neden": "İdealizm, Realizm, Faydacılık, Ödev Ahlakı ve Sosyal Adalet tezlerinin hepsi 'iyi/adil olan'dan söz ediyor.",
+      "hatirlatma": "Mutlak evrensel = İdealizm (Sokrates/Platon); yaşam bilgeliği/alıştırma = Realizm (Aristoteles); en çok mutluluk = Faydacılık; evrensel kural = Ödev Ahlakı (Kant); en alt tabakanın refahı = Sosyal Adalet (Rawls).",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["felsefi-temeller"]
+    },
+    {
+      "id": "telkin-geleneksel-karisikligi",
+      "ad": "Geleneksel Karakter Eğitimi ile Telkin veya Çağdaş yaklaşımları karıştırmak",
+      "neden": "Hepsinde değer aktarımından veya model olmadan söz edilebiliyor.",
+      "hatirlatma": "Geleneksel Karakter ve Telkin öğretmen merkezlidir (empoze vardır); Çağdaş Karakter ise Dewey temelli ve öğrenci merkezlidir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["geleneksel-ve-telkin", "cagdas-ve-yapilandirmaci"]
+    },
+    {
+      "id": "sorgulama-analiz-belirginlestirme",
+      "ad": "Ahlaki Sorgulama, Değer Analizi ve Değer Belirginleştirmeyi karıştırmak",
+      "neden": "Üçü de öğrenci merkezli olduğu için özerk karar, ikilem ve mantık vurguları iç içe geçiyor.",
+      "hatirlatma": "Ahlaki Sorgulama = Kohlberg ikilemleri ve muhakeme süreci; Değer Analizi = duygusal olmadan mantıksal çözümleme; Değer Belirginleştirme = yaşam tecrübeleriyle empozesiz kimlik.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["belirginlestirme-ve-analiz", "ahlaki-sorgulama"]
+    },
+    {
+      "id": "duyarlilik-akilci-karisikligi",
+      "ad": "Duyarlılık Ahlakını akılcı/bilişsel yaklaşımlarla karıştırmak",
+      "neden": "Ahlak eğitiminde tüm yaklaşımların aynı mantıksal muhakemeye dayandığı varsayılıyor.",
+      "hatirlatma": "Duyarlılık Ahlakı David Hume'un duyuşsal felsefesine dayanır ve akılcı değerler eğitimini eleştirir; bileşenleri model alma, diyalog, uygulama ve doğrulamadır.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["duyarlilik-ahlaki", "ahlaki-sorgulama"]
+    },
+    {
+      "id": "cagdas-uc-karisikligi",
+      "ad": "Yapılandırmacı Ahlaki Eğitim, Sosyal Alan ve Bütünleştirici Etik'i karıştırmak",
+      "neden": "Üçü de çağdaş başlıklar altında kısa tanımlarla veriliyor.",
+      "hatirlatma": "Yapılandırmacı = okul öncesi sonrası devam; Sosyal Alan = duyarlı sınıf ortamı + programla bütünleşme; Bütünleştirici Etik = nörobilim + çevreyle iş birliği.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["cagdas-ve-yapilandirmaci", "sosyal-alan-ve-butunlestirici"]
+    },
+    {
+      "id": "gelisim-donemi-karisikligi",
+      "ad": "Soyut ahlaki değerleri erken gelişim dönemleriyle eşleştirmek",
+      "neden": "Empati ve niyet okuma gibi kavramların okul öncesinde veya somut dönemde tam olarak öğretilebileceği düşünülüyor.",
+      "hatirlatma": "KT12'ye göre empati, davranış arkasındaki iyi niyet ve özeleştiri gibi konular için en elverişli Piaget dönemi **soyut işlemler** dönemidir.",
+      "ilgiliAdim": 2
+    }
+  ],
+  "sorular": [
+    {
+      "id": "de2-al-1",
+      "rol": "alistirma",
+      "altKavram": "felsefi-temeller",
+      "soru": "Aşağıdaki değerler eğitimine felsefi temel kazandıran tezlerden hangisi Immanuel Kant'ın **Ödev Ahlakı** yaklaşımıyla doğrudan ilişkilendirilebilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 1, "basiliSayfa": 505, "pdfSayfa": 491 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Her durumda yapılması doğrulanabilir olan şey, insana en fazla mutluluk veren şeydir.", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "Erdemleri oluşturan becerilerin gelişimi düzenli alıştırmalar, disiplin, model aile ve örnek öğretmenle mümkündür.", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "Başkalarının istediği gibi yalan söylemesine hazır değilsen sen de yalan söylememelisin." },
+        { "metin": "İnsan ahlaki olarak mükemmel bir hayat tarzı seçmeli, iyiyi bilmeli onu sevmelidir.", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "İnsan bulunduğu toplumsal konumun dışında adil ve hakkaniyetli olacak şeyi seçmelidir.", "yanilgi": "felsefi-akim-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kant'ın Ödev Ahlakı tezi: 'Bir insan bir şeyi evrensel bir kural olarak diğerleri de yapacaksa yapmalıdır.' Dolayısıyla **C** doğrudur.",
+        "Diğer şıklar sırasıyla: A = Faydacılık, B = Realizm, D = İdealizm, E = Sosyal Adalet (Rawls)."
+      ]
+    },
+    {
+      "id": "de2-al-2",
+      "rol": "alistirma",
+      "altKavram": "duyarlilik-ahlaki",
+      "soru": "Aşağıdaki değerler eğitimi yaklaşımlarından hangisinde öğretmen David Hume'un yöntemiyle öğrencilere rehberlik eder?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 5, "basiliSayfa": 505, "pdfSayfa": 491 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Duyarlılık ahlakı" },
+        { "metin": "Bütünleştirici etik eğitimi", "yanilgi": "cagdas-uc-karisikligi" },
+        { "metin": "Değer belirginleştirme", "yanilgi": "duyarlilik-akilci-karisikligi" },
+        { "metin": "İnsani değerler analizi", "yanilgi": "duyarlilik-akilci-karisikligi" },
+        { "metin": "Sosyal alan", "yanilgi": "cagdas-uc-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kitaba göre (Basılı 503) **Duyarlılık Ahlakı**, David Hume'un Duyuşsal Temelli felsefesini esas alır ve akılcı değerler eğitimini eleştirir."
+      ]
+    },
+    {
+      "id": "de2-al-3",
+      "rol": "alistirma",
+      "altKavram": "geleneksel-ve-telkin",
+      "soru": "Benimsetilecek değerlerin doğrudan söylenmesi, tümdengelimsel yol izlenmesi, model olma–pekiştirme–ödüllendirme kullanılması ve siyasal/ideolojik etkinliklerde sıkça başvurulması hangi yaklaşımın özelliğidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 502, "pdfSayfa": 488 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Telkin yaklaşımı" },
+        { "metin": "Değer belirginleştirme yaklaşımı", "yanilgi": "telkin-geleneksel-karisikligi" },
+        { "metin": "Ahlaki sorgulama yaklaşımı", "yanilgi": "sorgulama-analiz-belirginlestirme" },
+        { "metin": "Değer analizi yaklaşımı", "yanilgi": "sorgulama-analiz-belirginlestirme" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Öğretmen merkezli olan, değeri doğrudan empoze edip pekiştirme/ödül kullanan ve siyasal etkinliklerde sık görülen yaklaşım **Telkin Yaklaşımı**dır."
+      ]
+    },
+    {
+      "id": "de2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "felsefi-temeller",
+      "soru": "Aşağıdaki kurucularıyla eşleştirilen ekollerden hangisi kitapta değerler eğitimini doğrudan etkileyen felsefi akımlardan biri **değildir**?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 2, "basiliSayfa": 505, "pdfSayfa": 491 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (E) ile uyumlu. Not: Kaynakta D seçeneğinde Kant 'Eleştirel Akılcılık', A'da Dewey 'Pragmatizm' ile verilmiştir (tablo Basılı 501'de Ödev Ahlakı ve Bentham/Mill/Hume şeklindedir)." },
+      "secenekler": [
+        { "metin": "Pragmatizm (Yararcılık) – John Dewey", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "İdealizm – Sokrates / Platon", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "Sosyal Adalet – John Rawls", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "Eleştirel Akılcılık – Immanuel Kant", "yanilgi": "felsefi-akim-karisikligi" },
+        { "metin": "Sosyalizm – Karl Marx / Friedrich Engels" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kitaptaki (Basılı 501) beş akım tablosunda İdealizm, Realizm, Faydacılık (Pragmatizm), Ödev Ahlakı ve Sosyal Adalet yer alır; **Sosyalizm (Marx/Engels)** bu tabloda bulunmaz."
+      ]
+    },
+    {
+      "id": "de2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "ahlaki-sorgulama",
+      "soru": "Sınıf düzeyinde yapılan bir değerler eğitimi uygulamasında öğretmen öğrencilerine 'Baklava çalan çocukların cezalandırılması' konulu bir etkinlik düzenleyerek öğrencilerin verecekleri cevaplardan ahlak düzeyini anlamaya ve geliştirmeye çalışmıştır. Bu uygulama çağdaş yaklaşımlardan hangisiyle en yakından ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 3, "basiliSayfa": 505, "pdfSayfa": 491 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Duyarlılık ahlakı", "yanilgi": "duyarlilik-akilci-karisikligi" },
+        { "metin": "Bilişsel gelişimsel (Ahlaki sorgulama)" },
+        { "metin": "Sosyal alan", "yanilgi": "cagdas-uc-karisikligi" },
+        { "metin": "Yapılandırmacı ahlaki eğitim", "yanilgi": "cagdas-uc-karisikligi" },
+        { "metin": "Bütünleştirici etik eğitim", "yanilgi": "cagdas-uc-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öykü ve ikilemler üzerinden verilen cevaplarla ahlak gelişim düzeyini belirlemek ve muhakemeyi geliştirmek, Kohlberg temelli **Bilişsel Gelişimsel (Ahlaki Sorgulama)** yaklaşımının özelliğidir."
+      ]
+    },
+    {
+      "id": "de2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "cagdas-ve-yapilandirmaci",
+      "soru": "I. Okulda güvenli ve karşılıklı saygıya dayalı sosyal ve ahlaki bir ortam oluşturulması temeldir.\nII. Çağdaş değer eğitimi yaklaşımlarının okul öncesi sonrasında (soru metninde: okul öncesi eğitimde) devamı olan yaklaşımdır.\nÖzelliklerine değinilen değer eğitimi yaklaşımı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 505, "pdfSayfa": 491 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (D) ile uyumlu. Not: Ana metin (Basılı 502) 'okul öncesinden sonra bir devamı niteliğindedir' der; soru öncülünde 'okul öncesi eğitimde devamı' yazılmıştır." },
+      "secenekler": [
+        { "metin": "Bütünleştirici etik eğitimi", "yanilgi": "cagdas-uc-karisikligi" },
+        { "metin": "Değer belirginleştirme", "yanilgi": "sorgulama-analiz-belirginlestirme" },
+        { "metin": "Bilişsel gelişimsel", "yanilgi": "sorgulama-analiz-belirginlestirme" },
+        { "metin": "Yapılandırmacı ahlaki eğitim" },
+        { "metin": "Çağdaş karakter eğitimi", "yanilgi": "cagdas-uc-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kitapta (Basılı 502) 'Yapılandırmacı ahlaki eğitim, diğer çağdaş değerler eğitimi yaklaşımlarının okul öncesinden sonra bir devamı niteliğindedir' ifadesi doğrudan yer alır."
+      ]
+    },
+    {
+      "id": "de2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "ahlaki-sorgulama",
+      "soru": "Ahlaki değerler eğitimi çocuklara gelişigüzel verilmemeli; özellikle 'empati', 'davranışların arkasında yatan iyi niyet', 'özeleştiri' gibi konular bulundukları gelişim dönemi göz önünde bulundurularak verilmelidir. Piaget'in bilişsel gelişim kuramına göre bu ahlaki değerlerin öğretilmesi için en elverişli dönem hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 12, "basiliSayfa": 506, "pdfSayfa": 492 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP Basılı 506 / PDF 492 cevap anahtarı (E) ile uyumlu. (Piaget dönemleri bölüm metninde ayrıca anlatılmamıştır.)" },
+      "secenekler": [
+        { "metin": "İşlem öncesi", "yanilgi": "gelisim-donemi-karisikligi" },
+        { "metin": "Somut işlemler", "yanilgi": "gelisim-donemi-karisikligi" },
+        { "metin": "Duyusal motor", "yanilgi": "gelisim-donemi-karisikligi" },
+        { "metin": "Kuralcı evre", "yanilgi": "gelisim-donemi-karisikligi" },
+        { "metin": "Soyut işlemler" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "KT12 cevap anahtarına göre empati, davranışın arkasındaki iyi niyeti kavrama ve özeleştiri gibi soyut ahlaki değerlerin öğretilmesi için en elverişli Piaget dönemi **Soyut İşlemler** dönemidir."
+      ]
+    },
+    {
+      "id": "de2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "sosyal-alan-ve-butunlestirici",
+      "soru": "Nörobilim alanında yapılan gelişmeler ışığında değer yaratan topluluklarla gelişimsel sistemler için çevre ile iş birliği yapılmasını öngören çağdaş değerler eğitimi yaklaşımı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Sosyal Alan Yaklaşımı", "yanilgi": "cagdas-uc-karisikligi" },
+        { "metin": "Bütünleştirici Etik Eğitim" },
+        { "metin": "Geleneksel Karakter Eğitimi", "yanilgi": "telkin-geleneksel-karisikligi" },
+        { "metin": "Duyarlılık Ahlakı", "yanilgi": "duyarlilik-akilci-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitapta (Basılı 503) **nörobilim** gelişmeleri ve gelişimsel sistemler için çevreyle iş birliği vurgusu doğrudan **Bütünleştirici Etik Eğitim** tanımında geçer."
+      ]
+    }
+  ]
+}

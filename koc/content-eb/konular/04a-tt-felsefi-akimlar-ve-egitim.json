@@ -1,0 +1,356 @@
+{
+  "id": "tt-felsefi-akimlar-ve-egitim",
+  "dersId": "egitimin-teorik-temelleri",
+  "sira": 1,
+  "ad": "Felsefi Temeller, Akımlar ve Eğitim Düşünürleri",
+  "onkosullar": [],
+  "ozet": "Felsefe; varlık (ontoloji), bilgi (epistemoloji) ve değer (aksiyoloji) alanlarını akıl yürütmeyle sorgulayarak eğitimin amaç ve doğasına yön verir.\nİdealizmde gerçeklik zihinsel/manevidir; realizmde zihinden bağımsız ve nesneldir; natüralizmde doğa yasaları ve doğal gelişim esastır; pragmatizmde doğruluk pratik sonuç ve faydayla ölçülür; varoluşçulukta bireysel özgürlük, seçim ve sorumluluk merkeze alınır.\nSokrates'ten Dewey'e eğitim tarihindeki düşünürler soruyla buldurma, erdem, resimli/kademeli öğretim, boş levha, doğal eğitim, iş becerisi, toplu öğretim, oyun ve yaparak-yaşayarak öğrenme ilkelerini geliştirmiştir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "250-251", "pdfSayfa": "247-248" },
+    { "kod": "KITAP", "basiliSayfa": "257-261", "pdfSayfa": "254-258" },
+    { "kod": "SB", "basiliSayfa": "29-37", "pdfSayfa": "27-35" }
+  ],
+  "kavramlar": [
+    {
+      "id": "ontoloji",
+      "ad": "Ontoloji (Varlık Felsefesi)",
+      "tanim": "Varlık, gerçeklik ve var olan somut-soyut şeylerin doğasını, düzeylerini ve kategorilerini inceleyen felsefe alanıdır ('Varlık nedir?').",
+      "karisir": ["epistemoloji", "aksiyoloji"]
+    },
+    {
+      "id": "epistemoloji",
+      "ad": "Epistemoloji (Bilgi Felsefesi)",
+      "tanim": "Bilginin doğasını, sınırlarını, kaynaklarını ve doğruluğunu araştıran felsefe alanıdır ('Bilgi nasıl elde edilir, ne zaman güvenilirdir?').",
+      "karisir": ["ontoloji", "aksiyoloji"]
+    },
+    {
+      "id": "aksiyoloji",
+      "ad": "Aksiyoloji (Değer Felsefesi)",
+      "tanim": "İyi, güzel, doğru ve adil gibi etik ve estetik değerlerin doğasını ve insan yaşamındaki yerini inceleyen felsefe alanıdır.",
+      "karisir": ["ontoloji", "epistemoloji"]
+    },
+    {
+      "id": "idealizm",
+      "ad": "İdealizm",
+      "tanim": "Gerçekliğin özünün zihinsel ya da manevi olduğunu, maddi nesnelerin bilinç ve aklın yansıması olduğunu savunan felsefi akımdır (Platon, Kant, Hegel).",
+      "karisir": ["realizm", "naturalizm"]
+    },
+    {
+      "id": "realizm",
+      "ad": "Realizm",
+      "tanim": "Dış dünyadaki gerçekliğin insan zihninden bağımsız, maddi ve nesnel olarak var olduğunu savunan akımdır (Aristoteles, Thomas Aquinas, Descartes, Locke).",
+      "karisir": ["idealizm", "naturalizm"]
+    },
+    {
+      "id": "naturalizm",
+      "ad": "Natüralizm",
+      "tanim": "Tüm varlık ve olayların doğa yasalarıyla açıklanabileceğini, eğitimin doğaya uygun ve çocuğun doğal ilgi-yetenekleriyle uyumlu olması gerektiğini savunan akımdır (Rousseau).",
+      "karisir": ["idealizm", "pragmatizm"]
+    },
+    {
+      "id": "pragmatizm",
+      "ad": "Pragmatizm",
+      "tanim": "Düşüncelerin doğruluğunu pratik sonuçları ve günlük yaşamdaki kullanım değeriyle ölçen, eğitimde problem çözmeyi öne çıkaran akımdır (Dewey).",
+      "karisir": ["naturalizm", "varolusculuk"]
+    },
+    {
+      "id": "varolusculuk",
+      "ad": "Varoluşçuluk",
+      "tanim": "Bireyin anlamını dışsal bir düzenden değil, kendi özgür seçimleri ve eylemleriyle yaratmasını savunan; standartlaştırılmış programlara karşı çıkan akımdır.",
+      "karisir": ["pragmatizm"]
+    },
+    {
+      "id": "sokratik-yontem",
+      "ad": "Sokratik Yöntem ve Düşünürler",
+      "tanim": "Öğrenciye doğrudan bilgi vermek yerine sorularla kendi zihnindeki bilgiyi buldurmaya dayanan Sokrates yöntemi ile klasik/modern eğitim düşünürlerinin temel katkılarıdır."
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Felsefe ve Üç Temel Uğraş Alanı",
+      "metin": "Felsefe; varlık, bilgi, gerçek, ahlak ve güzellik üzerine akıl yürütme yoluyla hakikati arama çabasıdır. Eğitim süreçlerinin nasıl planlanıp değerlendirileceğine yön veren teorik temellerin başında gelir.\nSoru kökünde **var olma / gerçeklik** geçiyorsa ontoloji, **bilginin kaynağı / doğruluğu** geçiyorsa epistemoloji, **iyi-güzel-ahlak-estetik** geçiyorsa aksiyoloji seçilir.",
+      "tablo": {
+        "basliklar": ["Alan", "Diğer Adı", "Temel Sorusu"],
+        "satirlar": [
+          ["Ontoloji", "Varlık Felsefesi", "Gerçekten ne vardır? Varlığın doğası ve kategorileri nelerdir?"],
+          ["Epistemoloji", "Bilgi Felsefesi", "Bilgi nedir, nasıl edinilir, ne zaman güvenilir sayılır?"],
+          ["Aksiyoloji", "Değer Felsefesi", "İyi, güzel, doğru ve adil nedir; etik/estetik değerler nasıl işler?"]
+        ]
+      }
+    },
+    {
+      "baslik": "İdealizm ile Realizm",
+      "metin": "**İdealizm**de gerçeklik zihinsel ve manevidir. Kurucusu Platon maddi dünyayı ideaların kusurlu yansıması saymış; Kant bilginin zihinsel kategorilerle yapılandığını, Hegel ise tarihin mutlak ruh (*geist*) açılımı olduğunu savunmuştur. Duyu organları aldatıcı görüldüğünden akıl, sezgi, değer ve karakter gelişimi öne çıkar.\n**Realizm** ise dış dünyanın zihinden bağımsız, maddi ve nesnel olduğunu savunur. Aristoteles nesnelerin kendi doğal yapısına, Thomas Aquinas Orta Çağ'da Tanrı'nın yarattığı maddi gerçekliğe, Descartes ve Locke ise modern dönemde fiziksel/bağımsız doğaya vurgu yapmıştır. Okulun görevi zihinsel gelişim, bilgi aktarımı ve araştırmacılıktır.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "İdealizm", "Realizm"],
+        "satirlar": [
+          ["Gerçekliğin Özü", "Zihinsel, manevi, idealar", "Maddi, nesnel, zihinden bağımsız"],
+          ["Duyu / Akıl", "Duyular aldatıcı olabilir; akıl ve sezgi esas", "Gözlem, deney ve nesnel araştırma esas"],
+          ["Temsilciler", "Platon, Kant, Hegel", "Aristoteles, Thomas Aquinas, Descartes, Locke"],
+          ["Eğitim Vurgusu", "Değer, ahlak, karakter, kültür, Sokratik soru", "Bilgi aktarımı, anlatma, tartışma, deney, gözlem"]
+        ]
+      }
+    },
+    {
+      "baslik": "Natüralizm, Pragmatizm ve Varoluşçuluk",
+      "metin": "**Natüralizm**, metafizik ve doğaüstü unsurları reddedip yalnızca gözlemlenebilir doğa yasalarını esas alır. J. J. Rousseau, bireyin toplumsal yapaylıklardan uzaklaşıp doğal ortamda ilgi ve yeteneklerine göre yaparak-yaşayarak öğrenmesini savunmuştur.\n**Pragmatizm**, doğruluğu pratik sonuç ve faydayla değerlendirir; John Dewey bunu eğitime uyarlayarak ezbere değil problem çözmeye ve öğrenci merkezliliğe dayalı yaklaşımı geliştirmiştir.\n**Varoluşçuluk**, bireyselliği, özgür seçimi ve sorumluluğu merkeze alır; 'ne öğretildiğinden' çok 'niçin öğretildiği'yle ilgilenir ve standartlaştırılmış programlara karşı çıkar.",
+      "tablo": {
+        "basliklar": ["Akım", "Anahtar Kelimeler", "Öğretmen / Program Yaklaşımı"],
+        "satirlar": [
+          ["Natüralizm", "Doğa yasası, doğaya uygunluk, gözlem, bilimsellik", "Yönlendirici, zorlayıcı değil; doğal ortamda keşif"],
+          ["Pragmatizm", "Fayda, pratik sonuç, problem çözme, değişim", "Öğrenmeyi yönlendiren rehber; öğrenci merkezli"],
+          ["Varoluşçuluk", "Bireysellik, seçim, özgürlük, sorumluluk, anlam arayışı", "Kendini tanımaya yardım eder; standart programa karşı"]
+        ]
+      }
+    },
+    {
+      "baslik": "Eğitim Tarihinde Önemli Düşünürler",
+      "metin": "Antik Yunan'dan modern döneme birçok düşünür eğitimin yöntem ve içerik ilkelerini şekillendirmiştir. Soru kökünde ayırt edici anahtar kelimeyi (örneğin **Orbis Pictus**, **tabula rasa**, **doğal eğitim**, **iş becerisi**, **oyun** veya **1924 Türkiye raporu**) yakalamak doğru eşleştirmeyi hızlandırır.",
+      "tablo": {
+        "basliklar": ["Düşünür", "Kitaptaki Ayırt Edici Katkı / Kavram"],
+        "satirlar": [
+          ["Sokrates", "Sokratik yöntem ('buldurma'/tümevarım); soruyla mevcut bilgiyi ortaya çıkarma"],
+          ["Platon", "Ahlak felsefesi temelli eğitim; erdemli birey, ahlaki ve ruhsal gelişim"],
+          ["Aristoteles", "Realist bakış; devlet ve eğitim bağı, iyi yurttaş yetiştirme"],
+          ["Erasmus", "Rönesans; dogmatizme/skolastiğe karşı özgür akıl, eleştirel bakış ve ahlak"],
+          ["Comenius", "Didactica Magna, ilk resimli kitap Orbis Pictus; yerel dil, basitten karmaşığa, fırsat eşitliği"],
+          ["John Locke", "Boş levha (tabula rasa); deneyim, akıl yürütme ve otoriter olmayan disiplin"],
+          ["J. J. Rousseau", "Natüralizm, 'Eğitim Üzerine'; doğaya uyumlu, çocuğun kendi deneyimiyle eğitimi"],
+          ["Pestalozzi", "Sevgi, ilgi ve iş becerisi ('El ile Bilinci'); Köy Enstitülerine ilham"],
+          ["Herbart", "Toplu öğretim sistemi (derslerin bir konu etrafında bütünleştirilmesi)"],
+          ["Fröbel", "Modern okul öncesi ve 'anaokulu'; oyun temel öğrenme aracıdır"],
+          ["John Dewey", "Pragmatizm, yaparak-yaşayarak öğrenme, yaşam boyu süreç; 1924 Türkiye raporu"]
+        ]
+      },
+      "uyari": "Kitapta Herbart paragrafında (s. 259) yüzyıl sayısı eksik basılmıştır; KT4 Soru 6'da ise 'Çocuğun işi oyundur' sorusunun şıklarında Fröbel yoktur ve cevap anahtarı Montessori demiştir (bölüm metninde Montessori anlatılmaz)."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen adayı 'İyi, doğru ve güzelin ne olduğunu; ahlaki değer yargılarının insan yaşamındaki yerini inceler' tanımını duyduğunda felsefenin hangi uğraş alanını seçmelidir?",
+      "adimlar": [
+        "Tanımda varlık/gerçeklik (ontoloji) mi, bilginin doğruluğu (epistemoloji) mu, yoksa değerler (iyi-güzel-adil) mi sorgulanıyor? Değerler sorgulanıyor.",
+        "Değerler, etik ve estetikle ilgilenen felsefe dalı aksiyolojidir."
+      ],
+      "cevap": "Aksiyoloji (Değer Felsefesi)"
+    },
+    {
+      "soru": "Öğretmenin bilgiyi hazır aktarmak yerine, öğrencilerin kendi yaşantıları ve doğal ortam içindeki gözlemleriyle öğrenmelerine fırsat sunması hangi akıma dayanır?",
+      "adimlar": [
+        "Bilgiyi aktararak değişmeyen değer/akıl vurgusu idealizme; nesnel gerçeklik aktarımı realizme aittir.",
+        "Doğal ortam, doğaya uygunluk ve zorlayıcı olmayan yönlendirme ise doğrudan **natüralizm**in (Rousseau) yaklaşımıdır."
+      ],
+      "cevap": "Natüralizm"
+    }
+  ],
+  "ipuclari": [
+    "İdealizm = zihin/fikir/ruh (duyular aldatıcı); Realizm = zihinden bağımsız maddi gerçeklik; Natüralizm = doğa yasası ve özgür keşif.",
+    "Düşünür sorularında tek anahtar kod tut: Comenius = Orbis Pictus/resimli kitap, Locke = tabula rasa, Rousseau = doğal eğitim, Pestalozzi = sevgi + iş becerisi, Fröbel = anaokulu/oyun, Dewey = yaparak-yaşayarak/1924 raporu."
+  ],
+  "yanilgilar": [
+    {
+      "id": "felsefe-alan-karisikligi",
+      "ad": "Ontoloji, epistemoloji ve aksiyolojiyi karıştırmak",
+      "neden": "Üç terimin de Yunanca kökenli olması nedeniyle 'varlık, bilgi, değer' eşleştirmeleri birbirine karışıyor.",
+      "hatirlatma": "Ontoloji = varlık ('ne var?'), Epistemoloji = bilgi ('nasıl biliriz?'), Aksiyoloji = değer ('iyi-güzel-doğru nedir?').",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["ontoloji", "epistemoloji", "aksiyoloji"]
+    },
+    {
+      "id": "idealizm-realizm-karisikligi",
+      "ad": "İdealizm ile realizmi karıştırmak",
+      "neden": "İkisinin de geleneksel eğitim felsefelerini etkilemesi nedeniyle gerçekliğin zihinsel mi yoksa zihinden bağımsız mı olduğu unutuluyor.",
+      "hatirlatma": "İdealizmde gerçeklik zihindedir ve duyular aldatıcıdır; realizmde gerçeklik zihnin dışında, maddi ve nesneldir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["idealizm", "realizm"]
+    },
+    {
+      "id": "naturalizm-idealizm-karisikligi",
+      "ad": "Natüralizmi idealizm veya pragmatizmle karıştırmak",
+      "neden": "Natüralizmin yaparak-yaşayarak öğrenmeyi savunması onu pragmatizmle, felsefi vurgu ise idealizmle karıştırabiliyor.",
+      "hatirlatma": "Natüralizm metafiziği reddeder, doğa yasalarını ve çocuğun doğal ortamda müdahalesiz gelişimini esas alır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["naturalizm", "idealizm", "pragmatizm"]
+    },
+    {
+      "id": "pragmatizm-varolusculuk-karisikligi",
+      "ad": "Pragmatizm ile varoluşçuluğu karıştırmak",
+      "neden": "İkisi de öğrenciyi ve katı geleneksel yapıdan çıkmayı savunduğu için anahtar kavramları birbirine karışıyor.",
+      "hatirlatma": "Pragmatizm = fayda ve problem çözme; Varoluşçuluk = bireysellik, özgür seçim ve 'niçin öğretildiği' sorgusu.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["pragmatizm", "varolusculuk"]
+    },
+    {
+      "id": "dusunur-eser-karisikligi",
+      "ad": "Eğitim düşünürleri ve temel kavramlarını karıştırmak",
+      "neden": "Benzer çağlarda yaşamış ve çocuk merkezli/doğal eğitimi savunmuş düşünürlerin (Rousseau, Pestalozzi, Comenius, Locke) ayırt edici katkıları karışıyor.",
+      "hatirlatma": "Sokrates = soruyla buldurma; Comenius = Orbis Pictus; Locke = boş levha; Rousseau = doğal eğitim; Pestalozzi = iş becerisi ve Köy Enstitülerine ilham.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["sokratik-yontem", "naturalizm"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "tt1-al-1",
+      "rol": "alistirma",
+      "altKavram": "realizm",
+      "soru": "Realist akımın savunduğu en temel felsefi anlayış aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET T7", "soruNo": 5, "basiliSayfa": 33, "pdfSayfa": 31 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrenciye eğitimde serbest seçme şansı verilmesi", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "Eğitimin tamamen bireyselleştirilmesi", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "Doğruluğun bireyin pratik yaşantılarına dayalı olması", "yanilgi": "naturalizm-idealizm-karisikligi" },
+        { "metin": "Varlığın insan düşüncesinden bağımsız olarak var olması" },
+        { "metin": "Bireyin yalnızca doğaya uygun ortamlarda bırakılması", "yanilgi": "naturalizm-idealizm-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Realizm, dış dünyadaki gerçekliğin algılarımızdan ve düşüncelerimizden bağımsız, maddi ve nesnel olduğunu savunur."
+      ]
+    },
+    {
+      "id": "tt1-al-2",
+      "rol": "alistirma",
+      "altKavram": "naturalizm",
+      "soru": "Eğitimin hedefleri belirlenirken evrensel düzenin bir parçası olan doğaya ve insan doğasına bakılması gerektiğini savunan felsefi anlayış hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET T5", "soruNo": 11, "basiliSayfa": 30, "pdfSayfa": 28 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İdealizm", "yanilgi": "naturalizm-idealizm-karisikligi" },
+        { "metin": "Realizm", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "Natüralizm" },
+        { "metin": "Pragmatizm", "yanilgi": "naturalizm-idealizm-karisikligi" },
+        { "metin": "Varoluşçuluk", "yanilgi": "pragmatizm-varolusculuk-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Tüm varlık ve süreçleri doğal dünyanın parçası sayan ve doğaya uyumlu eğitimi savunan akım **natüralizm**dir."
+      ]
+    },
+    {
+      "id": "tt1-al-3",
+      "rol": "alistirma",
+      "altKavram": "varolusculuk",
+      "soru": "Varoluşçu eğitim felsefesini dikkate alan bir öğrenci **I. Bireysellik, II. Seçim, III. Özgürlük** anahtar kavramlarından hangilerini seçebilir?",
+      "kaynak": { "kod": "SB", "test": "ET T8", "soruNo": 4, "basiliSayfa": 35, "pdfSayfa": 33 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yalnız I", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "I ve II", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "pragmatizm-varolusculuk-karisikligi" },
+        { "metin": "I, II ve III" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Varoluşçuluk bireysel deneyime, özgür seçime, kişisel özgürlüğe ve sorumluluğa vurgu yapar; dolayısıyla üç kavram da doğrudur."
+      ]
+    },
+    {
+      "id": "tt1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "idealizm",
+      "soru": "İdealizm akımı dikkate alındığında aşağıdaki ifadelerden hangileri doğrudur?\nI. Öğrenciler doğruyu aramaya teşvik edilmelidir.\nII. Duyu organları aldatıcıdır, bu yüzden akıl işe koşulmalıdır.\nIII. Eğitimde sağlam ve kültürlü bir kişilik geliştirilmelidir.\nIV. Gerçek zihnin dışındadır ve var olan her şey maddi gerçekliktir.",
+      "kaynak": { "kod": "SB", "test": "ET T8", "soruNo": 10, "basiliSayfa": 36, "pdfSayfa": 34 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "I ve II", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "I, II ve III" },
+        { "metin": "I, II ve IV", "yanilgi": "idealizm-realizm-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "I, II ve III idealizmin temel ilkeleridir.",
+        "IV. öncül ('gerçek zihnin dışındadır') idealizmin değil **realizm**in temel iddiasıdır."
+      ]
+    },
+    {
+      "id": "tt1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "idealizm",
+      "soru": "İdealist bir öğretmen ile ilgili aşağıda verilen ifadelerden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "SB", "test": "ET T8", "soruNo": 12, "basiliSayfa": 36, "pdfSayfa": 34 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitimde sağlam ve kültürlü kişiler yetiştirmek gerektiğine inanır.", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "Zihinsel ve akla dayalı potansiyelin ortaya çıkarılmasını önemser.", "yanilgi": "idealizm-realizm-karisikligi" },
+        { "metin": "Bilgiyi aktarmak yerine çocuğa doğal ortamda kendi kendine ulaşması için fırsat sunmayı esas alır." },
+        { "metin": "Değişmeyen, nesilden nesile aktarılması gereken değerler olduğunu düşünür.", "yanilgi": "naturalizm-idealizm-karisikligi" },
+        { "metin": "Varlığın düşünceden bağımsız olmadığına ve duyuların aldatıcı olabileceğine inanır.", "yanilgi": "idealizm-realizm-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Çocuğu doğal ortamda bırakıp bilgiye kendi deneyimiyle ulaşmasını sağlamak idealizme değil **natüralizm**e (Rousseau) özgüdür."
+      ]
+    },
+    {
+      "id": "tt1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "naturalizm",
+      "soru": "Aşağıdaki düşünürlerden hangisi doğal eğitim anlayışını savunarak bireylerin özgür ve doğal yollarla gelişebileceğini öne sürmüştür?",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 4, "basiliSayfa": 260, "pdfSayfa": 257 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 258 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "J. A. Comenius", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. Locke", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. J. Rousseau" },
+        { "metin": "J. H. Pestalozzi", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. F. Herbart", "yanilgi": "dusunur-eser-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "'Eğitim Üzerine' adlı eserinde doğanın dönüşünü ve doğal gelişim süreçlerine müdahale edilmemesini savunan natüralist düşünür **J. J. Rousseau**'dur."
+      ]
+    },
+    {
+      "id": "tt1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "sokratik-yontem",
+      "soru": "Eğitimde doğallık, sevgi, ilgi ve iş becerileri ile akademik eğitimi birleştirerek çocukları hayata hazırlamayı savunan ve Köy Enstitüleri gibi projelere ilham veren düşünür aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 5, "basiliSayfa": 260, "pdfSayfa": 257 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 258 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "J. A. Comenius", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. Locke", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. J. Rousseau", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "J. H. Pestalozzi" },
+        { "metin": "J. F. Herbart", "yanilgi": "dusunur-eser-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Yoksul çocuklara akademik derslerin yanında iplik bükme, dokuma gibi iş becerileri de kazandıran ve Köy Enstitülerine ilham olan düşünür **J. H. Pestalozzi**'dir."
+      ]
+    },
+    {
+      "id": "tt1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "sokratik-yontem",
+      "soru": "Kendisini bir ebe gibi görerek fiziksel doğum yerine ruhsal ve entelektüel doğumlara rehberlik ettiğini belirten; bireyin içindeki bilgiyi doğru yönlendirmeyle açığa çıkaran (doğurtmaca) düşünür kimdir?",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 8, "basiliSayfa": 261, "pdfSayfa": 258 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 258 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Sokrates" },
+        { "metin": "Platon", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Aristoteles", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Thomas Aquinas", "yanilgi": "dusunur-eser-karisikligi" },
+        { "metin": "Erasmus", "yanilgi": "dusunur-eser-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Sokratik yöntemde öğretmen bilgiyi doğrudan vermek yerine sorularla öğrencinin kendi düşüncesini keşfetmesini ve 'doğurmasını' sağlar."
+      ]
+    },
+    {
+      "id": "tt1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "sokratik-yontem",
+      "soru": "KITAP KT4 Soru 6: 'Çocuğun işi oyundur' sorusunda seçenek uyuşmazlığı (Fröbel yok, anahtar Montessori).",
+      "kaynak": { "kod": "KITAP", "test": "KT4", "soruNo": 6, "basiliSayfa": 261, "pdfSayfa": 258 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "[KITAP HATASI?] Bölüm metninde (Basılı 259 / PDF 256) oyunu temel öğrenme aracı olarak vurgulayan düşünür F. W. Fröbel olarak anlatılır ve M. Montessori metinde hiç geçmez. Ancak KT4 Soru 6 şıklarında Fröbel yoktur ve cevap anahtarı E (M. Montessori) olarak verilmiştir."
+    }
+  ]
+}

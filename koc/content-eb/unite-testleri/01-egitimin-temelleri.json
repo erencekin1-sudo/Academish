@@ -1,0 +1,152 @@
+{
+  "id": "ut-egitimin-temelleri",
+  "dersId": "egitimin-temelleri",
+  "ad": "Eğitimin Temelleri — Ünite Sonu Testi",
+  "aciklama": "Eğitimin tanımı, türleri, açık sistem yapısı, program ögeleri ve temel kavramlardan derlenmiş 8 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-et-1",
+      "konuId": "et-temel-kavramlar-ve-turler",
+      "altKavram": "formal-egitim",
+      "soru": "Türkiye Yüzyılı Maarif Modeli'nin merkezinde yer alan ve salt akademik başarı yerine zihinsel, duygusal, sosyal ve ahlaki bütünlüğü vurgulayan insan anlayışı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 219, "pdfSayfa": 216 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Yetkin ve erdemli insan" },
+        { "metin": "Yalnızca ekonomik verimlilik odaklı insan", "yanilgi": "amac-boyut-karisikligi" },
+        { "metin": "Doğal hâliyle müdahalesiz bırakılan insan", "yanilgi": "mekan-tuzagi" },
+        { "metin": "Kültürleşmeden izole edilmiş birey", "yanilgi": "kulturleme-kulturlesme" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Türkiye Yüzyılı Maarif Modeli, bilgi-beceri ile adalet, merhamet ve dürüstlük gibi değerleri birleştiren **Yetkin ve Erdemli İnsan** anlayışını temel alır."
+      ]
+    },
+    {
+      "id": "ut-et-2",
+      "konuId": "et-temel-kavramlar-ve-turler",
+      "altKavram": "informal-egitim",
+      "soru": "Aşağıdakilerden hangisi **informal** eğitimin özelliklerinden biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö5", "soruNo": 5, "basiliSayfa": 224, "pdfSayfa": 221 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 221 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Doğal ortamda kendiliğinden oluşması", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "Olumlu veya olumsuz sonuçlar doğurabilmesi", "yanilgi": "mekan-tuzagi" },
+        { "metin": "Önceden hazırlanmış plan ve programa bağlı olması" },
+        { "metin": "Belirli bir yaş veya mekân sınırı bulunmaması", "yanilgi": "orgun-yaygin-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Planlı ve programlı olma özelliği informal değil **formal** (örgün ve yaygın) eğitime aittir."
+      ]
+    },
+    {
+      "id": "ut-et-3",
+      "konuId": "et-temel-kavramlar-ve-turler",
+      "altKavram": "yaygin-egitim",
+      "soru": "Hizmet içi eğitim ile halk eğitimi etkinliklerinin ortak özelliği aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T2", "soruNo": 5, "basiliSayfa": 7, "pdfSayfa": 5 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İkisinin de resmi diploma vermesi", "yanilgi": "orgun-yaygin-karisikligi" },
+        { "metin": "İkisinin de yaygın (formal) eğitim kapsamında olması" },
+        { "metin": "İkisinin de plansız ve denetimsiz yürütülmesi", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "İkisinin de zorunlu yaş kademesine dayanması", "yanilgi": "orgun-yaygin-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Hizmet içi eğitim ve halk eğitimi örgün sistem dışında, planlı ve programlı yürütülen **yaygın (formal)** eğitim örnekleridir."
+      ]
+    },
+    {
+      "id": "ut-et-4",
+      "konuId": "et-temel-kavramlar-ve-turler",
+      "altKavram": "formal-egitim",
+      "soru": "Eğitim, bireyin davranışlarında kendi yaşantıları yoluyla ve kasıtlı olarak istendik değişim oluşturma sürecidir. Bu tanımda geçen 'istendik' vurgusu en çok neyi ifade eder?",
+      "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 4, "basiliSayfa": 229, "pdfSayfa": 226 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 227 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Önceden belirlenmiş amaç ve hedeflerin varlığını" },
+        { "metin": "Davranışın rastgele kendiliğinden oluşmasını", "yanilgi": "yaygin-informal-karisikligi" },
+        { "metin": "İki kültürün karşılıklı etkileşimini", "yanilgi": "kulturleme-kulturlesme" },
+        { "metin": "Yalnızca fiziksel büyümeyi", "yanilgi": "amac-boyut-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "'İstendik' ifadesi, eğitimin rastgele değil toplumun ve sistemin önceden belirlediği amaçlara dönük olduğunu vurgular."
+      ]
+    },
+    {
+      "id": "ut-et-5",
+      "konuId": "et-program-ve-planlama",
+      "altKavram": "ogretim",
+      "soru": "Bir eğitim programında 'hedef/kazanım' yerine süreç sonunda öğrencinin gerçekten yapabildiği bütüncül nitelikleri ifade eden güncel kavram aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Ö6", "soruNo": 6, "basiliSayfa": 225, "pdfSayfa": 222 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 222 örnek soru (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İnformal yaşantı", "yanilgi": "hedef-yasanti-karisikligi" },
+        { "metin": "Öğrenme çıktısı" },
+        { "metin": "Öğretim yöntemi", "yanilgi": "girdi-islem-karisikligi" },
+        { "metin": "Ders programı", "yanilgi": "program-kapsam-ters" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Türkiye Yüzyılı Maarif Modeli'nde yetkinlik ve performans odaklı hedef ifadesi olarak **öğrenme çıktısı** kavramı kullanılır."
+      ]
+    },
+    {
+      "id": "ut-et-6",
+      "konuId": "et-program-ve-planlama",
+      "altKavram": "program-turleri",
+      "soru": "Eğitim programının ögeleri ile yanıtladıkları temel sorular ve dayandıkları temeller eşleştirmesinden hangisi doğrudur?",
+      "kaynak": { "kod": "SB", "test": "ET-KK T1", "soruNo": 8, "basiliSayfa": 6, "pdfSayfa": 4 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Hedefler → Niçin? (Felsefi temel) · İçerik → Ne? (Konu alanı) · Süreç → Nasıl? (Psikolojik temel)" },
+        { "metin": "Hedefler → Nasıl? (Konu alanı) · İçerik → Niçin? (Psikolojik temel)", "yanilgi": "program-kapsam-ters" },
+        { "metin": "Süreç → Ne kadar? (Felsefi temel) · İçerik → Nasıl? (Girdi)", "yanilgi": "girdi-islem-karisikligi" },
+        { "metin": "Değerlendirme → Niçin? (Öğrenme) · Hedefler → Ne kadar? (Öğretme)", "yanilgi": "ogrenme-ogretme-ogretim" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Programda hedefler 'niçin?' (felsefi), içerik 'ne?' (konu alanı) ve öğrenme-öğretme süreçleri 'nasıl?' (psikolojik) sorusunu yanıtlar."
+      ]
+    },
+    {
+      "id": "ut-et-7",
+      "konuId": "et-program-ve-planlama",
+      "altKavram": "acik-sistem-egitim",
+      "soru": "Değerlendirme sonuçlarına göre programdaki eksiklerin tespit edilip öğretim yöntemlerinin güncellenmesi açık sistemin hangi ögesinin işlevidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 226, "pdfSayfa": 223 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "secenekler": [
+        { "metin": "Dönüt" },
+        { "metin": "Girdi", "yanilgi": "girdi-islem-karisikligi" },
+        { "metin": "Yalnızca ders programı", "yanilgi": "program-kapsam-ters" },
+        { "metin": "Yaşantı eksikliği", "yanilgi": "hedef-yasanti-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Sistem çıktılarının değerlendirilip yeniden sisteme düzeltme bilgisi olarak verilmesi **dönüt** ögesidir."
+      ]
+    },
+    {
+      "id": "ut-et-8",
+      "konuId": "et-program-ve-planlama",
+      "altKavram": "ogretim",
+      "soru": "Eğitim ve öğretim kavramları arasındaki farkla ilgili aşağıdakilerden hangisi doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "Ö7", "soruNo": 7, "basiliSayfa": 227, "pdfSayfa": 224 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 224 örnek soru (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğretim yalnızca informal ortamlarda gerçekleşir.", "yanilgi": "ogrenme-ogretme-ogretim" },
+        { "metin": "Öğretim, eğitimin daha dar, planlı ve kurum bağlantılı alt boyutudur." },
+        { "metin": "Eğitim, öğretimin yalnızca bilgi aktaran kısa vadeli parçasıdır.", "yanilgi": "ogrenme-ogretme-ogretim" },
+        { "metin": "Öğrenme ile öğretim aynı anlama gelir.", "yanilgi": "ogrenme-ogretme-ogretim" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Eğitim yaşam boyu ve bütüncüldür (formal + informal); **öğretim** ise onun planlı, sistemli ve kurum temelli dar alt boyutudur."
+      ]
+    }
+  ]
+}
