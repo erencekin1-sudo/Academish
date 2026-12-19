@@ -14317,7 +14317,7 @@ window.AGS_KOC_EB_DATA = {
       "id": "oyt-davranisci-modeller",
       "dersId": "ogretim-yontem-ve-teknikleri",
       "sira": 3,
-      "ad": "Kuram–Model Şeması ve Davranışçı Modeller (Carroll, Skinner, Keller, Glasser, Bloom, Gagne)",
+      "ad": "Kuram–Model Şeması ve Davranışçı Modeller",
       "onkosullar": [
         "oyt-ilkeler-ve-stratejiler"
       ],
