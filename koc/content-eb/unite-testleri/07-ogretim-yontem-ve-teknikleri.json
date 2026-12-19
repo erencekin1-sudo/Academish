@@ -1,0 +1,638 @@
+{
+  "id": "ut-ogretim-yontem-ve-teknikleri",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "ad": "Öğretim Yöntem ve Teknikleri — Ünite Sonu Testi",
+  "aciklama": "Öğretim ilkeleri, stratejiler, davranışçı/iş birlikli/yapılandırmacı modeller, yöntemler, teknikler, düşünme ve kavram öğretimi tekniklerinden 15 soruluk karma ünite testi.",
+  "sorular": [
+    {
+      "id": "ut-oyt-1",
+      "konuId": "oyt-ilkeler-ve-stratejiler",
+      "altKavram": "ogretim-ilkeleri",
+      "soru": "Öğrenci düzeyine uygunluk ilkesini göz önünde bulunduran bir öğretmenin öncelikle aşağıdakilerden hangisini yapması beklenir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 13,
+        "basiliSayfa": 373,
+        "pdfSayfa": 368
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S13: C) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "İş birlikli çalışmaları destekleme",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Kullanılan ifadeleri açık, net ve anlaşılır sunma",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Öğrencilerin konuyla ilgili ön koşul bilgilerini kontrol etme"
+        },
+        {
+          "metin": "Dersin hedef ve davranışlarını dikkate alma",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Tüm sınıfın katılımını sağlamayı hedefleme",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğrenci düzeyine uygunluk (öğrenciye görelik) ilkesi, öğrencilerin gelişim düzeylerini ve ön koşul öğrenmelerini dikkate alarak dersi düzenlemeyi gerektirir."
+      ]
+    },
+    {
+      "id": "ut-oyt-2",
+      "konuId": "oyt-ilkeler-ve-stratejiler",
+      "altKavram": "ogretim-stratejileri",
+      "soru": "Bir öğretmenin öğretim stratejilerini belirlerken aşağıdakilerden hangisini en fazla göz önünde bulundurması beklenir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 3,
+        "basiliSayfa": 375,
+        "pdfSayfa": 370
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S3: B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrencilerin derse olan ilgisi",
+          "yanilgi": "strateji-karisikligi"
+        },
+        {
+          "metin": "Bir dersin kazanımları"
+        },
+        {
+          "metin": "Öğrencilerin sosyo-kültürel düzeyleri",
+          "yanilgi": "strateji-karisikligi"
+        },
+        {
+          "metin": "Öğrencilerin motivasyonu",
+          "yanilgi": "strateji-karisikligi"
+        },
+        {
+          "metin": "Öğretmenin yeterliliği",
+          "yanilgi": "strateji-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğretim stratejisi, yöntem ve teknik seçiminde belirleyici olan birincil ölçüt dersin hedefleri ve kazanımlarıdır."
+      ]
+    },
+    {
+      "id": "ut-oyt-3",
+      "konuId": "oyt-ilkeler-ve-stratejiler",
+      "altKavram": "ogretim-ilkeleri",
+      "soru": "Öğrencilerin atomun yapısını daha iyi kavrayabilmeleri için atom modeli kullanmayı düşünen bir öğretmenin öncelikli amacı aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-EOT T6",
+        "soruNo": 2,
+        "basiliSayfa": 103,
+        "pdfSayfa": 101
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı (A); kitap 'Somuttan Soyuta' ilkesiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Soyut kavramları somutlaştırma"
+        },
+        {
+          "metin": "Öğrencilerin bireysel ihtiyaçlarını giderme",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Dersi çekici hâle getirme",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Çoklu öğrenme ortamı sağlama",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Zamandan tasarruf etme",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Gözle görülmeyen atom yapısını model yardımıyla göstermek, somuttan soyuta ilkesi gereği soyut kavramları somutlaştırma amacına hizmet eder."
+      ]
+    },
+    {
+      "id": "ut-oyt-4",
+      "konuId": "oyt-davranisci-modeller",
+      "altKavram": "gagne-ogrenme-urunleri",
+      "soru": "Öğrencilerin öğretme-öğrenme sürecinde sorumluluk alarak bir problem durumu üzerinden araştırma yapmalarını, bilimsel ve bağımsız düşünerek kendilerine özgü çözüm yolları üretmelerini amaçlayan bir öğretmene tavsiye edilebilecek en az etkili strateji/model hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 2,
+        "basiliSayfa": 375,
+        "pdfSayfa": 370
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S2: A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğretim durumları modeli"
+        },
+        {
+          "metin": "Kuantum öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Tematik öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Araştırma-inceleme yolu",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Proje temelli öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Gagne'nin öğretim durumları modeli yapılandırılmış öğretmen rehberliği ve davranışçı-bilişsel aşamalara dayanır; öznel ve bağımsız problem araştırmasında proje temelli, araştırma-inceleme, kuantum ve tematik yaklaşımlara göre daha az etkilidir."
+      ]
+    },
+    {
+      "id": "ut-oyt-5",
+      "konuId": "oyt-davranisci-modeller",
+      "altKavram": "tam-ogrenme",
+      "soru": "Öğrencileri harekete geçiren, istenilen davranışın yapılmasına yardımcı olan, neleri nasıl yapacaklarını gösteren işaret ve açıklamaları kapsayan ve doğru cevabı hatırlatan öğretim hizmeti hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 19,
+        "basiliSayfa": 378,
+        "pdfSayfa": 373
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S19: B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Soru",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "İpucu"
+        },
+        {
+          "metin": "Dönüt",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Pekiştireç",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Sosyal katılım",
+          "yanilgi": "tam-ogrenme-isbirlikli-tuzagi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğrenciyi istenen davranışa yönlendiren, neyi nasıl yapacağını gösteren işaret ve hatırlatıcı mesajlar ipucu olarak adlandırılır."
+      ]
+    },
+    {
+      "id": "ut-oyt-6",
+      "konuId": "oyt-isbirlikli-ve-coklu-zeka",
+      "altKavram": "coklu-zeka",
+      "soru": "Öğretim sürecinde çoklu zekâ yaklaşımının kullanılma amacını aşağıdakilerden hangisi en doğru açıklar?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 10,
+        "basiliSayfa": 376,
+        "pdfSayfa": 371
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S10: B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Yalnızca öğrencilerin güçlü olan baskın zekâ alanına göre ders işlenmesi",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Öğrenciler tüm zekâ alanlarına farklı düzeylerde sahip olduğundan derslerde birçok zekâ alanını devreye sokan tekniklerin kullanılması"
+        },
+        {
+          "metin": "Sözel, sayısal ve mantıksal zekâ alanlarına her derste daha fazla ağırlık verilmesi",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Sözel-sayısal zekâsı zayıf çocukların mesleki eğitime yönlendirilmesi",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Tüm zekâ alanlarının bireylerde eşit miktarda bulunduğunun varsayılması",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çoklu zekâ yaklaşımında bireyler bütün zekâ alanlarına farklı oranlarda sahiptir; bu nedenle öğretmen tek bir baskın alana kapanmadan farklı zekâ alanlarını işe koşan etkinlikler düzenlemelidir."
+      ]
+    },
+    {
+      "id": "ut-oyt-7",
+      "konuId": "oyt-isbirlikli-ve-coklu-zeka",
+      "altKavram": "is-birlikli-ogrenme",
+      "soru": "Sosyal bilgiler dersinde dörder kişilik gruplar oluşturan öğretmen, önce ikişerli olarak çalışma yaprağındaki soruları yardımlaşarak yanıtlatır; ardından karşılıklı ikişerli alt gruplar birbirlerinin yanıtlarını karşılaştırıp kontrol eder. Bu uygulama tekniği ve dayandığı öğrenme kuramı hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 15,
+        "basiliSayfa": 377,
+        "pdfSayfa": 372
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S15: B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Karşılıklı sorgulama – Aktif öğrenme",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "İkili denetim – İş birlikli öğrenme"
+        },
+        {
+          "metin": "Karşılıklı sorgulama – İş birlikli öğrenme",
+          "yanilgi": "akran-tutor-karisikligi"
+        },
+        {
+          "metin": "Birlikte öğrenme – Aktif öğrenme",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Ayrılıp birleşme – İş birlikli öğrenme",
+          "yanilgi": "akran-tutor-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Dörtlü grup içinde ikişerli çalışma ve ardından diğer çiftin yanıtlarını kontrol etme düzeni iş birlikli öğrenmeye dayalı ikili denetim tekniğidir."
+      ]
+    },
+    {
+      "id": "ut-oyt-8",
+      "konuId": "oyt-yapilandirmaci-modeller",
+      "altKavram": "proje-temelli-ogrenme",
+      "siralamaSabit": true,
+      "soru": "I. Daha çok bilişsel becerileri kazandırır.\nII. Problem senaryosu öğretmen tarafından yapılandırılmıştır.\nIII. Yaparak yaşayarak öğrenmeyi sağlar.\nIV. Bireysel veya grupla yapılır.\nV. Düşünme, inceleme, araştırma becerileri gelişir.\nYukarıdakilerden hangileri proje temelli öğrenme yönteminin ilkelerinden değildir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 16,
+        "basiliSayfa": 377,
+        "pdfSayfa": 372
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S16: B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "I, II, IV",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "I, II"
+        },
+        {
+          "metin": "III, V",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "II, III",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "I, V",
+          "yanilgi": "proje-yontem-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Proje temelli öğrenme yalnızca bilişsel becerilere odaklanmaz; duyuşsal ve psikomotor becerileri de geliştirir. Ayrıca problem senaryosu öğretmen tarafından önceden katı biçimde yapılandırılmaz; gerçek yaşam sorunu araştırılarak somut ürüne dönüştürülür."
+      ]
+    },
+    {
+      "id": "ut-oyt-9",
+      "konuId": "oyt-ogretim-yontemleri",
+      "altKavram": "ornek-olay-yontemi",
+      "soru": "Günlük yaşamda karşılaşılan ya da karşılaşılabilecek problem durumlarının sınıf ortamına getirilerek çözülmesine dayanan örnek olay yönteminin öğrencilere sağladığı en önemli fayda hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 15,
+        "basiliSayfa": 373,
+        "pdfSayfa": 368
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S15: A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Bilinenlerin günlük yaşamda karşılaşılacak problemlerin çözümünde kullanılması"
+        },
+        {
+          "metin": "Olaylar arası neden-sonuç ilişkisinin kurulması",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        },
+        {
+          "metin": "Çözüme ulaşabilmek için sınıfça tartışma yapılması",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        },
+        {
+          "metin": "Gruplar arası etkileşimin sağlanması",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        },
+        {
+          "metin": "Yaparak-yaşayarak öğrenmeleri sağlaması",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Örnek olay yönteminin en belirgin katkısı, öğrenilen bilgi ve becerilerin gerçek yaşamda karşılaşılan problemlerin çözümünde kullanılabilmesidir."
+      ]
+    },
+    {
+      "id": "ut-oyt-10",
+      "konuId": "oyt-gosterip-yaptirma-deney-problem",
+      "altKavram": "deney-yontemi",
+      "soru": "Deney yöntemini etkili kullanmak isteyen bir öğretmenin uygulama sürecinde aşağıdakilerden hangisine dikkat etmesi beklenir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 335,
+        "pdfSayfa": 330
+      },
+      "dogrulama": {
+        "durum": "konuAnlatimiylaDogrulandi",
+        "kaynakSorusu": false
+      },
+      "secenekler": [
+        {
+          "metin": "Beklenmedik durumlara karşı önceden deneme yapıp önce kendisinin uygulaması, ardından öğrencilere yaptırması"
+        },
+        {
+          "metin": "Ön deneme yapmadan deneyi doğrudan öğrencilere başlatması",
+          "yanilgi": "deney-ogretmen-ilk-yapmaz"
+        },
+        {
+          "metin": "Güvenlik ve araç-gereç hazırlığını öğrencilerin deney sırasında doğaçlamasına bırakması",
+          "yanilgi": "deney-ogretmen-ilk-yapmaz"
+        },
+        {
+          "metin": "Deney sonuçlarını tartışmadan yalnızca gösterip dersi bitirmesi",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Öğrencilerin duyu organlarını sürece katmadan sözel aktarım yapması",
+          "yanilgi": "baska-teknikle-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Deney yönteminde öğretmen araç-gereç ve güvenlik önlemlerini önceden hazırlar, ön deneme yapar, deneyi önce kendisi uygular ve ardından öğrencilerin yaparak bilimsel süreci tartışmalarını sağlar."
+      ]
+    },
+    {
+      "id": "ut-oyt-11",
+      "konuId": "oyt-teknikler-1",
+      "altKavram": "beyin-firtinasi",
+      "soru": "Dersinde beyin fırtınası tekniğini etkili kullanmak isteyen bir öğretmenin fikir üretme aşamasında aşağıdakilerden hangisini yapması uygun değildir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 9,
+        "basiliSayfa": 372,
+        "pdfSayfa": 367
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S9: C) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Özgür ve hoşgörülü bir ortam oluşturma",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "Katılımcı bir ortam sağlama",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "Farklı düşüncelere dönüt verme"
+        },
+        {
+          "metin": "Elde edilen fikirleri tahtaya yazma",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "Uygun olmadığını düşündüğü fikirlere dönüt vermeme",
+          "yanilgi": "bf-degerlendirme-zamani"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Beyin fırtınasının fikir üretme aşamasında yargılama, eleştiri ve yönlendirme oluşturabilecek dönütler verilmez; tüm fikirler kaydedilip ancak ikinci aşamada değerlendirilir."
+      ]
+    },
+    {
+      "id": "ut-oyt-12",
+      "konuId": "oyt-teknikler-2",
+      "altKavram": "istasyon",
+      "soru": "Program kazanımlarının yanı sıra öğrencilerde çevre sorunlarına duyarlılık, çözüm önerme, bir şeyler üretebildiğini hissetme ve başkalarının yarım bıraktığı bir işe katkı sağlama özelliklerini geliştirmede en uygun yöntem-teknik çifti hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 3,
+        "basiliSayfa": 337,
+        "pdfSayfa": 332
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 337 Örnek Soru 3 cevabı (A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Örnek olay inceleme ve istasyon"
+        },
+        {
+          "metin": "Müze eğitimi ve tartışma",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Soru-yanıt ve büyük grup tartışması",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Münazara ve panel",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Örnek olay inceleme ve konuşma halkası",
+          "yanilgi": "workshop-istasyon-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Örnek olay yöntemi günlük yaşam sorunlarına çözüm üretmeyi, istasyon tekniği ise önceki grubun yarım bıraktığı işi tamamlayıp üretime katkı sağlamayı geliştirir."
+      ]
+    },
+    {
+      "id": "ut-oyt-13",
+      "konuId": "oyt-teknikler-3",
+      "altKavram": "benzetim",
+      "soru": "Aşağıdaki öğretmenlerden hangisinin kullandığı yöntem kullanım amacına uygun değildir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T6",
+        "soruNo": 9,
+        "basiliSayfa": 19,
+        "pdfSayfa": 17
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı (E); kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğretmen adaylarına ders anlattırıp hatalarını görmeleri için videoya çeken Hasan Öğretmen – Mikro öğretim",
+          "yanilgi": "mikro-ogeleri-karisikligi"
+        },
+        {
+          "metin": "Metne bağlı kalmadan doğaçlama canlandırma yaptıran Ramazan Öğretmen – Drama",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Toplumsal konularda duyarlılık ve bilinç kazandıran Emine Öğretmen – Örnek olay",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Fikir üretmeleri için gruptaki kişi sayısı kadar dakika veren Döndü Öğretmen – Vızıltı grupları",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Tehlikeli durumlarda yapay ortamlar oluşturup deneyim kazandıran Mevlüt Öğretmen – Gösterip yaptırma"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Gerçekte tehlikeli veya maliyetli durumlarda yapay ortamlar oluşturarak deneyim kazandırma tekniği gösterip yaptırma değil benzetim (simülasyon) tekniğidir."
+      ]
+    },
+    {
+      "id": "ut-oyt-14",
+      "konuId": "oyt-kavram-ogretimi-teknikleri",
+      "altKavram": "tespit-giderme",
+      "soru": "Boşaltım sistemini öğretirken apartmanın su şebekesini örnek vererek öğrencilerin yeni bilgiyi zihinlerinde anlamlandırmasını sağlayan bir öğretmenin kullandığı teknik ve temel amacı hangisidir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T6",
+        "soruNo": 12,
+        "basiliSayfa": 19,
+        "pdfSayfa": 17
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı (B); kitap kavram yanılgısı giderme notlarıyla tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Metafor, meta bilişlerine katkı sağlamak",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Analoji, köprü kurmalarını desteklemek"
+        },
+        {
+          "metin": "Sinektik, temel kavramları geliştirmek",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Pareto, çelişkiyi gidermesini istemek",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "SWOT, sosyal-duygusal öğrenmesini beslemek",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bilinmeyen bir kavramı bilinen bir olguya (apartman su şebekesi) benzeterek aralarında köprü kurmaya dayanan teknik analojidir."
+      ]
+    },
+    {
+      "id": "ut-oyt-15",
+      "konuId": "oyt-dusunme-teknikleri",
+      "altKavram": "lateral-dusunme",
+      "soru": "Fen ve teknoloji dersinde öğretmenin sorduğu \"Güneşin evrendeki görevi nedir?\" sorusuna tüm sınıf \"Güneş evrenin enerji kaynağıdır.\" yanıtını verirken Nazlı alışılmışın dışında farklı açıklamalar yapmıştır. Nazlı'nın bu açıklamaları aşağıdaki düşünme becerilerinden hangisinin en güçlü kanıtıdır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 10,
+        "basiliSayfa": 380,
+        "pdfSayfa": 375
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 382 KT3 anahtar şeridi (S10: B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Analitik düşünme",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Yaratıcı düşünme"
+        },
+        {
+          "metin": "Kavrayarak öğrenme",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Hipotetik düşünme",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Diyalektik düşünme",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Herkesin verdiği tek tip yanıttan farklı, özgün ve çok yönlü açıklamalar üretmek yaratıcı düşünmenin göstergesidir."
+      ]
+    }
+  ]
+}
