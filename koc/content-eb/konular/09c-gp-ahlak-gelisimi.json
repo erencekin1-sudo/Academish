@@ -121,7 +121,7 @@
       "altKavram": "gelenek-oncesi",
       "soru": "Arkadaşına yalnızca 'sonra o da bana ödevini verir' beklentisiyle yardım eden bir öğrenci Kohlberg'e göre hangi evrededir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 451, "pdfSayfa": 443 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "İtaat ve ceza", "yanilgi": "davranis-gerekce-hatasi" },
         { "metin": "Saf çıkarcı eğilim (araçsal ilişkiler)" },
@@ -139,7 +139,7 @@
       "altKavram": "gelenek-sonrasi",
       "soru": "Adaletsiz gördüğü bir yasanın mutlaka seçim, referandum ve hukuki süreçlerle değiştirilmesi gerektiğini savunan birey hangi evrededir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 452, "pdfSayfa": 444 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yasa ve düzen", "yanilgi": "davranis-gerekce-hatasi" },
         { "metin": "Sosyal sözleşme" },
@@ -157,7 +157,7 @@
       "altKavram": "disa-bagli-vs-otonom",
       "soru": "Piaget'ye göre ahlaki gerçeklik (dışa bağlı) dönemdeki bir çocuk bir davranışı değerlendirirken öncelikle hangisine bakar?",
       "kaynak": { "kod": "KITAP", "test": "Tablo Özeti", "basiliSayfa": 451, "pdfSayfa": 443 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Somut sonuca ve zararın büyüklüğüne" },
         { "metin": "Kişinin niyetine", "yanilgi": "niyet-sonuc-karisikligi" },
@@ -175,7 +175,7 @@
       "altKavram": "geleneksel-duzey",
       "soru": "Öğretmeninin ve arkadaşlarının gözünden düşmemek, 'aferin' almak için kurala uyan bir öğrenci Kohlberg'in hangi evresindedir?",
       "kaynak": { "kod": "KITAP", "test": "Ödev Tablosu", "basiliSayfa": 453, "pdfSayfa": 445 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "İyi çocuk olma eğilimi" },
         { "metin": "İtaat ve ceza", "yanilgi": "davranis-gerekce-hatasi" },
@@ -211,7 +211,7 @@
       "altKavram": "gelenek-sonrasi",
       "soru": "Kohlberg'in evrelerinde insan yaşamı ve evrensel hakları yazılı yasaların da üstünde tutan düzey ve evre hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 452, "pdfSayfa": 444 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Gelenek öncesi – İtaat ve ceza", "yanilgi": "davranis-gerekce-hatasi" },
         { "metin": "Geleneksel – Yasa ve düzen", "yanilgi": "bes-alti-karisikligi" },

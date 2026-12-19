@@ -439,6 +439,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 489
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -643,6 +644,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 490
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -1035,6 +1037,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 488
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -1239,6 +1242,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 489
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -2632,6 +2636,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 500
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -4483,6 +4488,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 243
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -4523,6 +4529,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 243
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -4563,6 +4570,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 244
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -4603,6 +4611,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 244
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -4643,6 +4652,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 244
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -5048,6 +5058,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 228
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -5172,6 +5183,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 232
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -5208,6 +5220,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 233
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -5832,6 +5845,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 230
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -5868,6 +5882,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 233
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -8167,48 +8182,6 @@ window.AGS_KOC_EB_DATA = {
           ]
         },
         {
-          "id": "tt2-kt-3",
-          "rol": "konuTesti",
-          "altKavram": "daimicilik",
-          "soru": "Daimici bir öğretmen aşağıdaki ifadelerden hangisini göz önünde **bulundurmaz**?",
-          "kaynak": {
-            "kod": "SB",
-            "test": "ET T7",
-            "soruNo": 8,
-            "basiliSayfa": 34,
-            "pdfSayfa": 32
-          },
-          "dogrulama": {
-            "durum": "kaynakCozumlu",
-            "not": "SB PDF 106 cevap anahtarı (E) ile uyumlu."
-          },
-          "secenekler": [
-            {
-              "metin": "İnsanın doğasının değişmez olduğunu",
-              "yanilgi": "daimicilik-esasicilik-karisikligi"
-            },
-            {
-              "metin": "Klasik eserlerin okutulması gerektiğini",
-              "yanilgi": "daimicilik-esasicilik-karisikligi"
-            },
-            {
-              "metin": "Sağlam karakterli ve doğru insanlar yetiştirilmesi gerektiğini",
-              "yanilgi": "daimicilik-esasicilik-karisikligi"
-            },
-            {
-              "metin": "Entelektüel eğitim verilmesi gerektiğini",
-              "yanilgi": "daimicilik-esasicilik-karisikligi"
-            },
-            {
-              "metin": "Herkesin eşit ve aynı biçimde eğitilmesi gerektiğini"
-            }
-          ],
-          "dogru": 4,
-          "cozum": [
-            "Daimicilik değişmeyen insan doğası, klasik eserler, sağlam karakter ve entelektüel eğitimi vurgular; herkesin eğitilmesi ilkesini esas almaz."
-          ]
-        },
-        {
           "id": "tt2-kt-4",
           "rol": "konuTesti",
           "altKavram": "tuba-agaci",
@@ -8637,6 +8610,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 278
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -8674,6 +8648,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 279
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -8710,6 +8685,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 279
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -8789,6 +8765,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 278
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -8825,6 +8802,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 279
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -8865,6 +8843,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 278
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -8902,6 +8881,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 280
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9210,6 +9190,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 281
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9247,6 +9228,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 283
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9288,6 +9270,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 284
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9450,6 +9433,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 284
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9490,6 +9474,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 284
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9740,6 +9725,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 427
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9776,6 +9762,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 430
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9812,6 +9799,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 429
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9848,6 +9836,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 431
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -9884,6 +9873,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 432
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -10153,14 +10143,13 @@ window.AGS_KOC_EB_DATA = {
           "soru": "İki özdeş oyun hamurundan biri parçalara ayrıldığında ağırlığının azaldığını düşünen bir çocukta Piaget'ye göre hangi beceri henüz gelişmemiştir?",
           "kaynak": {
             "kod": "KITAP",
-            "test": "KT",
-            "soruNo": 2,
             "basiliSayfa": 465,
             "pdfSayfa": 457
           },
           "dogrulama": {
-            "durum": "kaynakCozumlu",
-            "not": "KITAP PDF 461 cevap anahtarı (E) ile uyumlu."
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP KT2 (Beşir/odun) sorusundan esinlenen türetme soru; KT2 anahtarı (E) bu soruya uygulanmaz."
           },
           "secenekler": [
             {
@@ -10272,6 +10261,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 441
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -10529,6 +10519,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 443
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -10565,6 +10556,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 444
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -10601,6 +10593,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 443
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -10637,6 +10630,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 445
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -10711,6 +10705,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 444
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -11022,6 +11017,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 454
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -11058,6 +11054,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 448
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -11132,6 +11129,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 455
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -11168,6 +11166,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 454
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -11904,6 +11903,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 464
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -11941,6 +11941,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 465
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -12362,6 +12363,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 469
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -12399,6 +12401,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 470
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -12435,6 +12438,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 471
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -14022,6 +14026,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 321
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi",
             "not": "KITAP basılı s. 326 UYARI kutusu ve öncelik tablosu ile doğrulandı."
           },
@@ -14063,6 +14068,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 325
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi",
             "not": "KITAP basılı s. 330 Sokratik Tartışma tablosu ile doğrulandı."
           },
@@ -14755,6 +14761,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 382
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -15872,6 +15879,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 417
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi",
             "not": "Xo = 3 ve 6; (3*2 + 6*3)/5 = 24/5 = 4,8; Ranj = 6-3 = 3."
           },
@@ -15911,6 +15919,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 417
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi",
             "not": "Kitap PDF 417'deki hatalı '4' yanıtı yerine matematiksel doğru hesap (4,5) verilmiştir."
           },
@@ -15949,6 +15958,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 408
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi",
             "not": "28 - 12/(5-1) = 28 - 3 = 25."
           },
@@ -17014,6 +17024,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 480
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -17050,6 +17061,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 480
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -17086,6 +17098,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 481
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -17165,6 +17178,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 479
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -17201,6 +17215,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 480
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -17237,6 +17252,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 480
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -17277,6 +17293,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 481
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -18647,6 +18664,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 269
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19233,6 +19251,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 272
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19273,6 +19292,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 271
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19319,6 +19339,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 216
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19545,6 +19566,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 223
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19627,6 +19649,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 228
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19663,6 +19686,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 228
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19699,6 +19723,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 232
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19736,6 +19761,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 233
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19772,6 +19798,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 229
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19808,6 +19835,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 229
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19844,6 +19872,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 230
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -19880,6 +19909,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 234
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20008,6 +20038,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 240
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20044,6 +20075,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 238
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20085,6 +20117,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 241
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20121,6 +20154,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 243
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20161,6 +20195,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 243
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20197,6 +20232,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 243
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20233,6 +20269,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 244
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20269,6 +20306,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 244
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20438,6 +20476,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 247
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20683,6 +20722,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 252
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20931,6 +20971,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 269
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -20971,6 +21012,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 267
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21011,6 +21053,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 270
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21052,6 +21095,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 273
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21088,6 +21132,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 272
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21128,6 +21173,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 273
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21164,6 +21210,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 271
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21208,6 +21255,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 278
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21245,6 +21293,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 278
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21281,6 +21330,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 279
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21317,6 +21367,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 279
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21353,6 +21404,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 280
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21389,6 +21441,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 282
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21425,6 +21478,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 281
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21461,6 +21515,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 282
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21497,6 +21552,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 283
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21533,6 +21589,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 285
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21577,6 +21634,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 381
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21613,6 +21671,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 385
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21725,6 +21784,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 390
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21799,6 +21859,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 395
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21835,6 +21896,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 413
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21871,6 +21933,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 417
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi",
             "not": "Xo: 15, 26, 37. Mod = 26 (f=3); Ranj = 37-15 = 22."
           },
@@ -21910,6 +21973,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 417
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21954,6 +22018,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 427
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -21990,6 +22055,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 431
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22026,6 +22092,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 435
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22062,6 +22129,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 441
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22136,6 +22204,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 443
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22172,6 +22241,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 443
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22208,6 +22278,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 449
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22244,6 +22315,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 446
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22280,6 +22352,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 453
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22324,6 +22397,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 464
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22360,6 +22434,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 464
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22396,6 +22471,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 465
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22433,6 +22509,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 467
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22469,6 +22546,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 468
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22505,6 +22583,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 469
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22541,6 +22620,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 469
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22578,6 +22658,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 470
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22614,6 +22695,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 471
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22696,6 +22778,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 475
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22732,6 +22815,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 476
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22768,6 +22852,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 477
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22804,6 +22889,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 477
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22840,6 +22926,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 475
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22876,6 +22963,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 479
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22912,6 +23000,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 480
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22948,6 +23037,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 480
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -22984,6 +23074,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 480
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23020,6 +23111,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 481
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23065,6 +23157,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 485
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23102,6 +23195,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 486
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23138,6 +23232,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 489
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23174,6 +23269,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 489
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23210,6 +23306,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 487
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23246,6 +23343,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 487
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23282,6 +23380,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 488
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23318,6 +23417,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 489
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23530,6 +23630,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 505
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23566,6 +23667,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 499
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23602,6 +23704,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 501
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [
@@ -23806,6 +23909,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 504
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "konuAnlatimiylaDogrulandi"
           },
           "secenekler": [

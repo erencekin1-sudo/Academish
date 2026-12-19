@@ -149,7 +149,7 @@
       "altKavram": "gruplandirilmis-ortalama",
       "soru": "Bir dağılımda puan aralıkları `2-4` ($f=2$) ve `5-7` ($f=3$) olarak verilmiştir. Gruplandırılmış aritmetik ortalama ve ranj sırasıyla kaçtır?",
       "kaynak": { "kod": "KITAP", "test": "Formül Uygulaması", "basiliSayfa": 423, "pdfSayfa": 417 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "Xo = 3 ve 6; (3*2 + 6*3)/5 = 24/5 = 4,8; Ranj = 6-3 = 3." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "Xo = 3 ve 6; (3*2 + 6*3)/5 = 24/5 = 4,8; Ranj = 6-3 = 3." },
       "secenekler": [
         { "metin": "Ortalama $= 4{,}8$ · Ranj $= 3$" },
         { "metin": "Ortalama $= 4{,}5$ · Ranj $= 3$", "yanilgi": "grup-bolme-hatasi" },
@@ -169,7 +169,7 @@
       "altKavram": "medyan-mod-ranj",
       "soru": "Küçükten büyüğe sıralanmamış `2, 2, 4, 6, 5, 9` veri dizisinin **medyanı (ortancası)** kaçtır?",
       "kaynak": { "kod": "KITAP", "test": "Sayısal Örnek", "basiliSayfa": 423, "pdfSayfa": 417 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "Kitap PDF 417'deki hatalı '4' yanıtı yerine matematiksel doğru hesap (4,5) verilmiştir." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "Kitap PDF 417'deki hatalı '4' yanıtı yerine matematiksel doğru hesap (4,5) verilmiştir." },
       "secenekler": [
         { "metin": "$4$", "yanilgi": "medyan-siralama-hatasi" },
         { "metin": "$4{,}5$" },
@@ -188,7 +188,7 @@
       "altKavram": "geleneksel-araclar",
       "soru": "5 seçenekli çoktan seçmeli bir testte 28 doğru ve 12 yanlışı olan öğrencinin düzeltilmiş puanı kaçtır?",
       "kaynak": { "kod": "KITAP", "test": "Formül Uygulaması", "basiliSayfa": 414, "pdfSayfa": 408 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "28 - 12/(5-1) = 28 - 3 = 25." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "28 - 12/(5-1) = 28 - 3 = 25." },
       "secenekler": [
         { "metin": "$25$" },
         { "metin": "$25{,}6$", "yanilgi": "duzeltme-formulu-hatasi" },

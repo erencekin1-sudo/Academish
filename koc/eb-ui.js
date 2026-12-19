@@ -847,12 +847,19 @@
     return html + '</section>';
   }
 
+  // Kaynak sorusu olmayan (anlatımdan türetilmiş) sorular çıkmış/kaynak sorusu gibi etiketlenmez.
+  function kaynakEtiketi(q) {
+    if (!q.kaynak) return '';
+    if (q.dogrulama && q.dogrulama.kaynakSorusu === false) return 'Çalışma sorusu (kaynak sorusu değil) · ' + q.kaynak.kod + ' sf. ' + q.kaynak.basiliSayfa;
+    return q.kaynak.kod + (q.kaynak.test ? ' ' + q.kaynak.test : '') + (q.kaynak.soruNo ? ' · S' + q.kaynak.soruNo : '') + ' · sf. ' + q.kaynak.basiliSayfa;
+  }
+
   function alistirmaGorunumu(st, ak, konu, esc) {
     const s = ak.soru;
     const havuz = alistirmaSorulari(konu);
     const q = havuz[s.no % havuz.length];
     const ust = USTALIK_AD[M.ustalik(st.ustalik[ebKey(konu.id)])];
-    const kaynakNot = q.kaynak ? (q.kaynak.kod + (q.kaynak.test ? ' ' + q.kaynak.test : '') + (q.kaynak.soruNo ? ' · S' + q.kaynak.soruNo : '') + ' · sf. ' + q.kaynak.basiliSayfa) : '';
+    const kaynakNot = kaynakEtiketi(q);
 
     let html = '<section class="koc"><h3>' + esc(konu.ad) + ' <small>Alıştırma · ' + esc(ust) + '</small></h3>' +
       (kaynakNot ? '<p class="muted" style="margin:0 0 6px"><small>' + esc(kaynakNot) + '</small></p>' : '') +
@@ -950,7 +957,7 @@
       return '<button class="' + cls.trim() + '" data-eb="testGit" data-idx="' + i + '">' + (i + 1) + '</button>';
     }).join('') + '</div>';
 
-    const kaynakNot = q.kaynak ? (q.kaynak.kod + (q.kaynak.test ? ' ' + q.kaynak.test : '') + (q.kaynak.soruNo ? ' · S' + q.kaynak.soruNo : '') + ' · sf. ' + q.kaynak.basiliSayfa) : '';
+    const kaynakNot = kaynakEtiketi(q);
 
     let html = '<section class="koc"><div class="q-bar"><h3>' + esc(hedef.ad) + ' <small>(' + (at.idx + 1) + '/' + total + sureNot + ')</small></h3>' +
       '<button class="ghost" data-eb="testKapat">Çık</button></div>' + nav +

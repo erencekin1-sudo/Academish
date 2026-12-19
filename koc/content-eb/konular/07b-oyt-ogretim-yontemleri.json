@@ -232,7 +232,7 @@
       "altKavram": "yontem-secim-olcutleri",
       "soru": "Öğretme-öğrenme strateji, yöntem ve tekniklerini belirlemede dikkat edilmesi gereken en önemli (birinci öncelikli) etken aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "basiliSayfa": 326, "pdfSayfa": 321 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP basılı s. 326 UYARI kutusu ve öncelik tablosu ile doğrulandı." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP basılı s. 326 UYARI kutusu ve öncelik tablosu ile doğrulandı." },
       "secenekler": [
         { "metin": "Öğretimin hedeflerine (kazanımlarına) uygunluk" },
         { "metin": "Süre ve maliyet yönünden uygunluk", "yanilgi": "yontem-secim-onceligi" },
@@ -252,7 +252,7 @@
       "altKavram": "sokratik-ve-uzman-teknikler",
       "soru": "Öğrencilere bildiklerinden emin oldukları konuda sorular sorarak bilgilerinin tutarsızlığını hissettirme (alaysı/ironi) ve ardından ipucu sorularıyla doğru bilgiyi buldurma (doğurtmaca/maeutik) aşamalarını içeren tartışma tekniği hangisidir?",
       "kaynak": { "kod": "KITAP", "basiliSayfa": 330, "pdfSayfa": 325 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP basılı s. 330 Sokratik Tartışma tablosu ile doğrulandı." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP basılı s. 330 Sokratik Tartışma tablosu ile doğrulandı." },
       "secenekler": [
         { "metin": "Sokrat semineri", "yanilgi": "sokratik-delphi-karisikligi" },
         { "metin": "Güdümlü tartışma", "yanilgi": "sokratik-delphi-karisikligi" },

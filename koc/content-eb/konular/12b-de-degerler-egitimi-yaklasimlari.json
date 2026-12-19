@@ -214,7 +214,7 @@
       "altKavram": "geleneksel-ve-telkin",
       "soru": "Benimsetilecek değerlerin doğrudan söylenmesi, tümdengelimsel yol izlenmesi, model olma–pekiştirme–ödüllendirme kullanılması ve siyasal/ideolojik etkinliklerde sıkça başvurulması hangi yaklaşımın özelliğidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 502, "pdfSayfa": 488 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Telkin yaklaşımı" },
         { "metin": "Değer belirginleştirme yaklaşımı", "yanilgi": "telkin-geleneksel-karisikligi" },
@@ -308,7 +308,7 @@
       "altKavram": "sosyal-alan-ve-butunlestirici",
       "soru": "Nörobilim alanında yapılan gelişmeler ışığında değer yaratan topluluklarla gelişimsel sistemler için çevre ile iş birliği yapılmasını öngören çağdaş değerler eğitimi yaklaşımı aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Sosyal Alan Yaklaşımı", "yanilgi": "cagdas-uc-karisikligi" },
         { "metin": "Bütünleştirici Etik Eğitim" },

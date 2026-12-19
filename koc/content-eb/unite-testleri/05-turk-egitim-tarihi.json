@@ -105,7 +105,7 @@
       "altKavram": "tanzimat-ogretmen-ve-nizamname",
       "soru": "1848 yılında rüştiyelere medrese dışından öğretmen yetiştirmek amacıyla açılan Türkiye'nin **ilk öğretmen okulu** aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 272, "pdfSayfa": 269 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Darülmuallimin-i Rüştiye" },
         { "metin": "Darülmuallimin-i Sıbyan", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
@@ -124,7 +124,7 @@
       "altKavram": "osmanli-medreseleri",
       "soru": "Fatih Sultan Mehmet döneminde İstanbul'da iki ana bölüm ve her bölümde sekiz medreseden oluşacak biçimde kurularak diğer medreselere sistem modeli olan kurum hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 270, "pdfSayfa": 267 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Süleymaniye Medreseleri", "yanilgi": "osmanli-kurum-islev" },
         { "metin": "Sahn-ı Seman Medreseleri" },
@@ -143,7 +143,7 @@
       "altKavram": "tanzimat-ogretmen-ve-nizamname",
       "soru": "II. Meşrutiyet döneminde 1915 yılında Darülmuallimat'a bağlı olarak Müslüman-Türk anaokulu öğretmenleri yetiştirmek amacıyla açılan kurum aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 273, "pdfSayfa": 270 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Ana Muallime Mektebi" },
         { "metin": "Kuleli Askerî İdadisi", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
@@ -163,7 +163,7 @@
       "soru": "Sultani adının liseye çevrilmesi ve ortaokul-lise bölümlemesinin 3+3 (6 yıl) olarak düzenlenmesi sırasıyla hangi toplantılarda kararlaştırılmıştır?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 276, "pdfSayfa": 273 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "I. Heyet-i İlmiye (1923) – II. Heyet-i İlmiye (1924)" },
         { "metin": "II. Heyet-i İlmiye (1924) – III. Heyet-i İlmiye (1925)", "yanilgi": "sura-heyet-karisikligi" },
@@ -181,7 +181,7 @@
       "altKavram": "zorunlu-egitim-reformlari",
       "soru": "İlkokul ve ortaokul ibarelerinin birleştirilerek **kesintisiz 8 yıllık eğitim** ve 'ilköğretim okulu' ibaresinin uygulamaya geçildiği yıl aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 275, "pdfSayfa": 272 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "1983", "yanilgi": "sure-kronoloji-karisikligi" },
         { "metin": "1997" },
@@ -200,7 +200,7 @@
       "altKavram": "zorunlu-egitim-reformlari",
       "soru": "Türkiye'de ortaöğretim süresinin **4 yıla** çıkarıldığı yıl ve mesleki-teknik eğitimde **eklemli (modüler)** yapıya geçilmesini öngören şûra aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 276, "pdfSayfa": 273 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "2005 — XV. Millî Eğitim Şûrası (1996)" },
         { "metin": "1997 — XIII. Millî Eğitim Şûrası (1990)", "yanilgi": "sura-heyet-karisikligi" },
@@ -218,7 +218,7 @@
       "altKavram": "cumhuriyet-ilkeleri",
       "soru": "Aşağıdakilerden hangisi Cumhuriyet dönemi eğitiminin üç temel ilkesi arasında yer **almaz**?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 274, "pdfSayfa": 271 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Millî olma", "yanilgi": "ilke-felsefe-karisikligi" },
         { "metin": "Çağdaş olma", "yanilgi": "ilke-felsefe-karisikligi" },

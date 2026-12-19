@@ -11,7 +11,7 @@
       "soru": "Kitaptaki sınıflamaya göre okuldaki öğrenci sayısı ve okulun büyüklüğü ile karar alma ve yönetim şekli sırasıyla okulun hangi yapısal özellikleridir?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 499, "pdfSayfa": 485 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Fiziksel yapı – İdari yapı" },
         { "metin": "Sosyal yapı – Okul kültürü", "yanilgi": "okul-disi-dogrudan-etki" },
@@ -30,7 +30,7 @@
       "soru": "ABD, Arap ülkeleri ve Avustralya–Türkiye'de değerler eğitimi için daha sık kullanılan kavramlar sırasıyla aşağıdakilerden hangisidir?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 500, "pdfSayfa": 486 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Ahlak eğitimi – Karakter eğitimi – Değerler eğitimi", "yanilgi": "ortak-kavram-sanisi" },
         { "metin": "Karakter eğitimi – Ahlak eğitimi – Değerler eğitimi" },
@@ -48,7 +48,7 @@
       "altKavram": "degerler-egitimi-akimlari",
       "soru": "Kendini bilme, eleştirel ve yaratıcı düşünme, karar alma becerileri ve özsaygı (onur) içerikleri kitaptaki hangi değerler eğitimi akımına aittir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Değer Gerçekleştirme" },
         { "metin": "Karakter Eğitimi", "yanilgi": "akim-icerik-karisikligi" },
@@ -66,7 +66,7 @@
       "altKavram": "degerler-egitimi-akimlari",
       "soru": "Kitaba göre okul öncesi dönemde çocuğun ahlaki dünyasını ilgilendiren üç alan aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Pozitif adalet, otorite, sorumluluk ve suçlama" },
         { "metin": "Rekabet, ödül, emsallerle kıyaslama", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
@@ -84,7 +84,7 @@
       "altKavram": "felsefi-temeller",
       "soru": "John Rawls'un **Sosyal Adalet** anlayışına göre aşağıdakilerden hangisi adil olanı tanımlar?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 501, "pdfSayfa": 487 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Değerlerin mutlak ve değiştirilemez olması", "yanilgi": "felsefi-akim-karisikligi" },
         { "metin": "İnsana her durumda en fazla mutluluk veren davranışın seçilmesi", "yanilgi": "felsefi-akim-karisikligi" },
@@ -102,7 +102,7 @@
       "altKavram": "geleneksel-ve-telkin",
       "soru": "Türkiye'deki geleneksel izcilik çalışmaları ve din eğitimi, kitaptaki hangi değer eğitimi yaklaşımının uygulama örnekleri olarak verilmiştir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 501, "pdfSayfa": 487 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Geleneksel Karakter Eğitimi" },
         { "metin": "Değer Belirginleştirme Yaklaşımı", "yanilgi": "telkin-geleneksel-karisikligi" },
@@ -120,7 +120,7 @@
       "altKavram": "belirginlestirme-ve-analiz",
       "soru": "İlerlemeci eğitim felsefesini temel alan, bir değer empoze etmekten kaçınarak bireyin kendi yaşam tecrübeleriyle özerk kimlik ve değer sistemi oluşturmasını öngören yaklaşım aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 502, "pdfSayfa": 488 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Telkin Yaklaşımı", "yanilgi": "telkin-geleneksel-karisikligi" },
         { "metin": "Değer Belirginleştirme Yaklaşımı" },
@@ -138,7 +138,7 @@
       "altKavram": "duyarlilik-ahlaki",
       "soru": "Aşağıdakilerden hangisi akılcı değerler eğitimini eleştiren **Duyarlılık Ahlakı** yaklaşımının kitapta sayılan ahlak eğitimi bileşenleri arasında yer alır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Model alma, diyalog, uygulama ve doğrulama" },
         { "metin": "Tümdengelimsel anlatım, ödül ve pekiştirme", "yanilgi": "telkin-geleneksel-karisikligi" },

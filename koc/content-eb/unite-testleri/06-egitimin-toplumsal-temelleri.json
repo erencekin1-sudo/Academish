@@ -10,7 +10,7 @@
       "altKavram": "toplumsal-yapi",
       "soru": "Sosyolojinin (toplumbilimin) babası kabul edilen ve fiziğin doğada yaptığı gibi sosyolojinin de toplum yasalarını ortaya koyması gerektiğini savunan düşünür kimdir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 281, "pdfSayfa": 278 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Auguste Comte" },
         { "metin": "Max Weber", "yanilgi": "toplumsallasma-tek-donem" },
@@ -29,7 +29,7 @@
       "soru": "Aynı hedefe ulaşmak için birbirleriyle yarışarak çaba sarf etme ile taraflar arasında en azından ortak çalışma düzeyine ulaşmayı sağlayan düzenleme sırasıyla hangi sosyal ilişki türleridir?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 281, "pdfSayfa": 278 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Çatışma – İşbirliği", "yanilgi": "rekabet-catisma-karisikligi" },
         { "metin": "Rekabet – Uzlaşma" },
@@ -47,7 +47,7 @@
       "altKavram": "toplumsallasma",
       "soru": "Toplumsallaşmanın makro ve mikro düzeydeki işlevleri hangi seçenekte doğru eşleştirilmiştir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 282, "pdfSayfa": 279 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Makro: kültürün kuşaktan kuşağa aktarılması · Mikro: bireyin kişilik oluşumu" },
         { "metin": "Makro: yalnızca çocukluk eğitimi · Mikro: yasa yapımı", "yanilgi": "toplumsallasma-tek-donem" },
@@ -65,7 +65,7 @@
       "altKavram": "sosyal-duzen-ve-degisme",
       "soru": "Eğitim ile sosyal değişme arasındaki ilişki kitapta nasıl ifade edilmiştir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 282, "pdfSayfa": 279 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Eğitim sosyal değişmeden tamamen bağımsızdır.", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
         { "metin": "Eğitim yalnızca geçmişi korur, değişimi engeller.", "yanilgi": "toplumsallasma-tek-donem" },
@@ -83,7 +83,7 @@
       "altKavram": "gizli-islevler",
       "soru": "Aşağıdakilerden hangisi kitapta toplumsal açık bir sistem olarak eğitimin **açık işlevleri** arasında yer almaz?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 283, "pdfSayfa": 280 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Toplumsal sosyalleşmeyi sağlama", "yanilgi": "acik-gizli-islev-karisikligi" },
         { "metin": "Kültürel mirası aktarma ve zenginleştirme", "yanilgi": "acik-gizli-islev-karisikligi" },
@@ -101,7 +101,7 @@
       "altKavram": "egitim-hakki-belgeleri",
       "soru": "10 Aralık 1948 tarihli İnsan Hakları Bildirgesi'nin eğitimle ilgili maddesi ile 20 Kasım 1989 tarihli Çocuk Hakları Sözleşmesi'nin eğitimle ilgili maddeleri hangi seçenekte doğru verilmiştir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 285, "pdfSayfa": 282 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Madde 26 · Madde 28 ve 29" },
         { "metin": "Madde 42 · Madde 26", "yanilgi": "hukuk-belge-karisikligi" },
@@ -119,7 +119,7 @@
       "altKavram": "hukuki-dayanaklar",
       "soru": "Uluslararası sözleşmelerin iç hukukta eğitim alanındaki hukuki metinlere dayanak olabilmesi kitapta hangi koşula bağlanmıştır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 284, "pdfSayfa": 281 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yalnızca bakanlık yönetmeliğinde geçmesi", "yanilgi": "hukuk-belge-karisikligi" },
         { "metin": "İç hukukla çelişmemesi" },
@@ -137,7 +137,7 @@
       "altKavram": "sosyal-hareketlilik",
       "soru": "1960'larda yapılan eğitim ekonomisi çalışmaları eğitimi nasıl ele almıştır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 285, "pdfSayfa": 282 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yalnızca bireysel hobi alanı olarak", "yanilgi": "bireysel-toplumsal-ayrimi" },
         { "metin": "Bir üretim faktörü olarak" },
@@ -155,7 +155,7 @@
       "altKavram": "politika-ve-baski-gruplari",
       "soru": "Politikayı 'kimin, neyi, ne zaman, nasıl elde ettiğini belirleyen faaliyet' şeklinde tanımlayan düşünür kimdir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 286, "pdfSayfa": 283 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "H. Lasswell" },
         { "metin": "Max Weber", "yanilgi": "politika-olusturma-turu" },
@@ -173,7 +173,7 @@
       "altKavram": "egitim-politikasi-firsat-esitligi",
       "soru": "Hasan Ali Yücel'e göre eğitimin temel gayesi aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 288, "pdfSayfa": 285 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yalnızca yüksek ekonomik gelir yaratmak", "yanilgi": "dogrudan-dolayli-maliyet" },
         { "metin": "İyi vatandaş ve iyi insan yetiştirmek" },

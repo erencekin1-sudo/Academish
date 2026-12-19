@@ -160,8 +160,8 @@
       "rol": "alistirma",
       "altKavram": "odaktan-uzaklasma-korunum",
       "soru": "İki özdeş oyun hamurundan biri parçalara ayrıldığında ağırlığının azaldığını düşünen bir çocukta Piaget'ye göre hangi beceri henüz gelişmemiştir?",
-      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 2, "basiliSayfa": 465, "pdfSayfa": 457 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 461 cevap anahtarı (E) ile uyumlu." },
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 465, "pdfSayfa": 457 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP KT2 (Beşir/odun) sorusundan esinlenen türetme soru; KT2 anahtarı (E) bu soruya uygulanmaz." },
       "secenekler": [
         { "metin": "Nesne sürekliliği", "yanilgi": "piaget-donem-karisikligi" },
         { "metin": "Odaktan uzaklaşma" },
@@ -215,7 +215,7 @@
       "altKavram": "zpd-iskele",
       "soru": "Piaget ve Vygotsky'nin dil gelişim yönü karşılaştırması aşağıdakilerden hangisinde doğru verilmiştir?",
       "kaynak": { "kod": "KITAP", "test": "Karşılaştırma Tablosu", "basiliSayfa": 449, "pdfSayfa": 441 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Piaget: içten dışa · Vygotsky: dıştan içe" },
         { "metin": "Piaget: dıştan içe · Vygotsky: içten dışa", "yanilgi": "piaget-vygotsky-yon" },

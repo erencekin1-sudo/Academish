@@ -219,7 +219,7 @@
       "altKavram": "degerler-egitimi-akimlari",
       "soru": "Kitaptaki değerler eğitimi akımları tablosuna göre; anlaşmazlıkları çözme, haklar ve sorumluluklar, tarihi ve demokratik sistemi anlama ile kültür çeşitliliğini takdir etme içerikleri hangi akım altında yer alır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 503, "pdfSayfa": 489 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Değer Gerçekleştirme", "yanilgi": "akim-icerik-karisikligi" },
         { "metin": "Karakter Eğitimi", "yanilgi": "akim-icerik-karisikligi" },
@@ -313,7 +313,7 @@
       "altKavram": "kuresel-vatandaslik-ve-ilkeler",
       "soru": "Kitaba göre aşağıdakilerden hangisi **küresel vatandaşlığın** temel değişkenleri arasında yer alır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 504, "pdfSayfa": 490 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yalnızca yerel rekabet ortamı kurma", "yanilgi": "rekabet-ve-ozsaygi-tuzagi" },
         { "metin": "Demokratik paylaşım, iş birlikli çalışma, özerk birey olma ve çok kültürlülüğü benimseme" },

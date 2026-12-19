@@ -10,7 +10,7 @@
       "altKavram": "ket-vurma",
       "soru": "Biyoloji terimlerinin önce İngilizce, ardından Latince karşılıklarını ezberleyen bir öğrencinin bir hafta sonra Latincelerini hatırlarken İngilizcelerini hatırlayamaması aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 474, "pdfSayfa": 464 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Geriye ket vurma" },
         { "metin": "İleriye ket vurma", "yanilgi": "ileri-geri-ket-ters" },
@@ -28,7 +28,7 @@
       "altKavram": "uyarici-tepkigenellemesi",
       "soru": "Kulağına kaçan boncuğu özenle çıkararak acısını dindiren doktora şükran duyan bir öğrencinin daha sonra karşılaştığı tüm doktorlara saygı duyması hangi genelleme türüdür?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 474, "pdfSayfa": 464 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Uyarıcı genellemesi (tepkisel)" },
         { "metin": "Tepki genellemesi (edimsel)", "yanilgi": "genelleme-turleri" },
@@ -46,7 +46,7 @@
       "altKavram": "birlesik-ustduzey-duyusal",
       "soru": "Elektrik şoku verilmeden önce bir ayının yanında def çalınıp türkü söyleniyor; sonraki aşamada def sesi elektrik şokuyla eşleştiriliyor. Ayı en sonunda tek başına türkü sesine de zıplama tepkisi veriyorsa bu süreç nedir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 475, "pdfSayfa": 465 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Duyusal ön koşullanma" },
         { "metin": "Üst düzey koşullanma", "yanilgi": "kosullanma-asama-hatasi" },
@@ -65,7 +65,7 @@
       "soru": "Bir bireyin karanlık bir sokakta saldırıya uğradığı anda yaşadığı korku ile o tarihten sonra aynı sokağa bir daha girmemesi sırasıyla hangi kavramlarla açıklanır?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 477, "pdfSayfa": 467 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kaçma – Kaçınma" },
         { "metin": "Kaçınma – Kaçma", "yanilgi": "pekistirme-ceza-donut" },
@@ -83,7 +83,7 @@
       "altKavram": "pekistirme-tarifeleri",
       "soru": "Hem ay başının gelmesini beklemeyi hem de ATM'de bir dizi sıralı işlem yapmayı gerektiren maaş alma düzeni aşağıdaki pekiştirme tarifelerinden hangisine örnektir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 478, "pdfSayfa": 468 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Katışık" },
         { "metin": "Sabit aralıklı", "yanilgi": "tarife-karisikligi" },
@@ -101,7 +101,7 @@
       "altKavram": "algi-yanilmalari",
       "soru": "Duyu organlarının yapısal özelliklerinden kaynaklanan ve tüm insanlarda ortak (evrensel) olarak görülen su içindeki sopanın kırık algılanması hangi kavramdır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 479, "pdfSayfa": 469 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Fiziksel illüzyon" },
         { "metin": "Psikolojik illüzyon", "yanilgi": "algi-yanilmasi-karisikligi" },
@@ -119,7 +119,7 @@
       "altKavram": "tamamlama-basitlik",
       "soru": "Bir resim öğretmeninin bir tablonun büyük bölümünü kapatıp öğrencilerinden gördükleri parçadan hareketle resmin tamamını zihinlerinde oluşturmalarını istemesi hangi Gestalt yasasıdır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 479, "pdfSayfa": 469 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Tamamlama" },
         { "metin": "Şekil–zemin", "yanilgi": "gestalt-yasa-karisikligi" },
@@ -138,7 +138,7 @@
       "soru": "Bilgiyi işleme modelinde duyusal kayıt ve kısa süreli belleğin (KSB) tipik süre kapasiteleri sırasıyla aşağıdakilerden hangisidir?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 480, "pdfSayfa": 470 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "4–5 saniye ve 20–30 saniye" },
         { "metin": "20–30 saniye ve 4–5 saniye", "yanilgi": "bellek-depo-kapasite" },
@@ -156,7 +156,7 @@
       "altKavram": "geri-getirememe",
       "soru": "Üniversite mezunlarına birinci sınıfta aldıkları ders notları sorulduğunda yüksek notlarını doğru hatırlarken düşük notlarını olduğundan yüksek hatırlamaları hangi geri getirememe nedenidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 481, "pdfSayfa": 471 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Çarpıtma" },
         { "metin": "Bastırma", "yanilgi": "geri-getirememe-karisikligi" },

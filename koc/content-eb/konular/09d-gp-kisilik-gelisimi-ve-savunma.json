@@ -162,7 +162,7 @@
       "altKavram": "yansitma-vs-yon-degistirme",
       "soru": "Kendisi sürekli dedikodu yaptığı hâlde 'herkes benim arkamdan konuşuyor' diyen bir kişinin kullandığı savunma mekanizması hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 462, "pdfSayfa": 454 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yansıtma" },
         { "metin": "Yer/yön değiştirme", "yanilgi": "yansitma-yon-degistirme" },
@@ -180,7 +180,7 @@
       "altKavram": "erikson-krizleri",
       "soru": "Erikson'un psikososyal kuramında 3–6 yaş arasında çocukların merak ve sorgulamalarının aşırı otoriter tutumla bastırılması hangi olumsuz sonuca yol açar?",
       "kaynak": { "kod": "KITAP", "test": "Tablo Özeti", "basiliSayfa": 456, "pdfSayfa": 448 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Girişimciliğe karşı suçluluk" },
         { "metin": "Özerkliğe karşı kuşku ve utanç", "yanilgi": "freud-erikson-karisikligi" },
@@ -216,7 +216,7 @@
       "altKavram": "odunleme-vs-yuceltme",
       "soru": "Basketbolda başarılı olamayan bir öğrencinin bu alandaki eksikliğini müzik ve resimde büyük başarı elde ederek kapatmaya çalışması hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 463, "pdfSayfa": 455 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Ödünleme (telafi)" },
         { "metin": "Yüceltme", "yanilgi": "odunleme-yuceltme" },
@@ -234,7 +234,7 @@
       "altKavram": "yansitma-vs-yon-degistirme",
       "soru": "Sınavdan düşük puan alan bir öğrencinin 'sorular çok ezberciydi, zaten kimse yapamadı' diyerek egosunu rahatlatması hangi savunma mekanizmasıdır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 462, "pdfSayfa": 454 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Neden/bahane bulma (mantığa bürüme)" },
         { "metin": "Yansıtma", "yanilgi": "yansitma-yon-degistirme" },

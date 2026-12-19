@@ -283,9 +283,11 @@
         { "metin": "Klasik eserlerin okutulması gerektiğini", "yanilgi": "daimicilik-esasicilik-karisikligi" },
         { "metin": "Sağlam karakterli ve doğru insanlar yetiştirilmesi gerektiğini", "yanilgi": "daimicilik-esasicilik-karisikligi" },
         { "metin": "Entelektüel eğitim verilmesi gerektiğini", "yanilgi": "daimicilik-esasicilik-karisikligi" },
-        { "metin": "Herkesin eşit ve aynı biçimde eğitilmesi gerektiğini" }
+        { "metin": "Herkesin eğitilmesi gerektiğini" }
       ],
       "dogru": 4,
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "SB anahtarı hatalı olabilir: SB Test 7 S8 anahtarı E ('Herkesin eğitilmesi gerektiğini'), oysa daimicilik herkesin (aynı) eğitim alması gerektiğini savunur; şık SB'deki haliyle geri yüklendi, anahtar SB'de yazdığı gibi bırakıldı.",
       "cozum": [
         "Daimicilik değişmeyen insan doğası, klasik eserler, sağlam karakter ve entelektüel eğitimi vurgular; herkesin eğitilmesi ilkesini esas almaz."
       ]

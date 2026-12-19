@@ -48,7 +48,7 @@
       "altKavram": "posner-program-turleri",
       "soru": "Türkiye'de Milli Eğitim Bakanlığı'na bağlı olarak müfredatın belirlenmesinde, eğitim politikalarının geliştirilmesinde görev alan ve resmi programı hazırlayan kurul aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 243, "pdfSayfa": 240 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Talim ve Terbiye Kurulu (TTK)" },
         { "metin": "Zümre öğretmenler kurulu", "yanilgi": "posner-tur-karisikligi" },
@@ -66,7 +66,7 @@
       "altKavram": "program-plan-cesitleri",
       "soru": "Aşağıdakilerden hangisi **ünitelendirilmiş yıllık planın** bölümlerinden biri **değildir**?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 241, "pdfSayfa": 238 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Ünite adı ve öğrenme hedefleri", "yanilgi": "plan-turu-karisikligi" },
         { "metin": "İçerik ve eğitim yöntemleri", "yanilgi": "plan-turu-karisikligi" },
@@ -86,7 +86,7 @@
       "altKavram": "kubik-program",
       "soru": "Wragg'ın geliştirdiği **Kübik Program**da kültür, kişisel gelişim, sosyal yeterlikler ve estetik gibi ders programlarının karşısında yer alan sorunlar ve etki alanı hangi boyutta ele alınır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 244, "pdfSayfa": 241 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "1. Boyut (Yükseklik)", "yanilgi": "surec-urun-ve-boyut-karisikligi" },
         { "metin": "2. Boyut (Genişlik)" },
@@ -104,7 +104,7 @@
       "altKavram": "konu-merkezli-tasarim",
       "soru": "Konu merkezli tasarımlardan hangisi her konunun ayrı düşünme yollarıyla ve farklı yöntemlerle işlenerek öğrencinin eleştirel düşünme, problem çözme ve karar verme stratejilerini öğrenmesini hedefler?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Konu tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
         { "metin": "Disiplin (ders) tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
@@ -123,7 +123,7 @@
       "altKavram": "ogrenen-merkezli-tasarim",
       "soru": "Geleneksel eğitim sistemini eleştiren, Pestalozzi gibi eğitimcilerin görüşlerinden etkilenen ve özellikle öğrencinin doğasına uygun bireysel gelişim ile özgürlük üzerinde duran tasarım aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yaşantı merkezli tasarım", "yanilgi": "ogrenen-alt-tasarim-karisikligi" },
         { "metin": "Radikal (romantik) tasarım" },
@@ -141,7 +141,7 @@
       "altKavram": "ogrenen-merkezli-tasarim",
       "soru": "Davranışçılığa karşı bir duruş sergileyen; bireyin kendini gerçekleştirme potansiyelini, içsel özelliklerini, duygularını ve düşüncelerini ön planda tutan öğrenen merkezli tasarım aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Hümanistik (insancıl) tasarım" },
         { "metin": "Konu tasarımı", "yanilgi": "konu-ogrenen-sorun-karisikligi" },
@@ -159,7 +159,7 @@
       "altKavram": "sorun-merkezli-tasarim",
       "soru": "Sorun merkezli tasarımlar kapsamında, öğrencilerin kazanması gereken temel bilgi, beceri ve değerlerin temelini oluşturan ve bir programın temel yapı taşlarını ifade eden tasarım aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yaşam şartları tasarımı", "yanilgi": "sorun-alt-tasarim-karisikligi" },
         { "metin": "Çekirdek (core) tasarım" },
@@ -177,7 +177,7 @@
       "altKavram": "taba-yaklasimi",
       "soru": "Hem merkezi bir hedef odaklılığı hem de öğretmen ve öğrencilerin aktif biçimde sürece dâhil olduğu katılımcı bir tasarım anlayışını birleştiren model aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Tyler–Taba Modeli" },
         { "metin": "Yalnızca Tyler'ın yaklaşımı", "yanilgi": "tyler-taba-karisikligi" },

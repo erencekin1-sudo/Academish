@@ -326,7 +326,7 @@
       "altKavram": "tanzimat-ogretmen-ve-nizamname",
       "soru": "Tanzimat Dönemi'nde 1869 yılında çıkarılan ve 500 evi geçen kasabalarda rüştiye açılmasını, sıbyan mektebini bitirip diploma alanların rüştiyeye sınavsız kabul edilmesini öngören genel düzenleme aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 272, "pdfSayfa": 269 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "İlköğretim Talimatnamesi (1847)", "yanilgi": "tanzimat-mesrutiyet-karisikligi" },
         { "metin": "Maarif-i Umumiye Nizamnamesi (1869)" },

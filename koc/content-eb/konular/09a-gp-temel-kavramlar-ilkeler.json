@@ -143,7 +143,7 @@
       "altKavram": "buyume",
       "soru": "30 yaşındaki bir yetişkinin dengesiz beslenme nedeniyle 10 kg alması gelişim psikolojisine göre **büyüme** sayılır mı?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 435, "pdfSayfa": 427 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Evet, her türlü kilo artışı yaşam boyu büyümedir.", "yanilgi": "buyume-olgunlasma" },
         { "metin": "Hayır, büyüme ergenlik sonuna (~22 yaş) dek sürer; yetişkinlikteki kilo artışı büyüme sayılmaz." },
@@ -161,7 +161,7 @@
       "altKavram": "olgunlasma",
       "soru": "Çevresel uyaranlara en yüksek duyarlılığın görüldüğü ve bu aralıkta destek sağlanmazsa telafisi zor eksiklikler doğuran zaman dilimi hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 438, "pdfSayfa": 430 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kritik dönem" },
         { "metin": "Genotip", "yanilgi": "buyume-olgunlasma" },
@@ -179,7 +179,7 @@
       "altKavram": "genotip-fenotip",
       "soru": "Doğuştan gelen genetik potansiyelin çevre ve yaşantılarla etkileşime girerek dışarıdan gözlenebilir hâle gelmesi aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 437, "pdfSayfa": 429 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Genotip", "yanilgi": "buyume-olgunlasma" },
         { "metin": "Fenotip" },
@@ -197,7 +197,7 @@
       "altKavram": "olgunlasma",
       "soru": "Bebeğin önce başını ve boynunu tutabilmesi, ardından oturması ve en son yürümesi gelişimin hangi ilkesine örnektir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 439, "pdfSayfa": 431 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Baştan ayağa" },
         { "metin": "İçten dışa", "yanilgi": "yonelim-ilkeleri" },
@@ -215,7 +215,7 @@
       "altKavram": "hazirbulunusluk",
       "soru": "Bir çocuğun ilk iki yılda bedensel olarak çok hızlı büyürken dil gelişiminin görece yavaş kalması, ardından bedensel hız azalırken dil gelişiminin sıçrama yapması hangi ilkedir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 440, "pdfSayfa": 432 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Gelişim nöbetleşe ilerler." },
         { "metin": "Gelişim içten dışadır.", "yanilgi": "yonelim-ilkeleri" },

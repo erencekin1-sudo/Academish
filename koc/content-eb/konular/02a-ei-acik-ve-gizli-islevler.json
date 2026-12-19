@@ -214,7 +214,7 @@
       "altKavram": "gizli-islevler",
       "soru": "Aşağıdakilerden hangisi kitapta eğitimin **kapalı (gizli) işlevlerine** örnek olarak verilen durumlardan biridir?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 231, "pdfSayfa": 228 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Matematik ve fen bilimleri dersleriyle bilgi ve beceri geliştirme", "yanilgi": "acik-gizli-karisikligi" },
         { "metin": "Mesleki eğitim programlarıyla nitelikli iş gücü yetiştirme", "yanilgi": "acik-gizli-karisikligi" },
@@ -274,7 +274,7 @@
       "altKavram": "sistem-donut",
       "soru": "Öğrenci performans analizleri ile veli görüşleri doğrultusunda müfredatın güncellenmesi ve öğretim yöntemlerinin geliştirilmesi, eğitim sisteminin hangi ögesidir?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 235, "pdfSayfa": 232 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Girdi (Input)", "yanilgi": "girdi-islem-cikti-karisikligi" },
         { "metin": "İşlem (Process)", "yanilgi": "girdi-islem-cikti-karisikligi" },
@@ -292,7 +292,7 @@
       "altKavram": "yari-acik-sistem",
       "soru": "Girdisi yeterli düzeyde olduğu hâlde dönütü bulunmayan ya da yetersiz olan sistem türü aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 236, "pdfSayfa": 233 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Açık sistem", "yanilgi": "sistem-turleri-karisikligi" },
         { "metin": "Yarı açık sistem" },

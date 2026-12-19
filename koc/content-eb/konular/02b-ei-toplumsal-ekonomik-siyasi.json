@@ -302,7 +302,7 @@
       "altKavram": "siyasal-islev",
       "soru": "Topluma millî ve siyasal bilinç kazandırmak, bölücülük ve kutuplaşmayı önlemek, liderlerin seçilmesi ve eğitilmesini sağlamak eğitimin hangi işlevinin kapsamındadır?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 233, "pdfSayfa": 230 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Toplumsal (sosyal) işlev", "yanilgi": "toplumsal-siyasal-karisikligi" },
         { "metin": "Ekonomik işlev", "yanilgi": "bireysel-ekonomik-karisikligi" },
@@ -320,7 +320,7 @@
       "altKavram": "zoraki-kulturleme",
       "soru": "Güçlü bir kültürün baskısıyla bir birey ya da grubun kendi iradesi dışında başka bir kültürün değer, norm ve davranışlarını benimsemeye zorlanması hangi kavramdır?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 236, "pdfSayfa": 233 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Zoraki kültürleme" },
         { "metin": "Gelişigüzel kültürleme", "yanilgi": "kasitli-gelisiguzel-kulturleme" },

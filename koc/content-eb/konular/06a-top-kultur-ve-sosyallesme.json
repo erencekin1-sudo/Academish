@@ -196,7 +196,7 @@
       "altKavram": "sosyal-iliski",
       "soru": "İki veya daha fazla grubun ortak bir amacı gerçekleştirmek için maddi güçlerini, enerjilerini ve bilgilerini birleştirerek birlikte hareket etmesi hangi sosyal ilişki türüdür?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 281, "pdfSayfa": 278 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "İşbirliği" },
         { "metin": "Rekabet", "yanilgi": "rekabet-catisma-karisikligi" },
@@ -215,7 +215,7 @@
       "altKavram": "toplumsallasma",
       "soru": "Toplumsallaşma süreciyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 282, "pdfSayfa": 279 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Doğumdan ölüme kadar hayat boyu devam eder.", "yanilgi": "toplumsallasma-tek-donem" },
         { "metin": "Dinamik bir süreçtir ve sürekli değişir.", "yanilgi": "toplumsallasma-tek-donem" },
@@ -233,7 +233,7 @@
       "altKavram": "kultur-ve-ekoloji",
       "soru": "Okul binasının fiziksel özellikleri, sınıf düzeni, araç-gereç, yönetim olanakları ve iklim gibi etkenlerin eğitim sürecindeki davranışları etkilemesi hangi kavramla ifade edilir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 282, "pdfSayfa": 279 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Sosyal düzen", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
         { "metin": "Kültürel ekoloji" },
@@ -271,7 +271,7 @@
       "altKavram": "toplumsal-yapi",
       "soru": "Sosyolojide yaş, cinsiyet ve ırk gibi demografik unsurlar toplumsal yapıyı oluşturan hangi öge kapsamında değerlendirilir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 281, "pdfSayfa": 278 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Sosyal roller", "yanilgi": "toplumsallasma-tek-donem" },
         { "metin": "Nüfusun fiziki yapı özellikleri" },
@@ -289,7 +289,7 @@
       "altKavram": "sosyal-duzen-ve-degisme",
       "soru": "Toplumun sürdürülebilirliğini sağlayan sosyal düzenin temel unsurları arasında aşağıdakilerden hangisi **sayılmamıştır**?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 282, "pdfSayfa": 279 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yasalar", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
         { "metin": "Etik değerler", "yanilgi": "kultur-ekoloji-sinirli-gorus" },
@@ -308,7 +308,7 @@
       "altKavram": "sosyal-iliski",
       "soru": "İki veya daha fazla insanın birbirlerinin fikirlerini veya varlıklarını reddederek karşıt bir duruş sergilemesi hangi sosyal ilişki türüne örnektir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 281, "pdfSayfa": 278 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Rekabet", "yanilgi": "rekabet-catisma-karisikligi" },
         { "metin": "İşbirliği", "yanilgi": "isbirligi-uzlasma-karisikligi" },
@@ -327,7 +327,7 @@
       "soru": "Kitapta eğitimin toplumsal işlevleri bağlamında çocuğu ilk eğiten kurum, ikinci kurum ve üçüncü unsur aşağıdakilerden hangisinde doğru sırayla verilmiştir?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 283, "pdfSayfa": 280 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Aile – Okul – Kültür" },
         { "metin": "Okul – Aile – Kültür", "yanilgi": "toplumsallasma-tek-donem" },

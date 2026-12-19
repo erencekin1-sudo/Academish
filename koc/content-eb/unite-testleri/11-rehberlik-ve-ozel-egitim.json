@@ -10,7 +10,7 @@
       "altKavram": "ogrenci-kisilik-hizmetleri",
       "soru": "Rehberlik ve psikolojik danışma hizmetlerinin 9 alt hizmet alanının merkezinde aşağıdakilerden hangisi yer alır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 487, "pdfSayfa": 475 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Psikolojik danışma" },
         { "metin": "Oryantasyon", "yanilgi": "hizmet-turu-karisikligi" },
@@ -28,7 +28,7 @@
       "altKavram": "rehberlik-ilkeleri",
       "soru": "Rehberliğin amaçları ile ilkeleri düşünüldüğünde aşağıdakilerden hangisi doğrudur?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 488, "pdfSayfa": 476 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Rehberliğin amacı ve ilkeleri değişmez; içerik ve konuları bölgenin ve okulun ihtiyacına göre değişebilir." },
         { "metin": "Rehberliğin ilkeleri her okulun kendi imkanlarına göre tamamen yeniden yazılır.", "yanilgi": "ilke-sinir-yanilgisi" },
@@ -46,7 +46,7 @@
       "altKavram": "psikolojik-danisma-kuramlari",
       "soru": "Aşağıdaki psikolojik danışma yaklaşımı – temsilci/teknik eşleştirmelerinden hangisi **yanlıştır**?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 489, "pdfSayfa": 477 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Akılcı-Rasyonel – Ellis (ABCDE tekniği)", "yanilgi": "kuram-model-karisikligi" },
         { "metin": "Gestalt – F. Perls (boş sandalye tekniği)", "yanilgi": "kuram-model-karisikligi" },
@@ -64,7 +64,7 @@
       "altKavram": "kapsamli-pdr",
       "soru": "MEB'de **2006-2007** eğitim döneminden itibaren uygulanan **Kapsamlı PDR programı** için aşağıdakilerden hangisi söylenemez?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 489, "pdfSayfa": 477 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Gelişimsel rehberlik modelinin uygulamaya dönük yönünü oluşturur.", "yanilgi": "pdr-surec-karisikligi" },
         { "metin": "Sınıf etkinliklerinden sınıf rehber öğretmenleri sorumludur.", "yanilgi": "pdr-surec-karisikligi" },
@@ -82,7 +82,7 @@
       "altKavram": "ogrenci-kisilik-hizmetleri",
       "soru": "Okul rehberlik uzmanının öğrenciye yardımcı olmak amacıyla aile, öğretmen ve idare personeli ile işbirliği yapması hangi PDR alt hizmetidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 487, "pdfSayfa": 475 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Oryantasyon", "yanilgi": "hizmet-turu-karisikligi" },
         { "metin": "Müşavirlik (Konsültasyon)" },
@@ -100,7 +100,7 @@
       "altKavram": "mesleki-gelisim-kuramlari",
       "soru": "Mesleki gelişimi bir süreç olarak ele alan ve kişinin **'Benlik Algısı'** ile ilişkilendiren kuramcı aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 491, "pdfSayfa": 479 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Super" },
         { "metin": "Ginzberg", "yanilgi": "mesleki-kuram-karisikligi" },
@@ -118,7 +118,7 @@
       "altKavram": "tipoloji-ihtiyac-kuramlari",
       "soru": "İhtiyaçlar sıralamasından etkilenen ve **anne-baba tutumlarının** meslek seçimi üzerinde etkili olduğunu savunan kuramcı kimdir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Roe" },
         { "metin": "Holland", "yanilgi": "mesleki-kuram-karisikligi" },
@@ -136,7 +136,7 @@
       "altKavram": "test-disi-teknikler",
       "soru": "Aşağıdakilerden hangisi **davranış testleri** grubunda değil, **test dışı teknikler** grubunda yer alır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kişilik testleri", "yanilgi": "test-siniflama-hatasi" },
         { "metin": "İlgi envanterleri", "yanilgi": "test-siniflama-hatasi" },
@@ -154,7 +154,7 @@
       "altKavram": "ozel-egitim-yapilanma",
       "soru": "Özel eğitimin temel ilkelerine göre aşağıdakilerden hangisi **yanlıştır**?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Özel eğitime erken başlamak esastır.", "yanilgi": "kaynastirma-ayri-okul-karisikligi" },
         { "metin": "Bireyselleştirilmiş eğitim planı (BEP) geliştirilip uygulanması esastır.", "yanilgi": "kaynastirma-ayri-okul-karisikligi" },
@@ -172,7 +172,7 @@
       "altKavram": "ozel-egitim-yapilanma",
       "soru": "Her ilde milli eğitim müdürlüğüne bağlı olarak müdür yardımcısı veya şube müdürü başkanlığında kurulan; ildeki özel eğitim ve PDR hizmetlerinin **düzenlenmesi, koordinasyonu, izlenmesi ve değerlendirilmesinden** sorumlu yapı hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 493, "pdfSayfa": 481 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Özel eğitim, rehberlik ve psikolojik danışma hizmetleri birimi" },
         { "metin": "Rehberlik ve araştırma merkezi (RAM)", "yanilgi": "kurum-gorev-karisikligi" },

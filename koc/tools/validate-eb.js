@@ -84,6 +84,13 @@ function soruDogrula(s, konum, baglam, tumSoruIdleri, derslerMap, konularMap, e)
   } else if (s.dogrulama.not !== undefined && typeof s.dogrulama.not !== 'string') {
     e(konum + '.dogrulama.not metin olmalı.');
   }
+  if (nesne(s.dogrulama)) {
+    const ks = s.dogrulama.kaynakSorusu;
+    if (ks !== undefined && typeof ks !== 'boolean') e(konum + '.dogrulama.kaynakSorusu boolean olmalı.');
+    if (s.dogrulama.durum === 'konuAnlatimiylaDogrulandi' && ks !== false) {
+      e(konum + ': konuAnlatimiylaDogrulandi soruları kaynakSorusu: false ile etiketlenmeli.');
+    }
+  }
 
   // Bağlamına göre konu / kavram / yanılgı kümesini çöz
   let hedefKonu = null;

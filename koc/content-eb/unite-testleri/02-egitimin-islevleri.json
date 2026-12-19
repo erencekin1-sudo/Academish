@@ -10,7 +10,7 @@
       "altKavram": "acik-islevler",
       "soru": "Eğitimin açık işlevlerini gizli (kapalı) işlevlerinden ayıran en temel özellik aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 231, "pdfSayfa": 228 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Bilinçli ve planlı biçimde tanımlanıp müfredatlarda doğrudan yer alması" },
         { "metin": "Yalnızca istenmeyen yan etki olarak kendiliğinden ortaya çıkması", "yanilgi": "acik-gizli-karisikligi" },
@@ -28,7 +28,7 @@
       "altKavram": "gizli-islevler",
       "soru": "Devlet okulları ile özel okullar arasındaki kalite farkının sınıfsal ayrımcılığı pekiştirmesi ve gizli müfredatla toplumsal cinsiyet rollerinin içselleştirilmesi hangi işlev türüne örnektir?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 231, "pdfSayfa": 228 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Açık — siyasal işlev", "yanilgi": "acik-gizli-karisikligi" },
         { "metin": "Açık — ekonomik işlev", "yanilgi": "acik-gizli-karisikligi" },
@@ -46,7 +46,7 @@
       "altKavram": "sistem-islem",
       "soru": "Eğitim sisteminde öğretim yöntemleri, bilişsel-duyuşsal-psikomotor öğrenme süreçleri, öğretmen-öğrenci etkileşimi ve akıllı tahta kullanımı hangi öge altında yer alır?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 235, "pdfSayfa": 232 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Girdi (Input)", "yanilgi": "girdi-islem-cikti-karisikligi" },
         { "metin": "İşlem (Process)" },
@@ -65,7 +65,7 @@
       "soru": "Kitaptaki sistem çeşitleri sınıflamasına göre **okul sistemi** ve **matematiksel bir model** sırasıyla hangi sistem türlerine örnek verilir?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 236, "pdfSayfa": 233 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Açık sistem – Kapalı sistem" },
         { "metin": "Kapalı sistem – Açık sistem", "yanilgi": "sistem-turleri-karisikligi" },
@@ -83,7 +83,7 @@
       "altKavram": "toplumsal-islev",
       "soru": "Biyolojik bir varlık olarak doğan bireyin toplumun inanç, değer yargıları, davranış kalıpları ve ilişki biçimlerini eğitim yoluyla öğrenerek sosyal varlık hâline gelmesi eğitimin hangi işlevidir?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 232, "pdfSayfa": 229 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Ekonomik işlev", "yanilgi": "bireysel-ekonomik-karisikligi" },
         { "metin": "Siyasal işlev", "yanilgi": "toplumsal-siyasal-karisikligi" },
@@ -101,7 +101,7 @@
       "altKavram": "ekonomik-islev",
       "soru": "Aşağıdakilerden hangisi eğitimin **ekonomik işlevleri** arasında yer almaz?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 232, "pdfSayfa": 229 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kalkınma için nitelikli iş gücü yetiştirmek", "yanilgi": "bireysel-ekonomik-karisikligi" },
         { "metin": "Mesleği olmayanlara mesleki bilgi ve beceri kazandırmak", "yanilgi": "bireysel-ekonomik-karisikligi" },
@@ -119,7 +119,7 @@
       "altKavram": "siyasal-islev",
       "soru": "Öğrencilerin seçimler, yasalar ve kamu politikaları hakkında bilinçlendirilerek oy kullanma ve görüş ifade etme haklarını etkin biçimde kullanmalarının desteklenmesi eğitimin hangi işlevidir?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 233, "pdfSayfa": 230 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Siyasal işlev" },
         { "metin": "Toplumsal (sosyal) işlev", "yanilgi": "toplumsal-siyasal-karisikligi" },
@@ -137,7 +137,7 @@
       "altKavram": "gelisiguzel-kulturleme",
       "soru": "Günlük yaşamda arkadaş grupları, komşuluk ilişkileri ve sosyal medya paylaşımları aracılığıyla herhangi bir planlı program olmadan farkında olmadan kültürel ögelerin öğrenilmesi aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 237, "pdfSayfa": 234 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kasıtlı kültürleme", "yanilgi": "kasitli-gelisiguzel-kulturleme" },
         { "metin": "Zoraki kültürleme", "yanilgi": "kulturleme-turleri-karisikligi" },

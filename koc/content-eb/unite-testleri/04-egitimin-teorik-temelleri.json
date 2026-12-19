@@ -67,7 +67,7 @@
       "altKavram": "ontoloji",
       "soru": "Felsefenin 'evrende gerçekten ne vardır?' sorusunu sorarak hem somut hem soyut varlıkların doğasını ve kategorilerini inceleyen dalı aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 250, "pdfSayfa": 247 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Epistemoloji (Bilgi felsefesi)", "yanilgi": "felsefe-alan-karisikligi" },
         { "metin": "Aksiyoloji (Değer felsefesi)", "yanilgi": "felsefe-alan-karisikligi" },
@@ -180,7 +180,7 @@
       "altKavram": "hars-medeniyet",
       "soru": "Ziya Gökalp'in Batılılaşmanın yalnız bilim-teknikle sınırlı kalması, milli öz değerlerin korunması gerektiğini savunurken kullandığı kavram ikilisi aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 255, "pdfSayfa": 252 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Hars (milli kültür) ve medeniyet (evrensel bilim ve teknik)" },
         { "metin": "Tuba Ağacı ve merkezi maarif", "yanilgi": "turk-egitimci-karisikligi" },

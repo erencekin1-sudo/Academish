@@ -249,7 +249,7 @@
       "altKavram": "dogrudan-olcme",
       "soru": "Bir sınavda 'Her doğru yanıt 5 puandır; 4 yanlış 1 doğruyu götürür' ifadesi ölçme sürecinde hangi kavramla adlandırılır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 388, "pdfSayfa": 382 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Ölçüm", "yanilgi": "olcme-olcut-karisikligi" },
         { "metin": "Ölçme kuralı" },

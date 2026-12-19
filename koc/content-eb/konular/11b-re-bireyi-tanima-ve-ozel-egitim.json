@@ -166,7 +166,7 @@
       "altKavram": "tipoloji-ihtiyac-kuramlari",
       "soru": "Gelişim kuramcısı olmayıp belirli kişilik tiplerini (gerçekçi, araştırıcı, artistik, sosyal, girişimci, geleneksel) belirli mesleklerle ilişkilendiren kuramcı kimdir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Ginzberg", "yanilgi": "mesleki-kuram-karisikligi" },
         { "metin": "Super", "yanilgi": "mesleki-kuram-karisikligi" },
@@ -184,7 +184,7 @@
       "altKavram": "test-teknikleri",
       "soru": "Aşağıdakilerden hangisi bireyi tanıma teknikleri içinde **maksimum performans testleri** grubunda yer alır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yetenek testleri ve başarı testleri" },
         { "metin": "Kişilik testleri ve ilgi envanterleri", "yanilgi": "test-siniflama-hatasi" },
@@ -202,7 +202,7 @@
       "altKavram": "ozel-egitim-yapilanma",
       "soru": "Özel eğitim gerektiren bireylerin hazırlanan **BEP** doğrultusunda **akranları ile birlikte** her tür ve kademedeki okul ve kurumlarda uygun yöntem ve tekniklerle eğitilmesine ne ad verilir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 493, "pdfSayfa": 481 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kaynaştırma" },
         { "metin": "Özel eğitim okullarında eğitim", "yanilgi": "kaynastirma-ayri-okul-karisikligi" },
@@ -240,7 +240,7 @@
       "soru": "Ginzberg'in mesleki gelişim kuramında **geçici seçim dönemi (11-17 yaş)** hangi dört alt evreden oluşur?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 491, "pdfSayfa": 479 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Keşfetme – Billurlaşma – Belirleme – Çöküş", "yanilgi": "mesleki-kuram-karisikligi" },
         { "metin": "İlgi – Yetenek – Değer – Geçiş" },
@@ -258,7 +258,7 @@
       "altKavram": "test-teknikleri",
       "soru": "Kitaptaki bireyi tanıma teknikleri notuna göre **sadece uzmanların** uygulayıp yorumlayabileceği üç araç grubu aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yetenek, İlgi ve Kişilik testleri" },
         { "metin": "Öğretmen yapımı başarı testleri, Gözlem ve Anekdot", "yanilgi": "uzmanlik-kurali-ihlali" },
@@ -276,7 +276,7 @@
       "altKavram": "test-disi-teknikler",
       "soru": "Aşağıdakilerden hangisi bireyi tanımada **test dışı teknikler** arasında yer almaz?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 492, "pdfSayfa": 480 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Anekdot (vaka kaydı)", "yanilgi": "test-siniflama-hatasi" },
         { "metin": "Bibliyoterapi", "yanilgi": "test-siniflama-hatasi" },
@@ -295,7 +295,7 @@
       "altKavram": "ozel-egitim-yapilanma",
       "soru": "Okullardaki PDR hizmetlerinin verimli yürütülmesine katkı sağlamanın yanında, özel eğitim gerektiren bireyleri inceleyen, tanılayan ve yerleştirilebilecekleri en uygun eğitim ortamını öneren kurum hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 493, "pdfSayfa": 481 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Rehberlik ve Araştırma Merkezi (RAM)" },
         { "metin": "Okul PDR hizmetleri servisi", "yanilgi": "kurum-gorev-karisikligi" },

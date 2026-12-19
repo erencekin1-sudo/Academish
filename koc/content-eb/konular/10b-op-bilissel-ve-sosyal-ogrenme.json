@@ -237,7 +237,7 @@
       "altKavram": "algi-yanilmalari",
       "soru": "Bir çocuğun şiddet içerikli çizgi film izledikten sonra loş ışıkta kendi topunu tehlike yaratan bir nesne olarak algılaması aşağıdaki algı yanılmalarından hangisine örnektir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 479, "pdfSayfa": 469 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Psikolojik illüzyon" },
         { "metin": "Fiziksel illüzyon", "yanilgi": "algi-yanilmasi-karisikligi" },
@@ -256,7 +256,7 @@
       "altKavram": "duyusal-ksb",
       "soru": "Bir coğrafya öğretmeninin Türkiye'deki gölleri tek tek yazmak yerine coğrafi bölgelere göre sınıflaması kısa süreli bellekte hangi işleve hizmet eder?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 480, "pdfSayfa": 470 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kümeleme ile birim kapasite sınırını artırmaya" },
         { "metin": "Sürekli tekrar ile yalnızca duyusal kayıt süresini uzatmaya", "yanilgi": "bellek-depo-kapasite" },
@@ -274,7 +274,7 @@
       "altKavram": "bellek-destekleyiciler",
       "soru": "Bir edebiyat öğretmeninin her öğrencisine bir yazar adı vererek dersi o yazarın kendisiymiş gibi anlatmalarını istemesi hangi bellek destekleyici yöntemdir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 481, "pdfSayfa": 471 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Loci (yerleşim / çivileme)" },
         { "metin": "Askı / kanca", "yanilgi": "destekleyici-karisikligi" },

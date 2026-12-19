@@ -274,7 +274,7 @@
       "altKavram": "maarif-teskilati-1926",
       "soru": "1926 Maarif Teşkilatına Dair Kanun'la 3 yıl olarak belirlenen köy okullarının da 5 yıla çıkarılması aşağıdaki hangi şûrada kararlaştırılmıştır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 275, "pdfSayfa": 272 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "I. Millî Eğitim Şûrası (1939)" },
         { "metin": "IV. Millî Eğitim Şûrası (1949)", "yanilgi": "sura-heyet-karisikligi" },
@@ -293,7 +293,7 @@
       "altKavram": "harf-inkilabi",
       "soru": "Cumhuriyet döneminde 1 Kasım 1928'de gerçekleştirilen ve ardından okuma-yazma kursları, halkevleri, tiyatrolar ve kitaplıkların açılmasını sağlayan reform aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 274, "pdfSayfa": 271 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yeni Türk harflerinin kabulü" },
         { "metin": "Tevhid-i Tedrisat Kanunu'nun kabulü", "yanilgi": "tevhid-harf-karisikligi" },

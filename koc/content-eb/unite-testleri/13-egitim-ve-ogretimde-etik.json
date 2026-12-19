@@ -86,7 +86,7 @@
       "altKavram": "ogretmenlik-meslek-etigi",
       "soru": "Kitaptaki öğretmenlik meslek etiği ilkelerine göre eğitimcinin bütün meslek üyelerine eşit ve adil davranarak örnek olması hangi ilke kapsamındadır?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 520, "pdfSayfa": 505 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Meslektaşlara karşı etik davranışlar" },
         { "metin": "Profesyonel sorumluluk", "yanilgi": "ogretmen-etik-karisikligi" },
@@ -104,7 +104,7 @@
       "altKavram": "mesleki-etik-ilkeler",
       "soru": "Bir meslek elemanının iyi bir eğitimden geçerek diploma veya belge alması ve toplumda yasal çerçevede 'uzman, yetkili, yeterli kişi' kimliği kazanması hangi mesleki etik ilkedir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 514, "pdfSayfa": 499 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Doğruluk", "yanilgi": "meslek-ilke-karisikligi" },
         { "metin": "Yasallık", "yanilgi": "meslek-ilke-karisikligi" },
@@ -122,7 +122,7 @@
       "altKavram": "is-hayati-ilkeler",
       "soru": "İş hayatında yöneticilerin çalışanların her birini yalnızca insan olduğu için özel, biricik ve saygıdeğer görmesi hangi genel etik ilkeyi ifade eder?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 516, "pdfSayfa": 501 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Tutumluluk", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
         { "metin": "Hümanizm" },
@@ -216,7 +216,7 @@
       "altKavram": "rusvet-zimmet-yolsuzluk",
       "soru": "Kitaba göre **zimmet** ile **rüşvet** arasındaki en temel fark aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 519, "pdfSayfa": 504 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Zimmette alıcı ve vericinin bulunmaması" },
         { "metin": "Zimmetin yalnızca manevi çıkar içermesi", "yanilgi": "rusvet-zimmet-kayirma" },

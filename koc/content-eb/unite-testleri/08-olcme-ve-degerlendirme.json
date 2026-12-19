@@ -10,7 +10,7 @@
       "altKavram": "turetilmis-olcme",
       "soru": "Bir aracın gittiği yolu geçen süreye bölerek ortalama hızını bulmak hangi ölçme türüdür?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 387, "pdfSayfa": 381 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Doğrudan ölçme", "yanilgi": "dolayli-turetilmis-karisikligi" },
         { "metin": "Türetilmiş ölçme (aynı zamanda dolaylı)" },
@@ -28,7 +28,7 @@
       "altKavram": "olcek-turleri",
       "soru": "Aşağıdaki ölçek çiftlerinden hangisinde toplama ve çıkarma işlemleri matematiksel olarak yapılabilir?",
       "kaynak": { "kod": "KITAP", "test": "Ölçek Tablosu", "basiliSayfa": 391, "pdfSayfa": 385 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Sınıflama ve sıralama", "yanilgi": "siniflama-siralama-karisikligi" },
         { "metin": "Eşit aralıklı ve eşit oranlı" },
@@ -82,7 +82,7 @@
       "altKavram": "sistematik-hata",
       "soru": "Bir sınavda öğrencilere puanlarının %10'u kadar ek puan verilmesi hangi hata türüdür?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 396, "pdfSayfa": 390 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Sabit hata", "yanilgi": "hata-turu-karisikligi" },
         { "metin": "Sistematik hata" },
@@ -118,7 +118,7 @@
       "altKavram": "kapsam-yapi-yordama-gorunus",
       "soru": "Bir sınavda belirtke tablosu kullanılmadan 10 üniteden yalnızca 5'inin sorulması öncelikle hangi geçerlik türünü düşürür?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 401, "pdfSayfa": 395 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kapsam geçerliği" },
         { "metin": "Yordama geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
@@ -136,7 +136,7 @@
       "altKavram": "kontrol-rubrik-dereceleme",
       "soru": "Bir performansın yalnızca işlem basamaklarının yapılıp yapılmadığını 'Evet / Hayır' biçiminde kaydeden ancak niteliğin düzeyini göstermeyen araç hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 419, "pdfSayfa": 413 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Kontrol listesi" },
         { "metin": "Dereceleme ölçeği", "yanilgi": "arac-ozellik-karisikligi" },
@@ -154,7 +154,7 @@
       "altKavram": "gruplandirilmis-ortalama",
       "soru": "Bir sınıfta puan aralıkları `10-20` ($f=1$), `21-31` ($f=3$), `32-42` ($f=1$) ise dağılımın **modu** ve **ranjı** sırasıyla kaçtır?",
       "kaynak": { "kod": "KITAP", "test": "Formül Uygulaması", "basiliSayfa": 423, "pdfSayfa": 417 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "not": "Xo: 15, 26, 37. Mod = 26 (f=3); Ranj = 37-15 = 22." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "Xo: 15, 26, 37. Mod = 26 (f=3); Ranj = 37-15 = 22." },
       "secenekler": [
         { "metin": "Mod $= 26$ · Ranj $= 22$" },
         { "metin": "Mod $= 3$ · Ranj $= 22$", "yanilgi": "grup-bolme-hatasi" },
@@ -174,7 +174,7 @@
       "altKavram": "medyan-mod-ranj",
       "soru": "Bir testten elde edilen puan dağılımında **standart sapmanın ($S$) çok büyük** olması aşağıdakilerden hangisini gösterir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 423, "pdfSayfa": 417 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Grubun heterojen olduğunu ve bilenle bilmeyenin iyi ayrıldığını" },
         { "metin": "Tüm öğrencilerin aynı puanı aldığını", "yanilgi": "medyan-siralama-hatasi" },

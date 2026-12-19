@@ -315,7 +315,7 @@
       "altKavram": "is-hayati-ilkeler",
       "soru": "Kitapta verilen eşitlik anlayışlarına göre tüccar sınıfı ile memurların farklı vergiler ödemesi aşağıdaki eşitlik türlerinden hangisine örnektir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 515, "pdfSayfa": 500 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Temel bireysel eşitlik", "yanilgi": "esitlik-tarafsizlik-karisikligi" },
         { "metin": "Kısmi eşitlik" },

@@ -375,7 +375,7 @@
       "altKavram": "ket-vurma",
       "soru": "Önce bir kavramın Arapça karşılığını, ardından İngilizce karşılığını ezberleyen bir öğrencinin sınavda Arapça karşılıkları kolayca yazıp İngilizce karşılıkları karıştırdığı için hatırlayamaması hangi durumdur?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 474, "pdfSayfa": 464 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "İleriye ket vurma" },
         { "metin": "Geriye ket vurma", "yanilgi": "ileri-geri-ket-ters" },
@@ -394,7 +394,7 @@
       "soru": "Selam verdiği hâlde hiçbir karşılık alamayan bir kişinin zamanla selam vermekten tamamen vazgeçmesi ile ilk giyildiğinde acı veren ayakkabının gün içinde artık eskisi kadar rahatsız etmemesi sırasıyla hangi kavramlardır?",
       "siralamaSabit": true,
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 475, "pdfSayfa": 465 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Sönme – Alışma (duyarsızlaşma)" },
         { "metin": "Alışma – Sönme", "yanilgi": "sonme-alisma-karisikligi" },

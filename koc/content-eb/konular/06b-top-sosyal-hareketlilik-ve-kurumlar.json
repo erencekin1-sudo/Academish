@@ -192,7 +192,7 @@
       "altKavram": "egitim-hakki-belgeleri",
       "soru": "1982 Türkiye Cumhuriyeti Anayasası'nda eğitim hakkı hangi maddede düzenlenmiştir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 284, "pdfSayfa": 281 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Madde 26", "yanilgi": "hukuk-belge-karisikligi" },
         { "metin": "Madde 28", "yanilgi": "hukuk-belge-karisikligi" },
@@ -211,7 +211,7 @@
       "altKavram": "egitim-maliyeti",
       "soru": "Aşağıdakilerden hangisi kitapta **doğrudan eğitim maliyetleri** arasında sayılan kalemlerden biri değildir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 286, "pdfSayfa": 283 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Öğretmen maaşları", "yanilgi": "dogrudan-dolayli-maliyet" },
         { "metin": "Eğitim materyalleri (kitap, teknoloji, yazılım)", "yanilgi": "dogrudan-dolayli-maliyet" },
@@ -231,7 +231,7 @@
       "altKavram": "politika-ve-baski-gruplari",
       "soru": "Max Weber'e göre 'bir iradenin ona karşı gelme durumunda dahi devleti yönetme becerisi' aşağıdaki kavramlardan hangisini tanımlar?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 287, "pdfSayfa": 284 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Hukuk doktrini", "yanilgi": "hukuk-belge-karisikligi" },
         { "metin": "İktidar" },
@@ -306,7 +306,7 @@
       "altKavram": "egitim-politikasi-firsat-esitligi",
       "soru": "Kitaba göre eğitimde fırsat eşitliğini etkileyen başlıca unsurlar arasında aşağıdakilerden hangisi **yer almaz**?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 287, "pdfSayfa": 284 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Sosyo-ekonomik şartlar", "yanilgi": "bireysel-toplumsal-ayrimi" },
         { "metin": "Mekânsal farklar", "yanilgi": "bireysel-toplumsal-ayrimi" },
@@ -325,7 +325,7 @@
       "altKavram": "politika-ve-baski-gruplari",
       "soru": "Özel durumlarda ilgili yöneticilerin gereğinin yapılması için bir üst yöneticiye başvurması sonucunda ortaya çıkan politika türü aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özeti", "basiliSayfa": 287, "pdfSayfa": 284 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Örgüt yönetiminin belirlediği politika", "yanilgi": "politika-olusturma-turu" },
         { "metin": "Başvuru üzerine saptanan politika" },

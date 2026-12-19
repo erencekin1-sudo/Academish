@@ -226,7 +226,7 @@
       "altKavram": "konu-merkezli-tasarim",
       "soru": "İlkokulda Hayat Bilgisi dersi içerisinde Sosyal Bilgiler, Fen, Sağlık ve Kültür gibi alanların birleşerek tek bir bütün oluşturması hangi tasarım yaklaşımına örnektir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Geniş alan tasarımı" },
         { "metin": "Korelasyon tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
@@ -245,7 +245,7 @@
       "altKavram": "konu-merkezli-tasarim",
       "soru": "Hayat Bilgisi dersinde 'okul kuralları' işlendikten sonra Türkçe dersinde okul kurallarıyla ilgili bir hikâye okutulması ve Görsel Sanatlar dersinde aynı konuyla ilgili sulu boya resim yaptırılması hangi tasarıma örnektir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 246, "pdfSayfa": 243 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Disiplin (ders) tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
         { "metin": "Geniş alan tasarımı", "yanilgi": "genis-alan-korelasyon-karisikligi" },
@@ -264,7 +264,7 @@
       "altKavram": "sorun-merkezli-tasarim",
       "soru": "Okulun sorunlarla yalnızca ilgilenen değil, sorunları doğrudan çözen bir kurum olması gerektiğini ve toplumun iyileştirilmesini amaçladığını savunan tasarım yaklaşımı aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yaşam şartları tasarımı", "yanilgi": "sorun-alt-tasarim-karisikligi" },
         { "metin": "Çekirdek (core) tasarım", "yanilgi": "sorun-alt-tasarim-karisikligi" },
@@ -283,7 +283,7 @@
       "altKavram": "taba-yaklasimi",
       "soru": "Öğretmenlerin ve okul topluluğunun katılımıyla alt düzeyden yukarıya doğru ilerleyen ve ilk aşamasında toplumun ile öğrencilerin gereksinimlerini analiz etmeyi öneren program geliştirme yaklaşımı aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Tyler'ın yaklaşımı", "yanilgi": "tyler-taba-karisikligi" },
         { "metin": "Taba'nın yaklaşımı" },
@@ -302,7 +302,7 @@
       "altKavram": "tyler-yaklasimi",
       "soru": "Aşağıdakilerden hangisi Tyler'ın program geliştirme sürecinde dayandığı **dört temel sorudan** biri **değildir**?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 247, "pdfSayfa": 244 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Programın amaçları ne olmalıdır?", "yanilgi": "tyler-taba-karisikligi" },
         { "metin": "Öğrenciler bu amaçlara nasıl ulaşabilir?", "yanilgi": "tyler-taba-karisikligi" },

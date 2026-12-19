@@ -10,7 +10,7 @@
       "altKavram": "formal-egitim",
       "soru": "Türkiye Yüzyılı Maarif Modeli'nin merkezinde yer alan ve salt akademik başarı yerine zihinsel, duygusal, sosyal ve ahlaki bütünlüğü vurgulayan insan anlayışı aşağıdakilerden hangisidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 219, "pdfSayfa": 216 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Yetkin ve erdemli insan" },
         { "metin": "Yalnızca ekonomik verimlilik odaklı insan", "yanilgi": "amac-boyut-karisikligi" },
@@ -118,7 +118,7 @@
       "altKavram": "acik-sistem-egitim",
       "soru": "Değerlendirme sonuçlarına göre programdaki eksiklerin tespit edilip öğretim yöntemlerinin güncellenmesi açık sistemin hangi ögesinin işlevidir?",
       "kaynak": { "kod": "KITAP", "test": "Bölüm Özet", "basiliSayfa": 226, "pdfSayfa": 223 },
-      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi" },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi" },
       "secenekler": [
         { "metin": "Dönüt" },
         { "metin": "Girdi", "yanilgi": "girdi-islem-karisikligi" },
