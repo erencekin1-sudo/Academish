@@ -1013,7 +1013,7 @@
     return baslik + sekmeCubugu(st, d, esc) + icerik;
   }
 
-  const api = { normalize, act, view, onkosulEksik, ebKey };
+  const api = { normalize, act, view, onkosulEksik, ebKey, siralamaUret };
   root.AGS_KOC_EB = api;
   if (node) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

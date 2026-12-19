@@ -146,7 +146,7 @@
       "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 461 cevap anahtarı (E) ile uyumlu." },
       "secenekler": [
         { "metin": "Özümseme", "yanilgi": "ozumseme-uyumsama-karisikligi" },
-        { "metin": "Yakınsak gelişim alanı", "yanilgi": "piaget-vygotsky-yon" },
+        { "metin": "Yakınsal gelişim alanı", "yanilgi": "piaget-vygotsky-yon" },
         { "metin": "Sözel senkretizm", "yanilgi": "dil-kavram-karisikligi" },
         { "metin": "İçsel konuşma (içsel dil)" }
       ],

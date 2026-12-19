@@ -10122,7 +10122,7 @@ window.AGS_KOC_EB_DATA = {
               "yanilgi": "ozumseme-uyumsama-karisikligi"
             },
             {
-              "metin": "Yakınsak gelişim alanı",
+              "metin": "Yakınsal gelişim alanı",
               "yanilgi": "piaget-vygotsky-yon"
             },
             {

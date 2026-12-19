@@ -161,3 +161,28 @@ assert.strictEqual(st.uniteTestSonuc['u-1'].bos, 2);
 
 assert.doesNotThrow(() => JSON.stringify(st));
 console.log('eb-ui.test.js geçti');
+
+// 7) Tüm gerçek soru havuzunda karıştırma tutarlılığı + dağılım raporu
+{
+  global.window = {};
+  require('./koc-eb-data.js');
+  const V = global.window.AGS_KOC_EB_DATA;
+  const dagilim = { konuTesti: {}, unite: {} };
+  let sayi = 0;
+  const kontrol = (q, tur) => {
+    const sira = EB.siralamaUret(q);
+    const n = q.secenekler.length;
+    assert.deepStrictEqual([...sira].sort((a, b) => a - b), Array.from({ length: n }, (_, i) => i), q.id + ' geçerli permütasyon değil');
+    assert.deepStrictEqual(sira, EB.siralamaUret(q), q.id + ' kararsız');
+    if (q.siralamaSabit) assert.deepStrictEqual(sira, Array.from({ length: n }, (_, i) => i), q.id + ' sabit soru karıştı');
+    const poz = sira.indexOf(q.dogru);
+    assert(poz >= 0);
+    assert.strictEqual(q.secenekler[sira[poz]].metin, q.secenekler[q.dogru].metin, q.id + ' doğru şık metni değişti');
+    if (tur) dagilim[tur]['ABCDE'[poz]] = (dagilim[tur]['ABCDE'[poz]] || 0) + 1;
+    sayi++;
+  };
+  V.konular.forEach((k) => k.sorular.forEach((q) => kontrol(q, q.rol === 'konuTesti' ? 'konuTesti' : null)));
+  V.uniteTestleri.forEach((u) => u.sorular.forEach((q) => kontrol(q, 'unite')));
+  assert(sayi >= 372, 'beklenen soru sayısı');
+  if (process.env.EB_DAGILIM) console.log('doğru şık harf dağılımı', JSON.stringify(dagilim), 'soru', sayi);
+}
