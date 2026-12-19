@@ -62,3 +62,10 @@ Bu belge, Academish Eğitim Bilimleri Koçu kurulumu boyunca okunan kaynak sayfa
 - **KITAP Gelişim Psikolojisi:** s. 435 üst formül sonunda `= Öğrenme` yazımı; s. 436 hipoksi→otizm tartışmalı örneği; s. 445–450 Erikson adının `Ericson` yazılması ve **yalnızca ilk 5 krizin** basılmış olması (son 3 yetişkinlik krizi kitap dışı olarak uyarı kutusunda belirtildi); s. 446 bilimsel düşünme maddesine animizm cümlesinin yapışması.
 - **SB Notları (Aşama 2 için saklı):** Test 03 S1 (`ilgi-ihtiyaç` → anahtar D Bireysel, psikolojikle çakışmalı); Test 04 S2 (`222 sayılı İlköğretim ve Eğitim Temel Kanunu` ad hatası); Test 04 S6 (Köy Enstitüleri'nin 6 yıl sonra kapatıldığı ifadesi olgusal olarak hatalı — doğrusu 1954 / 14 yıl).
 - **Not (Telif Uyumlu Soru Formatı):** Yayınevi metinlerinin birebir kopyalanması güvenlik/telif filtresi tarafından engellendiği için tüm konu anlatımları **ve sorular** kaynak kitapların exact kavram, cevap anahtarı ve çeldirici örüntülerine birebir dayalı olarak **özgün cümlelerle** yazılmış ve kaynak sayfa/test/soru no ile izlenebilir kılınmıştır.
+
+---
+
+## Aşama 2 — Açık Sorular (ara kayıt, 19 Aralık 2026)
+- **Yanlış defteri:** `app.js` yanlış defteri (`st.notes`) Eğitim Koçu soru kümesini kullanmıyor; EB karnesindeki yanlışlar yalnızca karnede ve `zayifKavram` SRS kartlarında görünür. Karar: şimdilik yapılmayacak, ileride ele alınacak.
+- **Şık karıştırma:** soru kimliğinden türeyen sabit tohumla tüm akışlarda etkin; `siralamaSabit` yalnızca "hepsi / I ve II / yalnız …" türü sıraya bağımlı şıklarda (doğrulayıcı zorunlu denetler).
+- **Anahtar denetimi (224 soru):** KITAP/SB anahtar tabloları görselden okundu (`ham/egitim-bilimleri/dogrulama/`); anahtar çelişkisi bulunmadı. Kaynakla birebir eşleşmeyen türetme sorular `dogrulama.kaynakSorusu: false` ile etiketli.
