@@ -17,6 +17,7 @@ const ASSETS = [
   '/koc/topic-view.js',
   '/koc/ui.js',
   '/koc/eb-ui.js',
+  '/koc/eb-migrate.js',
   '/koc/koc-eb-data.js',
   '/koc/engine/rational.js',
   '/koc/engine/rng.js',

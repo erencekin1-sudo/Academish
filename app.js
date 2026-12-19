@@ -28,6 +28,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       parsed.settings = Object.assign({ startDate: P ? P.DEFAULT_START : '2026-12-09' }, parsed.settings || {});
       if (KOC) parsed.koc = KOC.normalize(parsed.koc);
       if (KOC_EB) parsed.kocEb = KOC_EB.normalize(parsed.kocEb, window.AGS_KOC_EB_DATA);
+      if (window.AGS_KOC_EB_MIGRATE) window.AGS_KOC_EB_MIGRATE.migrate(parsed); // alt konu kimliği değişen SRS kartlarını yeniden eşler (idempotent)
       return parsed;
     }
     catch (e) { console.warn('[AGS] kayıt okunamadı, boş başlıyor', e); return blank(); }
@@ -832,7 +833,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const data = JSON.parse(await file.text());
       if (!data || typeof data !== 'object' || !data.topics || !data.cards) throw new Error('AGS yedeği değil');
       if (!confirm('Mevcut ilerlemenin yerine bu yedek yüklensin mi?')) return;
-      st = Object.assign(blank(), data); if (!Array.isArray(st.ebTopics)) st.ebTopics = []; if (!st.ebCards || typeof st.ebCards !== 'object' || Array.isArray(st.ebCards)) st.ebCards = {}; if (KOC) st.koc = KOC.normalize(st.koc); if (KOC_EB) st.kocEb = KOC_EB.normalize(st.kocEb, window.AGS_KOC_EB_DATA); session = null; save(); render();
+      st = Object.assign(blank(), data); if (!Array.isArray(st.ebTopics)) st.ebTopics = []; if (!st.ebCards || typeof st.ebCards !== 'object' || Array.isArray(st.ebCards)) st.ebCards = {}; if (KOC) st.koc = KOC.normalize(st.koc); if (KOC_EB) st.kocEb = KOC_EB.normalize(st.kocEb, window.AGS_KOC_EB_DATA); if (window.AGS_KOC_EB_MIGRATE) window.AGS_KOC_EB_MIGRATE.migrate(st); session = null; save(); render();
     } catch (err) { alert('Yedek okunamadı: ' + err.message); }
   };
 
