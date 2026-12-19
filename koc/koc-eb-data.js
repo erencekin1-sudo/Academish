@@ -4679,7 +4679,7 @@ window.AGS_KOC_EB_DATA = {
           "dogru": 3,
           "cozum": [
             "Tyler'ın 4 temel sorusu: (1) amaçlar ne olmalıdır, (2) öğrenciler bu amaçlara nasıl ulaşabilir, (3) öğretim stratejileri nelerdir, (4) değerlendirme nasıl yapılmalıdır.",
-            "Okul topluluğunun katılımıyla gereksinim analizi yapmak **Taba** yaklaşımının ilk aşamasıdır."
+            "Toplumun ve öğrencilerin gereksinimlerini analiz etmek **Taba** yaklaşımının ilk aşamasıdır."
           ]
         }
       ]
@@ -10668,6 +10668,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 19
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "SB PDF 106 (E) ve KITAP s. 452 ile uyumlu."
           },
@@ -11092,6 +11093,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 18
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "SB PDF 106 (C) ve KITAP s. 459 ile uyumlu."
           },
@@ -15476,6 +15478,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 425
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "KITAP PDF 425 cevap anahtarı (C) ile uyumlu."
           },
@@ -19453,6 +19456,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 226
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "KITAP PDF 227 cevap anahtarı (D) ile uyumlu."
           },
@@ -19604,6 +19608,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 224
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "KITAP PDF 224 örnek soru (A) ile uyumlu."
           },
@@ -22733,6 +22738,7 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 473
           },
           "dogrulama": {
+            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "KITAP PDF 473 KT Soru 6 ile uyumlu."
           },

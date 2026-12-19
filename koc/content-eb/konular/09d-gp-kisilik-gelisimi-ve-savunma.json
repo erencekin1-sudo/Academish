@@ -198,7 +198,7 @@
       "altKavram": "id-ego-superego",
       "soru": "Freud'un yapısal kişilik modelinde doğuştan gelen, haz ilkesiyle hareket eden ve yalnızca dürtülerini doyurmaya yönelen yapı hangisidir?",
       "kaynak": { "kod": "SB", "test": "ET T01", "soruNo": 5, "basiliSayfa": 20, "pdfSayfa": 18 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 (C) ve KITAP s. 459 ile uyumlu." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "SB PDF 106 (C) ve KITAP s. 459 ile uyumlu." },
       "secenekler": [
         { "metin": "İd (alt benlik)" },
         { "metin": "Ego (gerçek benlik)", "yanilgi": "id-ego-superego-karisikligi" },

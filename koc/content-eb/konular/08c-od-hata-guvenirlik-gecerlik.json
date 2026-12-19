@@ -158,7 +158,7 @@
       "altKavram": "kapsam-yapi-yordama-gorunus",
       "soru": "Bir ölçme aracının ölçtüğünü iddia ettiği özelliği ilk bakışta ölçüyor gibi görünüp görünmediğinin incelenmesi hangi geçerlik türüdür?",
       "kaynak": { "kod": "KITAP", "test": "KT2", "soruNo": 20, "basiliSayfa": 431, "pdfSayfa": 425 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 425 cevap anahtarı (C) ile uyumlu." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "KITAP PDF 425 cevap anahtarı (C) ile uyumlu." },
       "secenekler": [
         { "metin": "Yapı geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },
         { "metin": "Yordama geçerliği", "yanilgi": "gecerlik-turleri-karisikligi" },

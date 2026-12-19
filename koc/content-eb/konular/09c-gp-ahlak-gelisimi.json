@@ -193,7 +193,7 @@
       "altKavram": "geleneksel-duzey",
       "soru": "Kişisel ilişkilerden bağımsız olarak kanunlara herkesin eksiksiz uyması gerektiğini, aksi hâlde toplumsal düzenin bozulacağını savunan yaklaşım hangisidir?",
       "kaynak": { "kod": "SB", "test": "ET T01", "soruNo": 6, "basiliSayfa": 21, "pdfSayfa": 19 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 106 (E) ve KITAP s. 452 ile uyumlu." },
+      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "SB PDF 106 (E) ve KITAP s. 452 ile uyumlu." },
       "secenekler": [
         { "metin": "Yasa ve düzen" },
         { "metin": "Sosyal sözleşme", "yanilgi": "bes-alti-karisikligi" },
