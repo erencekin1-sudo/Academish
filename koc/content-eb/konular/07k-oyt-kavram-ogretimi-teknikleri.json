@@ -1,0 +1,666 @@
+{
+  "id": "oyt-kavram-ogretimi-teknikleri",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 11,
+  "ad": "Kavram Öğretiminde Teknikler ve Kavram Yanılgıları",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "Kavram yanılgısı, bireyin doğru sanıp kullandığı, bilimsel olmayan ve ısrarla sürdürdüğü bilgidir; rastgele hatadan farklıdır. Yanılgıların tespitinde, gidermesinde ve her ikisinde kullanılan teknikler ayrı listelerdir ve sınavda sorulur.\nHem tespitte hem gidermede beş teknik vardır: kavram haritası, kavram karikatürü, yapılandırılmış grid, Vee diyagramı, kavramsal değişim metinleri.\nKavram ağı, TGA, anlam çözümleme tablosu, V diyagramı, Venn diyagramı ve balık kılçığı ile akrostiş her biri kendi işleviyle ayırt edilir.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "360-367",
+      "pdfSayfa": "355-362"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "kavram-yanilgisi",
+      "ad": "Kavram yanılgısı",
+      "tanim": "Bireyin doğru kabul ederek birçok beceride kaynak olarak kullandığı yanlış kavramlar. Rastgele hatadan farklıdır: küçük bir uyarıyla fark edilmez, birey önce kendini savunur, ikna edilmezse vazgeçmez. Çoğunlukla kişisel deneyimlerle oluşur, bilimsel gerçeğe aykırıdır ve anlamlı öğrenmeyi engeller.",
+      "karisir": [
+        "kavramsal-degisim"
+      ]
+    },
+    {
+      "id": "tespit-giderme",
+      "ad": "Yanılgıyı tespit ve giderme teknikleri",
+      "tanim": "Tespit için 13, giderme için 13 teknik sayılır; hem tespit hem giderme için 5 teknik vardır: kavram haritası, kavram karikatürü, yapılandırılmış grid, Vee diyagramı, kavramsal değişim metinleri.",
+      "karisir": [
+        "kavram-yanilgisi",
+        "kavram-karikaturu"
+      ]
+    },
+    {
+      "id": "kavramsal-degisim",
+      "ad": "Kavramsal değişim metinleri",
+      "tanim": "Piaget'nin özümseme, düzenleme ve denge ilkelerine dayanır. Metinde önce öğrencilerin sahip olduğu yanılgılar belirtilir, sonra bunların yetersiz/yanlış olduğu açıklama ve örneklerle gösterilir. Amaç yalnız yanılgıyı gidermek değil, dünyaya ilişkin yanlış bakış açısını düzeltmektir.",
+      "karisir": [
+        "kavram-karikaturu"
+      ]
+    },
+    {
+      "id": "kavram-karikaturu",
+      "ad": "Kavram karikatürleri",
+      "tanim": "Günlük yaşamdaki bir olay hakkında iki ya da daha fazla karakterin konuşma balonlarıyla karşıt fikirler savunduğu çizimlerdir. Güldürmek için değil, öğrencilere bilgilerini sorgulatmak, tartışma açmak, yanılgıları tespit etmek ve gidermek için kullanılır.",
+      "karisir": [
+        "kavramsal-degisim",
+        "kavram-agi"
+      ]
+    },
+    {
+      "id": "kavram-agi",
+      "ad": "Kavram ağı (semantik ağ)",
+      "tanim": "En geniş kavram merkezde yer alır; kapsamındaki kavramlar özelliklerinin yakınlığına göre gruplanır. Amaç ilişki kurmaktan çok yazılı bilgiyi anlamak, ön bilgiyi harekete geçirmek ve kavramları gruplamaktır.",
+      "karisir": [
+        "kavram-karikaturu",
+        "diyagramlar"
+      ]
+    },
+    {
+      "id": "tga",
+      "ad": "Tahmin-Gözlem-Açıklama (TGA)",
+      "tanim": "Üç basamaktır: tahmin (nedeniyle birlikte, tercihen açık uçlu), gözlem (zihinde çelişki doğurabilecek olay), açıklama (tahmin-gözlem çelişkisini ortadan kaldıran açıklama). Yanılgıları ayrıntılı tespit etmeye yarar.",
+      "karisir": [
+        "anlam-cozumleme"
+      ]
+    },
+    {
+      "id": "anlam-cozumleme",
+      "ad": "Anlam çözümleme tabloları",
+      "tanim": "İki boyutlu tablodur: ilk sütuna kavramlar, sütun başlıklarına özellikler yazılır; kavramla özelliğin uyuştuğu kesişime X konur. Bir kez hazırlanınca kavramları pekiştirmek için de kullanılır. Kitaptaki örnek tablonun X hizası kesin okunamadığından hücre içeriği ezberlenmez.",
+      "karisir": [
+        "tga",
+        "diyagramlar"
+      ]
+    },
+    {
+      "id": "diyagramlar",
+      "ad": "V (Vee), Venn ve balık kılçığı diyagramları",
+      "tanim": "V diyagramı: sol kol planlama, sağ kol değerlendirme; kavram yanılgısını belirler ve giderir, ölçme aracıdır (Ausubel bağlamı; kavram haritasıyla birlikte anlamlı öğrenme). Venn: benzer yanlar kesişimde, farklı yanlar dış bölgelerde. Balık kılçığı (Ishikawa): bir sorunun nedenlerini ve alt nedenlerini çıkarır, çözüm üretmez.",
+      "karisir": [
+        "anlam-cozumleme",
+        "kavram-agi"
+      ]
+    },
+    {
+      "id": "akrostis",
+      "ad": "Akrostiş",
+      "tanim": "Sözcüklerin ilk harfleri alt alta sıralanarak bir kavram, şifre ya da cümle oluşturulur. Kitaptaki örnek: programlı öğretimin ilkeleri = KEBAB (Küçük adımlar, Etkin katılım, Bireysel hız, Anında dönüt, Başarı).",
+      "karisir": []
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Kavram yanılgısı nedir; akrostiş",
+      "metin": "**Kavram yanılgısı**, kişinin doğru sanıp başka becerilerde dayanak yaptığı yanlış kavramdır. Rastgele hatadan farkı şudur: küçük bir uyarıyla fark edilmez, birey önce kendini savunur ve ikna olmazsa bildiğinden vazgeçmez. Daha çok kişisel deneyimlerle oluşur, bilimsel gerçeğe aykırıdır ve anlamlı öğrenmeyi engeller.\nOrtak özellikleri: bir yanılgı çok kişide bulunabilir; alternatif inanışlar yaratabilir; geleneksel yöntemlerle ortadan kaldırılamayacak kadar ısrarcıdır; bazıları çok eski deneyimlere dayanır; kaynakları genetik temeller, yaşanan deneyimler ve okul öğretimleridir. Öğrenciler okula boş beyinle gelmez; yanılgılar kişisel algı biçimine göre geliştiği için gidermesi zordur.\n**Akrostiş** ise sözcüklerin baş harflerini alt alta dizerek kavram ya da cümle kurma tekniğidir (örnek KEBAB: programlı öğretimin ilkeleri).",
+      "uyari": "Kavram yanılgısı = ısrarla savunulan yanlış kavram; rastgele hata = uyarıyla düzelen yanlış."
+    },
+    {
+      "baslik": "Tespit, giderme ve ikisinde birden kullanılan teknikler",
+      "metin": "Kitap üç ayrı liste verir ve sınav bunları sorar. Tabloyu satır satır oku; hem tespit hem giderme sütunundaki beş teknik hem tespit hem giderme listesinde bulunur.",
+      "tablo": {
+        "basliklar": [
+          "Sıra",
+          "Yalnız tespit (listeye göre)",
+          "Giderme listesi",
+          "Hem tespit hem giderme (5)"
+        ],
+        "satirlar": [
+          [
+            "1",
+            "Kavram haritası",
+            "Kavram haritası",
+            "Kavram haritası"
+          ],
+          [
+            "2",
+            "Görüşme",
+            "Tezkip (çürütme) metinleri",
+            "Kavram karikatürü"
+          ],
+          [
+            "3",
+            "Vee diyagramı",
+            "Analoji (benzetim)",
+            "Yapılandırılmış grid"
+          ],
+          [
+            "4",
+            "Tanılayıcı dallandırılmış ağaç (TDA)",
+            "Kelime ilişkilendirme testi",
+            "Vee diyagramı"
+          ],
+          [
+            "5",
+            "İki aşamalı (üç aşamalı) teşhis testi",
+            "Tartışma / soru-cevap",
+            "Kavramsal değişim metinleri"
+          ],
+          [
+            "6",
+            "Tahmin-Gözlem-Açıklama (TGA)",
+            "Kavramsal değişim metinleri",
+            ""
+          ],
+          [
+            "7",
+            "Mülakat",
+            "Anlam çözümleme tablosu",
+            ""
+          ],
+          [
+            "8",
+            "Tahlil çizgileri",
+            "Vee diyagramı - I diyagramı",
+            ""
+          ],
+          [
+            "9",
+            "Teşhis testleri",
+            "Kavram karikatürü",
+            ""
+          ],
+          [
+            "10",
+            "Zihin haritası",
+            "Kavram ağı",
+            ""
+          ],
+          [
+            "11",
+            "Kavram karikatürü",
+            "Resim-grafik kullanma",
+            ""
+          ],
+          [
+            "12",
+            "Kavramsal değişim metinleri",
+            "Metin oluşturma ve inceleme",
+            ""
+          ],
+          [
+            "13",
+            "Yapılandırılmış grid",
+            "Yapılandırılmış grid",
+            ""
+          ]
+        ]
+      },
+      "uyari": "Kitap listede \"Tezkip\", bir soru şıkkında \"Tekzip\" yazar; ikisi de çürütme metni demektir (yazım tutarsızlığı kitaptan). Tespit listesinde 13, giderme listesinde 13 teknik var. Yalnız tespitte olup gidermede olmayanlar: görüşme, TDA, teşhis testleri, TGA, mülakat, tahlil çizgileri, zihin haritası; yalnız gidermede olanlar: tezkip metinleri, analoji, kelime ilişkilendirme testi, tartışma/soru-cevap, anlam çözümleme tablosu, kavram ağı, resim-grafik, metin oluşturma."
+    },
+    {
+      "baslik": "Kavramsal değişim, karikatür, kavram ağı, TGA",
+      "metin": "**Kavramsal değişim metinleri**: Piaget'nin özümseme, düzenleme (yeniden düzenleme) ve denge ilkelerine dayanır. Metinde önce öğrencilerdeki yanılgı belirtilir, sonra bunların yetersizliği açıklama ve örneklerle gösterilir. Öğrencinin kendi düşünceleriyle bilimsel içerik arasındaki uyumsuzluğu görmesini sağlar. Sonuç yalnız yanılgının silinmesi değil, dünyaya bakışın düzeltilmesidir (Duit).\n**Kavram karikatürleri**: günlük hayattan bir olay, konuşma balonlarıyla karşıt görüşler, öğrenciler tartışır ve bilgisini sorgular. Amaç tartışma, ilgi çekme, soru sorma, yanılgıyı tespit ve giderme; katılımı ve motivasyonu artırır.\n**Kavram ağı (semantik ağ)**: en geniş kavram ortada, kapsamındaki kavramlar yakınlığa göre gruplanır; ön bilgiyi harekete geçirir, yazılı metni anlamaya yardım eder, ünite öncesi, sırası ve sonunda kullanılır.\n**TGA**: 1) Tahmin: olay hakkında nedeniyle birlikte tahmin, açık uçlu sorular seçenekli sorulara göre tercih edilir. 2) Gözlem: olay kolay gözlenebilir ve zihinde çelişki doğurabilir olmalı. 3) Açıklama: tahmin-gözlem çelişkisi giderilir.",
+      "uyari": "Kavram haritası ile kavram ağı aynı şey değildir; haritada oklarla bağlantılı ilişkiler, ağda merkezdeki kavramın kapsamı gruplanır. Kitap haritayı hem tespit hem giderme listesine koyar."
+    },
+    {
+      "baslik": "Anlam çözümleme, V, Venn ve balık kılçığı",
+      "metin": "**Anlam çözümleme tablosu**: konu seçilir, tahtaya yazılır, ilk sütuna kavramlar, başlık satırına özellikler yazılır, uyuşan kesişime X konur. Hücre içeriği kitapta kesin okunamadığından bilinmesi gerekmez; yapı ve kullanım amacı bilinir.\n**V (Vee) diyagramı**: Ausubel'in anlamlı öğrenmesi bağlamında kavram haritasıyla birlikte önemlidir; yanılgıyı belirler ve giderir, öğretim tekniği ve değerlendirme aracıdır. Sol kolu planlama (konunun önemi, kuram, kavramsal temel, yöntem), ucu uygulama, sağ kolu değerlendirme (veriler, sonuçlar, bilgi kazanımları, neye yarar), üstünde ana soru bulunur. Hazırlama 6 basamaktır.\n**Venn diyagramı** (John Venn): benzer yanlar kümelerin kesişimine, farklı yanlar dış bölgelere yazılır; sınıflama ve karşılaştırmayı geliştirir.\n**Balık kılçığı** (Ishikawa; neden-sonuç): sorunun nedenleri ve alt nedenleri \"Bu neden oluştu?\" sorusuyla çıkarılır; 4 aşama vardır (problemi tanımlama, neden üretme, yapılandırılmış beyin fırtınası 6-5-3, diyagramı oluşturma). Çözüm üretmeyi sağlamaz; toplumsal sorunların çözümünde kullanılmaz.",
+      "tablo": {
+        "basliklar": [
+          "Teknik",
+          "Ayırt edici nokta"
+        ],
+        "satirlar": [
+          [
+            "Anlam çözümleme tablosu",
+            "İki boyutlu tablo; kavram satırı, özellik sütunu, kesişimde X"
+          ],
+          [
+            "V diyagramı",
+            "İki kol (planlama-değerlendirme), ana soru; yanılgıyı belirler ve giderir"
+          ],
+          [
+            "Venn diyagramı",
+            "Benzer yanlar kesişimde, farklı yanlar dış bölgede"
+          ],
+          [
+            "Balık kılçığı",
+            "Nedenleri ve alt nedenleri çıkarır; çözüm üretmez"
+          ]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Hangisi kavram yanılgılarının hem tespitinde hem gidermesinde kullanılır: kavram karikatürü mü, TGA mı?",
+      "adimlar": [
+        "Hem tespit hem giderme listesine bak: kavram haritası, kavram karikatürü, yapılandırılmış grid, Vee diyagramı, kavramsal değişim metinleri.",
+        "TGA bu beş içinde yok; yalnız tespit listesinde."
+      ],
+      "cevap": "Kavram karikatürü"
+    },
+    {
+      "soru": "Bir sorunun olası nedenleri ve alt nedenleri 'Bu neden oluştu?' sorusuyla çıkarılacaktır. Hangi teknik kullanılır, çözüm üretilir mi?",
+      "adimlar": [
+        "Neden-sonuç ilişkisini ayrıntılı çıkaran teknik balık kılçığıdır (Ishikawa).",
+        "Kitaba göre bu teknik çözüm üretmeyi sağlamaz, yalnız nedenleri düzenler."
+      ],
+      "cevap": "Balık kılçığı diyagramı; çözüm üretmez"
+    }
+  ],
+  "ipuclari": [
+    "Liste sorusunda önce 'hem tespit hem giderme' beşlisini hatırla; şıklardan biri bu beşliden değilse diğer listelere bak.",
+    "'Konuşma balonları, günlük olay, karşıt görüş' = kavram karikatürü; 'tahmin, gözlem, açıklama' = TGA; 'kesişim' = Venn; 'Ishikawa/neden-sonuç' = balık kılçığı; 'sütun-satır X' = anlam çözümleme."
+  ],
+  "yanilgilar": [
+    {
+      "id": "tespit-giderme-karisikligi",
+      "ad": "Tespit ve giderme listelerini karıştırmak",
+      "neden": "Üç liste de 13-13-5 madde içerir ve çoğu ortak teknik tekrar eder.",
+      "hatirlatma": "Hem tespit hem giderme: kavram haritası, karikatür, grid, Vee, kavramsal değişim metinleri. TGA, zihin haritası, görüşme yalnız tespitte; analoji, kavram ağı, tezkip metinleri yalnız gidermede.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "tespit-giderme",
+        "kavram-karikaturu"
+      ]
+    },
+    {
+      "id": "teknik-adi-karisikligi",
+      "ad": "Harita, ağ ve diyagram türlerini birbirine karıştırmak",
+      "neden": "Kavram haritası, kavram ağı, zihin haritası, V, Venn ve balık kılçığı görsel şemalardır ve adları birbirine benzer.",
+      "hatirlatma": "Ağ: merkezde geniş kavram ve gruplama; Vee: iki kollu planlama-değerlendirme; Venn: kesişim; balık kılçığı: nedenler; anlam çözümleme: X'li tablo.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "kavram-agi",
+        "diyagramlar",
+        "anlam-cozumleme"
+      ]
+    },
+    {
+      "id": "hata-yanilgi-karisikligi",
+      "ad": "Kavram yanılgısını rastgele hata saymak",
+      "neden": "Günlük dilde yanlış bilgi ile yanılgı aynı görülür.",
+      "hatirlatma": "Yanılgı doğru sanılır, ısrarla savunulur ve uyarıyla kolay düzelmez; rastgele hata uyarıyla düzelir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "kavram-yanilgisi",
+        "kavramsal-degisim"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt11-al-1",
+      "rol": "alistirma",
+      "altKavram": "tespit-giderme",
+      "soru": "Aşağıdakilerden hangisi kavram yanılgılarının hem tespit edilmesinde hem de giderilmesinde kullanılır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 361,
+        "pdfSayfa": 356
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap örnek sorusu (basılı 361), cevap A. Şık D'deki 'Tekzip' yazımı kitaptaki 'Tezkip' ile aynı teknik; yazım tutarsızlığı kitaptan."
+      },
+      "secenekler": [
+        {
+          "metin": "Kavram karikatürleri"
+        },
+        {
+          "metin": "TGA (Tahmin-Gözlem-Açıklama)",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "İki aşamalı teşhis testleri",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Tekzip (çürütme) metinleri",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Kavram ağı",
+          "yanilgi": "tespit-giderme-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Hem tespit hem giderme listesindeki beş teknikten biri kavram karikatürüdür.",
+        "TGA ve iki aşamalı teşhis testi yalnız tespit; çürütme metinleri ve kavram ağı yalnız giderme listesindedir."
+      ]
+    },
+    {
+      "id": "oyt11-al-2",
+      "rol": "alistirma",
+      "altKavram": "anlam-cozumleme",
+      "soru": "[Şekil: satırlarda kuşlar (Şahin, Tavuk, Akbaba, Penguen, Papağan, Balıkçıl, Leylek, Yaban Ördeği, Dev Kuş, Güvercin), sütunlarda özellikler (Türleri vardır, Uçar, Yüzer, Etçil, Yırtıcı vb.) olan işaretli bir matris/tablo] Bir öğretmenin dersinde kullandığı yukarıdaki görsel aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-EOT T5",
+        "soruNo": 1,
+        "basiliSayfa": 100,
+        "pdfSayfa": 98
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "AÇT"
+        },
+        {
+          "metin": "KİT",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Grid",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "TDA",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Zihin haritası",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Satırda varlıklar, sütunda özellikler, uyuşan kesişimde işaret bulunan iki boyutlu tablo anlam çözümleme tablosudur (AÇT)."
+      ]
+    },
+    {
+      "id": "oyt11-al-3",
+      "rol": "alistirma",
+      "altKavram": "diyagramlar",
+      "soru": "Belirli bir sorunun ya da durumun olası nedenlerini belirlemek için kullanılan, çalışma grubunun sorunun içeriğine odaklanmasını sağlayan ve ayrıntılı neden–sonuç ilişkisi çıkarmayı hedefleyen bir uygulamadır. Uygulama öncesi sorun ifadesi bir kutucuğun içine yazılır. Temel nedenler yazıldıktan sonra her biri için \"Bu neden oluştu?\" sorusu sorulur ve yanıtlar ana nedenlerin alt nedenleri olarak yapılandırılır. Yukarıda açıklanan uygulama aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 367,
+        "pdfSayfa": 362
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap örnek sorusu; cevap kitapta verilmiş ve anlatımla uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Neden–sonuç ilişkisi kurma",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Balık kılçığı diyagramı"
+        },
+        {
+          "metin": "Güç alanı analizi",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Adım adım sorun çözme",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Fikir taraması",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Sorunun nedenlerini ve alt nedenlerini 'Bu neden oluştu?' sorusuyla çıkaran teknik balık kılçığı (Ishikawa) diyagramıdır."
+      ]
+    },
+    {
+      "id": "oyt11-al-4",
+      "rol": "alistirma",
+      "altKavram": "tespit-giderme",
+      "soru": "Kavram haritaları öğretim sürecinde anlamlı öğrenmeye katkı sağlayan öğretim materyalleridir. Aşağıda verilen özelliklerden hangisi kavram haritalarıyla ilgili yanlış bir ifadedir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-EOT T5",
+        "soruNo": 5,
+        "basiliSayfa": 101,
+        "pdfSayfa": 99
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Kavramlar arası ilişkileri gösteren iki boyutlu şemalardır.",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Kavram yanılgılarının belirlenmesinde kullanılır ancak giderilmesinde kullanılmaz."
+        },
+        {
+          "metin": "Her öğretim kademesinde kullanılabilir.",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Derslerin giriş, gelişme ve sonuç aşamalarında kullanılabilir.",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Konunun bütün olarak görülmesini sağlar.",
+          "yanilgi": "tespit-giderme-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kavram haritası hem tespit hem giderme listesindedir; 'yalnız tespit' ifadesi yanlıştır."
+      ]
+    },
+    {
+      "id": "oyt11-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "kavram-agi",
+      "soru": "Sunuş yoluyla öğretim stratejisini uygulayan bir öğretmen derslerinde konuları kavram haritalarını kullanarak açıklamaktadır. Öğretmenin sunuş yoluyla öğretim stratejisinde kavram haritalarını kullanmasının TEMEL amacı aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 19,
+        "basiliSayfa": 382,
+        "pdfSayfa": 377
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap KT3 cevap şeridi: B. Anlatımdaki 'kavram haritası + Vee diyagramı anlamlı öğrenme için önemli' ifadesiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Konuyla ilgili örnek verme",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Anlamlı öğrenmeleri gerçekleştirme"
+        },
+        {
+          "metin": "Konunun önemli noktalarını vurgulama",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Bilgilerin daha kolay ezberlenmesini sağlama",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Keşif duygusunu destekleme",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Ausubel'in sunuş yoluyla anlamlı öğrenme anlayışında kavram haritası ve Vee diyagramı anlamlı öğrenmeyi sağlamak için kullanılır; ezber değil, bilgiler arası ilişkiyi kurmak amaçtır."
+      ]
+    },
+    {
+      "id": "oyt11-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "tga",
+      "soru": "Tahmin-Gözlem-Açıklama (TGA) yönteminin uygulanışıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 363,
+        "pdfSayfa": 358
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "Gözlem aşamasında olay, zihinde çelişki doğurabilecek nitelikte seçilir."
+        },
+        {
+          "metin": "Tahmin aşamasında yalnız seçenekli sorular kullanılması önerilir.",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Açıklama aşamasında tahminler kesin doğru kabul edilip kaydedilir.",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Yanılgıları gidermeye yarar, tespit için kullanılmaz.",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Tahmin nedeni belirtilmeden yapılır.",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Gözlem aşamasındaki olay kolay gözlenebilir ve zihinde çelişki doğurabilir olmalıdır.",
+        "Tahmin nedeniyle birlikte, tercihen açık uçlu sorularla alınır; açıklamada tahmin-gözlem çelişkisi giderilir; TGA yanılgı tespit listesindedir."
+      ]
+    },
+    {
+      "id": "oyt11-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "diyagramlar",
+      "soru": "Balık kılçığı diyagramıyla ilgili aşağıdakilerden hangisi söylenemez?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 366,
+        "pdfSayfa": 361
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "Olası nedenler ile sonuçlar arasındaki ilişkiyi gösterir.",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Ana nedenler ve alt nedenler birlikte düzenlenir.",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Öğrencilerin problemlere çözüm üretmesini sağlar."
+        },
+        {
+          "metin": "Ishikawa tarafından geliştirilmiştir.",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Nesnel düşünme ve farklı görüşlere açıklığı destekler.",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Balık kılçığı nedenleri ve ilişkileri düzenler; çözüm üretmeyi sağlamaz. Bu nedenle çözüm üretme ifadesi söylenemez."
+      ]
+    },
+    {
+      "id": "oyt11-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "tespit-giderme",
+      "soru": "Aşağıdaki tekniklerden hangisi kavram yanılgılarının yalnızca giderilmesinde kullanılan teknikler arasında yer alır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 360,
+        "pdfSayfa": 355
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "Analoji (benzetim)"
+        },
+        {
+          "metin": "Zihin haritası",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Kavram karikatürü",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Tahmin-Gözlem-Açıklama",
+          "yanilgi": "tespit-giderme-karisikligi"
+        },
+        {
+          "metin": "Yapılandırılmış grid",
+          "yanilgi": "tespit-giderme-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Analoji yalnız giderme listesindedir. Zihin haritası ve TGA yalnız tespit; kavram karikatürü ve yapılandırılmış grid hem tespit hem giderme listesindedir."
+      ]
+    },
+    {
+      "id": "oyt11-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "kavram-agi",
+      "soru": "Kavram haritasının zihin haritasından farklarını öğrencilerine öğretmek isteyen bir öğretmen aşağıdakilerden hangisini söylerse öğrencilerin kafasını iyice karıştırır?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-EOT T4",
+        "soruNo": 6,
+        "basiliSayfa": 98,
+        "pdfSayfa": 96
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı C; kitap notu B ile çelişiyor."
+      },
+      "secenekler": [
+        {
+          "metin": "Kavram haritası nesnel, zihin haritası özneldir.",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Kavram haritasında yaratıcılık yoktur, zihin haritasında vardır.",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "İki haritada da kavramlar arası ilişki kurulup üzerine bağlantı sözcükleri yazılabilir."
+        },
+        {
+          "metin": "Global düşünceyi iki haritada da görmek mümkündür.",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "İki harita da kuantum öğrenmeye katkı sağlar.",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "SB anahtarındaki seçenek ile kitap notlarının işaret ettiği kavram çelişmektedir. Soru doğrulanmadığı için anahtara dokunulmadı."
+      ],
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "SB anahtarı ile kitap çelişiyor / dayanak dolaylı: SB anahtarı C, kitap notları B'yi destekliyor (kavram haritası öğrenci haritaları yaratıcılığı geliştirir). Anahtara dokunulmadı."
+    }
+  ]
+}

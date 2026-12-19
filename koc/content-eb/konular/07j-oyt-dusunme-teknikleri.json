@@ -1,0 +1,615 @@
+{
+  "id": "oyt-dusunme-teknikleri",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 10,
+  "ad": "Düşünme Teknikleri: Altı Şapkalı ve Altı Ayakkabılı Düşünme, Zihin ve Kavram Haritaları",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "Edward de Bono'nun lateral düşünme yaklaşımında iki teknik vardır: altı şapkalı düşünme (düşünce, duygu ve bilgilerin paylaşımı; bireye \"nasıl düşüneceği\" öğretilir) ve altı uygulama ayakkabısı (uygulamaların paylaşımı).\nŞapkalar renk–işlev eşleşmesiyle ezberlenir: beyaz yansız veri, kırmızı duygu, siyah olumsuzluk, sarı iyimserlik, yeşil yenilik, mavi çok yönlü süreç değerlendirmesi.\nGlobal düşünme yaklaşımında öğrenilecek bilgi haritalaştırılır: Buzan'ın zihin haritası çağrışımlarla, Novak'ın kavram haritası kavramları ve aralarındaki ilişkileri oklarla gösterir.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "354-360",
+      "pdfSayfa": "349-355"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "lateral-dusunme",
+      "ad": "Lateral düşünme yaklaşımı (de Bono)",
+      "tanim": "Yaratıcı düşünmeyi bir beceri olarak geliştirmek için düşüncenin sistematikleştirildiği yaklaşımdır. İki tekniği vardır: altı şapkalı düşünme ve altı uygulama ayakkabısı.",
+      "karisir": [
+        "global-dusunme"
+      ]
+    },
+    {
+      "id": "alti-sapka",
+      "ad": "Altı şapkalı düşünme",
+      "tanim": "Farklı renkte altı şapkanın simgelediği bakışlarla bir konuyu sırayla ele alan grup tartışması tekniğidir. Düşünme öğretiminde kullanılır; bireye nasıl düşüneceğini öğretir, çok yönlü ve eleştirel düşünmeyi, yaratıcılığı, empatiyi geliştirir.",
+      "karisir": [
+        "alti-ayakkabi"
+      ]
+    },
+    {
+      "id": "alti-ayakkabi",
+      "ad": "Altı uygulama ayakkabısı",
+      "tanim": "Farklı durumlarda nasıl davranılacağını (uygulamaların paylaşımını) öğreten, altı renkli ayakkabıya dayalı tekniktir. Bir durumda çoğu kez en az iki uygulama gerekir; bu yüzden ayağa iki farklı ayakkabı giydirilebilir.",
+      "karisir": [
+        "alti-sapka"
+      ]
+    },
+    {
+      "id": "global-dusunme",
+      "ad": "Global düşünme yaklaşımı",
+      "tanim": "Öğrenmeyi kolaylaştırmak için öğrenilecek bilgilerin haritalaştırıldığı yaklaşımdır; iki harita türü vardır: zihin haritaları ve kavram haritaları.",
+      "karisir": [
+        "lateral-dusunme"
+      ]
+    },
+    {
+      "id": "zihin-haritasi",
+      "ad": "Zihin haritası (Buzan)",
+      "tanim": "Bir kavramın beyinde çağrıştırdığı her şeyin hayal edilip ilişkilendirildiği, merkezden dallanan renkli ve görsel imgeli düzenleme aracıdır. Sıra: kavramı belirle, hayal gücünü kullanıp hayalleri yaz, ilişkileri belirle ve yaz.",
+      "karisir": [
+        "kavram-haritasi"
+      ]
+    },
+    {
+      "id": "kavram-haritasi",
+      "ad": "Kavram haritası (Novak)",
+      "tanim": "Ana kavramın çember veya kutucuk içine yazıldığı, diğer önemli kavramların yeni çember/kutucuklara yazılıp aralarındaki ilişkilerin oklarla bağlanarak ok üzerine yazıldığı haritadır.",
+      "karisir": [
+        "zihin-haritasi"
+      ]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Lateral düşünme ve altı şapkalı düşünme",
+      "metin": "**Edward de Bono**, öğrencilerde yaratıcı düşünmeyi bir beceri olarak geliştirmek için düşünceyi sistematikleştiren iki teknik önerir: **altı şapkalı düşünme** ve **altı uygulama ayakkabısı**. Bu iki teknik **lateral düşünme yaklaşımı** başlığı altındadır.\nAltı şapkalı düşünme, **üst düzey düşünme becerilerini geliştirmede kullanılan bir grup tartışması tekniğidir**. Bireylere **\"nasıl düşünecekleri\" öğretilir**. Öğrenciler sırayla kartondan şapkalar takarak görüşlerini söyler. Şapkalar düşüncelerin ayrıştırılması için kullanılan sembollerdir; renk değiştikçe o rengin simgelediği düşünce sırayla aktarılır. Böylece tartışmada daldan dala atlama ve zaman kaybı azalır, karar süreci hızlanır.\nSağladıkları: eleştirel ve çok yönlü düşünme, yaratıcılık, analitik düşünce, empati. Öğrenci bir olayın tek yönünün değil birçok yönünün olduğunu görür. Örnek kullanım: bilgisayar destekli öğretim ya da Türkiye'nin AB'ye girme çabası hakkında farklı görüşleri ortaya çıkarmak.",
+      "uyari": "Altı şapkalı düşünme bir \"tartışma\", \"soru-cevap\" ya da \"benzetim\" değildir; soruda \"farklı görüşleri/yönleri ortaya çıkarma, nasıl düşüneceğini öğretme, renkli şapkalar\" geçiyorsa teknik altı şapkadır."
+    },
+    {
+      "baslik": "Şapka renk–işlev eşleşmeleri",
+      "metin": "Şapkaların her biri bir düşünme türüdür. Renk ile simgesini birlikte hatırlayın.",
+      "tablo": {
+        "basliklar": [
+          "Şapka",
+          "Simge",
+          "Düşünme türü / işlev"
+        ],
+        "satirlar": [
+          [
+            "Beyaz",
+            "Bilim adamı (boş sayfa)",
+            "Tarafsız, objektif düşünür; bilgi ve raporlara dayanır; somut bilimsel verileri sınıfa getirir ve sunar; yansızlığın simgesi."
+          ],
+          [
+            "Kırmızı",
+            "Duygusal (ateş)",
+            "Duygusal düşünür; bilimsel dayanağa değil sezgi, fikir ve duygulara göre karar verir; kalbin simgesi; şiir, resim, şarkı, drama sunabilir."
+          ],
+          [
+            "Siyah",
+            "Eleştirel (yargıç görünümlü)",
+            "Kötümser düşünür; olumsuz görüşleri, eleştirileri ve çıkacak problemleri ortaya koyar; yıkımları, olumsuz sonuçları ele alır; karamsarlığın simgesi."
+          ],
+          [
+            "Sarı",
+            "İyimser (güneş)",
+            "İyimser düşünür; olumlu düşünceler ortaya koyar; yararlarını örneklerle açıklar; iyimserliğin simgesi."
+          ],
+          [
+            "Yeşil",
+            "Yaratıcı (bitki)",
+            "Yenilikçi düşünür; alternatifler ve yeni yaklaşımlar araştırır; diğer dört grubun dışına bakıp yeni, özgün çözümler üretir; tohumun filizlenmesinin, yeniliğin simgesi."
+          ],
+          [
+            "Mavi",
+            "Çok yönlü düşünme (gökyüzü)",
+            "Serinkanlı düşünür; tüm süreci gözden geçirir, olaya tüm yönleriyle bakar; diğer boyutları da dikkate alarak başka yönlerden de bakabilir; gökyüzünün simgesi."
+          ]
+        ]
+      },
+      "ornek": "Sanayileşme senaryosunda beyaz şapka son on yıldaki gelişme ve güçlükleri veriyle, kırmızı şapka sanayileşmenin insan yaşamını nasıl etkilediğini duygusal yaşantı olarak, siyah şapka insan ve doğal yaşamdaki yıkımları, sarı şapka insana, topluma ve doğaya yararlarını anlatır."
+    },
+    {
+      "baslik": "Altı uygulama ayakkabısı",
+      "metin": "Şapkalar **duygu, düşünce ve bilgilerin paylaşımı** içindir; ayakkabılar ise **uygulamaların paylaşımı** içindir. Teknik, öğrenciye farklı durumlarda nasıl davranılması gerektiğini öğretir ve farklı durumlara uyumu kolaylaştırır. Bir olay ya da problem durumunda öğrencilerden uygulama sürecini ayakkabı renklerine göre açıklamaları istenir.",
+      "tablo": {
+        "basliklar": [
+          "Ayakkabı (renk)",
+          "İşlev"
+        ],
+        "satirlar": [
+          [
+            "Lacivert (resmi ayakkabı)",
+            "Rutini (prosedürü) uygula"
+          ],
+          [
+            "Gri (spor ayakkabı)",
+            "Bilgi topla ve kullan; araştırma yap, delil topla"
+          ],
+          [
+            "Kahverengi (yürüyüş ayakkabısı)",
+            "İnisiyatiflerden ve esneklikten yararlan"
+          ],
+          [
+            "Turuncu (lastik çizme)",
+            "Tehlikeyi azalt; acil müdahale et, güvenliği sağla"
+          ],
+          [
+            "Pembe (ev terliği)",
+            "İnsanları koru; hassas davran"
+          ],
+          [
+            "Mor (binici çizmesi)",
+            "Rolünün gereklerine göre hareket et"
+          ]
+        ]
+      },
+      "uyari": "Şapkada her seferinde giyilen şapkaya göre davranılır; oysa karşılaşılan durumlar çoğu kez en az iki tür uygulama gerektirir. En iyisi ayağa farklı iki ayakkabı giydirmektir (örn. lacivert resmi ayakkabı ile pembe ev terliği; gri spor ayakkabı ile kahverengi yürüyüş ayakkabısı).",
+      "ornek": "Dersinde sözünü sürekli kesen öğrenciye tepki vermek için kahverengi yürüyüş ayakkabısı giyilir (kitap örneği)."
+    },
+    {
+      "baslik": "Global düşünme: zihin haritası ve kavram haritası",
+      "metin": "Global düşünme yaklaşımının temeli, öğrenilecek bilgilerin **haritalaştırılması**dır. İki tür harita vardır.\n**Zihin haritası (T. Buzan):** düşünceler arası ilişkileri gösterir. Önce kavram belirlenir, sonra kavramın akla getirdiği her şey hayal edilip yazılır, sonra ilişkiler belirlenip yazılır. Not alma, hedef oluşturma, toplantı/sunum ve rapor hazırlamada kullanılır. Beyaz kağıda renkli kalemlerle çizilir; sıra, renk, boyut ve görsel imge içerir; yaratıcı düşünceyi ortaya çıkarır. En önemli nokta başlamadan önce ön yargılardan arınmaktır. Konu başlığı kağıdın merkezine büyük harflerle yazılır, ana başlıklar merkezden çıkan kalın dallara, ayrıntılar ince dallara konur. Yararları: zaman kazandırır, hatırlamayı artırır, daha önce fark edilmeyen ilişkileri görünür kılar, kavramsal gelişimi tespit eder, kavram yanılgılarını belirler, ön öğrenmeleri yeni öğrenmelerle ilişkilendirir.\n**Kavram haritası (J. D. Novak):** önce konuyla ilgili ana kavramlar düşünülür, temel kavram sayfanın başına/ortasına çember veya kutucuk içinde yazılır, diğer kavramlar yeni çember/kutucuklara yazılır ve kavramlar arasındaki ilişkiler oklarla bağlanıp aralarına yazılır. Yararları: ana ve alt kavram ilişkilerini açık gösterir, tek sayfada temel bilgiyi sunar, karmaşık ilişkileri ve çelişkileri gösterir, özetlemeye ve sınava hazırlanmaya yardım eder, yaratıcılığı geliştirir. Öğretimin her basamağında (giriş, etkinlikler, değerlendirme) kullanılabilir.",
+      "tablo": {
+        "basliklar": [
+          "Özellik",
+          "Zihin haritası",
+          "Kavram haritası"
+        ],
+        "satirlar": [
+          [
+            "Geliştiren",
+            "T. Buzan",
+            "J. D. Novak"
+          ],
+          [
+            "Çıkış noktası",
+            "Merkez kavramın akla getirdikleri (çağrışım, hayal gücü)",
+            "Ana kavramlar ve aralarındaki ilişkiler"
+          ],
+          [
+            "Gösterim",
+            "Merkezden kalın ve ince dallar, renk, sembol, görsel imge",
+            "Çember/kutucuk içinde kavramlar; ilişkiler oklarla bağlanıp ok üzerine yazılır"
+          ],
+          [
+            "Öne çıkan yön",
+            "Yaratıcı düşünce, hatırlama, not alma",
+            "Ana-alt kavram ilişkileri, özetleme, bilgiyi tek sayfada görme"
+          ]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğrenci tartışmada yalnızca duygularına ve sezgilerine dayanarak görüş bildirmektedir. Hangi şapkayı takmıştır?",
+      "adimlar": [
+        "Bilimsel dayanak yok, sezgi ve duygu var; yani veri değil duygu temelli düşünce.",
+        "Duygu/sezgi, kalbin simgesi olan kırmızı şapkayla eşleşir."
+      ],
+      "cevap": "Kırmızı şapka"
+    },
+    {
+      "soru": "Bir öğretmen öğrencilerinden bir sorunun ortasına yazılan kavramın akla getirdiklerini söylemelerini ve bunları dallanan renkli bir şemada ilişkilendirmelerini ister. Hangi araçtır?",
+      "adimlar": [
+        "Kavram merkezde, çağrışımlar hayal gücüyle dallanıyor; ilişkiler çağrışıma dayanıyor.",
+        "Oklu ilişki sözcükleri ve ana-alt kavram hiyerarşisi vurgulanmıyor; bu Buzan'ın zihin haritasıdır."
+      ],
+      "cevap": "Zihin haritası"
+    }
+  ],
+  "ipuclari": [
+    "Şapka = düşünce/duygu/bilgi paylaşımı (nasıl düşünüleceği); ayakkabı = uygulama paylaşımı (nasıl davranılacağı). İkisi de de Bono'nundur ve lateral düşünme yaklaşımı altındadır.",
+    "Renk anahtarları: beyaz yansız veri, kırmızı kalp/duygu, siyah karamsarlık, sarı iyimserlik, yeşil yenilik, mavi tüm süreç/çok yönlülük.",
+    "Çağrışım, hayal gücü, merkezden dallar = zihin haritası (Buzan); çember/kutucuk ve oklarla ilişki yazma = kavram haritası (Novak)."
+  ],
+  "yanilgilar": [
+    {
+      "id": "sapka-ayakkabi-karisikligi",
+      "ad": "Şapka ile ayakkabıyı karıştırmak",
+      "neden": "İkisi de de Bono'nun renkli altılı tekniğidir.",
+      "hatirlatma": "Şapka düşünce, duygu ve bilgilerin paylaşımı; ayakkabı uygulamaların paylaşımıdır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "alti-sapka",
+        "alti-ayakkabi"
+      ]
+    },
+    {
+      "id": "sapka-renk-karisikligi",
+      "ad": "Şapka renklerini işlevleriyle karıştırmak",
+      "neden": "Beyaz–kırmızı (veri/duygu), siyah–sarı (olumsuz/olumlu) ve yeşil–mavi (yenilik/süreç) birbirine karışır.",
+      "hatirlatma": "Beyaz yansız veri, kırmızı duygu, siyah olumsuzluk, sarı iyimserlik, yeşil yenilik, mavi tüm süreci gözden geçirme.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "alti-sapka"
+      ]
+    },
+    {
+      "id": "ayakkabi-islev-karisikligi",
+      "ad": "Ayakkabı renklerinin işlevlerini karıştırmak",
+      "neden": "Altı ayakkabının işlevleri benzer günlük davranışlara benzer.",
+      "hatirlatma": "Lacivert rutin, gri bilgi/delil, kahverengi esneklik, turuncu tehlike/güvenlik, pembe insanları koruma, mor rol gereği.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "alti-ayakkabi"
+      ]
+    },
+    {
+      "id": "harita-turu-karisikligi",
+      "ad": "Zihin haritasını kavram haritasıyla karıştırmak",
+      "neden": "İkisi de global düşünmede bilginin haritalaştırılmasıdır.",
+      "hatirlatma": "Çağrışım/hayal gücü ve dallanan görsel düzen = zihin haritası (Buzan); kavramlar çember/kutucukta, ilişkiler oklarla = kavram haritası (Novak).",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "zihin-haritasi",
+        "kavram-haritasi"
+      ]
+    },
+    {
+      "id": "teknik-adi-karisikligi",
+      "ad": "Düşünme tekniğini başka yöntem/teknikle karıştırmak",
+      "neden": "Farklı görüşlerin ortaya çıkması tartışma, soru-cevap ya da yaratıcı dramayla da ilişkilendirilir.",
+      "hatirlatma": "Farklı yönleri renkli şapkalarla sistemli ortaya çıkarma = altı şapka; çağrışım haritası = zihin haritası.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "alti-sapka",
+        "zihin-haritasi"
+      ]
+    },
+    {
+      "id": "harita-kullanim-dar-sanma",
+      "ad": "Kavram haritasının kullanım alanını dar sanmak",
+      "neden": "Haritanın yalnızca özetleme aracı olduğu düşünülür.",
+      "hatirlatma": "Haritalar hazırbulunuşluk, kavram yanılgısı, ünite girişi ve bilgi yapılandırma için kullanılır; tutum ve beceri ölçmek haritanın işi değildir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "kavram-haritasi"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt10-al-1",
+      "rol": "alistirma",
+      "altKavram": "alti-sapka",
+      "soru": "Nükleer santrallerin kurulmasıyla ilgili farklı görüşler vardır. Öğrencilerin bu farklı görüşleri ortaya çıkarmalarını sağlamada öğretmenin kullanacağı EN ETKİLİ yöntem/teknik aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Ö1",
+        "soruNo": 1,
+        "basiliSayfa": 356,
+        "pdfSayfa": 351
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitabın örnek soru çözümü/KT şeridi ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Yaratıcı drama",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Soru-cevap",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Gösteri",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Altı şapka tekniği"
+        },
+        {
+          "metin": "Benzetim",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Bir konuda farklı düşüncelerin sistemli biçimde geliştirilip ifade edilmesi ve bireye nasıl düşüneceğinin öğretilmesi **altı şapkalı düşünme** tekniğinin işlevidir."
+      ]
+    },
+    {
+      "id": "oyt10-al-2",
+      "rol": "alistirma",
+      "altKavram": "alti-sapka",
+      "soru": "Öğrencilerde yaratıcı düşünme becerilerini geliştirmekte kullanılan, eleştirel ve çok yönlü düşünmeyi sağlayan bir tekniktir. Öğretmen bir konu ortaya atar ve her öğrencinin farklı açılardan konuyu değerlendirmesini ister. Yukarıda açıklanan teknik öncelikle aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 8,
+        "basiliSayfa": 376,
+        "pdfSayfa": 371
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KT2 anahtar şeridinde 8. soru C; altı şapkalı düşünme anlatımıyla uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Tartışma",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Soru-cevap",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Altı şapkalı düşünme"
+        },
+        {
+          "metin": "Mikro öğretim",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Konuşma halkası",
+          "yanilgi": "teknik-adi-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Eleştirel ve çok yönlü düşünmeyi, yaratıcılığı sağlayan; konuyu farklı açılardan değerlendirten teknik **altı şapkalı düşünme**dir."
+      ]
+    },
+    {
+      "id": "oyt10-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "alti-sapka",
+      "soru": "Dersinde küresel ısınma konusunu işleyen fen bilgisi öğretmeni İrem Hanım, öğrencilerine altı şapkalı düşünme tekniğine uygun aktiviteler yaptırmıştır. Öğrencilerden biri, küresel ısınmaya bağlı olarak buzulların ne kadar eridiğine dayalı bilimsel veriler söyleyerek açıklama yapmıştır. Buna göre bu öğrencinin ifadeleri aşağıda verilen şapkalardan hangisinin kapsamındadır?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 10,
+        "basiliSayfa": 15,
+        "pdfSayfa": 13
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Beyaz"
+        },
+        {
+          "metin": "Kırmızı",
+          "yanilgi": "sapka-renk-karisikligi"
+        },
+        {
+          "metin": "Siyah",
+          "yanilgi": "sapka-renk-karisikligi"
+        },
+        {
+          "metin": "Yeşil",
+          "yanilgi": "sapka-renk-karisikligi"
+        },
+        {
+          "metin": "Mavi",
+          "yanilgi": "sapka-renk-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bilimsel ve somut verilere dayanan yansız düşünce **beyaz şapkaya** aittir."
+      ]
+    },
+    {
+      "id": "oyt10-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "zihin-haritasi",
+      "soru": "\"Sosyal medya uygulamalarının genç nesil üzerindeki etkileri nelerdir?\" sorusunu tahtaya yazarak dersine başlayan bir öğretmen, öğrencilerinden konuyla ilgili akıllarına ilk geleni söylemelerini ister. Öğrencilerin ürettiği kısa cümle ve kelimeleri, tahtaya yazdığı soru etrafına dairesel bir düzen içerisinde yazar. Daha sonra hep birlikte bu fikirleri değerlendirirler. Öğretmenin süreçte öğrencilerinin hayal güçlerini ve problem çözme becerilerini geliştirmek için aşağıdaki kavram araçlarından hangisini kullandığı söylenebilir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-EOT T6",
+        "soruNo": 5,
+        "basiliSayfa": 103,
+        "pdfSayfa": 101
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Kavram karikatürü",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Tanılayıcı dallanmış ağaç",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Balık kılçığı",
+          "yanilgi": "teknik-adi-karisikligi"
+        },
+        {
+          "metin": "Kavram haritası",
+          "yanilgi": "harita-turu-karisikligi"
+        },
+        {
+          "metin": "Zihin haritası"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Merkez kavramın akla getirdiklerinin hayal gücüyle yazılıp çevresinde düzenlenmesi **zihin haritasının** (Buzan) yapısıdır."
+      ]
+    },
+    {
+      "id": "oyt10-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "kavram-haritasi",
+      "soru": "Kavram haritaları, öğretme-öğrenme sürecinde sadece öğrenenlerin öğrenmelerini kolaylaştırıcı bir araç değil, öğretmenlerin de farklı amaçlarla kullanabilecekleri etkili bir araçtır. Aşağıdakilerin hangisinde öğretmenlerin kavram haritalarını etkin olarak kullanabilecekleri bir durum söz konusu değildir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-EOT T6",
+        "soruNo": 3,
+        "basiliSayfa": 103,
+        "pdfSayfa": 101
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrencilerin bir konuya yönelik tutum ve becerilerini ortaya çıkarmada"
+        },
+        {
+          "metin": "Öğrencilerin konuya hazırbulunuşluk düzeylerini tespit etmede",
+          "yanilgi": "harita-kullanim-dar-sanma"
+        },
+        {
+          "metin": "Öğrencilere öğretilecek yeni bir ünitenin kapsamını tanıtmada",
+          "yanilgi": "harita-kullanim-dar-sanma"
+        },
+        {
+          "metin": "Öğrencilerin bilgiyi nasıl yapılandırdıklarını ortaya çıkarmada",
+          "yanilgi": "harita-kullanim-dar-sanma"
+        },
+        {
+          "metin": "Öğrencilerin kavram yanılgılarını belirlemede",
+          "yanilgi": "harita-kullanim-dar-sanma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Haritalar ön öğrenmeleri/hazırbulunuşluğu, ünite girişini, bilgi yapılandırmayı ve kavram yanılgılarını göstermede kullanılır; tutum ve beceri belirleme bu kullanımlar arasında geçmez."
+      ]
+    },
+    {
+      "id": "oyt10-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "alti-ayakkabi",
+      "soru": "Laboratuvar etkinliğinde bir kaza riski ortaya çıkan öğretmen, öğrencilerin güvenliğini sağlamak için acil müdahale etmek zorunda kalmıştır. De Bono'nun altı uygulama ayakkabısı tekniğine göre öğretmen hangi ayakkabıyı giymiş sayılır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 357,
+        "pdfSayfa": 352
+      },
+      "dogrulama": {
+        "durum": "konuAnlatimiylaDogrulandi",
+        "kaynakSorusu": false,
+        "not": "Ayakkabı renk–işlev tablosuyla doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Lacivert (resmi ayakkabı)",
+          "yanilgi": "ayakkabi-islev-karisikligi"
+        },
+        {
+          "metin": "Gri (spor ayakkabı)",
+          "yanilgi": "ayakkabi-islev-karisikligi"
+        },
+        {
+          "metin": "Kahverengi (yürüyüş ayakkabısı)",
+          "yanilgi": "ayakkabi-islev-karisikligi"
+        },
+        {
+          "metin": "Turuncu (lastik çizme)"
+        },
+        {
+          "metin": "Mor (binici çizmesi)",
+          "yanilgi": "ayakkabi-islev-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Tehlikeyi azaltma, acil müdahale ve güvenliği sağlama işlevi **turuncu lastik çizmeye** aittir."
+      ]
+    },
+    {
+      "id": "oyt10-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "alti-ayakkabi",
+      "soru": "Altı düşünme şapkası ile altı uygulama ayakkabısı tekniği için aşağıdakilerden hangisi doğrudur?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 357,
+        "pdfSayfa": 352
+      },
+      "dogrulama": {
+        "durum": "konuAnlatimiylaDogrulandi",
+        "kaynakSorusu": false,
+        "not": "19.2 uyarı kutusuyla doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Şapka uygulamaların paylaşımında, ayakkabı duygu ve düşüncelerin paylaşımında kullanılır.",
+          "yanilgi": "sapka-ayakkabi-karisikligi"
+        },
+        {
+          "metin": "Şapka duygu, düşünce ve bilgilerin paylaşımında; ayakkabı uygulamaların paylaşımında kullanılır."
+        },
+        {
+          "metin": "İkisi de yalnızca duygu ve düşüncelerin paylaşımında kullanılır.",
+          "yanilgi": "sapka-ayakkabi-karisikligi"
+        },
+        {
+          "metin": "Ayakkabı tekniğinde bir durumda her zaman tek bir ayakkabı giyilmelidir.",
+          "yanilgi": "sapka-ayakkabi-karisikligi"
+        },
+        {
+          "metin": "Şapka tekniği Novak, ayakkabı tekniği Buzan tarafından geliştirilmiştir.",
+          "yanilgi": "harita-turu-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Şapkalar düşünce, duygu ve bilgi; ayakkabılar uygulama paylaşımıdır. Bir durumda çoğunlukla iki ayakkabı giydirilebilir; ikisi de de Bono'nundur."
+      ]
+    },
+    {
+      "id": "oyt10-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "zihin-haritasi",
+      "soru": "Aşağıdakilerden hangisi zihin haritası hazırlamanın üç temel aşamasını doğru sırayla verir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 358,
+        "pdfSayfa": 353
+      },
+      "dogrulama": {
+        "durum": "konuAnlatimiylaDogrulandi",
+        "kaynakSorusu": false,
+        "not": "20.1 üç aşamalı örnekle (Başarı) doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "İlişkileri belirleme, kavramı belirleme, hayal gücünü kullanma",
+          "yanilgi": "harita-turu-karisikligi"
+        },
+        {
+          "metin": "Hayal gücünü kullanma, kavramı belirleme, ilişkileri belirleme",
+          "yanilgi": "harita-turu-karisikligi"
+        },
+        {
+          "metin": "Kavramı belirleme, hayal gücünü kullanıp hayalleri yazma, ilişkileri belirleme"
+        },
+        {
+          "metin": "Kavramı belirleme, ilişkileri belirleme, hayal gücünü kullanma",
+          "yanilgi": "harita-turu-karisikligi"
+        },
+        {
+          "metin": "Hayal gücünü kullanma, ilişkileri belirleme, kavramı belirleme",
+          "yanilgi": "harita-turu-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Önce kavram belirlenir, sonra hayal edilip yazılır, sonra ilişkiler belirlenir ve yazılır."
+      ]
+    }
+  ]
+}

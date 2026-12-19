@@ -1,0 +1,732 @@
+{
+  "id": "oyt-teknikler-3",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 9,
+  "ad": "Öğretim Teknikleri 3: Mikro Öğretim, Gösteri, Benzetim ve Sınıf Dışı Teknikler",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "Mikro öğretim, öğretmen adayının kısa bir dersi küçük grup önünde verip kayda aldığı, izleyip değerlendirdiği ve düzelterek tekrarladığı laboratuvar tekniğidir.\nGösteri, bir işin nasıl yapıldığını göze ve kulağa birlikte hitap ederek göstermektir; benzetim ise riskli ya da pahalı durumları gerçeğe benzer yapay ortamda denetimli biçimde yaşatır.\nSınıf dışı teknikler gezi, gözlem ve inceleme, görüşme, uzman daveti (kollegyum), sergi ve ödevdir; gezi ilk elden somut yaşantı sağlar, ödevin en önemli amacı pekiştirme ve alıştırmadır.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "351-354",
+      "pdfSayfa": "346-349"
+    },
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "368-370",
+      "pdfSayfa": "363-365"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "mikro-ogretim",
+      "ad": "Mikro öğretim",
+      "tanim": "Küçültülmüş ve yoğunlaştırılmış, 5–20 dakikalık, 4–5 kişilik grupla yürütülen laboratuvar öğretim tekniğidir. Ders kamera, video ya da teyple kaydedilir; birlikte izlenip değerlendirilir, dönüt ışığında yeniden düzenlenip tekrarlanır. Psikomotor becerilerin kazandırılmasında etkilidir.",
+      "karisir": [
+        "benzetim"
+      ]
+    },
+    {
+      "id": "gosteri",
+      "ad": "Gösteri (demonstrasyon)",
+      "tanim": "Bir işin nasıl yapıldığını ya da bir aracın nasıl çalıştığını göze ve kulağa aynı anda hitap ederek göstermek için başvurulan tekniktir. Amaç açıklanır, ortam önceden hazırlanır ve tüm öğrencilerin izleyebilmesi sağlanır; öğretmen göstererek anlatır.",
+      "karisir": [
+        "benzetim"
+      ]
+    },
+    {
+      "id": "benzetim",
+      "ad": "Benzetim (simülasyon)",
+      "tanim": "Bir olay, durum ya da etkinliğin gerçeğe benzer yapay ortamda (bilgisayar yazılımı, model, maket, benzetilmiş ortam) yaşatıldığı tekniktir. Gerçek uygulaması tehlikeli ya da maliyetli olduğunda veya gerçek duruma gidilemediğinde kullanılır; anında dönüt ve istenen düzeye kadar tekrar olanağı sağlar.",
+      "karisir": [
+        "gosteri",
+        "mikro-ogretim"
+      ]
+    },
+    {
+      "id": "gezi-gozlem",
+      "ad": "Gezi ile gözlem ve inceleme",
+      "tanim": "Gezi, konuları doğal ortamında görmek ve okul–yaşam bağını kurmak için yapılan planlı ziyarettir; en önemli faydası ilk elden somut yaşantıdır. Gözlem ve inceleme, olay ve nesnelerin bir plan dahilinde izlenip veri toplanmasıdır; not, fotoğraf ve ses kaydı tutulur, sonuçlar raporlaştırılır. İkisinde de katılımda gönüllülük esası aranmaz.",
+      "karisir": [
+        "gorusme-uzman-daveti"
+      ]
+    },
+    {
+      "id": "gorusme-uzman-daveti",
+      "ad": "Görüşme (mülakat) ve uzman daveti (kollegyum)",
+      "tanim": "Görüşmede bilgi uzman kişilerden alınır; uzman sınıfa getirilebilir ya da ziyaret edilebilir. Uzman daveti (kollegyum) ise uzmanın sınıfa konuk olarak çağrılıp konuyu anlatmasıdır; konu birinci veri kaynağından, gerekirse soru–cevapla incelenir.",
+      "karisir": [
+        "gezi-gozlem",
+        "sergi"
+      ]
+    },
+    {
+      "id": "sergi",
+      "ad": "Sergi",
+      "tanim": "Öğrencilerin öğrenme sürecinde ürettikleri ürünlerin (resim, şiir, model, heykel vb.) başkalarına sunulduğu, değerlendirildiği ve paylaşıldığı tekniktir; genelde dönem ya da yıl sonunda yapılır ve görme yoluyla öğrenme sağlar. Yaratıcılık, üretkenlik, estetik ve yöneticilik becerilerini geliştirir.",
+      "karisir": [
+        "gezi-gozlem"
+      ]
+    },
+    {
+      "id": "odev",
+      "ad": "Ödev",
+      "tanim": "Öğrencinin sınıf dışında yaptığı ek öğrenme etkinliğidir; yeni konuya hazırlama, öğrenmeyi kolaylaştırma ve işlenen konuyu pekiştirme, alıştırma amacıyla verilir. En önemli amacı pekiştirme ve alıştırma olanağı sağlamasıdır; eğitsel değer taşımalı, ödevini yapmayana ceza verilmemelidir.",
+      "karisir": [
+        "gezi-gozlem"
+      ]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Mikro öğretim: kayıt, izleme, düzeltme ve tekrar",
+      "metin": "Mikro öğretim, öğrencinin (öğretmen adayının) kısa süreli bir davranışının gözlenip **kayda alındığı**, hataların belirtildiği ve davranış belirli bir yeterlik düzeyine gelene kadar tekrar ettirildiği bir tekniktir. Normal öğretimin karmaşıklığı süre, öğrenci sayısı ve konu bakımından küçültülür; bu yüzden **laboratuvar öğretim yöntemi** sayılır. Hizmet öncesi, hizmet içi ve sonrasında kullanılır; öğretmen adaylarının mesleğin rol ve davranışlarını kazanmasına katkısı büyüktür.\nUygulama 4–5 kişilik küçük grupla yapılır ve dersler kısadır (5–20 dk). Öğrenci kendi performansını görsel ya da sözel kayıtla izleyip eksiklerini kendisi ve izleyenlerle birlikte görür.\nBasamaklar kitaptaki sırayla: ders planı yapılır; kritik hedef-davranışlar belirlenir; yapay ortam hazırlanır; konu sunulur; sunu kamera/video/teyple kaydedilir; ders sonrası birlikte izlenir, tartışılır ve değerlendirilir; dönüt ışığında ders yeniden düzenlenir; sunu tekrarlanıp yeniden kaydedilir; son değerlendirme yapılır.",
+      "tablo": {
+        "basliklar": [
+          "Sıra",
+          "Mikro öğretim basamağı"
+        ],
+        "satirlar": [
+          [
+            "1",
+            "Ders planının hazırlanması (kritik hedef-davranışların belirlenmesi, yapay ortam)"
+          ],
+          [
+            "2",
+            "Dersin işlenmesi ve kayda alınması"
+          ],
+          [
+            "3",
+            "Kayıtların izlenmesi"
+          ],
+          [
+            "4",
+            "Dersin grupça tartışılıp değerlendirilmesi"
+          ],
+          [
+            "5",
+            "Dönüte göre dersin yeniden düzenlenip tekrarlanması (yeniden kayıt, son değerlendirme)"
+          ]
+        ]
+      },
+      "uyari": "Mikro öğretimde en önemli öge etkinliğin kayıt altına alınmasıdır; çünkü dönüt kayıt üzerinden verilir. Kayıt ders işlendikten sonra izlenir, izleme ve değerlendirme yeniden düzenlemeden önce gelir."
+    },
+    {
+      "baslik": "Gösteri ve benzetim: göstermek ile gerçeğe benzer ortamda yaşatmak",
+      "metin": "**Gösteri (demonstrasyon)** bir işin nasıl yapıldığını ya da aracın nasıl çalıştığını göstermek, ilgi uyandırmak ve beceri öğretmek için kullanılır. Hem göze hem kulağa hitap ettiği için yazılı ve sözel öğretimden etkilidir; konuyu araç-gereç ve maketlerle somutlaştırır (örneğin gece-gündüzü gösteren güneş ve dünya maketi). Amacı açıklanır, ortam önceden ve basitten karmaşığa doğru hazırlanır, tüm öğrencilerin izleyebilmesi sağlanır; öğretmen göstererek anlatır (göster-anlat).\n**Benzetim (simülasyon)** ise olay ya da durumu gerçeğe benzer **yapay ortamda** (bilgisayar simülasyonu, model, maket, benzetilmiş ortam) yaşatır. Gerçek uygulaması **tehlikeli veya maliyetli** olduğunda ya da gerçek duruma gidilemediğinde kullanılır. Örnekler: pilotun uçuş öncesi yapay koşulda eğitimi, astronot eğitimi, tehlikeli deneyin bilgisayarda yapılması, tıp öğrencisinin kadavra üzerinde çalışması, öğretmen adayının örnek ders anlatımı. Avantajları: risk azalır, mal ve can güvenliği artar, maliyet düşer, anında dönüt alınır, öğrenci aktif olup sorumluluk alır, istenen düzeye gelinceye kadar tekrar yapılabilir.\nBenzetimin başarısı öğretmenin anında dönüt, düzeltme ve pekiştireç vermesine, ortamın gerçeği temsil etmesine ve ürün ile sürecin birlikte değerlendirilmesine bağlıdır.",
+      "tablo": {
+        "basliklar": [
+          "Teknik",
+          "Ayırt edici ifade"
+        ],
+        "satirlar": [
+          [
+            "Gösteri",
+            "Bir işin nasıl yapıldığı gösterilir; göze ve kulağa birlikte hitap; göster-anlat; beceri öğretimi"
+          ],
+          [
+            "Benzetim",
+            "Gerçeğe benzer yapay ortam; tehlikeli veya maliyetli durum; ilk deneme gerçek ortamda riskli; anında dönüt"
+          ],
+          [
+            "Mikro öğretim",
+            "Küçük grup, kısa ders, kayıt, izleme, düzeltme ve tekrar"
+          ]
+        ]
+      },
+      "uyari": "Kitabın benzetim örnek sorusunun çözümünde teknik adı 'similasyon' diye yazılmıştır; doğrusu simülasyondur. Ayrıca kitap simülasyonu ilk denemenin gerçek ortamda riskli olduğu durumlara bağlar; gösteri bu riske dayanmaz."
+    },
+    {
+      "baslik": "Gezi, gözlem ve inceleme, görüşme, uzman daveti",
+      "metin": "**Gezi**, konuları doğal ortamında görmek ve okul ile yaşam arasında bağ kurmak için yapılan planlı ziyarettir; **en önemli faydası ilk elden somut öğrenme yaşantısı sağlamasıdır**. Konunun başında ya da sonunda uygulanabilir. Kurumdan ve okul müdürlüğünden izin alınır, program öğrencilerle birlikte planlanır, uyulacak kurallar belirlenir, sonuçlar sınıfta tartışılıp raporlaştırılır. **Gezide gönüllülük esası aranmaz**; tüm öğrencilerin gözlem yapması sağlanır.\n**Gözlem ve inceleme**, olay, nesne ve insanların bir plan ve koşullar dahilinde izlenmesidir; öğrencinin araştırma eğilimini ortaya koyar, birçok duyuyu devreye sokarak kalıcı bilgi sağlar. Neyin gözleneceği önceden bilinir; not tutma, fotoğraf ve ses kaydı yapılır, sonuçlar raporlaştırılır. Sınırlılıkları izin ve prosedür güçlüğü, riskli yerler, öğrencileri kontrol zorluğu ile ekonomik ve zaman sorunudur. Örneğin bir binanın yapımını temelinden bitişine planlı izleyip not tutmak, fotoğraf çekmek ve rapor yazmak gözlem tekniğidir. Derslik dışı öğretimi etkili yapmak için hedefi önceden bildirme, gözlem formu oluşturma, beklentileri yönergeyle açıklama ve öğrenilenleri pekiştirme uygulanır; katılımı gönüllülüğe bırakmak önerilmez.\n**Görüşme (mülakat)**, bilginin uzman kişilerden alınmasıdır; uzman sınıfa getirilebilir ya da görüşme ziyareti yapılabilir. **Uzman daveti (kollegyum)** ise uzmanın sınıfa konuk olarak çağrılıp konuyu anlatmasıdır; konu **birinci veri kaynağından**, ilgi çekici biçimde ve gerekirse soru–cevapla incelenir (örneğin böbrek konusunda sınıfa dahiliye uzmanı çağırmak).",
+      "tablo": {
+        "basliklar": [
+          "Teknik",
+          "Ayırt edici ifade"
+        ],
+        "satirlar": [
+          [
+            "Gezi",
+            "Planlı ziyaret; ilk elden somut yaşantı; okul–yaşam bağı"
+          ],
+          [
+            "Gözlem ve inceleme",
+            "Plan dahilinde izleme; not, fotoğraf, ses kaydı; rapor"
+          ],
+          [
+            "Görüşme (mülakat)",
+            "Bilgi uzmandan alınır; uzman sınıfa getirilebilir ya da ziyaret edilir"
+          ],
+          [
+            "Uzman daveti (kollegyum)",
+            "Uzman sınıfa konuk olur; birinci veri kaynağı"
+          ]
+        ]
+      },
+      "uyari": "Gezi ve gözlemde 'gönüllülük' ilkesi yoktur; izin ve kurallar önceden belirlenir ve tüm öğrencilerin katılımı hedeflenir."
+    },
+    {
+      "baslik": "Sergi ve ödev",
+      "metin": "**Sergi**, öğrencilerin öğrenme sürecinde ürettikleri ürünlerin (resim, şiir, model, heykel vb.) izleyicilere sunulup değerlendirildiği tekniktir; sınıf sergisi, fuar, şiir-kitap-resim sergisi biçiminde yapılır. Genelde dönem ya da yıl sonunda uygulanır, görme yoluyla öğrenme sağlar, yaparak-yaşayarak öğrenmeyi ve planlı iş yapma alışkanlığını destekler; yaratıcılık, üretkenlik, estetik, artistik ve yöneticilik becerilerini geliştirir. Dönem boyunca ortaya konan ürünleri okuldaki diğer bireylerle paylaşmak isteyen öğretmenin ilk başvuracağı teknik sergidir. İyi plan, kapsamlı hazırlık, tüm öğrencilerin katılımını sağlayacak organizasyon, zaman ve emek ister.\n**Ödev**, öğrencinin sınıf dışında yaptığı ek öğrenme etkinliğidir. Yeni konuya hazırlamak, konuyu birlikte işlemek, öğrenmeyi kolaylaştırmak, işlenen konuları pekiştirmek ve alıştırma yaptırmak için verilir; **en önemli amacı pekiştirme ve alıştırma olanağı sağlamasıdır**. Kazanımlara uygun, öğrenci düzeyine ve gelişimine uygun, açık, net ve normal sürede yapılabilir olmalı; öğretmen önce eğitsel değerine bakmalıdır. Bireysel ya da grupla yapılabilir. Ödevini yapmayana ceza verilmez, yapabileceği yeni bir ödev verilir; yönlendirme ve anında dönüt verilir. 'Boş zamanları değerlendirmek' ödevin amaçları arasında sayılmaz.",
+      "uyari": "Sergi ürünlerin sunulması, gezi ve gözlem ise gerçek ortamdan veri toplamadır; ürün paylaşımı = sergi, birincil kaynak olarak uzman = uzman daveti (kollegyum)."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen adayı 10 dakikalık dersini 5 kişilik grup önünde anlatıyor, ders videoya alınıyor, sonra grup kaydı izleyip tartışıyor. Adayın düzeltilmiş dersi yeniden anlatması beklenir mi ve bu hangi tekniktir?",
+      "adimlar": [
+        "Küçük grup, kısa süre ve kayıt var; bu özellikler mikro öğretimi gösterir.",
+        "Kayıt izlenip değerlendirildikten sonra dönüte göre ders yeniden düzenlenir ve tekrarlanır."
+      ],
+      "cevap": "Mikro öğretim; ders dönüte göre yeniden düzenlenip tekrarlanır."
+    },
+    {
+      "soru": "Bir öğretmen yangın anında davranışı, gerçek ateş yakmadan sınıfta yapay bir senaryoyla öğretiyor. Hangi teknik kullanılmıştır?",
+      "adimlar": [
+        "Gerçek durum tehlikeli ve ilk deneme riskli.",
+        "Gerçeğe benzer yapay ortam kurulduğuna göre bu gösteri değil benzetimdir."
+      ],
+      "cevap": "Benzetim (simülasyon)"
+    }
+  ],
+  "ipuclari": [
+    "Soru kökünde 'kamera/video kaydı, izleme, düzeltme, tekrar, 4–5 kişi' geçiyorsa mikro öğretimdir; 'tehlikeli ya da maliyetli, gerçeğe benzer yapay ortam' geçiyorsa benzetimdir; 'bir işin nasıl yapıldığını göstermek' gösteridir.",
+    "Sınıf dışı tekniklerde ayırt edici ifade: gezi = ilk elden somut yaşantı; gözlem = plan, not, fotoğraf, rapor; uzman daveti = birinci veri kaynağı; sergi = ürün paylaşımı; ödev = pekiştirme ve alıştırma.",
+    "Gezi ve gözlemde gönüllülük esası aranmaz; ödevini yapmayana ceza verilmez."
+  ],
+  "yanilgilar": [
+    {
+      "id": "mikro-basamak-sirasi",
+      "ad": "Mikro öğretim basamaklarının sırasını karıştırmak",
+      "neden": "Plan, ders, kayıt, izleme, değerlendirme ve yeniden düzenleme adımları birbirine yakın göründüğü için izleme-değerlendirme adımı yanlış yere konuyor.",
+      "hatirlatma": "Sıra: plan, dersi işleme ve kaydetme, kaydı izleme, grupça değerlendirme, yeniden düzenleyip tekrarlama.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "mikro-ogretim"
+      ]
+    },
+    {
+      "id": "mikro-ogeleri-karisikligi",
+      "ad": "Mikro öğretimde kayıt yerine genel ders hazırlığı ögelerini öne çıkarmak",
+      "neden": "Prova, ön bilgi yoklama ve iyi ilişkiler her derste yararlıdır; ama mikro öğretimi ayıran özellik değildir.",
+      "hatirlatma": "Mikro öğretimde belirleyici olan ders kaydının alınıp izlenerek dönüt verilmesidir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "mikro-ogretim"
+      ]
+    },
+    {
+      "id": "benzetim-gosteri-karisikligi",
+      "ad": "Benzetim, gösteri ve diğer etkinlik tekniklerini birbirine karıştırmak",
+      "neden": "Hepsi uygulamaya dayalıdır ve gösteri, rol oynama, eğitsel oyun, bilgisayar destekli etkinlik benzer görünür.",
+      "hatirlatma": "Gerçeğe benzer yapay ortam + tehlike/maliyet = benzetim; bir işin nasıl yapıldığını göstermek = gösteri; kayıt, izleme ve tekrar = mikro öğretim.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "benzetim",
+        "gosteri",
+        "mikro-ogretim"
+      ]
+    },
+    {
+      "id": "sinif-disi-teknik-karisikligi",
+      "ad": "Sınıf dışı teknikleri (gözlem, görüşme, uzman daveti, sergi) birbirine karıştırmak",
+      "neden": "Hepsi sınıf dışı ya da birincil kaynağa yönelik olduğu için ayırt edici ifadeler gözden kaçıyor.",
+      "hatirlatma": "Planlı izleme, not ve rapor = gözlem; uzmanın sınıfa konuk olması = uzman daveti; ürünlerin sunulması = sergi; bilgiyi uzmandan alma = görüşme.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "gezi-gozlem",
+        "gorusme-uzman-daveti",
+        "sergi"
+      ]
+    },
+    {
+      "id": "gezi-ilke-yanilgisi",
+      "ad": "Gezi ve gözlemde gönüllülük esasını uygun sanmak",
+      "neden": "Katılımı isteğe bağlı bırakmak öğrenci merkezli göründüğü için doğru sanılıyor.",
+      "hatirlatma": "Hedefi bildirme, gözlem formu, yönerge ve sınıf dışında pekiştirme önerilir; gönüllülük esası aranmaz, tüm öğrencilerin katılımı desteklenir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "gezi-gozlem"
+      ]
+    },
+    {
+      "id": "odev-amaci-yanilgisi",
+      "ad": "Ödevin amacını boş zaman değerlendirme ile karıştırmak",
+      "neden": "Ödev sınıf dışında yapıldığı için amacı da serbest zamanla ilişkilendiriliyor.",
+      "hatirlatma": "Ödev yeni konuya hazırlık, konuyu birlikte işleme, pekiştirme, alıştırma ve kalıcı öğrenmeyi destekler; boş zamanı değerlendirmek amacı değildir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "odev"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt9-al-1",
+      "rol": "alistirma",
+      "altKavram": "mikro-ogretim",
+      "soru": "Mikro öğretim tekniğinin kullanıldığı sınıfta Meral sınıf arkadaşlarına örnek ders anlatacaktır.\n\nAşağıdakilerden hangisi Meral'in mikro öğretim uygulamasında EN FAZLA öneme sahiptir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Ö1",
+        "soruNo": 1,
+        "basiliSayfa": 352,
+        "pdfSayfa": 347
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitabın örnek soru çözümüyle (basılı 352) uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Kendi öğretimini değerlendirmeyi planlama",
+          "yanilgi": "mikro-ogeleri-karisikligi"
+        },
+        {
+          "metin": "Sınıf arkadaşlarıyla iyi ilişkiler kurma",
+          "yanilgi": "mikro-ogeleri-karisikligi"
+        },
+        {
+          "metin": "Örnek ders anlatımının görüntülü kayıt edilmesini sağlama"
+        },
+        {
+          "metin": "Dersten önce sunumun provasını yapma",
+          "yanilgi": "mikro-ogeleri-karisikligi"
+        },
+        {
+          "metin": "Önbilgilerin yoklanmasını sağlama",
+          "yanilgi": "mikro-ogeleri-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Mikro öğretimde davranış kayıt altına alınıp öğrenciye dönüt verilir; bu yüzden en önemli durum etkinliğin görüntülü olarak kaydedilmesidir."
+      ]
+    },
+    {
+      "id": "oyt9-al-2",
+      "rol": "alistirma",
+      "altKavram": "benzetim",
+      "soru": "Öğrencinin ilk denemeyi gerçek ortamda yapması halinde riskler olduğunda ve öğrenciye temel becerileri kazandırmak amacıyla kullanılan bir yöntemdir. Öğretmenin anında dönüt, düzeltme ve pekiştireç vermesi, ortamın gerçeği temsil etmesi, ürünün ve sürecin değerlendirilmesi başarıyla uygulanmasında önemlidir.\n\nBu yöntem/teknik aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Ö3",
+        "soruNo": 3,
+        "basiliSayfa": 354,
+        "pdfSayfa": 349
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitabın örnek soru çözümüyle (basılı 354) uyumlu; çözümdeki 'similasyon' yazımı baskı hatasıdır, anahtar değişmedi."
+      },
+      "secenekler": [
+        {
+          "metin": "Rol oynama",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Eğitsel oyun",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Gösterip yaptırma",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Benzetim"
+        },
+        {
+          "metin": "Kartopu",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Gerçeğe benzeyen yapay ortamda, ilk denemenin riskli olduğu durumlarda anında dönüt, düzeltme ve pekiştireçle beceri kazandıran teknik **benzetim (simülasyon)** tekniğidir."
+      ]
+    },
+    {
+      "id": "oyt9-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "mikro-ogretim",
+      "soru": "Mikro öğretimde;\n\nI. dersin video kayıtlarının izlenmesi,\nII. dersin tekrar hazırlanıp işlenmesi,\nIII. ders planının hazırlanması,\nIV. dersin değerlendirilmesinin grup tarafından yapılması,\nV. dersin işlenmesi ve videoya kaydedilmesi\n\nbasamakları hangi sırayla uygulanır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Ö2",
+        "soruNo": 2,
+        "basiliSayfa": 352,
+        "pdfSayfa": 347
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitabın örnek soru anahtarı (III-V-I-IV-II) basılı 352'deki basamak sırasıyla uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "I, III, IV, II, V",
+          "yanilgi": "mikro-basamak-sirasi"
+        },
+        {
+          "metin": "III, IV, V, I, II",
+          "yanilgi": "mikro-basamak-sirasi"
+        },
+        {
+          "metin": "III, V, I, IV, II"
+        },
+        {
+          "metin": "IV, III, V, I, II",
+          "yanilgi": "mikro-basamak-sirasi"
+        },
+        {
+          "metin": "V, IV, II, I, III",
+          "yanilgi": "mikro-basamak-sirasi"
+        }
+      ],
+      "dogru": 2,
+      "siralamaSabit": true,
+      "cozum": [
+        "Önce ders planı hazırlanır, sonra ders işlenip videoya kaydedilir, kayıtlar izlenir, grup dersi değerlendirir ve en son ders dönüte göre yeniden hazırlanıp işlenir: planlama, işleme ve kayıt, izleme, grupça değerlendirme, yeniden işleme."
+      ]
+    },
+    {
+      "id": "oyt9-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "mikro-ogretim",
+      "soru": "I. Ders planının hazırlanması\nII. Hazırlanan plana göre etkinliği gerçekleştirme\nIII. Etkinliğin kaydedilmesi\nIV. ................................\nV. Etkinliğin yeniden düzenlenmesi ve tekrarı\n\nYukarıda verilen mikro öğretim uygulama aşamalarında boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 7,
+        "basiliSayfa": 372,
+        "pdfSayfa": 367
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap şeridi iki okumada aynı (C); basılı 352'deki mikro öğretim basamaklarıyla uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Farklı yöntem ve tekniklerin kullanılması",
+          "yanilgi": "mikro-basamak-sirasi"
+        },
+        {
+          "metin": "Öğretmen beklentilerinin belirlenmesi",
+          "yanilgi": "mikro-basamak-sirasi"
+        },
+        {
+          "metin": "Etkinliğin izlenip, değerlendirilmesi"
+        },
+        {
+          "metin": "Hedef ve davranışların belirlenmesi",
+          "yanilgi": "mikro-basamak-sirasi"
+        },
+        {
+          "metin": "Dersin konusuyla ilgili ipuçlarına yer verme",
+          "yanilgi": "mikro-basamak-sirasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kayıttan sonra ders birlikte izlenir, tartışılır ve değerlendirilir; dönüt ışığında etkinlik yeniden düzenlenip tekrarlanır. Boşluğa **etkinliğin izlenip değerlendirilmesi** gelir."
+      ]
+    },
+    {
+      "id": "oyt9-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "odev",
+      "soru": "Aşağıdakilerden hangisi öğretme-öğrenme süreçlerinde kullanılan ödevlerin kullanım amaçlarından biri DEĞİLDİR?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 10,
+        "basiliSayfa": 372,
+        "pdfSayfa": 367
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap şeridi iki okumada aynı (B); basılı 370 ödev amaçlarıyla uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Yeni öğrenilecek konulara hazırlık yapmak",
+          "yanilgi": "odev-amaci-yanilgisi"
+        },
+        {
+          "metin": "Boş zamanları etkili değerlendirmek"
+        },
+        {
+          "metin": "Öğrenilenleri pekiştirmek",
+          "yanilgi": "odev-amaci-yanilgisi"
+        },
+        {
+          "metin": "Konularla ilgili alıştırma yapılmasını sağlamak",
+          "yanilgi": "odev-amaci-yanilgisi"
+        },
+        {
+          "metin": "Kalıcı öğrenmeleri desteklemek",
+          "yanilgi": "odev-amaci-yanilgisi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Ödev yeni konuya hazırlık, pekiştirme, alıştırma ve kalıcı öğrenmeyi desteklemek için verilir; boş zamanı değerlendirmek ödevin amacı değildir."
+      ]
+    },
+    {
+      "id": "oyt9-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "gezi-gozlem",
+      "soru": "Mühendislik-Mimarlık bölümündeki bir öğretim üyesi öğrencilerinden, yeni yapılacak bir binanın temelinden bitimine kadar geçen süredeki gelişimini planlı biçimde izleyerek not tutmalarını, fotoğraflarını çekerek konuyu görselleştirmelerini ve bina bittikten sonra elde ettikleri verileri raporlaştırmalarını istemiştir.\n\nÖğretim üyesinin bu etkinlikte kullandığı SINIF DIŞI öğretim tekniği aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 16,
+        "basiliSayfa": 373,
+        "pdfSayfa": 368
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap şeridi iki okumada aynı (D); basılı 368-369 gözlem ve inceleme anlatımıyla uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Görüşme",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Sergi",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Ekiple öğretim",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Gözlem"
+        },
+        {
+          "metin": "Kollegyum",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Olayı planlı biçimde izleme, not tutma, fotoğraf çekme ve verileri raporlaştırma **gözlem ve inceleme** tekniğinin özellikleridir."
+      ]
+    },
+    {
+      "id": "oyt9-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "gezi-gozlem",
+      "soru": "Derslik dışı öğretim yöntemleri genel olarak millî parklar, hayvanat bahçeleri, müzeler ve sergilere yapılan geziler ve gözlemler olarak tanımlanabilir.\n\nDerslik dışı öğretim yöntemlerinin etkili hâle getirilmesi amacıyla aşağıdaki uygulamalardan hangisi önerilmez?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Ö4",
+        "soruNo": 4,
+        "basiliSayfa": 369,
+        "pdfSayfa": 364
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitabın örnek soru çözümüyle (basılı 369) uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Uygulama öncesi öğrencileri hedeften haberdar etme",
+          "yanilgi": "gezi-ilke-yanilgisi"
+        },
+        {
+          "metin": "Öğrenciler için gözlem formları oluşturma",
+          "yanilgi": "gezi-ilke-yanilgisi"
+        },
+        {
+          "metin": "Katılımı gönüllülük esasına dayandırma"
+        },
+        {
+          "metin": "Öğrencilerden beklenenleri yönergelerle açıklama",
+          "yanilgi": "gezi-ilke-yanilgisi"
+        },
+        {
+          "metin": "Öğrenilenleri sınıf dışı bir ortamda pekiştirme",
+          "yanilgi": "gezi-ilke-yanilgisi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Gezi ve gözlemde hedefi bildirme, gözlem formu, yönerge ve pekiştirme etkilidir; gönüllülük esası aranmaz, tüm öğrencilerin katılımı desteklenir."
+      ]
+    },
+    {
+      "id": "oyt9-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "sergi",
+      "soru": "4. sınıf teknoloji ve tasarım dersinde öğrencilerin bir dönem boyunca ortaya koydukları ürünlerin okuldaki diğer bireylerle paylaşılmasını isteyen bir öğretmenin kullanabileceği ÖNCELİKLİ öğretim yöntem ve tekniği aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 12,
+        "basiliSayfa": 381,
+        "pdfSayfa": 376
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap şeridi iki okumada aynı (C); basılı 369-370 sergi anlatımıyla uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Gezi",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Gözlem",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Sergi"
+        },
+        {
+          "metin": "Proje",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Görüşme",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğrencilerin ürettiği ürünlerin başkalarına sunulup paylaşıldığı teknik **sergidir**."
+      ]
+    },
+    {
+      "id": "oyt9-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "gorusme-uzman-daveti",
+      "soru": "Fen bilgisi dersi öğretmeninin \"Böbrek ve Görevleri\" konusunda sınıfa bir dahiliye uzmanını çağırıp bilgi vermesini sağlamasındaki TEMEL amaç aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 13,
+        "basiliSayfa": 381,
+        "pdfSayfa": 376
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap şeridi iki okumada aynı (D); basılı 369 uzman daveti (kollegyum) anlatımıyla uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Dersi sıkıcılıktan kurtarmak",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Farklı bir kişinin dersi işlemesini sağlamak",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Öğrencilerin daha çok soru sormalarına yardımcı olmak",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        },
+        {
+          "metin": "Birincil bilgi kaynaklarından bilgi edinmek"
+        },
+        {
+          "metin": "Kanunun anlamlı bir bütün halinde sunulmasını sağlamak",
+          "yanilgi": "sinif-disi-teknik-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Uzmanın sınıfa konuk olarak çağrılmasında (kollegyum) konu **birinci veri kaynağından** incelenir; temel amaç birincil bilgi kaynağından bilgi edinmektir."
+      ]
+    },
+    {
+      "id": "oyt9-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "benzetim",
+      "soru": "Bilgisayar destekli öğretim uygulamaları, günümüzde bilgisayarın eğitim sisteminde sıkça kullanılmasından dolayı büyük önem kazanmıştır. Bu doğrultuda, öğretmenler bilgisayar destekli öğretimi pek çok amaç için kullanmaktadır.\n\nAşağıdakilerden hangisi bilgisayarın bir simülasyon etkinliği için kullanıldığını gösterir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "EOT T5",
+        "soruNo": 10,
+        "basiliSayfa": 102,
+        "pdfSayfa": 100
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Konuyu işledikten sonra tekrar ve alıştırma yapmak için bilgisayardan yararlanması",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Özel öğretmen yerine geçecek bilgisayar programlarından destek sağlanarak bilginin öğretilmesi",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Öğrenilecek konuların daha zevkli hâle getirilmesi amacıyla etkinliklerin düzenlenmesi",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Bilimsel süreç basamaklarının bilgisayardan işlenerek çözüm yolu aranması",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Öğrencilerinin yaşamlarını tehdit edici bir durum olduğunda bilgisayar kullanması"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Benzetim, gerçek uygulaması tehlikeli ya da maliyetli durumların yapay ortamda, riski azaltarak yaşatılmasıdır; yaşamı tehdit eden bir durumda bilgisayardan yararlanmak simülasyon kullanımıdır."
+      ]
+    },
+    {
+      "id": "oyt9-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "gosteri",
+      "soru": "Teknoloji ve tasarım dersinde bir öğretmen, öğrencilerine bilgisayar kasasının parçalarını birleştirerek bilgisayarı oluşturabilmeyi öğretmeyi amaçlamaktadır. Ancak okulda yeterli sayıda materyal bulunmadığı için öğretmen gösteri tekniğini tercih ederek ve beceriyi kazandırmak istemektedir. Bu amaçla materyalini ve planlamasını önceden hazırlamıştır. Dersinde ise öncelikle konunun amacından bahsetmiş ve tüm öğrencilerin kolaylıkla görebileceği bir yerde bütün aşamaları yavaş yavaş ve ayrıntılı bir şekilde açıklayarak bilgisayarın kasasını oluşturmuştur.\n\nÖğretmenin yukarıdaki etkinlikte gösteri tekniğine ilişkin göz önünde BULUNDURMADIĞI ilke aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 17,
+        "basiliSayfa": 378,
+        "pdfSayfa": 373
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap şeridi iki okumada aynı (B); ancak paragrafta oturma düzeninden söz edilmediği için başka bir şık da uygulanmamış görünüyor. Anahtara dokunulmadı."
+      },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kitap anahtarı tartışmalı: paragrafta öğrencilerin oturma düzeninden de söz edilmiyor, yani E şıkkı da uygulanmamış görünüyor. Anahtar (B) değiştirilmedi.",
+      "secenekler": [
+        {
+          "metin": "Etkili bir gösteri planı hazırlama",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Sorular sorarak öğrenci katılımını sağlama"
+        },
+        {
+          "metin": "Tüm detayları öğrencilere tek tek açıklama",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Kullanılacak materyali önceden hazırlama",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        },
+        {
+          "metin": "Öğrencileri \"U\" düzende oturtma",
+          "yanilgi": "benzetim-gosteri-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğretmen planı ve materyali önceden hazırlamış, amacı açıklamış ve herkesin görebileceği yerde aşamaları ayrıntılı göstermiştir; soru sorarak katılım sağladığına dair bir ifade yoktur. Kitap anahtarı bu seçenektir; oturma düzeni ayrıca belirtilmediğinden soru dayanak bakımından tartışmalıdır."
+      ]
+    }
+  ]
+}

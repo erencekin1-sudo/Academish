@@ -1,0 +1,502 @@
+{
+  "id": "oyt-gosterip-yaptirma-deney-problem",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 6,
+  "ad": "Gösterip Yaptırma, Deney ve Problem Çözme Yöntemleri",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "Gösterip yaptırma yönteminde öğretmen beceriyi aşama aşama gösterir, öğrenciler beceri hâline gelene kadar uygular; çözüm yolu bulma amacı yoktur.\nDeney yöntemi koşulları denetlenebilir yapay ortamda bilimsel bir olayı kanıtlamak, varsayımı sınamak için kullanılır; öğretmen önce dener, sonra öğrenci yapar, sonuç tartışılır.\nProblem çözme (probleme dayalı öğrenme) gerçek yaşam problemleri etrafında bilgiyi kurdurur ve üst düzey düşünmeyi geliştirir.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "334-337",
+      "pdfSayfa": "329-332"
+    },
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "325-325",
+      "pdfSayfa": "320-320"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "gosterip-yaptirma",
+      "ad": "Gösterip Yaptırma Yöntemi",
+      "tanim": "Öğretmenin beceriyi aşama aşama gösterip açıkladığı, öğrencilerin ise yeterli düzeye gelene kadar tekrar ederek uyguladığı yöntemdir. Özellikle psiko-motor becerilerin, insan ilişkilerinin, ahlak ve görgü kurallarının öğretiminde kullanılır; çözüm yolu bulma amacı yoktur.",
+      "karisir": [
+        "problem-cozme-pdo",
+        "deney-yontemi"
+      ]
+    },
+    {
+      "id": "deney-yontemi",
+      "ad": "Deney Yöntemi",
+      "tanim": "Bilimsel bir olayı kanıtlamak için koşulları belirlenmiş ve denetlenebilir yapay ortamda, defalarca tekrarlanabilen deneme etkinliğidir. Bilinmeyen bir gerçeği bulmak, varsayım ya da ilkeyi sınamak için kullanılır; ilk elden bilgi sağlar.",
+      "karisir": [
+        "gosterip-yaptirma"
+      ]
+    },
+    {
+      "id": "problem-cozme-pdo",
+      "ad": "Problem Çözme Yöntemi (Probleme Dayalı Öğrenme)",
+      "tanim": "Karmaşık ve gerçek yaşam problemlerinin araştırılması ve çözümü etrafında örgütlenen, bilginin bir problem durumuna dayanarak oluşturulduğu öğrenme yaklaşımıdır. Dewey tarafından geliştirilmiştir; üst düzey ve karmaşık zihinsel becerileri geliştirir.",
+      "karisir": [
+        "gosterip-yaptirma"
+      ]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Gösterip Yaptırma Yöntemi",
+      "metin": "Öğretmen beceriyi önce kendisi **aşama aşama, açıklayarak** uygular; öğrenciler izledikten sonra aynı beceriyi **yeterli düzeye gelene kadar tekrar ederek** yapar (yaparak yaşayarak öğrenme). Davranış model gösterilerek öğrenilir. Daha çok **beceri (psiko-motor)** davranışlarının, insan ilişkilerinin, ahlak ve görgü kurallarının, karmaşık bazı olayların öğretiminde kullanılır.\nEn güçlü yönü, bir becerinin **ustaca ve en uygun biçimde nasıl yapılacağını** öğretmesidir. Öğrencinin bir sorun durumuna olası çözüm yolları bulması beklenmez; bu yöntemde çözüm yolu bulma amacı yoktur. Örnek: pusula kullanmayı öğretmek (öğretmen önce aşama aşama açıklayarak kullanır, sonra öğrenciler beceri hâline getirene kadar yapar).",
+      "uyari": "Kitabın s. 337 örnek sorularında gösterip yaptırmanın yanı sıra ayrı bir teknik olarak **programlı öğretim** de geçer: küçük adımlar, etkin katılım, başarı, anında düzeltme ve bireysel hız ilkeleri programlı öğretimin ilkeleridir."
+    },
+    {
+      "baslik": "Gösterip Yaptırmanın Uygulama İlkeleri",
+      "metin": "Uygulama ilkeleri şunlardır: ortam herkesin rahat görebileceği biçimde hazırlanır, güvenlik önlemleri alınır ve araç-gereç önceden hazırlanır; kazandırılacak davranış önce öğretmen tarafından her aşaması öğrencilerin gözü önünde açıklanarak yapılır; **her öğrenci** gösterilen davranışı ve aşamaları yapmalıdır; önce kolay, sonra karmaşık ve zor beceriler kazandırılır; gerekli dönüt ve düzeltme **anında** verilir; öğrenci davranışı beceri hâline getirmelidir; beceriyi değişik durumlarda kullanabilmelidir (**transfer**); öğretmen becerinin kazanılma sürecini ve sonuçta çıkan ürünü birlikte değerlendirir.",
+      "tablo": {
+        "basliklar": [
+          "İlke",
+          "Anlamı"
+        ],
+        "satirlar": [
+          [
+            "Herkesin katılımı",
+            "Çalışmalar öğretmen kontrolünde bütün öğrencilerce yapılır; gönüllülük esası aranmaz"
+          ],
+          [
+            "Kolaydan zora",
+            "Önce kolay, sonra karmaşık ve zor beceriler"
+          ],
+          [
+            "Anında dönüt-düzeltme",
+            "Hata geciktirilmeden düzeltilir"
+          ],
+          [
+            "Transfer",
+            "Beceri değişik durumlarda kullanılabilmelidir"
+          ],
+          [
+            "Süreç + ürün",
+            "Öğretmen hem kazanılma sürecini hem sonuçta çıkan ürünü değerlendirir"
+          ]
+        ]
+      }
+    },
+    {
+      "baslik": "Deney Yöntemi",
+      "metin": "Deney, bilimsel bir olayı kanıtlamak için yapılan, koşulları belirlenmiş ve denetlenebilir (gözlem tekniğinin kontrollü yapıldığı), yapay ortamda defalarca tekrarlanan bir etkinliktir. Olayı oluşturan ilişkilerin ve aşamaların daha iyi anlaşılmasını sağlar; öğrenci ilk elden bilgiyi duyu organlarıyla edinir, bilimsel ve yaratıcı düşünme gelişir.\n**Niçin kullanılır:** bilimsel gerçekleri bulmak; olaylar arasındaki bağlantıları ve ilgili yasaları bulmak; varsayımların ispatını yapmak; gerçeklerin anlaşılmasını sağlamak; beceri geliştirmek; öğrenmeyi somutlaştırmak; ilk elden deneyim yaşatmak.\n**Etkili kullanım:** planlı yapılır; öğretmen beklenmedik durumlarla karşılaşmamak için **önce kendisi dener** (bir ya da birkaç ön deneme); uygun araç-gereç ve güvenlik önlemleri hazırlanır; deneyi sonra **öğrenci yapar**, öğretmen yönlendirici ve rehber olur; süreye dikkat edilir; temel açıklamalar yapılır; **deney sonucu tartışılır**.",
+      "tablo": {
+        "basliklar": [
+          "Basamak",
+          "Deneyde yapılan"
+        ],
+        "satirlar": [
+          [
+            "Hazırlık",
+            "Hedefler dersin hedefleri çerçevesinde belirlenir; araç-gereç hazırlanır"
+          ],
+          [
+            "Ön deneme",
+            "Öğretmen önce kendisi dener (beklenmedik durumlar için)"
+          ],
+          [
+            "Uygulama",
+            "Deneyi öğrenciler yapar; öğretmen rehberlik eder"
+          ],
+          [
+            "Sonuç",
+            "Bilimsel süreç ve ulaşılan sonuçlar tartışılarak bulunur"
+          ]
+        ]
+      }
+    },
+    {
+      "baslik": "Problem Çözme Yöntemi ve Probleme Dayalı Öğrenme",
+      "metin": "Dewey'e göre problem, insan zihnini karıştıran, ona meydan okuyan ve inancı belirsizleştiren her şeydir. Problem çözme, belirli bir amaca erişmek için karşılaşılan güçlükleri ortadan kaldırmaya yönelik bir dizi çabadır; problemli durumla başa çıkmak için seçenekler üretip en etkili olacağı düşünülenini seçmeyi içerir.\n**Süreç (kitap numaralı aşama saymaz, akış şöyledir):** problem doğru tanımlanır; ilgili konuda yeterli bilgi toplanır; güçlüğü giderecek seçenekler belirlenir; en uygun çözüme götüreceği düşünülen seçenekten başlanarak uygulanır ve değerlendirilir; başarı varsa aynı yolda devam edilir, başarısızlıkta bir sonraki seçenek denenir.\n**Probleme dayalı öğrenmede** bilgi bir problem durumuna dayanılarak oluşturulur. Problem, öğrenciyi düşünmeye zorlayan, o anki donanımıyla hemen üstesinden gelemeyeceği, belirsizliğe sürükleyen durumdur; bir grup için problem olan durum diğeri için olmayabilir. Problemler öğrenciler için anlamlı ve ilginç, gerçek yaşamdan bağımsız olmayan ve gerçek dünyanın karmaşıklığını yansıtan nitelikte seçilir.\n**Özellikler:** genelleme ve sentez yaparak öğrenmeyi sağlar; aktif düşünme ve akıl yürütme gerektirir; karmaşık durumlarla baş etmede etkilidir; bilimsel yöntem, problem çözme basamakları ve eleştirel düşünme/sorgulama kullanılır; üst düzey (yaratıcı, yansıtıcı, eleştirel) düşünme gelişir; öğrenme yolları sınama-yanılma, içgörü oluşturma ve yaratıcı düşünmedir. Öğrencilerin önceki bilgilerini ortaya çıkarmada, bilgiyi örgütleyip anlamlandırarak kalıcı bilgi edinmede ve gerçek yaşam sorunlarını çözmede etkilidir; yaşam boyu kullanılacak karar verme ve çözüm üretme yeteneğini geliştirir.",
+      "uyari": "Bilimsel yöntemin basamakları (kitap s. 325) şöyle sıralanır: problemin hissedilmesi, tanımlanması, hipotezlerin (denence) kurulması, verilerin toplanması ve analizi, hipotezlerin sınanması ve sonuca varılması. Hipotez kurma veri toplamadan önce gelir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Beden eğitimi öğretmeni halk danslarını öğretirken becerileri önce kendisi kolaydan zora gösterir, her öğrenciye yeterli zaman ve tekrar şansı verir. Hangi yöntemdir?",
+      "adimlar": [
+        "Önce öğretmenin beceriyi gösterip açıklaması, sonra öğrencilere yeterli tekrarla yaptırması iki aşamalı bir akıştır.",
+        "Bu akış beceri öğretiminde kullanılan **gösterip yaptırma** yöntemidir; kolaydan zora ilerleme ve herkese tekrar fırsatı uygulama ilkelerindendir."
+      ],
+      "cevap": "Gösterip yaptırma"
+    },
+    {
+      "soru": "Bir öğretmen deney yönteminde öğrencilerin deneyi yapmasını planlıyor. Beklenmedik durumlarla karşılaşmamak için hangi hazırlığı yapmalıdır?",
+      "adimlar": [
+        "Deney yönteminde öğretmen deneyin hedeflerini belirler, araç-gereci hazırlar ve güvenlik önlemlerini alır.",
+        "Beklenmedik durumlar için bir ya da birkaç kez **ön deneme** yapar; deneyi sonra öğrenciler yapar, sonuçlar tartışılır."
+      ],
+      "cevap": "Deneyi önce kendisi deneyerek ön deneme yapar"
+    }
+  ],
+  "ipuclari": [
+    "**Gösterip yaptırma = beceri** (psiko-motor), model gösterme + yeterli tekrar; çözüm yolu bulma amacı yok. **Problem çözme** ise üst düzey düşünme ve çözüm üretme içindir; ikisini karıştırma.",
+    "**Deney:** koşulları denetlenebilir yapay ortam, önce öğretmen dener, sonra öğrenci yapar, sonuç tartışılır. **Bilimsel yöntemde** hipotez kurma, veri toplamadan önce gelir.",
+    "Gösterip yaptırmada çalışmalar öğretmen kontrolünde **bütün** öğrencilerce yapılır; gönüllülük aranmaz."
+  ],
+  "yanilgilar": [
+    {
+      "id": "gosterip-cozum-arama",
+      "ad": "Gösterip yaptırmayı üst düzey düşünme ve çözüm bulma yöntemi sanmak",
+      "neden": "Uygulama ve etkinlik içerdiği için yaratıcı, eleştirel düşünme ve çözüm üretme kazandırdığı sanılıyor.",
+      "hatirlatma": "Gösterip yaptırma becerinin ustaca ve en uygun biçimde nasıl yapılacağını öğretir; öğrenciden çözüm yolu bulması beklenmez. Üst düzey düşünme ve çözüm üretme problem çözme/probleme dayalı öğrenmeyle ilgilidir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "gosterip-yaptirma",
+        "problem-cozme-pdo"
+      ]
+    },
+    {
+      "id": "gosterip-gonullu-katilim",
+      "ad": "Gösterip yaptırmada öğrenci katılımının serbest/gönüllü olduğunu sanmak",
+      "neden": "Etkin katılım denince öğrencinin istediği kadar katılması akla geliyor.",
+      "hatirlatma": "Çalışmalar öğretmen kontrolünde bütün öğrencilerin katılımıyla yapılır; her öğrenci gösterilen davranışı ve aşamaları yapmalıdır, gönüllülük esası aranmaz.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "gosterip-yaptirma"
+      ]
+    },
+    {
+      "id": "baska-teknikle-karistirma",
+      "ad": "Gösterip yaptırmayı benzetim, programlı öğretim, örnek olay gibi tekniklerle karıştırmak",
+      "neden": "Hepsi uygulama ve etkinlik içerdiği için ayırt edici özellikler unutuluyor.",
+      "hatirlatma": "Önce öğretmenin gösterip açıklaması, sonra öğrencilerin yeterli tekrarla yapması gösterip yaptırmadır. Küçük adımlar, etkin katılım, başarı, anında düzeltme ve bireysel hız programlı öğretimin ilkeleridir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "gosterip-yaptirma"
+      ]
+    },
+    {
+      "id": "deney-ogretmen-ilk-yapmaz",
+      "ad": "Deneyde öğretmenin ön deneme yapmasını ve sonuç tartışmasını gereksiz saymak",
+      "neden": "Deneyi öğrencilerin yapmasına odaklanılıyor, öğretmen hazırlığı ve sonuç tartışması ihmal ediliyor.",
+      "hatirlatma": "Öğretmen beklenmedik durumlara karşı önce kendisi dener, sonra öğrenciler yapar; bilimsel süreç ve sonuçlar tartışılarak bulunur.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "deney-yontemi"
+      ]
+    },
+    {
+      "id": "problem-asama-sirasi",
+      "ad": "Bilimsel yöntem ve problem çözme basamaklarının sırasını karıştırmak",
+      "neden": "Veri toplamanın önce gelmesi gerektiği düşünülüyor.",
+      "hatirlatma": "Bilimsel yöntemde sıra: problemi hissetme, tanımlama, hipotez kurma, veri toplama ve analiz, sınama ve sonuç. Hipotez veri toplamadan önce kurulur.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "problem-cozme-pdo"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt6-al-1",
+      "rol": "alistirma",
+      "altKavram": "gosterip-yaptirma",
+      "soru": "Metin Öğretmen beden eğitimi dersinde \"halk danslarını\" öğretmektedir. Kazandırmak istediği becerileri önce kendisi kolaydan zora doğru öğrencilerine gösterir. Her öğrenciye, istenilen beceriyi kazanması için yeterli zaman ve tekrar etme şansı verir. Metin Öğretmen hangi yöntem veya tekniği kullanmaktadır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 2,
+        "basiliSayfa": 336,
+        "pdfSayfa": 331
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 336-337 örnek soru (B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Benzetim",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Gösterip yaptırma"
+        },
+        {
+          "metin": "Örnek olay",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Programlı öğretim",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Eğitsel oyun",
+          "yanilgi": "baska-teknikle-karistirma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Becerilerin önce kolaydan zora gösterilmesi (gösterip) ve her öğrenciye yeterli zaman ve tekrar fırsatı verilmesi (yaptırma) **gösterip yaptırma** yöntemidir."
+      ]
+    },
+    {
+      "id": "oyt6-al-2",
+      "rol": "alistirma",
+      "altKavram": "deney-yontemi",
+      "soru": "Deney yöntemini etkili kullanmak isteyen bir öğretmen, beklenmedik durumlarla karşılaşmamak için öncelikle aşağıdakilerden hangisini yapmalıdır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 335,
+        "pdfSayfa": 330
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi",
+        "not": "KITAP basılı s. 335 deney yöntemi etkili kullanım maddeleriyle doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Deneyi önce kendisi yapar (ön deneme)"
+        },
+        {
+          "metin": "Deneyi yalnızca öğrencilerin yapmasını bekler",
+          "yanilgi": "deney-ogretmen-ilk-yapmaz"
+        },
+        {
+          "metin": "Sonuçları tartışmadan deneyi bitirir",
+          "yanilgi": "deney-ogretmen-ilk-yapmaz"
+        },
+        {
+          "metin": "Deneyi öğrencilere hiç yaptırmaz, yalnızca gösterir",
+          "yanilgi": "deney-ogretmen-ilk-yapmaz"
+        },
+        {
+          "metin": "Güvenlik önlemlerini deney sırasında düşünür",
+          "yanilgi": "deney-ogretmen-ilk-yapmaz"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Deney yönteminde öğretmen beklenmedik durumlarla karşılaşmamak için bir ya da birkaç kez **ön deneme** yapar; deneyi sonra öğrenciler yapar ve sonuçlar tartışılır."
+      ]
+    },
+    {
+      "id": "oyt6-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "gosterip-yaptirma",
+      "siralamaSabit": true,
+      "soru": "Esra Öğretmen bir derste şunları yapmıştır:\nI. Tüm duyu organlarına yönelik etkinlikler kullanmıştır.\nII. Yaparak, yaşayarak öğrenme amaçlı alıştırmalar yaptırmıştır.\nIII. Uygulamalarda öğrenci katılımını serbest bırakmıştır.\nIV. Öğrencilerinde üst düzey düşünme becerilerini geliştirmeye çalışmıştır.\nBuna göre hangileri gösterip yaptırma yöntemi veya tekniğine uygundur?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 334,
+        "pdfSayfa": 329
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 334 örnek soru (A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "I ve II"
+        },
+        {
+          "metin": "I ve IV",
+          "yanilgi": "gosterip-cozum-arama"
+        },
+        {
+          "metin": "II ve III",
+          "yanilgi": "gosterip-gonullu-katilim"
+        },
+        {
+          "metin": "II ve IV",
+          "yanilgi": "gosterip-cozum-arama"
+        },
+        {
+          "metin": "III ve IV",
+          "yanilgi": "gosterip-gonullu-katilim"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Tüm duyu organlarına yönelik etkinlikler ve yaparak yaşayarak öğrenme gösterip yaptırmaya uygundur.",
+        "Öğrenci katılımını serbest bırakmak uygun değildir; çalışmalar öğretmen kontrolünde bütün öğrencilerle yapılır, gönüllülük aranmaz.",
+        "Üst düzey düşünme becerilerini geliştirmek de uygun değildir; yöntem psiko-motor beceri kazandırmada kullanılır, çözüm yolu bulma amacı yoktur."
+      ]
+    },
+    {
+      "id": "oyt6-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "problem-cozme-pdo",
+      "siralamaSabit": true,
+      "soru": "Dersini araştırma-inceleme stratejisine dayalı olarak işleyen Mahmut Öğretmen, öğrencilerin problem çözme yöntemine göre bilimsel süreç becerilerini kullanarak üst düzey düşünme becerilerini geliştirmesini istemektedir. Öğrencilerinden aşağıdaki aşamaları sırayla takip etmelerini istemiştir:\nI. Problemi hissedin.\nII. Problemi tanımlayın.\nIII. Bilgi toplayın ve literatürü tarayın.\nIV. Veri toplayın.\nV. Hipotez kurun.\nVI. Sonuç ve rapor hazırlayın.\nMahmut Öğretmen daha sonra bir aşamada hata yaptığını fark eder. Bu hatanın giderilmesi için hangi aşamalar yer değiştirmelidir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T6",
+        "soruNo": 1,
+        "basiliSayfa": 18,
+        "pdfSayfa": 16
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "I ve II",
+          "yanilgi": "problem-asama-sirasi"
+        },
+        {
+          "metin": "II ve III",
+          "yanilgi": "problem-asama-sirasi"
+        },
+        {
+          "metin": "II ve V",
+          "yanilgi": "problem-asama-sirasi"
+        },
+        {
+          "metin": "IV ve V"
+        },
+        {
+          "metin": "III ve IV",
+          "yanilgi": "problem-asama-sirasi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Bilimsel yöntemde sıra problemin hissedilmesi, tanımlanması, hipotezin kurulması, verilerin toplanması ve analizi, sonuca varılmasıdır.",
+        "Soruda hipotez kurma veri toplamadan sonra verilmiştir; bu iki aşamanın yer değiştirmesi gerekir."
+      ]
+    },
+    {
+      "id": "oyt6-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "problem-cozme-pdo",
+      "soru": "Probleme dayalı öğrenme ortamında seçilecek problemler için aşağıdakilerden hangisi söylenebilir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 336,
+        "pdfSayfa": 331
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi",
+        "not": "KITAP basılı s. 336 probleme dayalı öğrenme açıklamasıyla doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Gerçek yaşamdan bağımsız, öğrencinin hemen çözebileceği basit durumlar olmalıdır",
+          "yanilgi": "gosterip-cozum-arama"
+        },
+        {
+          "metin": "Öğrenciler için anlamlı ve ilginç olmalı, gerçek dünyanın karmaşıklığını yansıtmalıdır"
+        },
+        {
+          "metin": "Her öğrenci grubu için aynı durum mutlaka problem oluşturur",
+          "yanilgi": "gosterip-cozum-arama"
+        },
+        {
+          "metin": "Çözüm yolu öğretmen tarafından aşama aşama gösterilmelidir",
+          "yanilgi": "gosterip-cozum-arama"
+        },
+        {
+          "metin": "Önceki bilgi ve deneyimlerle kolayca üstesinden gelinen durumlar olmalıdır",
+          "yanilgi": "gosterip-cozum-arama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Problem, öğrenciyi düşünmeye zorlayan ve o anki donanımıyla hemen üstesinden gelemeyeceği bir durumdur; öğrenciler için anlamlı ve ilginç, gerçek yaşamdan bağımsız olmayan ve gerçek dünyanın karmaşıklığını yansıtan durumlar seçilir.",
+        "Bir grup için problem olan durum diğeri için olmayabilir; çözüm yolunun öğretmence gösterilmesi gösterip yaptırmaya özgüdür."
+      ]
+    },
+    {
+      "id": "oyt6-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "gosterip-yaptirma",
+      "soru": "Gösterip yaptırma yöntemini uygulayan bir öğretmen, öğrencinin kazandığı beceriyi değişik durumlarda da kullanabilmesini sağlamaya çalışmaktadır. Bu uygulama aşağıdaki ilkelerden hangisiyle ilgilidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 334,
+        "pdfSayfa": 329
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi",
+        "not": "KITAP basılı s. 334 gösterip yaptırma uygulama ilkeleriyle doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Transfer edebilme"
+        },
+        {
+          "metin": "Anında düzeltme",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Kolaydan zora ilerleme",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Bireysel hız",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Gönüllü katılım",
+          "yanilgi": "gosterip-gonullu-katilim"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Öğrencinin beceri hâline getirdiği davranışı değişik durumlarda kullanabilmesi **transfer edebilme** ilkesidir.",
+        "Anında düzeltme dönütün hemen verilmesi, kolaydan zora ilerleme ise becerilerin sırası ile ilgilidir; gönüllülük esası ise aranmaz."
+      ]
+    },
+    {
+      "id": "oyt6-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "gosterip-yaptirma",
+      "soru": "I. Küçük adımlar ilkesi\nII. Etkin katılım ilkesi\nIII. Başarı ilkesi\nIV. Anında düzeltme ilkesi\nV. Bireysel hız ilkesi\nYukarıda başlıca pekiştirme ilkeleri verilen öğretim tekniği hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 4,
+        "basiliSayfa": 337,
+        "pdfSayfa": 332
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Cevap harfi A kitaptaki gibi bırakıldı."
+      },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kitap anahtarı tartışmalı: kitaptaki gerekçe cümlesi mantıken ters (bireysel farklılıkları dikkate almama denmiş). Anahtara (A) dokunulmadı, ters gerekçe çözüme kopyalanmadı.",
+      "secenekler": [
+        {
+          "metin": "Programlı öğretim"
+        },
+        {
+          "metin": "Altı şapkalı düşünme",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Benzetim",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Mikro öğretim",
+          "yanilgi": "baska-teknikle-karistirma"
+        },
+        {
+          "metin": "Kollegyum",
+          "yanilgi": "baska-teknikle-karistirma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Küçük adımlar, etkin katılım, başarı, anında düzeltme ve bireysel hız ilkeleri **programlı öğretim** tekniğinin ilkeleridir."
+      ]
+    }
+  ]
+}

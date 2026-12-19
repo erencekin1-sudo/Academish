@@ -1,0 +1,1042 @@
+{
+  "id": "oyt-yapilandirmaci-modeller",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 4,
+  "ad": "Yapılandırmacılık, 5E, Proje Temelli Öğrenme ve Kolb",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "Yapılandırmacılıkta bilgi öğrenen tarafından ön bilgi ve yaşantılarla etkin biçimde oluşturulur; önemli olan \"nasıl öğrenildiği\"dir, öğretmen rehberlik eder, birincil kaynaklar kullanılır.\n5E modeli sırayla Giriş, Keşfetme, Açıklama, Detaylandırma ve Değerlendirmedir; her aşamanın öğretmen ve öğrenci rolleri farklıdır.\nProje temelli öğrenme gerçek yaşam senaryosunda disiplinler arası çalışıp somut ürün ortaya koymaktır; Kolb'un yaşantısal öğrenmesi somut yaşantı, yansıtıcı gözlem, soyut kavramsallaştırma ve aktif yaşantı biçimlerinden oluşur.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "314-322",
+      "pdfSayfa": "309-317"
+    },
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "304",
+      "pdfSayfa": "299"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "yapilandirmacilik-ilkeleri",
+      "ad": "Yapılandırmacı kuram ve temel ilkeleri",
+      "tanim": "Bilginin öğrenen tarafından ön bilgi, yaşantı ve sosyal etkileşimle etkin biçimde oluşturulduğunu savunan, ilerlemecilik ve yeniden kurmacılığa dayanan kuramdır. Bilgi nesnel/mutlak değil \"işleyen hipotez\" olarak görülür; \"Ne öğretildi?\" yerine \"Nasıl öğrenildi?\" önemlidir; birincil kaynaklar ve etkinlik merkezli öğretim esastır.",
+      "karisir": [
+        "yapilandirmacilik-5e"
+      ]
+    },
+    {
+      "id": "yapilandirmacilik-5e",
+      "ad": "Yapılandırmacılık ve 5E Modeli",
+      "tanim": "5E modeli yapılandırmacı yaklaşımda kullanılan, Karplus-Atkin öğrenme döngüsünden geliştirilen öğretim modelidir (Bybee, 1997). Aşamalar sırasıyla Giriş (Girme), Keşfetme, Açıklama, Detaylandırma (Derinleştirme) ve Değerlendirmedir.",
+      "karisir": [
+        "proje-temelli-ogrenme",
+        "yapilandirmacilik-ilkeleri"
+      ]
+    },
+    {
+      "id": "proje-temelli-ogrenme",
+      "ad": "Proje Temelli Öğrenme",
+      "tanim": "Dewey, Bruner ve Kilpatrick'e dayanan; öğrencilerin gerçek yaşam senaryosu üzerinde disiplinler arası çalışarak somut ve özgün bir ürün ya da performans ortaya koyduğu, süreç ve ürünün birlikte değerlendirildiği öğrenci merkezli yaklaşımdır.",
+      "karisir": [
+        "yapilandirmacilik-5e",
+        "diger-ogrenme-yaklasimlari"
+      ]
+    },
+    {
+      "id": "yasantisal-ogrenme",
+      "ad": "Yaşantısal Öğrenme (Kolb)",
+      "tanim": "Öğrencilerin etkin ve verimli öğrenme biçimlerine sahip olduğu varsayımına dayanır; bilgi yaşantının zihinsel dönüştürülmesiyle oluşur. Dört biçim: somut yaşantı, yansıtıcı gözlem, soyut kavramsallaştırma, aktif yaşantı (deneyim).",
+      "karisir": [
+        "diger-ogrenme-yaklasimlari"
+      ]
+    },
+    {
+      "id": "diger-ogrenme-yaklasimlari",
+      "ad": "Aktif, Tematik, Kuantum ve Basamaklı Öğretim",
+      "tanim": "Kuram–model şemasında yapılandırmacı kolda yer alan diğer yaklaşımlar: Aktif öğrenme (Good), Tematik öğretim, Kuantum öğrenme (Demirel, 2004) ve Basamaklı öğretim (Nunley; C-B-A basamakları).",
+      "karisir": [
+        "proje-temelli-ogrenme",
+        "yasantisal-ogrenme"
+      ]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Yapılandırmacı kuram ve temel ilkeleri",
+      "metin": "Yapılandırmacılık (Piaget, Bruner, Vygotsky, Dewey, Gestalt, Glasersfeld) ilerlemecilik ve yeniden kurmacılık yaklaşımına dayanır. Öğrenme, deneyime bağlı anlam oluşturma süreci sayılır: birey bilgiyi hazır almaz, ön bilgileri ve yaşantılarıyla **etkin olarak kurar**. Bu yüzden \"Ne öğretildi?\" değil, **\"Nasıl öğrenildi?\"** sorusu önemlidir. Bilgi evrensel doğrular değil, **\"işleyen hipotezler\"** olarak görülür; doğruluğundan çok **üretilmesi ve kullanışlılığı** önemlidir.\nÜç temel varsayım: (1) bilgi çevreden pasif alınmaz, birey tarafından etkin yapılandırılır; (2) bilgiye ulaşmak bireyin yaşantısını düzenleyen bir uyum sürecidir, bilen kişi zihni dışındaki bağımsız bir dünyayı keşfetmez; (3) bilgi bireysel ve toplumsal olarak oluşturulur. **Buluş yolundan farkı:** buluşta öğrenci öğretmenin yönlendirmesiyle nesnel gerçeklere/genellemelere ulaşır; yapılandırmacılıkta kendi öznel anlamını üretir.\nÖğretimde öğrenme sorumluluğu öğrencidedir; ders programı ilgi ve ihtiyaçlara göre esnek yönlendirilir, tümdengelim ve temel kavramlara ağırlık verilir. Öğretmen öğretmez, deneyim yaşatır; rehberlik eder, öğrenciyle birlikte araştırır ve öğrenir. Öğretim **birincil kaynaklara** dayanır: gerçek ortam, deney, işlenmemiş ham veri, gözlem, arşiv araştırması; ikincil kaynaklar ise kitap, öğretmen anlatımı ve eğitim yazılımlarıdır. Değerlendirme sürece yöneliktir (portfolyo, proje, rapor, gözlem); öğrenci kendini ve arkadaşlarını da değerlendirir. Uygulamada probleme dayalı öğrenme, iş birliğine dayalı öğrenme, sorgulamaya dayalı öğrenme, buluşa dayalı öğrenme, çoklu zekâ, bireyselleştirilmiş öğretim, 5E, gözlem ve sergi gibi yöntem ve tekniklere yer verilir.",
+      "tablo": {
+        "basliklar": [
+          "Ölçüt",
+          "Bilgi-işleme / davranışçı bakış",
+          "Yapılandırmacı bakış"
+        ],
+        "satirlar": [
+          [
+            "Bilginin doğası",
+            "Öğrenenden bağımsız, dış gerçeğe dayalı",
+            "Birey tarafından etkin kurulan, öznel ve sosyal-kültürel bağlamlı"
+          ],
+          [
+            "Öğrenen",
+            "Bilgiyi dışarıdan alan",
+            "Bilgiyi kendi ön bilgi ve yaşantılarıyla oluşturan, sorumluluğu üstlenen"
+          ],
+          [
+            "Öğretmenin rolü",
+            "Dış dünya bilgisini aktarmak",
+            "Rehberlik etmek, deneyim yaşatmak, birlikte araştırmak"
+          ],
+          [
+            "Kaynak",
+            "Ders kitabı, anlatım (ikincil)",
+            "Gerçek ortam, ham veri, deney (birincil)"
+          ],
+          [
+            "Odak",
+            "Ne öğretildi?",
+            "Nasıl öğrenildi?"
+          ]
+        ]
+      },
+      "uyari": "Kitapta 6.1 \"Davranışçılık ve Yapılandırmacılığın Karşılaştırılması\" başlığı altında karşılaştırma tablosu yoktur; yalnızca yapılandırmacılığın üç varsayımı verilir. Yukarıdaki tablo, kitabın s. 314'teki pozitivist/postmodern açıklamasından derlenmiş özettir."
+    },
+    {
+      "baslik": "5E öğretim modeli ve aşama rolleri",
+      "metin": "Yapılandırmacı yaklaşımın uygulanmasında kullanılan 5E modeli, Karplus ve Atkin'in öğrenme döngüsünden (araştırma, buluş, keşif aşamalarından) geliştirilmiştir (Bybee, 1997; Carin ve Bass, 2000). Öğrencinin başlangıçta var olan kavramlarını, fikirlerini yansıtıp akranlarla ve çevreyle etkileşim kurarak yeniden tanımlamasını, düzenlemesini ve yorumlamasını, böylece **kavram değişimi** için gereken koşulları sağlamayı amaçlar. Aşamalar sırayla: Giriş, Keşfetme, Açıklama, Detaylandırma, Değerlendirme.\nGiriş'te öğretmen ilgi ve merak uyandırır, soru sorar, öğrencilerin ne düşündüğünü ortaya çıkarır; öğrenci \"Bu konu hakkında ben daha önce neler biliyordum?\" gibi sorular sorar. Keşfetmede öğretmen **doğrudan talimat vermeden** öğrencilerin çalışmasını teşvik eder, gerektiğinde araştırmayı yönlendiren sorular sorar ve danışman olur; öğrenci tahminlerini ve hipotezlerini test eder, alternatifleri tartışır, gözlemlerini kaydeder, yargıya varmaktan kaçınır. Açıklamada öğrenci kavramları kendi kelimeleriyle açıklar ve kanıt gösterir; **formal tanım ve adlandırmaları öğretmen** bu aşamada sunar. Detaylandırmada öğrenci yeni adlandırmaları ve becerileri **yeni ama benzer durumlara** uygular, öğretmen alternatif açıklamaları hatırlatır. Değerlendirmede öğretmen öğrencileri gözlemler, bilgi ve becerileri değerlendirir, \"Niçin ... olduğunu düşünüyorsun?\", \"Ne gibi kanıtların var?\" gibi **açık uçlu sorular** yöneltir; öğrenci kendi ilerlemesini değerlendirir ve yeni araştırmaları teşvik edecek sorular sorar.",
+      "tablo": {
+        "basliklar": [
+          "Aşama",
+          "Öğretmen",
+          "Öğrenci"
+        ],
+        "satirlar": [
+          [
+            "1. Giriş",
+            "İlgi uyandırır, merak oluşturur, soru sorar, öğrencilerin ne düşündüğünü ortaya çıkarır",
+            "Konuya ilgi gösterir; \"Bu konu hakkında daha önce neler biliyordum?\" diye sorar"
+          ],
+          [
+            "2. Keşfetme",
+            "Doğrudan talimat vermeden çalışmayı teşvik eder, danışman olur, zaman tanır",
+            "Tahmin ve hipotezleri test eder, alternatifleri tartışır, gözlemleri kaydeder, yargıdan kaçınır"
+          ],
+          [
+            "3. Açıklama",
+            "Öğrencilerden açıklama ve kanıt ister; formal tanım ve adlandırmaları sunar",
+            "Çözümleri diğerlerine açıklar, açıklamaları eleştirel dinler, sorgular"
+          ],
+          [
+            "4. Detaylandırma",
+            "Formal tanımların yeni durumlarda kullanılmasını teşvik eder, alternatif açıklamaları hatırlatır",
+            "Yeni kavram ve becerileri benzer durumlara uygular, kanıtlarla mantıklı çıkarım yapar"
+          ],
+          [
+            "5. Değerlendirme",
+            "Gözlemler, bilgi ve becerileri değerlendirir, açık uçlu sorular sorar",
+            "Açık uçlu soruları yanıtlar, kendi ilerlemesini değerlendirir"
+          ]
+        ]
+      },
+      "uyari": "Kitapta 5E adları tutarsızdır: metin ve tablolarda Giriş ve Detaylandırma geçerken aynı sayfadaki örnek soruda Girme ve Derinleştirme kullanılır. Aynı aşamalardır; bu konuda tablo adları esas alınmıştır."
+    },
+    {
+      "baslik": "Proje temelli öğrenme",
+      "metin": "Proje temelli (tabanlı) öğrenme Dewey, Bruner ve Kilpatrick tarafından geliştirilmiştir; ilerlemeci eğitim akımına, pragmatik felsefeye ve yapılandırmacı öğrenme yaklaşımına uygundur. Öğrenciler bireysel ya da grup olarak, diğer disiplinlerle ilişkili bir **problem senaryosu** üzerinde çalışır; sonunda bir **ürün ya da performans** ortaya koyar. Ana düşünce: \"Okul yaşamın kendisidir.\" Öğretmen planlama ve organizasyonda arka planda kalır, danışman ve yol gösterici olur; **süreç ve ürün birlikte** değerlendirilir. Çalışma disiplinler arasıdır; üst düzey düşünme, problem çözme, yaratıcılık, sorgulama, eleştirel düşünme kullanılır; yavaş ve hızlı öğrenenler için uygundur. Proje birkaç saat sürebileceği gibi birkaç ay ya da dönem de sürebilir; sonunda bitki, araç, rapor gibi somut ürünler ortaya konur.\n**Aşamalar (sıra önemlidir):** hedeflerin belirlenmesi; yapılacak işin ya da konunun belirlenip tanımlanması; takımların oluşturulması; sonuç raporunun özelliklerinin ve sunum biçiminin belirlenmesi; çalışma takviminin oluşturulması; kontrol noktalarının belirlenmesi; değerlendirme ölçütlerinin ve yeterlik düzeylerinin belirlenmesi; bilgilerin toplanması; bilgilerin örgütlenip raporlaştırılması; projenin sunulması. Örnek projeler: bölgemizdeki kuraklık sorununa önlem alma, deprem alarm sistemi, atıklardan yararlanma, güneş enerjisi dönüştüren sulama sistemi. Geliştirilen öğrenci özellikleri: yaşam becerileri, zihinsel beceriler, bilgi edinme-kullanma-transfer, bireysel ve grupla çalışma, otokontrol (hedef belirleme, zaman yönetimi) ve tutum-inançlar (öğrenme sevgisi, başarı duygusu, öz güven).",
+      "tablo": {
+        "basliklar": [
+          "Sıra",
+          "Proje aşaması"
+        ],
+        "satirlar": [
+          [
+            "1",
+            "Hedeflerin belirlenmesi"
+          ],
+          [
+            "2",
+            "Yapılacak işin/konunun belirlenip tanımlanması"
+          ],
+          [
+            "3",
+            "Takımların oluşturulması"
+          ],
+          [
+            "4",
+            "Sonuç raporunun özellikleri ve sunum biçiminin belirlenmesi"
+          ],
+          [
+            "5",
+            "Çalışma takviminin oluşturulması"
+          ],
+          [
+            "6",
+            "Kontrol noktalarının belirlenmesi"
+          ],
+          [
+            "7",
+            "Değerlendirme ölçütleri ve yeterlik düzeylerinin belirlenmesi"
+          ],
+          [
+            "8",
+            "Bilgilerin toplanması"
+          ],
+          [
+            "9",
+            "Bilgilerin örgütlenip raporlaştırılması"
+          ],
+          [
+            "10",
+            "Projenin sunulması"
+          ]
+        ]
+      },
+      "uyari": "Kitabın proje tanımı: öğrencilerin araştırma, problem çözme gibi üst düzey düşünme gerektiren, gerçek yaşama benzer işler üzerinde, özgün bir ürün ortaya koymak amacıyla yaptıkları çalışmalardır. Ayrıca s. 321'deki örnek soruda kökte \"çribin\" dizgi hatası vardır (doğrusu \"gribin\")."
+    },
+    {
+      "baslik": "Yaşantısal (Kolb) öğrenme ve diğer yapılandırmacı modeller",
+      "metin": "Kolb'un yaşantısal (yaşantı temelli) öğrenmesi, öğrencilerin etkin ve verimli öğrenme biçimlerine sahip olduğu varsayımına dayanır; öğretme-öğrenme süreçleri öğrenme biçimlerine göre düzenlenir. Bilgi bütünüyle elde edilmez ya da taklit edilmez; zihinsel dönüştürme süreciyle edinilir. Bireyler bilgiyi **hissederek veya düşünerek algılar, izleyerek veya yaparak işler.** Dört biçim: **somut yaşantı** (hissederek, sezerek, dokunarak; ön yargısız yeni yaşantılara açıklık), **yansıtıcı gözlem** (izleyerek; yaşantıyı çok boyutlu gözlemleme; \"nasıl\" ve \"neden\" sorularıyla sorgulama), **soyut kavramsallaştırma** (gözlemleri mantıksal, sağlam kuramlara dayalı kavramlara dönüştürme) ve **aktif yaşantı / deneyim** (problem çözerek, etkinlikte bulunarak, karar vererek yaparak-yaşayarak öğrenme).\nKuram–model şemasındaki diğer yapılandırmacı yaklaşımlar: **Aktif öğrenme (Good):** öğrenci tartışarak, hipotez kurarak, araştırarak öğrenme sorumluluğunu üstlenir; amacını belirler, etkinliklerini seçer, hatalarını ve başarılarını kendi belirler; öğretmen yardımcıdır. **Tematik öğretim:** bir kavram ya da tema etrafında disiplinler arası bütünlük, zenginleştirilmiş etkinlikler (oyun, tiyatro, beste, afiş vb.). **Kuantum öğrenme (Demirel, 2004):** bireyin her yönüyle kendini gerçekleştirmesi; olay ve olguları değerlendirmede sorgulama ve tümdengelimci anlayış, öznel gerçeklik oluşturma, kesin yargılardan kaçınma; sorumluluk öğrencidedir. **Basamaklı öğretim (Nunley):** Bloom taksonomisine göre düzenlenir; öğrenci C, B ve A basamaklarında giderek zorlaşan görevleri yapar: C'de temel bilgi edinme, B'de bilgiyi farklı problem durumlarında kullanma, A'da analiz, sentez, eleştirel ve yaratıcı düşünme.",
+      "tablo": {
+        "basliklar": [
+          "Kolb biçimi",
+          "Nasıl öğrenir / ipucu"
+        ],
+        "satirlar": [
+          [
+            "Somut yaşantı",
+            "Hissederek, sezerek, dokunarak; yeni yaşantılara açık"
+          ],
+          [
+            "Yansıtıcı gözlem",
+            "İzleyerek; dikkatle dinleyip düşünür; \"nasıl\" ve \"neden\" sorularını sorar"
+          ],
+          [
+            "Soyut kavramsallaştırma",
+            "Düşünerek; gözlemleri mantıksal kuramlara ve kavramlara dönüştürür"
+          ],
+          [
+            "Aktif yaşantı (deneyim)",
+            "Yaparak-yaşayarak; problem çözer, etkinlikte bulunur, karar verir"
+          ]
+        ]
+      },
+      "ornek": "Basamaklı öğretim örneği: C'de ders kitabındaki soruları yanıtlama, B'de bilgiyi farklı problemlerde kullanma, A'da özgün bir ürün/hikâye oluşturma gibi görevler."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Tarih dersinde öğretmen belge ve eşyaları dağıtıp incelettirmiş, sonra gruplarda soru sorarak tartıştırmıştır. Grup içi tartışma 5E'nin hangi aşamasıdır?",
+      "adimlar": [
+        "Öğretmen doğrudan bilgi vermiyor, öğrenciler materyalleri kendileri inceliyor ve tartışıyor.",
+        "Hipotez ve tahmin geliştirme, gözlem ve tartışma Keşfetme aşamasının özelliğidir.",
+        "Formal kavram sunumu olsaydı Açıklama olurdu."
+      ],
+      "cevap": "Keşfetme"
+    },
+    {
+      "soru": "Dikkatle dinleyen, bilgiyi sezgi yoluyla kavrayan ve \"nasıl\", \"neden\" sorularını soran öğrenci Kolb'a göre hangi biçimdedir?",
+      "adimlar": [
+        "İzleyerek ve düşünerek öğrenme vurgusu var.",
+        "\"Nasıl\" ve \"neden\" soruları yansıtıcı gözlemin ayırt edici ipucudur.",
+        "Mantıksal kuram kurma soyut kavramsallaştırma, yaparak öğrenme aktif yaşantıdır."
+      ],
+      "cevap": "Yansıtıcı gözlem"
+    }
+  ],
+  "ipuclari": [
+    "Soru kökünde \"talimat vermeden\", \"hipotez\", \"tartışma\" geçiyorsa Keşfetme; \"ön bilgi\", \"ilgi/merak\" geçiyorsa Giriş; \"yeni benzer durum\" geçiyorsa Detaylandırma.",
+    "Kolb'da \"nasıl/neden\" = yansıtıcı gözlem; \"hissederek\" = somut; \"mantıksal kuram\" = soyut; \"yaparak\" = aktif. Proje = gerçek yaşam senaryosu + somut ürün + sunum.",
+    "\"Yapılandırmacı öğretmen ... DEĞİLDİR\" sorularında bilgi aktarma, kesin tek doğru, önceden bağlayıcı program ve rekabeti eleyin."
+  ],
+  "yanilgilar": [
+    {
+      "id": "yapilandirmaci-ilke-tuzagi",
+      "ad": "Yapılandırmacı ilkelerle davranışçı/geleneksel ilkeleri karıştırmak",
+      "neden": "Kök \"DEĞİLDİR/BEKLENMEZ\" olunca ya da öğretmen rolü sorulunca bilgi aktarma, kesin doğru bilgi, önceden hazırlanmış program ve rekabet gibi geleneksel öğeler yapılandırmacı sanılıyor.",
+      "hatirlatma": "Yapılandırmacılıkta bilgi aktarılmaz, öğrenci tarafından oluşturulur; bilgi \"işleyen hipotez\"tir; sorumluluk öğrencidedir; program esnektir; birincil kaynaklar ve iş birliği esastır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "yapilandirmacilik-ilkeleri"
+      ]
+    },
+    {
+      "id": "yapilandirmaci-5e-karisikligi",
+      "ad": "5E aşamalarını birbiriyle karıştırmak",
+      "neden": "Giriş ile Keşfetme, Açıklama ile Detaylandırma etkinlikleri benzer görünüyor; aşama adları da kitapta iki biçimde geçiyor (Girme/Derinleştirme).",
+      "hatirlatma": "Giriş (Girme) = ilgi ve ön bilgi; Keşfetme = talimatsız hipotez/gözlem/tartışma; Açıklama = kanıtlı açıklama + öğretmenin formal tanımı; Detaylandırma = yeni benzer durumlara uygulama; Değerlendirme = açık uçlu sorular, öz değerlendirme.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "yapilandirmacilik-5e"
+      ]
+    },
+    {
+      "id": "proje-yontem-karisikligi",
+      "ad": "Proje temelli öğrenmeyi problem çözme veya başka yöntemlerle karıştırmak",
+      "neden": "Gerçek yaşam, üst düzey düşünme ve araştırma vurgusu proje dışındaki yöntemlerde de bulunduğundan ayırt edici öge gözden kaçıyor.",
+      "hatirlatma": "Proje temelli öğrenmede gerçek yaşam senaryosu üzerinde disiplinler arası çalışılır ve sonunda somut ürün/performans ortaya konur; süreç ve ürün birlikte değerlendirilir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "proje-temelli-ogrenme"
+      ]
+    },
+    {
+      "id": "kolb-stilleri-karisikligi",
+      "ad": "Kolb'un dört öğrenme biçimini birbiriyle karıştırmak",
+      "neden": "Hissederek/düşünerek algılama ile izleyerek/yaparak işleme ayrımı unutuluyor; \"aktif\" ve \"yansıtıcı\" ile \"somut\" ve \"soyut\" birbirine karışıyor.",
+      "hatirlatma": "Hissederek = somut yaşantı; izleyerek (\"nasıl/neden\") = yansıtıcı gözlem; düşünerek/mantıksal kuram = soyut kavramsallaştırma; yaparak-yaşayarak = aktif yaşantı.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "yasantisal-ogrenme"
+      ]
+    },
+    {
+      "id": "basamakli-ogretim-tuzagi",
+      "ad": "Basamaklı öğretimde basamak düzeylerini karıştırmak",
+      "neden": "Bilgi toplama, özetleme, uzmana danışma gibi etkinlikler üst düzey görev sanılıyor.",
+      "hatirlatma": "Nunley'de C temel bilgi edinme, B bilgiyi problem durumlarında kullanma, A analiz-sentez ve eleştirel/yaratıcı düşünme (özgün ürün) basamağıdır.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "diger-ogrenme-yaklasimlari"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt1-al-3",
+      "rol": "alistirma",
+      "altKavram": "yapilandirmacilik-5e",
+      "soru": "Isı iletkenliği ve yalıtım konusunu işleyen öğretmen, öğrencilere evde kaynayan çorbayı karıştırırken elin yanmaması için metal veya tahta kaşıktan hangisinin tercih edilmesi gerektiğini sorar ve nedenlerini paylaşmalarını sağlar. Bu etkinlik 5E modelinin hangi aşamasını en iyi ifade eder?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 318,
+        "pdfSayfa": 313
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 318 örnek soru (C) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Keşfetme",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "Derinleştirme (Detaylandırma)",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "Girme (Giriş)"
+        },
+        {
+          "metin": "Açıklama",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "Değerlendirme",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Soru öğrencilerin dikkatini çekmeyi, merak uyandırmayı ve ön bilgilerini harekete geçirmeyi amaçlamaktadır.",
+        "Bu rol 5E modelinin **Giriş (Girme)** aşamasına aittir."
+      ]
+    },
+    {
+      "id": "oyt5-al-1",
+      "rol": "alistirma",
+      "altKavram": "yapilandirmacilik-ilkeleri",
+      "soru": "Aşağıdakilerden hangisi yapılandırmacı öğretme-öğrenme yaklaşımının TEMEL özelliklerinden birisi DEĞİLDİR?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 7,
+        "basiliSayfa": 380,
+        "pdfSayfa": 375
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 380 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Piaget ve Bruner'in zihinsel gelişim kuramları üzerinde geliştirilmiştir.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "İçeriğin anlamlı bir yapı bütünlüğünde aktarılmasını temel almaktır."
+        },
+        {
+          "metin": "Öğrencinin deneyimleri üzerinde düşünmesi sağlanır.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğretmek değil, öğrenme esastır.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "İşbirlikli bir öğrenme ortamını destekler.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yapılandırmacılıkta bilgi öğretmen tarafından bütünlüklü biçimde aktarılmaz; öğrenci tarafından etkin biçimde oluşturulur.",
+        "Diğer ifadeler (zihinsel gelişim kuramlarına dayanma, deneyim üzerinde düşünme, öğrenmenin esas alınması, işbirlikli ortam) yaklaşımın özellikleridir."
+      ]
+    },
+    {
+      "id": "oyt5-al-2",
+      "rol": "alistirma",
+      "altKavram": "yapilandirmacilik-5e",
+      "soru": "5E Modelinin kullanıldığı bir Tarih dersinde, öğretmen öğrencilere tarihî önem taşıyan belge ve eşyaları dağıtmış ve incelemelerini istemiştir. Öğrenciler bir süre bu materyalleri inceledikten sonra öğretmen onlara bu eşya ve belgelerle ilgili bildiklerini sormuş ve onları gruplara ayırmıştır. Daha sonra onlara bu materyallerle ilgili sorular yöneltmiş ve grupların kendi içinde tartışmalarını sağlamıştır. Buna göre öğretmenin \"grupların kendi içinde tartışmalarını sağlaması\" 5E Modelinin aşağıdaki aşamalarından hangisinde olduklarını gösterir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T3",
+        "soruNo": 6,
+        "basiliSayfa": 11,
+        "pdfSayfa": 9
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Girme",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "Keşfetme"
+        },
+        {
+          "metin": "Açıklama",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "Derinleştirme",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "Değerlendirme",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Doğrudan bilgi verilmeden öğrencilerin materyali incelemesi, soruları ve grup içi tartışmayla tahmin-hipotez geliştirmesi Keşfetme aşamasının özelliğidir.",
+        "Bildiklerini sorma (ön bilgi) Girme aşamasında kalır; kavramların formal sunumu ise Açıklama aşamasındadır."
+      ]
+    },
+    {
+      "id": "oyt5-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "yapilandirmacilik-ilkeleri",
+      "soru": "Aşağıdakilerden hangisi yapılandırmacı öğretme-öğrenme yaklaşımının temel sayıltılarından birisi DEĞİLDİR?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 4,
+        "basiliSayfa": 379,
+        "pdfSayfa": 374
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 379 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Bilginin doğruluğundan çok üretilmesi ve kullanışlılığı önemlidir.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğrenme sorumluluğu öğrencidedir.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Doğru ve geçerli bilgilerin üretilmesi esastır."
+        },
+        {
+          "metin": "Etkinlik merkezli eğitim uygulamalarını kullanır.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Doğru bilginin, öznellikle mümkün olduğunu savunur.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yapılandırmacılıkta bilginin kesin doğruluğundan çok oluşturulması ve kullanışlı olması önemlidir; bilgi mutlak/nesnel değil \"işleyen hipotez\" sayılır.",
+        "Dolayısıyla \"doğru ve geçerli bilgiyi üretmek esastır\" ifadesi yaklaşımın sayıltısı değildir."
+      ]
+    },
+    {
+      "id": "oyt5-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "yapilandirmacilik-ilkeleri",
+      "soru": "Yapılandırmacı öğrenme kuramını benimseyen öğretmenin yapacağı etkinliklerden birisi DEĞİLDİR?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 6,
+        "basiliSayfa": 380,
+        "pdfSayfa": 375
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 380 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğretim sürecini planlama ve öğrenmeleri kontrol etme"
+        },
+        {
+          "metin": "Uygulama-deneme ağırlıklı öğretimi gerçekleştirme",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Süreç odaklı değerlendirmeye ağırlık verme",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğrencinin özgüvenini ve sorumluluk duygusunu geliştirme",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğrencilerin bireysel ya da grupla etkinliğe katılımını sağlama",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yapılandırmacı öğretmen öğretmez, deneyim yaşatır; öğrenme sorumluluğu öğrencidedir.",
+        "Planlama ve öğrenmeleri denetim altında tutma rolü öğretmen merkezli bir anlayışa aittir; diğer ifadeler yapılandırmacı öğretmenin rolleridir."
+      ]
+    },
+    {
+      "id": "oyt5-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "yapilandirmacilik-ilkeleri",
+      "soru": "Aşağıdakilerden hangisi yapılandırmacı öğretme-öğrenme yaklaşımına göre düzenlenen öğretim etkinliklerinde söz konusu OLAMAZ?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 8,
+        "basiliSayfa": 380,
+        "pdfSayfa": 375
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 380 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğretim uygulamaları öncelikle birincil bilgi kaynaklarına dayanır.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğretim sürecinde öğrencilerin istekleri, ilgileri, ihtiyaçları ve sorunları geniş yer tutar.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğretmen önceden hazırladığı öğretim programlarına sıkı sıkıya uyar."
+        },
+        {
+          "metin": "Öğrenci uyaranların özümleyicisi ve davranışa dönüştürücüsüdür.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğrenilenler günlük yaşamla ilişkilidir.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yapılandırmacı yaklaşımda öğretim programı öğrencilerin ilgi ve gereksinimlerine göre yönlendirilir ve gerekirse planlar değiştirilir.",
+        "Önceden hazırlanmış programa sıkı sıkıya bağlı kalmak bu anlayışla bağdaşmaz."
+      ]
+    },
+    {
+      "id": "oyt5-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "yapilandirmacilik-ilkeleri",
+      "soru": "Son yıllarda sosyal bilimlerde ve davranış bilimlerinde meydana gelen değişmeler öğretme-öğrenme sürecinde yeniden yapılanmanın gerekliliğini ön plana çıkarmıştır. Buna göre, aşağıdakilerden hangisi öğretme-öğrenme sürecinde yeniden yapılanma çalışmalarının değişkenlerinden birisi DEĞİLDİR?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 9,
+        "basiliSayfa": 380,
+        "pdfSayfa": 375
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 380 konu testi sorusu; şeritteki anahtar korundu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrenmeyi öğrenme",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Bilgiyi üretme",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Bireysel ve grupla çalışma",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Bireysel çıkarları koruma"
+        },
+        {
+          "metin": "Rekabeti destekleme",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Yeniden yapılanma çalışmalarında öğrenmeyi öğrenme, bilgiyi üretme, bireysel ve grupla çalışma öne çıkar.",
+        "Kitap anahtarı bireysel çıkarları korumayı değişken saymaz."
+      ],
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Kitap anahtarı tartışmalı: rekabeti destekleme şıkkı da yapılandırmacı ilkelerle (iş birliği, ortak çalışma) bağdaşmıyor görünüyor; anahtara dokunulmadı."
+    },
+    {
+      "id": "oyt5-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "yapilandirmacilik-ilkeleri",
+      "soru": "Öğrenmeyi deneyimlere bağlı anlam oluşturma süreci olarak ele alan bir öğretmenin eğitim uygulamalarına ilişkin hangisini yapması BEKLENMEZ?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 8,
+        "basiliSayfa": 372,
+        "pdfSayfa": 367
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 372 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Bilgileri anlamlı bir bütün oluşturacak şekilde aktarma ve açıklama"
+        },
+        {
+          "metin": "Bilginin öğrenci tarafından üretilmesine uygun etkinlikler oluşturma",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğrenme sürecinde sosyal etkileşimi sağlama",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğretim etkinliklerini birincil bilgi kaynaklarına göre düzenleme",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Kavram ve genellemeleri sürecin başında sunma",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yapılandırmacı öğretmen bilgiyi aktarıp açıklamaz; öğrencinin bilgiyi kendisinin oluşturmasına uygun etkinlikler kurar.",
+        "Sosyal etkileşim ve birincil kaynaklar yaklaşımın temel öğeleridir."
+      ]
+    },
+    {
+      "id": "oyt5-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "yapilandirmacilik-5e",
+      "soru": "Bir öğretmen, 5E Modelini dikkate alarak aşağıdaki şekilde etkinlikler yaptırmıştır: I. Öğrendikleri bilgileri başka hayat problemlerine aktarmalarını sağlamıştır. II. Bir resim göstererek ön bilgilerini ortaya çıkarmıştır. III. Elde ettikleri bilgileri sınıfa gelip sunmalarını istemiş ve eksik kalan yerleri kendisi tamamlamıştır. IV. Bilgiye ulaşmaları ve probleme çözüm bulmalarını sağlamıştır. V. Kendindeki gelişmeleri görmeleri için kavram haritası hazırlatmıştır. 5E Modelinin aşamaları dikkate alındığında doğru sıralama aşağıdaki seçeneklerden hangisinde verilmiştir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 12,
+        "basiliSayfa": 15,
+        "pdfSayfa": 13
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı. Not: SB baskısında ikinci şık \"II, V, I, IV, II\" (II tekrarlı) olarak basılmıştır."
+      },
+      "secenekler": [
+        {
+          "metin": "III, II, IV, I, V",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "II, V, I, IV, II",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "II, IV, V, III, I",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        },
+        {
+          "metin": "II, IV, III, I, V"
+        },
+        {
+          "metin": "III, I, II, V, IV",
+          "yanilgi": "yapilandirmaci-5e-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "II ön bilgileri ortaya çıkarır (Giriş); IV bilgiye ulaşma ve probleme çözüm bulma (Keşfetme); III bulguları sunma, eksikleri öğretmenin tamamlaması (Açıklama); I bilginin yeni durumlara aktarılması (Detaylandırma); V gelişimi görme ve kavram haritası (Değerlendirme).",
+        "Sıra: II, IV, III, I, V."
+      ],
+      "siralamaSabit": true
+    },
+    {
+      "id": "oyt5-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "yapilandirmacilik-ilkeleri",
+      "soru": "Yapılandırmacı eğitim anlayışına sahip olan bir öğretmenin aşağıdakilerden hangisini yapması beklenmez?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T5",
+        "soruNo": 9,
+        "basiliSayfa": 17,
+        "pdfSayfa": 15
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrencilerinden kendisinin önceden verdiği konulara hazırlanıp sınıfta sunmalarını ister."
+        },
+        {
+          "metin": "Nesnel bilginin olmayacağına inanır.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğrencilerinin birincil veri kaynaklarına ulaşmalarını ister.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Öğrencilerinin bilgiyi kendince anlamlandırmalarını ister.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        },
+        {
+          "metin": "Kendisinin de öğrencilerle birlikte öğrenmesi gerektiğini düşünür.",
+          "yanilgi": "yapilandirmaci-ilke-tuzagi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yapılandırmacı öğretmen öğrenciye bilgi konularını önceden dayatıp sunum yaptırmaz; öğrenci bilgiyi kendi anlamlandırır.",
+        "Diğer ifadeler yaklaşımla uyumludur: bilgi nesnel değildir, birincil kaynaklar kullanılır, öğretmen ve öğrenci birlikte araştırır ve öğrenir."
+      ]
+    },
+    {
+      "id": "oyt1-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "proje-temelli-ogrenme",
+      "soru": "Elif Öğretmen, sınıfta bir grubun gribe yakalanması üzerine 'Sağlığını koruma sorumluluğunu üstlenir.' kazanımı için öğrencilerden gribin sebepleri, yayılması, tedavisi ve korunma yolları hakkında araştırma yapmalarını, bulgularına eleştirel düşüncelerini katarak sınıfta paylaşmalarını ister. Bu çalışma hangisine örnektir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 321,
+        "pdfSayfa": 316
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 321 örnek soru (D) ile uyumlu; kökteki 'çribin' dizgi hatası 'gribin' olarak düzeltildi."
+      },
+      "secenekler": [
+        {
+          "metin": "Fikir taraması",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "Örnek olay",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "Görüşme",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "Proje"
+        },
+        {
+          "metin": "Konuşma halkası",
+          "yanilgi": "proje-yontem-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Gerçek yaşamda karşılaşılan bir sorunun araştırılması, eleştirel düşünceyle bulgu ve özgün ürün oluşturulup sınıfta paylaşılması **proje temelli öğrenme**dir."
+      ]
+    },
+    {
+      "id": "oyt5-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "proje-temelli-ogrenme",
+      "soru": "Proje temelli öğrenmeyi, problem çözme temelli öğrenmeden ayıran en önemli özelliği aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-MAA T5",
+        "soruNo": 11,
+        "basiliSayfa": 64,
+        "pdfSayfa": 62
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Bilimsel olması",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "Ürünün ortaya çıkması"
+        },
+        {
+          "metin": "Üst düzey düşünme becerileri gerektirmesi",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "Gerçek yaşamla ilişkili olması",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "Bireyin yaşantılarına dayalı olması",
+          "yanilgi": "proje-yontem-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Proje temelli öğrenmede öğrenci bireysel ve grup çalışmasının sonunda somut bir ürün ya da performans ortaya koyar.",
+        "Üst düzey düşünme ve gerçek yaşamla ilişki problem çözmede de vardır; ayırt edici olan ürün oluşturmadır."
+      ]
+    },
+    {
+      "id": "oyt5-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "proje-temelli-ogrenme",
+      "soru": "Bir öğretmen derste öğrencilerine, \"Evlendiğinizi ve çocuğunuz olduğunu hayal edin, çocuğunuz sürekli uyanıyor ve siz bundan çok rahatsız olmaya başlıyorsunuz. Böyle bir durumda kendiliğinden sallanan bir beşik tasarlamanızı ve bu yaptığınız çalışmayı sınıfa getirip anlatmanızı istiyorum.\" demiştir. Buna göre öğrenme-öğretme yaşantıları bağlamında, öğretmenin yaptırdığı çalışmalar aşağıdakilerden hangisinin kapsamındadır?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-MAA T8",
+        "soruNo": 10,
+        "basiliSayfa": 70,
+        "pdfSayfa": 68
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Yaşantı temelli öğrenme",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "Bağlam temelli öğrenme",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "Proje tabanlı öğrenme"
+        },
+        {
+          "metin": "Sorgulamaya dayalı öğrenme",
+          "yanilgi": "proje-yontem-karisikligi"
+        },
+        {
+          "metin": "İş birlikçi öğrenme",
+          "yanilgi": "proje-yontem-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Senaryo çerçevesinde bir sorun verilmiş, öğrenciden somut bir ürün (beşik) tasarlaması ve bunu sunması istenmiştir.",
+        "Gerçek yaşam senaryosu, somut ürün ve sunum proje tabanlı öğrenmenin ayırt edici öğeleridir."
+      ]
+    },
+    {
+      "id": "oyt1-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "yasantisal-ogrenme",
+      "soru": "Ayşe, derste anlatılanları dikkatlice düşünen ve sezgi yoluyla çok iyi anlayan bir öğrencidir. Öğrendiklerinin özünü kavrayarak 'ne' sorusundan çok 'nasıl' ve 'neden' sorularına yanıt aramaktadır. Kolb'a göre Ayşe hangi öğrenme biçimindedir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 322,
+        "pdfSayfa": 317
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 322 örnek soru (D) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Uzamsal öğrenme",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Eklemleme",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Somut yaşantı",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Yansıtıcı gözlem"
+        },
+        {
+          "metin": "Soyut kavramsallaştırma",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kolb'a göre izleyerek/dikkatle düşünerek öğrenen ve **'nasıl'** ile **'neden'** sorularına yanıt arayan öğrenci **yansıtıcı gözlem** stilindedir."
+      ]
+    },
+    {
+      "id": "oyt5-kt-10",
+      "rol": "konuTesti",
+      "altKavram": "yasantisal-ogrenme",
+      "soru": "Mevlüt Öğretmen'in, öğrencilerinin öğrenme stillerine verdiği dönütler dikkate alındığında Kolb'a göre hangisine yanlış bir dönüt vermiş olabilir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T3",
+        "soruNo": 10,
+        "basiliSayfa": 12,
+        "pdfSayfa": 10
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Arzu sen hislerine ve duygularına göre hareket ettiğin için somutsun.",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Hatice sen mantık analizi yapıp neden-sonuç ilişkisi kurduğun için soyutsun.",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Tolga sen izlemeyi sevip bilgiyi içselleştirdiğin ve öğrenme süreçlerine aktardığın için aktifsin."
+        },
+        {
+          "metin": "İsmail sen ne öğrendiğinden çok nasıl öğrendiğine dikkat ettiğin için yansıtıcı gözlemcisin.",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Fatmanur sen beraber proje yapmayı sevdiğin için aktifsin.",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İzleyerek öğrenen ve bilgiyi içselleştiren öğrenci aktif yaşantı değil, yansıtıcı gözlem biçimindedir; aktif yaşantı yaparak-yaşayarak öğrenmedir.",
+        "Diğer eşleştirmeler (hissederek: somut; mantıksal analiz: soyut; nasıl/neden: yansıtıcı; yaparak: aktif) doğrudur."
+      ]
+    },
+    {
+      "id": "oyt5-kt-11",
+      "rol": "konuTesti",
+      "altKavram": "diger-ogrenme-yaklasimlari",
+      "soru": "Basamaklı öğretim modeline göre üslü sayılar konusunu işleyen öğretmen, öğrencilerine aşağıdakilerden hangisini yaptırırsa öğrencilerin daha üst bir basamakta olduğu söylenebilir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T3",
+        "soruNo": 9,
+        "basiliSayfa": 12,
+        "pdfSayfa": 10
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Konuyu sözlü olarak özetlerse",
+          "yanilgi": "basamakli-ogretim-tuzagi"
+        },
+        {
+          "metin": "Farklı kaynaklardan konuyla ilgili bilgi toplarsa",
+          "yanilgi": "basamakli-ogretim-tuzagi"
+        },
+        {
+          "metin": "Alanında uzman biriyle görüşürse",
+          "yanilgi": "basamakli-ogretim-tuzagi"
+        },
+        {
+          "metin": "Ders kitabındaki soruları cevaplarsa",
+          "yanilgi": "basamakli-ogretim-tuzagi"
+        },
+        {
+          "metin": "Konuyla ilgili özgün bir hikâye oluşturursa"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Basamaklı öğretimde (Nunley) C basamağında temel bilgi edinme, B basamağında bilgilerin problem durumlarında uygulanması, A basamağında analiz, sentez, eleştirel ve yaratıcı düşünme etkinlikleri yer alır.",
+        "Özgün bir ürün oluşturmak sentez/yaratıcı düşünmedir ve en üst basamağa işaret eder."
+      ]
+    },
+    {
+      "id": "oyt5-kt-12",
+      "rol": "konuTesti",
+      "altKavram": "yasantisal-ogrenme",
+      "soru": "Akın, derslerde işlenen konularda çok aktif olmasa da konuyu iyi dinlemekte ve neden-sonuç şeklinde mantıksal bir analizden geçirmektedir. Kolb'un yaşantı temelli öğrenme modeline göre Akın aşağıdaki öğrenme stillerinden hangisine sahiptir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T5",
+        "soruNo": 5,
+        "basiliSayfa": 16,
+        "pdfSayfa": 14
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı tabloda okunmuştur; kitap notuyla çelişiyor."
+      },
+      "secenekler": [
+        {
+          "metin": "Somut",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Aktif",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Soyut"
+        },
+        {
+          "metin": "Yansıtıcı gözlem",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        },
+        {
+          "metin": "Analitik",
+          "yanilgi": "kolb-stilleri-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kolb'un dört biçimi somut yaşantı, yansıtıcı gözlem, soyut kavramsallaştırma ve aktif yaşantıdır; \"Analitik\" bunlardan biri değildir.",
+        "Konuyu çok aktif olmadan dinlemek yansıtıcı gözlemi, neden-sonuç ilişkisi kurmak soyut kavramsallaştırmayı çağrıştırır; bu soruda iki ifade de bulunduğundan anahtar tartışmalıdır."
+      ],
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "SB anahtarı ile kitap çelişiyor: SB anahtarı Soyut, kitap notu (dikkatle dinleyen, nasıl/neden soran = yansıtıcı gözlem) Yansıtıcı gözlem. SB anahtarına dokunulmadı."
+    }
+  ]
+}

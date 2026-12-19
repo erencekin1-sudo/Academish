@@ -1,0 +1,726 @@
+{
+  "id": "oyt-teknikler-1",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 7,
+  "ad": "Öğretim Teknikleri 1: Beyin Fırtınası, Bilişsel Çıraklık, Öğrenme Halkası, Soru-Cevap ve Empatik Teknikler",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "Beyin fırtınası, 5–15 dakikada eleştiri ve yargılamadan çok sayıda özgün fikir üretmeye, ardından bu fikirleri gruplayıp değerlendirmeye dayanan grup tartışma tekniğidir.\nBilişsel çıraklıkta öğrenci uzmanı gözleyerek başlar ve uzmanın giderek azalan desteğiyle beceriyi bağımsız yapar; öğrenme halkası ise Piaget temelli keşif, terim tanıtımı ve kavram uygulama aşamalarından oluşur.\nSoru-cevap tekniği sözel etkileşimi, dönüt-düzeltmeyi ve düşünmeyi destekler; eğitsel oyunlar bilgiyi neşeli ortamda pekiştirir.\nGörüş geliştirme çelişkili konuda tutum kartonları önünde gerekçe sunup görüş değiştirmeyi, konuşma halkası ise daire düzeninde ve empati sorularıyla duygu-düşünce paylaşımını geliştirir.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "338-345",
+      "pdfSayfa": "333-340"
+    },
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "371-380",
+      "pdfSayfa": "366-375"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "beyin-firtinasi",
+      "ad": "Beyin Fırtınası",
+      "tanim": "Tek bir sorun üzerine kısa sürede (5–15 dk) eleştiri, yönlendirme ve mantık kaygısı olmadan olabildiğince çok fikir üretilip tahtaya yazıldığı, ikinci aşamada ise fikirlerin sınıflandırılıp değerlendirildiği yaratıcı grup tartışma tekniğidir (A. Osborn).",
+      "karisir": [
+        "gorus-gelistirme",
+        "soru-cevap"
+      ]
+    },
+    {
+      "id": "bilissel-ciraklik",
+      "ad": "Bilişsel Çıraklık",
+      "tanim": "Öğrencinin bir uzmanı (öğretmen ya da başarılı akran) gözleyerek başladığı ve uzmanın desteğinin giderek azalmasıyla (scaffolding) beceriyi kendi başına, kendi biçemiyle yapar duruma geldiği öğrenme tekniğidir.",
+      "karisir": [
+        "ogrenme-halkasi"
+      ]
+    },
+    {
+      "id": "ogrenme-halkasi",
+      "ad": "Öğrenme Halkası",
+      "tanim": "Piaget'in dengesizlik, özümleme, düzenleme ve denge kavramlarına dayanan; keşif (inceleme), terim tanıtımı ve kavram uygulama olmak üzere üç aşamada kavramı öğrencinin etkin olarak oluşturmasını sağlayan tekniktir.",
+      "karisir": [
+        "bilissel-ciraklik"
+      ]
+    },
+    {
+      "id": "soru-cevap",
+      "ad": "Soru-Cevap (Sokrat Metodu)",
+      "tanim": "Sözel etkileşim yoluyla öğrencilerin derse katılımını, anlama düzeyini ve düşünme becerilerini yoklayan; doğru cevabı hemen pekiştirip yanlış cevapta ipucu ve ek sorularla doğruyu öğrenciye bulduran tekniktir.",
+      "karisir": [
+        "beyin-firtinasi"
+      ]
+    },
+    {
+      "id": "egitsel-oyun",
+      "ad": "Eğitsel Oyun",
+      "tanim": "Öğrenilen bilgilerin neşeli, rahat ve ilgi çekici bir ortamda oyunlaştırılarak pekiştirilmesini, tekrar edilmesini ve en pasif öğrencilerin bile sürece katılmasını sağlayan etkinliklerdir.",
+      "karisir": [
+        "konusma-halkasi"
+      ]
+    },
+    {
+      "id": "gorus-gelistirme",
+      "ad": "Görüş Geliştirme",
+      "tanim": "Çelişkili ve zıtlık barındıran konularda öğrencilerin 'kesinlikle katılıyorum'dan 'kesinlikle katılmıyorum'a uzanan kartonlar önünde toplanıp gerekçelerini açıkladığı, jüri ve kazanan-kaybeden olmadan görüş değiştirebildiği tartışma tekniğidir.",
+      "karisir": [
+        "konusma-halkasi",
+        "beyin-firtinasi"
+      ]
+    },
+    {
+      "id": "konusma-halkasi",
+      "ad": "Konuşma Halkası",
+      "tanim": "Öğrencilerin daire veya U düzeninde oturup elden ele geçen bir nesneyle sırayla konuştuğu, bir öykü ya da canlandırmadaki karakterin yerine kendilerini koyarak empati kurduğu ve konuşmak istemeyene 'pas' hakkı tanıyan tekniktir.",
+      "karisir": [
+        "gorus-gelistirme",
+        "egitsel-oyun"
+      ]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Beyin Fırtınası: Fikir Üretme ve Değerlendirme",
+      "metin": "**Beyin fırtınası** (A. Osborn), tek bir sorun ya da olay üzerinde kısa sürede (**5–15 dk**) çok sayıda özgün fikir üretmeye dayanan yaratıcı grup tartışma tekniğidir. İki ayrı bölümden oluşur: **fikir üretme** ve **fikirleri değerlendirme**.\nBirinci aşamada yargılama, yorum, eleştiri, yönlendirme ve mantık süzgeci yoktur; çılgın ya da uçuk fikirler bile teşvik edilir ve bütün fikirler tahtaya ya da kartonlara yazılır. Bu aşamada **niteliğinden çok niceliği** önemlidir. İkinci aşamada ise fikirler sınıflandırılır, geliştirilir, oylama veya puanlamayla değerlendirilerek çözüm önerilerine ulaşılır.",
+      "tablo": {
+        "basliklar": [
+          "Aşama",
+          "Temel Uygulama Kuralı"
+        ],
+        "satirlar": [
+          [
+            "1. Fikir Üretme",
+            "Eleştiri ve yönlendirme yasak; doğru sonucu bulmaya zorlanmaz; bütün fikirler eksiksiz yazılır"
+          ],
+          [
+            "2. Değerlendirme",
+            "Üretilen fikirler gruplanır, yeni ilişkiler kurulur, oylama/puanlama yapılır ve ortak sonuca gidilir"
+          ]
+        ]
+      },
+      "uyari": "Beyin fırtınası analitik düşünceyi veya neden-sonuç çözümlemesini geliştirmede etkili değildir; deneysel işlemler (ör. suyun damıtılması) yerine yaratıcı çözüm üretmeye uygundur."
+    },
+    {
+      "baslik": "Bilişsel Çıraklık ve Öğrenme Halkası",
+      "metin": "**Bilişsel çıraklıkta** öğrenci, bir uzmanı (öğretmen ya da başarılı akran — asimetrik eşleştirme) gözleyerek işe başlar; işler basitten karmaşığa sıralanır. Öğretici başlangıçta model olur ve ipucu-dönüt sunar, ancak **verdiği desteği giderek azaltır**; böylece öğrenci beceriyi tek başına ve kendi biçemiyle yapabilir hâle gelir.\n**Öğrenme halkası** özellikle somut işlemler dönemindeki öğrencilerin aktif bilimsel araştırma yapmasını sağlar ve Piaget'in **dengesizlik, özümleme, düzenleme ve denge** süreçlerine dayanır. Üç aşamadan oluşur: (1) **Keşif (İnceleme)**: Somut araç-gereçlerle veri toplanır, öğretmen kesinlikle kavram tanımı vermez; (2) **Terim Tanıtımı**: Öğretmen doğrudan veya materyal yoluyla kavramı tanıtır, özümleme ya da düzenleme gerçekleşir; (3) **Kavram Uygulama**: Yeni kavram farklı durumlara ve örneklere transfer edilip pekiştirilir.",
+      "tablo": {
+        "basliklar": [
+          "Teknik",
+          "Ayırt Edici Anahtar",
+          "Karıştığı Teknikle Farkı"
+        ],
+        "satirlar": [
+          [
+            "Bilişsel Çıraklık",
+            "Uzmanı gözleme + giderek azalan destek",
+            "Gösterip yaptırmada öğretmen önce tamamen yapar sonra yaptırır; destek kademeli olarak çekilmez"
+          ],
+          [
+            "Öğrenme Halkası",
+            "Keşif → Terim Tanıtımı → Kavram Uygulama",
+            "Keşif aşamasında tanım verilmez; tanım ancak terim tanıtımı aşamasında gelir"
+          ]
+        ]
+      }
+    },
+    {
+      "baslik": "Soru-Cevap (Sokrat Metodu) ve Eğitsel Oyunlar",
+      "metin": "**Soru-cevap**, öğrencilerin konuyu anlayıp anlamadığını yoklayan, eleştirel düşünme ve konuşma alışkanlığı geliştiren sözel etkileşim tekniğidir. Soru **önce sınıfa sorulur**, düşünme süresi tanınır, sonra yanıtlayacak öğrenci seçilir. Doğru cevap hemen pekiştirilir; yanlış veya eksik cevapta öğrenciye başka birine geçmeden **ipucu ve ek sorularla** doğruyu kendisinin bulması sağlanır. Etkili sorular öğrencinin düzeyine uygun, açık-anlaşılır, neden-sonuç veya değerlendirme içeren ve önceki sorulardan farklı nitelikte olmalıdır; sırf tekil olgu hatırlatan soruların yerine düşünmeyi harekete geçiren sorular tercih edilir.\n**Eğitsel oyunlar**, öğrenilen bilgileri neşeli ve rahat bir ortamda oyunlaştırarak pekiştirir ve tekrar ettirir. Konular ilgi çekici hâle getirildiği için **sınıftaki en pasif öğrenciler bile** derse katılır; sosyalleşme, iş birliği, dil gelişimi ve problem çözme becerileri desteklenir.",
+      "tablo": {
+        "basliklar": [
+          "Teknik",
+          "Temel İşlev",
+          "Öne Çıkan İlke"
+        ],
+        "satirlar": [
+          [
+            "Soru-Cevap",
+            "Katılım, dönüt, anlama kontrolü ve akıl yürütme",
+            "Doğru cevaba dönüt/pekiştirme; yanlış cevapta ipucuyla öğrenciye buldurma"
+          ],
+          [
+            "Eğitsel Oyun",
+            "Tekrar, pekiştirme ve çok yönlü gelişim",
+            "Konuyu oyunlaştırma; pasif öğrencilerin katılımını artırma"
+          ]
+        ]
+      }
+    },
+    {
+      "baslik": "Empatik Teknikler: Görüş Geliştirme ve Konuşma Halkası",
+      "metin": "Kitap, empatik düşünmeyi geliştiren üç teknik sayar: **görüş geliştirme**, **konuşma halkası** ve **rol oynama**.\n**Görüş geliştirme**, kendi içinde zıtlık ve çelişki barındıran konularda kullanılır. Sınıfa *kesinlikle katılıyorum, katılıyorum, kararsızım, katılmıyorum, kesinlikle katılmıyorum* yazılı kartonlar asılır; öğrenciler tutumlarına uygun kartonun önünde toplanıp gerekçelerini savunur. Münazaradan farklı olarak **jüri yoktur**, kazanan-kaybeden ilan edilmez ve tüm sınıf **fikir değiştirip yer değiştirebilir**.\n**Konuşma halkası**, sınıfın güven ve saygı ortamında farklı görüşleri ve duyguları ayırt etmesini sağlar. Öğrenciler **U ya da daire düzeninde** oturur (yakın arkadaşlar yan yana gelmez); öykü, film veya canlandırma sonrası *Sizce ne hissetmiştir / ne düşünmüştür?* gibi empati soruları sorulur. Bir nesne (ör. mendil) elden ele dolaşarak konuşma sırası verilir; konuşmak istemeyen **'pas'** diyebilir ve ikinci turda cesaretlendirilir.",
+      "tablo": {
+        "basliklar": [
+          "Özellik",
+          "Görüş Geliştirme",
+          "Konuşma Halkası"
+        ],
+        "satirlar": [
+          [
+            "Oturma / Düzen",
+            "Tutum kartonlarının önünde gruplanma",
+            "U veya daire biçiminde oturma"
+          ],
+          [
+            "Konu Türü",
+            "Zıtlık ve çelişki içeren tartışmalı konu",
+            "Öykü, masal, olay veya canlandırma"
+          ],
+          [
+            "Öne Çıkan Kural",
+            "Gerekçelendirme ve görüş değiştirme özgürlüğü",
+            "Konuşma nesnesi, alay etmeme, 'pas' hakkı"
+          ]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen 'Su israfını nasıl önleriz?' sorusunda 10 dakika boyunca öğrencilerin her fikrini eleştirmeden tahtaya yazar, ardından önerileri sınıflandırıp oylatır. Hangi tekniği kullanmıştır?",
+      "adimlar": [
+        "Tek bir problem üzerinde kısa süre (10 dk) çok sayıda fikir toplanmaktadır.",
+        "İlk aşamada yargılama/eleştiri yok, tüm fikirler yazılıyor; ikinci aşamada gruplama ve oylama yapılıyor.",
+        "Bu iki aşamalı yapı beyin fırtınası tekniğidir."
+      ],
+      "cevap": "Beyin fırtınası"
+    },
+    {
+      "soru": "Bir öğretmen 'Kesirler' konusunda öğrencilerin önce somut kesir çubuklarını incelemesini sağlayıp tanım vermez; ardından kavramı adlandırır ve son olarak farklı günlük problemlerde kullandırtır. Bu uygulama hangi tekniktir?",
+      "adimlar": [
+        "İlk aşamada öğretmen tanım vermeden somut materyalle veri toplama (keşif) yapılıyor.",
+        "İkinci aşamada kavram tanımlanıp adlandırılıyor (terim tanıtımı).",
+        "Üçüncü aşamada kavram yeni durumlara aktarılıyor (kavram uygulama)."
+      ],
+      "cevap": "Öğrenme halkası"
+    }
+  ],
+  "ipuclari": [
+    "Soru kökünde 'eleştiri yok, kısa süre, tahtaya yazma, çılgın fikir' geçiyorsa beyin fırtınasını; 'desteğin giderek azalması' geçiyorsa bilişsel çıraklığı işaretle.",
+    "Soru kökünde 'tutum kartonları (katılıyorum/kararsızım/katılmıyorum) ve görüş değiştirme' varsa görüş geliştirme; 'daire düzeni, konuşma nesnesi, pas hakkı ve ne hissetmiştir?' varsa konuşma halkasını seç."
+  ],
+  "yanilgilar": [
+    {
+      "id": "bf-degerlendirme-zamani",
+      "ad": "Beyin Fırtınasında Erken Eleştiri/Dönüt",
+      "neden": "Öğrenciler değerlendirme aşamasını fikir üretme aşamasına karıştırır veya mantıklı/doğru fikre yöneltme gerektiğini sanır.",
+      "hatirlatma": "Fikir üretme aşamasında kesinlikle eleştiri, dönüt ve doğru sonucu bulmaya zorlama yoktur; değerlendirme ancak ikinci aşamada yapılır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "beyin-firtinasi"
+      ]
+    },
+    {
+      "id": "ciraklik-gosterip-karisikligi",
+      "ad": "Bilişsel Çıraklık ile Gösterip Yaptırma / Öğrenme Halkası",
+      "neden": "Her ikisinde de model olma ve öğrenci uygulaması bulunduğu için desteğin azalması ayrımı gözden kaçar.",
+      "hatirlatma": "Bilişsel çıraklıkta uzman desteği giderek azalır; gösterip yaptırmada öğretmen önce tamamen yapar sonra yaptırır. Öğrenme halkası ise keşif-terim tanıtımı-uygulama döngüsüdür.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "bilissel-ciraklik",
+        "ogrenme-halkasi"
+      ]
+    },
+    {
+      "id": "soru-cevap-donutu",
+      "ad": "Soru-Cevapta Hatalı Cevap ve Katılım Yönetimi",
+      "neden": "Yanlış cevapta başka öğrenciye geçmenin veya yalnız hatırlama sorusu sormanın etkili olduğu sanılır.",
+      "hatirlatma": "Doğru cevaba hemen dönüt/pekiştirme verilir; yanlış cevapta aynı öğrenciye ipucu ve ek soruyla doğruyu buldurulur.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "soru-cevap"
+      ]
+    },
+    {
+      "id": "oyun-teknik-karisikligi",
+      "ad": "Eğitsel Oyun ile Benzetim / Diğer Teknikler",
+      "neden": "Kart, hareket ve grup çalışması içeren teknikler benzetim veya drama ile karıştırılır.",
+      "hatirlatma": "Eğitsel (akademik) oyun, öğrenilmiş kavramları neşeli ve yarışmalı/zevkli bir ortamda oyunlaştırarak pekiştirmeye odaklanır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "egitsel-oyun"
+      ]
+    },
+    {
+      "id": "gorus-konusma-karisikligi",
+      "ad": "Görüş Geliştirme ile Konuşma Halkası",
+      "neden": "İkisi de empatik düşünme ve farklı görüşlere saygı geliştiren tartışma teknikleridir.",
+      "hatirlatma": "Görüş geliştirmede çelişkili konuda tutum kartonları önünde gerekçe sunup görüş değiştirme vardır; konuşma halkasında daire düzeni, konuşma nesnesi ve 'pas' hakkı bulunur.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "gorus-gelistirme",
+        "konusma-halkasi"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt7-al-1",
+      "rol": "alistirma",
+      "altKavram": "beyin-firtinasi",
+      "soru": "\"Deniz kirliliğini nasıl engelleriz?\" sorusuna öğrencilerin çözüm üretmesini isteyen bir öğretmenin, beyin fırtınası uygulama ilkelerine göre aşağıdakilerden hangisini yapması yanlıştır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 6,
+        "basiliSayfa": 339,
+        "pdfSayfa": 334
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 339 Örnek Soru 6 cevabı (C) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Rahat bir konuşma ortamı oluşturması",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "Yeni fikirler üretmeye cesaretlendirmesi",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "Doğru sonucu bulmaya özendirmesi"
+        },
+        {
+          "metin": "Öne sürülen düşüncelerin eleştirilmesini engellemesi",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "Her fikrin tahtaya yazılması",
+          "yanilgi": "bf-degerlendirme-zamani"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Beyin fırtınasının fikir üretme aşamasında öğrencileri doğru sonucu bulmaya özendirmek özgür fikir üretimini engeller.",
+        "Değerlendirme ve doğru çözüm seçimi ancak ikinci aşamada yapılır."
+      ]
+    },
+    {
+      "id": "oyt7-al-2",
+      "rol": "alistirma",
+      "altKavram": "bilissel-ciraklik",
+      "soru": "Birinci sınıf öğretmeni, yazma güçlüğü çeken öğrencilerine harflerin yazılışını önce izletir; ardından havada, masada ve defterde yazdırırken zorlandıkları yerde yardım eder. Öğrencilerin becerisi ilerledikçe verdiği desteği yavaş yavaş çeker. Bu uygulama aşağıdakilerden hangisine en uygun örnektir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 7,
+        "basiliSayfa": 340,
+        "pdfSayfa": 335
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 340 Örnek Soru 7 cevabı (D) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Gösteri",
+          "yanilgi": "ciraklik-gosterip-karisikligi"
+        },
+        {
+          "metin": "Yaptırma",
+          "yanilgi": "ciraklik-gosterip-karisikligi"
+        },
+        {
+          "metin": "Drama",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Bilişsel çıraklık"
+        },
+        {
+          "metin": "Mikro drama",
+          "yanilgi": "oyun-teknik-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Uzmanı gözleyerek başlayan ve desteğin giderek azaltılmasıyla öğrencinin işi kendi başına yapmasını sağlayan teknik bilişsel çıraklıktır.",
+        "Gösterip yaptırmada öğretmen desteği bu biçimde kademeli olarak çekilmez."
+      ]
+    },
+    {
+      "id": "oyt7-al-3",
+      "rol": "alistirma",
+      "altKavram": "soru-cevap",
+      "soru": "Derste soru-cevap tekniğini kullanmasına rağmen öğrencilerin yeterince katılmamasından ve konuşmamasından yakınan bir öğretmene meslektaşlarının hangi önerisi en uygundur?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 8,
+        "basiliSayfa": 341,
+        "pdfSayfa": 336
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 341 Örnek Soru 8 ve s. 342 çözümü (B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrencilerin velileriyle görüşmek",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Öğrencilerin cevaplarına uygun dönütler vermek"
+        },
+        {
+          "metin": "Öğrencilere katılımları için ısrar etmek",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Dersin işlenişini tamamen öğrenciye bırakmak",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Katılımlarının öğrenme üzerinde etkili olduğunu açıklamak",
+          "yanilgi": "soru-cevap-donutu"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Soru-cevap sözel etkileşim tekniğinde doğru cevaba dönüt ve pekiştirme vermek, yanlış cevapta ipuçlarıyla yönlendirmek etkin katılımı doğrudan artırır."
+      ]
+    },
+    {
+      "id": "oyt7-al-4",
+      "rol": "alistirma",
+      "altKavram": "egitsel-oyun",
+      "soru": "Bir sosyal bilgiler öğretmeni sınıfı iki gruba ayırır ve illerin özelliklerini kartlara yazar. Her gruptan bir öğrenci kart çekip kavramı beden diliyle arkadaşlarına anlatır; 5 dakikada en çok kavramı doğru anlatan grup kazanır. Bu uygulama hangi yöntem veya tekniktir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 342,
+        "pdfSayfa": 337
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 342 Örnek Soru cevabı (C) ile uyumlu; kök anlamı korunarak düzeltildi."
+      },
+      "secenekler": [
+        {
+          "metin": "Örnek olay",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Atölye çalışması",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Eğitsel oyun"
+        },
+        {
+          "metin": "Gösteri",
+          "yanilgi": "ciraklik-gosterip-karisikligi"
+        },
+        {
+          "metin": "Fikir taraması",
+          "yanilgi": "bf-degerlendirme-zamani"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Konuların oyunlaştırılarak neşeli ve ilgi çekici bir ortamda tekrar edilip pekiştirilmesi eğitsel oyun tekniğidir."
+      ]
+    },
+    {
+      "id": "oyt7-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "gorus-gelistirme",
+      "soru": "Coğrafya öğretmeni, hidroelektrik santrallerin kurulmasının doğru olup olmadığını sorarak öğrencilerin sınıfa asılan tutum kartonlarının önünde gerekçeleriyle görüşlerini açıklamalarını ister; amaç kanıt bulma, dinleme ve eleştiriye açık olma becerilerini geliştirmektir. Kullanılan teknik hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 344,
+        "pdfSayfa": 339
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 344 Örnek Soru cevabı (A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Görüş geliştirme"
+        },
+        {
+          "metin": "Konuşma halkası",
+          "yanilgi": "gorus-konusma-karisikligi"
+        },
+        {
+          "metin": "Gösterip yaptırma",
+          "yanilgi": "ciraklik-gosterip-karisikligi"
+        },
+        {
+          "metin": "İstasyon",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Benzetim",
+          "yanilgi": "oyun-teknik-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Çelişkili bir konuda katılım düzeylerini belirten kartonlar önünde gerekçe sunup gerektiğinde görüş değiştirmeye dayanan teknik görüş geliştirmedir."
+      ]
+    },
+    {
+      "id": "oyt7-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "konusma-halkasi",
+      "soru": "Türkçe dersinde duyguları anlama ve başkalarının görüşlerine saygı duyma becerilerini geliştirmek isteyen bir öğretmen, bir hikâyeyi canlandırarak anlatır; sonra öğrencilerden karakterin yerine kendilerini koyarak ne hissedeceklerini ve nasıl davranacaklarını paylaşmalarını ister. Bu teknik hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 345,
+        "pdfSayfa": 340
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 345 Örnek Soru cevabı (A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Konuşma halkası"
+        },
+        {
+          "metin": "Grupla çalışma",
+          "yanilgi": "gorus-konusma-karisikligi"
+        },
+        {
+          "metin": "Panel",
+          "yanilgi": "gorus-konusma-karisikligi"
+        },
+        {
+          "metin": "Soru-cevap",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Pazaryeri",
+          "yanilgi": "oyun-teknik-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bir öykü ya da canlandırmadaki karakterin yerine geçip duygu ve düşünceleri paylaşarak empati geliştirmeyi amaçlayan teknik konuşma halkasıdır."
+      ]
+    },
+    {
+      "id": "oyt7-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "egitsel-oyun",
+      "soru": "Fen bilgisi öğretmeni 'Hücre ve Organelleri' konusunu işledikten sonra organel resimlerinin bulunduğu renkli kartları dağıtır. Öğrenciler adını söylemeden organeli jest ve mimiklerle anlatır, sınıf tahmin ederek konuyu tekrar eder. Kullanılan teknik hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 3,
+        "basiliSayfa": 371,
+        "pdfSayfa": 366
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S3: C) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Benzetim / simülasyon",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Altı şapkalı düşünme",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Akademik oyun"
+        },
+        {
+          "metin": "Tutor destekli öğretim",
+          "yanilgi": "ciraklik-gosterip-karisikligi"
+        },
+        {
+          "metin": "Konuşma halkası",
+          "yanilgi": "gorus-konusma-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğrenilmiş kavramların kart ve tahmin oyunuyla eğlenceli biçimde tekrar edilip pekiştirilmesi akademik (eğitsel) oyun tekniğidir."
+      ]
+    },
+    {
+      "id": "oyt7-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "beyin-firtinasi",
+      "soru": "Sınıf temsilcisi seçimi öncesinde öğrencilere \"Sınıf temsilcisi olsaydınız arkadaşlarınızı nasıl temsil ederdiniz?\" diye soran bir öğretmen, fikirlerin mantıklı bir sıraya konmadan akla ilk geldiği hâliyle söylenmesini sağlamıştır. Bu etkinlikte öncelikle hangi teknik kullanılmıştır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 14,
+        "basiliSayfa": 373,
+        "pdfSayfa": 368
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S14: A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Beyin fırtınası"
+        },
+        {
+          "metin": "Beyin eseri",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "Bilişsel çıraklık",
+          "yanilgi": "ciraklik-gosterip-karisikligi"
+        },
+        {
+          "metin": "Konuşma halkası",
+          "yanilgi": "gorus-konusma-karisikligi"
+        },
+        {
+          "metin": "Soru - cevap",
+          "yanilgi": "soru-cevap-donutu"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Fikirlerin mantık süzgecinden geçirilmeden, eleştiri kaygısı olmadan ve akla ilk geldiği gibi paylaşılması beyin fırtınasının temel özelliğidir."
+      ]
+    },
+    {
+      "id": "oyt7-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "soru-cevap",
+      "soru": "Ders sırasında sorulan soruya bir öğrencinin yanlış cevap verdiğini gören bir öğretmenin aşağıdaki davranışlardan hangisini yapması en uygundur?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 20,
+        "basiliSayfa": 374,
+        "pdfSayfa": 369
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S20: D) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Yanlış cevap verdiğini olumsuz bir dille açıklamak",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Öğrenciyi cezalandırmak",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Hemen başka bir öğrenciye cevap hakkı vermek",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Öğrenciye verdiği cevabın yanlış olduğunu hissettirmek"
+        },
+        {
+          "metin": "Konuyu nasıl öğreneceğine ilişkin öneriler sunmak",
+          "yanilgi": "soru-cevap-donutu"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kitabın KT1 S20 anahtarına göre olumsuz dil kullanmadan, cezalandırmadan veya öğrenciyi atlamadan cevabın yanlış olduğunu yapıcı biçimde hissettirmek en uygun tepkidir."
+      ]
+    },
+    {
+      "id": "oyt7-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "beyin-firtinasi",
+      "siralamaSabit": true,
+      "soru": "I. Sadece konuyu bilen öğrenciler katılır.\nII. Öğrencilerin düşünceleri yönlendirilmez.\nIII. Etkinlik sonunda sonuçlar değerlendirilir ve ortak karar alınır.\nIV. Görüş ve düşünceler not edilir.\nV. Öğrencilerden mantıklı fikirler geliştirmeleri istenir.\nYukarıdakilerden hangileri beyin fırtınası tekniğinin özelliklerindendir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 12,
+        "basiliSayfa": 377,
+        "pdfSayfa": 372
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S12: C) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "II, IV, V",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "II, III, V",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "II, III, IV"
+        },
+        {
+          "metin": "I, II, III, V",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "III, IV, V",
+          "yanilgi": "bf-degerlendirme-zamani"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Beyin fırtınasında tüm öğrenciler katılır (I yanlış) ve mantık süzgeci aranmadan uçuk fikirler de teşvik edilir (V yanlış).",
+        "Düşünceler yönlendirilmez (II), bütün fikirler not edilir (IV) ve sonunda değerlendirme yapılıp ortak karara ulaşılır (III)."
+      ]
+    },
+    {
+      "id": "oyt7-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "soru-cevap",
+      "soru": "Coğrafya dersinde soru-cevap tekniğini etkili biçimde kullanmak isteyen bir öğretmenin aşağıdaki sorulardan hangisini sorması beklenmez?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 11,
+        "basiliSayfa": 380,
+        "pdfSayfa": 375
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 382 KT3 anahtar şeridi (S11: B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Dağların denize dik uzanmasının sonuçları neler olabilir?",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Bol yağış alan Karadeniz Bölgesi'nde gür ormanların görülmesinin nedeni nedir?"
+        },
+        {
+          "metin": "Yeraltı kaynaklarının çeşitliliğinin sebepleri nelerdir?",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Nüfus artış miktarının doğurduğu sonuçlar nelerdir?",
+          "yanilgi": "soru-cevap-donutu"
+        },
+        {
+          "metin": "Hidroelektrik santrallerinin ülkemizde hayata geçirilmesiyle ilgili ne düşünüyorsun?",
+          "yanilgi": "soru-cevap-donutu"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitabın KT3 S11 anahtarına göre \"Bol yağış alan Karadeniz Bölgesi'nde gür ormanların görülmesinin nedeni nedir?\" sorusu cevabı kendi kökünde saklı kapalı uçlu bir soru olduğundan düşünmeye sevk etme bakımından beklenmez."
+      ]
+    }
+  ]
+}

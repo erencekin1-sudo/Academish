@@ -1,0 +1,719 @@
+{
+  "id": "oyt-teknikler-2",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 8,
+  "ad": "Öğretim Teknikleri 2: Rol Yapma, Drama, Kartopu, Workshop, İstasyon, Öykü Oluşturma, Çember, Akvaryum",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "Rol yapmada roller önceden dağıtılır ve öğrenci başkasının yerine geçerek empati kurar; dramada ise doğaçlama ile kendi bakış açısından beklenmedik durumda ne yapacağını bulur.\nKartopu 1-2-4-8 büyüyen gruplarla tartışmadır; çemberde yaklaşık 15 kişi başkan ve sekreter eşliğinde sırayla konuşur; akvaryumda iç çember tartışır, dış çember izler.\nWorkshop uzman 6–8 kişinin koordinatör eşliğinde sorun çözmesidir; istasyonda gruplar etkinlik istasyonları arasında yer değiştirir; öykü oluşturmada küçük gruplar yarım öykü ya da görselden yazılı öykü üretir.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "345-351",
+      "pdfSayfa": "340-346"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "rol-yapma",
+      "ad": "Rol yapma (oynama)",
+      "tanim": "Öğrencinin kendi rolünden sıyrılıp başkasının yerine geçerek bir durumu, olayı ya da sorunu diğerlerinin önünde canlandırdığı tekniktir. Roller önceden dağıtılır; amaç empati, başkalarının duygu ve düşüncelerini anlamadır. Öğretmen süreci yapılandırır ve yönlendirir; daha çok duyuşsal hedeflerde kullanılır.",
+      "karisir": [
+        "drama"
+      ]
+    },
+    {
+      "id": "drama",
+      "ad": "(Yaratıcı) drama",
+      "tanim": "Bir kavramın, yaşantının, olayın ya da fikrin oyunsu süreçlerle, doğaçlama olarak canlandırıldığı yaşayarak öğrenme tekniğidir. Birey duruma kendi bakış açısıyla yaklaşır, beklenmedik durumda ne yapacağını kendisi bulur; hayal gücü, yaratıcılık, empati, problem çözme ve akıcı konuşma gelişir.",
+      "karisir": [
+        "rol-yapma"
+      ]
+    },
+    {
+      "id": "kartopu",
+      "ad": "Kartopu",
+      "tanim": "Problem durumunun önce bireysel düşünülüp sonra ikili, dörtlü ve sekizli gruplarda (1-2-4-8) tartışıldığı, her aşamada grubun büyüyerek görüşlerin paylaşıldığı ve son aşamada gruplarca sınıfa sunulduğu tekniktir.",
+      "karisir": [
+        "akvaryum",
+        "cember"
+      ]
+    },
+    {
+      "id": "workshop",
+      "ad": "Workshop (çalıştay / düşünme atölyesi)",
+      "tanim": "Konusunda uzman ve deneyimli 6 ya da 8 kişilik bir grubun, bir koordinatör yönetiminde bir sorunu anlayıp çözüm yollarını birlikte tartışarak ürettiği tekniktir.",
+      "karisir": [
+        "istasyon"
+      ]
+    },
+    {
+      "id": "istasyon",
+      "ad": "İstasyon",
+      "tanim": "Sınıfın üç, dört ya da beş gruba ayrılıp her grubun farklı etkinlik istasyonlarında belirli sürelerle (örn. 10 dk) çalıştığı, grupların istasyonlar arasında yer değiştirerek öncekinin yaptığına kaldığı yerden devam ettiği tekniktir. İstasyon şefi ürünleri toplar; sınıf mevcudu fark etmez.",
+      "karisir": [
+        "workshop"
+      ]
+    },
+    {
+      "id": "oyku-olusturma",
+      "ad": "Öykü oluşturma",
+      "tanim": "3–5 kişilik küçük grupların bir resim, fotoğraf, karikatür, gazete haberi ya da yarım bırakılmış öykü üzerinden giriş-etkinlikler-sonuç bölümlü yazılı bir öykü oluşturduğu, öykülerin değerlendirilip panoya asıldığı tekniktir. Yazılı ifade ve yaratıcılığı geliştirir.",
+      "karisir": []
+    },
+    {
+      "id": "cember",
+      "ad": "Çember",
+      "tanim": "Bilgi ve beceri sahibi oldukları bir konuda konuşmaları için, yaklaşık 15 kişilik grubun büyük çember biçiminde oturduğu; bir başkan ve bir sekreter bulunduğu; üyelerin önceden hazırlanmış sorulara başkanın sağından başlayarak sırayla birer dakika konuştuğu tekniktir.",
+      "karisir": [
+        "akvaryum",
+        "kartopu"
+      ]
+    },
+    {
+      "id": "akvaryum",
+      "ad": "Akvaryum (iç çember)",
+      "tanim": "Üzerinde anlaşılamayan ya da ilgi duyulan konularda tartışma ve grupla çalışma becerisini geliştiren tekniktir. İç içe iki çemberde iç çember tartışır, dış çember izler ve belli zamanlarda soru sorar; ya da çember ortasına konan boş sandalyeye oturan gönüllü görüşünü söyler, dıştakiler izleyip dönüt verir.",
+      "karisir": [
+        "cember",
+        "kartopu"
+      ]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Rol yapma ve drama: canlandırma teknikleri",
+      "metin": "**Rol yapma (oynama)** ve **drama** canlandırmaya dayanır; ikisi de hayal gücü, yaratıcılık, empati, sosyal etkileşim ve kendini ifade etme gücünü geliştirir, duyuşsal ve sosyal davranışların öğrenilmesine hizmet eder.\n**Rol yapmada** öğrenci kendi rolünden sıyrılıp başkasının yerine geçer; konu ya da durum bir grup öğrenci tarafından diğerlerinin önünde canlandırılır, **roller önceden dağıtılır** ve öğretmen süreci yapılandırıp yönlendirir. Amaç başkalarının nasıl düşündüğünü, ne hissettiğini, nasıl davrandığını anlamak (empati) ve gerçek durumlara hazırlanmaktır. Kitaptaki örnek: zorba birini canlandıran öğrenci düşmanlık ve sinirlilik duygularını yaşar. Rol yapmada bireyler bir durum karşısında nasıl davranmaları gerektiğini öğrenir.\n**Dramada** (yaratıcı drama) öğrenci duruma **kendi bakış açısıyla** yaklaşır ve **doğaçlama** rol oynar; beklenmedik durumda nasıl davranacağını kendisi bulur (bağımsız rol yapma). Yaparak yaşayarak öğrenme esastır; dinleme, kendine güven, akıcı konuşma ve problem çözme gelişir. Örnekler: satıcı-müşteri, trafik kazası, yangın ya da deprem anında yapılacakların sınıfta canlandırılması.\nEmpatik düşünmeyi geliştiren teknikler arasında rol oynama ile birlikte görüş geliştirme ve konuşma halkası sayılır; konuşma halkasında oturuş daire ya da U biçimindedir ve kendini birinin yerine koyup duygu ile düşünceyi ayırt etme esastır.",
+      "tablo": {
+        "basliklar": [
+          "Ölçüt",
+          "Rol yapma (oynama)",
+          "(Yaratıcı) drama"
+        ],
+        "satirlar": [
+          [
+            "Roller",
+            "Önceden dağıtılır; başkasının rolü oynanır",
+            "Doğaçlama; kendi bakış açısıyla, bağımsız rol yapma"
+          ],
+          [
+            "Davranış",
+            "Durumda nasıl davranılması gerektiği öğrenilir",
+            "Beklenmedik durumda ne yapılacağı kendileri tarafından bulunur"
+          ],
+          [
+            "Öğretmen",
+            "Süreci yapılandırır ve yönetir",
+            "Öğrenciyi yaratıcı, doğaçlama etkinliğe yönlendirir"
+          ],
+          [
+            "Ortak",
+            "Hayal gücü, yaratıcılık, empati, sosyal etkileşim, kendini ifade",
+            "Hayal gücü, yaratıcılık, empati, sosyal etkileşim, kendini ifade"
+          ]
+        ]
+      },
+      "uyari": "Eleştirel düşünme rol yapmanın öne çıkan özelliği sayılmaz; eleştirel düşünme görüş geliştirmenin kazanımları arasındadır. Rol yapma ve drama ortak noktalar taşır; ayırıcı ifade önceden dağıtılmış roller (rol yapma) ve doğaçlama (drama)dır."
+    },
+    {
+      "baslik": "Kartopu, çember ve akvaryum: grupla tartışma biçimleri",
+      "metin": "**Kartopu**, problemin önce tek başına düşünülmesiyle başlar; sonra iki kişi, dört kişi ve sekiz kişilik gruplarda (1-2-4-8) tartışılır, tartışan grup giderek büyür ve son aşamada gruplar görüşlerini tüm sınıfa sunar.\n**Çember**, öğrencilerin bilgi ve beceri sahibi oldukları konularda konuşmaları için geliştirilmiştir: yaklaşık 15 kişilik grup büyük bir çember olur, biri başkan, biri sekreterdir; önceden hazırlanmış sorulara başkanın sağından başlayarak sırayla birer dakika cevap verilir, sekreter not alır.\n**Akvaryum (iç çember)** tartışma ve grupla çalışma becerisini geliştirir; ilgi duyulan ya da anlaşılamayan konuda etkilidir. Birinci türde iç içe iki çember kurulur: iç çember tartışır, dış çember izler, belli zamanlarda dıştakiler soru sorabilir ve yer değişimi olabilir. İkinci türde çember ortasına boş sandalye konur; yorum yapmak isteyen oturup düşüncesini söyler, dıştakiler izler ve dönüt verir; sonunda özet ve değerlendirme yapılır. Kitaba göre iç içe iki çember olduğunda akvaryum tekniği uygulanır.",
+      "tablo": {
+        "basliklar": [
+          "Teknik",
+          "Grup yapısı",
+          "Ayırt edici ifade"
+        ],
+        "satirlar": [
+          [
+            "Kartopu",
+            "Bireysel, 2, 4, 8 kişilik gruplar",
+            "1-2-4-8; grup giderek büyür; son aşamada sınıfa sunum"
+          ],
+          [
+            "Çember",
+            "Yaklaşık 15 kişi, tek büyük çember",
+            "Başkan + sekreter; sağdan başlayarak birer dakika; önceden hazırlanmış sorular"
+          ],
+          [
+            "Akvaryum",
+            "İç içe iki çember ya da boş sandalyeli çember",
+            "İç çember tartışır, dış çember izler; boş sandalye"
+          ]
+        ]
+      },
+      "uyari": "Kartopu gruplarının büyümesi, çemberin tek çember ve sıralı konuşma olması, akvaryumun ise iç/dış çember (izleyen dış grup) olması ayırt edicidir."
+    },
+    {
+      "baslik": "Workshop ve istasyon: iki farklı grup çalışması",
+      "metin": "**Workshop (çalıştay / düşünme atölyesi)** konusunda uzmanlaşmış ve deneyimli 6 ya da 8 katılımcıyı bir koordinatör yönetiminde bir araya getirir; grup sorunu anlar, çözüm yollarını birlikte üretir. Aşamalar: çalışma planı yapma, uzmanları ya da yetenekli öğrencileri çağırma, gerçeğe uygun yapay ortam hazırlama, ön araştırma, çalışmayı yürütme, kuramsal bilgi ile uygulama arasında bağ kurma ve çözüme erişme. Örnekler: öğretmenlerin ünitelendirilmiş yıllık plan hazırlaması, otomobil fabrikasında yeni ürün tasarımı için uzmanların toplanması, krizde bölge yöneticilerinin ön çalışma yapıp merkezde çözüm önerisi sunması.\n**İstasyon**, bir konuda üç, dört ya da beş aşamadan geçerek etkinlikleri tamamlayıp sürdürerek kişi ya da grupların görüş oluşturmasını sağlar. Konu belirlenir, sınıf rastgele gruplara ayrılır (kimse dışarıda kalmaz), her istasyonda bir gözlemci/istasyon şefi bulunur. Her grup bir istasyonda yaklaşık 10 dakika çalışır, süre dolunca yer değiştirir ve önceki grubun yaptıklarını yok saymayıp kaldığı yerden devam eder; her grup her istasyonda bir kez çalışınca ürünler okunur ve duvara asılır. Kalabalık sınıfta da kullanılabilir; öğrencilerin ve hedeflerin en az uygulama düzeyinde olması gerekir. Süre düdük, zil gibi araçlarla bildirilir.",
+      "tablo": {
+        "basliklar": [
+          "Ölçüt",
+          "Workshop",
+          "İstasyon"
+        ],
+        "satirlar": [
+          [
+            "Katılımcı",
+            "6 ya da 8 uzman, deneyimli kişi",
+            "Tüm sınıf; 3–5 gruba bölünür (sayı zorunlu değil)"
+          ],
+          [
+            "Yönetim",
+            "Koordinatör",
+            "Öğretmen / istasyon şefleri"
+          ],
+          [
+            "Yürütme",
+            "Tek grup bir sorunun çözümünü birlikte üretir",
+            "Gruplar istasyonlar arasında dönüp birbirinin ürününe katkı verir"
+          ],
+          [
+            "Ayırt edici",
+            "Uzmanlık, problem çözümü, rapor",
+            "Yer değiştirme (yaklaşık 10 dk), kaldığı yerden devam"
+          ]
+        ]
+      },
+      "uyari": "İstasyonun kitaptaki sıra numarası baskıdan doğrulanmamıştır; yalnızca teknik adı ve özellikleri esas alınmalıdır."
+    },
+    {
+      "baslik": "Öykü oluşturma ve tekniklerin karşılaştırması",
+      "metin": "**Öykü oluşturma**, çocukların belirlenmiş bir konuda giriş, etkinlikler ve sonuç bölümlerinden oluşan yazılı çalışma yaptığı tekniktir; yazılı ifade, yaratıcı düşünme ve hayal gücü gelişir. Konu kısa cümleler, resim, fotoğraf, karikatür, gazete haberi ya da yarım bırakılmış öykü ile sunulur; 3–5 kişilik gruplar eksikleri tamamlayıp öykü oluşturur, öyküler değerlendirilir ve panoya asılır.\nBu alt konudaki sekiz tekniği ayırt etmek için her birinin anahtar ifadesini bil: rol yapma = önceden dağıtılmış roller; drama = doğaçlama; kartopu = 1-2-4-8; workshop = uzman 6–8 kişi + koordinatör; istasyon = yer değiştiren gruplar; öykü oluşturma = yarım öykü / resim, panoya asma; çember = 15 kişi, başkan-sekreter; akvaryum = iç çember tartışır, dış çember izler.",
+      "tablo": {
+        "basliklar": [
+          "Teknik",
+          "Anahtar ifade"
+        ],
+        "satirlar": [
+          [
+            "Rol yapma",
+            "Önceden dağıtılan rol, başkasının yerine geçme, empati, duyuşsal hedef"
+          ],
+          [
+            "Drama",
+            "Doğaçlama, kendi bakış açısı, yaşayarak öğrenme"
+          ],
+          [
+            "Kartopu",
+            "Birey - 2 - 4 - 8; gruplar büyür"
+          ],
+          [
+            "Workshop",
+            "6–8 uzman, koordinatör, sorun çözümü"
+          ],
+          [
+            "İstasyon",
+            "3–5 istasyon, grup yer değiştirir, istasyon şefi"
+          ],
+          [
+            "Öykü oluşturma",
+            "Yarım öykü/resim, 3–5 kişi, yazılı çalışma, pano"
+          ],
+          [
+            "Çember",
+            "~15 kişi, başkan-sekreter, birer dakika"
+          ],
+          [
+            "Akvaryum",
+            "İç çember tartışır, dış çember izler; boş sandalye"
+          ]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen öğrencilerden kızdırıcı bir davranışa verilebilecek tepkileri düşünmelerini, dörderli gruplarda bunu doğaçlama canlandırmalarını ister. Hangi teknik?",
+      "adimlar": [
+        "Canlandırma var; rol yapma mı drama mı? Roller önceden dağıtılmış mı yoksa öğrenciler tepkiyi kendileri mi buluyor?",
+        "Tepkiyi kendileri bulup doğaçlama canlandırıyorlar; bu bağımsız rol yapmadır."
+      ],
+      "cevap": "Yaratıcı drama"
+    },
+    {
+      "soru": "Öğrencilerden biri tek başına düşünür, sonra bir arkadaşıyla, sonra dörtlü ve sekizli gruplarda tartışır. Hangi teknik?",
+      "adimlar": [
+        "Grup büyüklükleri 1-2-4-8 olarak artıyor.",
+        "Büyüyen tartışma grupları kartopu tekniğinin imzasıdır; akvaryum ve çemberde grup büyümez."
+      ],
+      "cevap": "Kartopu"
+    }
+  ],
+  "ipuclari": [
+    "Önceden dağıtılmış roller = **rol yapma**; doğaçlama, kendi bakış açısı = **drama**.",
+    "Grup 1-2-4-8 büyüyorsa **kartopu**; iç çember tartışıp dış çember izliyorsa **akvaryum**; tek büyük çember, başkan-sekreter, birer dakika = **çember**.",
+    "Uzman 6–8 kişi + koordinatör = **workshop**; gruplar etkinlikler arasında yer değiştiriyorsa **istasyon**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "rol-drama-karisikligi",
+      "ad": "Rol yapmayı dramayla karıştırmak",
+      "neden": "İkisi de canlandırmaya dayanır ve empati, yaratıcılık gibi ortak kazanımları vardır.",
+      "hatirlatma": "Önceden dağıtılmış roller ve başkasının yerine geçme = rol yapma; doğaçlama ve kendi bakış açısıyla bağımsız rol = drama.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "rol-yapma",
+        "drama"
+      ]
+    },
+    {
+      "id": "kartopu-cember-akvaryum-karisikligi",
+      "ad": "Kartopu, çember ve akvaryumu birbirine karıştırmak",
+      "neden": "Üçü de tartışma ve konuşma düzenine dayanır; çember, daire kavramları benzer çağrışım yapar.",
+      "hatirlatma": "Büyüyen gruplar 1-2-4-8 = kartopu; tek çember, başkan-sekreter, sırayla birer dakika = çember; iç çember tartışır dış çember izler = akvaryum.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "kartopu",
+        "cember",
+        "akvaryum"
+      ]
+    },
+    {
+      "id": "workshop-istasyon-karisikligi",
+      "ad": "Workshop ile istasyonu karıştırmak",
+      "neden": "İkisi de grupla çalışma ve çözüm üretme içerir.",
+      "hatirlatma": "Uzman 6–8 kişi ve koordinatör = workshop; yer değiştiren gruplar ve istasyon şefi = istasyon.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "workshop",
+        "istasyon"
+      ]
+    },
+    {
+      "id": "teknik-ozellik-eslesmesi",
+      "ad": "Tekniği özelliğiyle yanlış eşleştirmek",
+      "neden": "Sıralı, grupla yürütülen ya da yazılı çalışmalar benzer göründüğü için farklı teknikler birbirinin yerine konuyor.",
+      "hatirlatma": "Her tekniğin anahtar ifadesini (yarım öykü, panoya asma, dış çember izler, roller önceden dağıtılır vb.) kullan.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "oyku-olusturma",
+        "cember",
+        "akvaryum",
+        "kartopu",
+        "istasyon"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt8-al-1",
+      "rol": "alistirma",
+      "altKavram": "drama",
+      "soru": "Derin Öğretmen elinde bir kuklayla sınıfa girer. Öğrencilerden öğretmenlerini kızdıracak bir davranışı ve öğretmenin bu davranışa vereceği tepkileri düşünmelerini ister. Dört kişilik gruplar oluşturup onlara 15 dakika zaman verir.\n\nDerin Öğretmen hangi yöntem/tekniği kullanmıştır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 347,
+        "pdfSayfa": 342
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 347 örnek soru çözümü ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Benzetim",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Örnek olay",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Gösteri",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Yaratıcı drama"
+        },
+        {
+          "metin": "İstasyon",
+          "yanilgi": "workshop-istasyon-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Öğrenciler kızdırıcı davranış ve olası tepkiyi düşünüp doğaçlama canlandırır; beklenmedik durumda ne yapacaklarını yaşayarak öğrenirler. Bu **yaratıcı drama**dır."
+      ]
+    },
+    {
+      "id": "oyt8-al-2",
+      "rol": "alistirma",
+      "altKavram": "kartopu",
+      "soru": "Öğretmen \"Gökyüzünün rengi güneşli havalarda neden mavidir?\" diye sorar. Önce her öğrenci bireysel düşünür, sonra iki öğrenci görüşlerini tartışır, ardından dörtlü gruplarda karşılaştırır, sekizli gruplarda aynı konuyu tartışıp karar verir.\n\nBu çalışmada kullanılan yöntem/teknik hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 348,
+        "pdfSayfa": 343
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 348 örnek soru çözümü ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Kartopu"
+        },
+        {
+          "metin": "Çember",
+          "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+        },
+        {
+          "metin": "Görüş geliştirme",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Münazara",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Akvaryum",
+          "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Konunun bireysel, ikili, dörtlü ve sekizli (1-2-4-8) gruplarda tartışılması **kartopu** tekniğidir."
+      ]
+    },
+    {
+      "id": "oyt8-al-3",
+      "rol": "alistirma",
+      "altKavram": "istasyon",
+      "soru": "İlköğretim 6. sınıf İngilizce dersinde Eray Öğretmen aynı hikâyeyi konu alan üç köşe kurar: ana fikir ve yardımcı fikri bulma, hikâyeyi yeniden yazma, hikâyeyi poster yapma. Gerekli materyali yerleştirir, sınıfı üç gruba ayırır ve her grubun köşelerde sırayla onar dakika çalışmasını sağlar.\n\nBu yöntem/teknik hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 350,
+        "pdfSayfa": 345
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 350 örnek soru çözümü ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Konuşma halkası",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Benzetim",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "İstasyon"
+        },
+        {
+          "metin": "Köşeleme",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Örnek olay",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Gruplar farklı etkinlik istasyonlarında belirli süre çalışıp yer değiştirerek birbirinin yaptığına katkı verir; bu **istasyon** tekniğidir."
+      ]
+    },
+    {
+      "id": "oyt8-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "workshop",
+      "soru": "Ekonomik kriz nedeniyle zor günler geçiren bir otomobil firması, satış bölgelerindeki üst düzey yöneticilere durumu duyurur. Yöneticiler kendi bölgelerinin ekonomik analizini yaparak satışa yönelik önlemlerle ilgili ön çalışma yapar. Hazırlıklar bitince genel merkezde bir araya gelip problemin çözümüne ilişkin paylaşım ve çözüm önerilerinde bulunur; sonuç rapor olarak şirket yönetim kuruluna sunulur.\n\nBu çalışma hangi yöntem/teknikle yürütülmüştür?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 349,
+        "pdfSayfa": 344
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 349 örnek soru çözümü ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Örnek olay",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "İstasyon",
+          "yanilgi": "workshop-istasyon-karisikligi"
+        },
+        {
+          "metin": "Workshop / Düşünme atölyesi"
+        },
+        {
+          "metin": "Sokrat semineri",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Soru - cevap",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Konuda uzman ve deneyimli kişilerin bir sorunun çözümü için ön çalışma yapıp bir araya gelerek çözüm üretmesi **workshop (düşünme atölyesi)** tekniğidir."
+      ]
+    },
+    {
+      "id": "oyt8-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "rol-yapma",
+      "soru": "Beril Öğretmen Türkçe dersinde \"Metnin türünü dikkate alarak okur.\" ve \"Gazete ve dergi okur.\" kazanımları için \"rol oynama\" ve \"eğitsel oyun\" tekniklerini kullanmıştır.\n\nBu teknikler öğrencilerde ÖNCELİKLE hangi özelliğin gelişmesine yardımcı olur?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 346,
+        "pdfSayfa": 341
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 346 örnek soru çözümü ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Argümantasyon",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Sentezleme",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Yansıtıcı düşünme",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Somut yaşantı kazanma"
+        },
+        {
+          "metin": "Metafor",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Rol oynama konuyu belirli bir duruma bağlı canlandırarak, eğitsel oyun konuyu zevkli ortamda yaşantılarla öğreterek öğrencilerin süreçte etkin katılıp **somut yaşantı kazanmasını** destekler."
+      ]
+    },
+    {
+      "id": "oyt8-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "rol-yapma",
+      "soru": "Rol oynama tekniğinde bireyler bir olay ya da durum karşısında nasıl davranmaları gerektiğini öğrenirler. Dramada ise bir olay ya da durum karşısında nasıl davranacaklarını kendileri bulurlar.\n\nBuna göre aşağıdakilerden hangisi rol oynama tekniğinin özelliklerinden birisi DEĞİLDİR?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 11,
+        "basiliSayfa": 377,
+        "pdfSayfa": 372
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap KT2 anahtarı (D) ile uyumlu; rol yapmanın kazanımları arasında eleştirel düşünme sayılmaz."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrenciler kendilerini ifade ederler.",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Derse ilgiyi ve katılımı artırır.",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Öğrencilerin oyun ve hareketlilik ihtiyaçlarını karşılar.",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Daha çok eleştirel düşünme becerileri kazanılır."
+        },
+        {
+          "metin": "Öğrencilerin empatik düşünme becerisini destekler.",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Rol yapma kendini ifade etme, ilgi ve katılım, oyun-hareket ihtiyacı ve empatiyi destekler. Eleştirel düşünme becerisinin kazanılması rol oynamanın özelliği olarak sayılmaz; bu seçenek özellik **değildir**."
+      ]
+    },
+    {
+      "id": "oyt8-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "drama",
+      "soru": "[Görsel: üç daireli Venn diyagramı; daireler \"Drama (doğaçlama)\", \"Rol oynama (Senaryo belli)\" ve \"Konuşma halkası\"; kesişimlerde \"Empati\" ve \"Yaratıcılık\" yazmaktadır.]\n\nDerslerinde öğretim yöntemlerini işleyen bir öğretmenin yukarıda kullandığı iki boyutlu görsel materyal aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "EOT T4",
+        "soruNo": 4,
+        "basiliSayfa": 97,
+        "pdfSayfa": 95
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Vee diyagramı",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Akış şeması",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Zihin haritası",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Yapılandırılmış grid",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        },
+        {
+          "metin": "Venn diyagramı"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Üç kümenin ortak ve ayrı özelliklerinin kesişen dairelerle gösterildiği görsel **Venn diyagramı**dır. İçerik de drama (doğaçlama), rol oynama (senaryo belli) ve konuşma halkasının ortak (empati, yaratıcılık) ve ayrı yönlerini karşılaştırır."
+      ]
+    },
+    {
+      "id": "oyt8-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "akvaryum",
+      "soru": "Öğretmen sınıfı iç içe iki çember biçiminde oturtur. İç çemberdekiler konuyu tartışır; dış çemberdekiler izler ve belli zamanlarda iç çemberdekilere soru sorabilir.\n\nBu çalışmada kullanılan teknik hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 351,
+        "pdfSayfa": 346
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "Çember",
+          "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+        },
+        {
+          "metin": "Kartopu",
+          "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+        },
+        {
+          "metin": "Akvaryum"
+        },
+        {
+          "metin": "Workshop",
+          "yanilgi": "workshop-istasyon-karisikligi"
+        },
+        {
+          "metin": "Görüş geliştirme",
+          "yanilgi": "teknik-ozellik-eslesmesi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İç çember tartışır, dış çember izler ve soru sorar; bu **akvaryum (iç çember)** tekniğidir."
+      ]
+    },
+    {
+      "id": "oyt8-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "cember",
+      "soru": "Yaklaşık 15 kişilik bir grup büyük bir çember biçiminde oturur; biri başkan, biri sekreterdir. Üyeler, önceden hazırlanmış sorulara başkanın sağından başlayarak sırayla birer dakika cevap verir; sekreter not alır.\n\nBu çalışmada kullanılan teknik hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 351,
+        "pdfSayfa": 346
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "Akvaryum",
+          "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+        },
+        {
+          "metin": "Kartopu",
+          "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+        },
+        {
+          "metin": "İstasyon",
+          "yanilgi": "workshop-istasyon-karisikligi"
+        },
+        {
+          "metin": "Çember"
+        },
+        {
+          "metin": "Workshop",
+          "yanilgi": "workshop-istasyon-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Tek büyük çember, başkan-sekreter ve sırayla birer dakikalık konuşma **çember** tekniğidir."
+      ]
+    },
+    {
+      "id": "oyt8-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "oyku-olusturma",
+      "soru": "Öğretmen resim, fotoğraf, karikatür ya da yarım bırakılmış bir öykü verir. 3–5 kişilik gruplar eksikleri tamamlayarak yazılı bir öykü oluşturur; öyküler değerlendirilip panoya asılır.\n\nBu çalışmada kullanılan teknik hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 350,
+        "pdfSayfa": 345
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "Drama",
+          "yanilgi": "rol-drama-karisikligi"
+        },
+        {
+          "metin": "Kartopu",
+          "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+        },
+        {
+          "metin": "Öykü oluşturma"
+        },
+        {
+          "metin": "Rol yapma",
+          "yanilgi": "rol-drama-karisikligi"
+        },
+        {
+          "metin": "Akvaryum",
+          "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yarım öykü ya da görsel üzerinden küçük grupla yazılı öykü oluşturup panoya asma **öykü oluşturma** tekniğidir."
+      ]
+    }
+  ]
+}

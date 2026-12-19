@@ -1,0 +1,719 @@
+{
+  "id": "oyt-isbirlikli-ve-coklu-zeka",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 3,
+  "ad": "İş Birlikli Öğrenme ve Çoklu Zekâ",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "İş birlikli (kubaşık) öğrenmede öğrenciler ortak amaç için küçük heterojen gruplarda dayanışarak çalışır; rekabet esas değildir. Akran öğretimi (yaşların çaprazlanması, yaşıtların öğretimi) ve tutor desteği bu paylaşımı besler.\nGardner'ın çoklu zekâ yaklaşımına göre zekâ çoğul ve geliştirilebilirdir; her çocuk bir veya birkaç alanda gelişim potansiyeline sahiptir ve değerlendirmede portfolyo öne çıkar.\nSekiz zekâ alanının her biri tipik etkinliklerle eşlenir; öğretmen tek baskın alana değil birçok alana hitap eden zengin yöntem ve teknikler kullanır.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "309-313",
+      "pdfSayfa": "304-308"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "is-birlikli-ogrenme",
+      "ad": "İş Birlikli (Kubaşık) Öğrenme",
+      "tanim": "Öğrencilerin ortak amaç için küçük heterojen gruplarda görev paylaşarak, karşılıklı sorumlulukla çalıştığı yapılandırmacı yaklaşımdır. Rekabet değil dayanışma esastır.",
+      "karisir": [
+        "akran-tutor-destegi"
+      ]
+    },
+    {
+      "id": "akran-tutor-destegi",
+      "ad": "Akran Öğretimi ve Tutor Desteği",
+      "tanim": "Akran öğretimi iki türdür: yaşların çaprazlanması (abla/ağabey desteği) ve yaşıtların öğretimi (aynı sınıfta ikili çalışma). Tutor desteğinde birkaç yıl ilerideki öğrenci ya da yetişkin 'acemi öğretmen' olarak bireysel yardım sunar.",
+      "karisir": [
+        "is-birlikli-ogrenme"
+      ]
+    },
+    {
+      "id": "coklu-zeka",
+      "ad": "Çoklu Zekâ Yaklaşımı (Gardner)",
+      "tanim": "Zekâyı tekil ve sabit değil, çoğul ve geliştirilebilir; bir ya da birden fazla alanda ürün ya da performans ortaya koyma kapasitesi olarak gören kuramdır. Temel sayıltı: her çocuk bir veya birkaç alanda gelişim potansiyeline sahiptir; değerlendirmede ağırlıkla portfolyo kullanılır.",
+      "karisir": [
+        "zeka-alanlari"
+      ]
+    },
+    {
+      "id": "zeka-alanlari",
+      "ad": "Sekiz Zekâ Alanı ve Öğretim Etkinlikleri",
+      "tanim": "Mantıksal/matematiksel, sözel/dilsel, bedensel/kinestetik, görsel/uzamsal, müziksel/ritimsel, sosyal/bireylerarası, bireysel/öze dönük ve doğacı zekâ; her alanın tipik öğretim etkinlikleri vardır.",
+      "karisir": [
+        "coklu-zeka"
+      ]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "İş birlikli (kubaşık) öğrenme",
+      "metin": "**İş birlikli öğrenme**, öğrencilerin ortak bir amaç için **küçük heterojen** gruplarda (farklı bilgi, yetenek ve özellikteki öğrenciler bir arada) görev paylaşarak çalıştığı yapılandırmacı bir yaklaşımdır. Dayandığı adlar Slavin, Vygotsky, Dewey, Bandura, Piaget ve Kagan'dır. Özdeyişi \"Birimiz hepimiz, hepimiz birimiz için\"dir.\nTemel ilkeler: gruplar farklı bilgi ve yetenekteki öğrencilerden kurulur; grup içinde işbirliği, sorumluluk ve paylaşma gelişir; ortak amaç ve ortak ödül vardır; görev dağılımı yapılır; öğretmen süreci gözler, ürüne göre değerlendirir. Kazanımları: paylaşma ve yardımlaşma, fikirlere saygı, empati, sosyalleşme, duyuşsal ve sosyal gelişim. **Rekabet** esas değildir; rekabetçi (yarışmaya dayalı) ortam daha çok **başarılı öğrencileri** güdüler.\nDikkat: Keller'in bireyselleştirilmiş öğretimi öğrencinin kendi başına öğrenmesine dayanır; iş birlikli öğrenmeyle karıştırılmamalıdır. Tam öğrenmenin tamamlayıcı öğretiminde de iş birlikli çalışma yaptırılmaz.",
+      "uyari": "Heterojen grup = her başarı düzeyinden öğrencinin aynı grupta bulunması. Aynı düzeydeki öğrencileri toplamak (homojen grup) ve grup içi rekabeti artırmak iş birlikli öğrenmeye aykırıdır."
+    },
+    {
+      "baslik": "Akran öğretimi grupları ve tutor desteği",
+      "metin": "**Akran (yaşıt) öğretimi** iki türdür: (1) **yaşların çaprazlanması**: büyük öğrencinin küçüğe desteği (abla/ağabey desteği); (2) **yaşıtların öğretimi**: aynı sınıftaki öğrencilerin ikili çalışması. Yararları: yetişkinden çekinen öğrencide etkililik, arkadaşlık, yavaş öğrenene bireysel ilgi, öğretenin öğrendiğini kalıcı kılması.\n**Tutor desteği (yöntemi)**: birkaç yıl ilerideki bir öğrenci ya da yetişkin 'acemi öğretmen' gibi bireysel yardım sunar (örneğin 7. sınıf öğrencisinin 5. sınıf öğrencisine desteği). Hem yardım alan hem de tutor kazanım elde eder.",
+      "tablo": {
+        "basliklar": [
+          "Uygulama",
+          "Kim kime öğretir?"
+        ],
+        "satirlar": [
+          [
+            "Yaşların çaprazlanması",
+            "Büyük öğrenci küçüğe (abla/ağabey)"
+          ],
+          [
+            "Yaşıtların öğretimi",
+            "Aynı sınıftaki yaşıtlar, ikili çalışma"
+          ],
+          [
+            "Tutor desteği",
+            "Birkaç yıl ilerideki öğrenci/yetişkin, bireysel yardım ('acemi öğretmen')"
+          ]
+        ]
+      }
+    },
+    {
+      "baslik": "Çoklu zekâ yaklaşımı (Gardner)",
+      "metin": "**Gardner'ın çoklu zekâ yaklaşımına** göre zekâ, bireyin bir ya da birden fazla alanda **ürün ya da performans ortaya koyma** (problem çözme) kapasitesidir. Eski ve yeni zekâ anlayışı karşıtlıklarla özetlenir: sabit yerine **geliştirilebilir**; niceliksel ölçüm yerine performans/problem çözmede sergileme; tekil yerine **çoğul**; hayattan soyut yerine gerçek yaşam koşulları; etiketleme/tahmin yerine kapasiteyi anlama.\nGelişimi etkileyen etkenler: kalıtım ve çevre etkileşimi, tarihsel-kültürel faktörler, kaynaklara ulaşma şansı, coğrafi, ailesel ve durumsal faktörler.\n**Temel sayıltı**: her çocuk bir veya birkaç alanda gelişim potansiyeline sahiptir; yalnızca sözel-sayısal değil müzik, spor, dans, iletişim, resim gibi alanlarda gelişenler de zeki sayılır. Değerlendirmede ağırlıkla **portfolyo** kullanılır. Sınıfta tek bir baskın alana odaklanmak yerine birçok zekâ alanına hitap edilir; bunun için öncelikle **yöntem ve teknikler zenginleştirilir**.",
+      "uyari": "Öğretmenler bütün zekâ türlerine aynı derecede önem vermelidir (kitapta bu başlıktaki özne dizgi hatasıyla 'öğrenciler' yazılmıştır). Tek baskın alana göre eğitim vermek çoklu zekâ yaklaşımına aykırıdır."
+    },
+    {
+      "baslik": "Zekâ alanları ve öğretim etkinlikleri",
+      "metin": "Sekiz zekâ alanı ve her birine hitap eden tipik etkinlikler tabloda verilmiştir. Bedensel ve kinestetik ayrı iki alan değildir; tek alan olarak **bedensel/kinestetik** zekâdır. Etkinlik soruları genellikle verilen etkinliği doğru alana eşlemeyi ister: eleştirel düşünme ve sınıflama mantıksal; kavram haritası, grafik ve zihinde canlandırma görsel; drama ve rol oynama bedensel; iş birlikli öğrenme ve empati sosyal alandadır.",
+      "tablo": {
+        "basliklar": [
+          "Zekâ alanı",
+          "Öne çıkan özellik / etkinlik"
+        ],
+        "satirlar": [
+          [
+            "Mantıksal / Matematiksel",
+            "Akıl yürütme, hipotez, deney, bulmaca, eleştirel düşünme, sınıflama, satranç"
+          ],
+          [
+            "Sözel / Dilsel",
+            "Yazılı-sözlü ifade, hikâye, makale, şiir, beyin fırtınası, kelime oyunu"
+          ],
+          [
+            "Bedensel / Kinestetik",
+            "Beden kontrolü, rol oynama, drama, dans, spor, gösterip yaptırma, simülasyon, mikro öğretim"
+          ],
+          [
+            "Görsel / Uzamsal",
+            "Resim, grafik, üç boyutlu algılama, zihinde canlandırma, yön bulma"
+          ],
+          [
+            "Müziksel / Ritimsel",
+            "Ritim, ton, şarkı söyleme, ıslık, enstrüman çalma"
+          ],
+          [
+            "Sosyal / Bireylerarası",
+            "İş birlikli öğrenme, akran öğretimi, iletişim, empati ve sempati"
+          ],
+          [
+            "Bireysel / Öze dönük",
+            "Kendini tanıma, öz saygı, bireysel hedef ve proje çalışmaları"
+          ],
+          [
+            "Doğacı",
+            "Doğaya duyarlılık, gezi-gözlem, doğa yürüyüşü, bitki/hayvan besleme, çevre projesi"
+          ]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen farklı başarı düzeylerindeki dört öğrenciyi aynı gruba yerleştirir, ortak ödül verir ve görev dağılımı yaptırır. Hangi yaklaşımı uygulamaktadır?",
+      "adimlar": [
+        "Gruplar farklı düzeylerden mi kurulmuş? Evet: heterojen.",
+        "Ortak amaç, ortak ödül ve görev paylaşımı var mı? Evet: dayanışma esas."
+      ],
+      "cevap": "İş birlikli öğrenme"
+    },
+    {
+      "soru": "Bir öğretmen sınıfta şarkı besteletiyor, canlandırma yaptırıyor ve resim çizdiriyor. Mantıksal alana hitap eden bir etkinlik var mı?",
+      "adimlar": [
+        "Şarkı: müziksel; canlandırma: bedensel/kinestetik; resim: görsel; grupla çalışma: sosyal.",
+        "Bulmaca, deney, sınıflama, eleştirel düşünme gibi mantıksal etkinlik yok."
+      ],
+      "cevap": "Mantıksal/matematiksel zekâya yönelik etkinlik yoktur"
+    }
+  ],
+  "ipuclari": [
+    "Soruda 'ortak amaç, ortak ödül, heterojen grup, görev dağılımı' geçiyorsa **iş birlikli öğrenme**; 'birkaç yıl ilerideki öğrenci/yetişkin, bireysel yardım' geçiyorsa **tutor**.",
+    "Çoklu zekâ sorularında etkinliği alana eşle: eleştirel düşünme/bulmaca = mantıksal; drama/rol oynama = bedensel; kavram haritası/resim = görsel; iş birlikli öğrenme/empati = sosyal.",
+    "Çoklu zekâda 'baskın alana göre eğitim' ve 'zekâ sabit/tekil' ifadeleri yanlıştır; doğru seçenekte yöntem-teknik çeşitliliği ve portfolyo bulunur."
+  ],
+  "yanilgilar": [
+    {
+      "id": "isbirlikli-rekabet-homojen-tuzagi",
+      "ad": "İş birlikli öğrenmeyi rekabetçi, homojen ya da bireysel çalışma sanmak",
+      "neden": "Grup çalışması, rekabet ve bireyselleştirilmiş öğretim (Keller) aynı ortamda anılır.",
+      "hatirlatma": "İş birlikli öğrenme heterojen küçük gruplarla, ortak amaç ve dayanışmayla yürür; rekabet çoğunlukla başarılı öğrencileri güdüler, başarıyı artıran şey grup içi rekabet değildir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": [
+        "is-birlikli-ogrenme"
+      ]
+    },
+    {
+      "id": "akran-tutor-karisikligi",
+      "ad": "Akran öğretimi, tutor desteği ve diğer model adlarını karıştırmak",
+      "neden": "Üçü de öğrencilerin birbirine yardımıyla ilgilidir; programlı, kuantum gibi model adları da çeldirici olur.",
+      "hatirlatma": "Büyük öğrencinin küçüğe desteği yaşların çaprazlanması, aynı sınıfta ikili çalışma yaşıtların öğretimi, birkaç yıl ilerideki öğrencinin/yetişkinin bireysel yardımı tutor desteğidir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "akran-tutor-destegi",
+        "is-birlikli-ogrenme"
+      ]
+    },
+    {
+      "id": "coklu-zeka-tekil-tuzagi",
+      "ad": "Zekâyı tekil, sabit veya yalnızca baskın alana göre öğretilir sanmak",
+      "neden": "Eski zekâ anlayışıyla yeni çoklu zekâ anlayışı karıştırılıyor.",
+      "hatirlatma": "Gardner'a göre zekâ çoğul ve geliştirilebilirdir; tek bir baskın alana değil, birçok zekâ alanına hitap eden zenginleştirilmiş etkinlikler düzenlenir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "coklu-zeka"
+      ]
+    },
+    {
+      "id": "zeka-alani-eslestirme-karisikligi",
+      "ad": "Etkinlikleri yanlış zekâ alanıyla eşlemek",
+      "neden": "Etkinlikler birden çok alana benzer görünür (grup oyunu, analitik oyun, drama).",
+      "hatirlatma": "Eleştirel düşünme, sınıflama, bulmaca mantıksal; drama, rol oynama bedensel/kinestetik; kavram haritası, resim görsel; iş birlikli öğrenme ve empati sosyal alandadır.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "zeka-alanlari",
+        "coklu-zeka"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt4-al-1",
+      "rol": "alistirma",
+      "altKavram": "is-birlikli-ogrenme",
+      "soru": "Ali Öğretmen, 5. sınıf fen ve teknoloji dersinde \"Basit Makineler\" konusunun öğrenilmesi için önce öğrencileri belirli özellikleriyle tanımış ve birbirinden farklı olanları küçük gruplara yerleştirmiştir. Her basit makinenin öğrenilmesinde grup üyelerine ortak bir ödül vereceğini söylemiş ve onların ortak bir amaç doğrultusunda çalışmaları gerektiğini vurgulamıştır. Grup içi görev dağılımının yapılmasının ardından öğrencilerin süreç içerisindeki çalışmalarını ve birbirleriyle yardımlaşmalarını gözlemleyerek sonuçta oluşturulan ürünlere göre bir değerlendirme yapmıştır.\n\nAli Öğretmen'in yukarıdaki etkinlikte kullandığı öğrenme yaklaşımı hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 17,
+        "basiliSayfa": 374,
+        "pdfSayfa": 369
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Programlı öğretim",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Temel öğretim modeli",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "İşbirlikli öğrenme"
+        },
+        {
+          "metin": "Tam öğrenme",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Sunuş yolu ile öğrenme",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Farklı özelliklerdeki öğrenciler küçük (heterojen) gruplara yerleştirilmiş, ortak amaç ve ortak ödül verilmiş, görevler paylaştırılmıştır; bunlar **iş birlikli öğrenmenin** işaretleridir."
+      ]
+    },
+    {
+      "id": "oyt4-al-2",
+      "rol": "alistirma",
+      "altKavram": "akran-tutor-destegi",
+      "soru": "Mevlüt Öğretmen, öğrencilerinden Tolga'nın bir konuda çok zorlandığını görünce üst sınıflardan İsmail'in ona boş zamanlarında yardım etmesini isteyerek aşağıdaki öğrenme süreçlerinden hangisini kullanmak istemiştir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 1,
+        "basiliSayfa": 13,
+        "pdfSayfa": 11
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Tutor"
+        },
+        {
+          "metin": "Harmanlanmış",
+          "yanilgi": "akran-tutor-karisikligi"
+        },
+        {
+          "metin": "Programlı",
+          "yanilgi": "akran-tutor-karisikligi"
+        },
+        {
+          "metin": "Kuantum",
+          "yanilgi": "akran-tutor-karisikligi"
+        },
+        {
+          "metin": "Otantik",
+          "yanilgi": "akran-tutor-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Üst sınıftan bir öğrencinin bireysel yardım sunması **tutor desteğidir**: birkaç yıl ilerideki öğrenci ya da yetişkin 'acemi öğretmen' gibi çalışır."
+      ]
+    },
+    {
+      "id": "oyt4-al-3",
+      "rol": "alistirma",
+      "altKavram": "zeka-alanlari",
+      "soru": "Ali Öğretmen, 5. sınıf Türkçe dersinde öğrencilerine gelecekte yapmayı hedefledikleri mesleklerin neler olduğunu sormuştur. Bir öğrencisini tahtaya kaldırarak ondan seçtiği mesleği kendi cümleleriyle açıklamasını istemiştir. Daha sonra sınıftaki diğer arkadaşlarıyla birlikte konuyla ilgili bir şarkı bestelemelerini ve bu şarkıyı bir oyun içerisinde canlandırmalarını istemiştir. Dersin son bölümünde seçtikleri mesleklerle ilgili resim yapmalarını istemiştir. Ali Öğretmen, öğrencilerine aşağıda verilen çoklu zeka alanlarından hangisine yönelik etkinlikler YAPTIRMAMIŞTIR?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 18,
+        "basiliSayfa": 382,
+        "pdfSayfa": 377
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Müziksel",
+          "yanilgi": "zeka-alani-eslestirme-karisikligi"
+        },
+        {
+          "metin": "Görsel",
+          "yanilgi": "zeka-alani-eslestirme-karisikligi"
+        },
+        {
+          "metin": "Sosyal",
+          "yanilgi": "zeka-alani-eslestirme-karisikligi"
+        },
+        {
+          "metin": "Mantıksal"
+        },
+        {
+          "metin": "Kinestetik",
+          "yanilgi": "zeka-alani-eslestirme-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Açıklama sözel, şarkı müziksel, grupla çalışma sosyal, oyunda canlandırma kinestetik, resim görsel zekâyı işe koşar; bulmaca, deney, sınıflama gibi **mantıksal** etkinlik yoktur."
+      ]
+    },
+    {
+      "id": "oyt1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "is-birlikli-ogrenme",
+      "soru": "Öğrenciler arasında rekabet yaratan, yarışmaya dayalı bir öğrenme ortamının aşağıdaki öğrenci gruplarından hangisinde motivasyonun artmasına neden olması en çok beklenir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 309,
+        "pdfSayfa": 304
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 309 örnek soru (B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Çekingen öğrenciler",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Başarılı öğrenciler"
+        },
+        {
+          "metin": "Başarısız öğrenciler",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Orta düzeydeki öğrenciler",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Gölge öğrenciler",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yarışmacı/rekabetçi ortamda 'en iyi olma' ön plandadır ve bu ortam daha çok **başarılı öğrencileri** güdüler."
+      ]
+    },
+    {
+      "id": "oyt4-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "is-birlikli-ogrenme",
+      "soru": "Ali Öğretmen'in uyguladığı öğretme-öğrenme yaklaşımında (ortak amaç ve ödül, heterojen küçük gruplar, grup içi görev dağılımı, yardımlaşmanın gözlenmesi) aşağıdaki becerilerden hangisini öğrencilerine kazandırması BEKLENEMEZ?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT1",
+        "soruNo": 18,
+        "basiliSayfa": 374,
+        "pdfSayfa": 369
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Paylaşma ve yardımlaşma",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Fikirlere saygı duyma",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Empati kurma",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Tek yönlü düşünme"
+        },
+        {
+          "metin": "Sosyalleşme becerisini destekleme",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İş birlikli öğrenme paylaşma, yardımlaşma, fikirlere saygı, empati ve sosyalleşmeyi destekler; **tek yönlü düşünme** kazandırılması beklenmez."
+      ]
+    },
+    {
+      "id": "oyt4-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "is-birlikli-ogrenme",
+      "soru": "Aşağıdakilerden hangisi işbirlikli öğretimin uygulama ilkelerinden birisi DEĞİLDİR?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 5,
+        "basiliSayfa": 375,
+        "pdfSayfa": 370
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrencinin duyuşsal ve sosyal gelişimlerini sağlar.",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Gruplar farklı bilgi ve yetenekteki öğrencilerden oluşturulur.",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Grup içerisinde işbirliği, sorumluluk, paylaşma gibi özellikler geliştirilir.",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Gruptaki öğrencilerin birbiriyle olan rekabetini artırdığı için başarı yükselir."
+        },
+        {
+          "metin": "Sosyalleşme becerisini destekler",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İş birlikli öğrenmede rekabet değil dayanışma esastır; başarının **grup içi rekabetle** yükseldiği söylenemez."
+      ]
+    },
+    {
+      "id": "oyt4-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "is-birlikli-ogrenme",
+      "soru": "Öğrencilere ilişkin dersler ve bu derslerdeki başarı puanları tabloda verilmiştir.\n\n90-100 puan: Türkçe Arzu, Matematik Selman, Müzik İrem, Resim Tolga\n80-89 puan: Nur, İsmail, Berkay, Hasan\n70-79 puan: Handan, Ece, Duygu, Ali\n60-69 puan: Kübra, Ayşe, Hatice, Furkan\n\nBuna göre, iş birliğine dayalı öğretim yöntemini kullanmak isteyen öğretmenin oluşturacağı gruplardan birisinin aşağıdakilerden hangisi olması daha uygundur?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T3",
+        "soruNo": 1,
+        "basiliSayfa": 10,
+        "pdfSayfa": 8
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Arzu-Selman-İrem-Tolga",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Arzu-Nur-İsmail-Hasan",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Arzu-İsmail-Hatice-Ali"
+        },
+        {
+          "metin": "Arzu-Kübra-İrem-Duygu",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Arzu-Handan-Ayşe-Berkay",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Gruplar heterojen kurulur: her puan aralığından (90-100, 80-89, 70-79, 60-69) birer öğrenci bulunmalıdır. Bu özelliği yalnızca **Arzu-İsmail-Hatice-Ali** grubu taşır."
+      ]
+    },
+    {
+      "id": "oyt4-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "is-birlikli-ogrenme",
+      "soru": "İş birlikli öğrenme ilkelerini dikkate alan bir öğretmenin aşağıdaki uygulamalardan hangisini yapması yanlıştır?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T5",
+        "soruNo": 1,
+        "basiliSayfa": 16,
+        "pdfSayfa": 14
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrencinin istediği grupta yer almamasını sağlar.",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Grup içi rekabete izin vermez.",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Herkesin lider olduğunu düşünür.",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Küme şeklinde oturma biçimi oluşturur.",
+          "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+        },
+        {
+          "metin": "Öğretim sürecini Keller planına göre düzenler."
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Keller'in bireyselleştirilmiş öğretimi öğrencinin kendi başına öğrenmesini esas alır; iş birlikli öğrenme ise heterojen küçük gruplarla ve dayanışmayla yürür. Bu nedenle öğretim sürecini **Keller planına göre** düzenlemek iş birlikli öğrenme ilkeleriyle bağdaşmaz."
+      ]
+    },
+    {
+      "id": "oyt4-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "coklu-zeka",
+      "soru": "Günümüz eğitim uygulamalarında zekanın işlevini EN KAPSAMLI açıklayan hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 1,
+        "basiliSayfa": 379,
+        "pdfSayfa": 374
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Zeka, genel yetenek ve bu genel yeteneğe bağlı özel yeteneklerden oluşur.",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Zeka, sayılarla akıl yürütme, kavrama ve sözcükleri anlama yeteneklerinden oluşur.",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Zeka, zihinsel işlemler, içerik ve üründen oluşan üç boyutlu yetenek alanıdır.",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Zeka, bireyin bir ya da birden fazla alanda ürün ya da performans ortaya koyma yeteneğidir."
+        },
+        {
+          "metin": "Zekanın gelişiminde kalıtım rolü yüksektir.",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Gardner'a göre zekâ, bir ya da birden fazla kültürel bağlamda **ürün ya da performans ortaya koyma** (problem çözme) kapasitesidir; tekil, sabit bir yetenek değildir."
+      ]
+    },
+    {
+      "id": "oyt4-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "coklu-zeka",
+      "soru": "Sınıf içi öğretme-öğrenme etkinliklerinde çoklu zeka yaklaşımını kullanan bir öğretmenin yapması gereken ÖNCELİKLİ düzenleme hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 2,
+        "basiliSayfa": 379,
+        "pdfSayfa": 374
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrencilerin motivasyonunu sağlama",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "İçeriği anlamlı bir şekilde sunma",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Öğretim yöntem ve tekniklerini zenginleştirme"
+        },
+        {
+          "metin": "Öğrenci ilgi ve yeteneklerine yer verme",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Konunun önemli bölümlerinden ev ödevi olarak verme",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Çoklu zekâda tek baskın alana değil birçok zekâ alanına hitap edilir; bunun için öncelikle **yöntem ve teknikler zenginleştirilir**."
+      ]
+    },
+    {
+      "id": "oyt4-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "coklu-zeka",
+      "soru": "Aşağıdakilerden hangisi çoklu zeka kuramının TEMEL sayıltısıdır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT3",
+        "soruNo": 3,
+        "basiliSayfa": 379,
+        "pdfSayfa": 374
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Her öğrencinin baskın (güçlü) olan zeka alanına göre eğitim görmesi",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Yalnızca sözel ve sayısal alanlarda değil, müzik, spor, dans, iletişim ve resim gibi alanlarda da kendisini geliştiren kişilerin zeki olarak kabul edilmesi"
+        },
+        {
+          "metin": "Sınıflarda zeka alanı gelişmiş öğrencilere özel öğretim tekniklerinin sunulması",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Zekanın, genel yetenekler ve bunlara bağlı özel yetenek alanlarından oluşan bir sürece dayanması",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        },
+        {
+          "metin": "Zeka alanlarının kontrol edilerek belli sınıflamayla eğitim ortamının oluşturulması",
+          "yanilgi": "coklu-zeka-tekil-tuzagi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çoklu zekâ kuramı zekâyı çoğul görür: sözel-sayısal dışında müzik, spor, dans, iletişim, resim gibi alanlarda gelişenler de **zeki kabul edilir**."
+      ]
+    },
+    {
+      "id": "oyt4-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "zeka-alanlari",
+      "soru": "Bir öğretmen, çoklu zekâ kuramını dersinde kullanarak farklılaştırılmış öğretim uygulamalarına katkı sağlamak istemektedir. Buna göre, bu öğretmen aşağıdaki uygulamalardan hangisini yaparsa hata yapmış olur?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 6,
+        "basiliSayfa": 14,
+        "pdfSayfa": 12
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Öze dönük zekâya sahip öğrenciler için yansıtıcı günlükler yazdırması",
+          "yanilgi": "zeka-alani-eslestirme-karisikligi"
+        },
+        {
+          "metin": "Kinestetik zekâya sahip öğrenciler için drama yaptırması",
+          "yanilgi": "zeka-alani-eslestirme-karisikligi"
+        },
+        {
+          "metin": "Uzamsal zekâya sahip öğrenciler için kavram haritası hazırlatması",
+          "yanilgi": "zeka-alani-eslestirme-karisikligi"
+        },
+        {
+          "metin": "Dilsel zekâya sahip öğrenciler için panel yaptırması",
+          "yanilgi": "zeka-alani-eslestirme-karisikligi"
+        },
+        {
+          "metin": "Kişiler arası zekâ için analitik ve eleştirel düşünme süreçlerini içeren oyun oynatması"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Eleştirel düşünme, sınıflama, bulmaca gibi etkinlikler **mantıksal/matematiksel** zekâya aittir; kişiler arası (sosyal) zekâ ise iş birlikli öğrenme, akran öğretimi, iletişim ve empati ile ilişkilidir."
+      ]
+    },
+    {
+      "id": "oyt1-unv-1",
+      "rol": "konuTesti",
+      "altKavram": "zeka-alanlari",
+      "soru": "KITAP s. 313 Örnek Soru 1'deki 'Bedensel' ve 'Kinestetik' şıklarının çakışması.",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 313,
+        "pdfSayfa": 308
+      },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Doğru cevap C (Sosyal) olsa da s. 312'deki tabloda tek bir zekâ alanı ('Bedensel / Kinestetik Zekâ') olarak verilen ifade soruda iki ayrı seçenek (D ve E) biçiminde yazıldığı için denetim kaydı olarak ayrıldı."
+    }
+  ]
+}

@@ -13126,665 +13126,9 @@ window.AGS_KOC_EB_DATA = {
       ]
     },
     {
-      "id": "oyt-ogretim-yontemleri",
-      "dersId": "ogretim-yontem-ve-teknikleri",
-      "sira": 2,
-      "ad": "Öğretim Yöntemleri: Anlatım, Tartışma Teknikleri ve Örnek Olay",
-      "onkosullar": [
-        "oyt-ilkeler-ve-stratejiler"
-      ],
-      "ozet": "Yöntem ve teknik seçiminde en önemli ölçüt öğretimin hedeflerine (kazanımlarına) uygunluktur; ardından öğrenci düzeyi, ilgi-gereksinimleri ve etkili öğretim gelir.\nAnlatım (sunu) yöntemi öğretmen merkezli ve ekonomiktir; formal (tek yönlü) ve informal (çok yönlü, katılımlı) olarak ikiye ayrılır.\nTartışma yöntemi büyük ve küçük grup biçiminde uygulanır; başlıca teknikler Münazara, Görüş Geliştirme, Zıt Panel, Panel, Forum, Açık Oturum, Kollegyum, Kolokyum, Çalışma Grubu, Sempozyum, Sokrat Semineri, Sokratik Tartışma, Güdümlü Tartışma, Delphi ve Brifingdir.\nÖrnek olay (incelemesi) yöntemi gerçek ya da yaşanabilir bir problem durumu üzerinde analiz, tartışma, empati ve çözüm üretme becerilerini geliştirir.",
-      "kaynaklar": [
-        {
-          "kod": "KITAP",
-          "basiliSayfa": "326-333",
-          "pdfSayfa": "321-328"
-        }
-      ],
-      "kavramlar": [
-        {
-          "id": "yontem-secim-olcutleri",
-          "ad": "Yöntem ve Teknik Seçim Ölçütleri",
-          "tanim": "Öğretim yöntem ve tekniklerini seçerken gözetilen öncelik sırasıdır: (1) öğretim hedeflerine uygunluk, (2) öğrenci düzeyine/hazırbulunuşluğuna uygunluk, (3) ilgi-yetenek ve gereksinimlere uygunluk, (4) sınıfta etkili öğretime uygunluk."
-        },
-        {
-          "id": "anlatim-yontemi",
-          "ad": "Anlatım (Sunu) Yöntemi",
-          "tanim": "Öğretmenin merkezde olduğu, bilginin sözel aktarıldığı klasik ve ekonomik yöntemdir. Formal (tek yönlü, katılımsız) ve informal (günlük/aktüel konularda çok yönlü, katılımlı) olmak üzere iki türü bulunur.",
-          "karisir": [
-            "tartisma-yontemi"
-          ]
-        },
-        {
-          "id": "tartisma-yontemi",
-          "ad": "Tartışma Yöntemi (Büyük ve Küçük Grup)",
-          "tanim": "Öğrencileri bir konu üzerinde düşünmeye yönelten, kavrama ve duyuşsal hedeflere hizmet eden yöntemdir. Tüm sınıfın katıldığı büyük grup ve öğrencilerin kendi aralarında yürüttüğü küçük grup tartışması şeklinde uygulanır.",
-          "karisir": [
-            "anlatim-yontemi",
-            "ornek-olay-yontemi"
-          ]
-        },
-        {
-          "id": "munazara-gorus-zit",
-          "ad": "Münazara, Görüş Geliştirme ve Zıt Panel",
-          "tanim": "Münazara iki zıt grubun jüri önünde tez–antitez savunmasıdır; Görüş Geliştirme çelişkili konularda 'Katılıyorum/Katılmıyorum' düzeylerinde gerekçeli görüş değiştirme tekniğidir; Zıt Panel sınıfın soru soran ve cevap veren iki gruba ayrılmasıyla tekrar/pekiştirme sağlar.",
-          "karisir": [
-            "panel-forum-acikoturum"
-          ]
-        },
-        {
-          "id": "panel-forum-acikoturum",
-          "ad": "Panel, Forum ve Açık Oturum",
-          "tanim": "Panelde hazırlıklı/uzman grup konuyu çok yönlü ve derinliğine ele alır (sonuca ulaşmak beklenmez); Forumda farklı görüşteki katılımcılar ve dinleyiciler birlikte tartışıp sonuca ulaşmaya çalışır; Açık Oturumda 3–5 kişi başkan söz verdikçe aralarında tartışmadan sırayla görüş açıklar.",
-          "karisir": [
-            "sempozyum-kolokyum-kollegyum",
-            "munazara-gorus-zit"
-          ]
-        },
-        {
-          "id": "sempozyum-kolokyum-kollegyum",
-          "ad": "Sempozyum, Kolokyum, Kollegyum ve Çalışma Grubu",
-          "tanim": "Sempozyum akademik/sanatsal konularda birkaç oturumda tebliğ/bildiri sunumudur; Kolokyum bilim insanlarının akademik toplantısıdır; Kollegyum misafir uzman ya da uzman-öğrenci ikili grubudur; Çalışma Grubu ise araştırma sonrası raporlu sunuma dayanır.",
-          "karisir": [
-            "panel-forum-acikoturum"
-          ]
-        },
-        {
-          "id": "sokratik-ve-uzman-teknikler",
-          "ad": "Sokrat Semineri, Sokratik Tartışma, Güdümlü Tartışma, Delphi ve Brifing",
-          "tanim": "Sokrat Semineri zor bir metnin halka hâlinde incelenmesidir; Sokratik Tartışma alaysı (ironi) ve doğurtmaca (maeutik) aşamalarından oluşur; Güdümlü Tartışma öğretmen hedefli tek yönlü yönlendirmedir; Delphi uzmanlardan yazılı ortak görüş toplamadır; Brifing teknik/kurumsal bilgilendirme sunumudur."
-        },
-        {
-          "id": "ornek-olay-yontemi",
-          "ad": "Örnek Olay (İncelemesi) Yöntemi",
-          "tanim": "Gerçek hayatta yaşanmış ya da yaşanma ihtimali olan bir problem durumunun (metin/video) sınıfta analiz edilip nedenlerinin tartışılması ve çözüm önerilerinin geliştirilmesidir.",
-          "karisir": [
-            "tartisma-yontemi"
-          ]
-        }
-      ],
-      "anlatim": [
-        {
-          "baslik": "Yöntem ve Teknik Seçim Ölçütleri ve Öncelik Sırası",
-          "metin": "Öğretmen yöntem ve teknik seçerken birçok koşulu birlikte değerlendirir: dersin ve içeriğin özelliği, öğrencilerin güdülenme düzeyi, farklı öğrenme stratejileri, öğretmenin yönteme yatkınlığı, süre ve maliyet, okul olanakları, sınıf mevcudu ve fiziki koşullar.\nAncak sınavlarda en sık sorulan ayrım **öncelik sırasıdır**: en belirleyici etken her zaman **öğretimin hedeflerine (kazanımlarına) uygunluk**tur.",
-          "tablo": {
-            "basliklar": [
-              "Öncelik Sırası",
-              "Ölçüt"
-            ],
-            "satirlar": [
-              [
-                "1 (En önemli)",
-                "Öğretimin hedeflerine (kazanımlarına) uygunluk"
-              ],
-              [
-                "2",
-                "Öğrenci düzeyine (seviye ve hazırbulunuşluğa) uygunluk"
-              ],
-              [
-                "3",
-                "Öğrencinin ilgi, yetenek ve gereksinimlerine uygunluk"
-              ],
-              [
-                "4",
-                "Sınıfta etkili öğretimi sağlamaya uygunluk"
-              ]
-            ]
-          }
-        },
-        {
-          "baslik": "Anlatım (Sunu) Yöntemi",
-          "metin": "Öğretmenin merkezde olduğu en klasik öğretim yöntemidir; **sunuş yoluyla** öğretim stratejisi ve çoğunlukla **bilme** düzeyi hedefleriyle kullanılır. Kısa zamanda geniş müfredatı kalabalık gruplara aktarabildiği için **ekonomiktir**; ancak öğrencinin pasif kalması en önemli sınırlılığıdır.\nAnlatım şu durumlarda etkilidir: dersin girişinde dikkat çekme ve güdüleme, temel veya anlaşılması güç karmaşık kavramların organize biçimde açıklanması (kavram yanılgısını önleme), özet/tekrar ve duyuşsal hedeflerin kazandırılması (ör. Atatürk'e saygı). Soru-cevap ve tartışmayla desteklendiğinde, beden dili ve ses tonu etkili kullanıldığında verimi artar.",
-          "tablo": {
-            "basliklar": [
-              "Anlatım Türü",
-              "Özellikler"
-            ],
-            "satirlar": [
-              [
-                "Formal (Düz Anlatım)",
-                "Ders planı ve öğretim tasarımı çerçevesinde, tek yönlü iletişim; öğrenci katılımı yoktur."
-              ],
-              [
-                "İnformal (İnformal Düz Anlatım)",
-                "Plan dışı günlük ve aktüel konular; çok yönlü iletişim ve öğrenci katılımı vardır."
-              ]
-            ]
-          }
-        },
-        {
-          "baslik": "Tartışma Yöntemi ve Temel Sınıf İçi Teknikler",
-          "metin": "Tartışma yöntemi öğrencileri düşünmeye yöneltir, anlaşılmayan noktaları açıklar ve bilgileri pekiştirir; **buluş yolu** stratejisiyle hem bilişsel (kavrama) hem duyuşsal hedeflerde etkilidir. **Büyük grup tartışması** öğretmenin tüm sınıfın katılımıyla yürüttüğü tartışmadır; **küçük grup tartışması** ise öğrencilerin kendi aralarında küçük gruplar hâlinde çalışmasına dayanır.",
-          "tablo": {
-            "basliklar": [
-              "Teknik",
-              "Temel Özellik / Ayırt Edici İpucu"
-            ],
-            "satirlar": [
-              [
-                "Münazara (Savlı Tartışma)",
-                "İki zıt grup (tez–antitez), jüri önünde; bilimsellikten çok savunma/ikna gücü; inanmadığı fikri savunma sınırlılığı"
-              ],
-              [
-                "Görüş Geliştirme",
-                "Çelişkili konuda 'Katılıyorum / Tamamen katılıyorum / Katılmıyorum'; öğrenci gerekçesiyle görüş değiştirebilir"
-              ],
-              [
-                "Zıt Panel",
-                "Sınıf soru soran ve cevap veren 2 gruba ayrılır; tekrar, pekiştirme ve kavram yanılgısı düzeltme"
-              ],
-              [
-                "Sokrat Semineri",
-                "Zor/üst düzey bir metnin (ör. seçim beyannamesi, AİHM kararı) halka hâlinde lider öncülüğünde incelenmesi"
-              ],
-              [
-                "Sokratik Tartışma",
-                "2 aşama: A. Alaysı (ironi: bildiğinin tutarsızlığını gösterme) ve B. Doğurtmaca (maeutik: ipucu sorularla buldurma)"
-              ],
-              [
-                "Güdümlü Tartışma",
-                "Hedefi önceden öğretmen belirler; yönerge/sorularla yönlendirir (tek yönlü düşünme)"
-              ],
-              [
-                "Delphi Tekniği",
-                "Uzmanlardan (çoğunlukla yazılı) sistematik görüş toplayıp çoğunluk uzlaşısıyla çözüm üretme"
-              ],
-              [
-                "Brifing",
-                "Kurumun yapısı/işleyişi veya teknik bir konunun yetkili/uzman tarafından bilgilendirme amaçlı sunumu"
-              ]
-            ]
-          },
-          "uyari": "Jüri yalnızca **münazara** tekniğinde (küçük grup tartışması) oluşturulur; tüm sınıfın katıldığı büyük grup tartışmasında öğrencileri jüri yapmak uygun değildir."
-        },
-        {
-          "baslik": "Kurul / Uzman Katılımlı Tartışma Teknikleri ve Panel–Forum–Açık Oturum",
-          "metin": "Sınavda en sık karıştırılan üçlü **Panel, Forum ve Açık Oturum**dur. Ayrımı netleştirmek için iki soruya bakılır: (1) Dinleyiciler aktif tartışmaya katılıp bir **sonuca** ulaşılmak isteniyor mu? (**Forum**) (2) Konuşmacılar **başkan söz verdikçe** sırayla görüş bildirip aralarında tartışmıyor mu? (**Açık Oturum**) (3) Hazırlıklı uzman grup konuyu farklı boyutlarıyla **derinliğine** ele alıp sonuca ulaşma hedeflemiyor mu? (**Panel**).\nDiğer uzman/sunum teknikleri: **Kollegyum** (sınıfa misafir uzman getirme veya uzman kaynak grup + öğrenci tartışmacı grup), **Kolokyum** (bilim insanlarının akademik toplantısı, ör. doçentlik bilim sınavı), **Çalışma Grubu** (panele benzer ama önceden araştırma-inceleme yapılıp rapor sunulur) ve **Sempozyum** (bilimsel/sanatsal konularda birkaç oturumda **tebliğ/bildiri** sunumu; sunum sırasında tartışma yapılmaz, sonda soru-cevap/eleştiri yapılır; kitap örnek sorusunda 3–6 üye ve 15–20 dk belirtilmiştir).",
-          "tablo": {
-            "basliklar": [
-              "Ölçüt",
-              "Panel",
-              "Forum",
-              "Açık Oturum"
-            ],
-            "satirlar": [
-              [
-                "Katılımcılar",
-                "Hazırlıklı / uzman küçük grup",
-                "Farklı görüşteki kişi/gruplar + dinleyiciler",
-                "3–5 konuşmacı + yöneten başkan"
-              ],
-              [
-                "Etkileşim",
-                "Konu çok boyutlu ve derinliğine ele alınır (sonda sınıf soruları)",
-                "Katılımcı ve dinleyicilerin karşılıklı tartışması",
-                "Başkan söz verdikçe sırayla açıklama; aralarında tartışma yok"
-              ],
-              [
-                "Sonuç Hedefi",
-                "Sonuca (gerçeğe) ulaşmak beklenmez",
-                "Bir sonuca (gerçeğe) ulaşmak hedeflenir",
-                "Görüşlerin sistematik paylaşımı"
-              ]
-            ]
-          },
-          "uyari": "Kitapta s. 329 ve s. 331'de Panel için 'katılımcıların arasında tartışma yapılmaz' denirken, s. 332 Örnek Soru 1 çözümünde ve Örnek Soru 2 IV. öncülde 'aralarında tartışma' ifadesi kullanılmıştır. Ayırt ederken **derinliğine/çok yönlü inceleme + sonuca ulaşma beklenmemesi** vurgusunu esas al."
-        },
-        {
-          "baslik": "Örnek Olay (İncelemesi) Yöntemi",
-          "metin": "**Örnek olay yöntemi**, probleme dayalı öğrenme yaklaşımlarında kullanılır. Öğrencilere gerçek yaşamdan alınmış ya da yaşanma ihtimali olan bir problem durumu (metin veya video) verilir; öğrenciler nedenleri tartışır, yorum yapar, analiz eder ve çözüm önerileri geliştirir.\nGerçek bir olay yoksa öğretmen veya öğrenciler tarafından senaryo yazılabilir. İş çevreleri, tıp, hukuk ve psikoloji eğitiminde sık kullanılır. Öğrencide **bilgi toplama-anlama, analiz-yorumlama, problem çözme, eleştirel/yaratıcı/yansıtıcı düşünme, karar verme ve empati** becerilerini geliştirir.",
-          "ornek": "Öğrenciler küçük gruplara ayrılıp bir problem metnindeki olumsuzlukları tartışır, çözüm önerileri üretir ve metni önerileri doğrultusunda yeniden yazar: **Örnek olay inceleme**."
-        }
-      ],
-      "calisilmisOrnekler": [
-        {
-          "soru": "Bir öğretmen öğrencilerin konuyla ilgili organize, aşamalı ve sıralı bilgilere sahip olmasını ve bilgi karmaşasıyla kavram yanılgılarına düşmemesini amaçlamaktadır. Hangi yöntem daha uygundur?",
-          "adimlar": [
-            "Öğrencilerin ön bilgisi sınırlıdır ve temel/karmaşık yapının düzenli aktarılması hedeflenmektedir.",
-            "Bu durum doğrudan öğretmenin organize sunum yapmasını gerektiren **düz anlatım (sunu)** yönteminin temel kullanım alanıdır."
-          ],
-          "cevap": "Düz anlatım"
-        },
-        {
-          "soru": "Bir konunun çeşitli yönleriyle küçük bir grup (3–6 üye) tarafından her biri 15–20 dakikalık seri konuşmalarla sunulması hangi tekniktir?",
-          "adimlar": [
-            "Önceden hazırlanmış alt konularda uzmanların seri hâlinde konuşma (tebliğ/bildiri) sunması **sempozyum**un ayırt edici özelliğidir.",
-            "Jüri ve zıt savunma olmadığı için münazara; dinleyiciyle sonuca yönelik tartışma olmadığı için forum elenir."
-          ],
-          "cevap": "Sempozyum"
-        }
-      ],
-      "ipuclari": [
-        "Tartışma tekniği sorularında anahtar kelimelere odaklan: **jüri/tez-antitez = Münazara**, **fikir değiştirme = Görüş Geliştirme**, **soru-cevap iki grup = Zıt Panel**, **tebliğ/bildiri = Sempozyum**, **ironi + doğurtmaca = Sokratik Tartışma**.",
-        "**Panel vs Forum vs Açık Oturum:** Dinleyici aktif + sonuca ulaşma = **Forum**; başkan söz verdikçe sırayla = **Açık Oturum**; çok boyutlu derinliğine inceleme + sonuç beklenmez = **Panel**."
-      ],
-      "yanilgilar": [
-        {
-          "id": "yontem-secim-onceligi",
-          "ad": "Yöntem seçiminde en önemli ölçütü hedef yerine süre/olanak sanmak",
-          "neden": "Uygulamada zaman ve sınıf mevcudu çok hissedildiği için en önemli ölçüt oldukları düşünülüyor.",
-          "hatirlatma": "Yöntem ve teknik seçiminde 1. ve en önemli ölçüt her zaman **öğretimin hedeflerine (kazanımlarına) uygunluk**tur.",
-          "ilgiliAdim": 0,
-          "karisanKavramlar": [
-            "yontem-secim-olcutleri"
-          ]
-        },
-        {
-          "id": "anlatim-formal-informal",
-          "ad": "Formal ve informal anlatımı veya anlatım kullanım amacını karıştırmak",
-          "neden": "Anlatım her zaman tamamen katılımsız ve etkisiz sanılıyor.",
-          "hatirlatma": "Formal anlatım planlı ve tek yönlüdür; informal anlatım günlük/aktüel konularda çok yönlü ve katılımlıdır. Anlatım, organize bilgi verip kavram yanılgısını önlemede etkilidir.",
-          "ilgiliAdim": 1,
-          "karisanKavramlar": [
-            "anlatim-yontemi"
-          ]
-        },
-        {
-          "id": "buyuk-kucuk-grup-juri",
-          "ad": "Büyük grup tartışması ile münazara/jüri düzenini karıştırmak",
-          "neden": "Değerlendirme amacıyla tartışmaya jüri eklemenin tüm tartışma türlerinde geçerli olduğu sanılıyor.",
-          "hatirlatma": "Büyük grup tartışmasında tüm sınıf aktif katılır; **jüri** yalnızca küçük grup tartışma tekniklerinden **münazara**da yer alır.",
-          "ilgiliAdim": 2,
-          "karisanKavramlar": [
-            "tartisma-yontemi",
-            "munazara-gorus-zit"
-          ]
-        },
-        {
-          "id": "munazara-gorus-karisikligi",
-          "ad": "Münazara, görüş geliştirme ve zıt panel özelliklerini karıştırmak",
-          "neden": "Üçü de karşıt görüş/soru-cevap içerdiği için birbirine benzetiliyor.",
-          "hatirlatma": "Münazara = jüri önünde ikna/tez-antitez; Görüş Geliştirme = gerekçeli fikir değiştirme; Zıt Panel = soru soran/cevap veren gruplarla tekrar-pekiştirme.",
-          "ilgiliAdim": 2,
-          "karisanKavramlar": [
-            "munazara-gorus-zit"
-          ]
-        },
-        {
-          "id": "panel-forum-acikoturum-karisikligi",
-          "ad": "Panel, forum ve açık oturum ayrımını karıştırmak",
-          "neden": "Üçünde de bir grup ve dinleyiciler bulunduğu için dinleyici rolü ve sonuç hedefi karıştırılıyor.",
-          "hatirlatma": "Panel = derinliğine/çok yönlü, sonuç beklenmez; Forum = dinleyici aktif tartışma + sonuç hedeflenir; Açık Oturum = başkan söz verdikçe sırayla, tartışma yok.",
-          "ilgiliAdim": 3,
-          "karisanKavramlar": [
-            "panel-forum-acikoturum"
-          ]
-        },
-        {
-          "id": "sempozyum-kollegyum-karisikligi",
-          "ad": "Sempozyum, kollegyum, kolokyum ve çalışma grubunu karıştırmak",
-          "neden": "Hepsi uzman/akademik sunum içerdiği için ayırt edici ipuçları unutuluyor.",
-          "hatirlatma": "Sempozyum = çok oturumlu tebliğ/bildiri (3–6 üye, 15–20 dk); Kolokyum = bilim insanları toplantısı; Kollegyum = misafir uzman veya uzman+öğrenci iki grup; Çalışma Grubu = araştırma raporu sunumu.",
-          "ilgiliAdim": 3,
-          "karisanKavramlar": [
-            "sempozyum-kolokyum-kollegyum"
-          ]
-        },
-        {
-          "id": "sokratik-delphi-karisikligi",
-          "ad": "Sokrat semineri, Sokratik tartışma, güdümlü tartışma, Delphi ve brifingi karıştırmak",
-          "neden": "İsim benzerlikleri ve hepsinin sorgulama/uzman görüşü içermesi kafa karıştırıyor.",
-          "hatirlatma": "Sokrat Semineri = zor metin analizi; Sokratik Tartışma = alaysı (ironi) + doğurtmaca (maeutik); Güdümlü = öğretmen yönlendirmeli tek yönlü; Delphi = yazılı uzman uzlaşısı; Brifing = kurumsal bilgilendirme.",
-          "ilgiliAdim": 2,
-          "karisanKavramlar": [
-            "sokratik-ve-uzman-teknikler"
-          ]
-        },
-        {
-          "id": "ornek-olay-proje-karisikligi",
-          "ad": "Örnek olay incelemesini problem oluşturma, senaryo yazma veya istasyonla karıştırmak",
-          "neden": "Soru kökünde 'metni yeniden yazma' veya 'problem durumu' ifadeleri geçince farklı teknikler seçiliyor.",
-          "hatirlatma": "Verilen gerçek/yaşanabilir problem durumunu tartışıp çözüm üretme ve buna göre yeniden düzenleme **örnek olay incelemesi**dir.",
-          "ilgiliAdim": 4,
-          "karisanKavramlar": [
-            "ornek-olay-yontemi"
-          ]
-        }
-      ],
-      "sorular": [
-        {
-          "id": "oyt2-al-1",
-          "rol": "alistirma",
-          "altKavram": "anlatim-yontemi",
-          "soru": "Metin Öğretmen öğrencilerinin konuyla ilgili organize bilgilere sahip olması gerektiğini, aksi hâlde bilgi karmaşası ve kavram yanılgıları yaşayabileceklerini düşünmektedir. Metin Öğretmen'in hangi yöntem veya tekniği kullanması daha uygundur?",
-          "kaynak": {
-            "kod": "KITAP",
-            "test": "Örnek Soru",
-            "soruNo": 1,
-            "basiliSayfa": 328,
-            "pdfSayfa": 323
-          },
-          "dogrulama": {
-            "durum": "kaynakCozumlu",
-            "not": "KITAP basılı s. 328 örnek soru (B) ile uyumlu."
-          },
-          "secenekler": [
-            {
-              "metin": "Örnek olay",
-              "yanilgi": "ornek-olay-proje-karisikligi"
-            },
-            {
-              "metin": "Düz anlatım"
-            },
-            {
-              "metin": "Soru-cevap",
-              "yanilgi": "anlatim-formal-informal"
-            },
-            {
-              "metin": "Drama",
-              "yanilgi": "anlatim-formal-informal"
-            },
-            {
-              "metin": "Benzetim",
-              "yanilgi": "anlatim-formal-informal"
-            }
-          ],
-          "dogru": 1,
-          "cozum": [
-            "Öğrencilerin ön bilgisi eksik olan zor, soyut veya karmaşık konularda aşamalı ve organize bilgi aktarımı gerektiğinde **düz anlatım** yöntemi etkilidir."
-          ]
-        },
-        {
-          "id": "oyt2-al-2",
-          "rol": "alistirma",
-          "altKavram": "yontem-secim-olcutleri",
-          "soru": "Öğretme-öğrenme strateji, yöntem ve tekniklerini belirlemede dikkat edilmesi gereken en önemli (birinci öncelikli) etken aşağıdakilerden hangisidir?",
-          "kaynak": {
-            "kod": "KITAP",
-            "basiliSayfa": 326,
-            "pdfSayfa": 321
-          },
-          "dogrulama": {
-            "kaynakSorusu": false,
-            "durum": "konuAnlatimiylaDogrulandi",
-            "not": "KITAP basılı s. 326 UYARI kutusu ve öncelik tablosu ile doğrulandı."
-          },
-          "secenekler": [
-            {
-              "metin": "Öğretimin hedeflerine (kazanımlarına) uygunluk"
-            },
-            {
-              "metin": "Süre ve maliyet yönünden uygunluk",
-              "yanilgi": "yontem-secim-onceligi"
-            },
-            {
-              "metin": "Dersliğin fiziki koşullarına uygunluk",
-              "yanilgi": "yontem-secim-onceligi"
-            },
-            {
-              "metin": "Okulun sahip olduğu kaynaklarla uygulanabilirlik",
-              "yanilgi": "yontem-secim-onceligi"
-            },
-            {
-              "metin": "Öğrencinin sınıf içi oturma düzenine uygunluk",
-              "yanilgi": "yontem-secim-onceligi"
-            }
-          ],
-          "dogru": 0,
-          "cozum": [
-            "Yöntem ve teknik seçiminde 1. öncelik her zaman **öğretimin hedeflerine (kazanımlarına) uygunluk**tur.",
-            "Süre, maliyet, kaynak ve fiziki koşullar daha sonraki değerlendirme ölçütleridir."
-          ]
-        },
-        {
-          "id": "oyt2-al-3",
-          "rol": "alistirma",
-          "altKavram": "sokratik-ve-uzman-teknikler",
-          "soru": "Öğrencilere bildiklerinden emin oldukları konuda sorular sorarak bilgilerinin tutarsızlığını hissettirme (alaysı/ironi) ve ardından ipucu sorularıyla doğru bilgiyi buldurma (doğurtmaca/maeutik) aşamalarını içeren tartışma tekniği hangisidir?",
-          "kaynak": {
-            "kod": "KITAP",
-            "basiliSayfa": 330,
-            "pdfSayfa": 325
-          },
-          "dogrulama": {
-            "kaynakSorusu": false,
-            "durum": "konuAnlatimiylaDogrulandi",
-            "not": "KITAP basılı s. 330 Sokratik Tartışma tablosu ile doğrulandı."
-          },
-          "secenekler": [
-            {
-              "metin": "Sokrat semineri",
-              "yanilgi": "sokratik-delphi-karisikligi"
-            },
-            {
-              "metin": "Güdümlü tartışma",
-              "yanilgi": "sokratik-delphi-karisikligi"
-            },
-            {
-              "metin": "Delphi tekniği",
-              "yanilgi": "sokratik-delphi-karisikligi"
-            },
-            {
-              "metin": "Sokratik tartışma"
-            },
-            {
-              "metin": "Brifing",
-              "yanilgi": "sokratik-delphi-karisikligi"
-            }
-          ],
-          "dogru": 3,
-          "cozum": [
-            "Alaysı (ironi) ve doğurtmaca (maeutik) aşamalarından oluşan teknik **Sokratik tartışma**dır.",
-            "Sokrat semineri ise zor/üst düzey bir metnin halka hâlinde incelenmesidir."
-          ]
-        },
-        {
-          "id": "oyt2-kt-1",
-          "rol": "konuTesti",
-          "altKavram": "tartisma-yontemi",
-          "soru": "Sosyal bilgiler dersinde 10 öğrencisi bulunan bir öğretmenin büyük grup tartışması yöntem veya tekniğini kullanırken aşağıdakilerden hangisini yapması uygun değildir?",
-          "kaynak": {
-            "kod": "KITAP",
-            "test": "Örnek Soru",
-            "soruNo": 1,
-            "basiliSayfa": 331,
-            "pdfSayfa": 326
-          },
-          "dogrulama": {
-            "durum": "kaynakCozumlu",
-            "not": "KITAP basılı s. 331 örnek soru (D) ile uyumlu."
-          },
-          "secenekler": [
-            {
-              "metin": "Tartışmayı öğrencileri gruplara ayırmadan başlatması",
-              "yanilgi": "buyuk-kucuk-grup-juri"
-            },
-            {
-              "metin": "Sunulan problemin ardından tartışmaya gönüllü öğrencilerden başlaması",
-              "yanilgi": "buyuk-kucuk-grup-juri"
-            },
-            {
-              "metin": "Daha önceden konuyu araştırma görevi verdiği öğrenciyi lider seçmesi",
-              "yanilgi": "buyuk-kucuk-grup-juri"
-            },
-            {
-              "metin": "Araştırma görevi verdiği üç öğrenciyi tartışmayı değerlendirmek için jüri belirlemesi"
-            },
-            {
-              "metin": "Tartışma etkinliğinde her öğrencinin katılımını desteklemesi",
-              "yanilgi": "buyuk-kucuk-grup-juri"
-            }
-          ],
-          "dogru": 3,
-          "cozum": [
-            "Büyük grup tartışması tüm öğrencilerin katılımını gerektirir; öğrencileri **jüri** olarak görevlendirmek küçük grup tekniklerinden **münazara**ya özgüdür."
-          ]
-        },
-        {
-          "id": "oyt2-kt-2",
-          "rol": "konuTesti",
-          "altKavram": "panel-forum-acikoturum",
-          "soru": "'Türkiye'nin enerji kaynakları nelerdir? Nasıl kullanılıyor? En verimli nasıl kullanılır?' başlıklarında öğrencilerin bilgilenmelerini, yorum yapmalarını, sorun ve çözümler üzerine düşünmelerini, sorgulamalarını ve soru sormalarını amaçlayan öğretmen hangi tekniği kullanırsa amacına ulaşma olasılığı daha yüksek olur?",
-          "kaynak": {
-            "kod": "KITAP",
-            "test": "Örnek Soru",
-            "soruNo": 1,
-            "basiliSayfa": 332,
-            "pdfSayfa": 327
-          },
-          "dogrulama": {
-            "durum": "kaynakCozumlu",
-            "not": "KITAP basılı s. 332 örnek soru (C) ile uyumlu. (Panelde kendi aralarında tartışma ifadesi için s. 329–331 çelişki uyarısına bakınız.)"
-          },
-          "secenekler": [
-            {
-              "metin": "Münazara",
-              "yanilgi": "munazara-gorus-karisikligi"
-            },
-            {
-              "metin": "Görüş geliştirme",
-              "yanilgi": "munazara-gorus-karisikligi"
-            },
-            {
-              "metin": "Panel"
-            },
-            {
-              "metin": "Beyin fırtınası",
-              "yanilgi": "panel-forum-acikoturum-karisikligi"
-            },
-            {
-              "metin": "Kollegyum",
-              "yanilgi": "sempozyum-kollegyum-karisikligi"
-            }
-          ],
-          "dogru": 2,
-          "cozum": [
-            "Hazırlıklı öğrencilerin konuyu çeşitli kaynaklardan araştırıp yorumlaması, çok yönlü ve derinliğine ele alarak sınıfın sorularını yanıtlaması **panel** tekniğidir."
-          ]
-        },
-        {
-          "id": "oyt2-kt-3",
-          "rol": "konuTesti",
-          "altKavram": "panel-forum-acikoturum",
-          "siralamaSabit": true,
-          "soru": "I. Farklı görüşteki grubun konuyu dinleyicilerin katılımıyla tartışması\nII. Bilimsel, sanatsal, düşünsel konuların çok sayıda katılımcıyla birkaç oturumda ele alınması\nIII. İki grubun tez–antitez olarak jüri önünde tartışması\nIV. Gruptaki üyelerin bir konuyu aydınlatmak için eğilim ve görüşlerini ortaya koyması\nV. Katılımcıların görüşlerini dinleyicilere sırayla açıklaması\nBu özellikler sırasıyla hangi tartışma teknikleridir?",
-          "kaynak": {
-            "kod": "KITAP",
-            "test": "Örnek Soru",
-            "soruNo": 2,
-            "basiliSayfa": 332,
-            "pdfSayfa": 327
-          },
-          "dogrulama": {
-            "durum": "kaynakCozumlu",
-            "not": "KITAP basılı s. 332 örnek soru (A) ile uyumlu."
-          },
-          "secenekler": [
-            {
-              "metin": "Forum / Sempozyum / Münazara / Panel / Açık oturum"
-            },
-            {
-              "metin": "Panel / Sempozyum / Açık oturum / Forum / Münazara",
-              "yanilgi": "panel-forum-acikoturum-karisikligi"
-            },
-            {
-              "metin": "Sempozyum / Panel / Münazara / Açık oturum / Forum",
-              "yanilgi": "sempozyum-kollegyum-karisikligi"
-            },
-            {
-              "metin": "Forum / Münazara / Sempozyum / Açık oturum / Panel",
-              "yanilgi": "munazara-gorus-karisikligi"
-            },
-            {
-              "metin": "Sempozyum / Münazara / Forum / Açık oturum / Panel",
-              "yanilgi": "sempozyum-kollegyum-karisikligi"
-            }
-          ],
-          "dogru": 0,
-          "cozum": [
-            "I: Dinleyici katılımlı tartışma = **Forum**; II: Çok oturumlu bilimsel/sanatsal etkinlik = **Sempozyum**; III: Jüri önünde tez–antitez = **Münazara**; IV: Aydınlatma/görüş ortaya koyma = **Panel**; V: Sırayla açıklama = **Açık oturum**."
-          ]
-        },
-        {
-          "id": "oyt2-kt-4",
-          "rol": "konuTesti",
-          "altKavram": "sempozyum-kolokyum-kollegyum",
-          "soru": "Bir konunun çeşitli yönleriyle küçük bir grup tarafından sunulması için yapılan seri hâldeki konuşmalardır. Her oturumda üye sayısı 3'ten az 6'dan çok olmaz ve üyeler önceden hazırladığı konuda 15–20 dakika konuşur. Bu grup tartışması yöntemi aşağıdakilerden hangisidir?",
-          "kaynak": {
-            "kod": "KITAP",
-            "test": "Örnek Soru",
-            "soruNo": 3,
-            "basiliSayfa": 332,
-            "pdfSayfa": 327
-          },
-          "dogrulama": {
-            "durum": "kaynakCozumlu",
-            "not": "KITAP basılı s. 332 örnek soru (C) ile uyumlu."
-          },
-          "secenekler": [
-            {
-              "metin": "Münazara",
-              "yanilgi": "munazara-gorus-karisikligi"
-            },
-            {
-              "metin": "Panel",
-              "yanilgi": "panel-forum-acikoturum-karisikligi"
-            },
-            {
-              "metin": "Sempozyum"
-            },
-            {
-              "metin": "Forum",
-              "yanilgi": "panel-forum-acikoturum-karisikligi"
-            },
-            {
-              "metin": "Açık oturum",
-              "yanilgi": "panel-forum-acikoturum-karisikligi"
-            }
-          ],
-          "dogru": 2,
-          "cozum": [
-            "Konunun çeşitli alt yönleriyle uzmanların önceden hazırladıkları 15–20 dakikalık seri konuşmalar (bildiri/tebliğ) hâlinde sunulması **sempozyum**dur."
-          ]
-        },
-        {
-          "id": "oyt2-kt-5",
-          "rol": "konuTesti",
-          "altKavram": "ornek-olay-yontemi",
-          "soru": "Dersinde probleme dayalı öğrenmeyi kullanmayı planlayan öğretmen, öğrencileri küçük gruplara ayırmış ve ilgilerini çekebilecek bir problem durumu vermiştir. Grupların metindeki olumsuzlukları tartışarak belirlemelerini, çözüm önermelerini ve olmasını önerdikleri biçimde metni yeniden yazmalarını istemiştir. Bu yöntem/teknik hangisidir?",
-          "kaynak": {
-            "kod": "KITAP",
-            "test": "Örnek Soru",
-            "soruNo": 1,
-            "basiliSayfa": 333,
-            "pdfSayfa": 328
-          },
-          "dogrulama": {
-            "durum": "kaynakCozumlu",
-            "not": "KITAP basılı s. 333 örnek soru (C) ile uyumlu."
-          },
-          "secenekler": [
-            {
-              "metin": "Problem oluşturma",
-              "yanilgi": "ornek-olay-proje-karisikligi"
-            },
-            {
-              "metin": "Senaryo yazma",
-              "yanilgi": "ornek-olay-proje-karisikligi"
-            },
-            {
-              "metin": "Örnek olay inceleme"
-            },
-            {
-              "metin": "Tartışma",
-              "yanilgi": "buyuk-kucuk-grup-juri"
-            },
-            {
-              "metin": "İstasyon",
-              "yanilgi": "ornek-olay-proje-karisikligi"
-            }
-          ],
-          "dogru": 2,
-          "cozum": [
-            "Gerçek ya da yaşanabilir bir problem durumu metninin incelenmesi, olumsuzluk nedenlerinin tartışılması ve çözüm önerileriyle yeniden düzenlenmesi **örnek olay inceleme** yöntemidir."
-          ]
-        }
-      ]
-    },
-    {
       "id": "oyt-davranisci-modeller",
       "dersId": "ogretim-yontem-ve-teknikleri",
-      "sira": 3,
+      "sira": 2,
       "ad": "Kuram–Model Şeması ve Davranışçı Modeller",
       "onkosullar": [
         "oyt-ilkeler-ve-stratejiler"
@@ -14494,6 +13838,6314 @@ window.AGS_KOC_EB_DATA = {
           "cozum": [
             "Tam Öğrenme Modeli A. Bandura'ya değil **B. Bloom**'a aittir.",
             "Diğer dört eşleştirme doğrudur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-isbirlikli-ve-coklu-zeka",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 3,
+      "ad": "İş Birlikli Öğrenme ve Çoklu Zekâ",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "İş birlikli (kubaşık) öğrenmede öğrenciler ortak amaç için küçük heterojen gruplarda dayanışarak çalışır; rekabet esas değildir. Akran öğretimi (yaşların çaprazlanması, yaşıtların öğretimi) ve tutor desteği bu paylaşımı besler.\nGardner'ın çoklu zekâ yaklaşımına göre zekâ çoğul ve geliştirilebilirdir; her çocuk bir veya birkaç alanda gelişim potansiyeline sahiptir ve değerlendirmede portfolyo öne çıkar.\nSekiz zekâ alanının her biri tipik etkinliklerle eşlenir; öğretmen tek baskın alana değil birçok alana hitap eden zengin yöntem ve teknikler kullanır.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "309-313",
+          "pdfSayfa": "304-308"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "is-birlikli-ogrenme",
+          "ad": "İş Birlikli (Kubaşık) Öğrenme",
+          "tanim": "Öğrencilerin ortak amaç için küçük heterojen gruplarda görev paylaşarak, karşılıklı sorumlulukla çalıştığı yapılandırmacı yaklaşımdır. Rekabet değil dayanışma esastır.",
+          "karisir": [
+            "akran-tutor-destegi"
+          ]
+        },
+        {
+          "id": "akran-tutor-destegi",
+          "ad": "Akran Öğretimi ve Tutor Desteği",
+          "tanim": "Akran öğretimi iki türdür: yaşların çaprazlanması (abla/ağabey desteği) ve yaşıtların öğretimi (aynı sınıfta ikili çalışma). Tutor desteğinde birkaç yıl ilerideki öğrenci ya da yetişkin 'acemi öğretmen' olarak bireysel yardım sunar.",
+          "karisir": [
+            "is-birlikli-ogrenme"
+          ]
+        },
+        {
+          "id": "coklu-zeka",
+          "ad": "Çoklu Zekâ Yaklaşımı (Gardner)",
+          "tanim": "Zekâyı tekil ve sabit değil, çoğul ve geliştirilebilir; bir ya da birden fazla alanda ürün ya da performans ortaya koyma kapasitesi olarak gören kuramdır. Temel sayıltı: her çocuk bir veya birkaç alanda gelişim potansiyeline sahiptir; değerlendirmede ağırlıkla portfolyo kullanılır.",
+          "karisir": [
+            "zeka-alanlari"
+          ]
+        },
+        {
+          "id": "zeka-alanlari",
+          "ad": "Sekiz Zekâ Alanı ve Öğretim Etkinlikleri",
+          "tanim": "Mantıksal/matematiksel, sözel/dilsel, bedensel/kinestetik, görsel/uzamsal, müziksel/ritimsel, sosyal/bireylerarası, bireysel/öze dönük ve doğacı zekâ; her alanın tipik öğretim etkinlikleri vardır.",
+          "karisir": [
+            "coklu-zeka"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "İş birlikli (kubaşık) öğrenme",
+          "metin": "**İş birlikli öğrenme**, öğrencilerin ortak bir amaç için **küçük heterojen** gruplarda (farklı bilgi, yetenek ve özellikteki öğrenciler bir arada) görev paylaşarak çalıştığı yapılandırmacı bir yaklaşımdır. Dayandığı adlar Slavin, Vygotsky, Dewey, Bandura, Piaget ve Kagan'dır. Özdeyişi \"Birimiz hepimiz, hepimiz birimiz için\"dir.\nTemel ilkeler: gruplar farklı bilgi ve yetenekteki öğrencilerden kurulur; grup içinde işbirliği, sorumluluk ve paylaşma gelişir; ortak amaç ve ortak ödül vardır; görev dağılımı yapılır; öğretmen süreci gözler, ürüne göre değerlendirir. Kazanımları: paylaşma ve yardımlaşma, fikirlere saygı, empati, sosyalleşme, duyuşsal ve sosyal gelişim. **Rekabet** esas değildir; rekabetçi (yarışmaya dayalı) ortam daha çok **başarılı öğrencileri** güdüler.\nDikkat: Keller'in bireyselleştirilmiş öğretimi öğrencinin kendi başına öğrenmesine dayanır; iş birlikli öğrenmeyle karıştırılmamalıdır. Tam öğrenmenin tamamlayıcı öğretiminde de iş birlikli çalışma yaptırılmaz.",
+          "uyari": "Heterojen grup = her başarı düzeyinden öğrencinin aynı grupta bulunması. Aynı düzeydeki öğrencileri toplamak (homojen grup) ve grup içi rekabeti artırmak iş birlikli öğrenmeye aykırıdır."
+        },
+        {
+          "baslik": "Akran öğretimi grupları ve tutor desteği",
+          "metin": "**Akran (yaşıt) öğretimi** iki türdür: (1) **yaşların çaprazlanması**: büyük öğrencinin küçüğe desteği (abla/ağabey desteği); (2) **yaşıtların öğretimi**: aynı sınıftaki öğrencilerin ikili çalışması. Yararları: yetişkinden çekinen öğrencide etkililik, arkadaşlık, yavaş öğrenene bireysel ilgi, öğretenin öğrendiğini kalıcı kılması.\n**Tutor desteği (yöntemi)**: birkaç yıl ilerideki bir öğrenci ya da yetişkin 'acemi öğretmen' gibi bireysel yardım sunar (örneğin 7. sınıf öğrencisinin 5. sınıf öğrencisine desteği). Hem yardım alan hem de tutor kazanım elde eder.",
+          "tablo": {
+            "basliklar": [
+              "Uygulama",
+              "Kim kime öğretir?"
+            ],
+            "satirlar": [
+              [
+                "Yaşların çaprazlanması",
+                "Büyük öğrenci küçüğe (abla/ağabey)"
+              ],
+              [
+                "Yaşıtların öğretimi",
+                "Aynı sınıftaki yaşıtlar, ikili çalışma"
+              ],
+              [
+                "Tutor desteği",
+                "Birkaç yıl ilerideki öğrenci/yetişkin, bireysel yardım ('acemi öğretmen')"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Çoklu zekâ yaklaşımı (Gardner)",
+          "metin": "**Gardner'ın çoklu zekâ yaklaşımına** göre zekâ, bireyin bir ya da birden fazla alanda **ürün ya da performans ortaya koyma** (problem çözme) kapasitesidir. Eski ve yeni zekâ anlayışı karşıtlıklarla özetlenir: sabit yerine **geliştirilebilir**; niceliksel ölçüm yerine performans/problem çözmede sergileme; tekil yerine **çoğul**; hayattan soyut yerine gerçek yaşam koşulları; etiketleme/tahmin yerine kapasiteyi anlama.\nGelişimi etkileyen etkenler: kalıtım ve çevre etkileşimi, tarihsel-kültürel faktörler, kaynaklara ulaşma şansı, coğrafi, ailesel ve durumsal faktörler.\n**Temel sayıltı**: her çocuk bir veya birkaç alanda gelişim potansiyeline sahiptir; yalnızca sözel-sayısal değil müzik, spor, dans, iletişim, resim gibi alanlarda gelişenler de zeki sayılır. Değerlendirmede ağırlıkla **portfolyo** kullanılır. Sınıfta tek bir baskın alana odaklanmak yerine birçok zekâ alanına hitap edilir; bunun için öncelikle **yöntem ve teknikler zenginleştirilir**.",
+          "uyari": "Öğretmenler bütün zekâ türlerine aynı derecede önem vermelidir (kitapta bu başlıktaki özne dizgi hatasıyla 'öğrenciler' yazılmıştır). Tek baskın alana göre eğitim vermek çoklu zekâ yaklaşımına aykırıdır."
+        },
+        {
+          "baslik": "Zekâ alanları ve öğretim etkinlikleri",
+          "metin": "Sekiz zekâ alanı ve her birine hitap eden tipik etkinlikler tabloda verilmiştir. Bedensel ve kinestetik ayrı iki alan değildir; tek alan olarak **bedensel/kinestetik** zekâdır. Etkinlik soruları genellikle verilen etkinliği doğru alana eşlemeyi ister: eleştirel düşünme ve sınıflama mantıksal; kavram haritası, grafik ve zihinde canlandırma görsel; drama ve rol oynama bedensel; iş birlikli öğrenme ve empati sosyal alandadır.",
+          "tablo": {
+            "basliklar": [
+              "Zekâ alanı",
+              "Öne çıkan özellik / etkinlik"
+            ],
+            "satirlar": [
+              [
+                "Mantıksal / Matematiksel",
+                "Akıl yürütme, hipotez, deney, bulmaca, eleştirel düşünme, sınıflama, satranç"
+              ],
+              [
+                "Sözel / Dilsel",
+                "Yazılı-sözlü ifade, hikâye, makale, şiir, beyin fırtınası, kelime oyunu"
+              ],
+              [
+                "Bedensel / Kinestetik",
+                "Beden kontrolü, rol oynama, drama, dans, spor, gösterip yaptırma, simülasyon, mikro öğretim"
+              ],
+              [
+                "Görsel / Uzamsal",
+                "Resim, grafik, üç boyutlu algılama, zihinde canlandırma, yön bulma"
+              ],
+              [
+                "Müziksel / Ritimsel",
+                "Ritim, ton, şarkı söyleme, ıslık, enstrüman çalma"
+              ],
+              [
+                "Sosyal / Bireylerarası",
+                "İş birlikli öğrenme, akran öğretimi, iletişim, empati ve sempati"
+              ],
+              [
+                "Bireysel / Öze dönük",
+                "Kendini tanıma, öz saygı, bireysel hedef ve proje çalışmaları"
+              ],
+              [
+                "Doğacı",
+                "Doğaya duyarlılık, gezi-gözlem, doğa yürüyüşü, bitki/hayvan besleme, çevre projesi"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir öğretmen farklı başarı düzeylerindeki dört öğrenciyi aynı gruba yerleştirir, ortak ödül verir ve görev dağılımı yaptırır. Hangi yaklaşımı uygulamaktadır?",
+          "adimlar": [
+            "Gruplar farklı düzeylerden mi kurulmuş? Evet: heterojen.",
+            "Ortak amaç, ortak ödül ve görev paylaşımı var mı? Evet: dayanışma esas."
+          ],
+          "cevap": "İş birlikli öğrenme"
+        },
+        {
+          "soru": "Bir öğretmen sınıfta şarkı besteletiyor, canlandırma yaptırıyor ve resim çizdiriyor. Mantıksal alana hitap eden bir etkinlik var mı?",
+          "adimlar": [
+            "Şarkı: müziksel; canlandırma: bedensel/kinestetik; resim: görsel; grupla çalışma: sosyal.",
+            "Bulmaca, deney, sınıflama, eleştirel düşünme gibi mantıksal etkinlik yok."
+          ],
+          "cevap": "Mantıksal/matematiksel zekâya yönelik etkinlik yoktur"
+        }
+      ],
+      "ipuclari": [
+        "Soruda 'ortak amaç, ortak ödül, heterojen grup, görev dağılımı' geçiyorsa **iş birlikli öğrenme**; 'birkaç yıl ilerideki öğrenci/yetişkin, bireysel yardım' geçiyorsa **tutor**.",
+        "Çoklu zekâ sorularında etkinliği alana eşle: eleştirel düşünme/bulmaca = mantıksal; drama/rol oynama = bedensel; kavram haritası/resim = görsel; iş birlikli öğrenme/empati = sosyal.",
+        "Çoklu zekâda 'baskın alana göre eğitim' ve 'zekâ sabit/tekil' ifadeleri yanlıştır; doğru seçenekte yöntem-teknik çeşitliliği ve portfolyo bulunur."
+      ],
+      "yanilgilar": [
+        {
+          "id": "isbirlikli-rekabet-homojen-tuzagi",
+          "ad": "İş birlikli öğrenmeyi rekabetçi, homojen ya da bireysel çalışma sanmak",
+          "neden": "Grup çalışması, rekabet ve bireyselleştirilmiş öğretim (Keller) aynı ortamda anılır.",
+          "hatirlatma": "İş birlikli öğrenme heterojen küçük gruplarla, ortak amaç ve dayanışmayla yürür; rekabet çoğunlukla başarılı öğrencileri güdüler, başarıyı artıran şey grup içi rekabet değildir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "is-birlikli-ogrenme"
+          ]
+        },
+        {
+          "id": "akran-tutor-karisikligi",
+          "ad": "Akran öğretimi, tutor desteği ve diğer model adlarını karıştırmak",
+          "neden": "Üçü de öğrencilerin birbirine yardımıyla ilgilidir; programlı, kuantum gibi model adları da çeldirici olur.",
+          "hatirlatma": "Büyük öğrencinin küçüğe desteği yaşların çaprazlanması, aynı sınıfta ikili çalışma yaşıtların öğretimi, birkaç yıl ilerideki öğrencinin/yetişkinin bireysel yardımı tutor desteğidir.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "akran-tutor-destegi",
+            "is-birlikli-ogrenme"
+          ]
+        },
+        {
+          "id": "coklu-zeka-tekil-tuzagi",
+          "ad": "Zekâyı tekil, sabit veya yalnızca baskın alana göre öğretilir sanmak",
+          "neden": "Eski zekâ anlayışıyla yeni çoklu zekâ anlayışı karıştırılıyor.",
+          "hatirlatma": "Gardner'a göre zekâ çoğul ve geliştirilebilirdir; tek bir baskın alana değil, birçok zekâ alanına hitap eden zenginleştirilmiş etkinlikler düzenlenir.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "coklu-zeka"
+          ]
+        },
+        {
+          "id": "zeka-alani-eslestirme-karisikligi",
+          "ad": "Etkinlikleri yanlış zekâ alanıyla eşlemek",
+          "neden": "Etkinlikler birden çok alana benzer görünür (grup oyunu, analitik oyun, drama).",
+          "hatirlatma": "Eleştirel düşünme, sınıflama, bulmaca mantıksal; drama, rol oynama bedensel/kinestetik; kavram haritası, resim görsel; iş birlikli öğrenme ve empati sosyal alandadır.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "zeka-alanlari",
+            "coklu-zeka"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt4-al-1",
+          "rol": "alistirma",
+          "altKavram": "is-birlikli-ogrenme",
+          "soru": "Ali Öğretmen, 5. sınıf fen ve teknoloji dersinde \"Basit Makineler\" konusunun öğrenilmesi için önce öğrencileri belirli özellikleriyle tanımış ve birbirinden farklı olanları küçük gruplara yerleştirmiştir. Her basit makinenin öğrenilmesinde grup üyelerine ortak bir ödül vereceğini söylemiş ve onların ortak bir amaç doğrultusunda çalışmaları gerektiğini vurgulamıştır. Grup içi görev dağılımının yapılmasının ardından öğrencilerin süreç içerisindeki çalışmalarını ve birbirleriyle yardımlaşmalarını gözlemleyerek sonuçta oluşturulan ürünlere göre bir değerlendirme yapmıştır.\n\nAli Öğretmen'in yukarıdaki etkinlikte kullandığı öğrenme yaklaşımı hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 17,
+            "basiliSayfa": 374,
+            "pdfSayfa": 369
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Programlı öğretim",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Temel öğretim modeli",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "İşbirlikli öğrenme"
+            },
+            {
+              "metin": "Tam öğrenme",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Sunuş yolu ile öğrenme",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Farklı özelliklerdeki öğrenciler küçük (heterojen) gruplara yerleştirilmiş, ortak amaç ve ortak ödül verilmiş, görevler paylaştırılmıştır; bunlar **iş birlikli öğrenmenin** işaretleridir."
+          ]
+        },
+        {
+          "id": "oyt4-al-2",
+          "rol": "alistirma",
+          "altKavram": "akran-tutor-destegi",
+          "soru": "Mevlüt Öğretmen, öğrencilerinden Tolga'nın bir konuda çok zorlandığını görünce üst sınıflardan İsmail'in ona boş zamanlarında yardım etmesini isteyerek aşağıdaki öğrenme süreçlerinden hangisini kullanmak istemiştir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T4",
+            "soruNo": 1,
+            "basiliSayfa": 13,
+            "pdfSayfa": 11
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Tutor"
+            },
+            {
+              "metin": "Harmanlanmış",
+              "yanilgi": "akran-tutor-karisikligi"
+            },
+            {
+              "metin": "Programlı",
+              "yanilgi": "akran-tutor-karisikligi"
+            },
+            {
+              "metin": "Kuantum",
+              "yanilgi": "akran-tutor-karisikligi"
+            },
+            {
+              "metin": "Otantik",
+              "yanilgi": "akran-tutor-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Üst sınıftan bir öğrencinin bireysel yardım sunması **tutor desteğidir**: birkaç yıl ilerideki öğrenci ya da yetişkin 'acemi öğretmen' gibi çalışır."
+          ]
+        },
+        {
+          "id": "oyt4-al-3",
+          "rol": "alistirma",
+          "altKavram": "zeka-alanlari",
+          "soru": "Ali Öğretmen, 5. sınıf Türkçe dersinde öğrencilerine gelecekte yapmayı hedefledikleri mesleklerin neler olduğunu sormuştur. Bir öğrencisini tahtaya kaldırarak ondan seçtiği mesleği kendi cümleleriyle açıklamasını istemiştir. Daha sonra sınıftaki diğer arkadaşlarıyla birlikte konuyla ilgili bir şarkı bestelemelerini ve bu şarkıyı bir oyun içerisinde canlandırmalarını istemiştir. Dersin son bölümünde seçtikleri mesleklerle ilgili resim yapmalarını istemiştir. Ali Öğretmen, öğrencilerine aşağıda verilen çoklu zeka alanlarından hangisine yönelik etkinlikler YAPTIRMAMIŞTIR?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 18,
+            "basiliSayfa": 382,
+            "pdfSayfa": 377
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Müziksel",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Görsel",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Sosyal",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Mantıksal"
+            },
+            {
+              "metin": "Kinestetik",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Açıklama sözel, şarkı müziksel, grupla çalışma sosyal, oyunda canlandırma kinestetik, resim görsel zekâyı işe koşar; bulmaca, deney, sınıflama gibi **mantıksal** etkinlik yoktur."
+          ]
+        },
+        {
+          "id": "oyt1-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "is-birlikli-ogrenme",
+          "soru": "Öğrenciler arasında rekabet yaratan, yarışmaya dayalı bir öğrenme ortamının aşağıdaki öğrenci gruplarından hangisinde motivasyonun artmasına neden olması en çok beklenir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 309,
+            "pdfSayfa": 304
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 309 örnek soru (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Çekingen öğrenciler",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Başarılı öğrenciler"
+            },
+            {
+              "metin": "Başarısız öğrenciler",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Orta düzeydeki öğrenciler",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Gölge öğrenciler",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Yarışmacı/rekabetçi ortamda 'en iyi olma' ön plandadır ve bu ortam daha çok **başarılı öğrencileri** güdüler."
+          ]
+        },
+        {
+          "id": "oyt4-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "is-birlikli-ogrenme",
+          "soru": "Ali Öğretmen'in uyguladığı öğretme-öğrenme yaklaşımında (ortak amaç ve ödül, heterojen küçük gruplar, grup içi görev dağılımı, yardımlaşmanın gözlenmesi) aşağıdaki becerilerden hangisini öğrencilerine kazandırması BEKLENEMEZ?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 18,
+            "basiliSayfa": 374,
+            "pdfSayfa": 369
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Paylaşma ve yardımlaşma",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Fikirlere saygı duyma",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Empati kurma",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Tek yönlü düşünme"
+            },
+            {
+              "metin": "Sosyalleşme becerisini destekleme",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İş birlikli öğrenme paylaşma, yardımlaşma, fikirlere saygı, empati ve sosyalleşmeyi destekler; **tek yönlü düşünme** kazandırılması beklenmez."
+          ]
+        },
+        {
+          "id": "oyt4-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "is-birlikli-ogrenme",
+          "soru": "Aşağıdakilerden hangisi işbirlikli öğretimin uygulama ilkelerinden birisi DEĞİLDİR?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT2",
+            "soruNo": 5,
+            "basiliSayfa": 375,
+            "pdfSayfa": 370
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencinin duyuşsal ve sosyal gelişimlerini sağlar.",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Gruplar farklı bilgi ve yetenekteki öğrencilerden oluşturulur.",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Grup içerisinde işbirliği, sorumluluk, paylaşma gibi özellikler geliştirilir.",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Gruptaki öğrencilerin birbiriyle olan rekabetini artırdığı için başarı yükselir."
+            },
+            {
+              "metin": "Sosyalleşme becerisini destekler",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İş birlikli öğrenmede rekabet değil dayanışma esastır; başarının **grup içi rekabetle** yükseldiği söylenemez."
+          ]
+        },
+        {
+          "id": "oyt4-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "is-birlikli-ogrenme",
+          "soru": "Öğrencilere ilişkin dersler ve bu derslerdeki başarı puanları tabloda verilmiştir.\n\n90-100 puan: Türkçe Arzu, Matematik Selman, Müzik İrem, Resim Tolga\n80-89 puan: Nur, İsmail, Berkay, Hasan\n70-79 puan: Handan, Ece, Duygu, Ali\n60-69 puan: Kübra, Ayşe, Hatice, Furkan\n\nBuna göre, iş birliğine dayalı öğretim yöntemini kullanmak isteyen öğretmenin oluşturacağı gruplardan birisinin aşağıdakilerden hangisi olması daha uygundur?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T3",
+            "soruNo": 1,
+            "basiliSayfa": 10,
+            "pdfSayfa": 8
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Arzu-Selman-İrem-Tolga",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Arzu-Nur-İsmail-Hasan",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Arzu-İsmail-Hatice-Ali"
+            },
+            {
+              "metin": "Arzu-Kübra-İrem-Duygu",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Arzu-Handan-Ayşe-Berkay",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Gruplar heterojen kurulur: her puan aralığından (90-100, 80-89, 70-79, 60-69) birer öğrenci bulunmalıdır. Bu özelliği yalnızca **Arzu-İsmail-Hatice-Ali** grubu taşır."
+          ]
+        },
+        {
+          "id": "oyt4-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "is-birlikli-ogrenme",
+          "soru": "İş birlikli öğrenme ilkelerini dikkate alan bir öğretmenin aşağıdaki uygulamalardan hangisini yapması yanlıştır?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T5",
+            "soruNo": 1,
+            "basiliSayfa": 16,
+            "pdfSayfa": 14
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencinin istediği grupta yer almamasını sağlar.",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Grup içi rekabete izin vermez.",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Herkesin lider olduğunu düşünür.",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Küme şeklinde oturma biçimi oluşturur.",
+              "yanilgi": "isbirlikli-rekabet-homojen-tuzagi"
+            },
+            {
+              "metin": "Öğretim sürecini Keller planına göre düzenler."
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Keller'in bireyselleştirilmiş öğretimi öğrencinin kendi başına öğrenmesini esas alır; iş birlikli öğrenme ise heterojen küçük gruplarla ve dayanışmayla yürür. Bu nedenle öğretim sürecini **Keller planına göre** düzenlemek iş birlikli öğrenme ilkeleriyle bağdaşmaz."
+          ]
+        },
+        {
+          "id": "oyt4-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "coklu-zeka",
+          "soru": "Günümüz eğitim uygulamalarında zekanın işlevini EN KAPSAMLI açıklayan hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 1,
+            "basiliSayfa": 379,
+            "pdfSayfa": 374
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Zeka, genel yetenek ve bu genel yeteneğe bağlı özel yeteneklerden oluşur.",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "Zeka, sayılarla akıl yürütme, kavrama ve sözcükleri anlama yeteneklerinden oluşur.",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "Zeka, zihinsel işlemler, içerik ve üründen oluşan üç boyutlu yetenek alanıdır.",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "Zeka, bireyin bir ya da birden fazla alanda ürün ya da performans ortaya koyma yeteneğidir."
+            },
+            {
+              "metin": "Zekanın gelişiminde kalıtım rolü yüksektir.",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Gardner'a göre zekâ, bir ya da birden fazla kültürel bağlamda **ürün ya da performans ortaya koyma** (problem çözme) kapasitesidir; tekil, sabit bir yetenek değildir."
+          ]
+        },
+        {
+          "id": "oyt4-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "coklu-zeka",
+          "soru": "Sınıf içi öğretme-öğrenme etkinliklerinde çoklu zeka yaklaşımını kullanan bir öğretmenin yapması gereken ÖNCELİKLİ düzenleme hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 2,
+            "basiliSayfa": 379,
+            "pdfSayfa": 374
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencilerin motivasyonunu sağlama",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "İçeriği anlamlı bir şekilde sunma",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "Öğretim yöntem ve tekniklerini zenginleştirme"
+            },
+            {
+              "metin": "Öğrenci ilgi ve yeteneklerine yer verme",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "Konunun önemli bölümlerinden ev ödevi olarak verme",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Çoklu zekâda tek baskın alana değil birçok zekâ alanına hitap edilir; bunun için öncelikle **yöntem ve teknikler zenginleştirilir**."
+          ]
+        },
+        {
+          "id": "oyt4-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "coklu-zeka",
+          "soru": "Aşağıdakilerden hangisi çoklu zeka kuramının TEMEL sayıltısıdır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 3,
+            "basiliSayfa": 379,
+            "pdfSayfa": 374
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap anahtarı şeridiyle uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Her öğrencinin baskın (güçlü) olan zeka alanına göre eğitim görmesi",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "Yalnızca sözel ve sayısal alanlarda değil, müzik, spor, dans, iletişim ve resim gibi alanlarda da kendisini geliştiren kişilerin zeki olarak kabul edilmesi"
+            },
+            {
+              "metin": "Sınıflarda zeka alanı gelişmiş öğrencilere özel öğretim tekniklerinin sunulması",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "Zekanın, genel yetenekler ve bunlara bağlı özel yetenek alanlarından oluşan bir sürece dayanması",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            },
+            {
+              "metin": "Zeka alanlarının kontrol edilerek belli sınıflamayla eğitim ortamının oluşturulması",
+              "yanilgi": "coklu-zeka-tekil-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çoklu zekâ kuramı zekâyı çoğul görür: sözel-sayısal dışında müzik, spor, dans, iletişim, resim gibi alanlarda gelişenler de **zeki kabul edilir**."
+          ]
+        },
+        {
+          "id": "oyt4-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "zeka-alanlari",
+          "soru": "Bir öğretmen, çoklu zekâ kuramını dersinde kullanarak farklılaştırılmış öğretim uygulamalarına katkı sağlamak istemektedir. Buna göre, bu öğretmen aşağıdaki uygulamalardan hangisini yaparsa hata yapmış olur?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T4",
+            "soruNo": 6,
+            "basiliSayfa": 14,
+            "pdfSayfa": 12
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Öze dönük zekâya sahip öğrenciler için yansıtıcı günlükler yazdırması",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Kinestetik zekâya sahip öğrenciler için drama yaptırması",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Uzamsal zekâya sahip öğrenciler için kavram haritası hazırlatması",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Dilsel zekâya sahip öğrenciler için panel yaptırması",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Kişiler arası zekâ için analitik ve eleştirel düşünme süreçlerini içeren oyun oynatması"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Eleştirel düşünme, sınıflama, bulmaca gibi etkinlikler **mantıksal/matematiksel** zekâya aittir; kişiler arası (sosyal) zekâ ise iş birlikli öğrenme, akran öğretimi, iletişim ve empati ile ilişkilidir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-yapilandirmaci-modeller",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 4,
+      "ad": "Yapılandırmacılık, 5E, Proje Temelli Öğrenme ve Kolb",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "Yapılandırmacılıkta bilgi öğrenen tarafından ön bilgi ve yaşantılarla etkin biçimde oluşturulur; önemli olan \"nasıl öğrenildiği\"dir, öğretmen rehberlik eder, birincil kaynaklar kullanılır.\n5E modeli sırayla Giriş, Keşfetme, Açıklama, Detaylandırma ve Değerlendirmedir; her aşamanın öğretmen ve öğrenci rolleri farklıdır.\nProje temelli öğrenme gerçek yaşam senaryosunda disiplinler arası çalışıp somut ürün ortaya koymaktır; Kolb'un yaşantısal öğrenmesi somut yaşantı, yansıtıcı gözlem, soyut kavramsallaştırma ve aktif yaşantı biçimlerinden oluşur.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "314-322",
+          "pdfSayfa": "309-317"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "304",
+          "pdfSayfa": "299"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "yapilandirmacilik-ilkeleri",
+          "ad": "Yapılandırmacı kuram ve temel ilkeleri",
+          "tanim": "Bilginin öğrenen tarafından ön bilgi, yaşantı ve sosyal etkileşimle etkin biçimde oluşturulduğunu savunan, ilerlemecilik ve yeniden kurmacılığa dayanan kuramdır. Bilgi nesnel/mutlak değil \"işleyen hipotez\" olarak görülür; \"Ne öğretildi?\" yerine \"Nasıl öğrenildi?\" önemlidir; birincil kaynaklar ve etkinlik merkezli öğretim esastır.",
+          "karisir": [
+            "yapilandirmacilik-5e"
+          ]
+        },
+        {
+          "id": "yapilandirmacilik-5e",
+          "ad": "Yapılandırmacılık ve 5E Modeli",
+          "tanim": "5E modeli yapılandırmacı yaklaşımda kullanılan, Karplus-Atkin öğrenme döngüsünden geliştirilen öğretim modelidir (Bybee, 1997). Aşamalar sırasıyla Giriş (Girme), Keşfetme, Açıklama, Detaylandırma (Derinleştirme) ve Değerlendirmedir.",
+          "karisir": [
+            "proje-temelli-ogrenme",
+            "yapilandirmacilik-ilkeleri"
+          ]
+        },
+        {
+          "id": "proje-temelli-ogrenme",
+          "ad": "Proje Temelli Öğrenme",
+          "tanim": "Dewey, Bruner ve Kilpatrick'e dayanan; öğrencilerin gerçek yaşam senaryosu üzerinde disiplinler arası çalışarak somut ve özgün bir ürün ya da performans ortaya koyduğu, süreç ve ürünün birlikte değerlendirildiği öğrenci merkezli yaklaşımdır.",
+          "karisir": [
+            "yapilandirmacilik-5e",
+            "diger-ogrenme-yaklasimlari"
+          ]
+        },
+        {
+          "id": "yasantisal-ogrenme",
+          "ad": "Yaşantısal Öğrenme (Kolb)",
+          "tanim": "Öğrencilerin etkin ve verimli öğrenme biçimlerine sahip olduğu varsayımına dayanır; bilgi yaşantının zihinsel dönüştürülmesiyle oluşur. Dört biçim: somut yaşantı, yansıtıcı gözlem, soyut kavramsallaştırma, aktif yaşantı (deneyim).",
+          "karisir": [
+            "diger-ogrenme-yaklasimlari"
+          ]
+        },
+        {
+          "id": "diger-ogrenme-yaklasimlari",
+          "ad": "Aktif, Tematik, Kuantum ve Basamaklı Öğretim",
+          "tanim": "Kuram–model şemasında yapılandırmacı kolda yer alan diğer yaklaşımlar: Aktif öğrenme (Good), Tematik öğretim, Kuantum öğrenme (Demirel, 2004) ve Basamaklı öğretim (Nunley; C-B-A basamakları).",
+          "karisir": [
+            "proje-temelli-ogrenme",
+            "yasantisal-ogrenme"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Yapılandırmacı kuram ve temel ilkeleri",
+          "metin": "Yapılandırmacılık (Piaget, Bruner, Vygotsky, Dewey, Gestalt, Glasersfeld) ilerlemecilik ve yeniden kurmacılık yaklaşımına dayanır. Öğrenme, deneyime bağlı anlam oluşturma süreci sayılır: birey bilgiyi hazır almaz, ön bilgileri ve yaşantılarıyla **etkin olarak kurar**. Bu yüzden \"Ne öğretildi?\" değil, **\"Nasıl öğrenildi?\"** sorusu önemlidir. Bilgi evrensel doğrular değil, **\"işleyen hipotezler\"** olarak görülür; doğruluğundan çok **üretilmesi ve kullanışlılığı** önemlidir.\nÜç temel varsayım: (1) bilgi çevreden pasif alınmaz, birey tarafından etkin yapılandırılır; (2) bilgiye ulaşmak bireyin yaşantısını düzenleyen bir uyum sürecidir, bilen kişi zihni dışındaki bağımsız bir dünyayı keşfetmez; (3) bilgi bireysel ve toplumsal olarak oluşturulur. **Buluş yolundan farkı:** buluşta öğrenci öğretmenin yönlendirmesiyle nesnel gerçeklere/genellemelere ulaşır; yapılandırmacılıkta kendi öznel anlamını üretir.\nÖğretimde öğrenme sorumluluğu öğrencidedir; ders programı ilgi ve ihtiyaçlara göre esnek yönlendirilir, tümdengelim ve temel kavramlara ağırlık verilir. Öğretmen öğretmez, deneyim yaşatır; rehberlik eder, öğrenciyle birlikte araştırır ve öğrenir. Öğretim **birincil kaynaklara** dayanır: gerçek ortam, deney, işlenmemiş ham veri, gözlem, arşiv araştırması; ikincil kaynaklar ise kitap, öğretmen anlatımı ve eğitim yazılımlarıdır. Değerlendirme sürece yöneliktir (portfolyo, proje, rapor, gözlem); öğrenci kendini ve arkadaşlarını da değerlendirir. Uygulamada probleme dayalı öğrenme, iş birliğine dayalı öğrenme, sorgulamaya dayalı öğrenme, buluşa dayalı öğrenme, çoklu zekâ, bireyselleştirilmiş öğretim, 5E, gözlem ve sergi gibi yöntem ve tekniklere yer verilir.",
+          "tablo": {
+            "basliklar": [
+              "Ölçüt",
+              "Bilgi-işleme / davranışçı bakış",
+              "Yapılandırmacı bakış"
+            ],
+            "satirlar": [
+              [
+                "Bilginin doğası",
+                "Öğrenenden bağımsız, dış gerçeğe dayalı",
+                "Birey tarafından etkin kurulan, öznel ve sosyal-kültürel bağlamlı"
+              ],
+              [
+                "Öğrenen",
+                "Bilgiyi dışarıdan alan",
+                "Bilgiyi kendi ön bilgi ve yaşantılarıyla oluşturan, sorumluluğu üstlenen"
+              ],
+              [
+                "Öğretmenin rolü",
+                "Dış dünya bilgisini aktarmak",
+                "Rehberlik etmek, deneyim yaşatmak, birlikte araştırmak"
+              ],
+              [
+                "Kaynak",
+                "Ders kitabı, anlatım (ikincil)",
+                "Gerçek ortam, ham veri, deney (birincil)"
+              ],
+              [
+                "Odak",
+                "Ne öğretildi?",
+                "Nasıl öğrenildi?"
+              ]
+            ]
+          },
+          "uyari": "Kitapta 6.1 \"Davranışçılık ve Yapılandırmacılığın Karşılaştırılması\" başlığı altında karşılaştırma tablosu yoktur; yalnızca yapılandırmacılığın üç varsayımı verilir. Yukarıdaki tablo, kitabın s. 314'teki pozitivist/postmodern açıklamasından derlenmiş özettir."
+        },
+        {
+          "baslik": "5E öğretim modeli ve aşama rolleri",
+          "metin": "Yapılandırmacı yaklaşımın uygulanmasında kullanılan 5E modeli, Karplus ve Atkin'in öğrenme döngüsünden (araştırma, buluş, keşif aşamalarından) geliştirilmiştir (Bybee, 1997; Carin ve Bass, 2000). Öğrencinin başlangıçta var olan kavramlarını, fikirlerini yansıtıp akranlarla ve çevreyle etkileşim kurarak yeniden tanımlamasını, düzenlemesini ve yorumlamasını, böylece **kavram değişimi** için gereken koşulları sağlamayı amaçlar. Aşamalar sırayla: Giriş, Keşfetme, Açıklama, Detaylandırma, Değerlendirme.\nGiriş'te öğretmen ilgi ve merak uyandırır, soru sorar, öğrencilerin ne düşündüğünü ortaya çıkarır; öğrenci \"Bu konu hakkında ben daha önce neler biliyordum?\" gibi sorular sorar. Keşfetmede öğretmen **doğrudan talimat vermeden** öğrencilerin çalışmasını teşvik eder, gerektiğinde araştırmayı yönlendiren sorular sorar ve danışman olur; öğrenci tahminlerini ve hipotezlerini test eder, alternatifleri tartışır, gözlemlerini kaydeder, yargıya varmaktan kaçınır. Açıklamada öğrenci kavramları kendi kelimeleriyle açıklar ve kanıt gösterir; **formal tanım ve adlandırmaları öğretmen** bu aşamada sunar. Detaylandırmada öğrenci yeni adlandırmaları ve becerileri **yeni ama benzer durumlara** uygular, öğretmen alternatif açıklamaları hatırlatır. Değerlendirmede öğretmen öğrencileri gözlemler, bilgi ve becerileri değerlendirir, \"Niçin ... olduğunu düşünüyorsun?\", \"Ne gibi kanıtların var?\" gibi **açık uçlu sorular** yöneltir; öğrenci kendi ilerlemesini değerlendirir ve yeni araştırmaları teşvik edecek sorular sorar.",
+          "tablo": {
+            "basliklar": [
+              "Aşama",
+              "Öğretmen",
+              "Öğrenci"
+            ],
+            "satirlar": [
+              [
+                "1. Giriş",
+                "İlgi uyandırır, merak oluşturur, soru sorar, öğrencilerin ne düşündüğünü ortaya çıkarır",
+                "Konuya ilgi gösterir; \"Bu konu hakkında daha önce neler biliyordum?\" diye sorar"
+              ],
+              [
+                "2. Keşfetme",
+                "Doğrudan talimat vermeden çalışmayı teşvik eder, danışman olur, zaman tanır",
+                "Tahmin ve hipotezleri test eder, alternatifleri tartışır, gözlemleri kaydeder, yargıdan kaçınır"
+              ],
+              [
+                "3. Açıklama",
+                "Öğrencilerden açıklama ve kanıt ister; formal tanım ve adlandırmaları sunar",
+                "Çözümleri diğerlerine açıklar, açıklamaları eleştirel dinler, sorgular"
+              ],
+              [
+                "4. Detaylandırma",
+                "Formal tanımların yeni durumlarda kullanılmasını teşvik eder, alternatif açıklamaları hatırlatır",
+                "Yeni kavram ve becerileri benzer durumlara uygular, kanıtlarla mantıklı çıkarım yapar"
+              ],
+              [
+                "5. Değerlendirme",
+                "Gözlemler, bilgi ve becerileri değerlendirir, açık uçlu sorular sorar",
+                "Açık uçlu soruları yanıtlar, kendi ilerlemesini değerlendirir"
+              ]
+            ]
+          },
+          "uyari": "Kitapta 5E adları tutarsızdır: metin ve tablolarda Giriş ve Detaylandırma geçerken aynı sayfadaki örnek soruda Girme ve Derinleştirme kullanılır. Aynı aşamalardır; bu konuda tablo adları esas alınmıştır."
+        },
+        {
+          "baslik": "Proje temelli öğrenme",
+          "metin": "Proje temelli (tabanlı) öğrenme Dewey, Bruner ve Kilpatrick tarafından geliştirilmiştir; ilerlemeci eğitim akımına, pragmatik felsefeye ve yapılandırmacı öğrenme yaklaşımına uygundur. Öğrenciler bireysel ya da grup olarak, diğer disiplinlerle ilişkili bir **problem senaryosu** üzerinde çalışır; sonunda bir **ürün ya da performans** ortaya koyar. Ana düşünce: \"Okul yaşamın kendisidir.\" Öğretmen planlama ve organizasyonda arka planda kalır, danışman ve yol gösterici olur; **süreç ve ürün birlikte** değerlendirilir. Çalışma disiplinler arasıdır; üst düzey düşünme, problem çözme, yaratıcılık, sorgulama, eleştirel düşünme kullanılır; yavaş ve hızlı öğrenenler için uygundur. Proje birkaç saat sürebileceği gibi birkaç ay ya da dönem de sürebilir; sonunda bitki, araç, rapor gibi somut ürünler ortaya konur.\n**Aşamalar (sıra önemlidir):** hedeflerin belirlenmesi; yapılacak işin ya da konunun belirlenip tanımlanması; takımların oluşturulması; sonuç raporunun özelliklerinin ve sunum biçiminin belirlenmesi; çalışma takviminin oluşturulması; kontrol noktalarının belirlenmesi; değerlendirme ölçütlerinin ve yeterlik düzeylerinin belirlenmesi; bilgilerin toplanması; bilgilerin örgütlenip raporlaştırılması; projenin sunulması. Örnek projeler: bölgemizdeki kuraklık sorununa önlem alma, deprem alarm sistemi, atıklardan yararlanma, güneş enerjisi dönüştüren sulama sistemi. Geliştirilen öğrenci özellikleri: yaşam becerileri, zihinsel beceriler, bilgi edinme-kullanma-transfer, bireysel ve grupla çalışma, otokontrol (hedef belirleme, zaman yönetimi) ve tutum-inançlar (öğrenme sevgisi, başarı duygusu, öz güven).",
+          "tablo": {
+            "basliklar": [
+              "Sıra",
+              "Proje aşaması"
+            ],
+            "satirlar": [
+              [
+                "1",
+                "Hedeflerin belirlenmesi"
+              ],
+              [
+                "2",
+                "Yapılacak işin/konunun belirlenip tanımlanması"
+              ],
+              [
+                "3",
+                "Takımların oluşturulması"
+              ],
+              [
+                "4",
+                "Sonuç raporunun özellikleri ve sunum biçiminin belirlenmesi"
+              ],
+              [
+                "5",
+                "Çalışma takviminin oluşturulması"
+              ],
+              [
+                "6",
+                "Kontrol noktalarının belirlenmesi"
+              ],
+              [
+                "7",
+                "Değerlendirme ölçütleri ve yeterlik düzeylerinin belirlenmesi"
+              ],
+              [
+                "8",
+                "Bilgilerin toplanması"
+              ],
+              [
+                "9",
+                "Bilgilerin örgütlenip raporlaştırılması"
+              ],
+              [
+                "10",
+                "Projenin sunulması"
+              ]
+            ]
+          },
+          "uyari": "Kitabın proje tanımı: öğrencilerin araştırma, problem çözme gibi üst düzey düşünme gerektiren, gerçek yaşama benzer işler üzerinde, özgün bir ürün ortaya koymak amacıyla yaptıkları çalışmalardır. Ayrıca s. 321'deki örnek soruda kökte \"çribin\" dizgi hatası vardır (doğrusu \"gribin\")."
+        },
+        {
+          "baslik": "Yaşantısal (Kolb) öğrenme ve diğer yapılandırmacı modeller",
+          "metin": "Kolb'un yaşantısal (yaşantı temelli) öğrenmesi, öğrencilerin etkin ve verimli öğrenme biçimlerine sahip olduğu varsayımına dayanır; öğretme-öğrenme süreçleri öğrenme biçimlerine göre düzenlenir. Bilgi bütünüyle elde edilmez ya da taklit edilmez; zihinsel dönüştürme süreciyle edinilir. Bireyler bilgiyi **hissederek veya düşünerek algılar, izleyerek veya yaparak işler.** Dört biçim: **somut yaşantı** (hissederek, sezerek, dokunarak; ön yargısız yeni yaşantılara açıklık), **yansıtıcı gözlem** (izleyerek; yaşantıyı çok boyutlu gözlemleme; \"nasıl\" ve \"neden\" sorularıyla sorgulama), **soyut kavramsallaştırma** (gözlemleri mantıksal, sağlam kuramlara dayalı kavramlara dönüştürme) ve **aktif yaşantı / deneyim** (problem çözerek, etkinlikte bulunarak, karar vererek yaparak-yaşayarak öğrenme).\nKuram–model şemasındaki diğer yapılandırmacı yaklaşımlar: **Aktif öğrenme (Good):** öğrenci tartışarak, hipotez kurarak, araştırarak öğrenme sorumluluğunu üstlenir; amacını belirler, etkinliklerini seçer, hatalarını ve başarılarını kendi belirler; öğretmen yardımcıdır. **Tematik öğretim:** bir kavram ya da tema etrafında disiplinler arası bütünlük, zenginleştirilmiş etkinlikler (oyun, tiyatro, beste, afiş vb.). **Kuantum öğrenme (Demirel, 2004):** bireyin her yönüyle kendini gerçekleştirmesi; olay ve olguları değerlendirmede sorgulama ve tümdengelimci anlayış, öznel gerçeklik oluşturma, kesin yargılardan kaçınma; sorumluluk öğrencidedir. **Basamaklı öğretim (Nunley):** Bloom taksonomisine göre düzenlenir; öğrenci C, B ve A basamaklarında giderek zorlaşan görevleri yapar: C'de temel bilgi edinme, B'de bilgiyi farklı problem durumlarında kullanma, A'da analiz, sentez, eleştirel ve yaratıcı düşünme.",
+          "tablo": {
+            "basliklar": [
+              "Kolb biçimi",
+              "Nasıl öğrenir / ipucu"
+            ],
+            "satirlar": [
+              [
+                "Somut yaşantı",
+                "Hissederek, sezerek, dokunarak; yeni yaşantılara açık"
+              ],
+              [
+                "Yansıtıcı gözlem",
+                "İzleyerek; dikkatle dinleyip düşünür; \"nasıl\" ve \"neden\" sorularını sorar"
+              ],
+              [
+                "Soyut kavramsallaştırma",
+                "Düşünerek; gözlemleri mantıksal kuramlara ve kavramlara dönüştürür"
+              ],
+              [
+                "Aktif yaşantı (deneyim)",
+                "Yaparak-yaşayarak; problem çözer, etkinlikte bulunur, karar verir"
+              ]
+            ]
+          },
+          "ornek": "Basamaklı öğretim örneği: C'de ders kitabındaki soruları yanıtlama, B'de bilgiyi farklı problemlerde kullanma, A'da özgün bir ürün/hikâye oluşturma gibi görevler."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Tarih dersinde öğretmen belge ve eşyaları dağıtıp incelettirmiş, sonra gruplarda soru sorarak tartıştırmıştır. Grup içi tartışma 5E'nin hangi aşamasıdır?",
+          "adimlar": [
+            "Öğretmen doğrudan bilgi vermiyor, öğrenciler materyalleri kendileri inceliyor ve tartışıyor.",
+            "Hipotez ve tahmin geliştirme, gözlem ve tartışma Keşfetme aşamasının özelliğidir.",
+            "Formal kavram sunumu olsaydı Açıklama olurdu."
+          ],
+          "cevap": "Keşfetme"
+        },
+        {
+          "soru": "Dikkatle dinleyen, bilgiyi sezgi yoluyla kavrayan ve \"nasıl\", \"neden\" sorularını soran öğrenci Kolb'a göre hangi biçimdedir?",
+          "adimlar": [
+            "İzleyerek ve düşünerek öğrenme vurgusu var.",
+            "\"Nasıl\" ve \"neden\" soruları yansıtıcı gözlemin ayırt edici ipucudur.",
+            "Mantıksal kuram kurma soyut kavramsallaştırma, yaparak öğrenme aktif yaşantıdır."
+          ],
+          "cevap": "Yansıtıcı gözlem"
+        }
+      ],
+      "ipuclari": [
+        "Soru kökünde \"talimat vermeden\", \"hipotez\", \"tartışma\" geçiyorsa Keşfetme; \"ön bilgi\", \"ilgi/merak\" geçiyorsa Giriş; \"yeni benzer durum\" geçiyorsa Detaylandırma.",
+        "Kolb'da \"nasıl/neden\" = yansıtıcı gözlem; \"hissederek\" = somut; \"mantıksal kuram\" = soyut; \"yaparak\" = aktif. Proje = gerçek yaşam senaryosu + somut ürün + sunum.",
+        "\"Yapılandırmacı öğretmen ... DEĞİLDİR\" sorularında bilgi aktarma, kesin tek doğru, önceden bağlayıcı program ve rekabeti eleyin."
+      ],
+      "yanilgilar": [
+        {
+          "id": "yapilandirmaci-ilke-tuzagi",
+          "ad": "Yapılandırmacı ilkelerle davranışçı/geleneksel ilkeleri karıştırmak",
+          "neden": "Kök \"DEĞİLDİR/BEKLENMEZ\" olunca ya da öğretmen rolü sorulunca bilgi aktarma, kesin doğru bilgi, önceden hazırlanmış program ve rekabet gibi geleneksel öğeler yapılandırmacı sanılıyor.",
+          "hatirlatma": "Yapılandırmacılıkta bilgi aktarılmaz, öğrenci tarafından oluşturulur; bilgi \"işleyen hipotez\"tir; sorumluluk öğrencidedir; program esnektir; birincil kaynaklar ve iş birliği esastır.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "yapilandirmacilik-ilkeleri"
+          ]
+        },
+        {
+          "id": "yapilandirmaci-5e-karisikligi",
+          "ad": "5E aşamalarını birbiriyle karıştırmak",
+          "neden": "Giriş ile Keşfetme, Açıklama ile Detaylandırma etkinlikleri benzer görünüyor; aşama adları da kitapta iki biçimde geçiyor (Girme/Derinleştirme).",
+          "hatirlatma": "Giriş (Girme) = ilgi ve ön bilgi; Keşfetme = talimatsız hipotez/gözlem/tartışma; Açıklama = kanıtlı açıklama + öğretmenin formal tanımı; Detaylandırma = yeni benzer durumlara uygulama; Değerlendirme = açık uçlu sorular, öz değerlendirme.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "yapilandirmacilik-5e"
+          ]
+        },
+        {
+          "id": "proje-yontem-karisikligi",
+          "ad": "Proje temelli öğrenmeyi problem çözme veya başka yöntemlerle karıştırmak",
+          "neden": "Gerçek yaşam, üst düzey düşünme ve araştırma vurgusu proje dışındaki yöntemlerde de bulunduğundan ayırt edici öge gözden kaçıyor.",
+          "hatirlatma": "Proje temelli öğrenmede gerçek yaşam senaryosu üzerinde disiplinler arası çalışılır ve sonunda somut ürün/performans ortaya konur; süreç ve ürün birlikte değerlendirilir.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "proje-temelli-ogrenme"
+          ]
+        },
+        {
+          "id": "kolb-stilleri-karisikligi",
+          "ad": "Kolb'un dört öğrenme biçimini birbiriyle karıştırmak",
+          "neden": "Hissederek/düşünerek algılama ile izleyerek/yaparak işleme ayrımı unutuluyor; \"aktif\" ve \"yansıtıcı\" ile \"somut\" ve \"soyut\" birbirine karışıyor.",
+          "hatirlatma": "Hissederek = somut yaşantı; izleyerek (\"nasıl/neden\") = yansıtıcı gözlem; düşünerek/mantıksal kuram = soyut kavramsallaştırma; yaparak-yaşayarak = aktif yaşantı.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "yasantisal-ogrenme"
+          ]
+        },
+        {
+          "id": "basamakli-ogretim-tuzagi",
+          "ad": "Basamaklı öğretimde basamak düzeylerini karıştırmak",
+          "neden": "Bilgi toplama, özetleme, uzmana danışma gibi etkinlikler üst düzey görev sanılıyor.",
+          "hatirlatma": "Nunley'de C temel bilgi edinme, B bilgiyi problem durumlarında kullanma, A analiz-sentez ve eleştirel/yaratıcı düşünme (özgün ürün) basamağıdır.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "diger-ogrenme-yaklasimlari"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt1-al-3",
+          "rol": "alistirma",
+          "altKavram": "yapilandirmacilik-5e",
+          "soru": "Isı iletkenliği ve yalıtım konusunu işleyen öğretmen, öğrencilere evde kaynayan çorbayı karıştırırken elin yanmaması için metal veya tahta kaşıktan hangisinin tercih edilmesi gerektiğini sorar ve nedenlerini paylaşmalarını sağlar. Bu etkinlik 5E modelinin hangi aşamasını en iyi ifade eder?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 318,
+            "pdfSayfa": 313
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 318 örnek soru (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Keşfetme",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "Derinleştirme (Detaylandırma)",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "Girme (Giriş)"
+            },
+            {
+              "metin": "Açıklama",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "Değerlendirme",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Soru öğrencilerin dikkatini çekmeyi, merak uyandırmayı ve ön bilgilerini harekete geçirmeyi amaçlamaktadır.",
+            "Bu rol 5E modelinin **Giriş (Girme)** aşamasına aittir."
+          ]
+        },
+        {
+          "id": "oyt5-al-1",
+          "rol": "alistirma",
+          "altKavram": "yapilandirmacilik-ilkeleri",
+          "soru": "Aşağıdakilerden hangisi yapılandırmacı öğretme-öğrenme yaklaşımının TEMEL özelliklerinden birisi DEĞİLDİR?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 7,
+            "basiliSayfa": 380,
+            "pdfSayfa": 375
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 380 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Piaget ve Bruner'in zihinsel gelişim kuramları üzerinde geliştirilmiştir.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "İçeriğin anlamlı bir yapı bütünlüğünde aktarılmasını temel almaktır."
+            },
+            {
+              "metin": "Öğrencinin deneyimleri üzerinde düşünmesi sağlanır.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğretmek değil, öğrenme esastır.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "İşbirlikli bir öğrenme ortamını destekler.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Yapılandırmacılıkta bilgi öğretmen tarafından bütünlüklü biçimde aktarılmaz; öğrenci tarafından etkin biçimde oluşturulur.",
+            "Diğer ifadeler (zihinsel gelişim kuramlarına dayanma, deneyim üzerinde düşünme, öğrenmenin esas alınması, işbirlikli ortam) yaklaşımın özellikleridir."
+          ]
+        },
+        {
+          "id": "oyt5-al-2",
+          "rol": "alistirma",
+          "altKavram": "yapilandirmacilik-5e",
+          "soru": "5E Modelinin kullanıldığı bir Tarih dersinde, öğretmen öğrencilere tarihî önem taşıyan belge ve eşyaları dağıtmış ve incelemelerini istemiştir. Öğrenciler bir süre bu materyalleri inceledikten sonra öğretmen onlara bu eşya ve belgelerle ilgili bildiklerini sormuş ve onları gruplara ayırmıştır. Daha sonra onlara bu materyallerle ilgili sorular yöneltmiş ve grupların kendi içinde tartışmalarını sağlamıştır. Buna göre öğretmenin \"grupların kendi içinde tartışmalarını sağlaması\" 5E Modelinin aşağıdaki aşamalarından hangisinde olduklarını gösterir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T3",
+            "soruNo": 6,
+            "basiliSayfa": 11,
+            "pdfSayfa": 9
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Girme",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "Keşfetme"
+            },
+            {
+              "metin": "Açıklama",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "Derinleştirme",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "Değerlendirme",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Doğrudan bilgi verilmeden öğrencilerin materyali incelemesi, soruları ve grup içi tartışmayla tahmin-hipotez geliştirmesi Keşfetme aşamasının özelliğidir.",
+            "Bildiklerini sorma (ön bilgi) Girme aşamasında kalır; kavramların formal sunumu ise Açıklama aşamasındadır."
+          ]
+        },
+        {
+          "id": "oyt5-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "yapilandirmacilik-ilkeleri",
+          "soru": "Aşağıdakilerden hangisi yapılandırmacı öğretme-öğrenme yaklaşımının temel sayıltılarından birisi DEĞİLDİR?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 4,
+            "basiliSayfa": 379,
+            "pdfSayfa": 374
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 379 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Bilginin doğruluğundan çok üretilmesi ve kullanışlılığı önemlidir.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğrenme sorumluluğu öğrencidedir.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Doğru ve geçerli bilgilerin üretilmesi esastır."
+            },
+            {
+              "metin": "Etkinlik merkezli eğitim uygulamalarını kullanır.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Doğru bilginin, öznellikle mümkün olduğunu savunur.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Yapılandırmacılıkta bilginin kesin doğruluğundan çok oluşturulması ve kullanışlı olması önemlidir; bilgi mutlak/nesnel değil \"işleyen hipotez\" sayılır.",
+            "Dolayısıyla \"doğru ve geçerli bilgiyi üretmek esastır\" ifadesi yaklaşımın sayıltısı değildir."
+          ]
+        },
+        {
+          "id": "oyt5-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "yapilandirmacilik-ilkeleri",
+          "soru": "Yapılandırmacı öğrenme kuramını benimseyen öğretmenin yapacağı etkinliklerden birisi DEĞİLDİR?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 6,
+            "basiliSayfa": 380,
+            "pdfSayfa": 375
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 380 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğretim sürecini planlama ve öğrenmeleri kontrol etme"
+            },
+            {
+              "metin": "Uygulama-deneme ağırlıklı öğretimi gerçekleştirme",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Süreç odaklı değerlendirmeye ağırlık verme",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğrencinin özgüvenini ve sorumluluk duygusunu geliştirme",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğrencilerin bireysel ya da grupla etkinliğe katılımını sağlama",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Yapılandırmacı öğretmen öğretmez, deneyim yaşatır; öğrenme sorumluluğu öğrencidedir.",
+            "Planlama ve öğrenmeleri denetim altında tutma rolü öğretmen merkezli bir anlayışa aittir; diğer ifadeler yapılandırmacı öğretmenin rolleridir."
+          ]
+        },
+        {
+          "id": "oyt5-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "yapilandirmacilik-ilkeleri",
+          "soru": "Aşağıdakilerden hangisi yapılandırmacı öğretme-öğrenme yaklaşımına göre düzenlenen öğretim etkinliklerinde söz konusu OLAMAZ?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 8,
+            "basiliSayfa": 380,
+            "pdfSayfa": 375
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 380 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğretim uygulamaları öncelikle birincil bilgi kaynaklarına dayanır.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğretim sürecinde öğrencilerin istekleri, ilgileri, ihtiyaçları ve sorunları geniş yer tutar.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğretmen önceden hazırladığı öğretim programlarına sıkı sıkıya uyar."
+            },
+            {
+              "metin": "Öğrenci uyaranların özümleyicisi ve davranışa dönüştürücüsüdür.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğrenilenler günlük yaşamla ilişkilidir.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Yapılandırmacı yaklaşımda öğretim programı öğrencilerin ilgi ve gereksinimlerine göre yönlendirilir ve gerekirse planlar değiştirilir.",
+            "Önceden hazırlanmış programa sıkı sıkıya bağlı kalmak bu anlayışla bağdaşmaz."
+          ]
+        },
+        {
+          "id": "oyt5-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "yapilandirmacilik-ilkeleri",
+          "soru": "Öğrenmeyi deneyimlere bağlı anlam oluşturma süreci olarak ele alan bir öğretmenin eğitim uygulamalarına ilişkin hangisini yapması BEKLENMEZ?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 8,
+            "basiliSayfa": 372,
+            "pdfSayfa": 367
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 372 konu testi sorusu; kitap anahtar şeridi ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Bilgileri anlamlı bir bütün oluşturacak şekilde aktarma ve açıklama"
+            },
+            {
+              "metin": "Bilginin öğrenci tarafından üretilmesine uygun etkinlikler oluşturma",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğrenme sürecinde sosyal etkileşimi sağlama",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğretim etkinliklerini birincil bilgi kaynaklarına göre düzenleme",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Kavram ve genellemeleri sürecin başında sunma",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Yapılandırmacı öğretmen bilgiyi aktarıp açıklamaz; öğrencinin bilgiyi kendisinin oluşturmasına uygun etkinlikler kurar.",
+            "Sosyal etkileşim ve birincil kaynaklar yaklaşımın temel öğeleridir."
+          ]
+        },
+        {
+          "id": "oyt5-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "yapilandirmacilik-5e",
+          "soru": "Bir öğretmen, 5E Modelini dikkate alarak aşağıdaki şekilde etkinlikler yaptırmıştır: I. Öğrendikleri bilgileri başka hayat problemlerine aktarmalarını sağlamıştır. II. Bir resim göstererek ön bilgilerini ortaya çıkarmıştır. III. Elde ettikleri bilgileri sınıfa gelip sunmalarını istemiş ve eksik kalan yerleri kendisi tamamlamıştır. IV. Bilgiye ulaşmaları ve probleme çözüm bulmalarını sağlamıştır. V. Kendindeki gelişmeleri görmeleri için kavram haritası hazırlatmıştır. 5E Modelinin aşamaları dikkate alındığında doğru sıralama aşağıdaki seçeneklerden hangisinde verilmiştir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T4",
+            "soruNo": 12,
+            "basiliSayfa": 15,
+            "pdfSayfa": 13
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı. Not: SB baskısında ikinci şık \"II, V, I, IV, II\" (II tekrarlı) olarak basılmıştır."
+          },
+          "secenekler": [
+            {
+              "metin": "III, II, IV, I, V",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "II, V, I, IV, II",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "II, IV, V, III, I",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "II, IV, III, I, V"
+            },
+            {
+              "metin": "III, I, II, V, IV",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "II ön bilgileri ortaya çıkarır (Giriş); IV bilgiye ulaşma ve probleme çözüm bulma (Keşfetme); III bulguları sunma, eksikleri öğretmenin tamamlaması (Açıklama); I bilginin yeni durumlara aktarılması (Detaylandırma); V gelişimi görme ve kavram haritası (Değerlendirme).",
+            "Sıra: II, IV, III, I, V."
+          ],
+          "siralamaSabit": true
+        },
+        {
+          "id": "oyt5-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "yapilandirmacilik-ilkeleri",
+          "soru": "Yapılandırmacı eğitim anlayışına sahip olan bir öğretmenin aşağıdakilerden hangisini yapması beklenmez?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T5",
+            "soruNo": 9,
+            "basiliSayfa": 17,
+            "pdfSayfa": 15
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencilerinden kendisinin önceden verdiği konulara hazırlanıp sınıfta sunmalarını ister."
+            },
+            {
+              "metin": "Nesnel bilginin olmayacağına inanır.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğrencilerinin birincil veri kaynaklarına ulaşmalarını ister.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Öğrencilerinin bilgiyi kendince anlamlandırmalarını ister.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Kendisinin de öğrencilerle birlikte öğrenmesi gerektiğini düşünür.",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Yapılandırmacı öğretmen öğrenciye bilgi konularını önceden dayatıp sunum yaptırmaz; öğrenci bilgiyi kendi anlamlandırır.",
+            "Diğer ifadeler yaklaşımla uyumludur: bilgi nesnel değildir, birincil kaynaklar kullanılır, öğretmen ve öğrenci birlikte araştırır ve öğrenir."
+          ]
+        },
+        {
+          "id": "oyt1-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "proje-temelli-ogrenme",
+          "soru": "Elif Öğretmen, sınıfta bir grubun gribe yakalanması üzerine 'Sağlığını koruma sorumluluğunu üstlenir.' kazanımı için öğrencilerden gribin sebepleri, yayılması, tedavisi ve korunma yolları hakkında araştırma yapmalarını, bulgularına eleştirel düşüncelerini katarak sınıfta paylaşmalarını ister. Bu çalışma hangisine örnektir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 321,
+            "pdfSayfa": 316
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 321 örnek soru (D) ile uyumlu; kökteki 'çribin' dizgi hatası 'gribin' olarak düzeltildi."
+          },
+          "secenekler": [
+            {
+              "metin": "Fikir taraması",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Örnek olay",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Görüşme",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Proje"
+            },
+            {
+              "metin": "Konuşma halkası",
+              "yanilgi": "proje-yontem-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Gerçek yaşamda karşılaşılan bir sorunun araştırılması, eleştirel düşünceyle bulgu ve özgün ürün oluşturulup sınıfta paylaşılması **proje temelli öğrenme**dir."
+          ]
+        },
+        {
+          "id": "oyt5-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "proje-temelli-ogrenme",
+          "soru": "Proje temelli öğrenmeyi, problem çözme temelli öğrenmeden ayıran en önemli özelliği aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-MAA T5",
+            "soruNo": 11,
+            "basiliSayfa": 64,
+            "pdfSayfa": 62
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bilimsel olması",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Ürünün ortaya çıkması"
+            },
+            {
+              "metin": "Üst düzey düşünme becerileri gerektirmesi",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Gerçek yaşamla ilişkili olması",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Bireyin yaşantılarına dayalı olması",
+              "yanilgi": "proje-yontem-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Proje temelli öğrenmede öğrenci bireysel ve grup çalışmasının sonunda somut bir ürün ya da performans ortaya koyar.",
+            "Üst düzey düşünme ve gerçek yaşamla ilişki problem çözmede de vardır; ayırt edici olan ürün oluşturmadır."
+          ]
+        },
+        {
+          "id": "oyt5-kt-9",
+          "rol": "konuTesti",
+          "altKavram": "proje-temelli-ogrenme",
+          "soru": "Bir öğretmen derste öğrencilerine, \"Evlendiğinizi ve çocuğunuz olduğunu hayal edin, çocuğunuz sürekli uyanıyor ve siz bundan çok rahatsız olmaya başlıyorsunuz. Böyle bir durumda kendiliğinden sallanan bir beşik tasarlamanızı ve bu yaptığınız çalışmayı sınıfa getirip anlatmanızı istiyorum.\" demiştir. Buna göre öğrenme-öğretme yaşantıları bağlamında, öğretmenin yaptırdığı çalışmalar aşağıdakilerden hangisinin kapsamındadır?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-MAA T8",
+            "soruNo": 10,
+            "basiliSayfa": 70,
+            "pdfSayfa": 68
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yaşantı temelli öğrenme",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Bağlam temelli öğrenme",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Proje tabanlı öğrenme"
+            },
+            {
+              "metin": "Sorgulamaya dayalı öğrenme",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "İş birlikçi öğrenme",
+              "yanilgi": "proje-yontem-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Senaryo çerçevesinde bir sorun verilmiş, öğrenciden somut bir ürün (beşik) tasarlaması ve bunu sunması istenmiştir.",
+            "Gerçek yaşam senaryosu, somut ürün ve sunum proje tabanlı öğrenmenin ayırt edici öğeleridir."
+          ]
+        },
+        {
+          "id": "oyt1-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "yasantisal-ogrenme",
+          "soru": "Ayşe, derste anlatılanları dikkatlice düşünen ve sezgi yoluyla çok iyi anlayan bir öğrencidir. Öğrendiklerinin özünü kavrayarak 'ne' sorusundan çok 'nasıl' ve 'neden' sorularına yanıt aramaktadır. Kolb'a göre Ayşe hangi öğrenme biçimindedir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 322,
+            "pdfSayfa": 317
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 322 örnek soru (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Uzamsal öğrenme",
+              "yanilgi": "kolb-stilleri-karisikligi"
+            },
+            {
+              "metin": "Eklemleme",
+              "yanilgi": "kolb-stilleri-karisikligi"
+            },
+            {
+              "metin": "Somut yaşantı",
+              "yanilgi": "kolb-stilleri-karisikligi"
+            },
+            {
+              "metin": "Yansıtıcı gözlem"
+            },
+            {
+              "metin": "Soyut kavramsallaştırma",
+              "yanilgi": "kolb-stilleri-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Kolb'a göre izleyerek/dikkatle düşünerek öğrenen ve **'nasıl'** ile **'neden'** sorularına yanıt arayan öğrenci **yansıtıcı gözlem** stilindedir."
+          ]
+        },
+        {
+          "id": "oyt5-kt-10",
+          "rol": "konuTesti",
+          "altKavram": "yasantisal-ogrenme",
+          "soru": "Mevlüt Öğretmen'in, öğrencilerinin öğrenme stillerine verdiği dönütler dikkate alındığında Kolb'a göre hangisine yanlış bir dönüt vermiş olabilir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T3",
+            "soruNo": 10,
+            "basiliSayfa": 12,
+            "pdfSayfa": 10
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Arzu sen hislerine ve duygularına göre hareket ettiğin için somutsun.",
+              "yanilgi": "kolb-stilleri-karisikligi"
+            },
+            {
+              "metin": "Hatice sen mantık analizi yapıp neden-sonuç ilişkisi kurduğun için soyutsun.",
+              "yanilgi": "kolb-stilleri-karisikligi"
+            },
+            {
+              "metin": "Tolga sen izlemeyi sevip bilgiyi içselleştirdiğin ve öğrenme süreçlerine aktardığın için aktifsin."
+            },
+            {
+              "metin": "İsmail sen ne öğrendiğinden çok nasıl öğrendiğine dikkat ettiğin için yansıtıcı gözlemcisin.",
+              "yanilgi": "kolb-stilleri-karisikligi"
+            },
+            {
+              "metin": "Fatmanur sen beraber proje yapmayı sevdiğin için aktifsin.",
+              "yanilgi": "kolb-stilleri-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İzleyerek öğrenen ve bilgiyi içselleştiren öğrenci aktif yaşantı değil, yansıtıcı gözlem biçimindedir; aktif yaşantı yaparak-yaşayarak öğrenmedir.",
+            "Diğer eşleştirmeler (hissederek: somut; mantıksal analiz: soyut; nasıl/neden: yansıtıcı; yaparak: aktif) doğrudur."
+          ]
+        },
+        {
+          "id": "oyt5-kt-11",
+          "rol": "konuTesti",
+          "altKavram": "diger-ogrenme-yaklasimlari",
+          "soru": "Basamaklı öğretim modeline göre üslü sayılar konusunu işleyen öğretmen, öğrencilerine aşağıdakilerden hangisini yaptırırsa öğrencilerin daha üst bir basamakta olduğu söylenebilir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T3",
+            "soruNo": 9,
+            "basiliSayfa": 12,
+            "pdfSayfa": 10
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Konuyu sözlü olarak özetlerse",
+              "yanilgi": "basamakli-ogretim-tuzagi"
+            },
+            {
+              "metin": "Farklı kaynaklardan konuyla ilgili bilgi toplarsa",
+              "yanilgi": "basamakli-ogretim-tuzagi"
+            },
+            {
+              "metin": "Alanında uzman biriyle görüşürse",
+              "yanilgi": "basamakli-ogretim-tuzagi"
+            },
+            {
+              "metin": "Ders kitabındaki soruları cevaplarsa",
+              "yanilgi": "basamakli-ogretim-tuzagi"
+            },
+            {
+              "metin": "Konuyla ilgili özgün bir hikâye oluşturursa"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Basamaklı öğretimde (Nunley) C basamağında temel bilgi edinme, B basamağında bilgilerin problem durumlarında uygulanması, A basamağında analiz, sentez, eleştirel ve yaratıcı düşünme etkinlikleri yer alır.",
+            "Özgün bir ürün oluşturmak sentez/yaratıcı düşünmedir ve en üst basamağa işaret eder."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-ogretim-yontemleri",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 5,
+      "ad": "Öğretim Yöntemleri: Anlatım, Tartışma Teknikleri ve Örnek Olay",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "Yöntem ve teknik seçiminde en önemli ölçüt öğretimin hedeflerine (kazanımlarına) uygunluktur; ardından öğrenci düzeyi, ilgi-gereksinimleri ve etkili öğretim gelir.\nAnlatım (sunu) yöntemi öğretmen merkezli ve ekonomiktir; formal (tek yönlü) ve informal (çok yönlü, katılımlı) olarak ikiye ayrılır.\nTartışma yöntemi büyük ve küçük grup biçiminde uygulanır; başlıca teknikler Münazara, Görüş Geliştirme, Zıt Panel, Panel, Forum, Açık Oturum, Kollegyum, Kolokyum, Çalışma Grubu, Sempozyum, Sokrat Semineri, Sokratik Tartışma, Güdümlü Tartışma, Delphi ve Brifingdir.\nÖrnek olay (incelemesi) yöntemi gerçek ya da yaşanabilir bir problem durumu üzerinde analiz, tartışma, empati ve çözüm üretme becerilerini geliştirir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "326-333",
+          "pdfSayfa": "321-328"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "yontem-secim-olcutleri",
+          "ad": "Yöntem ve Teknik Seçim Ölçütleri",
+          "tanim": "Öğretim yöntem ve tekniklerini seçerken gözetilen öncelik sırasıdır: (1) öğretim hedeflerine uygunluk, (2) öğrenci düzeyine/hazırbulunuşluğuna uygunluk, (3) ilgi-yetenek ve gereksinimlere uygunluk, (4) sınıfta etkili öğretime uygunluk."
+        },
+        {
+          "id": "anlatim-yontemi",
+          "ad": "Anlatım (Sunu) Yöntemi",
+          "tanim": "Öğretmenin merkezde olduğu, bilginin sözel aktarıldığı klasik ve ekonomik yöntemdir. Formal (tek yönlü, katılımsız) ve informal (günlük/aktüel konularda çok yönlü, katılımlı) olmak üzere iki türü bulunur.",
+          "karisir": [
+            "tartisma-yontemi"
+          ]
+        },
+        {
+          "id": "tartisma-yontemi",
+          "ad": "Tartışma Yöntemi (Büyük ve Küçük Grup)",
+          "tanim": "Öğrencileri bir konu üzerinde düşünmeye yönelten, kavrama ve duyuşsal hedeflere hizmet eden yöntemdir. Tüm sınıfın katıldığı büyük grup ve öğrencilerin kendi aralarında yürüttüğü küçük grup tartışması şeklinde uygulanır.",
+          "karisir": [
+            "anlatim-yontemi",
+            "ornek-olay-yontemi"
+          ]
+        },
+        {
+          "id": "munazara-gorus-zit",
+          "ad": "Münazara, Görüş Geliştirme ve Zıt Panel",
+          "tanim": "Münazara iki zıt grubun jüri önünde tez–antitez savunmasıdır; Görüş Geliştirme çelişkili konularda 'Katılıyorum/Katılmıyorum' düzeylerinde gerekçeli görüş değiştirme tekniğidir; Zıt Panel sınıfın soru soran ve cevap veren iki gruba ayrılmasıyla tekrar/pekiştirme sağlar.",
+          "karisir": [
+            "panel-forum-acikoturum"
+          ]
+        },
+        {
+          "id": "panel-forum-acikoturum",
+          "ad": "Panel, Forum ve Açık Oturum",
+          "tanim": "Panelde hazırlıklı/uzman grup konuyu çok yönlü ve derinliğine ele alır (sonuca ulaşmak beklenmez); Forumda farklı görüşteki katılımcılar ve dinleyiciler birlikte tartışıp sonuca ulaşmaya çalışır; Açık Oturumda 3–5 kişi başkan söz verdikçe aralarında tartışmadan sırayla görüş açıklar.",
+          "karisir": [
+            "sempozyum-kolokyum-kollegyum",
+            "munazara-gorus-zit"
+          ]
+        },
+        {
+          "id": "sempozyum-kolokyum-kollegyum",
+          "ad": "Sempozyum, Kolokyum, Kollegyum ve Çalışma Grubu",
+          "tanim": "Sempozyum akademik/sanatsal konularda birkaç oturumda tebliğ/bildiri sunumudur; Kolokyum bilim insanlarının akademik toplantısıdır; Kollegyum misafir uzman ya da uzman-öğrenci ikili grubudur; Çalışma Grubu ise araştırma sonrası raporlu sunuma dayanır.",
+          "karisir": [
+            "panel-forum-acikoturum"
+          ]
+        },
+        {
+          "id": "sokratik-ve-uzman-teknikler",
+          "ad": "Sokrat Semineri, Sokratik Tartışma, Güdümlü Tartışma, Delphi ve Brifing",
+          "tanim": "Sokrat Semineri zor bir metnin halka hâlinde incelenmesidir; Sokratik Tartışma alaysı (ironi) ve doğurtmaca (maeutik) aşamalarından oluşur; Güdümlü Tartışma öğretmen hedefli tek yönlü yönlendirmedir; Delphi uzmanlardan yazılı ortak görüş toplamadır; Brifing teknik/kurumsal bilgilendirme sunumudur."
+        },
+        {
+          "id": "ornek-olay-yontemi",
+          "ad": "Örnek Olay (İncelemesi) Yöntemi",
+          "tanim": "Gerçek hayatta yaşanmış ya da yaşanma ihtimali olan bir problem durumunun (metin/video) sınıfta analiz edilip nedenlerinin tartışılması ve çözüm önerilerinin geliştirilmesidir.",
+          "karisir": [
+            "tartisma-yontemi"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Yöntem ve Teknik Seçim Ölçütleri ve Öncelik Sırası",
+          "metin": "Öğretmen yöntem ve teknik seçerken birçok koşulu birlikte değerlendirir: dersin ve içeriğin özelliği, öğrencilerin güdülenme düzeyi, farklı öğrenme stratejileri, öğretmenin yönteme yatkınlığı, süre ve maliyet, okul olanakları, sınıf mevcudu ve fiziki koşullar.\nAncak sınavlarda en sık sorulan ayrım **öncelik sırasıdır**: en belirleyici etken her zaman **öğretimin hedeflerine (kazanımlarına) uygunluk**tur.",
+          "tablo": {
+            "basliklar": [
+              "Öncelik Sırası",
+              "Ölçüt"
+            ],
+            "satirlar": [
+              [
+                "1 (En önemli)",
+                "Öğretimin hedeflerine (kazanımlarına) uygunluk"
+              ],
+              [
+                "2",
+                "Öğrenci düzeyine (seviye ve hazırbulunuşluğa) uygunluk"
+              ],
+              [
+                "3",
+                "Öğrencinin ilgi, yetenek ve gereksinimlerine uygunluk"
+              ],
+              [
+                "4",
+                "Sınıfta etkili öğretimi sağlamaya uygunluk"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Anlatım (Sunu) Yöntemi",
+          "metin": "Öğretmenin merkezde olduğu en klasik öğretim yöntemidir; **sunuş yoluyla** öğretim stratejisi ve çoğunlukla **bilme** düzeyi hedefleriyle kullanılır. Kısa zamanda geniş müfredatı kalabalık gruplara aktarabildiği için **ekonomiktir**; ancak öğrencinin pasif kalması en önemli sınırlılığıdır.\nAnlatım şu durumlarda etkilidir: dersin girişinde dikkat çekme ve güdüleme, temel veya anlaşılması güç karmaşık kavramların organize biçimde açıklanması (kavram yanılgısını önleme), özet/tekrar ve duyuşsal hedeflerin kazandırılması (ör. Atatürk'e saygı). Soru-cevap ve tartışmayla desteklendiğinde, beden dili ve ses tonu etkili kullanıldığında verimi artar.",
+          "tablo": {
+            "basliklar": [
+              "Anlatım Türü",
+              "Özellikler"
+            ],
+            "satirlar": [
+              [
+                "Formal (Düz Anlatım)",
+                "Ders planı ve öğretim tasarımı çerçevesinde, tek yönlü iletişim; öğrenci katılımı yoktur."
+              ],
+              [
+                "İnformal (İnformal Düz Anlatım)",
+                "Plan dışı günlük ve aktüel konular; çok yönlü iletişim ve öğrenci katılımı vardır."
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Tartışma Yöntemi ve Temel Sınıf İçi Teknikler",
+          "metin": "Tartışma yöntemi öğrencileri düşünmeye yöneltir, anlaşılmayan noktaları açıklar ve bilgileri pekiştirir; **buluş yolu** stratejisiyle hem bilişsel (kavrama) hem duyuşsal hedeflerde etkilidir. **Büyük grup tartışması** öğretmenin tüm sınıfın katılımıyla yürüttüğü tartışmadır; **küçük grup tartışması** ise öğrencilerin kendi aralarında küçük gruplar hâlinde çalışmasına dayanır.",
+          "tablo": {
+            "basliklar": [
+              "Teknik",
+              "Temel Özellik / Ayırt Edici İpucu"
+            ],
+            "satirlar": [
+              [
+                "Münazara (Savlı Tartışma)",
+                "İki zıt grup (tez–antitez), jüri önünde; bilimsellikten çok savunma/ikna gücü; inanmadığı fikri savunma sınırlılığı"
+              ],
+              [
+                "Görüş Geliştirme",
+                "Çelişkili konuda 'Katılıyorum / Tamamen katılıyorum / Katılmıyorum'; öğrenci gerekçesiyle görüş değiştirebilir"
+              ],
+              [
+                "Zıt Panel",
+                "Sınıf soru soran ve cevap veren 2 gruba ayrılır; tekrar, pekiştirme ve kavram yanılgısı düzeltme"
+              ],
+              [
+                "Sokrat Semineri",
+                "Zor/üst düzey bir metnin (ör. seçim beyannamesi, AİHM kararı) halka hâlinde lider öncülüğünde incelenmesi"
+              ],
+              [
+                "Sokratik Tartışma",
+                "2 aşama: A. Alaysı (ironi: bildiğinin tutarsızlığını gösterme) ve B. Doğurtmaca (maeutik: ipucu sorularla buldurma)"
+              ],
+              [
+                "Güdümlü Tartışma",
+                "Hedefi önceden öğretmen belirler; yönerge/sorularla yönlendirir (tek yönlü düşünme)"
+              ],
+              [
+                "Delphi Tekniği",
+                "Uzmanlardan (çoğunlukla yazılı) sistematik görüş toplayıp çoğunluk uzlaşısıyla çözüm üretme"
+              ],
+              [
+                "Brifing",
+                "Kurumun yapısı/işleyişi veya teknik bir konunun yetkili/uzman tarafından bilgilendirme amaçlı sunumu"
+              ]
+            ]
+          },
+          "uyari": "Jüri yalnızca **münazara** tekniğinde (küçük grup tartışması) oluşturulur; tüm sınıfın katıldığı büyük grup tartışmasında öğrencileri jüri yapmak uygun değildir."
+        },
+        {
+          "baslik": "Kurul / Uzman Katılımlı Tartışma Teknikleri ve Panel–Forum–Açık Oturum",
+          "metin": "Sınavda en sık karıştırılan üçlü **Panel, Forum ve Açık Oturum**dur. Ayrımı netleştirmek için iki soruya bakılır: (1) Dinleyiciler aktif tartışmaya katılıp bir **sonuca** ulaşılmak isteniyor mu? (**Forum**) (2) Konuşmacılar **başkan söz verdikçe** sırayla görüş bildirip aralarında tartışmıyor mu? (**Açık Oturum**) (3) Hazırlıklı uzman grup konuyu farklı boyutlarıyla **derinliğine** ele alıp sonuca ulaşma hedeflemiyor mu? (**Panel**).\nDiğer uzman/sunum teknikleri: **Kollegyum** (sınıfa misafir uzman getirme veya uzman kaynak grup + öğrenci tartışmacı grup), **Kolokyum** (bilim insanlarının akademik toplantısı, ör. doçentlik bilim sınavı), **Çalışma Grubu** (panele benzer ama önceden araştırma-inceleme yapılıp rapor sunulur) ve **Sempozyum** (bilimsel/sanatsal konularda birkaç oturumda **tebliğ/bildiri** sunumu; sunum sırasında tartışma yapılmaz, sonda soru-cevap/eleştiri yapılır; kitap örnek sorusunda 3–6 üye ve 15–20 dk belirtilmiştir).",
+          "tablo": {
+            "basliklar": [
+              "Ölçüt",
+              "Panel",
+              "Forum",
+              "Açık Oturum"
+            ],
+            "satirlar": [
+              [
+                "Katılımcılar",
+                "Hazırlıklı / uzman küçük grup",
+                "Farklı görüşteki kişi/gruplar + dinleyiciler",
+                "3–5 konuşmacı + yöneten başkan"
+              ],
+              [
+                "Etkileşim",
+                "Konu çok boyutlu ve derinliğine ele alınır (sonda sınıf soruları)",
+                "Katılımcı ve dinleyicilerin karşılıklı tartışması",
+                "Başkan söz verdikçe sırayla açıklama; aralarında tartışma yok"
+              ],
+              [
+                "Sonuç Hedefi",
+                "Sonuca (gerçeğe) ulaşmak beklenmez",
+                "Bir sonuca (gerçeğe) ulaşmak hedeflenir",
+                "Görüşlerin sistematik paylaşımı"
+              ]
+            ]
+          },
+          "uyari": "Kitapta s. 329 ve s. 331'de Panel için 'katılımcıların arasında tartışma yapılmaz' denirken, s. 332 Örnek Soru 1 çözümünde ve Örnek Soru 2 IV. öncülde 'aralarında tartışma' ifadesi kullanılmıştır. Ayırt ederken **derinliğine/çok yönlü inceleme + sonuca ulaşma beklenmemesi** vurgusunu esas al."
+        },
+        {
+          "baslik": "Örnek Olay (İncelemesi) Yöntemi",
+          "metin": "**Örnek olay yöntemi**, probleme dayalı öğrenme yaklaşımlarında kullanılır. Öğrencilere gerçek yaşamdan alınmış ya da yaşanma ihtimali olan bir problem durumu (metin veya video) verilir; öğrenciler nedenleri tartışır, yorum yapar, analiz eder ve çözüm önerileri geliştirir.\nGerçek bir olay yoksa öğretmen veya öğrenciler tarafından senaryo yazılabilir. İş çevreleri, tıp, hukuk ve psikoloji eğitiminde sık kullanılır. Öğrencide **bilgi toplama-anlama, analiz-yorumlama, problem çözme, eleştirel/yaratıcı/yansıtıcı düşünme, karar verme ve empati** becerilerini geliştirir.",
+          "ornek": "Öğrenciler küçük gruplara ayrılıp bir problem metnindeki olumsuzlukları tartışır, çözüm önerileri üretir ve metni önerileri doğrultusunda yeniden yazar: **Örnek olay inceleme**."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir öğretmen öğrencilerin konuyla ilgili organize, aşamalı ve sıralı bilgilere sahip olmasını ve bilgi karmaşasıyla kavram yanılgılarına düşmemesini amaçlamaktadır. Hangi yöntem daha uygundur?",
+          "adimlar": [
+            "Öğrencilerin ön bilgisi sınırlıdır ve temel/karmaşık yapının düzenli aktarılması hedeflenmektedir.",
+            "Bu durum doğrudan öğretmenin organize sunum yapmasını gerektiren **düz anlatım (sunu)** yönteminin temel kullanım alanıdır."
+          ],
+          "cevap": "Düz anlatım"
+        },
+        {
+          "soru": "Bir konunun çeşitli yönleriyle küçük bir grup (3–6 üye) tarafından her biri 15–20 dakikalık seri konuşmalarla sunulması hangi tekniktir?",
+          "adimlar": [
+            "Önceden hazırlanmış alt konularda uzmanların seri hâlinde konuşma (tebliğ/bildiri) sunması **sempozyum**un ayırt edici özelliğidir.",
+            "Jüri ve zıt savunma olmadığı için münazara; dinleyiciyle sonuca yönelik tartışma olmadığı için forum elenir."
+          ],
+          "cevap": "Sempozyum"
+        }
+      ],
+      "ipuclari": [
+        "Tartışma tekniği sorularında anahtar kelimelere odaklan: **jüri/tez-antitez = Münazara**, **fikir değiştirme = Görüş Geliştirme**, **soru-cevap iki grup = Zıt Panel**, **tebliğ/bildiri = Sempozyum**, **ironi + doğurtmaca = Sokratik Tartışma**.",
+        "**Panel vs Forum vs Açık Oturum:** Dinleyici aktif + sonuca ulaşma = **Forum**; başkan söz verdikçe sırayla = **Açık Oturum**; çok boyutlu derinliğine inceleme + sonuç beklenmez = **Panel**."
+      ],
+      "yanilgilar": [
+        {
+          "id": "yontem-secim-onceligi",
+          "ad": "Yöntem seçiminde en önemli ölçütü hedef yerine süre/olanak sanmak",
+          "neden": "Uygulamada zaman ve sınıf mevcudu çok hissedildiği için en önemli ölçüt oldukları düşünülüyor.",
+          "hatirlatma": "Yöntem ve teknik seçiminde 1. ve en önemli ölçüt her zaman **öğretimin hedeflerine (kazanımlarına) uygunluk**tur.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "yontem-secim-olcutleri"
+          ]
+        },
+        {
+          "id": "anlatim-formal-informal",
+          "ad": "Formal ve informal anlatımı veya anlatım kullanım amacını karıştırmak",
+          "neden": "Anlatım her zaman tamamen katılımsız ve etkisiz sanılıyor.",
+          "hatirlatma": "Formal anlatım planlı ve tek yönlüdür; informal anlatım günlük/aktüel konularda çok yönlü ve katılımlıdır. Anlatım, organize bilgi verip kavram yanılgısını önlemede etkilidir.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "anlatim-yontemi"
+          ]
+        },
+        {
+          "id": "buyuk-kucuk-grup-juri",
+          "ad": "Büyük grup tartışması ile münazara/jüri düzenini karıştırmak",
+          "neden": "Değerlendirme amacıyla tartışmaya jüri eklemenin tüm tartışma türlerinde geçerli olduğu sanılıyor.",
+          "hatirlatma": "Büyük grup tartışmasında tüm sınıf aktif katılır; **jüri** yalnızca küçük grup tartışma tekniklerinden **münazara**da yer alır.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "tartisma-yontemi",
+            "munazara-gorus-zit"
+          ]
+        },
+        {
+          "id": "munazara-gorus-karisikligi",
+          "ad": "Münazara, görüş geliştirme ve zıt panel özelliklerini karıştırmak",
+          "neden": "Üçü de karşıt görüş/soru-cevap içerdiği için birbirine benzetiliyor.",
+          "hatirlatma": "Münazara = jüri önünde ikna/tez-antitez; Görüş Geliştirme = gerekçeli fikir değiştirme; Zıt Panel = soru soran/cevap veren gruplarla tekrar-pekiştirme.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "munazara-gorus-zit"
+          ]
+        },
+        {
+          "id": "panel-forum-acikoturum-karisikligi",
+          "ad": "Panel, forum ve açık oturum ayrımını karıştırmak",
+          "neden": "Üçünde de bir grup ve dinleyiciler bulunduğu için dinleyici rolü ve sonuç hedefi karıştırılıyor.",
+          "hatirlatma": "Panel = derinliğine/çok yönlü, sonuç beklenmez; Forum = dinleyici aktif tartışma + sonuç hedeflenir; Açık Oturum = başkan söz verdikçe sırayla, tartışma yok.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "panel-forum-acikoturum"
+          ]
+        },
+        {
+          "id": "sempozyum-kollegyum-karisikligi",
+          "ad": "Sempozyum, kollegyum, kolokyum ve çalışma grubunu karıştırmak",
+          "neden": "Hepsi uzman/akademik sunum içerdiği için ayırt edici ipuçları unutuluyor.",
+          "hatirlatma": "Sempozyum = çok oturumlu tebliğ/bildiri (3–6 üye, 15–20 dk); Kolokyum = bilim insanları toplantısı; Kollegyum = misafir uzman veya uzman+öğrenci iki grup; Çalışma Grubu = araştırma raporu sunumu.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "sempozyum-kolokyum-kollegyum"
+          ]
+        },
+        {
+          "id": "sokratik-delphi-karisikligi",
+          "ad": "Sokrat semineri, Sokratik tartışma, güdümlü tartışma, Delphi ve brifingi karıştırmak",
+          "neden": "İsim benzerlikleri ve hepsinin sorgulama/uzman görüşü içermesi kafa karıştırıyor.",
+          "hatirlatma": "Sokrat Semineri = zor metin analizi; Sokratik Tartışma = alaysı (ironi) + doğurtmaca (maeutik); Güdümlü = öğretmen yönlendirmeli tek yönlü; Delphi = yazılı uzman uzlaşısı; Brifing = kurumsal bilgilendirme.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "sokratik-ve-uzman-teknikler"
+          ]
+        },
+        {
+          "id": "ornek-olay-proje-karisikligi",
+          "ad": "Örnek olay incelemesini problem oluşturma, senaryo yazma veya istasyonla karıştırmak",
+          "neden": "Soru kökünde 'metni yeniden yazma' veya 'problem durumu' ifadeleri geçince farklı teknikler seçiliyor.",
+          "hatirlatma": "Verilen gerçek/yaşanabilir problem durumunu tartışıp çözüm üretme ve buna göre yeniden düzenleme **örnek olay incelemesi**dir.",
+          "ilgiliAdim": 4,
+          "karisanKavramlar": [
+            "ornek-olay-yontemi"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt2-al-1",
+          "rol": "alistirma",
+          "altKavram": "anlatim-yontemi",
+          "soru": "Metin Öğretmen öğrencilerinin konuyla ilgili organize bilgilere sahip olması gerektiğini, aksi hâlde bilgi karmaşası ve kavram yanılgıları yaşayabileceklerini düşünmektedir. Metin Öğretmen'in hangi yöntem veya tekniği kullanması daha uygundur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 328,
+            "pdfSayfa": 323
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 328 örnek soru (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Örnek olay",
+              "yanilgi": "ornek-olay-proje-karisikligi"
+            },
+            {
+              "metin": "Düz anlatım"
+            },
+            {
+              "metin": "Soru-cevap",
+              "yanilgi": "anlatim-formal-informal"
+            },
+            {
+              "metin": "Drama",
+              "yanilgi": "anlatim-formal-informal"
+            },
+            {
+              "metin": "Benzetim",
+              "yanilgi": "anlatim-formal-informal"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Öğrencilerin ön bilgisi eksik olan zor, soyut veya karmaşık konularda aşamalı ve organize bilgi aktarımı gerektiğinde **düz anlatım** yöntemi etkilidir."
+          ]
+        },
+        {
+          "id": "oyt2-al-2",
+          "rol": "alistirma",
+          "altKavram": "yontem-secim-olcutleri",
+          "soru": "Öğretme-öğrenme strateji, yöntem ve tekniklerini belirlemede dikkat edilmesi gereken en önemli (birinci öncelikli) etken aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 326,
+            "pdfSayfa": 321
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP basılı s. 326 UYARI kutusu ve öncelik tablosu ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğretimin hedeflerine (kazanımlarına) uygunluk"
+            },
+            {
+              "metin": "Süre ve maliyet yönünden uygunluk",
+              "yanilgi": "yontem-secim-onceligi"
+            },
+            {
+              "metin": "Dersliğin fiziki koşullarına uygunluk",
+              "yanilgi": "yontem-secim-onceligi"
+            },
+            {
+              "metin": "Okulun sahip olduğu kaynaklarla uygulanabilirlik",
+              "yanilgi": "yontem-secim-onceligi"
+            },
+            {
+              "metin": "Öğrencinin sınıf içi oturma düzenine uygunluk",
+              "yanilgi": "yontem-secim-onceligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Yöntem ve teknik seçiminde 1. öncelik her zaman **öğretimin hedeflerine (kazanımlarına) uygunluk**tur.",
+            "Süre, maliyet, kaynak ve fiziki koşullar daha sonraki değerlendirme ölçütleridir."
+          ]
+        },
+        {
+          "id": "oyt2-al-3",
+          "rol": "alistirma",
+          "altKavram": "sokratik-ve-uzman-teknikler",
+          "soru": "Öğrencilere bildiklerinden emin oldukları konuda sorular sorarak bilgilerinin tutarsızlığını hissettirme (alaysı/ironi) ve ardından ipucu sorularıyla doğru bilgiyi buldurma (doğurtmaca/maeutik) aşamalarını içeren tartışma tekniği hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 330,
+            "pdfSayfa": 325
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP basılı s. 330 Sokratik Tartışma tablosu ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Sokrat semineri",
+              "yanilgi": "sokratik-delphi-karisikligi"
+            },
+            {
+              "metin": "Güdümlü tartışma",
+              "yanilgi": "sokratik-delphi-karisikligi"
+            },
+            {
+              "metin": "Delphi tekniği",
+              "yanilgi": "sokratik-delphi-karisikligi"
+            },
+            {
+              "metin": "Sokratik tartışma"
+            },
+            {
+              "metin": "Brifing",
+              "yanilgi": "sokratik-delphi-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Alaysı (ironi) ve doğurtmaca (maeutik) aşamalarından oluşan teknik **Sokratik tartışma**dır.",
+            "Sokrat semineri ise zor/üst düzey bir metnin halka hâlinde incelenmesidir."
+          ]
+        },
+        {
+          "id": "oyt2-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "tartisma-yontemi",
+          "soru": "Sosyal bilgiler dersinde 10 öğrencisi bulunan bir öğretmenin büyük grup tartışması yöntem veya tekniğini kullanırken aşağıdakilerden hangisini yapması uygun değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 331,
+            "pdfSayfa": 326
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 331 örnek soru (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Tartışmayı öğrencileri gruplara ayırmadan başlatması",
+              "yanilgi": "buyuk-kucuk-grup-juri"
+            },
+            {
+              "metin": "Sunulan problemin ardından tartışmaya gönüllü öğrencilerden başlaması",
+              "yanilgi": "buyuk-kucuk-grup-juri"
+            },
+            {
+              "metin": "Daha önceden konuyu araştırma görevi verdiği öğrenciyi lider seçmesi",
+              "yanilgi": "buyuk-kucuk-grup-juri"
+            },
+            {
+              "metin": "Araştırma görevi verdiği üç öğrenciyi tartışmayı değerlendirmek için jüri belirlemesi"
+            },
+            {
+              "metin": "Tartışma etkinliğinde her öğrencinin katılımını desteklemesi",
+              "yanilgi": "buyuk-kucuk-grup-juri"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Büyük grup tartışması tüm öğrencilerin katılımını gerektirir; öğrencileri **jüri** olarak görevlendirmek küçük grup tekniklerinden **münazara**ya özgüdür."
+          ]
+        },
+        {
+          "id": "oyt2-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "panel-forum-acikoturum",
+          "soru": "'Türkiye'nin enerji kaynakları nelerdir? Nasıl kullanılıyor? En verimli nasıl kullanılır?' başlıklarında öğrencilerin bilgilenmelerini, yorum yapmalarını, sorun ve çözümler üzerine düşünmelerini, sorgulamalarını ve soru sormalarını amaçlayan öğretmen hangi tekniği kullanırsa amacına ulaşma olasılığı daha yüksek olur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 332,
+            "pdfSayfa": 327
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 332 örnek soru (C) ile uyumlu. (Panelde kendi aralarında tartışma ifadesi için s. 329–331 çelişki uyarısına bakınız.)"
+          },
+          "secenekler": [
+            {
+              "metin": "Münazara",
+              "yanilgi": "munazara-gorus-karisikligi"
+            },
+            {
+              "metin": "Görüş geliştirme",
+              "yanilgi": "munazara-gorus-karisikligi"
+            },
+            {
+              "metin": "Panel"
+            },
+            {
+              "metin": "Beyin fırtınası",
+              "yanilgi": "panel-forum-acikoturum-karisikligi"
+            },
+            {
+              "metin": "Kollegyum",
+              "yanilgi": "sempozyum-kollegyum-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Hazırlıklı öğrencilerin konuyu çeşitli kaynaklardan araştırıp yorumlaması, çok yönlü ve derinliğine ele alarak sınıfın sorularını yanıtlaması **panel** tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt2-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "panel-forum-acikoturum",
+          "siralamaSabit": true,
+          "soru": "I. Farklı görüşteki grubun konuyu dinleyicilerin katılımıyla tartışması\nII. Bilimsel, sanatsal, düşünsel konuların çok sayıda katılımcıyla birkaç oturumda ele alınması\nIII. İki grubun tez–antitez olarak jüri önünde tartışması\nIV. Gruptaki üyelerin bir konuyu aydınlatmak için eğilim ve görüşlerini ortaya koyması\nV. Katılımcıların görüşlerini dinleyicilere sırayla açıklaması\nBu özellikler sırasıyla hangi tartışma teknikleridir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 2,
+            "basiliSayfa": 332,
+            "pdfSayfa": 327
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 332 örnek soru (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Forum / Sempozyum / Münazara / Panel / Açık oturum"
+            },
+            {
+              "metin": "Panel / Sempozyum / Açık oturum / Forum / Münazara",
+              "yanilgi": "panel-forum-acikoturum-karisikligi"
+            },
+            {
+              "metin": "Sempozyum / Panel / Münazara / Açık oturum / Forum",
+              "yanilgi": "sempozyum-kollegyum-karisikligi"
+            },
+            {
+              "metin": "Forum / Münazara / Sempozyum / Açık oturum / Panel",
+              "yanilgi": "munazara-gorus-karisikligi"
+            },
+            {
+              "metin": "Sempozyum / Münazara / Forum / Açık oturum / Panel",
+              "yanilgi": "sempozyum-kollegyum-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "I: Dinleyici katılımlı tartışma = **Forum**; II: Çok oturumlu bilimsel/sanatsal etkinlik = **Sempozyum**; III: Jüri önünde tez–antitez = **Münazara**; IV: Aydınlatma/görüş ortaya koyma = **Panel**; V: Sırayla açıklama = **Açık oturum**."
+          ]
+        },
+        {
+          "id": "oyt2-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "sempozyum-kolokyum-kollegyum",
+          "soru": "Bir konunun çeşitli yönleriyle küçük bir grup tarafından sunulması için yapılan seri hâldeki konuşmalardır. Her oturumda üye sayısı 3'ten az 6'dan çok olmaz ve üyeler önceden hazırladığı konuda 15–20 dakika konuşur. Bu grup tartışması yöntemi aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 3,
+            "basiliSayfa": 332,
+            "pdfSayfa": 327
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 332 örnek soru (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Münazara",
+              "yanilgi": "munazara-gorus-karisikligi"
+            },
+            {
+              "metin": "Panel",
+              "yanilgi": "panel-forum-acikoturum-karisikligi"
+            },
+            {
+              "metin": "Sempozyum"
+            },
+            {
+              "metin": "Forum",
+              "yanilgi": "panel-forum-acikoturum-karisikligi"
+            },
+            {
+              "metin": "Açık oturum",
+              "yanilgi": "panel-forum-acikoturum-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Konunun çeşitli alt yönleriyle uzmanların önceden hazırladıkları 15–20 dakikalık seri konuşmalar (bildiri/tebliğ) hâlinde sunulması **sempozyum**dur."
+          ]
+        },
+        {
+          "id": "oyt2-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "ornek-olay-yontemi",
+          "soru": "Dersinde probleme dayalı öğrenmeyi kullanmayı planlayan öğretmen, öğrencileri küçük gruplara ayırmış ve ilgilerini çekebilecek bir problem durumu vermiştir. Grupların metindeki olumsuzlukları tartışarak belirlemelerini, çözüm önermelerini ve olmasını önerdikleri biçimde metni yeniden yazmalarını istemiştir. Bu yöntem/teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 333,
+            "pdfSayfa": 328
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 333 örnek soru (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Problem oluşturma",
+              "yanilgi": "ornek-olay-proje-karisikligi"
+            },
+            {
+              "metin": "Senaryo yazma",
+              "yanilgi": "ornek-olay-proje-karisikligi"
+            },
+            {
+              "metin": "Örnek olay inceleme"
+            },
+            {
+              "metin": "Tartışma",
+              "yanilgi": "buyuk-kucuk-grup-juri"
+            },
+            {
+              "metin": "İstasyon",
+              "yanilgi": "ornek-olay-proje-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Gerçek ya da yaşanabilir bir problem durumu metninin incelenmesi, olumsuzluk nedenlerinin tartışılması ve çözüm önerileriyle yeniden düzenlenmesi **örnek olay inceleme** yöntemidir."
+          ]
+        },
+        {
+          "id": "oyt2-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "munazara-gorus-zit",
+          "soru": "Aşağıdakilerden hangisi münazara tekniğinin etkili bir öğretim yöntemi olarak kullanılmasını engelleyen en önemli sınırlılıktır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT2",
+            "soruNo": 7,
+            "basiliSayfa": 376,
+            "pdfSayfa": 371
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S7: B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrenci gruplarını yarışa ve rekabete sokması",
+              "yanilgi": "munazara-gorus-karisikligi"
+            },
+            {
+              "metin": "Öğrencileri inanmadığı ve benimsemediği düşünceleri savunma durumuna sokması"
+            },
+            {
+              "metin": "Jürinin tarafsız olmasını sağlamanın zor olması",
+              "yanilgi": "buyuk-kucuk-grup-juri"
+            },
+            {
+              "metin": "Etkili konuşan öğrencilerin baskın olması",
+              "yanilgi": "munazara-gorus-karisikligi"
+            },
+            {
+              "metin": "Dinleyici öğrencilerin dinleme becerisinin gelişmesi",
+              "yanilgi": "munazara-gorus-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Münazarada savunulacak tez önceden gruplara verildiği için öğrenciler gerçekte inanmadıkları bir düşünceyi savunmak zorunda kalabilirler; kitabın anahtarı bunu en önemli sınırlılık olarak gösterir."
+          ]
+        },
+        {
+          "id": "oyt2-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "ornek-olay-yontemi",
+          "soru": "Örnek olay yönteminin en önemli özelliği aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT2",
+            "soruNo": 18,
+            "basiliSayfa": 378,
+            "pdfSayfa": 373
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S18: A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Daha çok toplumsal ya da sosyal problemlerin analizini yapma"
+            },
+            {
+              "metin": "Problemleri hissetmeyi ve tanımlamayı sağlaması",
+              "yanilgi": "ornek-olay-proje-karisikligi"
+            },
+            {
+              "metin": "Araştırma-inceleme yapma becerilerini geliştirme",
+              "yanilgi": "ornek-olay-proje-karisikligi"
+            },
+            {
+              "metin": "Öğrenciler arasında etkileşimi geliştirmesi",
+              "yanilgi": "buyuk-kucuk-grup-juri"
+            },
+            {
+              "metin": "Dersin sonuç bölümünde uygulandığında etkili olması",
+              "yanilgi": "yontem-secim-onceligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Örnek olay yöntemi, özellikle gerçek yaşamdaki toplumsal ve sosyal problemlerin sınıf ortamında analiz edilip çözüm önerileri geliştirilmesine odaklanır."
+          ]
+        },
+        {
+          "id": "oyt2-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "panel-forum-acikoturum",
+          "soru": "Aşağıdaki açıklamalar tartışma teknikleriyle eşleştirildiğinde hangisi dışarıda kalır?\n• Aynı anda farklı oturumlarda bilimsel toplantıların yapılması\n• Sınıfın iki gruba ayrılıp bir tarafın soru sorması, uzman diğer tarafın cevap vermesi\n• Güncel bir konuda başkandan söz alarak sırayla fikir belirtilmesi\n• Alanında uzman üç veya dört kişinin konuyu alt başlıklara bölüp sırayla dinleyicileri aydınlatması",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T4",
+            "soruNo": 9,
+            "basiliSayfa": 14,
+            "pdfSayfa": 12
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı (A); kitap notlarıyla kör doğrulama tutarlı. Not: SB öncülünde aydınlatması sözcüğü baskıda aydınlatmaması olarak çıkmış."
+          },
+          "secenekler": [
+            {
+              "metin": "Sokratik tartışma"
+            },
+            {
+              "metin": "Panel",
+              "yanilgi": "panel-forum-acikoturum-karisikligi"
+            },
+            {
+              "metin": "Açık oturum",
+              "yanilgi": "panel-forum-acikoturum-karisikligi"
+            },
+            {
+              "metin": "Kollegyum",
+              "yanilgi": "sempozyum-kollegyum-karisikligi"
+            },
+            {
+              "metin": "Sempozyum",
+              "yanilgi": "sempozyum-kollegyum-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Eşzamanlı bilimsel oturumlar sempozyuma, soru soran ve yanıtlayan uzman iki grup kollegyuma, başkan sözüyle sırayla konuşma açık oturuma ve konuyu alt başlıklara ayıran uzman grup panele karşılık gelir; Sokratik tartışma dışarıda kalır."
+          ]
+        },
+        {
+          "id": "oyt2-kt-9",
+          "rol": "konuTesti",
+          "altKavram": "sokratik-ve-uzman-teknikler",
+          "soru": "Aşağıdaki öğretim yöntemi ve kullanım amacı eşleştirmelerinden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T6",
+            "soruNo": 7,
+            "basiliSayfa": 18,
+            "pdfSayfa": 16
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı (E); kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Altı veya yedi kişilik uzman grubun somut çözüm yolu ya da ürün çıkarması – Workshop (çalıştay)",
+              "yanilgi": "sempozyum-kollegyum-karisikligi"
+            },
+            {
+              "metin": "Öğrencilere bilimsel süreç becerileri kullandırarak üst düzey düşünme kazandırılması – Problem çözme",
+              "yanilgi": "ornek-olay-proje-karisikligi"
+            },
+            {
+              "metin": "Alanında uzman bir kişinin sınıfa bilgilendirme yapması – Konferans",
+              "yanilgi": "anlatim-formal-informal"
+            },
+            {
+              "metin": "Dinleyicilerin katılımcılara her an soru sorabildiği karşılıklı süreç – Forum",
+              "yanilgi": "panel-forum-acikoturum-karisikligi"
+            },
+            {
+              "metin": "Öğrencilerin görüşlerinin ikili gruplardan dörtlüye doğru çoğalması – Sokratik tartışma"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Bireysel düşüncenin 1-2-4-8 düzeninde büyüyerek paylaşılması kartopu tekniğidir; Sokratik tartışma ise alaycı (ironik) sorgulama ve doğurtmaca (maiötik) aşamalarına dayanır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-gosterip-yaptirma-deney-problem",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 6,
+      "ad": "Gösterip Yaptırma, Deney ve Problem Çözme Yöntemleri",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "Gösterip yaptırma yönteminde öğretmen beceriyi aşama aşama gösterir, öğrenciler beceri hâline gelene kadar uygular; çözüm yolu bulma amacı yoktur.\nDeney yöntemi koşulları denetlenebilir yapay ortamda bilimsel bir olayı kanıtlamak, varsayımı sınamak için kullanılır; öğretmen önce dener, sonra öğrenci yapar, sonuç tartışılır.\nProblem çözme (probleme dayalı öğrenme) gerçek yaşam problemleri etrafında bilgiyi kurdurur ve üst düzey düşünmeyi geliştirir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "334-337",
+          "pdfSayfa": "329-332"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "325-325",
+          "pdfSayfa": "320-320"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "gosterip-yaptirma",
+          "ad": "Gösterip Yaptırma Yöntemi",
+          "tanim": "Öğretmenin beceriyi aşama aşama gösterip açıkladığı, öğrencilerin ise yeterli düzeye gelene kadar tekrar ederek uyguladığı yöntemdir. Özellikle psiko-motor becerilerin, insan ilişkilerinin, ahlak ve görgü kurallarının öğretiminde kullanılır; çözüm yolu bulma amacı yoktur.",
+          "karisir": [
+            "problem-cozme-pdo",
+            "deney-yontemi"
+          ]
+        },
+        {
+          "id": "deney-yontemi",
+          "ad": "Deney Yöntemi",
+          "tanim": "Bilimsel bir olayı kanıtlamak için koşulları belirlenmiş ve denetlenebilir yapay ortamda, defalarca tekrarlanabilen deneme etkinliğidir. Bilinmeyen bir gerçeği bulmak, varsayım ya da ilkeyi sınamak için kullanılır; ilk elden bilgi sağlar.",
+          "karisir": [
+            "gosterip-yaptirma"
+          ]
+        },
+        {
+          "id": "problem-cozme-pdo",
+          "ad": "Problem Çözme Yöntemi (Probleme Dayalı Öğrenme)",
+          "tanim": "Karmaşık ve gerçek yaşam problemlerinin araştırılması ve çözümü etrafında örgütlenen, bilginin bir problem durumuna dayanarak oluşturulduğu öğrenme yaklaşımıdır. Dewey tarafından geliştirilmiştir; üst düzey ve karmaşık zihinsel becerileri geliştirir.",
+          "karisir": [
+            "gosterip-yaptirma"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Gösterip Yaptırma Yöntemi",
+          "metin": "Öğretmen beceriyi önce kendisi **aşama aşama, açıklayarak** uygular; öğrenciler izledikten sonra aynı beceriyi **yeterli düzeye gelene kadar tekrar ederek** yapar (yaparak yaşayarak öğrenme). Davranış model gösterilerek öğrenilir. Daha çok **beceri (psiko-motor)** davranışlarının, insan ilişkilerinin, ahlak ve görgü kurallarının, karmaşık bazı olayların öğretiminde kullanılır.\nEn güçlü yönü, bir becerinin **ustaca ve en uygun biçimde nasıl yapılacağını** öğretmesidir. Öğrencinin bir sorun durumuna olası çözüm yolları bulması beklenmez; bu yöntemde çözüm yolu bulma amacı yoktur. Örnek: pusula kullanmayı öğretmek (öğretmen önce aşama aşama açıklayarak kullanır, sonra öğrenciler beceri hâline getirene kadar yapar).",
+          "uyari": "Kitabın s. 337 örnek sorularında gösterip yaptırmanın yanı sıra ayrı bir teknik olarak **programlı öğretim** de geçer: küçük adımlar, etkin katılım, başarı, anında düzeltme ve bireysel hız ilkeleri programlı öğretimin ilkeleridir."
+        },
+        {
+          "baslik": "Gösterip Yaptırmanın Uygulama İlkeleri",
+          "metin": "Uygulama ilkeleri şunlardır: ortam herkesin rahat görebileceği biçimde hazırlanır, güvenlik önlemleri alınır ve araç-gereç önceden hazırlanır; kazandırılacak davranış önce öğretmen tarafından her aşaması öğrencilerin gözü önünde açıklanarak yapılır; **her öğrenci** gösterilen davranışı ve aşamaları yapmalıdır; önce kolay, sonra karmaşık ve zor beceriler kazandırılır; gerekli dönüt ve düzeltme **anında** verilir; öğrenci davranışı beceri hâline getirmelidir; beceriyi değişik durumlarda kullanabilmelidir (**transfer**); öğretmen becerinin kazanılma sürecini ve sonuçta çıkan ürünü birlikte değerlendirir.",
+          "tablo": {
+            "basliklar": [
+              "İlke",
+              "Anlamı"
+            ],
+            "satirlar": [
+              [
+                "Herkesin katılımı",
+                "Çalışmalar öğretmen kontrolünde bütün öğrencilerce yapılır; gönüllülük esası aranmaz"
+              ],
+              [
+                "Kolaydan zora",
+                "Önce kolay, sonra karmaşık ve zor beceriler"
+              ],
+              [
+                "Anında dönüt-düzeltme",
+                "Hata geciktirilmeden düzeltilir"
+              ],
+              [
+                "Transfer",
+                "Beceri değişik durumlarda kullanılabilmelidir"
+              ],
+              [
+                "Süreç + ürün",
+                "Öğretmen hem kazanılma sürecini hem sonuçta çıkan ürünü değerlendirir"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Deney Yöntemi",
+          "metin": "Deney, bilimsel bir olayı kanıtlamak için yapılan, koşulları belirlenmiş ve denetlenebilir (gözlem tekniğinin kontrollü yapıldığı), yapay ortamda defalarca tekrarlanan bir etkinliktir. Olayı oluşturan ilişkilerin ve aşamaların daha iyi anlaşılmasını sağlar; öğrenci ilk elden bilgiyi duyu organlarıyla edinir, bilimsel ve yaratıcı düşünme gelişir.\n**Niçin kullanılır:** bilimsel gerçekleri bulmak; olaylar arasındaki bağlantıları ve ilgili yasaları bulmak; varsayımların ispatını yapmak; gerçeklerin anlaşılmasını sağlamak; beceri geliştirmek; öğrenmeyi somutlaştırmak; ilk elden deneyim yaşatmak.\n**Etkili kullanım:** planlı yapılır; öğretmen beklenmedik durumlarla karşılaşmamak için **önce kendisi dener** (bir ya da birkaç ön deneme); uygun araç-gereç ve güvenlik önlemleri hazırlanır; deneyi sonra **öğrenci yapar**, öğretmen yönlendirici ve rehber olur; süreye dikkat edilir; temel açıklamalar yapılır; **deney sonucu tartışılır**.",
+          "tablo": {
+            "basliklar": [
+              "Basamak",
+              "Deneyde yapılan"
+            ],
+            "satirlar": [
+              [
+                "Hazırlık",
+                "Hedefler dersin hedefleri çerçevesinde belirlenir; araç-gereç hazırlanır"
+              ],
+              [
+                "Ön deneme",
+                "Öğretmen önce kendisi dener (beklenmedik durumlar için)"
+              ],
+              [
+                "Uygulama",
+                "Deneyi öğrenciler yapar; öğretmen rehberlik eder"
+              ],
+              [
+                "Sonuç",
+                "Bilimsel süreç ve ulaşılan sonuçlar tartışılarak bulunur"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Problem Çözme Yöntemi ve Probleme Dayalı Öğrenme",
+          "metin": "Dewey'e göre problem, insan zihnini karıştıran, ona meydan okuyan ve inancı belirsizleştiren her şeydir. Problem çözme, belirli bir amaca erişmek için karşılaşılan güçlükleri ortadan kaldırmaya yönelik bir dizi çabadır; problemli durumla başa çıkmak için seçenekler üretip en etkili olacağı düşünülenini seçmeyi içerir.\n**Süreç (kitap numaralı aşama saymaz, akış şöyledir):** problem doğru tanımlanır; ilgili konuda yeterli bilgi toplanır; güçlüğü giderecek seçenekler belirlenir; en uygun çözüme götüreceği düşünülen seçenekten başlanarak uygulanır ve değerlendirilir; başarı varsa aynı yolda devam edilir, başarısızlıkta bir sonraki seçenek denenir.\n**Probleme dayalı öğrenmede** bilgi bir problem durumuna dayanılarak oluşturulur. Problem, öğrenciyi düşünmeye zorlayan, o anki donanımıyla hemen üstesinden gelemeyeceği, belirsizliğe sürükleyen durumdur; bir grup için problem olan durum diğeri için olmayabilir. Problemler öğrenciler için anlamlı ve ilginç, gerçek yaşamdan bağımsız olmayan ve gerçek dünyanın karmaşıklığını yansıtan nitelikte seçilir.\n**Özellikler:** genelleme ve sentez yaparak öğrenmeyi sağlar; aktif düşünme ve akıl yürütme gerektirir; karmaşık durumlarla baş etmede etkilidir; bilimsel yöntem, problem çözme basamakları ve eleştirel düşünme/sorgulama kullanılır; üst düzey (yaratıcı, yansıtıcı, eleştirel) düşünme gelişir; öğrenme yolları sınama-yanılma, içgörü oluşturma ve yaratıcı düşünmedir. Öğrencilerin önceki bilgilerini ortaya çıkarmada, bilgiyi örgütleyip anlamlandırarak kalıcı bilgi edinmede ve gerçek yaşam sorunlarını çözmede etkilidir; yaşam boyu kullanılacak karar verme ve çözüm üretme yeteneğini geliştirir.",
+          "uyari": "Bilimsel yöntemin basamakları (kitap s. 325) şöyle sıralanır: problemin hissedilmesi, tanımlanması, hipotezlerin (denence) kurulması, verilerin toplanması ve analizi, hipotezlerin sınanması ve sonuca varılması. Hipotez kurma veri toplamadan önce gelir."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Beden eğitimi öğretmeni halk danslarını öğretirken becerileri önce kendisi kolaydan zora gösterir, her öğrenciye yeterli zaman ve tekrar şansı verir. Hangi yöntemdir?",
+          "adimlar": [
+            "Önce öğretmenin beceriyi gösterip açıklaması, sonra öğrencilere yeterli tekrarla yaptırması iki aşamalı bir akıştır.",
+            "Bu akış beceri öğretiminde kullanılan **gösterip yaptırma** yöntemidir; kolaydan zora ilerleme ve herkese tekrar fırsatı uygulama ilkelerindendir."
+          ],
+          "cevap": "Gösterip yaptırma"
+        },
+        {
+          "soru": "Bir öğretmen deney yönteminde öğrencilerin deneyi yapmasını planlıyor. Beklenmedik durumlarla karşılaşmamak için hangi hazırlığı yapmalıdır?",
+          "adimlar": [
+            "Deney yönteminde öğretmen deneyin hedeflerini belirler, araç-gereci hazırlar ve güvenlik önlemlerini alır.",
+            "Beklenmedik durumlar için bir ya da birkaç kez **ön deneme** yapar; deneyi sonra öğrenciler yapar, sonuçlar tartışılır."
+          ],
+          "cevap": "Deneyi önce kendisi deneyerek ön deneme yapar"
+        }
+      ],
+      "ipuclari": [
+        "**Gösterip yaptırma = beceri** (psiko-motor), model gösterme + yeterli tekrar; çözüm yolu bulma amacı yok. **Problem çözme** ise üst düzey düşünme ve çözüm üretme içindir; ikisini karıştırma.",
+        "**Deney:** koşulları denetlenebilir yapay ortam, önce öğretmen dener, sonra öğrenci yapar, sonuç tartışılır. **Bilimsel yöntemde** hipotez kurma, veri toplamadan önce gelir.",
+        "Gösterip yaptırmada çalışmalar öğretmen kontrolünde **bütün** öğrencilerce yapılır; gönüllülük aranmaz."
+      ],
+      "yanilgilar": [
+        {
+          "id": "gosterip-cozum-arama",
+          "ad": "Gösterip yaptırmayı üst düzey düşünme ve çözüm bulma yöntemi sanmak",
+          "neden": "Uygulama ve etkinlik içerdiği için yaratıcı, eleştirel düşünme ve çözüm üretme kazandırdığı sanılıyor.",
+          "hatirlatma": "Gösterip yaptırma becerinin ustaca ve en uygun biçimde nasıl yapılacağını öğretir; öğrenciden çözüm yolu bulması beklenmez. Üst düzey düşünme ve çözüm üretme problem çözme/probleme dayalı öğrenmeyle ilgilidir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "gosterip-yaptirma",
+            "problem-cozme-pdo"
+          ]
+        },
+        {
+          "id": "gosterip-gonullu-katilim",
+          "ad": "Gösterip yaptırmada öğrenci katılımının serbest/gönüllü olduğunu sanmak",
+          "neden": "Etkin katılım denince öğrencinin istediği kadar katılması akla geliyor.",
+          "hatirlatma": "Çalışmalar öğretmen kontrolünde bütün öğrencilerin katılımıyla yapılır; her öğrenci gösterilen davranışı ve aşamaları yapmalıdır, gönüllülük esası aranmaz.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "gosterip-yaptirma"
+          ]
+        },
+        {
+          "id": "baska-teknikle-karistirma",
+          "ad": "Gösterip yaptırmayı benzetim, programlı öğretim, örnek olay gibi tekniklerle karıştırmak",
+          "neden": "Hepsi uygulama ve etkinlik içerdiği için ayırt edici özellikler unutuluyor.",
+          "hatirlatma": "Önce öğretmenin gösterip açıklaması, sonra öğrencilerin yeterli tekrarla yapması gösterip yaptırmadır. Küçük adımlar, etkin katılım, başarı, anında düzeltme ve bireysel hız programlı öğretimin ilkeleridir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "gosterip-yaptirma"
+          ]
+        },
+        {
+          "id": "deney-ogretmen-ilk-yapmaz",
+          "ad": "Deneyde öğretmenin ön deneme yapmasını ve sonuç tartışmasını gereksiz saymak",
+          "neden": "Deneyi öğrencilerin yapmasına odaklanılıyor, öğretmen hazırlığı ve sonuç tartışması ihmal ediliyor.",
+          "hatirlatma": "Öğretmen beklenmedik durumlara karşı önce kendisi dener, sonra öğrenciler yapar; bilimsel süreç ve sonuçlar tartışılarak bulunur.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "deney-yontemi"
+          ]
+        },
+        {
+          "id": "problem-asama-sirasi",
+          "ad": "Bilimsel yöntem ve problem çözme basamaklarının sırasını karıştırmak",
+          "neden": "Veri toplamanın önce gelmesi gerektiği düşünülüyor.",
+          "hatirlatma": "Bilimsel yöntemde sıra: problemi hissetme, tanımlama, hipotez kurma, veri toplama ve analiz, sınama ve sonuç. Hipotez veri toplamadan önce kurulur.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "problem-cozme-pdo"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt6-al-1",
+          "rol": "alistirma",
+          "altKavram": "gosterip-yaptirma",
+          "soru": "Metin Öğretmen beden eğitimi dersinde \"halk danslarını\" öğretmektedir. Kazandırmak istediği becerileri önce kendisi kolaydan zora doğru öğrencilerine gösterir. Her öğrenciye, istenilen beceriyi kazanması için yeterli zaman ve tekrar etme şansı verir. Metin Öğretmen hangi yöntem veya tekniği kullanmaktadır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 2,
+            "basiliSayfa": 336,
+            "pdfSayfa": 331
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 336-337 örnek soru (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Benzetim",
+              "yanilgi": "baska-teknikle-karistirma"
+            },
+            {
+              "metin": "Gösterip yaptırma"
+            },
+            {
+              "metin": "Örnek olay",
+              "yanilgi": "baska-teknikle-karistirma"
+            },
+            {
+              "metin": "Programlı öğretim",
+              "yanilgi": "baska-teknikle-karistirma"
+            },
+            {
+              "metin": "Eğitsel oyun",
+              "yanilgi": "baska-teknikle-karistirma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Becerilerin önce kolaydan zora gösterilmesi (gösterip) ve her öğrenciye yeterli zaman ve tekrar fırsatı verilmesi (yaptırma) **gösterip yaptırma** yöntemidir."
+          ]
+        },
+        {
+          "id": "oyt6-al-2",
+          "rol": "alistirma",
+          "altKavram": "deney-yontemi",
+          "soru": "Deney yöntemini etkili kullanmak isteyen bir öğretmen, beklenmedik durumlarla karşılaşmamak için öncelikle aşağıdakilerden hangisini yapmalıdır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 335,
+            "pdfSayfa": 330
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP basılı s. 335 deney yöntemi etkili kullanım maddeleriyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Deneyi önce kendisi yapar (ön deneme)"
+            },
+            {
+              "metin": "Deneyi yalnızca öğrencilerin yapmasını bekler",
+              "yanilgi": "deney-ogretmen-ilk-yapmaz"
+            },
+            {
+              "metin": "Sonuçları tartışmadan deneyi bitirir",
+              "yanilgi": "deney-ogretmen-ilk-yapmaz"
+            },
+            {
+              "metin": "Deneyi öğrencilere hiç yaptırmaz, yalnızca gösterir",
+              "yanilgi": "deney-ogretmen-ilk-yapmaz"
+            },
+            {
+              "metin": "Güvenlik önlemlerini deney sırasında düşünür",
+              "yanilgi": "deney-ogretmen-ilk-yapmaz"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Deney yönteminde öğretmen beklenmedik durumlarla karşılaşmamak için bir ya da birkaç kez **ön deneme** yapar; deneyi sonra öğrenciler yapar ve sonuçlar tartışılır."
+          ]
+        },
+        {
+          "id": "oyt6-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "gosterip-yaptirma",
+          "siralamaSabit": true,
+          "soru": "Esra Öğretmen bir derste şunları yapmıştır:\nI. Tüm duyu organlarına yönelik etkinlikler kullanmıştır.\nII. Yaparak, yaşayarak öğrenme amaçlı alıştırmalar yaptırmıştır.\nIII. Uygulamalarda öğrenci katılımını serbest bırakmıştır.\nIV. Öğrencilerinde üst düzey düşünme becerilerini geliştirmeye çalışmıştır.\nBuna göre hangileri gösterip yaptırma yöntemi veya tekniğine uygundur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 334,
+            "pdfSayfa": 329
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 334 örnek soru (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "I ve II"
+            },
+            {
+              "metin": "I ve IV",
+              "yanilgi": "gosterip-cozum-arama"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "gosterip-gonullu-katilim"
+            },
+            {
+              "metin": "II ve IV",
+              "yanilgi": "gosterip-cozum-arama"
+            },
+            {
+              "metin": "III ve IV",
+              "yanilgi": "gosterip-gonullu-katilim"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Tüm duyu organlarına yönelik etkinlikler ve yaparak yaşayarak öğrenme gösterip yaptırmaya uygundur.",
+            "Öğrenci katılımını serbest bırakmak uygun değildir; çalışmalar öğretmen kontrolünde bütün öğrencilerle yapılır, gönüllülük aranmaz.",
+            "Üst düzey düşünme becerilerini geliştirmek de uygun değildir; yöntem psiko-motor beceri kazandırmada kullanılır, çözüm yolu bulma amacı yoktur."
+          ]
+        },
+        {
+          "id": "oyt6-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "problem-cozme-pdo",
+          "siralamaSabit": true,
+          "soru": "Dersini araştırma-inceleme stratejisine dayalı olarak işleyen Mahmut Öğretmen, öğrencilerin problem çözme yöntemine göre bilimsel süreç becerilerini kullanarak üst düzey düşünme becerilerini geliştirmesini istemektedir. Öğrencilerinden aşağıdaki aşamaları sırayla takip etmelerini istemiştir:\nI. Problemi hissedin.\nII. Problemi tanımlayın.\nIII. Bilgi toplayın ve literatürü tarayın.\nIV. Veri toplayın.\nV. Hipotez kurun.\nVI. Sonuç ve rapor hazırlayın.\nMahmut Öğretmen daha sonra bir aşamada hata yaptığını fark eder. Bu hatanın giderilmesi için hangi aşamalar yer değiştirmelidir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T6",
+            "soruNo": 1,
+            "basiliSayfa": 18,
+            "pdfSayfa": 16
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "I ve II",
+              "yanilgi": "problem-asama-sirasi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "problem-asama-sirasi"
+            },
+            {
+              "metin": "II ve V",
+              "yanilgi": "problem-asama-sirasi"
+            },
+            {
+              "metin": "IV ve V"
+            },
+            {
+              "metin": "III ve IV",
+              "yanilgi": "problem-asama-sirasi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bilimsel yöntemde sıra problemin hissedilmesi, tanımlanması, hipotezin kurulması, verilerin toplanması ve analizi, sonuca varılmasıdır.",
+            "Soruda hipotez kurma veri toplamadan sonra verilmiştir; bu iki aşamanın yer değiştirmesi gerekir."
+          ]
+        },
+        {
+          "id": "oyt6-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "problem-cozme-pdo",
+          "soru": "Probleme dayalı öğrenme ortamında seçilecek problemler için aşağıdakilerden hangisi söylenebilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 336,
+            "pdfSayfa": 331
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP basılı s. 336 probleme dayalı öğrenme açıklamasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Gerçek yaşamdan bağımsız, öğrencinin hemen çözebileceği basit durumlar olmalıdır",
+              "yanilgi": "gosterip-cozum-arama"
+            },
+            {
+              "metin": "Öğrenciler için anlamlı ve ilginç olmalı, gerçek dünyanın karmaşıklığını yansıtmalıdır"
+            },
+            {
+              "metin": "Her öğrenci grubu için aynı durum mutlaka problem oluşturur",
+              "yanilgi": "gosterip-cozum-arama"
+            },
+            {
+              "metin": "Çözüm yolu öğretmen tarafından aşama aşama gösterilmelidir",
+              "yanilgi": "gosterip-cozum-arama"
+            },
+            {
+              "metin": "Önceki bilgi ve deneyimlerle kolayca üstesinden gelinen durumlar olmalıdır",
+              "yanilgi": "gosterip-cozum-arama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Problem, öğrenciyi düşünmeye zorlayan ve o anki donanımıyla hemen üstesinden gelemeyeceği bir durumdur; öğrenciler için anlamlı ve ilginç, gerçek yaşamdan bağımsız olmayan ve gerçek dünyanın karmaşıklığını yansıtan durumlar seçilir.",
+            "Bir grup için problem olan durum diğeri için olmayabilir; çözüm yolunun öğretmence gösterilmesi gösterip yaptırmaya özgüdür."
+          ]
+        },
+        {
+          "id": "oyt6-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "gosterip-yaptirma",
+          "soru": "Gösterip yaptırma yöntemini uygulayan bir öğretmen, öğrencinin kazandığı beceriyi değişik durumlarda da kullanabilmesini sağlamaya çalışmaktadır. Bu uygulama aşağıdaki ilkelerden hangisiyle ilgilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 334,
+            "pdfSayfa": 329
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP basılı s. 334 gösterip yaptırma uygulama ilkeleriyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Transfer edebilme"
+            },
+            {
+              "metin": "Anında düzeltme",
+              "yanilgi": "baska-teknikle-karistirma"
+            },
+            {
+              "metin": "Kolaydan zora ilerleme",
+              "yanilgi": "baska-teknikle-karistirma"
+            },
+            {
+              "metin": "Bireysel hız",
+              "yanilgi": "baska-teknikle-karistirma"
+            },
+            {
+              "metin": "Gönüllü katılım",
+              "yanilgi": "gosterip-gonullu-katilim"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Öğrencinin beceri hâline getirdiği davranışı değişik durumlarda kullanabilmesi **transfer edebilme** ilkesidir.",
+            "Anında düzeltme dönütün hemen verilmesi, kolaydan zora ilerleme ise becerilerin sırası ile ilgilidir; gönüllülük esası ise aranmaz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-teknikler-1",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 7,
+      "ad": "Öğretim Teknikleri 1: Beyin Fırtınası, Bilişsel Çıraklık, Öğrenme Halkası, Soru-Cevap ve Empatik Teknikler",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "Beyin fırtınası, 5–15 dakikada eleştiri ve yargılamadan çok sayıda özgün fikir üretmeye, ardından bu fikirleri gruplayıp değerlendirmeye dayanan grup tartışma tekniğidir.\nBilişsel çıraklıkta öğrenci uzmanı gözleyerek başlar ve uzmanın giderek azalan desteğiyle beceriyi bağımsız yapar; öğrenme halkası ise Piaget temelli keşif, terim tanıtımı ve kavram uygulama aşamalarından oluşur.\nSoru-cevap tekniği sözel etkileşimi, dönüt-düzeltmeyi ve düşünmeyi destekler; eğitsel oyunlar bilgiyi neşeli ortamda pekiştirir.\nGörüş geliştirme çelişkili konuda tutum kartonları önünde gerekçe sunup görüş değiştirmeyi, konuşma halkası ise daire düzeninde ve empati sorularıyla duygu-düşünce paylaşımını geliştirir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "338-345",
+          "pdfSayfa": "333-340"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "371-380",
+          "pdfSayfa": "366-375"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "beyin-firtinasi",
+          "ad": "Beyin Fırtınası",
+          "tanim": "Tek bir sorun üzerine kısa sürede (5–15 dk) eleştiri, yönlendirme ve mantık kaygısı olmadan olabildiğince çok fikir üretilip tahtaya yazıldığı, ikinci aşamada ise fikirlerin sınıflandırılıp değerlendirildiği yaratıcı grup tartışma tekniğidir (A. Osborn).",
+          "karisir": [
+            "gorus-gelistirme",
+            "soru-cevap"
+          ]
+        },
+        {
+          "id": "bilissel-ciraklik",
+          "ad": "Bilişsel Çıraklık",
+          "tanim": "Öğrencinin bir uzmanı (öğretmen ya da başarılı akran) gözleyerek başladığı ve uzmanın desteğinin giderek azalmasıyla (scaffolding) beceriyi kendi başına, kendi biçemiyle yapar duruma geldiği öğrenme tekniğidir.",
+          "karisir": [
+            "ogrenme-halkasi"
+          ]
+        },
+        {
+          "id": "ogrenme-halkasi",
+          "ad": "Öğrenme Halkası",
+          "tanim": "Piaget'in dengesizlik, özümleme, düzenleme ve denge kavramlarına dayanan; keşif (inceleme), terim tanıtımı ve kavram uygulama olmak üzere üç aşamada kavramı öğrencinin etkin olarak oluşturmasını sağlayan tekniktir.",
+          "karisir": [
+            "bilissel-ciraklik"
+          ]
+        },
+        {
+          "id": "soru-cevap",
+          "ad": "Soru-Cevap (Sokrat Metodu)",
+          "tanim": "Sözel etkileşim yoluyla öğrencilerin derse katılımını, anlama düzeyini ve düşünme becerilerini yoklayan; doğru cevabı hemen pekiştirip yanlış cevapta ipucu ve ek sorularla doğruyu öğrenciye bulduran tekniktir.",
+          "karisir": [
+            "beyin-firtinasi"
+          ]
+        },
+        {
+          "id": "egitsel-oyun",
+          "ad": "Eğitsel Oyun",
+          "tanim": "Öğrenilen bilgilerin neşeli, rahat ve ilgi çekici bir ortamda oyunlaştırılarak pekiştirilmesini, tekrar edilmesini ve en pasif öğrencilerin bile sürece katılmasını sağlayan etkinliklerdir.",
+          "karisir": [
+            "konusma-halkasi"
+          ]
+        },
+        {
+          "id": "gorus-gelistirme",
+          "ad": "Görüş Geliştirme",
+          "tanim": "Çelişkili ve zıtlık barındıran konularda öğrencilerin 'kesinlikle katılıyorum'dan 'kesinlikle katılmıyorum'a uzanan kartonlar önünde toplanıp gerekçelerini açıkladığı, jüri ve kazanan-kaybeden olmadan görüş değiştirebildiği tartışma tekniğidir.",
+          "karisir": [
+            "konusma-halkasi",
+            "beyin-firtinasi"
+          ]
+        },
+        {
+          "id": "konusma-halkasi",
+          "ad": "Konuşma Halkası",
+          "tanim": "Öğrencilerin daire veya U düzeninde oturup elden ele geçen bir nesneyle sırayla konuştuğu, bir öykü ya da canlandırmadaki karakterin yerine kendilerini koyarak empati kurduğu ve konuşmak istemeyene 'pas' hakkı tanıyan tekniktir.",
+          "karisir": [
+            "gorus-gelistirme",
+            "egitsel-oyun"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Beyin Fırtınası: Fikir Üretme ve Değerlendirme",
+          "metin": "**Beyin fırtınası** (A. Osborn), tek bir sorun ya da olay üzerinde kısa sürede (**5–15 dk**) çok sayıda özgün fikir üretmeye dayanan yaratıcı grup tartışma tekniğidir. İki ayrı bölümden oluşur: **fikir üretme** ve **fikirleri değerlendirme**.\nBirinci aşamada yargılama, yorum, eleştiri, yönlendirme ve mantık süzgeci yoktur; çılgın ya da uçuk fikirler bile teşvik edilir ve bütün fikirler tahtaya ya da kartonlara yazılır. Bu aşamada **niteliğinden çok niceliği** önemlidir. İkinci aşamada ise fikirler sınıflandırılır, geliştirilir, oylama veya puanlamayla değerlendirilerek çözüm önerilerine ulaşılır.",
+          "tablo": {
+            "basliklar": [
+              "Aşama",
+              "Temel Uygulama Kuralı"
+            ],
+            "satirlar": [
+              [
+                "1. Fikir Üretme",
+                "Eleştiri ve yönlendirme yasak; doğru sonucu bulmaya zorlanmaz; bütün fikirler eksiksiz yazılır"
+              ],
+              [
+                "2. Değerlendirme",
+                "Üretilen fikirler gruplanır, yeni ilişkiler kurulur, oylama/puanlama yapılır ve ortak sonuca gidilir"
+              ]
+            ]
+          },
+          "uyari": "Beyin fırtınası analitik düşünceyi veya neden-sonuç çözümlemesini geliştirmede etkili değildir; deneysel işlemler (ör. suyun damıtılması) yerine yaratıcı çözüm üretmeye uygundur."
+        },
+        {
+          "baslik": "Bilişsel Çıraklık ve Öğrenme Halkası",
+          "metin": "**Bilişsel çıraklıkta** öğrenci, bir uzmanı (öğretmen ya da başarılı akran — asimetrik eşleştirme) gözleyerek işe başlar; işler basitten karmaşığa sıralanır. Öğretici başlangıçta model olur ve ipucu-dönüt sunar, ancak **verdiği desteği giderek azaltır**; böylece öğrenci beceriyi tek başına ve kendi biçemiyle yapabilir hâle gelir.\n**Öğrenme halkası** özellikle somut işlemler dönemindeki öğrencilerin aktif bilimsel araştırma yapmasını sağlar ve Piaget'in **dengesizlik, özümleme, düzenleme ve denge** süreçlerine dayanır. Üç aşamadan oluşur: (1) **Keşif (İnceleme)**: Somut araç-gereçlerle veri toplanır, öğretmen kesinlikle kavram tanımı vermez; (2) **Terim Tanıtımı**: Öğretmen doğrudan veya materyal yoluyla kavramı tanıtır, özümleme ya da düzenleme gerçekleşir; (3) **Kavram Uygulama**: Yeni kavram farklı durumlara ve örneklere transfer edilip pekiştirilir.",
+          "tablo": {
+            "basliklar": [
+              "Teknik",
+              "Ayırt Edici Anahtar",
+              "Karıştığı Teknikle Farkı"
+            ],
+            "satirlar": [
+              [
+                "Bilişsel Çıraklık",
+                "Uzmanı gözleme + giderek azalan destek",
+                "Gösterip yaptırmada öğretmen önce tamamen yapar sonra yaptırır; destek kademeli olarak çekilmez"
+              ],
+              [
+                "Öğrenme Halkası",
+                "Keşif → Terim Tanıtımı → Kavram Uygulama",
+                "Keşif aşamasında tanım verilmez; tanım ancak terim tanıtımı aşamasında gelir"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Soru-Cevap (Sokrat Metodu) ve Eğitsel Oyunlar",
+          "metin": "**Soru-cevap**, öğrencilerin konuyu anlayıp anlamadığını yoklayan, eleştirel düşünme ve konuşma alışkanlığı geliştiren sözel etkileşim tekniğidir. Soru **önce sınıfa sorulur**, düşünme süresi tanınır, sonra yanıtlayacak öğrenci seçilir. Doğru cevap hemen pekiştirilir; yanlış veya eksik cevapta öğrenciye başka birine geçmeden **ipucu ve ek sorularla** doğruyu kendisinin bulması sağlanır. Etkili sorular öğrencinin düzeyine uygun, açık-anlaşılır, neden-sonuç veya değerlendirme içeren ve önceki sorulardan farklı nitelikte olmalıdır; sırf tekil olgu hatırlatan soruların yerine düşünmeyi harekete geçiren sorular tercih edilir.\n**Eğitsel oyunlar**, öğrenilen bilgileri neşeli ve rahat bir ortamda oyunlaştırarak pekiştirir ve tekrar ettirir. Konular ilgi çekici hâle getirildiği için **sınıftaki en pasif öğrenciler bile** derse katılır; sosyalleşme, iş birliği, dil gelişimi ve problem çözme becerileri desteklenir.",
+          "tablo": {
+            "basliklar": [
+              "Teknik",
+              "Temel İşlev",
+              "Öne Çıkan İlke"
+            ],
+            "satirlar": [
+              [
+                "Soru-Cevap",
+                "Katılım, dönüt, anlama kontrolü ve akıl yürütme",
+                "Doğru cevaba dönüt/pekiştirme; yanlış cevapta ipucuyla öğrenciye buldurma"
+              ],
+              [
+                "Eğitsel Oyun",
+                "Tekrar, pekiştirme ve çok yönlü gelişim",
+                "Konuyu oyunlaştırma; pasif öğrencilerin katılımını artırma"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Empatik Teknikler: Görüş Geliştirme ve Konuşma Halkası",
+          "metin": "Kitap, empatik düşünmeyi geliştiren üç teknik sayar: **görüş geliştirme**, **konuşma halkası** ve **rol oynama**.\n**Görüş geliştirme**, kendi içinde zıtlık ve çelişki barındıran konularda kullanılır. Sınıfa *kesinlikle katılıyorum, katılıyorum, kararsızım, katılmıyorum, kesinlikle katılmıyorum* yazılı kartonlar asılır; öğrenciler tutumlarına uygun kartonun önünde toplanıp gerekçelerini savunur. Münazaradan farklı olarak **jüri yoktur**, kazanan-kaybeden ilan edilmez ve tüm sınıf **fikir değiştirip yer değiştirebilir**.\n**Konuşma halkası**, sınıfın güven ve saygı ortamında farklı görüşleri ve duyguları ayırt etmesini sağlar. Öğrenciler **U ya da daire düzeninde** oturur (yakın arkadaşlar yan yana gelmez); öykü, film veya canlandırma sonrası *Sizce ne hissetmiştir / ne düşünmüştür?* gibi empati soruları sorulur. Bir nesne (ör. mendil) elden ele dolaşarak konuşma sırası verilir; konuşmak istemeyen **'pas'** diyebilir ve ikinci turda cesaretlendirilir.",
+          "tablo": {
+            "basliklar": [
+              "Özellik",
+              "Görüş Geliştirme",
+              "Konuşma Halkası"
+            ],
+            "satirlar": [
+              [
+                "Oturma / Düzen",
+                "Tutum kartonlarının önünde gruplanma",
+                "U veya daire biçiminde oturma"
+              ],
+              [
+                "Konu Türü",
+                "Zıtlık ve çelişki içeren tartışmalı konu",
+                "Öykü, masal, olay veya canlandırma"
+              ],
+              [
+                "Öne Çıkan Kural",
+                "Gerekçelendirme ve görüş değiştirme özgürlüğü",
+                "Konuşma nesnesi, alay etmeme, 'pas' hakkı"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir öğretmen 'Su israfını nasıl önleriz?' sorusunda 10 dakika boyunca öğrencilerin her fikrini eleştirmeden tahtaya yazar, ardından önerileri sınıflandırıp oylatır. Hangi tekniği kullanmıştır?",
+          "adimlar": [
+            "Tek bir problem üzerinde kısa süre (10 dk) çok sayıda fikir toplanmaktadır.",
+            "İlk aşamada yargılama/eleştiri yok, tüm fikirler yazılıyor; ikinci aşamada gruplama ve oylama yapılıyor.",
+            "Bu iki aşamalı yapı beyin fırtınası tekniğidir."
+          ],
+          "cevap": "Beyin fırtınası"
+        },
+        {
+          "soru": "Bir öğretmen 'Kesirler' konusunda öğrencilerin önce somut kesir çubuklarını incelemesini sağlayıp tanım vermez; ardından kavramı adlandırır ve son olarak farklı günlük problemlerde kullandırtır. Bu uygulama hangi tekniktir?",
+          "adimlar": [
+            "İlk aşamada öğretmen tanım vermeden somut materyalle veri toplama (keşif) yapılıyor.",
+            "İkinci aşamada kavram tanımlanıp adlandırılıyor (terim tanıtımı).",
+            "Üçüncü aşamada kavram yeni durumlara aktarılıyor (kavram uygulama)."
+          ],
+          "cevap": "Öğrenme halkası"
+        }
+      ],
+      "ipuclari": [
+        "Soru kökünde 'eleştiri yok, kısa süre, tahtaya yazma, çılgın fikir' geçiyorsa beyin fırtınasını; 'desteğin giderek azalması' geçiyorsa bilişsel çıraklığı işaretle.",
+        "Soru kökünde 'tutum kartonları (katılıyorum/kararsızım/katılmıyorum) ve görüş değiştirme' varsa görüş geliştirme; 'daire düzeni, konuşma nesnesi, pas hakkı ve ne hissetmiştir?' varsa konuşma halkasını seç."
+      ],
+      "yanilgilar": [
+        {
+          "id": "bf-degerlendirme-zamani",
+          "ad": "Beyin Fırtınasında Erken Eleştiri/Dönüt",
+          "neden": "Öğrenciler değerlendirme aşamasını fikir üretme aşamasına karıştırır veya mantıklı/doğru fikre yöneltme gerektiğini sanır.",
+          "hatirlatma": "Fikir üretme aşamasında kesinlikle eleştiri, dönüt ve doğru sonucu bulmaya zorlama yoktur; değerlendirme ancak ikinci aşamada yapılır.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "beyin-firtinasi"
+          ]
+        },
+        {
+          "id": "ciraklik-gosterip-karisikligi",
+          "ad": "Bilişsel Çıraklık ile Gösterip Yaptırma / Öğrenme Halkası",
+          "neden": "Her ikisinde de model olma ve öğrenci uygulaması bulunduğu için desteğin azalması ayrımı gözden kaçar.",
+          "hatirlatma": "Bilişsel çıraklıkta uzman desteği giderek azalır; gösterip yaptırmada öğretmen önce tamamen yapar sonra yaptırır. Öğrenme halkası ise keşif-terim tanıtımı-uygulama döngüsüdür.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "bilissel-ciraklik",
+            "ogrenme-halkasi"
+          ]
+        },
+        {
+          "id": "soru-cevap-donutu",
+          "ad": "Soru-Cevapta Hatalı Cevap ve Katılım Yönetimi",
+          "neden": "Yanlış cevapta başka öğrenciye geçmenin veya yalnız hatırlama sorusu sormanın etkili olduğu sanılır.",
+          "hatirlatma": "Doğru cevaba hemen dönüt/pekiştirme verilir; yanlış cevapta aynı öğrenciye ipucu ve ek soruyla doğruyu buldurulur.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "soru-cevap"
+          ]
+        },
+        {
+          "id": "oyun-teknik-karisikligi",
+          "ad": "Eğitsel Oyun ile Benzetim / Diğer Teknikler",
+          "neden": "Kart, hareket ve grup çalışması içeren teknikler benzetim veya drama ile karıştırılır.",
+          "hatirlatma": "Eğitsel (akademik) oyun, öğrenilmiş kavramları neşeli ve yarışmalı/zevkli bir ortamda oyunlaştırarak pekiştirmeye odaklanır.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "egitsel-oyun"
+          ]
+        },
+        {
+          "id": "gorus-konusma-karisikligi",
+          "ad": "Görüş Geliştirme ile Konuşma Halkası",
+          "neden": "İkisi de empatik düşünme ve farklı görüşlere saygı geliştiren tartışma teknikleridir.",
+          "hatirlatma": "Görüş geliştirmede çelişkili konuda tutum kartonları önünde gerekçe sunup görüş değiştirme vardır; konuşma halkasında daire düzeni, konuşma nesnesi ve 'pas' hakkı bulunur.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "gorus-gelistirme",
+            "konusma-halkasi"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt7-al-1",
+          "rol": "alistirma",
+          "altKavram": "beyin-firtinasi",
+          "soru": "\"Deniz kirliliğini nasıl engelleriz?\" sorusuna öğrencilerin çözüm üretmesini isteyen bir öğretmenin, beyin fırtınası uygulama ilkelerine göre aşağıdakilerden hangisini yapması yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 6,
+            "basiliSayfa": 339,
+            "pdfSayfa": 334
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 339 Örnek Soru 6 cevabı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Rahat bir konuşma ortamı oluşturması",
+              "yanilgi": "bf-degerlendirme-zamani"
+            },
+            {
+              "metin": "Yeni fikirler üretmeye cesaretlendirmesi",
+              "yanilgi": "bf-degerlendirme-zamani"
+            },
+            {
+              "metin": "Doğru sonucu bulmaya özendirmesi"
+            },
+            {
+              "metin": "Öne sürülen düşüncelerin eleştirilmesini engellemesi",
+              "yanilgi": "bf-degerlendirme-zamani"
+            },
+            {
+              "metin": "Her fikrin tahtaya yazılması",
+              "yanilgi": "bf-degerlendirme-zamani"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Beyin fırtınasının fikir üretme aşamasında öğrencileri doğru sonucu bulmaya özendirmek özgür fikir üretimini engeller.",
+            "Değerlendirme ve doğru çözüm seçimi ancak ikinci aşamada yapılır."
+          ]
+        },
+        {
+          "id": "oyt7-al-2",
+          "rol": "alistirma",
+          "altKavram": "bilissel-ciraklik",
+          "soru": "Birinci sınıf öğretmeni, yazma güçlüğü çeken öğrencilerine harflerin yazılışını önce izletir; ardından havada, masada ve defterde yazdırırken zorlandıkları yerde yardım eder. Öğrencilerin becerisi ilerledikçe verdiği desteği yavaş yavaş çeker. Bu uygulama aşağıdakilerden hangisine en uygun örnektir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 7,
+            "basiliSayfa": 340,
+            "pdfSayfa": 335
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 340 Örnek Soru 7 cevabı (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Gösteri",
+              "yanilgi": "ciraklik-gosterip-karisikligi"
+            },
+            {
+              "metin": "Yaptırma",
+              "yanilgi": "ciraklik-gosterip-karisikligi"
+            },
+            {
+              "metin": "Drama",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Bilişsel çıraklık"
+            },
+            {
+              "metin": "Mikro drama",
+              "yanilgi": "oyun-teknik-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Uzmanı gözleyerek başlayan ve desteğin giderek azaltılmasıyla öğrencinin işi kendi başına yapmasını sağlayan teknik bilişsel çıraklıktır.",
+            "Gösterip yaptırmada öğretmen desteği bu biçimde kademeli olarak çekilmez."
+          ]
+        },
+        {
+          "id": "oyt7-al-3",
+          "rol": "alistirma",
+          "altKavram": "soru-cevap",
+          "soru": "Derste soru-cevap tekniğini kullanmasına rağmen öğrencilerin yeterince katılmamasından ve konuşmamasından yakınan bir öğretmene meslektaşlarının hangi önerisi en uygundur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 8,
+            "basiliSayfa": 341,
+            "pdfSayfa": 336
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 341 Örnek Soru 8 ve s. 342 çözümü (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencilerin velileriyle görüşmek",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Öğrencilerin cevaplarına uygun dönütler vermek"
+            },
+            {
+              "metin": "Öğrencilere katılımları için ısrar etmek",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Dersin işlenişini tamamen öğrenciye bırakmak",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Katılımlarının öğrenme üzerinde etkili olduğunu açıklamak",
+              "yanilgi": "soru-cevap-donutu"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Soru-cevap sözel etkileşim tekniğinde doğru cevaba dönüt ve pekiştirme vermek, yanlış cevapta ipuçlarıyla yönlendirmek etkin katılımı doğrudan artırır."
+          ]
+        },
+        {
+          "id": "oyt7-al-4",
+          "rol": "alistirma",
+          "altKavram": "egitsel-oyun",
+          "soru": "Bir sosyal bilgiler öğretmeni sınıfı iki gruba ayırır ve illerin özelliklerini kartlara yazar. Her gruptan bir öğrenci kart çekip kavramı beden diliyle arkadaşlarına anlatır; 5 dakikada en çok kavramı doğru anlatan grup kazanır. Bu uygulama hangi yöntem veya tekniktir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 342,
+            "pdfSayfa": 337
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 342 Örnek Soru cevabı (C) ile uyumlu; kök anlamı korunarak düzeltildi."
+          },
+          "secenekler": [
+            {
+              "metin": "Örnek olay",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Atölye çalışması",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Eğitsel oyun"
+            },
+            {
+              "metin": "Gösteri",
+              "yanilgi": "ciraklik-gosterip-karisikligi"
+            },
+            {
+              "metin": "Fikir taraması",
+              "yanilgi": "bf-degerlendirme-zamani"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Konuların oyunlaştırılarak neşeli ve ilgi çekici bir ortamda tekrar edilip pekiştirilmesi eğitsel oyun tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt7-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "gorus-gelistirme",
+          "soru": "Coğrafya öğretmeni, hidroelektrik santrallerin kurulmasının doğru olup olmadığını sorarak öğrencilerin sınıfa asılan tutum kartonlarının önünde gerekçeleriyle görüşlerini açıklamalarını ister; amaç kanıt bulma, dinleme ve eleştiriye açık olma becerilerini geliştirmektir. Kullanılan teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 344,
+            "pdfSayfa": 339
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 344 Örnek Soru cevabı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Görüş geliştirme"
+            },
+            {
+              "metin": "Konuşma halkası",
+              "yanilgi": "gorus-konusma-karisikligi"
+            },
+            {
+              "metin": "Gösterip yaptırma",
+              "yanilgi": "ciraklik-gosterip-karisikligi"
+            },
+            {
+              "metin": "İstasyon",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Benzetim",
+              "yanilgi": "oyun-teknik-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Çelişkili bir konuda katılım düzeylerini belirten kartonlar önünde gerekçe sunup gerektiğinde görüş değiştirmeye dayanan teknik görüş geliştirmedir."
+          ]
+        },
+        {
+          "id": "oyt7-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "konusma-halkasi",
+          "soru": "Türkçe dersinde duyguları anlama ve başkalarının görüşlerine saygı duyma becerilerini geliştirmek isteyen bir öğretmen, bir hikâyeyi canlandırarak anlatır; sonra öğrencilerden karakterin yerine kendilerini koyarak ne hissedeceklerini ve nasıl davranacaklarını paylaşmalarını ister. Bu teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 345,
+            "pdfSayfa": 340
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 345 Örnek Soru cevabı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Konuşma halkası"
+            },
+            {
+              "metin": "Grupla çalışma",
+              "yanilgi": "gorus-konusma-karisikligi"
+            },
+            {
+              "metin": "Panel",
+              "yanilgi": "gorus-konusma-karisikligi"
+            },
+            {
+              "metin": "Soru-cevap",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Pazaryeri",
+              "yanilgi": "oyun-teknik-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bir öykü ya da canlandırmadaki karakterin yerine geçip duygu ve düşünceleri paylaşarak empati geliştirmeyi amaçlayan teknik konuşma halkasıdır."
+          ]
+        },
+        {
+          "id": "oyt7-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "egitsel-oyun",
+          "soru": "Fen bilgisi öğretmeni 'Hücre ve Organelleri' konusunu işledikten sonra organel resimlerinin bulunduğu renkli kartları dağıtır. Öğrenciler adını söylemeden organeli jest ve mimiklerle anlatır, sınıf tahmin ederek konuyu tekrar eder. Kullanılan teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 3,
+            "basiliSayfa": 371,
+            "pdfSayfa": 366
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S3: C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Benzetim / simülasyon",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Altı şapkalı düşünme",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Akademik oyun"
+            },
+            {
+              "metin": "Tutor destekli öğretim",
+              "yanilgi": "ciraklik-gosterip-karisikligi"
+            },
+            {
+              "metin": "Konuşma halkası",
+              "yanilgi": "gorus-konusma-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Öğrenilmiş kavramların kart ve tahmin oyunuyla eğlenceli biçimde tekrar edilip pekiştirilmesi akademik (eğitsel) oyun tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt7-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "beyin-firtinasi",
+          "soru": "Sınıf temsilcisi seçimi öncesinde öğrencilere \"Sınıf temsilcisi olsaydınız arkadaşlarınızı nasıl temsil ederdiniz?\" diye soran bir öğretmen, fikirlerin mantıklı bir sıraya konmadan akla ilk geldiği hâliyle söylenmesini sağlamıştır. Bu etkinlikte öncelikle hangi teknik kullanılmıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 14,
+            "basiliSayfa": 373,
+            "pdfSayfa": 368
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S14: A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Beyin fırtınası"
+            },
+            {
+              "metin": "Beyin eseri",
+              "yanilgi": "bf-degerlendirme-zamani"
+            },
+            {
+              "metin": "Bilişsel çıraklık",
+              "yanilgi": "ciraklik-gosterip-karisikligi"
+            },
+            {
+              "metin": "Konuşma halkası",
+              "yanilgi": "gorus-konusma-karisikligi"
+            },
+            {
+              "metin": "Soru - cevap",
+              "yanilgi": "soru-cevap-donutu"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Fikirlerin mantık süzgecinden geçirilmeden, eleştiri kaygısı olmadan ve akla ilk geldiği gibi paylaşılması beyin fırtınasının temel özelliğidir."
+          ]
+        },
+        {
+          "id": "oyt7-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "soru-cevap",
+          "soru": "Ders sırasında sorulan soruya bir öğrencinin yanlış cevap verdiğini gören bir öğretmenin aşağıdaki davranışlardan hangisini yapması en uygundur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 20,
+            "basiliSayfa": 374,
+            "pdfSayfa": 369
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 374 KT1 anahtar şeridi (S20: D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yanlış cevap verdiğini olumsuz bir dille açıklamak",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Öğrenciyi cezalandırmak",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Hemen başka bir öğrenciye cevap hakkı vermek",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Öğrenciye verdiği cevabın yanlış olduğunu hissettirmek"
+            },
+            {
+              "metin": "Konuyu nasıl öğreneceğine ilişkin öneriler sunmak",
+              "yanilgi": "soru-cevap-donutu"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Kitabın KT1 S20 anahtarına göre olumsuz dil kullanmadan, cezalandırmadan veya öğrenciyi atlamadan cevabın yanlış olduğunu yapıcı biçimde hissettirmek en uygun tepkidir."
+          ]
+        },
+        {
+          "id": "oyt7-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "beyin-firtinasi",
+          "siralamaSabit": true,
+          "soru": "I. Sadece konuyu bilen öğrenciler katılır.\nII. Öğrencilerin düşünceleri yönlendirilmez.\nIII. Etkinlik sonunda sonuçlar değerlendirilir ve ortak karar alınır.\nIV. Görüş ve düşünceler not edilir.\nV. Öğrencilerden mantıklı fikirler geliştirmeleri istenir.\nYukarıdakilerden hangileri beyin fırtınası tekniğinin özelliklerindendir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT2",
+            "soruNo": 12,
+            "basiliSayfa": 377,
+            "pdfSayfa": 372
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S12: C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "II, IV, V",
+              "yanilgi": "bf-degerlendirme-zamani"
+            },
+            {
+              "metin": "II, III, V",
+              "yanilgi": "bf-degerlendirme-zamani"
+            },
+            {
+              "metin": "II, III, IV"
+            },
+            {
+              "metin": "I, II, III, V",
+              "yanilgi": "bf-degerlendirme-zamani"
+            },
+            {
+              "metin": "III, IV, V",
+              "yanilgi": "bf-degerlendirme-zamani"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Beyin fırtınasında tüm öğrenciler katılır (I yanlış) ve mantık süzgeci aranmadan uçuk fikirler de teşvik edilir (V yanlış).",
+            "Düşünceler yönlendirilmez (II), bütün fikirler not edilir (IV) ve sonunda değerlendirme yapılıp ortak karara ulaşılır (III)."
+          ]
+        },
+        {
+          "id": "oyt7-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "soru-cevap",
+          "soru": "Coğrafya dersinde soru-cevap tekniğini etkili biçimde kullanmak isteyen bir öğretmenin aşağıdaki sorulardan hangisini sorması beklenmez?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 11,
+            "basiliSayfa": 380,
+            "pdfSayfa": 375
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 382 KT3 anahtar şeridi (S11: B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Dağların denize dik uzanmasının sonuçları neler olabilir?",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Bol yağış alan Karadeniz Bölgesi'nde gür ormanların görülmesinin nedeni nedir?"
+            },
+            {
+              "metin": "Yeraltı kaynaklarının çeşitliliğinin sebepleri nelerdir?",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Nüfus artış miktarının doğurduğu sonuçlar nelerdir?",
+              "yanilgi": "soru-cevap-donutu"
+            },
+            {
+              "metin": "Hidroelektrik santrallerinin ülkemizde hayata geçirilmesiyle ilgili ne düşünüyorsun?",
+              "yanilgi": "soru-cevap-donutu"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kitabın KT3 S11 anahtarına göre \"Bol yağış alan Karadeniz Bölgesi'nde gür ormanların görülmesinin nedeni nedir?\" sorusu cevabı kendi kökünde saklı kapalı uçlu bir soru olduğundan düşünmeye sevk etme bakımından beklenmez."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-teknikler-2",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 8,
+      "ad": "Öğretim Teknikleri 2: Rol Yapma, Drama, Kartopu, Workshop, İstasyon, Öykü Oluşturma, Çember, Akvaryum",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "Rol yapmada roller önceden dağıtılır ve öğrenci başkasının yerine geçerek empati kurar; dramada ise doğaçlama ile kendi bakış açısından beklenmedik durumda ne yapacağını bulur.\nKartopu 1-2-4-8 büyüyen gruplarla tartışmadır; çemberde yaklaşık 15 kişi başkan ve sekreter eşliğinde sırayla konuşur; akvaryumda iç çember tartışır, dış çember izler.\nWorkshop uzman 6–8 kişinin koordinatör eşliğinde sorun çözmesidir; istasyonda gruplar etkinlik istasyonları arasında yer değiştirir; öykü oluşturmada küçük gruplar yarım öykü ya da görselden yazılı öykü üretir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "345-351",
+          "pdfSayfa": "340-346"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "rol-yapma",
+          "ad": "Rol yapma (oynama)",
+          "tanim": "Öğrencinin kendi rolünden sıyrılıp başkasının yerine geçerek bir durumu, olayı ya da sorunu diğerlerinin önünde canlandırdığı tekniktir. Roller önceden dağıtılır; amaç empati, başkalarının duygu ve düşüncelerini anlamadır. Öğretmen süreci yapılandırır ve yönlendirir; daha çok duyuşsal hedeflerde kullanılır.",
+          "karisir": [
+            "drama"
+          ]
+        },
+        {
+          "id": "drama",
+          "ad": "(Yaratıcı) drama",
+          "tanim": "Bir kavramın, yaşantının, olayın ya da fikrin oyunsu süreçlerle, doğaçlama olarak canlandırıldığı yaşayarak öğrenme tekniğidir. Birey duruma kendi bakış açısıyla yaklaşır, beklenmedik durumda ne yapacağını kendisi bulur; hayal gücü, yaratıcılık, empati, problem çözme ve akıcı konuşma gelişir.",
+          "karisir": [
+            "rol-yapma"
+          ]
+        },
+        {
+          "id": "kartopu",
+          "ad": "Kartopu",
+          "tanim": "Problem durumunun önce bireysel düşünülüp sonra ikili, dörtlü ve sekizli gruplarda (1-2-4-8) tartışıldığı, her aşamada grubun büyüyerek görüşlerin paylaşıldığı ve son aşamada gruplarca sınıfa sunulduğu tekniktir.",
+          "karisir": [
+            "akvaryum",
+            "cember"
+          ]
+        },
+        {
+          "id": "workshop",
+          "ad": "Workshop (çalıştay / düşünme atölyesi)",
+          "tanim": "Konusunda uzman ve deneyimli 6 ya da 8 kişilik bir grubun, bir koordinatör yönetiminde bir sorunu anlayıp çözüm yollarını birlikte tartışarak ürettiği tekniktir.",
+          "karisir": [
+            "istasyon"
+          ]
+        },
+        {
+          "id": "istasyon",
+          "ad": "İstasyon",
+          "tanim": "Sınıfın üç, dört ya da beş gruba ayrılıp her grubun farklı etkinlik istasyonlarında belirli sürelerle (örn. 10 dk) çalıştığı, grupların istasyonlar arasında yer değiştirerek öncekinin yaptığına kaldığı yerden devam ettiği tekniktir. İstasyon şefi ürünleri toplar; sınıf mevcudu fark etmez.",
+          "karisir": [
+            "workshop"
+          ]
+        },
+        {
+          "id": "oyku-olusturma",
+          "ad": "Öykü oluşturma",
+          "tanim": "3–5 kişilik küçük grupların bir resim, fotoğraf, karikatür, gazete haberi ya da yarım bırakılmış öykü üzerinden giriş-etkinlikler-sonuç bölümlü yazılı bir öykü oluşturduğu, öykülerin değerlendirilip panoya asıldığı tekniktir. Yazılı ifade ve yaratıcılığı geliştirir.",
+          "karisir": []
+        },
+        {
+          "id": "cember",
+          "ad": "Çember",
+          "tanim": "Bilgi ve beceri sahibi oldukları bir konuda konuşmaları için, yaklaşık 15 kişilik grubun büyük çember biçiminde oturduğu; bir başkan ve bir sekreter bulunduğu; üyelerin önceden hazırlanmış sorulara başkanın sağından başlayarak sırayla birer dakika konuştuğu tekniktir.",
+          "karisir": [
+            "akvaryum",
+            "kartopu"
+          ]
+        },
+        {
+          "id": "akvaryum",
+          "ad": "Akvaryum (iç çember)",
+          "tanim": "Üzerinde anlaşılamayan ya da ilgi duyulan konularda tartışma ve grupla çalışma becerisini geliştiren tekniktir. İç içe iki çemberde iç çember tartışır, dış çember izler ve belli zamanlarda soru sorar; ya da çember ortasına konan boş sandalyeye oturan gönüllü görüşünü söyler, dıştakiler izleyip dönüt verir.",
+          "karisir": [
+            "cember",
+            "kartopu"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Rol yapma ve drama: canlandırma teknikleri",
+          "metin": "**Rol yapma (oynama)** ve **drama** canlandırmaya dayanır; ikisi de hayal gücü, yaratıcılık, empati, sosyal etkileşim ve kendini ifade etme gücünü geliştirir, duyuşsal ve sosyal davranışların öğrenilmesine hizmet eder.\n**Rol yapmada** öğrenci kendi rolünden sıyrılıp başkasının yerine geçer; konu ya da durum bir grup öğrenci tarafından diğerlerinin önünde canlandırılır, **roller önceden dağıtılır** ve öğretmen süreci yapılandırıp yönlendirir. Amaç başkalarının nasıl düşündüğünü, ne hissettiğini, nasıl davrandığını anlamak (empati) ve gerçek durumlara hazırlanmaktır. Kitaptaki örnek: zorba birini canlandıran öğrenci düşmanlık ve sinirlilik duygularını yaşar. Rol yapmada bireyler bir durum karşısında nasıl davranmaları gerektiğini öğrenir.\n**Dramada** (yaratıcı drama) öğrenci duruma **kendi bakış açısıyla** yaklaşır ve **doğaçlama** rol oynar; beklenmedik durumda nasıl davranacağını kendisi bulur (bağımsız rol yapma). Yaparak yaşayarak öğrenme esastır; dinleme, kendine güven, akıcı konuşma ve problem çözme gelişir. Örnekler: satıcı-müşteri, trafik kazası, yangın ya da deprem anında yapılacakların sınıfta canlandırılması.\nEmpatik düşünmeyi geliştiren teknikler arasında rol oynama ile birlikte görüş geliştirme ve konuşma halkası sayılır; konuşma halkasında oturuş daire ya da U biçimindedir ve kendini birinin yerine koyup duygu ile düşünceyi ayırt etme esastır.",
+          "tablo": {
+            "basliklar": [
+              "Ölçüt",
+              "Rol yapma (oynama)",
+              "(Yaratıcı) drama"
+            ],
+            "satirlar": [
+              [
+                "Roller",
+                "Önceden dağıtılır; başkasının rolü oynanır",
+                "Doğaçlama; kendi bakış açısıyla, bağımsız rol yapma"
+              ],
+              [
+                "Davranış",
+                "Durumda nasıl davranılması gerektiği öğrenilir",
+                "Beklenmedik durumda ne yapılacağı kendileri tarafından bulunur"
+              ],
+              [
+                "Öğretmen",
+                "Süreci yapılandırır ve yönetir",
+                "Öğrenciyi yaratıcı, doğaçlama etkinliğe yönlendirir"
+              ],
+              [
+                "Ortak",
+                "Hayal gücü, yaratıcılık, empati, sosyal etkileşim, kendini ifade",
+                "Hayal gücü, yaratıcılık, empati, sosyal etkileşim, kendini ifade"
+              ]
+            ]
+          },
+          "uyari": "Eleştirel düşünme rol yapmanın öne çıkan özelliği sayılmaz; eleştirel düşünme görüş geliştirmenin kazanımları arasındadır. Rol yapma ve drama ortak noktalar taşır; ayırıcı ifade önceden dağıtılmış roller (rol yapma) ve doğaçlama (drama)dır."
+        },
+        {
+          "baslik": "Kartopu, çember ve akvaryum: grupla tartışma biçimleri",
+          "metin": "**Kartopu**, problemin önce tek başına düşünülmesiyle başlar; sonra iki kişi, dört kişi ve sekiz kişilik gruplarda (1-2-4-8) tartışılır, tartışan grup giderek büyür ve son aşamada gruplar görüşlerini tüm sınıfa sunar.\n**Çember**, öğrencilerin bilgi ve beceri sahibi oldukları konularda konuşmaları için geliştirilmiştir: yaklaşık 15 kişilik grup büyük bir çember olur, biri başkan, biri sekreterdir; önceden hazırlanmış sorulara başkanın sağından başlayarak sırayla birer dakika cevap verilir, sekreter not alır.\n**Akvaryum (iç çember)** tartışma ve grupla çalışma becerisini geliştirir; ilgi duyulan ya da anlaşılamayan konuda etkilidir. Birinci türde iç içe iki çember kurulur: iç çember tartışır, dış çember izler, belli zamanlarda dıştakiler soru sorabilir ve yer değişimi olabilir. İkinci türde çember ortasına boş sandalye konur; yorum yapmak isteyen oturup düşüncesini söyler, dıştakiler izler ve dönüt verir; sonunda özet ve değerlendirme yapılır. Kitaba göre iç içe iki çember olduğunda akvaryum tekniği uygulanır.",
+          "tablo": {
+            "basliklar": [
+              "Teknik",
+              "Grup yapısı",
+              "Ayırt edici ifade"
+            ],
+            "satirlar": [
+              [
+                "Kartopu",
+                "Bireysel, 2, 4, 8 kişilik gruplar",
+                "1-2-4-8; grup giderek büyür; son aşamada sınıfa sunum"
+              ],
+              [
+                "Çember",
+                "Yaklaşık 15 kişi, tek büyük çember",
+                "Başkan + sekreter; sağdan başlayarak birer dakika; önceden hazırlanmış sorular"
+              ],
+              [
+                "Akvaryum",
+                "İç içe iki çember ya da boş sandalyeli çember",
+                "İç çember tartışır, dış çember izler; boş sandalye"
+              ]
+            ]
+          },
+          "uyari": "Kartopu gruplarının büyümesi, çemberin tek çember ve sıralı konuşma olması, akvaryumun ise iç/dış çember (izleyen dış grup) olması ayırt edicidir."
+        },
+        {
+          "baslik": "Workshop ve istasyon: iki farklı grup çalışması",
+          "metin": "**Workshop (çalıştay / düşünme atölyesi)** konusunda uzmanlaşmış ve deneyimli 6 ya da 8 katılımcıyı bir koordinatör yönetiminde bir araya getirir; grup sorunu anlar, çözüm yollarını birlikte üretir. Aşamalar: çalışma planı yapma, uzmanları ya da yetenekli öğrencileri çağırma, gerçeğe uygun yapay ortam hazırlama, ön araştırma, çalışmayı yürütme, kuramsal bilgi ile uygulama arasında bağ kurma ve çözüme erişme. Örnekler: öğretmenlerin ünitelendirilmiş yıllık plan hazırlaması, otomobil fabrikasında yeni ürün tasarımı için uzmanların toplanması, krizde bölge yöneticilerinin ön çalışma yapıp merkezde çözüm önerisi sunması.\n**İstasyon**, bir konuda üç, dört ya da beş aşamadan geçerek etkinlikleri tamamlayıp sürdürerek kişi ya da grupların görüş oluşturmasını sağlar. Konu belirlenir, sınıf rastgele gruplara ayrılır (kimse dışarıda kalmaz), her istasyonda bir gözlemci/istasyon şefi bulunur. Her grup bir istasyonda yaklaşık 10 dakika çalışır, süre dolunca yer değiştirir ve önceki grubun yaptıklarını yok saymayıp kaldığı yerden devam eder; her grup her istasyonda bir kez çalışınca ürünler okunur ve duvara asılır. Kalabalık sınıfta da kullanılabilir; öğrencilerin ve hedeflerin en az uygulama düzeyinde olması gerekir. Süre düdük, zil gibi araçlarla bildirilir.",
+          "tablo": {
+            "basliklar": [
+              "Ölçüt",
+              "Workshop",
+              "İstasyon"
+            ],
+            "satirlar": [
+              [
+                "Katılımcı",
+                "6 ya da 8 uzman, deneyimli kişi",
+                "Tüm sınıf; 3–5 gruba bölünür (sayı zorunlu değil)"
+              ],
+              [
+                "Yönetim",
+                "Koordinatör",
+                "Öğretmen / istasyon şefleri"
+              ],
+              [
+                "Yürütme",
+                "Tek grup bir sorunun çözümünü birlikte üretir",
+                "Gruplar istasyonlar arasında dönüp birbirinin ürününe katkı verir"
+              ],
+              [
+                "Ayırt edici",
+                "Uzmanlık, problem çözümü, rapor",
+                "Yer değiştirme (yaklaşık 10 dk), kaldığı yerden devam"
+              ]
+            ]
+          },
+          "uyari": "İstasyonun kitaptaki sıra numarası baskıdan doğrulanmamıştır; yalnızca teknik adı ve özellikleri esas alınmalıdır."
+        },
+        {
+          "baslik": "Öykü oluşturma ve tekniklerin karşılaştırması",
+          "metin": "**Öykü oluşturma**, çocukların belirlenmiş bir konuda giriş, etkinlikler ve sonuç bölümlerinden oluşan yazılı çalışma yaptığı tekniktir; yazılı ifade, yaratıcı düşünme ve hayal gücü gelişir. Konu kısa cümleler, resim, fotoğraf, karikatür, gazete haberi ya da yarım bırakılmış öykü ile sunulur; 3–5 kişilik gruplar eksikleri tamamlayıp öykü oluşturur, öyküler değerlendirilir ve panoya asılır.\nBu alt konudaki sekiz tekniği ayırt etmek için her birinin anahtar ifadesini bil: rol yapma = önceden dağıtılmış roller; drama = doğaçlama; kartopu = 1-2-4-8; workshop = uzman 6–8 kişi + koordinatör; istasyon = yer değiştiren gruplar; öykü oluşturma = yarım öykü / resim, panoya asma; çember = 15 kişi, başkan-sekreter; akvaryum = iç çember tartışır, dış çember izler.",
+          "tablo": {
+            "basliklar": [
+              "Teknik",
+              "Anahtar ifade"
+            ],
+            "satirlar": [
+              [
+                "Rol yapma",
+                "Önceden dağıtılan rol, başkasının yerine geçme, empati, duyuşsal hedef"
+              ],
+              [
+                "Drama",
+                "Doğaçlama, kendi bakış açısı, yaşayarak öğrenme"
+              ],
+              [
+                "Kartopu",
+                "Birey - 2 - 4 - 8; gruplar büyür"
+              ],
+              [
+                "Workshop",
+                "6–8 uzman, koordinatör, sorun çözümü"
+              ],
+              [
+                "İstasyon",
+                "3–5 istasyon, grup yer değiştirir, istasyon şefi"
+              ],
+              [
+                "Öykü oluşturma",
+                "Yarım öykü/resim, 3–5 kişi, yazılı çalışma, pano"
+              ],
+              [
+                "Çember",
+                "~15 kişi, başkan-sekreter, birer dakika"
+              ],
+              [
+                "Akvaryum",
+                "İç çember tartışır, dış çember izler; boş sandalye"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir öğretmen öğrencilerden kızdırıcı bir davranışa verilebilecek tepkileri düşünmelerini, dörderli gruplarda bunu doğaçlama canlandırmalarını ister. Hangi teknik?",
+          "adimlar": [
+            "Canlandırma var; rol yapma mı drama mı? Roller önceden dağıtılmış mı yoksa öğrenciler tepkiyi kendileri mi buluyor?",
+            "Tepkiyi kendileri bulup doğaçlama canlandırıyorlar; bu bağımsız rol yapmadır."
+          ],
+          "cevap": "Yaratıcı drama"
+        },
+        {
+          "soru": "Öğrencilerden biri tek başına düşünür, sonra bir arkadaşıyla, sonra dörtlü ve sekizli gruplarda tartışır. Hangi teknik?",
+          "adimlar": [
+            "Grup büyüklükleri 1-2-4-8 olarak artıyor.",
+            "Büyüyen tartışma grupları kartopu tekniğinin imzasıdır; akvaryum ve çemberde grup büyümez."
+          ],
+          "cevap": "Kartopu"
+        }
+      ],
+      "ipuclari": [
+        "Önceden dağıtılmış roller = **rol yapma**; doğaçlama, kendi bakış açısı = **drama**.",
+        "Grup 1-2-4-8 büyüyorsa **kartopu**; iç çember tartışıp dış çember izliyorsa **akvaryum**; tek büyük çember, başkan-sekreter, birer dakika = **çember**.",
+        "Uzman 6–8 kişi + koordinatör = **workshop**; gruplar etkinlikler arasında yer değiştiriyorsa **istasyon**."
+      ],
+      "yanilgilar": [
+        {
+          "id": "rol-drama-karisikligi",
+          "ad": "Rol yapmayı dramayla karıştırmak",
+          "neden": "İkisi de canlandırmaya dayanır ve empati, yaratıcılık gibi ortak kazanımları vardır.",
+          "hatirlatma": "Önceden dağıtılmış roller ve başkasının yerine geçme = rol yapma; doğaçlama ve kendi bakış açısıyla bağımsız rol = drama.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "rol-yapma",
+            "drama"
+          ]
+        },
+        {
+          "id": "kartopu-cember-akvaryum-karisikligi",
+          "ad": "Kartopu, çember ve akvaryumu birbirine karıştırmak",
+          "neden": "Üçü de tartışma ve konuşma düzenine dayanır; çember, daire kavramları benzer çağrışım yapar.",
+          "hatirlatma": "Büyüyen gruplar 1-2-4-8 = kartopu; tek çember, başkan-sekreter, sırayla birer dakika = çember; iç çember tartışır dış çember izler = akvaryum.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "kartopu",
+            "cember",
+            "akvaryum"
+          ]
+        },
+        {
+          "id": "workshop-istasyon-karisikligi",
+          "ad": "Workshop ile istasyonu karıştırmak",
+          "neden": "İkisi de grupla çalışma ve çözüm üretme içerir.",
+          "hatirlatma": "Uzman 6–8 kişi ve koordinatör = workshop; yer değiştiren gruplar ve istasyon şefi = istasyon.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "workshop",
+            "istasyon"
+          ]
+        },
+        {
+          "id": "teknik-ozellik-eslesmesi",
+          "ad": "Tekniği özelliğiyle yanlış eşleştirmek",
+          "neden": "Sıralı, grupla yürütülen ya da yazılı çalışmalar benzer göründüğü için farklı teknikler birbirinin yerine konuyor.",
+          "hatirlatma": "Her tekniğin anahtar ifadesini (yarım öykü, panoya asma, dış çember izler, roller önceden dağıtılır vb.) kullan.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "oyku-olusturma",
+            "cember",
+            "akvaryum",
+            "kartopu",
+            "istasyon"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt8-al-1",
+          "rol": "alistirma",
+          "altKavram": "drama",
+          "soru": "Derin Öğretmen elinde bir kuklayla sınıfa girer. Öğrencilerden öğretmenlerini kızdıracak bir davranışı ve öğretmenin bu davranışa vereceği tepkileri düşünmelerini ister. Dört kişilik gruplar oluşturup onlara 15 dakika zaman verir.\n\nDerin Öğretmen hangi yöntem/tekniği kullanmıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 347,
+            "pdfSayfa": 342
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 347 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Benzetim",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Örnek olay",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Gösteri",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Yaratıcı drama"
+            },
+            {
+              "metin": "İstasyon",
+              "yanilgi": "workshop-istasyon-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Öğrenciler kızdırıcı davranış ve olası tepkiyi düşünüp doğaçlama canlandırır; beklenmedik durumda ne yapacaklarını yaşayarak öğrenirler. Bu **yaratıcı drama**dır."
+          ]
+        },
+        {
+          "id": "oyt8-al-2",
+          "rol": "alistirma",
+          "altKavram": "kartopu",
+          "soru": "Öğretmen \"Gökyüzünün rengi güneşli havalarda neden mavidir?\" diye sorar. Önce her öğrenci bireysel düşünür, sonra iki öğrenci görüşlerini tartışır, ardından dörtlü gruplarda karşılaştırır, sekizli gruplarda aynı konuyu tartışıp karar verir.\n\nBu çalışmada kullanılan yöntem/teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 348,
+            "pdfSayfa": 343
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 348 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Kartopu"
+            },
+            {
+              "metin": "Çember",
+              "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+            },
+            {
+              "metin": "Görüş geliştirme",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Münazara",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Akvaryum",
+              "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Konunun bireysel, ikili, dörtlü ve sekizli (1-2-4-8) gruplarda tartışılması **kartopu** tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt8-al-3",
+          "rol": "alistirma",
+          "altKavram": "istasyon",
+          "soru": "İlköğretim 6. sınıf İngilizce dersinde Eray Öğretmen aynı hikâyeyi konu alan üç köşe kurar: ana fikir ve yardımcı fikri bulma, hikâyeyi yeniden yazma, hikâyeyi poster yapma. Gerekli materyali yerleştirir, sınıfı üç gruba ayırır ve her grubun köşelerde sırayla onar dakika çalışmasını sağlar.\n\nBu yöntem/teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 350,
+            "pdfSayfa": 345
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 350 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Konuşma halkası",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Benzetim",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "İstasyon"
+            },
+            {
+              "metin": "Köşeleme",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Örnek olay",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Gruplar farklı etkinlik istasyonlarında belirli süre çalışıp yer değiştirerek birbirinin yaptığına katkı verir; bu **istasyon** tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt8-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "workshop",
+          "soru": "Ekonomik kriz nedeniyle zor günler geçiren bir otomobil firması, satış bölgelerindeki üst düzey yöneticilere durumu duyurur. Yöneticiler kendi bölgelerinin ekonomik analizini yaparak satışa yönelik önlemlerle ilgili ön çalışma yapar. Hazırlıklar bitince genel merkezde bir araya gelip problemin çözümüne ilişkin paylaşım ve çözüm önerilerinde bulunur; sonuç rapor olarak şirket yönetim kuruluna sunulur.\n\nBu çalışma hangi yöntem/teknikle yürütülmüştür?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 349,
+            "pdfSayfa": 344
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 349 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Örnek olay",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "İstasyon",
+              "yanilgi": "workshop-istasyon-karisikligi"
+            },
+            {
+              "metin": "Workshop / Düşünme atölyesi"
+            },
+            {
+              "metin": "Sokrat semineri",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Soru - cevap",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Konuda uzman ve deneyimli kişilerin bir sorunun çözümü için ön çalışma yapıp bir araya gelerek çözüm üretmesi **workshop (düşünme atölyesi)** tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt8-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "rol-yapma",
+          "soru": "Beril Öğretmen Türkçe dersinde \"Metnin türünü dikkate alarak okur.\" ve \"Gazete ve dergi okur.\" kazanımları için \"rol oynama\" ve \"eğitsel oyun\" tekniklerini kullanmıştır.\n\nBu teknikler öğrencilerde ÖNCELİKLE hangi özelliğin gelişmesine yardımcı olur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 346,
+            "pdfSayfa": 341
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 346 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Argümantasyon",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Sentezleme",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Yansıtıcı düşünme",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Somut yaşantı kazanma"
+            },
+            {
+              "metin": "Metafor",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Rol oynama konuyu belirli bir duruma bağlı canlandırarak, eğitsel oyun konuyu zevkli ortamda yaşantılarla öğreterek öğrencilerin süreçte etkin katılıp **somut yaşantı kazanmasını** destekler."
+          ]
+        },
+        {
+          "id": "oyt8-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "rol-yapma",
+          "soru": "Rol oynama tekniğinde bireyler bir olay ya da durum karşısında nasıl davranmaları gerektiğini öğrenirler. Dramada ise bir olay ya da durum karşısında nasıl davranacaklarını kendileri bulurlar.\n\nBuna göre aşağıdakilerden hangisi rol oynama tekniğinin özelliklerinden birisi DEĞİLDİR?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT2",
+            "soruNo": 11,
+            "basiliSayfa": 377,
+            "pdfSayfa": 372
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap KT2 anahtarı (D) ile uyumlu; rol yapmanın kazanımları arasında eleştirel düşünme sayılmaz."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrenciler kendilerini ifade ederler.",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Derse ilgiyi ve katılımı artırır.",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Öğrencilerin oyun ve hareketlilik ihtiyaçlarını karşılar.",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Daha çok eleştirel düşünme becerileri kazanılır."
+            },
+            {
+              "metin": "Öğrencilerin empatik düşünme becerisini destekler.",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Rol yapma kendini ifade etme, ilgi ve katılım, oyun-hareket ihtiyacı ve empatiyi destekler. Eleştirel düşünme becerisinin kazanılması rol oynamanın özelliği olarak sayılmaz; bu seçenek özellik **değildir**."
+          ]
+        },
+        {
+          "id": "oyt8-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "drama",
+          "soru": "[Görsel: üç daireli Venn diyagramı; daireler \"Drama (doğaçlama)\", \"Rol oynama (Senaryo belli)\" ve \"Konuşma halkası\"; kesişimlerde \"Empati\" ve \"Yaratıcılık\" yazmaktadır.]\n\nDerslerinde öğretim yöntemlerini işleyen bir öğretmenin yukarıda kullandığı iki boyutlu görsel materyal aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "EOT T4",
+            "soruNo": 4,
+            "basiliSayfa": 97,
+            "pdfSayfa": 95
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Vee diyagramı",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Akış şeması",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Zihin haritası",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Yapılandırılmış grid",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Venn diyagramı"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Üç kümenin ortak ve ayrı özelliklerinin kesişen dairelerle gösterildiği görsel **Venn diyagramı**dır. İçerik de drama (doğaçlama), rol oynama (senaryo belli) ve konuşma halkasının ortak (empati, yaratıcılık) ve ayrı yönlerini karşılaştırır."
+          ]
+        },
+        {
+          "id": "oyt8-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "akvaryum",
+          "soru": "Öğretmen sınıfı iç içe iki çember biçiminde oturtur. İç çemberdekiler konuyu tartışır; dış çemberdekiler izler ve belli zamanlarda iç çemberdekilere soru sorabilir.\n\nBu çalışmada kullanılan teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 351,
+            "pdfSayfa": 346
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi"
+          },
+          "secenekler": [
+            {
+              "metin": "Çember",
+              "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+            },
+            {
+              "metin": "Kartopu",
+              "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+            },
+            {
+              "metin": "Akvaryum"
+            },
+            {
+              "metin": "Workshop",
+              "yanilgi": "workshop-istasyon-karisikligi"
+            },
+            {
+              "metin": "Görüş geliştirme",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İç çember tartışır, dış çember izler ve soru sorar; bu **akvaryum (iç çember)** tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt8-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "cember",
+          "soru": "Yaklaşık 15 kişilik bir grup büyük bir çember biçiminde oturur; biri başkan, biri sekreterdir. Üyeler, önceden hazırlanmış sorulara başkanın sağından başlayarak sırayla birer dakika cevap verir; sekreter not alır.\n\nBu çalışmada kullanılan teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 351,
+            "pdfSayfa": 346
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi"
+          },
+          "secenekler": [
+            {
+              "metin": "Akvaryum",
+              "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+            },
+            {
+              "metin": "Kartopu",
+              "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+            },
+            {
+              "metin": "İstasyon",
+              "yanilgi": "workshop-istasyon-karisikligi"
+            },
+            {
+              "metin": "Çember"
+            },
+            {
+              "metin": "Workshop",
+              "yanilgi": "workshop-istasyon-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Tek büyük çember, başkan-sekreter ve sırayla birer dakikalık konuşma **çember** tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt8-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "oyku-olusturma",
+          "soru": "Öğretmen resim, fotoğraf, karikatür ya da yarım bırakılmış bir öykü verir. 3–5 kişilik gruplar eksikleri tamamlayarak yazılı bir öykü oluşturur; öyküler değerlendirilip panoya asılır.\n\nBu çalışmada kullanılan teknik hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 350,
+            "pdfSayfa": 345
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi"
+          },
+          "secenekler": [
+            {
+              "metin": "Drama",
+              "yanilgi": "rol-drama-karisikligi"
+            },
+            {
+              "metin": "Kartopu",
+              "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+            },
+            {
+              "metin": "Öykü oluşturma"
+            },
+            {
+              "metin": "Rol yapma",
+              "yanilgi": "rol-drama-karisikligi"
+            },
+            {
+              "metin": "Akvaryum",
+              "yanilgi": "kartopu-cember-akvaryum-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Yarım öykü ya da görsel üzerinden küçük grupla yazılı öykü oluşturup panoya asma **öykü oluşturma** tekniğidir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-teknikler-3",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 9,
+      "ad": "Öğretim Teknikleri 3: Mikro Öğretim, Gösteri, Benzetim ve Sınıf Dışı Teknikler",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "Mikro öğretim, öğretmen adayının kısa bir dersi küçük grup önünde verip kayda aldığı, izleyip değerlendirdiği ve düzelterek tekrarladığı laboratuvar tekniğidir.\nGösteri, bir işin nasıl yapıldığını göze ve kulağa birlikte hitap ederek göstermektir; benzetim ise riskli ya da pahalı durumları gerçeğe benzer yapay ortamda denetimli biçimde yaşatır.\nSınıf dışı teknikler gezi, gözlem ve inceleme, görüşme, uzman daveti (kollegyum), sergi ve ödevdir; gezi ilk elden somut yaşantı sağlar, ödevin en önemli amacı pekiştirme ve alıştırmadır.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "351-354",
+          "pdfSayfa": "346-349"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "368-370",
+          "pdfSayfa": "363-365"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "mikro-ogretim",
+          "ad": "Mikro öğretim",
+          "tanim": "Küçültülmüş ve yoğunlaştırılmış, 5–20 dakikalık, 4–5 kişilik grupla yürütülen laboratuvar öğretim tekniğidir. Ders kamera, video ya da teyple kaydedilir; birlikte izlenip değerlendirilir, dönüt ışığında yeniden düzenlenip tekrarlanır. Psikomotor becerilerin kazandırılmasında etkilidir.",
+          "karisir": [
+            "benzetim"
+          ]
+        },
+        {
+          "id": "gosteri",
+          "ad": "Gösteri (demonstrasyon)",
+          "tanim": "Bir işin nasıl yapıldığını ya da bir aracın nasıl çalıştığını göze ve kulağa aynı anda hitap ederek göstermek için başvurulan tekniktir. Amaç açıklanır, ortam önceden hazırlanır ve tüm öğrencilerin izleyebilmesi sağlanır; öğretmen göstererek anlatır.",
+          "karisir": [
+            "benzetim"
+          ]
+        },
+        {
+          "id": "benzetim",
+          "ad": "Benzetim (simülasyon)",
+          "tanim": "Bir olay, durum ya da etkinliğin gerçeğe benzer yapay ortamda (bilgisayar yazılımı, model, maket, benzetilmiş ortam) yaşatıldığı tekniktir. Gerçek uygulaması tehlikeli ya da maliyetli olduğunda veya gerçek duruma gidilemediğinde kullanılır; anında dönüt ve istenen düzeye kadar tekrar olanağı sağlar.",
+          "karisir": [
+            "gosteri",
+            "mikro-ogretim"
+          ]
+        },
+        {
+          "id": "gezi-gozlem",
+          "ad": "Gezi ile gözlem ve inceleme",
+          "tanim": "Gezi, konuları doğal ortamında görmek ve okul–yaşam bağını kurmak için yapılan planlı ziyarettir; en önemli faydası ilk elden somut yaşantıdır. Gözlem ve inceleme, olay ve nesnelerin bir plan dahilinde izlenip veri toplanmasıdır; not, fotoğraf ve ses kaydı tutulur, sonuçlar raporlaştırılır. İkisinde de katılımda gönüllülük esası aranmaz.",
+          "karisir": [
+            "gorusme-uzman-daveti"
+          ]
+        },
+        {
+          "id": "gorusme-uzman-daveti",
+          "ad": "Görüşme (mülakat) ve uzman daveti (kollegyum)",
+          "tanim": "Görüşmede bilgi uzman kişilerden alınır; uzman sınıfa getirilebilir ya da ziyaret edilebilir. Uzman daveti (kollegyum) ise uzmanın sınıfa konuk olarak çağrılıp konuyu anlatmasıdır; konu birinci veri kaynağından, gerekirse soru–cevapla incelenir.",
+          "karisir": [
+            "gezi-gozlem",
+            "sergi"
+          ]
+        },
+        {
+          "id": "sergi",
+          "ad": "Sergi",
+          "tanim": "Öğrencilerin öğrenme sürecinde ürettikleri ürünlerin (resim, şiir, model, heykel vb.) başkalarına sunulduğu, değerlendirildiği ve paylaşıldığı tekniktir; genelde dönem ya da yıl sonunda yapılır ve görme yoluyla öğrenme sağlar. Yaratıcılık, üretkenlik, estetik ve yöneticilik becerilerini geliştirir.",
+          "karisir": [
+            "gezi-gozlem"
+          ]
+        },
+        {
+          "id": "odev",
+          "ad": "Ödev",
+          "tanim": "Öğrencinin sınıf dışında yaptığı ek öğrenme etkinliğidir; yeni konuya hazırlama, öğrenmeyi kolaylaştırma ve işlenen konuyu pekiştirme, alıştırma amacıyla verilir. En önemli amacı pekiştirme ve alıştırma olanağı sağlamasıdır; eğitsel değer taşımalı, ödevini yapmayana ceza verilmemelidir.",
+          "karisir": [
+            "gezi-gozlem"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Mikro öğretim: kayıt, izleme, düzeltme ve tekrar",
+          "metin": "Mikro öğretim, öğrencinin (öğretmen adayının) kısa süreli bir davranışının gözlenip **kayda alındığı**, hataların belirtildiği ve davranış belirli bir yeterlik düzeyine gelene kadar tekrar ettirildiği bir tekniktir. Normal öğretimin karmaşıklığı süre, öğrenci sayısı ve konu bakımından küçültülür; bu yüzden **laboratuvar öğretim yöntemi** sayılır. Hizmet öncesi, hizmet içi ve sonrasında kullanılır; öğretmen adaylarının mesleğin rol ve davranışlarını kazanmasına katkısı büyüktür.\nUygulama 4–5 kişilik küçük grupla yapılır ve dersler kısadır (5–20 dk). Öğrenci kendi performansını görsel ya da sözel kayıtla izleyip eksiklerini kendisi ve izleyenlerle birlikte görür.\nBasamaklar kitaptaki sırayla: ders planı yapılır; kritik hedef-davranışlar belirlenir; yapay ortam hazırlanır; konu sunulur; sunu kamera/video/teyple kaydedilir; ders sonrası birlikte izlenir, tartışılır ve değerlendirilir; dönüt ışığında ders yeniden düzenlenir; sunu tekrarlanıp yeniden kaydedilir; son değerlendirme yapılır.",
+          "tablo": {
+            "basliklar": [
+              "Sıra",
+              "Mikro öğretim basamağı"
+            ],
+            "satirlar": [
+              [
+                "1",
+                "Ders planının hazırlanması (kritik hedef-davranışların belirlenmesi, yapay ortam)"
+              ],
+              [
+                "2",
+                "Dersin işlenmesi ve kayda alınması"
+              ],
+              [
+                "3",
+                "Kayıtların izlenmesi"
+              ],
+              [
+                "4",
+                "Dersin grupça tartışılıp değerlendirilmesi"
+              ],
+              [
+                "5",
+                "Dönüte göre dersin yeniden düzenlenip tekrarlanması (yeniden kayıt, son değerlendirme)"
+              ]
+            ]
+          },
+          "uyari": "Mikro öğretimde en önemli öge etkinliğin kayıt altına alınmasıdır; çünkü dönüt kayıt üzerinden verilir. Kayıt ders işlendikten sonra izlenir, izleme ve değerlendirme yeniden düzenlemeden önce gelir."
+        },
+        {
+          "baslik": "Gösteri ve benzetim: göstermek ile gerçeğe benzer ortamda yaşatmak",
+          "metin": "**Gösteri (demonstrasyon)** bir işin nasıl yapıldığını ya da aracın nasıl çalıştığını göstermek, ilgi uyandırmak ve beceri öğretmek için kullanılır. Hem göze hem kulağa hitap ettiği için yazılı ve sözel öğretimden etkilidir; konuyu araç-gereç ve maketlerle somutlaştırır (örneğin gece-gündüzü gösteren güneş ve dünya maketi). Amacı açıklanır, ortam önceden ve basitten karmaşığa doğru hazırlanır, tüm öğrencilerin izleyebilmesi sağlanır; öğretmen göstererek anlatır (göster-anlat).\n**Benzetim (simülasyon)** ise olay ya da durumu gerçeğe benzer **yapay ortamda** (bilgisayar simülasyonu, model, maket, benzetilmiş ortam) yaşatır. Gerçek uygulaması **tehlikeli veya maliyetli** olduğunda ya da gerçek duruma gidilemediğinde kullanılır. Örnekler: pilotun uçuş öncesi yapay koşulda eğitimi, astronot eğitimi, tehlikeli deneyin bilgisayarda yapılması, tıp öğrencisinin kadavra üzerinde çalışması, öğretmen adayının örnek ders anlatımı. Avantajları: risk azalır, mal ve can güvenliği artar, maliyet düşer, anında dönüt alınır, öğrenci aktif olup sorumluluk alır, istenen düzeye gelinceye kadar tekrar yapılabilir.\nBenzetimin başarısı öğretmenin anında dönüt, düzeltme ve pekiştireç vermesine, ortamın gerçeği temsil etmesine ve ürün ile sürecin birlikte değerlendirilmesine bağlıdır.",
+          "tablo": {
+            "basliklar": [
+              "Teknik",
+              "Ayırt edici ifade"
+            ],
+            "satirlar": [
+              [
+                "Gösteri",
+                "Bir işin nasıl yapıldığı gösterilir; göze ve kulağa birlikte hitap; göster-anlat; beceri öğretimi"
+              ],
+              [
+                "Benzetim",
+                "Gerçeğe benzer yapay ortam; tehlikeli veya maliyetli durum; ilk deneme gerçek ortamda riskli; anında dönüt"
+              ],
+              [
+                "Mikro öğretim",
+                "Küçük grup, kısa ders, kayıt, izleme, düzeltme ve tekrar"
+              ]
+            ]
+          },
+          "uyari": "Kitabın benzetim örnek sorusunun çözümünde teknik adı 'similasyon' diye yazılmıştır; doğrusu simülasyondur. Ayrıca kitap simülasyonu ilk denemenin gerçek ortamda riskli olduğu durumlara bağlar; gösteri bu riske dayanmaz."
+        },
+        {
+          "baslik": "Gezi, gözlem ve inceleme, görüşme, uzman daveti",
+          "metin": "**Gezi**, konuları doğal ortamında görmek ve okul ile yaşam arasında bağ kurmak için yapılan planlı ziyarettir; **en önemli faydası ilk elden somut öğrenme yaşantısı sağlamasıdır**. Konunun başında ya da sonunda uygulanabilir. Kurumdan ve okul müdürlüğünden izin alınır, program öğrencilerle birlikte planlanır, uyulacak kurallar belirlenir, sonuçlar sınıfta tartışılıp raporlaştırılır. **Gezide gönüllülük esası aranmaz**; tüm öğrencilerin gözlem yapması sağlanır.\n**Gözlem ve inceleme**, olay, nesne ve insanların bir plan ve koşullar dahilinde izlenmesidir; öğrencinin araştırma eğilimini ortaya koyar, birçok duyuyu devreye sokarak kalıcı bilgi sağlar. Neyin gözleneceği önceden bilinir; not tutma, fotoğraf ve ses kaydı yapılır, sonuçlar raporlaştırılır. Sınırlılıkları izin ve prosedür güçlüğü, riskli yerler, öğrencileri kontrol zorluğu ile ekonomik ve zaman sorunudur. Örneğin bir binanın yapımını temelinden bitişine planlı izleyip not tutmak, fotoğraf çekmek ve rapor yazmak gözlem tekniğidir. Derslik dışı öğretimi etkili yapmak için hedefi önceden bildirme, gözlem formu oluşturma, beklentileri yönergeyle açıklama ve öğrenilenleri pekiştirme uygulanır; katılımı gönüllülüğe bırakmak önerilmez.\n**Görüşme (mülakat)**, bilginin uzman kişilerden alınmasıdır; uzman sınıfa getirilebilir ya da görüşme ziyareti yapılabilir. **Uzman daveti (kollegyum)** ise uzmanın sınıfa konuk olarak çağrılıp konuyu anlatmasıdır; konu **birinci veri kaynağından**, ilgi çekici biçimde ve gerekirse soru–cevapla incelenir (örneğin böbrek konusunda sınıfa dahiliye uzmanı çağırmak).",
+          "tablo": {
+            "basliklar": [
+              "Teknik",
+              "Ayırt edici ifade"
+            ],
+            "satirlar": [
+              [
+                "Gezi",
+                "Planlı ziyaret; ilk elden somut yaşantı; okul–yaşam bağı"
+              ],
+              [
+                "Gözlem ve inceleme",
+                "Plan dahilinde izleme; not, fotoğraf, ses kaydı; rapor"
+              ],
+              [
+                "Görüşme (mülakat)",
+                "Bilgi uzmandan alınır; uzman sınıfa getirilebilir ya da ziyaret edilir"
+              ],
+              [
+                "Uzman daveti (kollegyum)",
+                "Uzman sınıfa konuk olur; birinci veri kaynağı"
+              ]
+            ]
+          },
+          "uyari": "Gezi ve gözlemde 'gönüllülük' ilkesi yoktur; izin ve kurallar önceden belirlenir ve tüm öğrencilerin katılımı hedeflenir."
+        },
+        {
+          "baslik": "Sergi ve ödev",
+          "metin": "**Sergi**, öğrencilerin öğrenme sürecinde ürettikleri ürünlerin (resim, şiir, model, heykel vb.) izleyicilere sunulup değerlendirildiği tekniktir; sınıf sergisi, fuar, şiir-kitap-resim sergisi biçiminde yapılır. Genelde dönem ya da yıl sonunda uygulanır, görme yoluyla öğrenme sağlar, yaparak-yaşayarak öğrenmeyi ve planlı iş yapma alışkanlığını destekler; yaratıcılık, üretkenlik, estetik, artistik ve yöneticilik becerilerini geliştirir. Dönem boyunca ortaya konan ürünleri okuldaki diğer bireylerle paylaşmak isteyen öğretmenin ilk başvuracağı teknik sergidir. İyi plan, kapsamlı hazırlık, tüm öğrencilerin katılımını sağlayacak organizasyon, zaman ve emek ister.\n**Ödev**, öğrencinin sınıf dışında yaptığı ek öğrenme etkinliğidir. Yeni konuya hazırlamak, konuyu birlikte işlemek, öğrenmeyi kolaylaştırmak, işlenen konuları pekiştirmek ve alıştırma yaptırmak için verilir; **en önemli amacı pekiştirme ve alıştırma olanağı sağlamasıdır**. Kazanımlara uygun, öğrenci düzeyine ve gelişimine uygun, açık, net ve normal sürede yapılabilir olmalı; öğretmen önce eğitsel değerine bakmalıdır. Bireysel ya da grupla yapılabilir. Ödevini yapmayana ceza verilmez, yapabileceği yeni bir ödev verilir; yönlendirme ve anında dönüt verilir. 'Boş zamanları değerlendirmek' ödevin amaçları arasında sayılmaz.",
+          "uyari": "Sergi ürünlerin sunulması, gezi ve gözlem ise gerçek ortamdan veri toplamadır; ürün paylaşımı = sergi, birincil kaynak olarak uzman = uzman daveti (kollegyum)."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir öğretmen adayı 10 dakikalık dersini 5 kişilik grup önünde anlatıyor, ders videoya alınıyor, sonra grup kaydı izleyip tartışıyor. Adayın düzeltilmiş dersi yeniden anlatması beklenir mi ve bu hangi tekniktir?",
+          "adimlar": [
+            "Küçük grup, kısa süre ve kayıt var; bu özellikler mikro öğretimi gösterir.",
+            "Kayıt izlenip değerlendirildikten sonra dönüte göre ders yeniden düzenlenir ve tekrarlanır."
+          ],
+          "cevap": "Mikro öğretim; ders dönüte göre yeniden düzenlenip tekrarlanır."
+        },
+        {
+          "soru": "Bir öğretmen yangın anında davranışı, gerçek ateş yakmadan sınıfta yapay bir senaryoyla öğretiyor. Hangi teknik kullanılmıştır?",
+          "adimlar": [
+            "Gerçek durum tehlikeli ve ilk deneme riskli.",
+            "Gerçeğe benzer yapay ortam kurulduğuna göre bu gösteri değil benzetimdir."
+          ],
+          "cevap": "Benzetim (simülasyon)"
+        }
+      ],
+      "ipuclari": [
+        "Soru kökünde 'kamera/video kaydı, izleme, düzeltme, tekrar, 4–5 kişi' geçiyorsa mikro öğretimdir; 'tehlikeli ya da maliyetli, gerçeğe benzer yapay ortam' geçiyorsa benzetimdir; 'bir işin nasıl yapıldığını göstermek' gösteridir.",
+        "Sınıf dışı tekniklerde ayırt edici ifade: gezi = ilk elden somut yaşantı; gözlem = plan, not, fotoğraf, rapor; uzman daveti = birinci veri kaynağı; sergi = ürün paylaşımı; ödev = pekiştirme ve alıştırma.",
+        "Gezi ve gözlemde gönüllülük esası aranmaz; ödevini yapmayana ceza verilmez."
+      ],
+      "yanilgilar": [
+        {
+          "id": "mikro-basamak-sirasi",
+          "ad": "Mikro öğretim basamaklarının sırasını karıştırmak",
+          "neden": "Plan, ders, kayıt, izleme, değerlendirme ve yeniden düzenleme adımları birbirine yakın göründüğü için izleme-değerlendirme adımı yanlış yere konuyor.",
+          "hatirlatma": "Sıra: plan, dersi işleme ve kaydetme, kaydı izleme, grupça değerlendirme, yeniden düzenleyip tekrarlama.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "mikro-ogretim"
+          ]
+        },
+        {
+          "id": "mikro-ogeleri-karisikligi",
+          "ad": "Mikro öğretimde kayıt yerine genel ders hazırlığı ögelerini öne çıkarmak",
+          "neden": "Prova, ön bilgi yoklama ve iyi ilişkiler her derste yararlıdır; ama mikro öğretimi ayıran özellik değildir.",
+          "hatirlatma": "Mikro öğretimde belirleyici olan ders kaydının alınıp izlenerek dönüt verilmesidir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "mikro-ogretim"
+          ]
+        },
+        {
+          "id": "benzetim-gosteri-karisikligi",
+          "ad": "Benzetim, gösteri ve diğer etkinlik tekniklerini birbirine karıştırmak",
+          "neden": "Hepsi uygulamaya dayalıdır ve gösteri, rol oynama, eğitsel oyun, bilgisayar destekli etkinlik benzer görünür.",
+          "hatirlatma": "Gerçeğe benzer yapay ortam + tehlike/maliyet = benzetim; bir işin nasıl yapıldığını göstermek = gösteri; kayıt, izleme ve tekrar = mikro öğretim.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "benzetim",
+            "gosteri",
+            "mikro-ogretim"
+          ]
+        },
+        {
+          "id": "sinif-disi-teknik-karisikligi",
+          "ad": "Sınıf dışı teknikleri (gözlem, görüşme, uzman daveti, sergi) birbirine karıştırmak",
+          "neden": "Hepsi sınıf dışı ya da birincil kaynağa yönelik olduğu için ayırt edici ifadeler gözden kaçıyor.",
+          "hatirlatma": "Planlı izleme, not ve rapor = gözlem; uzmanın sınıfa konuk olması = uzman daveti; ürünlerin sunulması = sergi; bilgiyi uzmandan alma = görüşme.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "gezi-gozlem",
+            "gorusme-uzman-daveti",
+            "sergi"
+          ]
+        },
+        {
+          "id": "gezi-ilke-yanilgisi",
+          "ad": "Gezi ve gözlemde gönüllülük esasını uygun sanmak",
+          "neden": "Katılımı isteğe bağlı bırakmak öğrenci merkezli göründüğü için doğru sanılıyor.",
+          "hatirlatma": "Hedefi bildirme, gözlem formu, yönerge ve sınıf dışında pekiştirme önerilir; gönüllülük esası aranmaz, tüm öğrencilerin katılımı desteklenir.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "gezi-gozlem"
+          ]
+        },
+        {
+          "id": "odev-amaci-yanilgisi",
+          "ad": "Ödevin amacını boş zaman değerlendirme ile karıştırmak",
+          "neden": "Ödev sınıf dışında yapıldığı için amacı da serbest zamanla ilişkilendiriliyor.",
+          "hatirlatma": "Ödev yeni konuya hazırlık, konuyu birlikte işleme, pekiştirme, alıştırma ve kalıcı öğrenmeyi destekler; boş zamanı değerlendirmek amacı değildir.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "odev"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt9-al-1",
+          "rol": "alistirma",
+          "altKavram": "mikro-ogretim",
+          "soru": "Mikro öğretim tekniğinin kullanıldığı sınıfta Meral sınıf arkadaşlarına örnek ders anlatacaktır.\n\nAşağıdakilerden hangisi Meral'in mikro öğretim uygulamasında EN FAZLA öneme sahiptir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Ö1",
+            "soruNo": 1,
+            "basiliSayfa": 352,
+            "pdfSayfa": 347
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitabın örnek soru çözümüyle (basılı 352) uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Kendi öğretimini değerlendirmeyi planlama",
+              "yanilgi": "mikro-ogeleri-karisikligi"
+            },
+            {
+              "metin": "Sınıf arkadaşlarıyla iyi ilişkiler kurma",
+              "yanilgi": "mikro-ogeleri-karisikligi"
+            },
+            {
+              "metin": "Örnek ders anlatımının görüntülü kayıt edilmesini sağlama"
+            },
+            {
+              "metin": "Dersten önce sunumun provasını yapma",
+              "yanilgi": "mikro-ogeleri-karisikligi"
+            },
+            {
+              "metin": "Önbilgilerin yoklanmasını sağlama",
+              "yanilgi": "mikro-ogeleri-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Mikro öğretimde davranış kayıt altına alınıp öğrenciye dönüt verilir; bu yüzden en önemli durum etkinliğin görüntülü olarak kaydedilmesidir."
+          ]
+        },
+        {
+          "id": "oyt9-al-2",
+          "rol": "alistirma",
+          "altKavram": "benzetim",
+          "soru": "Öğrencinin ilk denemeyi gerçek ortamda yapması halinde riskler olduğunda ve öğrenciye temel becerileri kazandırmak amacıyla kullanılan bir yöntemdir. Öğretmenin anında dönüt, düzeltme ve pekiştireç vermesi, ortamın gerçeği temsil etmesi, ürünün ve sürecin değerlendirilmesi başarıyla uygulanmasında önemlidir.\n\nBu yöntem/teknik aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Ö3",
+            "soruNo": 3,
+            "basiliSayfa": 354,
+            "pdfSayfa": 349
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitabın örnek soru çözümüyle (basılı 354) uyumlu; çözümdeki 'similasyon' yazımı baskı hatasıdır, anahtar değişmedi."
+          },
+          "secenekler": [
+            {
+              "metin": "Rol oynama",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Eğitsel oyun",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Gösterip yaptırma",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Benzetim"
+            },
+            {
+              "metin": "Kartopu",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Gerçeğe benzeyen yapay ortamda, ilk denemenin riskli olduğu durumlarda anında dönüt, düzeltme ve pekiştireçle beceri kazandıran teknik **benzetim (simülasyon)** tekniğidir."
+          ]
+        },
+        {
+          "id": "oyt9-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "mikro-ogretim",
+          "soru": "Mikro öğretimde;\n\nI. dersin video kayıtlarının izlenmesi,\nII. dersin tekrar hazırlanıp işlenmesi,\nIII. ders planının hazırlanması,\nIV. dersin değerlendirilmesinin grup tarafından yapılması,\nV. dersin işlenmesi ve videoya kaydedilmesi\n\nbasamakları hangi sırayla uygulanır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Ö2",
+            "soruNo": 2,
+            "basiliSayfa": 352,
+            "pdfSayfa": 347
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitabın örnek soru anahtarı (III-V-I-IV-II) basılı 352'deki basamak sırasıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "I, III, IV, II, V",
+              "yanilgi": "mikro-basamak-sirasi"
+            },
+            {
+              "metin": "III, IV, V, I, II",
+              "yanilgi": "mikro-basamak-sirasi"
+            },
+            {
+              "metin": "III, V, I, IV, II"
+            },
+            {
+              "metin": "IV, III, V, I, II",
+              "yanilgi": "mikro-basamak-sirasi"
+            },
+            {
+              "metin": "V, IV, II, I, III",
+              "yanilgi": "mikro-basamak-sirasi"
+            }
+          ],
+          "dogru": 2,
+          "siralamaSabit": true,
+          "cozum": [
+            "Önce ders planı hazırlanır, sonra ders işlenip videoya kaydedilir, kayıtlar izlenir, grup dersi değerlendirir ve en son ders dönüte göre yeniden hazırlanıp işlenir: planlama, işleme ve kayıt, izleme, grupça değerlendirme, yeniden işleme."
+          ]
+        },
+        {
+          "id": "oyt9-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "mikro-ogretim",
+          "soru": "I. Ders planının hazırlanması\nII. Hazırlanan plana göre etkinliği gerçekleştirme\nIII. Etkinliğin kaydedilmesi\nIV. ................................\nV. Etkinliğin yeniden düzenlenmesi ve tekrarı\n\nYukarıda verilen mikro öğretim uygulama aşamalarında boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 7,
+            "basiliSayfa": 372,
+            "pdfSayfa": 367
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap şeridi iki okumada aynı (C); basılı 352'deki mikro öğretim basamaklarıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Farklı yöntem ve tekniklerin kullanılması",
+              "yanilgi": "mikro-basamak-sirasi"
+            },
+            {
+              "metin": "Öğretmen beklentilerinin belirlenmesi",
+              "yanilgi": "mikro-basamak-sirasi"
+            },
+            {
+              "metin": "Etkinliğin izlenip, değerlendirilmesi"
+            },
+            {
+              "metin": "Hedef ve davranışların belirlenmesi",
+              "yanilgi": "mikro-basamak-sirasi"
+            },
+            {
+              "metin": "Dersin konusuyla ilgili ipuçlarına yer verme",
+              "yanilgi": "mikro-basamak-sirasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kayıttan sonra ders birlikte izlenir, tartışılır ve değerlendirilir; dönüt ışığında etkinlik yeniden düzenlenip tekrarlanır. Boşluğa **etkinliğin izlenip değerlendirilmesi** gelir."
+          ]
+        },
+        {
+          "id": "oyt9-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "odev",
+          "soru": "Aşağıdakilerden hangisi öğretme-öğrenme süreçlerinde kullanılan ödevlerin kullanım amaçlarından biri DEĞİLDİR?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 10,
+            "basiliSayfa": 372,
+            "pdfSayfa": 367
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap şeridi iki okumada aynı (B); basılı 370 ödev amaçlarıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yeni öğrenilecek konulara hazırlık yapmak",
+              "yanilgi": "odev-amaci-yanilgisi"
+            },
+            {
+              "metin": "Boş zamanları etkili değerlendirmek"
+            },
+            {
+              "metin": "Öğrenilenleri pekiştirmek",
+              "yanilgi": "odev-amaci-yanilgisi"
+            },
+            {
+              "metin": "Konularla ilgili alıştırma yapılmasını sağlamak",
+              "yanilgi": "odev-amaci-yanilgisi"
+            },
+            {
+              "metin": "Kalıcı öğrenmeleri desteklemek",
+              "yanilgi": "odev-amaci-yanilgisi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Ödev yeni konuya hazırlık, pekiştirme, alıştırma ve kalıcı öğrenmeyi desteklemek için verilir; boş zamanı değerlendirmek ödevin amacı değildir."
+          ]
+        },
+        {
+          "id": "oyt9-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "gezi-gozlem",
+          "soru": "Mühendislik-Mimarlık bölümündeki bir öğretim üyesi öğrencilerinden, yeni yapılacak bir binanın temelinden bitimine kadar geçen süredeki gelişimini planlı biçimde izleyerek not tutmalarını, fotoğraflarını çekerek konuyu görselleştirmelerini ve bina bittikten sonra elde ettikleri verileri raporlaştırmalarını istemiştir.\n\nÖğretim üyesinin bu etkinlikte kullandığı SINIF DIŞI öğretim tekniği aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT1",
+            "soruNo": 16,
+            "basiliSayfa": 373,
+            "pdfSayfa": 368
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap şeridi iki okumada aynı (D); basılı 368-369 gözlem ve inceleme anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Görüşme",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Sergi",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Ekiple öğretim",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Gözlem"
+            },
+            {
+              "metin": "Kollegyum",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Olayı planlı biçimde izleme, not tutma, fotoğraf çekme ve verileri raporlaştırma **gözlem ve inceleme** tekniğinin özellikleridir."
+          ]
+        },
+        {
+          "id": "oyt9-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "gezi-gozlem",
+          "soru": "Derslik dışı öğretim yöntemleri genel olarak millî parklar, hayvanat bahçeleri, müzeler ve sergilere yapılan geziler ve gözlemler olarak tanımlanabilir.\n\nDerslik dışı öğretim yöntemlerinin etkili hâle getirilmesi amacıyla aşağıdaki uygulamalardan hangisi önerilmez?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Ö4",
+            "soruNo": 4,
+            "basiliSayfa": 369,
+            "pdfSayfa": 364
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitabın örnek soru çözümüyle (basılı 369) uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Uygulama öncesi öğrencileri hedeften haberdar etme",
+              "yanilgi": "gezi-ilke-yanilgisi"
+            },
+            {
+              "metin": "Öğrenciler için gözlem formları oluşturma",
+              "yanilgi": "gezi-ilke-yanilgisi"
+            },
+            {
+              "metin": "Katılımı gönüllülük esasına dayandırma"
+            },
+            {
+              "metin": "Öğrencilerden beklenenleri yönergelerle açıklama",
+              "yanilgi": "gezi-ilke-yanilgisi"
+            },
+            {
+              "metin": "Öğrenilenleri sınıf dışı bir ortamda pekiştirme",
+              "yanilgi": "gezi-ilke-yanilgisi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Gezi ve gözlemde hedefi bildirme, gözlem formu, yönerge ve pekiştirme etkilidir; gönüllülük esası aranmaz, tüm öğrencilerin katılımı desteklenir."
+          ]
+        },
+        {
+          "id": "oyt9-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "sergi",
+          "soru": "4. sınıf teknoloji ve tasarım dersinde öğrencilerin bir dönem boyunca ortaya koydukları ürünlerin okuldaki diğer bireylerle paylaşılmasını isteyen bir öğretmenin kullanabileceği ÖNCELİKLİ öğretim yöntem ve tekniği aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 12,
+            "basiliSayfa": 381,
+            "pdfSayfa": 376
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap şeridi iki okumada aynı (C); basılı 369-370 sergi anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Gezi",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Gözlem",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Sergi"
+            },
+            {
+              "metin": "Proje",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Görüşme",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Öğrencilerin ürettiği ürünlerin başkalarına sunulup paylaşıldığı teknik **sergidir**."
+          ]
+        },
+        {
+          "id": "oyt9-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "gorusme-uzman-daveti",
+          "soru": "Fen bilgisi dersi öğretmeninin \"Böbrek ve Görevleri\" konusunda sınıfa bir dahiliye uzmanını çağırıp bilgi vermesini sağlamasındaki TEMEL amaç aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 13,
+            "basiliSayfa": 381,
+            "pdfSayfa": 376
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap cevap şeridi iki okumada aynı (D); basılı 369 uzman daveti (kollegyum) anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Dersi sıkıcılıktan kurtarmak",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Farklı bir kişinin dersi işlemesini sağlamak",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Öğrencilerin daha çok soru sormalarına yardımcı olmak",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            },
+            {
+              "metin": "Birincil bilgi kaynaklarından bilgi edinmek"
+            },
+            {
+              "metin": "Kanunun anlamlı bir bütün halinde sunulmasını sağlamak",
+              "yanilgi": "sinif-disi-teknik-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Uzmanın sınıfa konuk olarak çağrılmasında (kollegyum) konu **birinci veri kaynağından** incelenir; temel amaç birincil bilgi kaynağından bilgi edinmektir."
+          ]
+        },
+        {
+          "id": "oyt9-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "benzetim",
+          "soru": "Bilgisayar destekli öğretim uygulamaları, günümüzde bilgisayarın eğitim sisteminde sıkça kullanılmasından dolayı büyük önem kazanmıştır. Bu doğrultuda, öğretmenler bilgisayar destekli öğretimi pek çok amaç için kullanmaktadır.\n\nAşağıdakilerden hangisi bilgisayarın bir simülasyon etkinliği için kullanıldığını gösterir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "EOT T5",
+            "soruNo": 10,
+            "basiliSayfa": 102,
+            "pdfSayfa": 100
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Konuyu işledikten sonra tekrar ve alıştırma yapmak için bilgisayardan yararlanması",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Özel öğretmen yerine geçecek bilgisayar programlarından destek sağlanarak bilginin öğretilmesi",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Öğrenilecek konuların daha zevkli hâle getirilmesi amacıyla etkinliklerin düzenlenmesi",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Bilimsel süreç basamaklarının bilgisayardan işlenerek çözüm yolu aranması",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Öğrencilerinin yaşamlarını tehdit edici bir durum olduğunda bilgisayar kullanması"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Benzetim, gerçek uygulaması tehlikeli ya da maliyetli durumların yapay ortamda, riski azaltarak yaşatılmasıdır; yaşamı tehdit eden bir durumda bilgisayardan yararlanmak simülasyon kullanımıdır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-dusunme-teknikleri",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 10,
+      "ad": "Düşünme Teknikleri: Altı Şapkalı ve Altı Ayakkabılı Düşünme, Zihin ve Kavram Haritaları",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "Edward de Bono'nun lateral düşünme yaklaşımında iki teknik vardır: altı şapkalı düşünme (düşünce, duygu ve bilgilerin paylaşımı; bireye \"nasıl düşüneceği\" öğretilir) ve altı uygulama ayakkabısı (uygulamaların paylaşımı).\nŞapkalar renk–işlev eşleşmesiyle ezberlenir: beyaz yansız veri, kırmızı duygu, siyah olumsuzluk, sarı iyimserlik, yeşil yenilik, mavi çok yönlü süreç değerlendirmesi.\nGlobal düşünme yaklaşımında öğrenilecek bilgi haritalaştırılır: Buzan'ın zihin haritası çağrışımlarla, Novak'ın kavram haritası kavramları ve aralarındaki ilişkileri oklarla gösterir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "354-360",
+          "pdfSayfa": "349-355"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "lateral-dusunme",
+          "ad": "Lateral düşünme yaklaşımı (de Bono)",
+          "tanim": "Yaratıcı düşünmeyi bir beceri olarak geliştirmek için düşüncenin sistematikleştirildiği yaklaşımdır. İki tekniği vardır: altı şapkalı düşünme ve altı uygulama ayakkabısı.",
+          "karisir": [
+            "global-dusunme"
+          ]
+        },
+        {
+          "id": "alti-sapka",
+          "ad": "Altı şapkalı düşünme",
+          "tanim": "Farklı renkte altı şapkanın simgelediği bakışlarla bir konuyu sırayla ele alan grup tartışması tekniğidir. Düşünme öğretiminde kullanılır; bireye nasıl düşüneceğini öğretir, çok yönlü ve eleştirel düşünmeyi, yaratıcılığı, empatiyi geliştirir.",
+          "karisir": [
+            "alti-ayakkabi"
+          ]
+        },
+        {
+          "id": "alti-ayakkabi",
+          "ad": "Altı uygulama ayakkabısı",
+          "tanim": "Farklı durumlarda nasıl davranılacağını (uygulamaların paylaşımını) öğreten, altı renkli ayakkabıya dayalı tekniktir. Bir durumda çoğu kez en az iki uygulama gerekir; bu yüzden ayağa iki farklı ayakkabı giydirilebilir.",
+          "karisir": [
+            "alti-sapka"
+          ]
+        },
+        {
+          "id": "global-dusunme",
+          "ad": "Global düşünme yaklaşımı",
+          "tanim": "Öğrenmeyi kolaylaştırmak için öğrenilecek bilgilerin haritalaştırıldığı yaklaşımdır; iki harita türü vardır: zihin haritaları ve kavram haritaları.",
+          "karisir": [
+            "lateral-dusunme"
+          ]
+        },
+        {
+          "id": "zihin-haritasi",
+          "ad": "Zihin haritası (Buzan)",
+          "tanim": "Bir kavramın beyinde çağrıştırdığı her şeyin hayal edilip ilişkilendirildiği, merkezden dallanan renkli ve görsel imgeli düzenleme aracıdır. Sıra: kavramı belirle, hayal gücünü kullanıp hayalleri yaz, ilişkileri belirle ve yaz.",
+          "karisir": [
+            "kavram-haritasi"
+          ]
+        },
+        {
+          "id": "kavram-haritasi",
+          "ad": "Kavram haritası (Novak)",
+          "tanim": "Ana kavramın çember veya kutucuk içine yazıldığı, diğer önemli kavramların yeni çember/kutucuklara yazılıp aralarındaki ilişkilerin oklarla bağlanarak ok üzerine yazıldığı haritadır.",
+          "karisir": [
+            "zihin-haritasi"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Lateral düşünme ve altı şapkalı düşünme",
+          "metin": "**Edward de Bono**, öğrencilerde yaratıcı düşünmeyi bir beceri olarak geliştirmek için düşünceyi sistematikleştiren iki teknik önerir: **altı şapkalı düşünme** ve **altı uygulama ayakkabısı**. Bu iki teknik **lateral düşünme yaklaşımı** başlığı altındadır.\nAltı şapkalı düşünme, **üst düzey düşünme becerilerini geliştirmede kullanılan bir grup tartışması tekniğidir**. Bireylere **\"nasıl düşünecekleri\" öğretilir**. Öğrenciler sırayla kartondan şapkalar takarak görüşlerini söyler. Şapkalar düşüncelerin ayrıştırılması için kullanılan sembollerdir; renk değiştikçe o rengin simgelediği düşünce sırayla aktarılır. Böylece tartışmada daldan dala atlama ve zaman kaybı azalır, karar süreci hızlanır.\nSağladıkları: eleştirel ve çok yönlü düşünme, yaratıcılık, analitik düşünce, empati. Öğrenci bir olayın tek yönünün değil birçok yönünün olduğunu görür. Örnek kullanım: bilgisayar destekli öğretim ya da Türkiye'nin AB'ye girme çabası hakkında farklı görüşleri ortaya çıkarmak.",
+          "uyari": "Altı şapkalı düşünme bir \"tartışma\", \"soru-cevap\" ya da \"benzetim\" değildir; soruda \"farklı görüşleri/yönleri ortaya çıkarma, nasıl düşüneceğini öğretme, renkli şapkalar\" geçiyorsa teknik altı şapkadır."
+        },
+        {
+          "baslik": "Şapka renk–işlev eşleşmeleri",
+          "metin": "Şapkaların her biri bir düşünme türüdür. Renk ile simgesini birlikte hatırlayın.",
+          "tablo": {
+            "basliklar": [
+              "Şapka",
+              "Simge",
+              "Düşünme türü / işlev"
+            ],
+            "satirlar": [
+              [
+                "Beyaz",
+                "Bilim adamı (boş sayfa)",
+                "Tarafsız, objektif düşünür; bilgi ve raporlara dayanır; somut bilimsel verileri sınıfa getirir ve sunar; yansızlığın simgesi."
+              ],
+              [
+                "Kırmızı",
+                "Duygusal (ateş)",
+                "Duygusal düşünür; bilimsel dayanağa değil sezgi, fikir ve duygulara göre karar verir; kalbin simgesi; şiir, resim, şarkı, drama sunabilir."
+              ],
+              [
+                "Siyah",
+                "Eleştirel (yargıç görünümlü)",
+                "Kötümser düşünür; olumsuz görüşleri, eleştirileri ve çıkacak problemleri ortaya koyar; yıkımları, olumsuz sonuçları ele alır; karamsarlığın simgesi."
+              ],
+              [
+                "Sarı",
+                "İyimser (güneş)",
+                "İyimser düşünür; olumlu düşünceler ortaya koyar; yararlarını örneklerle açıklar; iyimserliğin simgesi."
+              ],
+              [
+                "Yeşil",
+                "Yaratıcı (bitki)",
+                "Yenilikçi düşünür; alternatifler ve yeni yaklaşımlar araştırır; diğer dört grubun dışına bakıp yeni, özgün çözümler üretir; tohumun filizlenmesinin, yeniliğin simgesi."
+              ],
+              [
+                "Mavi",
+                "Çok yönlü düşünme (gökyüzü)",
+                "Serinkanlı düşünür; tüm süreci gözden geçirir, olaya tüm yönleriyle bakar; diğer boyutları da dikkate alarak başka yönlerden de bakabilir; gökyüzünün simgesi."
+              ]
+            ]
+          },
+          "ornek": "Sanayileşme senaryosunda beyaz şapka son on yıldaki gelişme ve güçlükleri veriyle, kırmızı şapka sanayileşmenin insan yaşamını nasıl etkilediğini duygusal yaşantı olarak, siyah şapka insan ve doğal yaşamdaki yıkımları, sarı şapka insana, topluma ve doğaya yararlarını anlatır."
+        },
+        {
+          "baslik": "Altı uygulama ayakkabısı",
+          "metin": "Şapkalar **duygu, düşünce ve bilgilerin paylaşımı** içindir; ayakkabılar ise **uygulamaların paylaşımı** içindir. Teknik, öğrenciye farklı durumlarda nasıl davranılması gerektiğini öğretir ve farklı durumlara uyumu kolaylaştırır. Bir olay ya da problem durumunda öğrencilerden uygulama sürecini ayakkabı renklerine göre açıklamaları istenir.",
+          "tablo": {
+            "basliklar": [
+              "Ayakkabı (renk)",
+              "İşlev"
+            ],
+            "satirlar": [
+              [
+                "Lacivert (resmi ayakkabı)",
+                "Rutini (prosedürü) uygula"
+              ],
+              [
+                "Gri (spor ayakkabı)",
+                "Bilgi topla ve kullan; araştırma yap, delil topla"
+              ],
+              [
+                "Kahverengi (yürüyüş ayakkabısı)",
+                "İnisiyatiflerden ve esneklikten yararlan"
+              ],
+              [
+                "Turuncu (lastik çizme)",
+                "Tehlikeyi azalt; acil müdahale et, güvenliği sağla"
+              ],
+              [
+                "Pembe (ev terliği)",
+                "İnsanları koru; hassas davran"
+              ],
+              [
+                "Mor (binici çizmesi)",
+                "Rolünün gereklerine göre hareket et"
+              ]
+            ]
+          },
+          "uyari": "Şapkada her seferinde giyilen şapkaya göre davranılır; oysa karşılaşılan durumlar çoğu kez en az iki tür uygulama gerektirir. En iyisi ayağa farklı iki ayakkabı giydirmektir (örn. lacivert resmi ayakkabı ile pembe ev terliği; gri spor ayakkabı ile kahverengi yürüyüş ayakkabısı).",
+          "ornek": "Dersinde sözünü sürekli kesen öğrenciye tepki vermek için kahverengi yürüyüş ayakkabısı giyilir (kitap örneği)."
+        },
+        {
+          "baslik": "Global düşünme: zihin haritası ve kavram haritası",
+          "metin": "Global düşünme yaklaşımının temeli, öğrenilecek bilgilerin **haritalaştırılması**dır. İki tür harita vardır.\n**Zihin haritası (T. Buzan):** düşünceler arası ilişkileri gösterir. Önce kavram belirlenir, sonra kavramın akla getirdiği her şey hayal edilip yazılır, sonra ilişkiler belirlenip yazılır. Not alma, hedef oluşturma, toplantı/sunum ve rapor hazırlamada kullanılır. Beyaz kağıda renkli kalemlerle çizilir; sıra, renk, boyut ve görsel imge içerir; yaratıcı düşünceyi ortaya çıkarır. En önemli nokta başlamadan önce ön yargılardan arınmaktır. Konu başlığı kağıdın merkezine büyük harflerle yazılır, ana başlıklar merkezden çıkan kalın dallara, ayrıntılar ince dallara konur. Yararları: zaman kazandırır, hatırlamayı artırır, daha önce fark edilmeyen ilişkileri görünür kılar, kavramsal gelişimi tespit eder, kavram yanılgılarını belirler, ön öğrenmeleri yeni öğrenmelerle ilişkilendirir.\n**Kavram haritası (J. D. Novak):** önce konuyla ilgili ana kavramlar düşünülür, temel kavram sayfanın başına/ortasına çember veya kutucuk içinde yazılır, diğer kavramlar yeni çember/kutucuklara yazılır ve kavramlar arasındaki ilişkiler oklarla bağlanıp aralarına yazılır. Yararları: ana ve alt kavram ilişkilerini açık gösterir, tek sayfada temel bilgiyi sunar, karmaşık ilişkileri ve çelişkileri gösterir, özetlemeye ve sınava hazırlanmaya yardım eder, yaratıcılığı geliştirir. Öğretimin her basamağında (giriş, etkinlikler, değerlendirme) kullanılabilir.",
+          "tablo": {
+            "basliklar": [
+              "Özellik",
+              "Zihin haritası",
+              "Kavram haritası"
+            ],
+            "satirlar": [
+              [
+                "Geliştiren",
+                "T. Buzan",
+                "J. D. Novak"
+              ],
+              [
+                "Çıkış noktası",
+                "Merkez kavramın akla getirdikleri (çağrışım, hayal gücü)",
+                "Ana kavramlar ve aralarındaki ilişkiler"
+              ],
+              [
+                "Gösterim",
+                "Merkezden kalın ve ince dallar, renk, sembol, görsel imge",
+                "Çember/kutucuk içinde kavramlar; ilişkiler oklarla bağlanıp ok üzerine yazılır"
+              ],
+              [
+                "Öne çıkan yön",
+                "Yaratıcı düşünce, hatırlama, not alma",
+                "Ana-alt kavram ilişkileri, özetleme, bilgiyi tek sayfada görme"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir öğrenci tartışmada yalnızca duygularına ve sezgilerine dayanarak görüş bildirmektedir. Hangi şapkayı takmıştır?",
+          "adimlar": [
+            "Bilimsel dayanak yok, sezgi ve duygu var; yani veri değil duygu temelli düşünce.",
+            "Duygu/sezgi, kalbin simgesi olan kırmızı şapkayla eşleşir."
+          ],
+          "cevap": "Kırmızı şapka"
+        },
+        {
+          "soru": "Bir öğretmen öğrencilerinden bir sorunun ortasına yazılan kavramın akla getirdiklerini söylemelerini ve bunları dallanan renkli bir şemada ilişkilendirmelerini ister. Hangi araçtır?",
+          "adimlar": [
+            "Kavram merkezde, çağrışımlar hayal gücüyle dallanıyor; ilişkiler çağrışıma dayanıyor.",
+            "Oklu ilişki sözcükleri ve ana-alt kavram hiyerarşisi vurgulanmıyor; bu Buzan'ın zihin haritasıdır."
+          ],
+          "cevap": "Zihin haritası"
+        }
+      ],
+      "ipuclari": [
+        "Şapka = düşünce/duygu/bilgi paylaşımı (nasıl düşünüleceği); ayakkabı = uygulama paylaşımı (nasıl davranılacağı). İkisi de de Bono'nundur ve lateral düşünme yaklaşımı altındadır.",
+        "Renk anahtarları: beyaz yansız veri, kırmızı kalp/duygu, siyah karamsarlık, sarı iyimserlik, yeşil yenilik, mavi tüm süreç/çok yönlülük.",
+        "Çağrışım, hayal gücü, merkezden dallar = zihin haritası (Buzan); çember/kutucuk ve oklarla ilişki yazma = kavram haritası (Novak)."
+      ],
+      "yanilgilar": [
+        {
+          "id": "sapka-ayakkabi-karisikligi",
+          "ad": "Şapka ile ayakkabıyı karıştırmak",
+          "neden": "İkisi de de Bono'nun renkli altılı tekniğidir.",
+          "hatirlatma": "Şapka düşünce, duygu ve bilgilerin paylaşımı; ayakkabı uygulamaların paylaşımıdır.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "alti-sapka",
+            "alti-ayakkabi"
+          ]
+        },
+        {
+          "id": "sapka-renk-karisikligi",
+          "ad": "Şapka renklerini işlevleriyle karıştırmak",
+          "neden": "Beyaz–kırmızı (veri/duygu), siyah–sarı (olumsuz/olumlu) ve yeşil–mavi (yenilik/süreç) birbirine karışır.",
+          "hatirlatma": "Beyaz yansız veri, kırmızı duygu, siyah olumsuzluk, sarı iyimserlik, yeşil yenilik, mavi tüm süreci gözden geçirme.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "alti-sapka"
+          ]
+        },
+        {
+          "id": "ayakkabi-islev-karisikligi",
+          "ad": "Ayakkabı renklerinin işlevlerini karıştırmak",
+          "neden": "Altı ayakkabının işlevleri benzer günlük davranışlara benzer.",
+          "hatirlatma": "Lacivert rutin, gri bilgi/delil, kahverengi esneklik, turuncu tehlike/güvenlik, pembe insanları koruma, mor rol gereği.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "alti-ayakkabi"
+          ]
+        },
+        {
+          "id": "harita-turu-karisikligi",
+          "ad": "Zihin haritasını kavram haritasıyla karıştırmak",
+          "neden": "İkisi de global düşünmede bilginin haritalaştırılmasıdır.",
+          "hatirlatma": "Çağrışım/hayal gücü ve dallanan görsel düzen = zihin haritası (Buzan); kavramlar çember/kutucukta, ilişkiler oklarla = kavram haritası (Novak).",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "zihin-haritasi",
+            "kavram-haritasi"
+          ]
+        },
+        {
+          "id": "teknik-adi-karisikligi",
+          "ad": "Düşünme tekniğini başka yöntem/teknikle karıştırmak",
+          "neden": "Farklı görüşlerin ortaya çıkması tartışma, soru-cevap ya da yaratıcı dramayla da ilişkilendirilir.",
+          "hatirlatma": "Farklı yönleri renkli şapkalarla sistemli ortaya çıkarma = altı şapka; çağrışım haritası = zihin haritası.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "alti-sapka",
+            "zihin-haritasi"
+          ]
+        },
+        {
+          "id": "harita-kullanim-dar-sanma",
+          "ad": "Kavram haritasının kullanım alanını dar sanmak",
+          "neden": "Haritanın yalnızca özetleme aracı olduğu düşünülür.",
+          "hatirlatma": "Haritalar hazırbulunuşluk, kavram yanılgısı, ünite girişi ve bilgi yapılandırma için kullanılır; tutum ve beceri ölçmek haritanın işi değildir.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "kavram-haritasi"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt10-al-1",
+          "rol": "alistirma",
+          "altKavram": "alti-sapka",
+          "soru": "Nükleer santrallerin kurulmasıyla ilgili farklı görüşler vardır. Öğrencilerin bu farklı görüşleri ortaya çıkarmalarını sağlamada öğretmenin kullanacağı EN ETKİLİ yöntem/teknik aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Ö1",
+            "soruNo": 1,
+            "basiliSayfa": 356,
+            "pdfSayfa": 351
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitabın örnek soru çözümü/KT şeridi ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yaratıcı drama",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Soru-cevap",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Gösteri",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Altı şapka tekniği"
+            },
+            {
+              "metin": "Benzetim",
+              "yanilgi": "teknik-adi-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bir konuda farklı düşüncelerin sistemli biçimde geliştirilip ifade edilmesi ve bireye nasıl düşüneceğinin öğretilmesi **altı şapkalı düşünme** tekniğinin işlevidir."
+          ]
+        },
+        {
+          "id": "oyt10-al-2",
+          "rol": "alistirma",
+          "altKavram": "alti-sapka",
+          "soru": "Öğrencilerde yaratıcı düşünme becerilerini geliştirmekte kullanılan, eleştirel ve çok yönlü düşünmeyi sağlayan bir tekniktir. Öğretmen bir konu ortaya atar ve her öğrencinin farklı açılardan konuyu değerlendirmesini ister. Yukarıda açıklanan teknik öncelikle aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT2",
+            "soruNo": 8,
+            "basiliSayfa": 376,
+            "pdfSayfa": 371
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KT2 anahtar şeridinde 8. soru C; altı şapkalı düşünme anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Tartışma",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Soru-cevap",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Altı şapkalı düşünme"
+            },
+            {
+              "metin": "Mikro öğretim",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Konuşma halkası",
+              "yanilgi": "teknik-adi-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Eleştirel ve çok yönlü düşünmeyi, yaratıcılığı sağlayan; konuyu farklı açılardan değerlendirten teknik **altı şapkalı düşünme**dir."
+          ]
+        },
+        {
+          "id": "oyt10-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "alti-sapka",
+          "soru": "Dersinde küresel ısınma konusunu işleyen fen bilgisi öğretmeni İrem Hanım, öğrencilerine altı şapkalı düşünme tekniğine uygun aktiviteler yaptırmıştır. Öğrencilerden biri, küresel ısınmaya bağlı olarak buzulların ne kadar eridiğine dayalı bilimsel veriler söyleyerek açıklama yapmıştır. Buna göre bu öğrencinin ifadeleri aşağıda verilen şapkalardan hangisinin kapsamındadır?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T4",
+            "soruNo": 10,
+            "basiliSayfa": 15,
+            "pdfSayfa": 13
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Beyaz"
+            },
+            {
+              "metin": "Kırmızı",
+              "yanilgi": "sapka-renk-karisikligi"
+            },
+            {
+              "metin": "Siyah",
+              "yanilgi": "sapka-renk-karisikligi"
+            },
+            {
+              "metin": "Yeşil",
+              "yanilgi": "sapka-renk-karisikligi"
+            },
+            {
+              "metin": "Mavi",
+              "yanilgi": "sapka-renk-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bilimsel ve somut verilere dayanan yansız düşünce **beyaz şapkaya** aittir."
+          ]
+        },
+        {
+          "id": "oyt10-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "zihin-haritasi",
+          "soru": "\"Sosyal medya uygulamalarının genç nesil üzerindeki etkileri nelerdir?\" sorusunu tahtaya yazarak dersine başlayan bir öğretmen, öğrencilerinden konuyla ilgili akıllarına ilk geleni söylemelerini ister. Öğrencilerin ürettiği kısa cümle ve kelimeleri, tahtaya yazdığı soru etrafına dairesel bir düzen içerisinde yazar. Daha sonra hep birlikte bu fikirleri değerlendirirler. Öğretmenin süreçte öğrencilerinin hayal güçlerini ve problem çözme becerilerini geliştirmek için aşağıdaki kavram araçlarından hangisini kullandığı söylenebilir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-EOT T6",
+            "soruNo": 5,
+            "basiliSayfa": 103,
+            "pdfSayfa": 101
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Kavram karikatürü",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Tanılayıcı dallanmış ağaç",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Balık kılçığı",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Kavram haritası",
+              "yanilgi": "harita-turu-karisikligi"
+            },
+            {
+              "metin": "Zihin haritası"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Merkez kavramın akla getirdiklerinin hayal gücüyle yazılıp çevresinde düzenlenmesi **zihin haritasının** (Buzan) yapısıdır."
+          ]
+        },
+        {
+          "id": "oyt10-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "kavram-haritasi",
+          "soru": "Kavram haritaları, öğretme-öğrenme sürecinde sadece öğrenenlerin öğrenmelerini kolaylaştırıcı bir araç değil, öğretmenlerin de farklı amaçlarla kullanabilecekleri etkili bir araçtır. Aşağıdakilerin hangisinde öğretmenlerin kavram haritalarını etkin olarak kullanabilecekleri bir durum söz konusu değildir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-EOT T6",
+            "soruNo": 3,
+            "basiliSayfa": 103,
+            "pdfSayfa": 101
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencilerin bir konuya yönelik tutum ve becerilerini ortaya çıkarmada"
+            },
+            {
+              "metin": "Öğrencilerin konuya hazırbulunuşluk düzeylerini tespit etmede",
+              "yanilgi": "harita-kullanim-dar-sanma"
+            },
+            {
+              "metin": "Öğrencilere öğretilecek yeni bir ünitenin kapsamını tanıtmada",
+              "yanilgi": "harita-kullanim-dar-sanma"
+            },
+            {
+              "metin": "Öğrencilerin bilgiyi nasıl yapılandırdıklarını ortaya çıkarmada",
+              "yanilgi": "harita-kullanim-dar-sanma"
+            },
+            {
+              "metin": "Öğrencilerin kavram yanılgılarını belirlemede",
+              "yanilgi": "harita-kullanim-dar-sanma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Haritalar ön öğrenmeleri/hazırbulunuşluğu, ünite girişini, bilgi yapılandırmayı ve kavram yanılgılarını göstermede kullanılır; tutum ve beceri belirleme bu kullanımlar arasında geçmez."
+          ]
+        },
+        {
+          "id": "oyt10-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "alti-ayakkabi",
+          "soru": "Laboratuvar etkinliğinde bir kaza riski ortaya çıkan öğretmen, öğrencilerin güvenliğini sağlamak için acil müdahale etmek zorunda kalmıştır. De Bono'nun altı uygulama ayakkabısı tekniğine göre öğretmen hangi ayakkabıyı giymiş sayılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 357,
+            "pdfSayfa": 352
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "Ayakkabı renk–işlev tablosuyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Lacivert (resmi ayakkabı)",
+              "yanilgi": "ayakkabi-islev-karisikligi"
+            },
+            {
+              "metin": "Gri (spor ayakkabı)",
+              "yanilgi": "ayakkabi-islev-karisikligi"
+            },
+            {
+              "metin": "Kahverengi (yürüyüş ayakkabısı)",
+              "yanilgi": "ayakkabi-islev-karisikligi"
+            },
+            {
+              "metin": "Turuncu (lastik çizme)"
+            },
+            {
+              "metin": "Mor (binici çizmesi)",
+              "yanilgi": "ayakkabi-islev-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Tehlikeyi azaltma, acil müdahale ve güvenliği sağlama işlevi **turuncu lastik çizmeye** aittir."
+          ]
+        },
+        {
+          "id": "oyt10-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "alti-ayakkabi",
+          "soru": "Altı düşünme şapkası ile altı uygulama ayakkabısı tekniği için aşağıdakilerden hangisi doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 357,
+            "pdfSayfa": 352
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "19.2 uyarı kutusuyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Şapka uygulamaların paylaşımında, ayakkabı duygu ve düşüncelerin paylaşımında kullanılır.",
+              "yanilgi": "sapka-ayakkabi-karisikligi"
+            },
+            {
+              "metin": "Şapka duygu, düşünce ve bilgilerin paylaşımında; ayakkabı uygulamaların paylaşımında kullanılır."
+            },
+            {
+              "metin": "İkisi de yalnızca duygu ve düşüncelerin paylaşımında kullanılır.",
+              "yanilgi": "sapka-ayakkabi-karisikligi"
+            },
+            {
+              "metin": "Ayakkabı tekniğinde bir durumda her zaman tek bir ayakkabı giyilmelidir.",
+              "yanilgi": "sapka-ayakkabi-karisikligi"
+            },
+            {
+              "metin": "Şapka tekniği Novak, ayakkabı tekniği Buzan tarafından geliştirilmiştir.",
+              "yanilgi": "harita-turu-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Şapkalar düşünce, duygu ve bilgi; ayakkabılar uygulama paylaşımıdır. Bir durumda çoğunlukla iki ayakkabı giydirilebilir; ikisi de de Bono'nundur."
+          ]
+        },
+        {
+          "id": "oyt10-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "zihin-haritasi",
+          "soru": "Aşağıdakilerden hangisi zihin haritası hazırlamanın üç temel aşamasını doğru sırayla verir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 358,
+            "pdfSayfa": 353
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "20.1 üç aşamalı örnekle (Başarı) doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "İlişkileri belirleme, kavramı belirleme, hayal gücünü kullanma",
+              "yanilgi": "harita-turu-karisikligi"
+            },
+            {
+              "metin": "Hayal gücünü kullanma, kavramı belirleme, ilişkileri belirleme",
+              "yanilgi": "harita-turu-karisikligi"
+            },
+            {
+              "metin": "Kavramı belirleme, hayal gücünü kullanıp hayalleri yazma, ilişkileri belirleme"
+            },
+            {
+              "metin": "Kavramı belirleme, ilişkileri belirleme, hayal gücünü kullanma",
+              "yanilgi": "harita-turu-karisikligi"
+            },
+            {
+              "metin": "Hayal gücünü kullanma, ilişkileri belirleme, kavramı belirleme",
+              "yanilgi": "harita-turu-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Önce kavram belirlenir, sonra hayal edilip yazılır, sonra ilişkiler belirlenir ve yazılır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "oyt-kavram-ogretimi-teknikleri",
+      "dersId": "ogretim-yontem-ve-teknikleri",
+      "sira": 11,
+      "ad": "Kavram Öğretiminde Teknikler ve Kavram Yanılgıları",
+      "onkosullar": [
+        "oyt-ilkeler-ve-stratejiler"
+      ],
+      "ozet": "Kavram yanılgısı, bireyin doğru sanıp kullandığı, bilimsel olmayan ve ısrarla sürdürdüğü bilgidir; rastgele hatadan farklıdır. Yanılgıların tespitinde, gidermesinde ve her ikisinde kullanılan teknikler ayrı listelerdir ve sınavda sorulur.\nHem tespitte hem gidermede beş teknik vardır: kavram haritası, kavram karikatürü, yapılandırılmış grid, Vee diyagramı, kavramsal değişim metinleri.\nKavram ağı, TGA, anlam çözümleme tablosu, V diyagramı, Venn diyagramı ve balık kılçığı ile akrostiş her biri kendi işleviyle ayırt edilir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "360-367",
+          "pdfSayfa": "355-362"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "kavram-yanilgisi",
+          "ad": "Kavram yanılgısı",
+          "tanim": "Bireyin doğru kabul ederek birçok beceride kaynak olarak kullandığı yanlış kavramlar. Rastgele hatadan farklıdır: küçük bir uyarıyla fark edilmez, birey önce kendini savunur, ikna edilmezse vazgeçmez. Çoğunlukla kişisel deneyimlerle oluşur, bilimsel gerçeğe aykırıdır ve anlamlı öğrenmeyi engeller.",
+          "karisir": [
+            "kavramsal-degisim"
+          ]
+        },
+        {
+          "id": "tespit-giderme",
+          "ad": "Yanılgıyı tespit ve giderme teknikleri",
+          "tanim": "Tespit için 13, giderme için 13 teknik sayılır; hem tespit hem giderme için 5 teknik vardır: kavram haritası, kavram karikatürü, yapılandırılmış grid, Vee diyagramı, kavramsal değişim metinleri.",
+          "karisir": [
+            "kavram-yanilgisi",
+            "kavram-karikaturu"
+          ]
+        },
+        {
+          "id": "kavramsal-degisim",
+          "ad": "Kavramsal değişim metinleri",
+          "tanim": "Piaget'nin özümseme, düzenleme ve denge ilkelerine dayanır. Metinde önce öğrencilerin sahip olduğu yanılgılar belirtilir, sonra bunların yetersiz/yanlış olduğu açıklama ve örneklerle gösterilir. Amaç yalnız yanılgıyı gidermek değil, dünyaya ilişkin yanlış bakış açısını düzeltmektir.",
+          "karisir": [
+            "kavram-karikaturu"
+          ]
+        },
+        {
+          "id": "kavram-karikaturu",
+          "ad": "Kavram karikatürleri",
+          "tanim": "Günlük yaşamdaki bir olay hakkında iki ya da daha fazla karakterin konuşma balonlarıyla karşıt fikirler savunduğu çizimlerdir. Güldürmek için değil, öğrencilere bilgilerini sorgulatmak, tartışma açmak, yanılgıları tespit etmek ve gidermek için kullanılır.",
+          "karisir": [
+            "kavramsal-degisim",
+            "kavram-agi"
+          ]
+        },
+        {
+          "id": "kavram-agi",
+          "ad": "Kavram ağı (semantik ağ)",
+          "tanim": "En geniş kavram merkezde yer alır; kapsamındaki kavramlar özelliklerinin yakınlığına göre gruplanır. Amaç ilişki kurmaktan çok yazılı bilgiyi anlamak, ön bilgiyi harekete geçirmek ve kavramları gruplamaktır.",
+          "karisir": [
+            "kavram-karikaturu",
+            "diyagramlar"
+          ]
+        },
+        {
+          "id": "tga",
+          "ad": "Tahmin-Gözlem-Açıklama (TGA)",
+          "tanim": "Üç basamaktır: tahmin (nedeniyle birlikte, tercihen açık uçlu), gözlem (zihinde çelişki doğurabilecek olay), açıklama (tahmin-gözlem çelişkisini ortadan kaldıran açıklama). Yanılgıları ayrıntılı tespit etmeye yarar.",
+          "karisir": [
+            "anlam-cozumleme"
+          ]
+        },
+        {
+          "id": "anlam-cozumleme",
+          "ad": "Anlam çözümleme tabloları",
+          "tanim": "İki boyutlu tablodur: ilk sütuna kavramlar, sütun başlıklarına özellikler yazılır; kavramla özelliğin uyuştuğu kesişime X konur. Bir kez hazırlanınca kavramları pekiştirmek için de kullanılır. Kitaptaki örnek tablonun X hizası kesin okunamadığından hücre içeriği ezberlenmez.",
+          "karisir": [
+            "tga",
+            "diyagramlar"
+          ]
+        },
+        {
+          "id": "diyagramlar",
+          "ad": "V (Vee), Venn ve balık kılçığı diyagramları",
+          "tanim": "V diyagramı: sol kol planlama, sağ kol değerlendirme; kavram yanılgısını belirler ve giderir, ölçme aracıdır (Ausubel bağlamı; kavram haritasıyla birlikte anlamlı öğrenme). Venn: benzer yanlar kesişimde, farklı yanlar dış bölgelerde. Balık kılçığı (Ishikawa): bir sorunun nedenlerini ve alt nedenlerini çıkarır, çözüm üretmez.",
+          "karisir": [
+            "anlam-cozumleme",
+            "kavram-agi"
+          ]
+        },
+        {
+          "id": "akrostis",
+          "ad": "Akrostiş",
+          "tanim": "Sözcüklerin ilk harfleri alt alta sıralanarak bir kavram, şifre ya da cümle oluşturulur. Kitaptaki örnek: programlı öğretimin ilkeleri = KEBAB (Küçük adımlar, Etkin katılım, Bireysel hız, Anında dönüt, Başarı).",
+          "karisir": []
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Kavram yanılgısı nedir; akrostiş",
+          "metin": "**Kavram yanılgısı**, kişinin doğru sanıp başka becerilerde dayanak yaptığı yanlış kavramdır. Rastgele hatadan farkı şudur: küçük bir uyarıyla fark edilmez, birey önce kendini savunur ve ikna olmazsa bildiğinden vazgeçmez. Daha çok kişisel deneyimlerle oluşur, bilimsel gerçeğe aykırıdır ve anlamlı öğrenmeyi engeller.\nOrtak özellikleri: bir yanılgı çok kişide bulunabilir; alternatif inanışlar yaratabilir; geleneksel yöntemlerle ortadan kaldırılamayacak kadar ısrarcıdır; bazıları çok eski deneyimlere dayanır; kaynakları genetik temeller, yaşanan deneyimler ve okul öğretimleridir. Öğrenciler okula boş beyinle gelmez; yanılgılar kişisel algı biçimine göre geliştiği için gidermesi zordur.\n**Akrostiş** ise sözcüklerin baş harflerini alt alta dizerek kavram ya da cümle kurma tekniğidir (örnek KEBAB: programlı öğretimin ilkeleri).",
+          "uyari": "Kavram yanılgısı = ısrarla savunulan yanlış kavram; rastgele hata = uyarıyla düzelen yanlış."
+        },
+        {
+          "baslik": "Tespit, giderme ve ikisinde birden kullanılan teknikler",
+          "metin": "Kitap üç ayrı liste verir ve sınav bunları sorar. Tabloyu satır satır oku; hem tespit hem giderme sütunundaki beş teknik hem tespit hem giderme listesinde bulunur.",
+          "tablo": {
+            "basliklar": [
+              "Sıra",
+              "Yalnız tespit (listeye göre)",
+              "Giderme listesi",
+              "Hem tespit hem giderme (5)"
+            ],
+            "satirlar": [
+              [
+                "1",
+                "Kavram haritası",
+                "Kavram haritası",
+                "Kavram haritası"
+              ],
+              [
+                "2",
+                "Görüşme",
+                "Tezkip (çürütme) metinleri",
+                "Kavram karikatürü"
+              ],
+              [
+                "3",
+                "Vee diyagramı",
+                "Analoji (benzetim)",
+                "Yapılandırılmış grid"
+              ],
+              [
+                "4",
+                "Tanılayıcı dallandırılmış ağaç (TDA)",
+                "Kelime ilişkilendirme testi",
+                "Vee diyagramı"
+              ],
+              [
+                "5",
+                "İki aşamalı (üç aşamalı) teşhis testi",
+                "Tartışma / soru-cevap",
+                "Kavramsal değişim metinleri"
+              ],
+              [
+                "6",
+                "Tahmin-Gözlem-Açıklama (TGA)",
+                "Kavramsal değişim metinleri",
+                ""
+              ],
+              [
+                "7",
+                "Mülakat",
+                "Anlam çözümleme tablosu",
+                ""
+              ],
+              [
+                "8",
+                "Tahlil çizgileri",
+                "Vee diyagramı - I diyagramı",
+                ""
+              ],
+              [
+                "9",
+                "Teşhis testleri",
+                "Kavram karikatürü",
+                ""
+              ],
+              [
+                "10",
+                "Zihin haritası",
+                "Kavram ağı",
+                ""
+              ],
+              [
+                "11",
+                "Kavram karikatürü",
+                "Resim-grafik kullanma",
+                ""
+              ],
+              [
+                "12",
+                "Kavramsal değişim metinleri",
+                "Metin oluşturma ve inceleme",
+                ""
+              ],
+              [
+                "13",
+                "Yapılandırılmış grid",
+                "Yapılandırılmış grid",
+                ""
+              ]
+            ]
+          },
+          "uyari": "Kitap listede \"Tezkip\", bir soru şıkkında \"Tekzip\" yazar; ikisi de çürütme metni demektir (yazım tutarsızlığı kitaptan). Tespit listesinde 13, giderme listesinde 13 teknik var. Yalnız tespitte olup gidermede olmayanlar: görüşme, TDA, teşhis testleri, TGA, mülakat, tahlil çizgileri, zihin haritası; yalnız gidermede olanlar: tezkip metinleri, analoji, kelime ilişkilendirme testi, tartışma/soru-cevap, anlam çözümleme tablosu, kavram ağı, resim-grafik, metin oluşturma."
+        },
+        {
+          "baslik": "Kavramsal değişim, karikatür, kavram ağı, TGA",
+          "metin": "**Kavramsal değişim metinleri**: Piaget'nin özümseme, düzenleme (yeniden düzenleme) ve denge ilkelerine dayanır. Metinde önce öğrencilerdeki yanılgı belirtilir, sonra bunların yetersizliği açıklama ve örneklerle gösterilir. Öğrencinin kendi düşünceleriyle bilimsel içerik arasındaki uyumsuzluğu görmesini sağlar. Sonuç yalnız yanılgının silinmesi değil, dünyaya bakışın düzeltilmesidir (Duit).\n**Kavram karikatürleri**: günlük hayattan bir olay, konuşma balonlarıyla karşıt görüşler, öğrenciler tartışır ve bilgisini sorgular. Amaç tartışma, ilgi çekme, soru sorma, yanılgıyı tespit ve giderme; katılımı ve motivasyonu artırır.\n**Kavram ağı (semantik ağ)**: en geniş kavram ortada, kapsamındaki kavramlar yakınlığa göre gruplanır; ön bilgiyi harekete geçirir, yazılı metni anlamaya yardım eder, ünite öncesi, sırası ve sonunda kullanılır.\n**TGA**: 1) Tahmin: olay hakkında nedeniyle birlikte tahmin, açık uçlu sorular seçenekli sorulara göre tercih edilir. 2) Gözlem: olay kolay gözlenebilir ve zihinde çelişki doğurabilir olmalı. 3) Açıklama: tahmin-gözlem çelişkisi giderilir.",
+          "uyari": "Kavram haritası ile kavram ağı aynı şey değildir; haritada oklarla bağlantılı ilişkiler, ağda merkezdeki kavramın kapsamı gruplanır. Kitap haritayı hem tespit hem giderme listesine koyar."
+        },
+        {
+          "baslik": "Anlam çözümleme, V, Venn ve balık kılçığı",
+          "metin": "**Anlam çözümleme tablosu**: konu seçilir, tahtaya yazılır, ilk sütuna kavramlar, başlık satırına özellikler yazılır, uyuşan kesişime X konur. Hücre içeriği kitapta kesin okunamadığından bilinmesi gerekmez; yapı ve kullanım amacı bilinir.\n**V (Vee) diyagramı**: Ausubel'in anlamlı öğrenmesi bağlamında kavram haritasıyla birlikte önemlidir; yanılgıyı belirler ve giderir, öğretim tekniği ve değerlendirme aracıdır. Sol kolu planlama (konunun önemi, kuram, kavramsal temel, yöntem), ucu uygulama, sağ kolu değerlendirme (veriler, sonuçlar, bilgi kazanımları, neye yarar), üstünde ana soru bulunur. Hazırlama 6 basamaktır.\n**Venn diyagramı** (John Venn): benzer yanlar kümelerin kesişimine, farklı yanlar dış bölgelere yazılır; sınıflama ve karşılaştırmayı geliştirir.\n**Balık kılçığı** (Ishikawa; neden-sonuç): sorunun nedenleri ve alt nedenleri \"Bu neden oluştu?\" sorusuyla çıkarılır; 4 aşama vardır (problemi tanımlama, neden üretme, yapılandırılmış beyin fırtınası 6-5-3, diyagramı oluşturma). Çözüm üretmeyi sağlamaz; toplumsal sorunların çözümünde kullanılmaz.",
+          "tablo": {
+            "basliklar": [
+              "Teknik",
+              "Ayırt edici nokta"
+            ],
+            "satirlar": [
+              [
+                "Anlam çözümleme tablosu",
+                "İki boyutlu tablo; kavram satırı, özellik sütunu, kesişimde X"
+              ],
+              [
+                "V diyagramı",
+                "İki kol (planlama-değerlendirme), ana soru; yanılgıyı belirler ve giderir"
+              ],
+              [
+                "Venn diyagramı",
+                "Benzer yanlar kesişimde, farklı yanlar dış bölgede"
+              ],
+              [
+                "Balık kılçığı",
+                "Nedenleri ve alt nedenleri çıkarır; çözüm üretmez"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Hangisi kavram yanılgılarının hem tespitinde hem gidermesinde kullanılır: kavram karikatürü mü, TGA mı?",
+          "adimlar": [
+            "Hem tespit hem giderme listesine bak: kavram haritası, kavram karikatürü, yapılandırılmış grid, Vee diyagramı, kavramsal değişim metinleri.",
+            "TGA bu beş içinde yok; yalnız tespit listesinde."
+          ],
+          "cevap": "Kavram karikatürü"
+        },
+        {
+          "soru": "Bir sorunun olası nedenleri ve alt nedenleri 'Bu neden oluştu?' sorusuyla çıkarılacaktır. Hangi teknik kullanılır, çözüm üretilir mi?",
+          "adimlar": [
+            "Neden-sonuç ilişkisini ayrıntılı çıkaran teknik balık kılçığıdır (Ishikawa).",
+            "Kitaba göre bu teknik çözüm üretmeyi sağlamaz, yalnız nedenleri düzenler."
+          ],
+          "cevap": "Balık kılçığı diyagramı; çözüm üretmez"
+        }
+      ],
+      "ipuclari": [
+        "Liste sorusunda önce 'hem tespit hem giderme' beşlisini hatırla; şıklardan biri bu beşliden değilse diğer listelere bak.",
+        "'Konuşma balonları, günlük olay, karşıt görüş' = kavram karikatürü; 'tahmin, gözlem, açıklama' = TGA; 'kesişim' = Venn; 'Ishikawa/neden-sonuç' = balık kılçığı; 'sütun-satır X' = anlam çözümleme."
+      ],
+      "yanilgilar": [
+        {
+          "id": "tespit-giderme-karisikligi",
+          "ad": "Tespit ve giderme listelerini karıştırmak",
+          "neden": "Üç liste de 13-13-5 madde içerir ve çoğu ortak teknik tekrar eder.",
+          "hatirlatma": "Hem tespit hem giderme: kavram haritası, karikatür, grid, Vee, kavramsal değişim metinleri. TGA, zihin haritası, görüşme yalnız tespitte; analoji, kavram ağı, tezkip metinleri yalnız gidermede.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "tespit-giderme",
+            "kavram-karikaturu"
+          ]
+        },
+        {
+          "id": "teknik-adi-karisikligi",
+          "ad": "Harita, ağ ve diyagram türlerini birbirine karıştırmak",
+          "neden": "Kavram haritası, kavram ağı, zihin haritası, V, Venn ve balık kılçığı görsel şemalardır ve adları birbirine benzer.",
+          "hatirlatma": "Ağ: merkezde geniş kavram ve gruplama; Vee: iki kollu planlama-değerlendirme; Venn: kesişim; balık kılçığı: nedenler; anlam çözümleme: X'li tablo.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "kavram-agi",
+            "diyagramlar",
+            "anlam-cozumleme"
+          ]
+        },
+        {
+          "id": "hata-yanilgi-karisikligi",
+          "ad": "Kavram yanılgısını rastgele hata saymak",
+          "neden": "Günlük dilde yanlış bilgi ile yanılgı aynı görülür.",
+          "hatirlatma": "Yanılgı doğru sanılır, ısrarla savunulur ve uyarıyla kolay düzelmez; rastgele hata uyarıyla düzelir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "kavram-yanilgisi",
+            "kavramsal-degisim"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "oyt11-al-1",
+          "rol": "alistirma",
+          "altKavram": "tespit-giderme",
+          "soru": "Aşağıdakilerden hangisi kavram yanılgılarının hem tespit edilmesinde hem de giderilmesinde kullanılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 361,
+            "pdfSayfa": 356
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap örnek sorusu (basılı 361), cevap A. Şık D'deki 'Tekzip' yazımı kitaptaki 'Tezkip' ile aynı teknik; yazım tutarsızlığı kitaptan."
+          },
+          "secenekler": [
+            {
+              "metin": "Kavram karikatürleri"
+            },
+            {
+              "metin": "TGA (Tahmin-Gözlem-Açıklama)",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "İki aşamalı teşhis testleri",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Tekzip (çürütme) metinleri",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Kavram ağı",
+              "yanilgi": "tespit-giderme-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Hem tespit hem giderme listesindeki beş teknikten biri kavram karikatürüdür.",
+            "TGA ve iki aşamalı teşhis testi yalnız tespit; çürütme metinleri ve kavram ağı yalnız giderme listesindedir."
+          ]
+        },
+        {
+          "id": "oyt11-al-2",
+          "rol": "alistirma",
+          "altKavram": "anlam-cozumleme",
+          "soru": "[Şekil: satırlarda kuşlar (Şahin, Tavuk, Akbaba, Penguen, Papağan, Balıkçıl, Leylek, Yaban Ördeği, Dev Kuş, Güvercin), sütunlarda özellikler (Türleri vardır, Uçar, Yüzer, Etçil, Yırtıcı vb.) olan işaretli bir matris/tablo] Bir öğretmenin dersinde kullandığı yukarıdaki görsel aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-EOT T5",
+            "soruNo": 1,
+            "basiliSayfa": 100,
+            "pdfSayfa": 98
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "AÇT"
+            },
+            {
+              "metin": "KİT",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Grid",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "TDA",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Zihin haritası",
+              "yanilgi": "teknik-adi-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Satırda varlıklar, sütunda özellikler, uyuşan kesişimde işaret bulunan iki boyutlu tablo anlam çözümleme tablosudur (AÇT)."
+          ]
+        },
+        {
+          "id": "oyt11-al-3",
+          "rol": "alistirma",
+          "altKavram": "diyagramlar",
+          "soru": "Belirli bir sorunun ya da durumun olası nedenlerini belirlemek için kullanılan, çalışma grubunun sorunun içeriğine odaklanmasını sağlayan ve ayrıntılı neden–sonuç ilişkisi çıkarmayı hedefleyen bir uygulamadır. Uygulama öncesi sorun ifadesi bir kutucuğun içine yazılır. Temel nedenler yazıldıktan sonra her biri için \"Bu neden oluştu?\" sorusu sorulur ve yanıtlar ana nedenlerin alt nedenleri olarak yapılandırılır. Yukarıda açıklanan uygulama aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 367,
+            "pdfSayfa": 362
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap örnek sorusu; cevap kitapta verilmiş ve anlatımla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Neden–sonuç ilişkisi kurma",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Balık kılçığı diyagramı"
+            },
+            {
+              "metin": "Güç alanı analizi",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Adım adım sorun çözme",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Fikir taraması",
+              "yanilgi": "teknik-adi-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Sorunun nedenlerini ve alt nedenlerini 'Bu neden oluştu?' sorusuyla çıkaran teknik balık kılçığı (Ishikawa) diyagramıdır."
+          ]
+        },
+        {
+          "id": "oyt11-al-4",
+          "rol": "alistirma",
+          "altKavram": "tespit-giderme",
+          "soru": "Kavram haritaları öğretim sürecinde anlamlı öğrenmeye katkı sağlayan öğretim materyalleridir. Aşağıda verilen özelliklerden hangisi kavram haritalarıyla ilgili yanlış bir ifadedir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-EOT T5",
+            "soruNo": 5,
+            "basiliSayfa": 101,
+            "pdfSayfa": 99
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı; kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Kavramlar arası ilişkileri gösteren iki boyutlu şemalardır.",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Kavram yanılgılarının belirlenmesinde kullanılır ancak giderilmesinde kullanılmaz."
+            },
+            {
+              "metin": "Her öğretim kademesinde kullanılabilir.",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Derslerin giriş, gelişme ve sonuç aşamalarında kullanılabilir.",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Konunun bütün olarak görülmesini sağlar.",
+              "yanilgi": "tespit-giderme-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kavram haritası hem tespit hem giderme listesindedir; 'yalnız tespit' ifadesi yanlıştır."
+          ]
+        },
+        {
+          "id": "oyt11-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "kavram-agi",
+          "soru": "Sunuş yoluyla öğretim stratejisini uygulayan bir öğretmen derslerinde konuları kavram haritalarını kullanarak açıklamaktadır. Öğretmenin sunuş yoluyla öğretim stratejisinde kavram haritalarını kullanmasının TEMEL amacı aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT3",
+            "soruNo": 19,
+            "basiliSayfa": 382,
+            "pdfSayfa": 377
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Kitap KT3 cevap şeridi: B. Anlatımdaki 'kavram haritası + Vee diyagramı anlamlı öğrenme için önemli' ifadesiyle uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Konuyla ilgili örnek verme",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Anlamlı öğrenmeleri gerçekleştirme"
+            },
+            {
+              "metin": "Konunun önemli noktalarını vurgulama",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Bilgilerin daha kolay ezberlenmesini sağlama",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Keşif duygusunu destekleme",
+              "yanilgi": "teknik-adi-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Ausubel'in sunuş yoluyla anlamlı öğrenme anlayışında kavram haritası ve Vee diyagramı anlamlı öğrenmeyi sağlamak için kullanılır; ezber değil, bilgiler arası ilişkiyi kurmak amaçtır."
+          ]
+        },
+        {
+          "id": "oyt11-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "tga",
+          "soru": "Tahmin-Gözlem-Açıklama (TGA) yönteminin uygulanışıyla ilgili aşağıdakilerden hangisi doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 363,
+            "pdfSayfa": 358
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi"
+          },
+          "secenekler": [
+            {
+              "metin": "Gözlem aşamasında olay, zihinde çelişki doğurabilecek nitelikte seçilir."
+            },
+            {
+              "metin": "Tahmin aşamasında yalnız seçenekli sorular kullanılması önerilir.",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Açıklama aşamasında tahminler kesin doğru kabul edilip kaydedilir.",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Yanılgıları gidermeye yarar, tespit için kullanılmaz.",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Tahmin nedeni belirtilmeden yapılır.",
+              "yanilgi": "teknik-adi-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Gözlem aşamasındaki olay kolay gözlenebilir ve zihinde çelişki doğurabilir olmalıdır.",
+            "Tahmin nedeniyle birlikte, tercihen açık uçlu sorularla alınır; açıklamada tahmin-gözlem çelişkisi giderilir; TGA yanılgı tespit listesindedir."
+          ]
+        },
+        {
+          "id": "oyt11-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "diyagramlar",
+          "soru": "Balık kılçığı diyagramıyla ilgili aşağıdakilerden hangisi söylenemez?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 366,
+            "pdfSayfa": 361
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi"
+          },
+          "secenekler": [
+            {
+              "metin": "Olası nedenler ile sonuçlar arasındaki ilişkiyi gösterir.",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Ana nedenler ve alt nedenler birlikte düzenlenir.",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Öğrencilerin problemlere çözüm üretmesini sağlar."
+            },
+            {
+              "metin": "Ishikawa tarafından geliştirilmiştir.",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Nesnel düşünme ve farklı görüşlere açıklığı destekler.",
+              "yanilgi": "teknik-adi-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Balık kılçığı nedenleri ve ilişkileri düzenler; çözüm üretmeyi sağlamaz. Bu nedenle çözüm üretme ifadesi söylenemez."
+          ]
+        },
+        {
+          "id": "oyt11-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "tespit-giderme",
+          "soru": "Aşağıdaki tekniklerden hangisi kavram yanılgılarının yalnızca giderilmesinde kullanılan teknikler arasında yer alır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Özet",
+            "basiliSayfa": 360,
+            "pdfSayfa": 355
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi"
+          },
+          "secenekler": [
+            {
+              "metin": "Analoji (benzetim)"
+            },
+            {
+              "metin": "Zihin haritası",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Kavram karikatürü",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Tahmin-Gözlem-Açıklama",
+              "yanilgi": "tespit-giderme-karisikligi"
+            },
+            {
+              "metin": "Yapılandırılmış grid",
+              "yanilgi": "tespit-giderme-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Analoji yalnız giderme listesindedir. Zihin haritası ve TGA yalnız tespit; kavram karikatürü ve yapılandırılmış grid hem tespit hem giderme listesindedir."
           ]
         }
       ]

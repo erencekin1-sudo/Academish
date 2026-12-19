@@ -1,12 +1,18 @@
 {
   "id": "oyt-ogretim-yontemleri",
   "dersId": "ogretim-yontem-ve-teknikleri",
-  "sira": 2,
+  "sira": 5,
   "ad": "Öğretim Yöntemleri: Anlatım, Tartışma Teknikleri ve Örnek Olay",
-  "onkosullar": ["oyt-ilkeler-ve-stratejiler"],
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
   "ozet": "Yöntem ve teknik seçiminde en önemli ölçüt öğretimin hedeflerine (kazanımlarına) uygunluktur; ardından öğrenci düzeyi, ilgi-gereksinimleri ve etkili öğretim gelir.\nAnlatım (sunu) yöntemi öğretmen merkezli ve ekonomiktir; formal (tek yönlü) ve informal (çok yönlü, katılımlı) olarak ikiye ayrılır.\nTartışma yöntemi büyük ve küçük grup biçiminde uygulanır; başlıca teknikler Münazara, Görüş Geliştirme, Zıt Panel, Panel, Forum, Açık Oturum, Kollegyum, Kolokyum, Çalışma Grubu, Sempozyum, Sokrat Semineri, Sokratik Tartışma, Güdümlü Tartışma, Delphi ve Brifingdir.\nÖrnek olay (incelemesi) yöntemi gerçek ya da yaşanabilir bir problem durumu üzerinde analiz, tartışma, empati ve çözüm üretme becerilerini geliştirir.",
   "kaynaklar": [
-    { "kod": "KITAP", "basiliSayfa": "326-333", "pdfSayfa": "321-328" }
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "326-333",
+      "pdfSayfa": "321-328"
+    }
   ],
   "kavramlar": [
     {
@@ -18,31 +24,43 @@
       "id": "anlatim-yontemi",
       "ad": "Anlatım (Sunu) Yöntemi",
       "tanim": "Öğretmenin merkezde olduğu, bilginin sözel aktarıldığı klasik ve ekonomik yöntemdir. Formal (tek yönlü, katılımsız) ve informal (günlük/aktüel konularda çok yönlü, katılımlı) olmak üzere iki türü bulunur.",
-      "karisir": ["tartisma-yontemi"]
+      "karisir": [
+        "tartisma-yontemi"
+      ]
     },
     {
       "id": "tartisma-yontemi",
       "ad": "Tartışma Yöntemi (Büyük ve Küçük Grup)",
       "tanim": "Öğrencileri bir konu üzerinde düşünmeye yönelten, kavrama ve duyuşsal hedeflere hizmet eden yöntemdir. Tüm sınıfın katıldığı büyük grup ve öğrencilerin kendi aralarında yürüttüğü küçük grup tartışması şeklinde uygulanır.",
-      "karisir": ["anlatim-yontemi", "ornek-olay-yontemi"]
+      "karisir": [
+        "anlatim-yontemi",
+        "ornek-olay-yontemi"
+      ]
     },
     {
       "id": "munazara-gorus-zit",
       "ad": "Münazara, Görüş Geliştirme ve Zıt Panel",
       "tanim": "Münazara iki zıt grubun jüri önünde tez–antitez savunmasıdır; Görüş Geliştirme çelişkili konularda 'Katılıyorum/Katılmıyorum' düzeylerinde gerekçeli görüş değiştirme tekniğidir; Zıt Panel sınıfın soru soran ve cevap veren iki gruba ayrılmasıyla tekrar/pekiştirme sağlar.",
-      "karisir": ["panel-forum-acikoturum"]
+      "karisir": [
+        "panel-forum-acikoturum"
+      ]
     },
     {
       "id": "panel-forum-acikoturum",
       "ad": "Panel, Forum ve Açık Oturum",
       "tanim": "Panelde hazırlıklı/uzman grup konuyu çok yönlü ve derinliğine ele alır (sonuca ulaşmak beklenmez); Forumda farklı görüşteki katılımcılar ve dinleyiciler birlikte tartışıp sonuca ulaşmaya çalışır; Açık Oturumda 3–5 kişi başkan söz verdikçe aralarında tartışmadan sırayla görüş açıklar.",
-      "karisir": ["sempozyum-kolokyum-kollegyum", "munazara-gorus-zit"]
+      "karisir": [
+        "sempozyum-kolokyum-kollegyum",
+        "munazara-gorus-zit"
+      ]
     },
     {
       "id": "sempozyum-kolokyum-kollegyum",
       "ad": "Sempozyum, Kolokyum, Kollegyum ve Çalışma Grubu",
       "tanim": "Sempozyum akademik/sanatsal konularda birkaç oturumda tebliğ/bildiri sunumudur; Kolokyum bilim insanlarının akademik toplantısıdır; Kollegyum misafir uzman ya da uzman-öğrenci ikili grubudur; Çalışma Grubu ise araştırma sonrası raporlu sunuma dayanır.",
-      "karisir": ["panel-forum-acikoturum"]
+      "karisir": [
+        "panel-forum-acikoturum"
+      ]
     },
     {
       "id": "sokratik-ve-uzman-teknikler",
@@ -53,7 +71,9 @@
       "id": "ornek-olay-yontemi",
       "ad": "Örnek Olay (İncelemesi) Yöntemi",
       "tanim": "Gerçek hayatta yaşanmış ya da yaşanma ihtimali olan bir problem durumunun (metin/video) sınıfta analiz edilip nedenlerinin tartışılması ve çözüm önerilerinin geliştirilmesidir.",
-      "karisir": ["tartisma-yontemi"]
+      "karisir": [
+        "tartisma-yontemi"
+      ]
     }
   ],
   "anlatim": [
@@ -61,12 +81,27 @@
       "baslik": "Yöntem ve Teknik Seçim Ölçütleri ve Öncelik Sırası",
       "metin": "Öğretmen yöntem ve teknik seçerken birçok koşulu birlikte değerlendirir: dersin ve içeriğin özelliği, öğrencilerin güdülenme düzeyi, farklı öğrenme stratejileri, öğretmenin yönteme yatkınlığı, süre ve maliyet, okul olanakları, sınıf mevcudu ve fiziki koşullar.\nAncak sınavlarda en sık sorulan ayrım **öncelik sırasıdır**: en belirleyici etken her zaman **öğretimin hedeflerine (kazanımlarına) uygunluk**tur.",
       "tablo": {
-        "basliklar": ["Öncelik Sırası", "Ölçüt"],
+        "basliklar": [
+          "Öncelik Sırası",
+          "Ölçüt"
+        ],
         "satirlar": [
-          ["1 (En önemli)", "Öğretimin hedeflerine (kazanımlarına) uygunluk"],
-          ["2", "Öğrenci düzeyine (seviye ve hazırbulunuşluğa) uygunluk"],
-          ["3", "Öğrencinin ilgi, yetenek ve gereksinimlerine uygunluk"],
-          ["4", "Sınıfta etkili öğretimi sağlamaya uygunluk"]
+          [
+            "1 (En önemli)",
+            "Öğretimin hedeflerine (kazanımlarına) uygunluk"
+          ],
+          [
+            "2",
+            "Öğrenci düzeyine (seviye ve hazırbulunuşluğa) uygunluk"
+          ],
+          [
+            "3",
+            "Öğrencinin ilgi, yetenek ve gereksinimlerine uygunluk"
+          ],
+          [
+            "4",
+            "Sınıfta etkili öğretimi sağlamaya uygunluk"
+          ]
         ]
       }
     },
@@ -74,10 +109,19 @@
       "baslik": "Anlatım (Sunu) Yöntemi",
       "metin": "Öğretmenin merkezde olduğu en klasik öğretim yöntemidir; **sunuş yoluyla** öğretim stratejisi ve çoğunlukla **bilme** düzeyi hedefleriyle kullanılır. Kısa zamanda geniş müfredatı kalabalık gruplara aktarabildiği için **ekonomiktir**; ancak öğrencinin pasif kalması en önemli sınırlılığıdır.\nAnlatım şu durumlarda etkilidir: dersin girişinde dikkat çekme ve güdüleme, temel veya anlaşılması güç karmaşık kavramların organize biçimde açıklanması (kavram yanılgısını önleme), özet/tekrar ve duyuşsal hedeflerin kazandırılması (ör. Atatürk'e saygı). Soru-cevap ve tartışmayla desteklendiğinde, beden dili ve ses tonu etkili kullanıldığında verimi artar.",
       "tablo": {
-        "basliklar": ["Anlatım Türü", "Özellikler"],
+        "basliklar": [
+          "Anlatım Türü",
+          "Özellikler"
+        ],
         "satirlar": [
-          ["Formal (Düz Anlatım)", "Ders planı ve öğretim tasarımı çerçevesinde, tek yönlü iletişim; öğrenci katılımı yoktur."],
-          ["İnformal (İnformal Düz Anlatım)", "Plan dışı günlük ve aktüel konular; çok yönlü iletişim ve öğrenci katılımı vardır."]
+          [
+            "Formal (Düz Anlatım)",
+            "Ders planı ve öğretim tasarımı çerçevesinde, tek yönlü iletişim; öğrenci katılımı yoktur."
+          ],
+          [
+            "İnformal (İnformal Düz Anlatım)",
+            "Plan dışı günlük ve aktüel konular; çok yönlü iletişim ve öğrenci katılımı vardır."
+          ]
         ]
       }
     },
@@ -85,16 +129,43 @@
       "baslik": "Tartışma Yöntemi ve Temel Sınıf İçi Teknikler",
       "metin": "Tartışma yöntemi öğrencileri düşünmeye yöneltir, anlaşılmayan noktaları açıklar ve bilgileri pekiştirir; **buluş yolu** stratejisiyle hem bilişsel (kavrama) hem duyuşsal hedeflerde etkilidir. **Büyük grup tartışması** öğretmenin tüm sınıfın katılımıyla yürüttüğü tartışmadır; **küçük grup tartışması** ise öğrencilerin kendi aralarında küçük gruplar hâlinde çalışmasına dayanır.",
       "tablo": {
-        "basliklar": ["Teknik", "Temel Özellik / Ayırt Edici İpucu"],
+        "basliklar": [
+          "Teknik",
+          "Temel Özellik / Ayırt Edici İpucu"
+        ],
         "satirlar": [
-          ["Münazara (Savlı Tartışma)", "İki zıt grup (tez–antitez), jüri önünde; bilimsellikten çok savunma/ikna gücü; inanmadığı fikri savunma sınırlılığı"],
-          ["Görüş Geliştirme", "Çelişkili konuda 'Katılıyorum / Tamamen katılıyorum / Katılmıyorum'; öğrenci gerekçesiyle görüş değiştirebilir"],
-          ["Zıt Panel", "Sınıf soru soran ve cevap veren 2 gruba ayrılır; tekrar, pekiştirme ve kavram yanılgısı düzeltme"],
-          ["Sokrat Semineri", "Zor/üst düzey bir metnin (ör. seçim beyannamesi, AİHM kararı) halka hâlinde lider öncülüğünde incelenmesi"],
-          ["Sokratik Tartışma", "2 aşama: A. Alaysı (ironi: bildiğinin tutarsızlığını gösterme) ve B. Doğurtmaca (maeutik: ipucu sorularla buldurma)"],
-          ["Güdümlü Tartışma", "Hedefi önceden öğretmen belirler; yönerge/sorularla yönlendirir (tek yönlü düşünme)"],
-          ["Delphi Tekniği", "Uzmanlardan (çoğunlukla yazılı) sistematik görüş toplayıp çoğunluk uzlaşısıyla çözüm üretme"],
-          ["Brifing", "Kurumun yapısı/işleyişi veya teknik bir konunun yetkili/uzman tarafından bilgilendirme amaçlı sunumu"]
+          [
+            "Münazara (Savlı Tartışma)",
+            "İki zıt grup (tez–antitez), jüri önünde; bilimsellikten çok savunma/ikna gücü; inanmadığı fikri savunma sınırlılığı"
+          ],
+          [
+            "Görüş Geliştirme",
+            "Çelişkili konuda 'Katılıyorum / Tamamen katılıyorum / Katılmıyorum'; öğrenci gerekçesiyle görüş değiştirebilir"
+          ],
+          [
+            "Zıt Panel",
+            "Sınıf soru soran ve cevap veren 2 gruba ayrılır; tekrar, pekiştirme ve kavram yanılgısı düzeltme"
+          ],
+          [
+            "Sokrat Semineri",
+            "Zor/üst düzey bir metnin (ör. seçim beyannamesi, AİHM kararı) halka hâlinde lider öncülüğünde incelenmesi"
+          ],
+          [
+            "Sokratik Tartışma",
+            "2 aşama: A. Alaysı (ironi: bildiğinin tutarsızlığını gösterme) ve B. Doğurtmaca (maeutik: ipucu sorularla buldurma)"
+          ],
+          [
+            "Güdümlü Tartışma",
+            "Hedefi önceden öğretmen belirler; yönerge/sorularla yönlendirir (tek yönlü düşünme)"
+          ],
+          [
+            "Delphi Tekniği",
+            "Uzmanlardan (çoğunlukla yazılı) sistematik görüş toplayıp çoğunluk uzlaşısıyla çözüm üretme"
+          ],
+          [
+            "Brifing",
+            "Kurumun yapısı/işleyişi veya teknik bir konunun yetkili/uzman tarafından bilgilendirme amaçlı sunumu"
+          ]
         ]
       },
       "uyari": "Jüri yalnızca **münazara** tekniğinde (küçük grup tartışması) oluşturulur; tüm sınıfın katıldığı büyük grup tartışmasında öğrencileri jüri yapmak uygun değildir."
@@ -103,11 +174,31 @@
       "baslik": "Kurul / Uzman Katılımlı Tartışma Teknikleri ve Panel–Forum–Açık Oturum",
       "metin": "Sınavda en sık karıştırılan üçlü **Panel, Forum ve Açık Oturum**dur. Ayrımı netleştirmek için iki soruya bakılır: (1) Dinleyiciler aktif tartışmaya katılıp bir **sonuca** ulaşılmak isteniyor mu? (**Forum**) (2) Konuşmacılar **başkan söz verdikçe** sırayla görüş bildirip aralarında tartışmıyor mu? (**Açık Oturum**) (3) Hazırlıklı uzman grup konuyu farklı boyutlarıyla **derinliğine** ele alıp sonuca ulaşma hedeflemiyor mu? (**Panel**).\nDiğer uzman/sunum teknikleri: **Kollegyum** (sınıfa misafir uzman getirme veya uzman kaynak grup + öğrenci tartışmacı grup), **Kolokyum** (bilim insanlarının akademik toplantısı, ör. doçentlik bilim sınavı), **Çalışma Grubu** (panele benzer ama önceden araştırma-inceleme yapılıp rapor sunulur) ve **Sempozyum** (bilimsel/sanatsal konularda birkaç oturumda **tebliğ/bildiri** sunumu; sunum sırasında tartışma yapılmaz, sonda soru-cevap/eleştiri yapılır; kitap örnek sorusunda 3–6 üye ve 15–20 dk belirtilmiştir).",
       "tablo": {
-        "basliklar": ["Ölçüt", "Panel", "Forum", "Açık Oturum"],
+        "basliklar": [
+          "Ölçüt",
+          "Panel",
+          "Forum",
+          "Açık Oturum"
+        ],
         "satirlar": [
-          ["Katılımcılar", "Hazırlıklı / uzman küçük grup", "Farklı görüşteki kişi/gruplar + dinleyiciler", "3–5 konuşmacı + yöneten başkan"],
-          ["Etkileşim", "Konu çok boyutlu ve derinliğine ele alınır (sonda sınıf soruları)", "Katılımcı ve dinleyicilerin karşılıklı tartışması", "Başkan söz verdikçe sırayla açıklama; aralarında tartışma yok"],
-          ["Sonuç Hedefi", "Sonuca (gerçeğe) ulaşmak beklenmez", "Bir sonuca (gerçeğe) ulaşmak hedeflenir", "Görüşlerin sistematik paylaşımı"]
+          [
+            "Katılımcılar",
+            "Hazırlıklı / uzman küçük grup",
+            "Farklı görüşteki kişi/gruplar + dinleyiciler",
+            "3–5 konuşmacı + yöneten başkan"
+          ],
+          [
+            "Etkileşim",
+            "Konu çok boyutlu ve derinliğine ele alınır (sonda sınıf soruları)",
+            "Katılımcı ve dinleyicilerin karşılıklı tartışması",
+            "Başkan söz verdikçe sırayla açıklama; aralarında tartışma yok"
+          ],
+          [
+            "Sonuç Hedefi",
+            "Sonuca (gerçeğe) ulaşmak beklenmez",
+            "Bir sonuca (gerçeğe) ulaşmak hedeflenir",
+            "Görüşlerin sistematik paylaşımı"
+          ]
         ]
       },
       "uyari": "Kitapta s. 329 ve s. 331'de Panel için 'katılımcıların arasında tartışma yapılmaz' denirken, s. 332 Örnek Soru 1 çözümünde ve Örnek Soru 2 IV. öncülde 'aralarında tartışma' ifadesi kullanılmıştır. Ayırt ederken **derinliğine/çok yönlü inceleme + sonuca ulaşma beklenmemesi** vurgusunu esas al."
@@ -147,7 +238,9 @@
       "neden": "Uygulamada zaman ve sınıf mevcudu çok hissedildiği için en önemli ölçüt oldukları düşünülüyor.",
       "hatirlatma": "Yöntem ve teknik seçiminde 1. ve en önemli ölçüt her zaman **öğretimin hedeflerine (kazanımlarına) uygunluk**tur.",
       "ilgiliAdim": 0,
-      "karisanKavramlar": ["yontem-secim-olcutleri"]
+      "karisanKavramlar": [
+        "yontem-secim-olcutleri"
+      ]
     },
     {
       "id": "anlatim-formal-informal",
@@ -155,7 +248,9 @@
       "neden": "Anlatım her zaman tamamen katılımsız ve etkisiz sanılıyor.",
       "hatirlatma": "Formal anlatım planlı ve tek yönlüdür; informal anlatım günlük/aktüel konularda çok yönlü ve katılımlıdır. Anlatım, organize bilgi verip kavram yanılgısını önlemede etkilidir.",
       "ilgiliAdim": 1,
-      "karisanKavramlar": ["anlatim-yontemi"]
+      "karisanKavramlar": [
+        "anlatim-yontemi"
+      ]
     },
     {
       "id": "buyuk-kucuk-grup-juri",
@@ -163,7 +258,10 @@
       "neden": "Değerlendirme amacıyla tartışmaya jüri eklemenin tüm tartışma türlerinde geçerli olduğu sanılıyor.",
       "hatirlatma": "Büyük grup tartışmasında tüm sınıf aktif katılır; **jüri** yalnızca küçük grup tartışma tekniklerinden **münazara**da yer alır.",
       "ilgiliAdim": 2,
-      "karisanKavramlar": ["tartisma-yontemi", "munazara-gorus-zit"]
+      "karisanKavramlar": [
+        "tartisma-yontemi",
+        "munazara-gorus-zit"
+      ]
     },
     {
       "id": "munazara-gorus-karisikligi",
@@ -171,7 +269,9 @@
       "neden": "Üçü de karşıt görüş/soru-cevap içerdiği için birbirine benzetiliyor.",
       "hatirlatma": "Münazara = jüri önünde ikna/tez-antitez; Görüş Geliştirme = gerekçeli fikir değiştirme; Zıt Panel = soru soran/cevap veren gruplarla tekrar-pekiştirme.",
       "ilgiliAdim": 2,
-      "karisanKavramlar": ["munazara-gorus-zit"]
+      "karisanKavramlar": [
+        "munazara-gorus-zit"
+      ]
     },
     {
       "id": "panel-forum-acikoturum-karisikligi",
@@ -179,7 +279,9 @@
       "neden": "Üçünde de bir grup ve dinleyiciler bulunduğu için dinleyici rolü ve sonuç hedefi karıştırılıyor.",
       "hatirlatma": "Panel = derinliğine/çok yönlü, sonuç beklenmez; Forum = dinleyici aktif tartışma + sonuç hedeflenir; Açık Oturum = başkan söz verdikçe sırayla, tartışma yok.",
       "ilgiliAdim": 3,
-      "karisanKavramlar": ["panel-forum-acikoturum"]
+      "karisanKavramlar": [
+        "panel-forum-acikoturum"
+      ]
     },
     {
       "id": "sempozyum-kollegyum-karisikligi",
@@ -187,7 +289,9 @@
       "neden": "Hepsi uzman/akademik sunum içerdiği için ayırt edici ipuçları unutuluyor.",
       "hatirlatma": "Sempozyum = çok oturumlu tebliğ/bildiri (3–6 üye, 15–20 dk); Kolokyum = bilim insanları toplantısı; Kollegyum = misafir uzman veya uzman+öğrenci iki grup; Çalışma Grubu = araştırma raporu sunumu.",
       "ilgiliAdim": 3,
-      "karisanKavramlar": ["sempozyum-kolokyum-kollegyum"]
+      "karisanKavramlar": [
+        "sempozyum-kolokyum-kollegyum"
+      ]
     },
     {
       "id": "sokratik-delphi-karisikligi",
@@ -195,7 +299,9 @@
       "neden": "İsim benzerlikleri ve hepsinin sorgulama/uzman görüşü içermesi kafa karıştırıyor.",
       "hatirlatma": "Sokrat Semineri = zor metin analizi; Sokratik Tartışma = alaysı (ironi) + doğurtmaca (maeutik); Güdümlü = öğretmen yönlendirmeli tek yönlü; Delphi = yazılı uzman uzlaşısı; Brifing = kurumsal bilgilendirme.",
       "ilgiliAdim": 2,
-      "karisanKavramlar": ["sokratik-ve-uzman-teknikler"]
+      "karisanKavramlar": [
+        "sokratik-ve-uzman-teknikler"
+      ]
     },
     {
       "id": "ornek-olay-proje-karisikligi",
@@ -203,7 +309,9 @@
       "neden": "Soru kökünde 'metni yeniden yazma' veya 'problem durumu' ifadeleri geçince farklı teknikler seçiliyor.",
       "hatirlatma": "Verilen gerçek/yaşanabilir problem durumunu tartışıp çözüm üretme ve buna göre yeniden düzenleme **örnek olay incelemesi**dir.",
       "ilgiliAdim": 4,
-      "karisanKavramlar": ["ornek-olay-yontemi"]
+      "karisanKavramlar": [
+        "ornek-olay-yontemi"
+      ]
     }
   ],
   "sorular": [
@@ -212,14 +320,37 @@
       "rol": "alistirma",
       "altKavram": "anlatim-yontemi",
       "soru": "Metin Öğretmen öğrencilerinin konuyla ilgili organize bilgilere sahip olması gerektiğini, aksi hâlde bilgi karmaşası ve kavram yanılgıları yaşayabileceklerini düşünmektedir. Metin Öğretmen'in hangi yöntem veya tekniği kullanması daha uygundur?",
-      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 328, "pdfSayfa": 323 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 328 örnek soru (B) ile uyumlu." },
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 328,
+        "pdfSayfa": 323
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 328 örnek soru (B) ile uyumlu."
+      },
       "secenekler": [
-        { "metin": "Örnek olay", "yanilgi": "ornek-olay-proje-karisikligi" },
-        { "metin": "Düz anlatım" },
-        { "metin": "Soru-cevap", "yanilgi": "anlatim-formal-informal" },
-        { "metin": "Drama", "yanilgi": "anlatim-formal-informal" },
-        { "metin": "Benzetim", "yanilgi": "anlatim-formal-informal" }
+        {
+          "metin": "Örnek olay",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        },
+        {
+          "metin": "Düz anlatım"
+        },
+        {
+          "metin": "Soru-cevap",
+          "yanilgi": "anlatim-formal-informal"
+        },
+        {
+          "metin": "Drama",
+          "yanilgi": "anlatim-formal-informal"
+        },
+        {
+          "metin": "Benzetim",
+          "yanilgi": "anlatim-formal-informal"
+        }
       ],
       "dogru": 1,
       "cozum": [
@@ -231,14 +362,36 @@
       "rol": "alistirma",
       "altKavram": "yontem-secim-olcutleri",
       "soru": "Öğretme-öğrenme strateji, yöntem ve tekniklerini belirlemede dikkat edilmesi gereken en önemli (birinci öncelikli) etken aşağıdakilerden hangisidir?",
-      "kaynak": { "kod": "KITAP", "basiliSayfa": 326, "pdfSayfa": 321 },
-      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP basılı s. 326 UYARI kutusu ve öncelik tablosu ile doğrulandı." },
+      "kaynak": {
+        "kod": "KITAP",
+        "basiliSayfa": 326,
+        "pdfSayfa": 321
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi",
+        "not": "KITAP basılı s. 326 UYARI kutusu ve öncelik tablosu ile doğrulandı."
+      },
       "secenekler": [
-        { "metin": "Öğretimin hedeflerine (kazanımlarına) uygunluk" },
-        { "metin": "Süre ve maliyet yönünden uygunluk", "yanilgi": "yontem-secim-onceligi" },
-        { "metin": "Dersliğin fiziki koşullarına uygunluk", "yanilgi": "yontem-secim-onceligi" },
-        { "metin": "Okulun sahip olduğu kaynaklarla uygulanabilirlik", "yanilgi": "yontem-secim-onceligi" },
-        { "metin": "Öğrencinin sınıf içi oturma düzenine uygunluk", "yanilgi": "yontem-secim-onceligi" }
+        {
+          "metin": "Öğretimin hedeflerine (kazanımlarına) uygunluk"
+        },
+        {
+          "metin": "Süre ve maliyet yönünden uygunluk",
+          "yanilgi": "yontem-secim-onceligi"
+        },
+        {
+          "metin": "Dersliğin fiziki koşullarına uygunluk",
+          "yanilgi": "yontem-secim-onceligi"
+        },
+        {
+          "metin": "Okulun sahip olduğu kaynaklarla uygulanabilirlik",
+          "yanilgi": "yontem-secim-onceligi"
+        },
+        {
+          "metin": "Öğrencinin sınıf içi oturma düzenine uygunluk",
+          "yanilgi": "yontem-secim-onceligi"
+        }
       ],
       "dogru": 0,
       "cozum": [
@@ -251,14 +404,36 @@
       "rol": "alistirma",
       "altKavram": "sokratik-ve-uzman-teknikler",
       "soru": "Öğrencilere bildiklerinden emin oldukları konuda sorular sorarak bilgilerinin tutarsızlığını hissettirme (alaysı/ironi) ve ardından ipucu sorularıyla doğru bilgiyi buldurma (doğurtmaca/maeutik) aşamalarını içeren tartışma tekniği hangisidir?",
-      "kaynak": { "kod": "KITAP", "basiliSayfa": 330, "pdfSayfa": 325 },
-      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP basılı s. 330 Sokratik Tartışma tablosu ile doğrulandı." },
+      "kaynak": {
+        "kod": "KITAP",
+        "basiliSayfa": 330,
+        "pdfSayfa": 325
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi",
+        "not": "KITAP basılı s. 330 Sokratik Tartışma tablosu ile doğrulandı."
+      },
       "secenekler": [
-        { "metin": "Sokrat semineri", "yanilgi": "sokratik-delphi-karisikligi" },
-        { "metin": "Güdümlü tartışma", "yanilgi": "sokratik-delphi-karisikligi" },
-        { "metin": "Delphi tekniği", "yanilgi": "sokratik-delphi-karisikligi" },
-        { "metin": "Sokratik tartışma" },
-        { "metin": "Brifing", "yanilgi": "sokratik-delphi-karisikligi" }
+        {
+          "metin": "Sokrat semineri",
+          "yanilgi": "sokratik-delphi-karisikligi"
+        },
+        {
+          "metin": "Güdümlü tartışma",
+          "yanilgi": "sokratik-delphi-karisikligi"
+        },
+        {
+          "metin": "Delphi tekniği",
+          "yanilgi": "sokratik-delphi-karisikligi"
+        },
+        {
+          "metin": "Sokratik tartışma"
+        },
+        {
+          "metin": "Brifing",
+          "yanilgi": "sokratik-delphi-karisikligi"
+        }
       ],
       "dogru": 3,
       "cozum": [
@@ -271,14 +446,37 @@
       "rol": "konuTesti",
       "altKavram": "tartisma-yontemi",
       "soru": "Sosyal bilgiler dersinde 10 öğrencisi bulunan bir öğretmenin büyük grup tartışması yöntem veya tekniğini kullanırken aşağıdakilerden hangisini yapması uygun değildir?",
-      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 331, "pdfSayfa": 326 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 331 örnek soru (D) ile uyumlu." },
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 331,
+        "pdfSayfa": 326
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 331 örnek soru (D) ile uyumlu."
+      },
       "secenekler": [
-        { "metin": "Tartışmayı öğrencileri gruplara ayırmadan başlatması", "yanilgi": "buyuk-kucuk-grup-juri" },
-        { "metin": "Sunulan problemin ardından tartışmaya gönüllü öğrencilerden başlaması", "yanilgi": "buyuk-kucuk-grup-juri" },
-        { "metin": "Daha önceden konuyu araştırma görevi verdiği öğrenciyi lider seçmesi", "yanilgi": "buyuk-kucuk-grup-juri" },
-        { "metin": "Araştırma görevi verdiği üç öğrenciyi tartışmayı değerlendirmek için jüri belirlemesi" },
-        { "metin": "Tartışma etkinliğinde her öğrencinin katılımını desteklemesi", "yanilgi": "buyuk-kucuk-grup-juri" }
+        {
+          "metin": "Tartışmayı öğrencileri gruplara ayırmadan başlatması",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        },
+        {
+          "metin": "Sunulan problemin ardından tartışmaya gönüllü öğrencilerden başlaması",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        },
+        {
+          "metin": "Daha önceden konuyu araştırma görevi verdiği öğrenciyi lider seçmesi",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        },
+        {
+          "metin": "Araştırma görevi verdiği üç öğrenciyi tartışmayı değerlendirmek için jüri belirlemesi"
+        },
+        {
+          "metin": "Tartışma etkinliğinde her öğrencinin katılımını desteklemesi",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        }
       ],
       "dogru": 3,
       "cozum": [
@@ -290,14 +488,37 @@
       "rol": "konuTesti",
       "altKavram": "panel-forum-acikoturum",
       "soru": "'Türkiye'nin enerji kaynakları nelerdir? Nasıl kullanılıyor? En verimli nasıl kullanılır?' başlıklarında öğrencilerin bilgilenmelerini, yorum yapmalarını, sorun ve çözümler üzerine düşünmelerini, sorgulamalarını ve soru sormalarını amaçlayan öğretmen hangi tekniği kullanırsa amacına ulaşma olasılığı daha yüksek olur?",
-      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 332, "pdfSayfa": 327 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 332 örnek soru (C) ile uyumlu. (Panelde kendi aralarında tartışma ifadesi için s. 329–331 çelişki uyarısına bakınız.)" },
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 332,
+        "pdfSayfa": 327
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 332 örnek soru (C) ile uyumlu. (Panelde kendi aralarında tartışma ifadesi için s. 329–331 çelişki uyarısına bakınız.)"
+      },
       "secenekler": [
-        { "metin": "Münazara", "yanilgi": "munazara-gorus-karisikligi" },
-        { "metin": "Görüş geliştirme", "yanilgi": "munazara-gorus-karisikligi" },
-        { "metin": "Panel" },
-        { "metin": "Beyin fırtınası", "yanilgi": "panel-forum-acikoturum-karisikligi" },
-        { "metin": "Kollegyum", "yanilgi": "sempozyum-kollegyum-karisikligi" }
+        {
+          "metin": "Münazara",
+          "yanilgi": "munazara-gorus-karisikligi"
+        },
+        {
+          "metin": "Görüş geliştirme",
+          "yanilgi": "munazara-gorus-karisikligi"
+        },
+        {
+          "metin": "Panel"
+        },
+        {
+          "metin": "Beyin fırtınası",
+          "yanilgi": "panel-forum-acikoturum-karisikligi"
+        },
+        {
+          "metin": "Kollegyum",
+          "yanilgi": "sempozyum-kollegyum-karisikligi"
+        }
       ],
       "dogru": 2,
       "cozum": [
@@ -310,14 +531,37 @@
       "altKavram": "panel-forum-acikoturum",
       "siralamaSabit": true,
       "soru": "I. Farklı görüşteki grubun konuyu dinleyicilerin katılımıyla tartışması\nII. Bilimsel, sanatsal, düşünsel konuların çok sayıda katılımcıyla birkaç oturumda ele alınması\nIII. İki grubun tez–antitez olarak jüri önünde tartışması\nIV. Gruptaki üyelerin bir konuyu aydınlatmak için eğilim ve görüşlerini ortaya koyması\nV. Katılımcıların görüşlerini dinleyicilere sırayla açıklaması\nBu özellikler sırasıyla hangi tartışma teknikleridir?",
-      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 2, "basiliSayfa": 332, "pdfSayfa": 327 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 332 örnek soru (A) ile uyumlu." },
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 2,
+        "basiliSayfa": 332,
+        "pdfSayfa": 327
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 332 örnek soru (A) ile uyumlu."
+      },
       "secenekler": [
-        { "metin": "Forum / Sempozyum / Münazara / Panel / Açık oturum" },
-        { "metin": "Panel / Sempozyum / Açık oturum / Forum / Münazara", "yanilgi": "panel-forum-acikoturum-karisikligi" },
-        { "metin": "Sempozyum / Panel / Münazara / Açık oturum / Forum", "yanilgi": "sempozyum-kollegyum-karisikligi" },
-        { "metin": "Forum / Münazara / Sempozyum / Açık oturum / Panel", "yanilgi": "munazara-gorus-karisikligi" },
-        { "metin": "Sempozyum / Münazara / Forum / Açık oturum / Panel", "yanilgi": "sempozyum-kollegyum-karisikligi" }
+        {
+          "metin": "Forum / Sempozyum / Münazara / Panel / Açık oturum"
+        },
+        {
+          "metin": "Panel / Sempozyum / Açık oturum / Forum / Münazara",
+          "yanilgi": "panel-forum-acikoturum-karisikligi"
+        },
+        {
+          "metin": "Sempozyum / Panel / Münazara / Açık oturum / Forum",
+          "yanilgi": "sempozyum-kollegyum-karisikligi"
+        },
+        {
+          "metin": "Forum / Münazara / Sempozyum / Açık oturum / Panel",
+          "yanilgi": "munazara-gorus-karisikligi"
+        },
+        {
+          "metin": "Sempozyum / Münazara / Forum / Açık oturum / Panel",
+          "yanilgi": "sempozyum-kollegyum-karisikligi"
+        }
       ],
       "dogru": 0,
       "cozum": [
@@ -329,14 +573,37 @@
       "rol": "konuTesti",
       "altKavram": "sempozyum-kolokyum-kollegyum",
       "soru": "Bir konunun çeşitli yönleriyle küçük bir grup tarafından sunulması için yapılan seri hâldeki konuşmalardır. Her oturumda üye sayısı 3'ten az 6'dan çok olmaz ve üyeler önceden hazırladığı konuda 15–20 dakika konuşur. Bu grup tartışması yöntemi aşağıdakilerden hangisidir?",
-      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 3, "basiliSayfa": 332, "pdfSayfa": 327 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 332 örnek soru (C) ile uyumlu." },
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 3,
+        "basiliSayfa": 332,
+        "pdfSayfa": 327
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 332 örnek soru (C) ile uyumlu."
+      },
       "secenekler": [
-        { "metin": "Münazara", "yanilgi": "munazara-gorus-karisikligi" },
-        { "metin": "Panel", "yanilgi": "panel-forum-acikoturum-karisikligi" },
-        { "metin": "Sempozyum" },
-        { "metin": "Forum", "yanilgi": "panel-forum-acikoturum-karisikligi" },
-        { "metin": "Açık oturum", "yanilgi": "panel-forum-acikoturum-karisikligi" }
+        {
+          "metin": "Münazara",
+          "yanilgi": "munazara-gorus-karisikligi"
+        },
+        {
+          "metin": "Panel",
+          "yanilgi": "panel-forum-acikoturum-karisikligi"
+        },
+        {
+          "metin": "Sempozyum"
+        },
+        {
+          "metin": "Forum",
+          "yanilgi": "panel-forum-acikoturum-karisikligi"
+        },
+        {
+          "metin": "Açık oturum",
+          "yanilgi": "panel-forum-acikoturum-karisikligi"
+        }
       ],
       "dogru": 2,
       "cozum": [
@@ -348,18 +615,209 @@
       "rol": "konuTesti",
       "altKavram": "ornek-olay-yontemi",
       "soru": "Dersinde probleme dayalı öğrenmeyi kullanmayı planlayan öğretmen, öğrencileri küçük gruplara ayırmış ve ilgilerini çekebilecek bir problem durumu vermiştir. Grupların metindeki olumsuzlukları tartışarak belirlemelerini, çözüm önermelerini ve olmasını önerdikleri biçimde metni yeniden yazmalarını istemiştir. Bu yöntem/teknik hangisidir?",
-      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 333, "pdfSayfa": 328 },
-      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 333 örnek soru (C) ile uyumlu." },
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 333,
+        "pdfSayfa": 328
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 333 örnek soru (C) ile uyumlu."
+      },
       "secenekler": [
-        { "metin": "Problem oluşturma", "yanilgi": "ornek-olay-proje-karisikligi" },
-        { "metin": "Senaryo yazma", "yanilgi": "ornek-olay-proje-karisikligi" },
-        { "metin": "Örnek olay inceleme" },
-        { "metin": "Tartışma", "yanilgi": "buyuk-kucuk-grup-juri" },
-        { "metin": "İstasyon", "yanilgi": "ornek-olay-proje-karisikligi" }
+        {
+          "metin": "Problem oluşturma",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        },
+        {
+          "metin": "Senaryo yazma",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        },
+        {
+          "metin": "Örnek olay inceleme"
+        },
+        {
+          "metin": "Tartışma",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        },
+        {
+          "metin": "İstasyon",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        }
       ],
       "dogru": 2,
       "cozum": [
         "Gerçek ya da yaşanabilir bir problem durumu metninin incelenmesi, olumsuzluk nedenlerinin tartışılması ve çözüm önerileriyle yeniden düzenlenmesi **örnek olay inceleme** yöntemidir."
+      ]
+    },
+    {
+      "id": "oyt2-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "munazara-gorus-zit",
+      "soru": "Aşağıdakilerden hangisi münazara tekniğinin etkili bir öğretim yöntemi olarak kullanılmasını engelleyen en önemli sınırlılıktır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 7,
+        "basiliSayfa": 376,
+        "pdfSayfa": 371
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S7: B) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrenci gruplarını yarışa ve rekabete sokması",
+          "yanilgi": "munazara-gorus-karisikligi"
+        },
+        {
+          "metin": "Öğrencileri inanmadığı ve benimsemediği düşünceleri savunma durumuna sokması"
+        },
+        {
+          "metin": "Jürinin tarafsız olmasını sağlamanın zor olması",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        },
+        {
+          "metin": "Etkili konuşan öğrencilerin baskın olması",
+          "yanilgi": "munazara-gorus-karisikligi"
+        },
+        {
+          "metin": "Dinleyici öğrencilerin dinleme becerisinin gelişmesi",
+          "yanilgi": "munazara-gorus-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Münazarada savunulacak tez önceden gruplara verildiği için öğrenciler gerçekte inanmadıkları bir düşünceyi savunmak zorunda kalabilirler; kitabın anahtarı bunu en önemli sınırlılık olarak gösterir."
+      ]
+    },
+    {
+      "id": "oyt2-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "ornek-olay-yontemi",
+      "soru": "Örnek olay yönteminin en önemli özelliği aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "KT2",
+        "soruNo": 18,
+        "basiliSayfa": 378,
+        "pdfSayfa": 373
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 378 KT2 anahtar şeridi (S18: A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Daha çok toplumsal ya da sosyal problemlerin analizini yapma"
+        },
+        {
+          "metin": "Problemleri hissetmeyi ve tanımlamayı sağlaması",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        },
+        {
+          "metin": "Araştırma-inceleme yapma becerilerini geliştirme",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        },
+        {
+          "metin": "Öğrenciler arasında etkileşimi geliştirmesi",
+          "yanilgi": "buyuk-kucuk-grup-juri"
+        },
+        {
+          "metin": "Dersin sonuç bölümünde uygulandığında etkili olması",
+          "yanilgi": "yontem-secim-onceligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Örnek olay yöntemi, özellikle gerçek yaşamdaki toplumsal ve sosyal problemlerin sınıf ortamında analiz edilip çözüm önerileri geliştirilmesine odaklanır."
+      ]
+    },
+    {
+      "id": "oyt2-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "panel-forum-acikoturum",
+      "soru": "Aşağıdaki açıklamalar tartışma teknikleriyle eşleştirildiğinde hangisi dışarıda kalır?\n• Aynı anda farklı oturumlarda bilimsel toplantıların yapılması\n• Sınıfın iki gruba ayrılıp bir tarafın soru sorması, uzman diğer tarafın cevap vermesi\n• Güncel bir konuda başkandan söz alarak sırayla fikir belirtilmesi\n• Alanında uzman üç veya dört kişinin konuyu alt başlıklara bölüp sırayla dinleyicileri aydınlatması",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 9,
+        "basiliSayfa": 14,
+        "pdfSayfa": 12
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı (A); kitap notlarıyla kör doğrulama tutarlı. Not: SB öncülünde aydınlatması sözcüğü baskıda aydınlatmaması olarak çıkmış."
+      },
+      "secenekler": [
+        {
+          "metin": "Sokratik tartışma"
+        },
+        {
+          "metin": "Panel",
+          "yanilgi": "panel-forum-acikoturum-karisikligi"
+        },
+        {
+          "metin": "Açık oturum",
+          "yanilgi": "panel-forum-acikoturum-karisikligi"
+        },
+        {
+          "metin": "Kollegyum",
+          "yanilgi": "sempozyum-kollegyum-karisikligi"
+        },
+        {
+          "metin": "Sempozyum",
+          "yanilgi": "sempozyum-kollegyum-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Eşzamanlı bilimsel oturumlar sempozyuma, soru soran ve yanıtlayan uzman iki grup kollegyuma, başkan sözüyle sırayla konuşma açık oturuma ve konuyu alt başlıklara ayıran uzman grup panele karşılık gelir; Sokratik tartışma dışarıda kalır."
+      ]
+    },
+    {
+      "id": "oyt2-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "sokratik-ve-uzman-teknikler",
+      "soru": "Aşağıdaki öğretim yöntemi ve kullanım amacı eşleştirmelerinden hangisi yanlıştır?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T6",
+        "soruNo": 7,
+        "basiliSayfa": 18,
+        "pdfSayfa": 16
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı (E); kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Altı veya yedi kişilik uzman grubun somut çözüm yolu ya da ürün çıkarması – Workshop (çalıştay)",
+          "yanilgi": "sempozyum-kollegyum-karisikligi"
+        },
+        {
+          "metin": "Öğrencilere bilimsel süreç becerileri kullandırarak üst düzey düşünme kazandırılması – Problem çözme",
+          "yanilgi": "ornek-olay-proje-karisikligi"
+        },
+        {
+          "metin": "Alanında uzman bir kişinin sınıfa bilgilendirme yapması – Konferans",
+          "yanilgi": "anlatim-formal-informal"
+        },
+        {
+          "metin": "Dinleyicilerin katılımcılara her an soru sorabildiği karşılıklı süreç – Forum",
+          "yanilgi": "panel-forum-acikoturum-karisikligi"
+        },
+        {
+          "metin": "Öğrencilerin görüşlerinin ikili gruplardan dörtlüye doğru çoğalması – Sokratik tartışma"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Bireysel düşüncenin 1-2-4-8 düzeninde büyüyerek paylaşılması kartopu tekniğidir; Sokratik tartışma ise alaycı (ironik) sorgulama ve doğurtmaca (maiötik) aşamalarına dayanır."
       ]
     }
   ]
