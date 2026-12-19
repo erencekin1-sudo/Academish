@@ -2,10 +2,13 @@
   "id": "yargi-deneme-5",
   "ad": "Yargı MEB-AGS Deneme 5",
   "sureDk": 40,
-  "mevzuatSayisi": 8,
+  "mevzuatSayisi": 0,
   "kaynak": {
     "kod": "DENEME",
-    "pdfSayfaAraligi": [133, 151]
+    "pdfSayfaAraligi": [
+      133,
+      151
+    ]
   },
   "sorular": [
     {
@@ -1040,6 +1043,352 @@
       "cozum": [
         "İnternet tabanlı öğretme-öğrenme yaklaşımını bilgisayar destekli yaklaşımdan ayıran en önemli özellik özel hazırlanmış web ortamlarını kullanmasıdır.",
         "Bilgisayar destekli öğretimde ise özel hazırlanmış bilgisayar programları kullanılır. Bu nedenle doğru özellikler teknoloji destekli – bireysel öğrenme ilkelerine göre – web ortamı şeklindedir."
+      ]
+    },
+    {
+      "id": "dn5-q73",
+      "dersId": "tc-anayasasi",
+      "soru": "T.C. Anayasasına göre Kamu Denetçiliği Kurumu hangi organa veya yüksek kuruma bağlı olarak kurulmuştur?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 5",
+        "soruNo": 73,
+        "basiliSayfa": 134,
+        "pdfSayfa": 139
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "TBMM Başkanlığı"
+        },
+        {
+          "metin": "Cumhurbaşkanlığı",
+          "yanilgiNotu": "Cumhurbaşkanlığına bağlı denetim organı Devlet Denetleme Kuruludur; Kamu Denetçiliği Kurumu yürütmeye değil yasama çatısı altında TBMM Başkanlığına bağlıdır."
+        },
+        {
+          "metin": "Danıştay",
+          "yanilgiNotu": "Danıştay idari yargının en yüksek inceleme merciidir; Kamu Denetçiliği Kurumu idari yargı mercii olmayıp TBMM Başkanlığına bağlıdır."
+        },
+        {
+          "metin": "Anayasa Mahkemesi",
+          "yanilgiNotu": "Anayasa Mahkemesi anayasa yargısı yüksek mahkemesidir; Kamu Denetçiliği Kurumu bu mahkemeye değil TBMM Başkanlığına bağlıdır."
+        },
+        {
+          "metin": "Uyuşmazlık Mahkemesi",
+          "yanilgiNotu": "Uyuşmazlık Mahkemesi adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını çözer; Kamu Denetçiliği Kurumu TBMM Başkanlığına bağlıdır."
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "T.C. Anayasasının 74. maddesi uyarınca idarenin işleyişine ilişkin şikâyetleri incelemek üzere kurulan Kamu Denetçiliği Kurumu, Türkiye Büyük Millet Meclisi (TBMM) Başkanlığına bağlıdır."
+      ]
+    },
+    {
+      "id": "dn5-q74",
+      "dersId": "tc-anayasasi",
+      "siralamaSabit": true,
+      "soru": "I. Silahaltında bulunan erbaş Erdal\nII. 18 yaşını doldurmuş Tuğrul\nIII. Okuma-yazma bilmeyen Ülkü\nIV. Askerî öğrenci Çağrı\n\nT.C. Anayasasına göre sayılan kişilerden hangisi veya hangileri oy kullanamaz?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 5",
+        "soruNo": 74,
+        "basiliSayfa": 134,
+        "pdfSayfa": 139
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Yalnız Çağrı",
+          "yanilgiNotu": "Askerî öğrenci Çağrı oy kullanamaz; ancak silahaltındaki erbaş Erdal da oy kullanma yasağı kapsamındadır."
+        },
+        {
+          "metin": "Tuğrul ve Ülkü",
+          "yanilgiNotu": "18 yaşını dolduran vatandaş ile okuma-yazma bilmeyen vatandaş oy kullanabilir; engel oluşturulan grup silahaltındaki er/erbaşlar ve askerî öğrencilerdir."
+        },
+        {
+          "metin": "Erdal ve Çağrı"
+        },
+        {
+          "metin": "Erdal, Tuğrul ve Çağrı",
+          "yanilgiNotu": "Erdal ve Çağrı oy kullanamaz; ancak 18 yaşını doldurmuş vatandaş olan Tuğrul seçme hakkına sahiptir."
+        },
+        {
+          "metin": "Erdal, Tuğrul, Çağrı ve Ülkü",
+          "yanilgiNotu": "18 yaşını doldurmuş Tuğrul ile okuma-yazma bilmeyen Ülkü oy kullanabilir; yalnızca silahaltındaki erbaş ve askerî öğrenci oy kullanamaz."
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "T.C. Anayasasının 67. maddesine göre 18 yaşını dolduran her Türk vatandaşı seçme ve halkoylamasına katılma hakkına sahiptir; okuma-yazma bilmemek oy kullanmaya engel değildir.",
+        "Aynı maddeye göre silahaltında bulunan er ve erbaşlar, askerî öğrenciler ve taksirli suçlardan hüküm giyenler hariç ceza infaz kurumlarındaki hükümlüler oy kullanamaz.",
+        "Bu nedenle silahaltındaki erbaş Erdal ve askerî öğrenci Çağrı oy kullanamaz; Tuğrul ve Ülkü kullanabilir."
+      ]
+    },
+    {
+      "id": "dn5-q75",
+      "dersId": "kanun-1739-metk",
+      "soru": "1739 sayılı Millî Eğitim Temel Kanununa göre “Atatürk İnkılâp ve İlkeleri ve Atatürk Milliyetçiliği” ilkesiyle ilgili verilen ifadelerden hangisi yanlıştır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 5",
+        "soruNo": 75,
+        "basiliSayfa": 134,
+        "pdfSayfa": 139
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Her derece ve türdeki ders programlarının hazırlanıp uygulanmasında ve tüm eğitim etkinliklerinde Atatürk inkılâp ve ilkeleri ile Anayasada belirtilen Atatürk Milliyetçiliği esas alınır.",
+          "yanilgiNotu": "Bu ifade 1739 sayılı Kanunun 10. maddesinde yer alan doğru bir hükümdür."
+        },
+        {
+          "metin": "Millî ahlak ve kültürün yozlaşmadan, kendine özgü yapısıyla evrensel kültür içinde korunmasına, geliştirilmesine ve öğretilmesine özen gösterilir.",
+          "yanilgiNotu": "Bu ifade 1739 sayılı Kanunun 10. maddesinde yer alan doğru bir hükümdür."
+        },
+        {
+          "metin": "Millî birlik ve bütünlüğün temel ögelerinden Türk dilinin, eğitimin ilköğretim kademesinde özellikleri bozulmadan ve aşırılığa gidilmeden öğretilmesine önem verilir."
+        },
+        {
+          "metin": "Millî birlik ve bütünlüğün temel ögelerinden Türk dilinin, eğitimin her kademesinde özellikleri bozulmadan ve aşırılığa gidilmeden öğretilmesine önem verilir.",
+          "yanilgiNotu": "Türk dilinin eğitimin her kademesinde öğretilmesini öngören bu ifade 1739 sayılı Kanunun 10. maddesine uygundur."
+        },
+        {
+          "metin": "Türk dilinin çağdaş eğitim ve bilim dili olarak zenginleştirilmesine çalışılır; bunun için Atatürk Kültür, Dil ve Tarih Yüksek Kurumuyla iş birliği yapılarak Millî Eğitim Bakanlığınca gerekli önlemler alınır.",
+          "yanilgiNotu": "Bu ifade 1739 sayılı Kanunun 10. maddesinde yer alan doğru bir hükümdür."
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "1739 sayılı Millî Eğitim Temel Kanununun 10. maddesi uyarınca Atatürk inkılâp ve ilkeleri ile Atatürk Milliyetçiliği tüm eğitim program ve etkinliklerinin temelini oluşturur; millî ahlak ve kültür evrensel kültür içinde korunup geliştirilir.",
+        "Aynı maddede Türk dilinin yalnızca ilköğretim kademesinde değil, eğitimin her kademesinde özellikleri bozulmadan ve aşırılığa kaçılmadan öğretilmesine önem verileceği ve çağdaş eğitim/bilim dili olarak zenginleşmesi için Atatürk Kültür, Dil ve Tarih Yüksek Kurumu ile iş birliği yapılarak Millî Eğitim Bakanlığınca önlem alınacağı hükme bağlanmıştır.",
+        "Dolayısıyla öğretimi ilköğretim kademesiyle sınırlayan ifade yanlıştır."
+      ]
+    },
+    {
+      "id": "dn5-q76",
+      "dersId": "kanun-1739-metk",
+      "konuId": "k1739-amaclar-ve-temel-ilkeler",
+      "altKavram": "yoneltme-ve-egitim-hakki",
+      "soru": "1739 sayılı Millî Eğitim Temel Kanununa göre “Millî eğitim hizmeti, Türk vatandaşlarının istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenlenir.” hükmü hangi temel ilkeyi ifade eder?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 5",
+        "soruNo": 76,
+        "basiliSayfa": 134,
+        "pdfSayfa": 139
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Her yerde eğitim",
+          "yanilgi": "sureklilik-heryerde-karisikligi"
+        },
+        {
+          "metin": "Ferdin ve toplumun ihtiyaçları"
+        },
+        {
+          "metin": "Genellik ve eşitlik",
+          "yanilgi": "esitlik-firsat-karisikligi"
+        },
+        {
+          "metin": "Fırsat ve imkân eşitliği",
+          "yanilgi": "esitlik-firsat-karisikligi"
+        },
+        {
+          "metin": "Eğitim hakkı",
+          "yanilgi": "yoneltme-hak-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "1739 sayılı Millî Eğitim Temel Kanununun 5. maddesinde düzenlenen “Ferdin ve toplumun ihtiyaçları” ilkesi, millî eğitim hizmetinin vatandaşların istek ve kabiliyetleri ile toplumun ihtiyaçlarına göre düzenlenmesini öngörür."
+      ]
+    },
+    {
+      "id": "dn5-q77",
+      "dersId": "kanun-222-ilkogretim",
+      "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+      "altKavram": "arsa-ve-100m-kurali",
+      "siralamaSabit": true,
+      "soru": "I. Millî Eğitim Bakanlığı\nII. Kültür ve Turizm Bakanlığı\nIII. Aile ve Sosyal Hizmetler Bakanlığı\nIV. Sağlık Bakanlığı\nV. İçişleri Bakanlığı\n\n222 sayılı İlköğretim ve Eğitim Kanununa göre turizmin yoğun olduğu yörelerde okulların tatil olduğu dönemlerde ilgili iş yerleri ile okullar arasında 100 metre şartı aranmaz. Bu uygulamaya dair esaslar hangi bakanlıkların ortak yönetmeliğiyle düzenlenir?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 5",
+        "soruNo": 77,
+        "basiliSayfa": 135,
+        "pdfSayfa": 140
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Yalnız I",
+          "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+        },
+        {
+          "metin": "I, II ve III",
+          "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+        },
+        {
+          "metin": "I, II, IV ve V"
+        },
+        {
+          "metin": "I, III, IV ve V",
+          "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+        },
+        {
+          "metin": "I, II, III, IV ve V",
+          "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "222 sayılı İlköğretim ve Eğitim Kanununun 61. maddesine göre turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre şartı aranmamasına ilişkin esaslar; İçişleri, Millî Eğitim, Sağlık ve Kültür ve Turizm bakanlıklarının müştereken hazırlayacakları yönetmelikle belirlenir.",
+        "Aile ve Sosyal Hizmetler Bakanlığı bu ortak yönetmeliği hazırlayan bakanlıklar arasında yer almaz."
+      ]
+    },
+    {
+      "id": "dn5-q78",
+      "dersId": "kanun-222-ilkogretim",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "ogretim-yili-takvim",
+      "soru": "222 sayılı İlköğretim ve Eğitim Kanununa göre “İlköğretim Haftası” ne zaman kutlanır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 5",
+        "soruNo": 78,
+        "basiliSayfa": 135,
+        "pdfSayfa": 140
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Eylül ayının ilk haftası",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "Eylül ayının ikinci haftası",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "Eylül ayının üçüncü haftası"
+        },
+        {
+          "metin": "Ekim ayının ilk haftası",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "Ekim ayının ikinci haftası",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "222 sayılı İlköğretim ve Eğitim Kanununun 51. maddesi gereği her yıl Eylül ayının üçüncü haftası “İlköğretim Haftası”dır; Millî Eğitim Bakanlığınca hazırlanacak programa göre bu hafta boyunca çeşitli etkinliklerle ilköğretimin önemi vurgulanır."
+      ]
+    },
+    {
+      "id": "dn5-q79",
+      "dersId": "kanun-7528-omk",
+      "soru": "7528 sayılı Öğretmenlik Mesleği Kanununa göre verilen bilgilerden hangisi yanlıştır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 5",
+        "soruNo": 79,
+        "basiliSayfa": 135,
+        "pdfSayfa": 140
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Aile birliği mazeretine bağlı yer değiştirmelerde sözleşmeli öğretmen, eşine tabidir."
+        },
+        {
+          "metin": "Askerlik yükümlülüğü olan öğretmen adaylarının askerlik hizmetleri, Akademideki eğitim süresince ertelenir.",
+          "yanilgiNotu": "7528 sayılı Kanunun 14/2. maddesi uyarınca bu hüküm doğrudur."
+        },
+        {
+          "metin": "Öğretmen adayları hazırlık eğitimi süresince 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu kapsamında genel sağlık sigortalısı sayılır.",
+          "yanilgiNotu": "7528 sayılı Kanunun 14/3. maddesi uyarınca bu hüküm doğrudur."
+        },
+        {
+          "metin": "Hazırlık eğitimi sürecinde öğretmen adaylarına her ay 23.310 gösterge rakamının memur aylık katsayısıyla çarpımı tutarında ödeme yapılır.",
+          "yanilgiNotu": "7528 sayılı Kanunun 14/1. maddesi uyarınca bu hüküm doğrudur."
+        },
+        {
+          "metin": "Sözleşmeli öğretmenler, can güvenliği ve sağlık mazeretleri dışında üç yıl süreyle başka bir yere atanamaz.",
+          "yanilgiNotu": "7528 sayılı Kanunun 15/2. maddesi uyarınca bu hüküm doğrudur."
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "7528 sayılı Öğretmenlik Mesleği Kanununun 14. maddesine göre öğretmen adaylarına hazırlık eğitiminde her ay 23.310 gösterge rakamının memur aylık katsayısıyla çarpımı kadar ödeme yapılır (14/1), askerlik yükümlülükleri eğitim süresince ertelenir (14/2) ve adaylar 5510 sayılı Kanun kapsamında genel sağlık sigortalısı sayılır (14/3).",
+        "15/2. maddeye göre sözleşmeli öğretmenler can güvenliği ve sağlık mazeretleri hariç üç yıl süreyle başka yere atanamaz.",
+        "Aynı maddeye göre aile birliği mazeretine bağlı yer değiştirmelerde sözleşmeli öğretmen eşine değil, öğretmenin eşi bu öğretmene tabidir; dolayısıyla öğretmenin eşine tabi olduğunu belirten ifade yanlıştır."
+      ]
+    },
+    {
+      "id": "dn5-q80",
+      "dersId": "kanun-7528-omk",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "sozlesmeli-kadrolu-yer-degisikligi",
+      "soru": "7528 sayılı Öğretmenlik Mesleği Kanununa göre üç yıllık çalışma süresini tamamlayıp görev yaptıkları yerde öğretmen kadrolarına atananlar, mazerete bağlı yer değiştirmeler hariç kaç yıl süreyle yer değiştiremezler?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 5",
+        "soruNo": 80,
+        "basiliSayfa": 135,
+        "pdfSayfa": 140
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Beş",
+          "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+        },
+        {
+          "metin": "Dört",
+          "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+        },
+        {
+          "metin": "Üç",
+          "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+        },
+        {
+          "metin": "İki",
+          "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+        },
+        {
+          "metin": "Bir"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "7528 sayılı Öğretmenlik Mesleği Kanununun 16/1. maddesi uyarınca üç yıllık çalışma süresini tamamlayan sözleşmeli öğretmenler talepleri hâlinde görev yaptıkları yerde öğretmen kadrolarına atanır.",
+        "Bu şekilde kadroya atananlar, mazerete bağlı yer değiştirmeler hariç olmak üzere bir yıl süreyle yer değiştiremezler."
       ]
     }
   ]

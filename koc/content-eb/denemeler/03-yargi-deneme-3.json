@@ -2,10 +2,13 @@
   "id": "yargi-deneme-3",
   "ad": "Yargı MEB-AGS Deneme 3",
   "sureDk": 40,
-  "mevzuatSayisi": 8,
+  "mevzuatSayisi": 0,
   "kaynak": {
     "kod": "DENEME",
-    "pdfSayfaAraligi": [75, 94]
+    "pdfSayfaAraligi": [
+      75,
+      94
+    ]
   },
   "sorular": [
     {
@@ -1015,6 +1018,358 @@
       "cozum": [
         "Kavram haritaları; konuyla ilgili somut ve soyut kavramları, alt kavramları, kavramı en iyi temsil eden örnekleri ve kavramlar arasındaki ilişkiyi gösteren okları içerir.",
         "İlgili kavramı diğer kavramlardan ayıran örneklere ise kavram haritasında yer verilmez."
+      ]
+    },
+    {
+      "id": "dn3-q73",
+      "dersId": "tc-anayasasi",
+      "konuId": "any-yasama-tbmm",
+      "altKavram": "denetim-yollari",
+      "soru": "I. Genel Görüşme\nII. Gensoru\nIII. Yazılı Soru\nIV. Meclis Araştırması\nV. Meclis Soruşturması\n\nT.C. Anayasası uyarınca TBMM’nin kullanabildiği bilgi edinme ve denetim araçları hangileridir?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 3",
+        "soruNo": 73,
+        "basiliSayfa": 75,
+        "pdfSayfa": 80
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+      },
+      "siralamaSabit": true,
+      "secenekler": [
+        {
+          "metin": "I, II ve IV",
+          "yanilgi": "denetim-araci-karisikligi"
+        },
+        {
+          "metin": "I, II ve V",
+          "yanilgi": "denetim-araci-karisikligi"
+        },
+        {
+          "metin": "I, III, IV ve V"
+        },
+        {
+          "metin": "I, II, IV ve V",
+          "yanilgi": "denetim-araci-karisikligi"
+        },
+        {
+          "metin": "I, II, III, IV ve V",
+          "yanilgi": "denetim-araci-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "T.C. Anayasası m. 98 uyarınca TBMM’nin bilgi edinme ve denetim yolları dört tanedir: Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru.",
+        "Meclis araştırması belirli bir konuda inceleme yapılmasıdır; genel görüşme toplum ve devlet faaliyetlerini ilgilendiren bir konunun Genel Kurulda ele alınmasıdır; Meclis soruşturması Cumhurbaşkanı yardımcıları ve bakanlar hakkında m. 106’nın beşinci, altıncı ve yedinci fıkraları çerçevesinde yürütülür; yazılı soru ise Cumhurbaşkanı yardımcıları ve bakanların en geç 15 gün içinde yazılı olarak yanıtlaması istemiyle yöneltilir.",
+        "Gensoru (ve sözlü soru) 2017 Anayasa değişikliğiyle yürürlükten kaldırıldığı için listedeki I, III, IV ve V maddeleri geçerli denetim araçlarını oluşturur."
+      ]
+    },
+    {
+      "id": "dn3-q74",
+      "dersId": "tc-anayasasi",
+      "konuId": "any-genel-esaslar-ve-temel-haklar",
+      "altKavram": "siyasi-haklar",
+      "soru": "T.C. Anayasası’na göre seçimlerde oy kullanabilmek için doldurulması gereken asgari yaş kaçtır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 3",
+        "soruNo": 74,
+        "basiliSayfa": 75,
+        "pdfSayfa": 80
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "30",
+          "yanilgi": "sure-ve-yas-karisikligi"
+        },
+        {
+          "metin": "25",
+          "yanilgi": "sure-ve-yas-karisikligi"
+        },
+        {
+          "metin": "20",
+          "yanilgi": "sure-ve-yas-karisikligi"
+        },
+        {
+          "metin": "18"
+        },
+        {
+          "metin": "15",
+          "yanilgi": "sure-ve-yas-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "T.C. Anayasası m. 67 uyarınca 18 yaşını dolduran her Türk vatandaşı seçme ve halkoylamasına katılma hakkına sahiptir.",
+        "Dolayısıyla seçimlerde oy kullanmak için aranan en düşük yaş sınırı 18’dir."
+      ]
+    },
+    {
+      "id": "dn3-q75",
+      "dersId": "kanun-1739-metk",
+      "konuId": "k1739-amaclar-ve-temel-ilkeler",
+      "altKavram": "yoneltme-ve-egitim-hakki",
+      "soru": "1739 sayılı Millî Eğitim Temel Kanunu’nda geçen “Ortaöğretim kurumlarına, eğitim programlarının hedeflerine uygun düşecek şekilde hazırlık sınıfları konulabilir.” hükmü, Türk millî eğitiminin hangi temel ilkesi kapsamında yer alır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 3",
+        "soruNo": 75,
+        "basiliSayfa": 75,
+        "pdfSayfa": 80
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Genellik ve eşitlik",
+          "yanilgi": "esitlik-firsat-karisikligi"
+        },
+        {
+          "metin": "Ferdin ve toplumun ihtiyaçları",
+          "yanilgi": "deger-ilke-karisikligi"
+        },
+        {
+          "metin": "Fırsat ve imkân eşitliği",
+          "yanilgi": "esitlik-firsat-karisikligi"
+        },
+        {
+          "metin": "Eğitim hakkı",
+          "yanilgi": "yoneltme-hak-karisikligi"
+        },
+        {
+          "metin": "Yöneltme"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "1739 sayılı Kanun m. 6’da düzenlenen Yöneltme ilkesine göre bireyler ilgi, istidat ve kabiliyetleri doğrultusunda farklı okul ve programlara yönlendirilir.",
+        "Aynı maddede bu hedefi desteklemek üzere ortaöğretim kurumlarına program amaçlarına uygun hazırlık sınıfları konulabileceği; yöneltme ve başarı değerlendirmesinde rehberlik hizmetleri ile nesnel ölçme-değerlendirme yöntemlerinden yararlanılacağı hükme bağlanmıştır."
+      ]
+    },
+    {
+      "id": "dn3-q76",
+      "dersId": "kanun-1739-metk",
+      "konuId": "k1739-amaclar-ve-temel-ilkeler",
+      "altKavram": "bilimsellik-planlilik-karma-kampus",
+      "soru": "1739 sayılı Millî Eğitim Temel Kanunu’na göre eğitim kurumlarının yer, personel, bina, tesis ve ekleri, donatım, araç-gereç ve kapasite standartlarının önceden belirlenmesi ve kurumların bu standartlara göre en uygun büyüklükte kurulup verimli işletilmesi hangi temel ilkeyle ilişkilidir?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 3",
+        "soruNo": 76,
+        "basiliSayfa": 75,
+        "pdfSayfa": 80
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Süreklilik",
+          "yanilgi": "sureklilik-heryerde-karisikligi"
+        },
+        {
+          "metin": "Her yerde eğitim",
+          "yanilgi": "sureklilik-heryerde-karisikligi"
+        },
+        {
+          "metin": "Bilimsellik",
+          "yanilgi": "deger-ilke-karisikligi"
+        },
+        {
+          "metin": "Planlılık"
+        },
+        {
+          "metin": "Yöneltme",
+          "yanilgi": "yoneltme-hak-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "1739 sayılı Kanun m. 14 Planlılık ilkesini düzenler; millî eğitimin kalkınma hedefleri ve eğitim-insangücü-istihdam dengesi gözetilerek planlanmasını öngörür.",
+        "Kurumlara ait yer, personel, bina, tesis, donatım, araç-gereç ve kapasite standartlarının önceden tespit edilip kurumların optimal büyüklükte ve verimli biçimde kurulup işletilmesi doğrudan Planlılık ilkesinin gereğidir."
+      ]
+    },
+    {
+      "id": "dn3-q77",
+      "dersId": "kanun-222-ilkogretim",
+      "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+      "altKavram": "gelir-arazi-ve-bahceler",
+      "soru": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca her köy okulunun bitişiğinde veya yakınında bulunan uygulama bahçesinin alanı en çok kaç dekar olabilir?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 3",
+        "soruNo": 77,
+        "basiliSayfa": 76,
+        "pdfSayfa": 81
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "İki",
+          "yanilgi": "arazi-olcu-karisikligi"
+        },
+        {
+          "metin": "On"
+        },
+        {
+          "metin": "Elli",
+          "yanilgi": "arazi-olcu-karisikligi"
+        },
+        {
+          "metin": "Yüz",
+          "yanilgi": "arazi-olcu-karisikligi"
+        },
+        {
+          "metin": "Dört yüz",
+          "yanilgi": "arazi-olcu-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "222 sayılı İlköğretim ve Eğitim Kanunu m. 64’e göre her köy okulunun bitişiğinde veya yakınında 2 dekardan az, 10 dekardan çok olmamak üzere bir uygulama bahçesi bulunur.",
+        "İki dekar alt sınır olduğundan üst sınır 10 dekardır. Elli dekarlık üst sınır ise uygulama bahçesi değil, okula gelir sağlamak amacıyla ayrılacak arazi için geçerlidir."
+      ]
+    },
+    {
+      "id": "dn3-q78",
+      "dersId": "kanun-222-ilkogretim",
+      "soru": "Nevşehir Avanos Kışlalar İlkokulu birleştirilmiş sınıflı, Avanos Cumhuriyet İlkokulu ise ikili öğretim yapan bir okuldur.\n\n222 sayılı İlköğretim ve Eğitim Kanunu’na göre bu iki okuldaki sınıflarda bir öğretmene düşen öğrenci sayısı en fazla kaç olabilir? (Kışlalar İO – Cumhuriyet İO)",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 3",
+        "soruNo": 78,
+        "basiliSayfa": 76,
+        "pdfSayfa": 81
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Kışlalar İO: 30 – Cumhuriyet İO: 50",
+          "yanilgiNotu": "Kanun m. 50 birleştirilmiş sınıflar dâhil öğretmen başına 40 öğrenci üst sınırı koyar; ne 30 ne de 50 geçerli sınırdır."
+        },
+        {
+          "metin": "Kışlalar İO: 30 – Cumhuriyet İO: 30",
+          "yanilgiNotu": "222 sayılı Kanun m. 50’deki üst sınır 30 değil 40 öğrencidir."
+        },
+        {
+          "metin": "Kışlalar İO: 40 – Cumhuriyet İO: 40"
+        },
+        {
+          "metin": "Kışlalar İO: 30 – Cumhuriyet İO: 40",
+          "yanilgiNotu": "Birleştirilmiş sınıflı okullar için daha düşük (30) bir sınır yoktur; iki tür okulda da üst sınır 40’tır."
+        },
+        {
+          "metin": "Kışlalar İO: 20 – Cumhuriyet İO: 20",
+          "yanilgiNotu": "222 sayılı Kanun m. 50’de belirlenen tavan 20 değil 40 öğrencidir."
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "222 sayılı İlköğretim ve Eğitim Kanunu m. 50 uyarınca birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı 40’ı aşamaz.",
+        "İkili öğretim yapılması veya birleştirilmiş sınıf uygulaması bu yasal üst sınırı değiştirmediği için Kışlalar İlkokulu’nda da Cumhuriyet İlkokulu’nda da tavan 40’tır."
+      ]
+    },
+    {
+      "id": "dn3-q79",
+      "dersId": "kanun-7528-omk",
+      "konuId": "k7528-milli-egitim-akademisi",
+      "altKavram": "egitim-personeli-ve-ek-ders",
+      "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu’na göre, fiilen yerine getirdikleri ders görevleri karşılığında doktor öğretim üyesi ünvanlı eğitim personeline ders saati başına hangi gösterge rakamının memur aylık katsayısıyla çarpımı kadar ek ders ücreti ödenir?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 3",
+        "soruNo": 79,
+        "basiliSayfa": 76,
+        "pdfSayfa": 81
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 3 çözüm sayfası (PDF 94) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "320",
+          "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+        },
+        {
+          "metin": "270",
+          "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+        },
+        {
+          "metin": "220"
+        },
+        {
+          "metin": "160",
+          "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+        },
+        {
+          "metin": "110",
+          "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "7528 sayılı Kanun m. 30/5’e göre fiilen yapılan ders görevleri karşılığında eğitim personeline ödenen ders saati başı ek ders göstergeleri ünvanlara göre belirlenir.",
+        "Profesör ünvanlılar için 320, doçentler için 270, doktor öğretim üyeleri için 220 ve bu üç grubun dışındaki eğitim personeli için 160 gösterge rakamı memur aylık katsayısıyla çarpılarak hesaplama yapılır."
+      ]
+    },
+    {
+      "id": "dn3-q80",
+      "dersId": "kanun-7528-omk",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "ogretmen-disiplin-sona-erme-siddet",
+      "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu’na göre, ilgili mevzuat kapsamındakiler dışında öğrencilere menfaat karşılığında özel ders veren veya özel derse yönlendirme yapan öğretmen ve yöneticilere hangi disiplin cezası uygulanır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 3",
+        "soruNo": 80,
+        "basiliSayfa": 76,
+        "pdfSayfa": 81
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 3 çözüm sayfası (PDF 94) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Uyarma",
+          "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+        },
+        {
+          "metin": "Kınama",
+          "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+        },
+        {
+          "metin": "Aylıktan Kesme"
+        },
+        {
+          "metin": "Akademiden Çıkarma",
+          "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+        },
+        {
+          "metin": "Kademe İlerlemesinin Durdurulması",
+          "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "7528 sayılı Kanun m. 24/1-b’ye göre öğretmen ve yöneticiler hakkında genel olarak 657 sayılı Kanun’un disiplin hükümleri uygulanır; ancak mevzuat dışı menfaat karşılığı özel ders vermek ya da özel derse yönlendirmek aylıktan kesme cezası gerektiren özel fiiller arasında sayılır.",
+        "Aynı bentte öğretmenlik mesleğiyle bağdaşmayacak olumsuz örnek davranışlar, öğrenci başarı değerlendirmesinde taraflı davranma ve Bakanlıkça onaylanan öğretim programı amaçlarına aykırı faaliyetler de aylıktan kesme yaptırımına bağlanmıştır."
       ]
     }
   ]

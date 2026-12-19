@@ -2,10 +2,13 @@
   "id": "yargi-deneme-2",
   "ad": "Yargı MEB-AGS Deneme 2",
   "sureDk": 40,
-  "mevzuatSayisi": 8,
+  "mevzuatSayisi": 0,
   "kaynak": {
     "kod": "DENEME",
-    "pdfSayfaAraligi": [45, 64]
+    "pdfSayfaAraligi": [
+      45,
+      64
+    ]
   },
   "sorular": [
     {
@@ -1029,6 +1032,355 @@
       "dogru": 2,
       "cozum": [
         "Gereksizlik ilkesine göre görsel ve seslendirmenin birlikte verildiği çoklu ortam materyalinde, seslendirmeyle birebir aynı olan alt yazının eklenmesi gereksiz bilişsel yük oluşturur ve öğrencinin dikkati dağılarak görseli izlemesini zorlaştırır."
+      ]
+    },
+    {
+      "id": "dn2-q73",
+      "dersId": "tc-anayasasi",
+      "soru": "T.C. Anayasası uyarınca, bir siyasi partinin TBMM çatısı altında grup oluşturabilmesi için asgari kaç milletvekilinin bulunması şarttır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 2",
+        "soruNo": 73,
+        "basiliSayfa": 45,
+        "pdfSayfa": 50
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "30",
+          "yanilgiNotu": "TBMM'de siyasi parti grubu kurma alt sınırını 20 yerine daha yüksek bir üye sayısıyla (30) karıştırma."
+        },
+        {
+          "metin": "25",
+          "yanilgiNotu": "Siyasi parti grubu için aranan asgari 20 milletvekili şartını 25 olarak yanlış hatırlama."
+        },
+        {
+          "metin": "20"
+        },
+        {
+          "metin": "15",
+          "yanilgiNotu": "Grup kurma yeter sayısını Anayasa'nın 95. maddesindeki 20 sınırının altında (15) sanma."
+        },
+        {
+          "metin": "10",
+          "yanilgiNotu": "TBMM'de grup kurma alt sınırını 10 milletvekiliyle karıştırma; asgari sayı 20'dir."
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "T.C. Anayasası'nın 95. maddesine göre içtüzük düzenlemeleri, siyasi parti gruplarının Meclis çalışmalarına üye sayıları oranında katılmalarını sağlayacak biçimde yapılır.",
+        "Aynı madde uyarınca bir siyasi parti grubu en az 20 milletvekilinden oluşur."
+      ]
+    },
+    {
+      "id": "dn2-q74",
+      "dersId": "tc-anayasasi",
+      "konuId": "any-yasama-tbmm",
+      "altKavram": "denetim-yollari",
+      "soru": "T.C. Anayasası’na göre aşağıdakilerden hangisi yürütmeyi/hükümeti denetleme araçları arasında yer almaz?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 2",
+        "soruNo": 74,
+        "basiliSayfa": 45,
+        "pdfSayfa": 50
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı. Kaynak kökünde 2017 öncesi 'hükümeti' ifadesi kullanılmıştır; Anayasa Md. 98 güncel metninde 'bilgi edinme ve denetleme' ibaresi yer alır."
+      },
+      "secenekler": [
+        {
+          "metin": "Yazılı soru",
+          "yanilgi": "denetim-araci-karisikligi"
+        },
+        {
+          "metin": "Gensoru"
+        },
+        {
+          "metin": "Meclis soruşturması",
+          "yanilgi": "denetim-araci-karisikligi"
+        },
+        {
+          "metin": "Meclis araştırması",
+          "yanilgi": "denetim-araci-karisikligi"
+        },
+        {
+          "metin": "Genel görüşme",
+          "yanilgi": "denetim-araci-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "T.C. Anayasası'nın 98. maddesine göre TBMM; Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru araçlarıyla bilgi edinme ve denetleme yetkisini kullanır.",
+        "Gensoru, 2017 Anayasa değişikliği ile yürürlükten kaldırıldığı (mülga olduğu) için güncel denetim yolları arasında yer almaz."
+      ]
+    },
+    {
+      "id": "dn2-q75",
+      "dersId": "kanun-1739-metk",
+      "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+      "altKavram": "gorev-ve-sorumluluk",
+      "soru": "1739 sayılı Millî Eğitim Temel Kanunu’nda düzenlenen okul açma yetkisine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 2",
+        "soruNo": 75,
+        "basiliSayfa": 45,
+        "pdfSayfa": 50
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı. Kaynağın dördüncü seçeneğinde 'açılmış veya açılacak ile özel okulların' dizgi eksikliği ('okullar' sözcüğü düşmüş) bulunmaktadır."
+      },
+      "secenekler": [
+        {
+          "metin": "Diğer bakanlıklara bağlı okullar Millî Eğitim Bakanlığının gözetim ve denetimi altındadır.",
+          "yanilgi": "yetki-merci-karisikligi"
+        },
+        {
+          "metin": "Askerî eğitim kurumlarının dereceleri Millî Savunma Bakanlığınca belirlenir."
+        },
+        {
+          "metin": "Diğer bakanlıklara bağlı lise ve dengi okulların program ve yönetmelikleri ilgili bakanlık ile Millî Eğitim Bakanlığınca ortaklaşa hazırlanıp Millî Eğitim Bakanlığınca onaylanır.",
+          "yanilgi": "yetki-merci-karisikligi"
+        },
+        {
+          "metin": "Millî Eğitim Bakanlığı ya da başka bir bakanlıkça açılmış veya açılacak okullar ile özel okulların derecelerini belirleme yetkisi Millî Eğitim Bakanlığına aittir.",
+          "yanilgi": "yetki-merci-karisikligi"
+        },
+        {
+          "metin": "Türkiye’de Millî Eğitim Bakanlığının izni olmadan ilköğretim okulu, lise veya dengi okul açılamaz.",
+          "yanilgi": "yetki-merci-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "1739 sayılı Kanun'un 58. maddesine göre Türkiye'de ilköğretim okulu, lise ve dengi okullar MEB izni olmadan açılamaz; diğer bakanlıklara bağlı okullar MEB gözetim ve denetimine tabidir ve derecelerin tayini MEB'e aittir.",
+        "Aynı madde gereğince askerî eğitim kurumlarının dereceleri ve müfredatı yalnızca Millî Savunma Bakanlığınca değil, Millî Savunma Bakanlığı ile Millî Eğitim Bakanlığı tarafından birlikte belirlenir."
+      ]
+    },
+    {
+      "id": "dn2-q76",
+      "dersId": "kanun-1739-metk",
+      "soru": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu’nda sayılan Türk millî eğitiminin temel ilkeleri arasında yer almaz?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 2",
+        "soruNo": 76,
+        "basiliSayfa": 45,
+        "pdfSayfa": 50
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Liyakat"
+        },
+        {
+          "metin": "Planlılık",
+          "yanilgiNotu": "Planlılık, 1739 sayılı Kanun'un 14. maddesinde düzenlenen temel ilkelerden biridir."
+        },
+        {
+          "metin": "Yöneltme",
+          "yanilgiNotu": "Yöneltme, 1739 sayılı Kanun'un 6. maddesinde yer alan temel ilkelerden biridir."
+        },
+        {
+          "metin": "Laiklik",
+          "yanilgiNotu": "Laiklik, 1739 sayılı Kanun'un 12. maddesinde tanımlanan temel ilkelerden biridir."
+        },
+        {
+          "metin": "Süreklilik",
+          "yanilgiNotu": "Süreklilik, 1739 sayılı Kanun'un 9. maddesinde sayılan temel ilkelerden biridir."
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "1739 sayılı Kanun'un 4 ile 17. maddeleri arasında 14 temel ilke sayılmıştır: genellik ve eşitlik (Md. 4), ferdin ve toplumun ihtiyaçları (Md. 5), yöneltme (Md. 6), eğitim hakkı (Md. 7), fırsat ve imkân eşitliği (Md. 8), süreklilik (Md. 9), Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği (Md. 10), demokrasi eğitimi (Md. 11), laiklik (Md. 12), bilimsellik (Md. 13), planlılık (Md. 14), karma eğitim (Md. 15), eğitim kampüsleri ve okul ile ailenin işbirliği (Md. 16) ve her yerde eğitim (Md. 17).",
+        "Liyakat bu 14 temel ilke arasında yer almaz."
+      ]
+    },
+    {
+      "id": "dn2-q77",
+      "dersId": "kanun-222-ilkogretim",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "ogretim-yili-takvim",
+      "siralamaSabit": true,
+      "soru": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca aşağıdaki önermelerden hangileri doğrudur?\nI. İlköğretim okullarının yaz tatili, sınavların sona ermesinden yeni öğretim yılının başlangıcına kadar devam eder.\nII. Tek öğretmenli okullarda çalışan öğretmenlerin yaz tatili izinleri, bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından okul ve kurumların korunması da dikkate alınarak planlanır.\nIII. Nüfus cüzdanı olmayan veya nüfus kaydı henüz yapılmamış çocukların yaşları, çocuklar görülerek nüfus müdürlüklerince belirlenir ve bu çocuklar zorunlu öğrenim çağı çizelgesine kaydedilir.\nIV. Bir öğretim yılı, okulda derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar geçen süreyi kapsar.",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 2",
+        "soruNo": 77,
+        "basiliSayfa": 46,
+        "pdfSayfa": 51
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Yalnız I",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "II ve IV",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "I, II ve III",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "I, II ve IV"
+        },
+        {
+          "metin": "I, II, III ve IV",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "222 sayılı Kanun'un 43. maddesine göre yaz tatili sınavların bitiminden yeni öğretim yılının başına kadar sürer ve tek öğretmenli okullarda izinler bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından kurumların korunması gözetilerek ayarlanır; 47. maddeye göre de öğretim yılı derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar olan süredir.",
+        "49. maddeye göre nüfus cüzdanı bulunmayan veya henüz nüfus kaydı yaptırılmamış çocukların yaşları nüfus müdürlüklerince değil, ihtiyar kurullarınca görülerek tespit edilip çizelgeye yazılır.",
+        "Bu nedenle yalnızca birinci, ikinci ve dördüncü önermeler doğrudur."
+      ]
+    },
+    {
+      "id": "dn2-q78",
+      "dersId": "kanun-222-ilkogretim",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "mecburi-ilkogretim-cagi",
+      "soru": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca zorunlu ilköğretim çağı hangi yaş aralığındaki çocukları kapsar?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 2",
+        "soruNo": 78,
+        "basiliSayfa": 46,
+        "pdfSayfa": 51
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "5-14",
+          "yanilgi": "cag-ve-ay-tuzagi"
+        },
+        {
+          "metin": "6-14"
+        },
+        {
+          "metin": "6-13",
+          "yanilgi": "cag-ve-ay-tuzagi"
+        },
+        {
+          "metin": "7-15",
+          "yanilgi": "cag-ve-ay-tuzagi"
+        },
+        {
+          "metin": "7-14",
+          "yanilgi": "cag-ve-ay-tuzagi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "222 sayılı İlköğretim ve Eğitim Kanunu'nun 3. maddesi gereğince mecburi ilköğretim çağı 6-14 yaş grubundaki çocukları kapsar."
+      ]
+    },
+    {
+      "id": "dn2-q79",
+      "dersId": "kanun-7528-omk",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu’na göre disiplin soruşturmasına olay öğrenilir öğrenilmez derhâl başlanması ve soruşturmanın başlama tarihinden itibaren en geç kaç gün içinde tamamlanması esastır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 2",
+        "soruNo": 79,
+        "basiliSayfa": 46,
+        "pdfSayfa": 51
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "45",
+          "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+        },
+        {
+          "metin": "30"
+        },
+        {
+          "metin": "20",
+          "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+        },
+        {
+          "metin": "15",
+          "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+        },
+        {
+          "metin": "10",
+          "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 13. maddesinin üçüncü fıkrasına göre disiplin soruşturmasına disipline konu olay öğrenilince derhâl başlanır.",
+        "Soruşturmanın, başlanılmasından itibaren en geç 30 gün içinde sonuçlandırılması esastır."
+      ]
+    },
+    {
+      "id": "dn2-q80",
+      "dersId": "kanun-7528-omk",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu’nda yer alan Disiplin Kurulunun çalışma usulüyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 2",
+        "soruNo": 80,
+        "basiliSayfa": 46,
+        "pdfSayfa": 51
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Raportörlük görevini Başkanın belirlediği üye yürütür ve havale edilen dosyaya ilişkin incelemesini en geç on beş gün içinde bitirir."
+        },
+        {
+          "metin": "Disiplin Kurulu, Başkanın çağrısı üzerine belirlenen yer, gün ve saatte toplanır.",
+          "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+        },
+        {
+          "metin": "Toplantı gündemini hazırlama, ilgililere duyurma ve kurul çalışmalarını düzenli yürütme görevi Disiplin Kurulu Başkanına aittir.",
+          "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+        },
+        {
+          "metin": "Disiplin Kurulu üye tam sayısıyla toplanır.",
+          "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+        },
+        {
+          "metin": "Akademiden çıkarma cezası için eğitim ve uygulama merkezi müdürünce yaptırılan soruşturmanın dosyası Disiplin Kuruluna teslim edilir.",
+          "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "7528 sayılı Kanun'un 13. maddesinin birinci fıkrasının (a) bendine göre Disiplin Kurulu Başkanın çağrısıyla belirlenen yer, gün ve saatte üye tam sayısıyla toplanır; gündemin hazırlanması ve düzen Başkan tarafından sağlanır; Akademiden çıkarma cezasına ilişkin soruşturma dosyası kurula tevdi edilir.",
+        "Aynı düzenlemenin 5. alt bendine göre raportör üye kendisine havale edilen dosyanın incelenmesini en geç on beş gün değil, en geç on gün içinde tamamlar."
       ]
     }
   ]

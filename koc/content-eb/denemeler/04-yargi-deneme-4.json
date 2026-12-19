@@ -2,7 +2,7 @@
   "id": "yargi-deneme-4",
   "ad": "Yargı MEB-AGS Deneme 4",
   "sureDk": 40,
-  "mevzuatSayisi": 8,
+  "mevzuatSayisi": 0,
   "kaynak": {
     "kod": "DENEME",
     "pdfSayfaAraligi": [
@@ -1044,6 +1044,357 @@
       "cozum": [
         "Öğretmen merkezli olarak yürütülen gösterim (gösteri/demonstrasyon), anlatımın görsel ve işitsel araçlarla somutlaştırılmış hâlidir ve “göster-izlet” esasına dayanır.",
         "Öğretmenin harita üzerinde uygulamalar yaparak Marmara Bölgesi'nin fiziki özelliklerini görme ve işitme duyularına hitap edecek şekilde aktarması doğrudan gösterim tekniğine örnektir."
+      ]
+    },
+    {
+      "id": "dn4-q73",
+      "dersId": "tc-anayasasi",
+      "konuId": "any-yasama-tbmm",
+      "altKavram": "tbmm-gorev-yetki",
+      "soru": "1982 Anayasası’na göre Türkiye Büyük Millet Meclisi tatilde ya da ara vermede bulunduğu sırada ülke ani bir silahlı saldırıya uğrar ve silahlı kuvvet kullanılmasına gecikmeksizin karar verilmesi zorunlu hâle gelirse, Türk Silahlı Kuvvetlerinin kullanılmasına kim karar verir?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 4",
+        "soruNo": 73,
+        "basiliSayfa": 105,
+        "pdfSayfa": 110
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Cumhurbaşkanı karar verir"
+        },
+        {
+          "metin": "TBMM hemen toplanır ve karar verir",
+          "yanilgi": "tbmm-cb-yetki-karisikligi"
+        },
+        {
+          "metin": "Millî Güvenlik Kurulu karar verir",
+          "yanilgi": "tbmm-cb-yetki-karisikligi"
+        },
+        {
+          "metin": "Genelkurmay Başkanı karar verir",
+          "yanilgi": "tbmm-cb-yetki-karisikligi"
+        },
+        {
+          "metin": "İçişleri Bakanı karar verir",
+          "yanilgi": "tbmm-cb-yetki-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "T.C. Anayasası’nın 92. maddesi uyarınca savaş hâli ilan etme ve uluslararası hukukun gerektirdiği istisnalar dışında TSK’nın yurt dışına gönderilmesine veya yabancı kuvvetlerin Türkiye’de bulunmasına izin verme yetkisi kural olarak TBMM’ye aittir.",
+        "Ancak TBMM tatilde ya da ara vermedeyken ülkenin ani bir silahlı saldırıya uğraması ve derhâl karar alınmasının kaçınılmaz olması durumunda Cumhurbaşkanı da Türk Silahlı Kuvvetlerinin kullanılmasına karar verebilir."
+      ]
+    },
+    {
+      "id": "dn4-q74",
+      "dersId": "tc-anayasasi",
+      "konuId": "any-yargi-ve-anayasa-degisikligi",
+      "altKavram": "yuksek-mahkemeler",
+      "soru": "1982 Anayasası hükümlerine göre aşağıdakilerden hangisi yüksek mahkemeler arasında yer almaz?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 4",
+        "soruNo": 74,
+        "basiliSayfa": 105,
+        "pdfSayfa": 110
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Uyuşmazlık Mahkemesi",
+          "yanilgi": "yuksek-mahkeme-karisikligi"
+        },
+        {
+          "metin": "Anayasa Mahkemesi",
+          "yanilgi": "yuksek-mahkeme-karisikligi"
+        },
+        {
+          "metin": "Yargıtay",
+          "yanilgi": "yuksek-mahkeme-karisikligi"
+        },
+        {
+          "metin": "Danıştay",
+          "yanilgi": "yuksek-mahkeme-karisikligi"
+        },
+        {
+          "metin": "Sayıştay"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "T.C. Anayasası’nın 146–158. maddelerinde sayılan yüksek mahkemeler dört tanedir: Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi.",
+        "Sayıştay, TBMM adına mali denetim yapan anayasal bir yargı/denetim kuruluşu olmakla birlikte yüksek mahkeme değildir."
+      ]
+    },
+    {
+      "id": "dn4-q75",
+      "dersId": "kanun-1739-metk",
+      "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+      "altKavram": "okul-oncesi",
+      "soru": "1739 sayılı Millî Eğitim Temel Kanunu’na göre aşağıdakilerden hangisi okul öncesi eğitimin amaç ve görevleri arasında yer alır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 4",
+        "soruNo": 75,
+        "basiliSayfa": 105,
+        "pdfSayfa": 110
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Bütün öğrencilere asgari ortak bir genel kültür vermek suretiyle onlara kişi ve toplum sorunlarını tanımak ve çözüm yolları aramak bilincini kazandırmak.",
+          "yanilgi": "yoneltme-kademe-karisikligi"
+        },
+        {
+          "metin": "Her Türk çocuğunu millî ahlak anlayışına uygun olarak yetiştirmek.",
+          "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+        },
+        {
+          "metin": "Her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlamak.",
+          "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+        },
+        {
+          "metin": "Her Türk çocuğuna iyi bir vatandaş olmak için gerekli temel bilgi, beceri, davranış ve alışkanlıkları kazandırmak.",
+          "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+        },
+        {
+          "metin": "Çocukların Türkçeyi doğru ve güzel konuşmalarını sağlamak."
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "1739 sayılı Kanun’un 20. maddesi okul öncesi eğitimin dört temel amaç ve görevini belirler: beden, zihin ve duygu gelişimi ile iyi alışkanlıklar kazandırmak; ilköğretime hazırlamak; elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı sunmak; Türkçeyi doğru ve güzel konuşmalarını sağlamak.",
+        "İyi vatandaşlık, millî ahlak ve ilgi-istidat-kabiliyet doğrultusunda üst öğrenime hazırlama maddeleri ilköğretimin; asgari ortak genel kültürle kişi ve toplum sorunlarını tanıma bilinci kazandırma ise ortaöğretimin amaç ve görevlerindendir."
+      ]
+    },
+    {
+      "id": "dn4-q76",
+      "dersId": "kanun-1739-metk",
+      "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+      "altKavram": "ilkogretim",
+      "soru": "I. Her Türk çocuğuna iyi vatandaş olma yönünde gereken temel bilgi, beceri, davranış ve alışkanlıkları kazandırmak; onu millî ahlak anlayışı doğrultusunda yetiştirmek.\nII. Her Türk çocuğunu ilgi, istidat ve kabiliyetlerine göre geliştirerek hayata ve bir üst öğrenime hazırlamak.\n\n1739 sayılı Millî Eğitim Temel Kanunu’na göre bu maddeler hangi eğitim kademesinin ya da türünün amaç ve görevleri arasındadır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 4",
+        "soruNo": 76,
+        "basiliSayfa": 106,
+        "pdfSayfa": 111
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Yükseköğretim",
+          "yanilgi": "yuksek-yaygin-karisikligi"
+        },
+        {
+          "metin": "Ortaöğretim",
+          "yanilgi": "yoneltme-kademe-karisikligi"
+        },
+        {
+          "metin": "İlköğretim"
+        },
+        {
+          "metin": "Okul öncesi",
+          "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+        },
+        {
+          "metin": "Yaygın Eğitim",
+          "yanilgi": "yuksek-yaygin-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "1739 sayılı Millî Eğitim Temel Kanunu’nun 23. maddesinde ilköğretimin iki temel amaç ve görevi sayılır: iyi vatandaşlık için gerekli temel bilgi, beceri, davranış ve alışkanlıkları kazandırarak millî ahlak anlayışına uygun yetiştirmek; ayrıca çocukları ilgi, istidat ve kabiliyetleri doğrultusunda hayata ve üst öğrenime hazırlamak."
+      ]
+    },
+    {
+      "id": "dn4-q77",
+      "dersId": "kanun-222-ilkogretim",
+      "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+      "altKavram": "arsa-ve-100m-kurali",
+      "soru": "“Satın alma veya kamulaştırmak, köy okulları için ----, şehir ve kasaba okulları için ---- aittir.”\n\n222 sayılı İlköğretim ve Eğitim Kanunu’na göre bu cümledeki boşluklara sırasıyla hangileri getirilmelidir?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 4",
+        "soruNo": 77,
+        "basiliSayfa": 106,
+        "pdfSayfa": 111
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Köy Muhtarlığına / Valiliğe",
+          "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+        },
+        {
+          "metin": "Özel İdareye / İl Millî Eğitim Müdürlüğüne",
+          "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+        },
+        {
+          "metin": "İl Millî Eğitim Müdürlüğüne / Özel İdareye",
+          "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+        },
+        {
+          "metin": "Köy Muhtarlığına / Kaymakamlığa",
+          "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+        },
+        {
+          "metin": "Köy Tüzel Kişiliğine / Özel İdareye"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "222 sayılı İlköğretim ve Eğitim Kanunu’nun 63. maddesine göre okul için satın alma ve kamulaştırma yetkisi köy okullarında köy tüzel kişiliğine, şehir ve kasaba okullarında ise özel idareye aittir."
+      ]
+    },
+    {
+      "id": "dn4-q78",
+      "dersId": "kanun-222-ilkogretim",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "ogretim-yili-takvim",
+      "soru": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca muhtarlar, okul müdürüyle iş birliği hâlinde köy ve mahallelerindeki mecburi öğrenim çağındaki çocukların künyelerini dersler başlamadan kaç gün önce hazırlar?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 4",
+        "soruNo": 78,
+        "basiliSayfa": 106,
+        "pdfSayfa": 111
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "15"
+        },
+        {
+          "metin": "10",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "7",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "5",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        },
+        {
+          "metin": "3",
+          "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "222 sayılı Kanun’un 47. maddesi gereğince muhtarlar, her yıl dersler başlamadan en az 15 gün önce okul müdürüyle iş birliği yaparak mecburi öğrenim çağındaki çocukların künyelerini gösteren 3 nüsha çizelge hazırlar.",
+        "Bu çizelgelerin birer nüshası okul idaresine ve ilçe eğitim müdürlüğüne verilir, üçüncü nüsha muhtarda saklanır; kayıt yükümlülüğü veli, vasi veya aile başkanlarına duyurulur."
+      ]
+    },
+    {
+      "id": "dn4-q79",
+      "dersId": "kanun-7528-omk",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "hazirlik-egitimi-ve-basari",
+      "siralamaSabit": true,
+      "soru": "I. Kamu haklarından mahrum bulunmamak\nII. Türk vatandaşı olmak\nIII. Sağlık durumu bakımından öğretmenlik görevini yapmaya engel bir durumu bulunmamak\nIV. Askerlikle ilgisi bulunmamak\nV. ÖSYM Başkanlığınca yapılan sınavlardan alanlara göre Bakanlıkça belirlenecek puana sahip olmak\n\n7528 sayılı Öğretmenlik Mesleği Kanunu’na göre bu koşullardan hangileri hazırlık eğitimine alınacaklarda aranan şartlar arasındadır?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 4",
+        "soruNo": 79,
+        "basiliSayfa": 106,
+        "pdfSayfa": 111
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "I, II, III, IV ve V"
+        },
+        {
+          "metin": "II, III ve V",
+          "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+        },
+        {
+          "metin": "I, II ve IV",
+          "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+        },
+        {
+          "metin": "I ve V",
+          "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+        },
+        {
+          "metin": "I ve III",
+          "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "7528 sayılı Öğretmenlik Mesleği Kanunu’nun 9. maddesinin birinci fıkrası (a–g bentleri; ç dâhil), hazırlık eğitimine alınacak adaylarda Türk vatandaşı olma, kamu haklarından mahrum olmama, belirli suçlardan (5237 s. TCK m. 53 süreleri geçse bile kasten işlenen suçtan 1 yıl veya daha fazla hapis ya da sayılan katalog suçlar) mahkûm olmama ve memurluktan çıkarılmama/25. maddeyle öğretmenliği sona ermeme şartlarını arar.",
+        "Aynı fıkrada askerlikle ilgisi bulunmama (veya yapmış, ertelemiş, yedek sınıfa geçirilmiş olma), Bakanlıkça belirlenen yükseköğretim programından mezun olma, ÖSYM sınavından alanlara göre Bakanlıkça belirlenen puana sahip olma ve öğretmenliğe engel sağlık durumu bulunmama koşulları da yer aldığından beş öncülün tamamı doğrudur."
+      ]
+    },
+    {
+      "id": "dn4-q80",
+      "dersId": "kanun-7528-omk",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "hazirlik-egitimi-ve-basari",
+      "soru": "“Hazırlık eğitiminde her bir teorik dersten en az ... yazılı sınav yapılır. Her bir dersten not ortalaması yüz üzerinden ... ve üzerinde olanlar başarılı sayılır.”\n\n7528 sayılı Öğretmenlik Mesleği Kanunu’na göre bu ifadede boş bırakılan yerlere sırasıyla aşağıdakilerden hangileri gelmelidir?",
+      "kaynak": {
+        "kod": "DENEME",
+        "test": "Deneme 4",
+        "soruNo": 80,
+        "basiliSayfa": 106,
+        "pdfSayfa": 111
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+      },
+      "secenekler": [
+        {
+          "metin": "Bir / Yetmiş",
+          "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+        },
+        {
+          "metin": "İki / Yetmiş",
+          "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+        },
+        {
+          "metin": "İki / Altmış"
+        },
+        {
+          "metin": "Üç / Altmış",
+          "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+        },
+        {
+          "metin": "Üç / Yüz",
+          "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "7528 sayılı Kanun’un 10. maddesinin birinci fıkrasına göre hazırlık eğitiminde her teorik dersten en az 2 yazılı sınav yapılır ve not ortalaması 100 üzerinden 60 ve üzerinde olanlar ilgili dersten başarılı sayılır.",
+        "Başarısız olunan her teorik ders için ek bir sınav hakkı tanınır; ek sınavdan da en az 60 alanlar başarılı sayılırken ek sınavlar sonucunda herhangi bir dersten kalanların Akademiyle ilişiği kesilir."
       ]
     }
   ]

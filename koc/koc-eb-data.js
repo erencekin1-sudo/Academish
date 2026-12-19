@@ -43135,7 +43135,7 @@ window.AGS_KOC_EB_DATA = {
       "id": "yargi-deneme-1",
       "ad": "Yargı MEB-AGS Deneme 1",
       "sureDk": 40,
-      "mevzuatSayisi": 8,
+      "mevzuatSayisi": 0,
       "kaynak": {
         "kod": "DENEME",
         "pdfSayfaAraligi": [
@@ -44105,6 +44105,357 @@ window.AGS_KOC_EB_DATA = {
           "cozum": [
             "Örgün eğitime erişemeyenlere alternatif olması, geniş ve hızlı bilgi erişimi sunması ile birden fazla duyu organına hitap eden materyaller barındırması çevrim içi eğitimin yararlarındandır; pedagojik sorunların çevrim içi ortama taşınması ise bir yarar değil sınırlılıktır."
           ]
+        },
+        {
+          "id": "dn1-q73",
+          "dersId": "tc-anayasasi",
+          "konuId": "any-yargi-ve-anayasa-degisikligi",
+          "altKavram": "aym-yapi-uyelik",
+          "soru": "T.C. Anayasası'na göre Anayasa Mahkemesinin kuruluşu, çalışma düzeni ve toplantı-karar yeter sayılarına ilişkin aşağıdaki yargılardan hangisi doğrudur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 73,
+            "basiliSayfa": 15,
+            "pdfSayfa": 20
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 33) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "On yedi üyeden oluşur.",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "Anayasa değişikliğinde iptal, siyasi parti kapatma veya Devlet yardımından yoksun bırakma kararı için toplantıya katılan üyelerin 1/3 oy çokluğu aranır.",
+              "yanilgi": "denetim-kapsam-hatasi"
+            },
+            {
+              "metin": "Bölümler, başkanvekili başkanlığında altı üyenin katılımıyla toplanır.",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "Genel Kurul, Mahkeme Başkanı veya belirleyeceği başkanvekilinin başkanlığında en az on iki üye ile toplanır.",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "İki bölüm ve Genel Kurul hâlinde çalışır."
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "T.C. Anayasası'nın 146. maddesine göre Anayasa Mahkemesi on beş üyeden kurulur; on yedi üye bilgisi 2017 değişikliği öncesine aittir.",
+            "Anayasa'nın 149. maddesine göre Mahkeme iki bölüm ve Genel Kurul hâlinde çalışır. Bölümler başkanvekili başkanlığında dört üyenin katılımıyla, Genel Kurul ise Başkanın ya da belirleyeceği başkanvekilinin başkanlığında en az on üye ile toplanır.",
+            "Anayasa değişikliğinde iptale, siyasi partilerin kapatılmasına veya Devlet yardımından yoksun bırakılmasına karar verilebilmesi için toplantıya katılan üyelerin 1/3'ü değil, 2/3 oy çokluğu gerekir."
+          ]
+        },
+        {
+          "id": "dn1-q74",
+          "dersId": "tc-anayasasi",
+          "konuId": "any-genel-esaslar-ve-temel-haklar",
+          "altKavram": "sosyal-ekonomik-haklar",
+          "soru": "T.C. Anayasası'nın temel hak ve ödevler sınıflandırmasına göre aşağıdakilerden hangisi \"Sosyal ve Ekonomik Haklar ve Ödevler\" bölümünde yer alır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 74,
+            "basiliSayfa": 16,
+            "pdfSayfa": 21
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 33) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim ve öğrenim hakkı ve ödevi"
+            },
+            {
+              "metin": "Vatan hizmeti",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Vergi ödevi",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Hizmete girme",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Mal bildirimi",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "T.C. Anayasası'nın 42. maddesinde düzenlenen eğitim ve öğrenim hakkı ve ödevi, Sosyal ve Ekonomik Haklar ve Ödevler bölümündedir.",
+            "Hizmete girme (madde 70), mal bildirimi (madde 71), vatan hizmeti (madde 72) ve vergi ödevi (madde 73) ise Siyasi Haklar ve Ödevler (madde 66–74) arasında yer alır."
+          ]
+        },
+        {
+          "id": "dn1-q75",
+          "dersId": "kanun-1739-metk",
+          "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+          "altKavram": "okul-oncesi",
+          "siralamaSabit": true,
+          "soru": "I. Elverişsiz çevre ve ailelerden gelen çocuklar için ortak bir yetişme ortamı oluşturmak.\nII. Çocukların Türkçeyi doğru ve güzel konuşmalarını sağlamak.\nIII. Her Türk çocuğunu ilgi, istidat ve kabiliyetleri doğrultusunda yetiştirerek hayata ve üst öğrenime hazırlamak.\nIV. Çocukların beden, zihin ve duygu gelişimini ve iyi alışkanlıklar kazanmasını sağlamak.\n\n1739 sayılı Millî Eğitim Temel Kanunu'na göre verilenlerden hangileri okul öncesi eğitiminin amaç ve görevleri arasında yer alır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 75,
+            "basiliSayfa": 16,
+            "pdfSayfa": 21
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 33) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız II",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "I ve II",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "I, II ve IV"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "I, II, III ve IV",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1739 sayılı Kanun'un 20. maddesine göre okul öncesi eğitiminin dört amacı vardır: çocukların beden, zihin ve duygu gelişimini ve iyi alışkanlıklar kazanmasını sağlamak (IV), onları ilköğretime hazırlamak, şartları elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı yaratmak (I) ve Türkçeyi doğru ve güzel konuşmalarını sağlamak (II).",
+            "Üçüncü öncülde yer alan, her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlama hedefi okul öncesine değil ilköğretime (madde 23) aittir. Bu nedenle doğru birleşim I, II ve IV'tür."
+          ]
+        },
+        {
+          "id": "dn1-q76",
+          "dersId": "kanun-1739-metk",
+          "soru": "I. İlköğretim görmek her Türk vatandaşının hakkıdır.\nII. Vatandaşlar, ilköğretimden sonraki eğitim kurumlarından ilgi, istidat ve kabiliyetleri ölçüsünde yararlanır.\n\n1739 sayılı Millî Eğitim Temel Kanunu'na göre verilen iki ifade, Türk millî eğitiminin hangi temel ilkesini açıklamaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 76,
+            "basiliSayfa": 16,
+            "pdfSayfa": 21
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 33) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Her yerde eğitim",
+              "yanilgiNotu": "Her yerde eğitim, eğitimin yalnız okulda değil hayatın her alanında sürdüğünü vurgular (madde 17); ilköğretim görme hakkını tanımlamaz."
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgiNotu": "Bu ilke eğitim hizmetinin bireysel ve toplumsal gereksinimlere göre düzenlenmesini ifade eder (madde 5)."
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgiNotu": "Fırsat ve imkân eşitliği, kadın-erkek herkese eşit imkân verilmesini ve maddi destekle özel eğitim tedbirlerini kapsar (madde 8)."
+            },
+            {
+              "metin": "Eğitim hakkı"
+            },
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgiNotu": "Genellik ve eşitlik, dil, ırk, cinsiyet, engellilik ve din ayrımı gözetmeden eğitim kurumlarının herkese açık olmasını düzenler (madde 4)."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu'nun 7. maddesi, ilköğretim görmenin her Türk vatandaşının hakkı olduğunu ve ilköğretim sonrasındaki kurumların ilgi, istidat ve kabiliyet ölçüsünde herkese açık olduğunu doğrudan \"Eğitim hakkı\" başlığı altında düzenler."
+          ]
+        },
+        {
+          "id": "dn1-q77",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "idari-para-cezalari",
+          "soru": "İlköğretim sekizinci sınıfta öğrenim gören kızını muhtarlıkça yapılan tebliğe rağmen okula göndermeyen bir veliye, 222 sayılı İlköğretim ve Eğitim Kanunu metnine göre çocuğun okula devam etmediği her gün için kaç Türk Lirası idari para cezası uygulanır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 77,
+            "basiliSayfa": 16,
+            "pdfSayfa": 21
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 33) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Beş yüz",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "Dört yüz",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "İki yüz",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "Yüz",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "On beş"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "222 sayılı İlköğretim ve Eğitim Kanunu'nun 56. maddesi uyarınca muhtarlık veya mülki amirce yapılan tebliğe rağmen çocuğunu okula göndermeyen veli ya da vasiye, okul idaresinin tespit ettiği devamsız her bir gün için on beş Türk Lirası idari para cezası verilir.",
+            "Beş yüz Türk Lirası ise bu günlük para cezasına rağmen çocuğunu okula göndermemeye devam eden veya gerekçesini okul idaresine bildirmeyenlere uygulanan ayrı yaptırım tutarıdır. Yüz Türk Lirası da 57. maddedeki gerçeğe aykırı beyan/sorulara yanıt vermeme cezasıdır."
+          ]
+        },
+        {
+          "id": "dn1-q78",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "idari-para-cezalari",
+          "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'nun 57. maddesine göre, okul idareleri ve mülki amirliklerce bu Kanun çerçevesinde usulüne uygun sorulan sorulara yanıt vermekten kaçınanlara ve gerçeğe aykırı beyanda bulunanlara kaç Türk Lirası idari para cezası verilir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 78,
+            "basiliSayfa": 17,
+            "pdfSayfa": 22
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 34) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Elli",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "Yüz"
+            },
+            {
+              "metin": "İki yüz",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "Dört yüz",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "Beş yüz",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "222 sayılı İlköğretim ve Eğitim Kanunu'nun 57. maddesinde, okul idareleri ve mülki amirlikler tarafından usulen sorulan sorulara cevap vermekten kaçınanlar ile gerçeğe uymayan beyanda bulunanlar için yüz Türk Lirası idari para cezası öngörülmüştür."
+          ]
+        },
+        {
+          "id": "dn1-q79",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "ogretmen-disiplin-sona-erme-siddet",
+          "siralamaSabit": true,
+          "soru": "I. Kasten yaralama\nII. Tehdit\nIII. Şantaj\nIV. Hakaret\nV. Görevi yaptırmamak için direnme\n\n7528 sayılı Öğretmenlik Mesleği Kanunu'nun \"Eğitim Çalışanlarının Şiddetten Korunması\" düzenlemesi kapsamında verilen suçlardan hangileri sayılmıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 79,
+            "basiliSayfa": 17,
+            "pdfSayfa": 22
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 34) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I ve II",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "I, III ve V",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "I, II, IV ve V"
+            },
+            {
+              "metin": "I, II, III ve V",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "I, II, III, IV ve V",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 33. maddesinin birinci fıkrası, eğitim çalışanlarına görevleri sebebiyle işlenen şu dört TCK suçunda cezaların yarı oranında artırılacağını ve TCK 51'deki hapis cezasının ertelenmesi hükümlerinin uygulanmayacağını düzenler: kasten yaralama (TCK m. 86), tehdit (TCK m. 106), hakaret (TCK m. 125) ve görevi yaptırmamak için direnme (TCK m. 265).",
+            "Şantaj suçu bu madde kapsamında sayılmadığından doğru birleşim I, II, IV ve V'tir."
+          ]
+        },
+        {
+          "id": "dn1-q80",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmen adaylarının disiplin cezalarına yaptıkları itirazlar \"Disiplin Kurulu\" tarafından en geç kaç gün içinde karara bağlanır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 80,
+            "basiliSayfa": 17,
+            "pdfSayfa": 22
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 34) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "5",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "10",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "15",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "20"
+            },
+            {
+              "metin": "30",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "7528 sayılı Kanun'un 13. maddesinin dokuzuncu fıkrasına göre öğretmen adayı, disiplin cezasının tebliğini izleyen beş iş günü içinde eğitim ve uygulama merkezi yönetimi aracılığıyla itiraz edebilir: kınama ve ödeme kesintisi için Disiplin Kuruluna, akademiden çıkarma için Akademik Kurula başvurulur.",
+            "Yapılan itirazlar Disiplin Kurulu tarafından yirmi gün, Akademik Kurul tarafından ise otuz gün içinde karara bağlanır."
+          ]
         }
       ]
     },
@@ -44112,7 +44463,7 @@ window.AGS_KOC_EB_DATA = {
       "id": "yargi-deneme-2",
       "ad": "Yargı MEB-AGS Deneme 2",
       "sureDk": 40,
-      "mevzuatSayisi": 8,
+      "mevzuatSayisi": 0,
       "kaynak": {
         "kod": "DENEME",
         "pdfSayfaAraligi": [
@@ -45143,6 +45494,355 @@ window.AGS_KOC_EB_DATA = {
           "cozum": [
             "Gereksizlik ilkesine göre görsel ve seslendirmenin birlikte verildiği çoklu ortam materyalinde, seslendirmeyle birebir aynı olan alt yazının eklenmesi gereksiz bilişsel yük oluşturur ve öğrencinin dikkati dağılarak görseli izlemesini zorlaştırır."
           ]
+        },
+        {
+          "id": "dn2-q73",
+          "dersId": "tc-anayasasi",
+          "soru": "T.C. Anayasası uyarınca, bir siyasi partinin TBMM çatısı altında grup oluşturabilmesi için asgari kaç milletvekilinin bulunması şarttır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 73,
+            "basiliSayfa": 45,
+            "pdfSayfa": 50
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "30",
+              "yanilgiNotu": "TBMM'de siyasi parti grubu kurma alt sınırını 20 yerine daha yüksek bir üye sayısıyla (30) karıştırma."
+            },
+            {
+              "metin": "25",
+              "yanilgiNotu": "Siyasi parti grubu için aranan asgari 20 milletvekili şartını 25 olarak yanlış hatırlama."
+            },
+            {
+              "metin": "20"
+            },
+            {
+              "metin": "15",
+              "yanilgiNotu": "Grup kurma yeter sayısını Anayasa'nın 95. maddesindeki 20 sınırının altında (15) sanma."
+            },
+            {
+              "metin": "10",
+              "yanilgiNotu": "TBMM'de grup kurma alt sınırını 10 milletvekiliyle karıştırma; asgari sayı 20'dir."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "T.C. Anayasası'nın 95. maddesine göre içtüzük düzenlemeleri, siyasi parti gruplarının Meclis çalışmalarına üye sayıları oranında katılmalarını sağlayacak biçimde yapılır.",
+            "Aynı madde uyarınca bir siyasi parti grubu en az 20 milletvekilinden oluşur."
+          ]
+        },
+        {
+          "id": "dn2-q74",
+          "dersId": "tc-anayasasi",
+          "konuId": "any-yasama-tbmm",
+          "altKavram": "denetim-yollari",
+          "soru": "T.C. Anayasası’na göre aşağıdakilerden hangisi yürütmeyi/hükümeti denetleme araçları arasında yer almaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 74,
+            "basiliSayfa": 45,
+            "pdfSayfa": 50
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı. Kaynak kökünde 2017 öncesi 'hükümeti' ifadesi kullanılmıştır; Anayasa Md. 98 güncel metninde 'bilgi edinme ve denetleme' ibaresi yer alır."
+          },
+          "secenekler": [
+            {
+              "metin": "Yazılı soru",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "Gensoru"
+            },
+            {
+              "metin": "Meclis soruşturması",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "Meclis araştırması",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "Genel görüşme",
+              "yanilgi": "denetim-araci-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "T.C. Anayasası'nın 98. maddesine göre TBMM; Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru araçlarıyla bilgi edinme ve denetleme yetkisini kullanır.",
+            "Gensoru, 2017 Anayasa değişikliği ile yürürlükten kaldırıldığı (mülga olduğu) için güncel denetim yolları arasında yer almaz."
+          ]
+        },
+        {
+          "id": "dn2-q75",
+          "dersId": "kanun-1739-metk",
+          "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+          "altKavram": "gorev-ve-sorumluluk",
+          "soru": "1739 sayılı Millî Eğitim Temel Kanunu’nda düzenlenen okul açma yetkisine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 75,
+            "basiliSayfa": 45,
+            "pdfSayfa": 50
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı. Kaynağın dördüncü seçeneğinde 'açılmış veya açılacak ile özel okulların' dizgi eksikliği ('okullar' sözcüğü düşmüş) bulunmaktadır."
+          },
+          "secenekler": [
+            {
+              "metin": "Diğer bakanlıklara bağlı okullar Millî Eğitim Bakanlığının gözetim ve denetimi altındadır.",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Askerî eğitim kurumlarının dereceleri Millî Savunma Bakanlığınca belirlenir."
+            },
+            {
+              "metin": "Diğer bakanlıklara bağlı lise ve dengi okulların program ve yönetmelikleri ilgili bakanlık ile Millî Eğitim Bakanlığınca ortaklaşa hazırlanıp Millî Eğitim Bakanlığınca onaylanır.",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Millî Eğitim Bakanlığı ya da başka bir bakanlıkça açılmış veya açılacak okullar ile özel okulların derecelerini belirleme yetkisi Millî Eğitim Bakanlığına aittir.",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Türkiye’de Millî Eğitim Bakanlığının izni olmadan ilköğretim okulu, lise veya dengi okul açılamaz.",
+              "yanilgi": "yetki-merci-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "1739 sayılı Kanun'un 58. maddesine göre Türkiye'de ilköğretim okulu, lise ve dengi okullar MEB izni olmadan açılamaz; diğer bakanlıklara bağlı okullar MEB gözetim ve denetimine tabidir ve derecelerin tayini MEB'e aittir.",
+            "Aynı madde gereğince askerî eğitim kurumlarının dereceleri ve müfredatı yalnızca Millî Savunma Bakanlığınca değil, Millî Savunma Bakanlığı ile Millî Eğitim Bakanlığı tarafından birlikte belirlenir."
+          ]
+        },
+        {
+          "id": "dn2-q76",
+          "dersId": "kanun-1739-metk",
+          "soru": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu’nda sayılan Türk millî eğitiminin temel ilkeleri arasında yer almaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 76,
+            "basiliSayfa": 45,
+            "pdfSayfa": 50
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Liyakat"
+            },
+            {
+              "metin": "Planlılık",
+              "yanilgiNotu": "Planlılık, 1739 sayılı Kanun'un 14. maddesinde düzenlenen temel ilkelerden biridir."
+            },
+            {
+              "metin": "Yöneltme",
+              "yanilgiNotu": "Yöneltme, 1739 sayılı Kanun'un 6. maddesinde yer alan temel ilkelerden biridir."
+            },
+            {
+              "metin": "Laiklik",
+              "yanilgiNotu": "Laiklik, 1739 sayılı Kanun'un 12. maddesinde tanımlanan temel ilkelerden biridir."
+            },
+            {
+              "metin": "Süreklilik",
+              "yanilgiNotu": "Süreklilik, 1739 sayılı Kanun'un 9. maddesinde sayılan temel ilkelerden biridir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "1739 sayılı Kanun'un 4 ile 17. maddeleri arasında 14 temel ilke sayılmıştır: genellik ve eşitlik (Md. 4), ferdin ve toplumun ihtiyaçları (Md. 5), yöneltme (Md. 6), eğitim hakkı (Md. 7), fırsat ve imkân eşitliği (Md. 8), süreklilik (Md. 9), Atatürk inkılap ve ilkeleri ve Atatürk milliyetçiliği (Md. 10), demokrasi eğitimi (Md. 11), laiklik (Md. 12), bilimsellik (Md. 13), planlılık (Md. 14), karma eğitim (Md. 15), eğitim kampüsleri ve okul ile ailenin işbirliği (Md. 16) ve her yerde eğitim (Md. 17).",
+            "Liyakat bu 14 temel ilke arasında yer almaz."
+          ]
+        },
+        {
+          "id": "dn2-q77",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "ogretim-yili-takvim",
+          "siralamaSabit": true,
+          "soru": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca aşağıdaki önermelerden hangileri doğrudur?\nI. İlköğretim okullarının yaz tatili, sınavların sona ermesinden yeni öğretim yılının başlangıcına kadar devam eder.\nII. Tek öğretmenli okullarda çalışan öğretmenlerin yaz tatili izinleri, bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından okul ve kurumların korunması da dikkate alınarak planlanır.\nIII. Nüfus cüzdanı olmayan veya nüfus kaydı henüz yapılmamış çocukların yaşları, çocuklar görülerek nüfus müdürlüklerince belirlenir ve bu çocuklar zorunlu öğrenim çağı çizelgesine kaydedilir.\nIV. Bir öğretim yılı, okulda derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar geçen süreyi kapsar.",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 77,
+            "basiliSayfa": 46,
+            "pdfSayfa": 51
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "II ve IV",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "I, II ve IV"
+            },
+            {
+              "metin": "I, II, III ve IV",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "222 sayılı Kanun'un 43. maddesine göre yaz tatili sınavların bitiminden yeni öğretim yılının başına kadar sürer ve tek öğretmenli okullarda izinler bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından kurumların korunması gözetilerek ayarlanır; 47. maddeye göre de öğretim yılı derslerin başlamasından bir hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar olan süredir.",
+            "49. maddeye göre nüfus cüzdanı bulunmayan veya henüz nüfus kaydı yaptırılmamış çocukların yaşları nüfus müdürlüklerince değil, ihtiyar kurullarınca görülerek tespit edilip çizelgeye yazılır.",
+            "Bu nedenle yalnızca birinci, ikinci ve dördüncü önermeler doğrudur."
+          ]
+        },
+        {
+          "id": "dn2-q78",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "mecburi-ilkogretim-cagi",
+          "soru": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca zorunlu ilköğretim çağı hangi yaş aralığındaki çocukları kapsar?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 78,
+            "basiliSayfa": 46,
+            "pdfSayfa": 51
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "5-14",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "6-14"
+            },
+            {
+              "metin": "6-13",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "7-15",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "7-14",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "222 sayılı İlköğretim ve Eğitim Kanunu'nun 3. maddesi gereğince mecburi ilköğretim çağı 6-14 yaş grubundaki çocukları kapsar."
+          ]
+        },
+        {
+          "id": "dn2-q79",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu’na göre disiplin soruşturmasına olay öğrenilir öğrenilmez derhâl başlanması ve soruşturmanın başlama tarihinden itibaren en geç kaç gün içinde tamamlanması esastır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 79,
+            "basiliSayfa": 46,
+            "pdfSayfa": 51
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "45",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "30"
+            },
+            {
+              "metin": "20",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "15",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "10",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "7528 sayılı Öğretmenlik Mesleği Kanunu'nun 13. maddesinin üçüncü fıkrasına göre disiplin soruşturmasına disipline konu olay öğrenilince derhâl başlanır.",
+            "Soruşturmanın, başlanılmasından itibaren en geç 30 gün içinde sonuçlandırılması esastır."
+          ]
+        },
+        {
+          "id": "dn2-q80",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu’nda yer alan Disiplin Kurulunun çalışma usulüyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 80,
+            "basiliSayfa": 46,
+            "pdfSayfa": 51
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 64) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Raportörlük görevini Başkanın belirlediği üye yürütür ve havale edilen dosyaya ilişkin incelemesini en geç on beş gün içinde bitirir."
+            },
+            {
+              "metin": "Disiplin Kurulu, Başkanın çağrısı üzerine belirlenen yer, gün ve saatte toplanır.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Toplantı gündemini hazırlama, ilgililere duyurma ve kurul çalışmalarını düzenli yürütme görevi Disiplin Kurulu Başkanına aittir.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Disiplin Kurulu üye tam sayısıyla toplanır.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Akademiden çıkarma cezası için eğitim ve uygulama merkezi müdürünce yaptırılan soruşturmanın dosyası Disiplin Kuruluna teslim edilir.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "7528 sayılı Kanun'un 13. maddesinin birinci fıkrasının (a) bendine göre Disiplin Kurulu Başkanın çağrısıyla belirlenen yer, gün ve saatte üye tam sayısıyla toplanır; gündemin hazırlanması ve düzen Başkan tarafından sağlanır; Akademiden çıkarma cezasına ilişkin soruşturma dosyası kurula tevdi edilir.",
+            "Aynı düzenlemenin 5. alt bendine göre raportör üye kendisine havale edilen dosyanın incelenmesini en geç on beş gün değil, en geç on gün içinde tamamlar."
+          ]
         }
       ]
     },
@@ -45150,7 +45850,7 @@ window.AGS_KOC_EB_DATA = {
       "id": "yargi-deneme-3",
       "ad": "Yargı MEB-AGS Deneme 3",
       "sureDk": 40,
-      "mevzuatSayisi": 8,
+      "mevzuatSayisi": 0,
       "kaynak": {
         "kod": "DENEME",
         "pdfSayfaAraligi": [
@@ -46167,6 +46867,358 @@ window.AGS_KOC_EB_DATA = {
             "Kavram haritaları; konuyla ilgili somut ve soyut kavramları, alt kavramları, kavramı en iyi temsil eden örnekleri ve kavramlar arasındaki ilişkiyi gösteren okları içerir.",
             "İlgili kavramı diğer kavramlardan ayıran örneklere ise kavram haritasında yer verilmez."
           ]
+        },
+        {
+          "id": "dn3-q73",
+          "dersId": "tc-anayasasi",
+          "konuId": "any-yasama-tbmm",
+          "altKavram": "denetim-yollari",
+          "soru": "I. Genel Görüşme\nII. Gensoru\nIII. Yazılı Soru\nIV. Meclis Araştırması\nV. Meclis Soruşturması\n\nT.C. Anayasası uyarınca TBMM’nin kullanabildiği bilgi edinme ve denetim araçları hangileridir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 73,
+            "basiliSayfa": 75,
+            "pdfSayfa": 80
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+          },
+          "siralamaSabit": true,
+          "secenekler": [
+            {
+              "metin": "I, II ve IV",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "I, II ve V",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "I, III, IV ve V"
+            },
+            {
+              "metin": "I, II, IV ve V",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "I, II, III, IV ve V",
+              "yanilgi": "denetim-araci-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "T.C. Anayasası m. 98 uyarınca TBMM’nin bilgi edinme ve denetim yolları dört tanedir: Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru.",
+            "Meclis araştırması belirli bir konuda inceleme yapılmasıdır; genel görüşme toplum ve devlet faaliyetlerini ilgilendiren bir konunun Genel Kurulda ele alınmasıdır; Meclis soruşturması Cumhurbaşkanı yardımcıları ve bakanlar hakkında m. 106’nın beşinci, altıncı ve yedinci fıkraları çerçevesinde yürütülür; yazılı soru ise Cumhurbaşkanı yardımcıları ve bakanların en geç 15 gün içinde yazılı olarak yanıtlaması istemiyle yöneltilir.",
+            "Gensoru (ve sözlü soru) 2017 Anayasa değişikliğiyle yürürlükten kaldırıldığı için listedeki I, III, IV ve V maddeleri geçerli denetim araçlarını oluşturur."
+          ]
+        },
+        {
+          "id": "dn3-q74",
+          "dersId": "tc-anayasasi",
+          "konuId": "any-genel-esaslar-ve-temel-haklar",
+          "altKavram": "siyasi-haklar",
+          "soru": "T.C. Anayasası’na göre seçimlerde oy kullanabilmek için doldurulması gereken asgari yaş kaçtır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 74,
+            "basiliSayfa": 75,
+            "pdfSayfa": 80
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "30",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "25",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "20",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "18"
+            },
+            {
+              "metin": "15",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "T.C. Anayasası m. 67 uyarınca 18 yaşını dolduran her Türk vatandaşı seçme ve halkoylamasına katılma hakkına sahiptir.",
+            "Dolayısıyla seçimlerde oy kullanmak için aranan en düşük yaş sınırı 18’dir."
+          ]
+        },
+        {
+          "id": "dn3-q75",
+          "dersId": "kanun-1739-metk",
+          "konuId": "k1739-amaclar-ve-temel-ilkeler",
+          "altKavram": "yoneltme-ve-egitim-hakki",
+          "soru": "1739 sayılı Millî Eğitim Temel Kanunu’nda geçen “Ortaöğretim kurumlarına, eğitim programlarının hedeflerine uygun düşecek şekilde hazırlık sınıfları konulabilir.” hükmü, Türk millî eğitiminin hangi temel ilkesi kapsamında yer alır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 75,
+            "basiliSayfa": 75,
+            "pdfSayfa": 80
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Yöneltme"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "1739 sayılı Kanun m. 6’da düzenlenen Yöneltme ilkesine göre bireyler ilgi, istidat ve kabiliyetleri doğrultusunda farklı okul ve programlara yönlendirilir.",
+            "Aynı maddede bu hedefi desteklemek üzere ortaöğretim kurumlarına program amaçlarına uygun hazırlık sınıfları konulabileceği; yöneltme ve başarı değerlendirmesinde rehberlik hizmetleri ile nesnel ölçme-değerlendirme yöntemlerinden yararlanılacağı hükme bağlanmıştır."
+          ]
+        },
+        {
+          "id": "dn3-q76",
+          "dersId": "kanun-1739-metk",
+          "konuId": "k1739-amaclar-ve-temel-ilkeler",
+          "altKavram": "bilimsellik-planlilik-karma-kampus",
+          "soru": "1739 sayılı Millî Eğitim Temel Kanunu’na göre eğitim kurumlarının yer, personel, bina, tesis ve ekleri, donatım, araç-gereç ve kapasite standartlarının önceden belirlenmesi ve kurumların bu standartlara göre en uygun büyüklükte kurulup verimli işletilmesi hangi temel ilkeyle ilişkilidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 76,
+            "basiliSayfa": 75,
+            "pdfSayfa": 80
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Süreklilik",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            },
+            {
+              "metin": "Her yerde eğitim",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Planlılık"
+            },
+            {
+              "metin": "Yöneltme",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "1739 sayılı Kanun m. 14 Planlılık ilkesini düzenler; millî eğitimin kalkınma hedefleri ve eğitim-insangücü-istihdam dengesi gözetilerek planlanmasını öngörür.",
+            "Kurumlara ait yer, personel, bina, tesis, donatım, araç-gereç ve kapasite standartlarının önceden tespit edilip kurumların optimal büyüklükte ve verimli biçimde kurulup işletilmesi doğrudan Planlılık ilkesinin gereğidir."
+          ]
+        },
+        {
+          "id": "dn3-q77",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "gelir-arazi-ve-bahceler",
+          "soru": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca her köy okulunun bitişiğinde veya yakınında bulunan uygulama bahçesinin alanı en çok kaç dekar olabilir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 77,
+            "basiliSayfa": 76,
+            "pdfSayfa": 81
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "İki",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "On"
+            },
+            {
+              "metin": "Elli",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "Yüz",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "Dört yüz",
+              "yanilgi": "arazi-olcu-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "222 sayılı İlköğretim ve Eğitim Kanunu m. 64’e göre her köy okulunun bitişiğinde veya yakınında 2 dekardan az, 10 dekardan çok olmamak üzere bir uygulama bahçesi bulunur.",
+            "İki dekar alt sınır olduğundan üst sınır 10 dekardır. Elli dekarlık üst sınır ise uygulama bahçesi değil, okula gelir sağlamak amacıyla ayrılacak arazi için geçerlidir."
+          ]
+        },
+        {
+          "id": "dn3-q78",
+          "dersId": "kanun-222-ilkogretim",
+          "soru": "Nevşehir Avanos Kışlalar İlkokulu birleştirilmiş sınıflı, Avanos Cumhuriyet İlkokulu ise ikili öğretim yapan bir okuldur.\n\n222 sayılı İlköğretim ve Eğitim Kanunu’na göre bu iki okuldaki sınıflarda bir öğretmene düşen öğrenci sayısı en fazla kaç olabilir? (Kışlalar İO – Cumhuriyet İO)",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 78,
+            "basiliSayfa": 76,
+            "pdfSayfa": 81
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 93) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Kışlalar İO: 30 – Cumhuriyet İO: 50",
+              "yanilgiNotu": "Kanun m. 50 birleştirilmiş sınıflar dâhil öğretmen başına 40 öğrenci üst sınırı koyar; ne 30 ne de 50 geçerli sınırdır."
+            },
+            {
+              "metin": "Kışlalar İO: 30 – Cumhuriyet İO: 30",
+              "yanilgiNotu": "222 sayılı Kanun m. 50’deki üst sınır 30 değil 40 öğrencidir."
+            },
+            {
+              "metin": "Kışlalar İO: 40 – Cumhuriyet İO: 40"
+            },
+            {
+              "metin": "Kışlalar İO: 30 – Cumhuriyet İO: 40",
+              "yanilgiNotu": "Birleştirilmiş sınıflı okullar için daha düşük (30) bir sınır yoktur; iki tür okulda da üst sınır 40’tır."
+            },
+            {
+              "metin": "Kışlalar İO: 20 – Cumhuriyet İO: 20",
+              "yanilgiNotu": "222 sayılı Kanun m. 50’de belirlenen tavan 20 değil 40 öğrencidir."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "222 sayılı İlköğretim ve Eğitim Kanunu m. 50 uyarınca birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı 40’ı aşamaz.",
+            "İkili öğretim yapılması veya birleştirilmiş sınıf uygulaması bu yasal üst sınırı değiştirmediği için Kışlalar İlkokulu’nda da Cumhuriyet İlkokulu’nda da tavan 40’tır."
+          ]
+        },
+        {
+          "id": "dn3-q79",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-milli-egitim-akademisi",
+          "altKavram": "egitim-personeli-ve-ek-ders",
+          "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu’na göre, fiilen yerine getirdikleri ders görevleri karşılığında doktor öğretim üyesi ünvanlı eğitim personeline ders saati başına hangi gösterge rakamının memur aylık katsayısıyla çarpımı kadar ek ders ücreti ödenir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 79,
+            "basiliSayfa": 76,
+            "pdfSayfa": 81
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 94) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "320",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "270",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "220"
+            },
+            {
+              "metin": "160",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "110",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "7528 sayılı Kanun m. 30/5’e göre fiilen yapılan ders görevleri karşılığında eğitim personeline ödenen ders saati başı ek ders göstergeleri ünvanlara göre belirlenir.",
+            "Profesör ünvanlılar için 320, doçentler için 270, doktor öğretim üyeleri için 220 ve bu üç grubun dışındaki eğitim personeli için 160 gösterge rakamı memur aylık katsayısıyla çarpılarak hesaplama yapılır."
+          ]
+        },
+        {
+          "id": "dn3-q80",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "ogretmen-disiplin-sona-erme-siddet",
+          "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu’na göre, ilgili mevzuat kapsamındakiler dışında öğrencilere menfaat karşılığında özel ders veren veya özel derse yönlendirme yapan öğretmen ve yöneticilere hangi disiplin cezası uygulanır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 80,
+            "basiliSayfa": 76,
+            "pdfSayfa": 81
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 94) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Uyarma",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "Kınama",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "Aylıktan Kesme"
+            },
+            {
+              "metin": "Akademiden Çıkarma",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "Kademe İlerlemesinin Durdurulması",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "7528 sayılı Kanun m. 24/1-b’ye göre öğretmen ve yöneticiler hakkında genel olarak 657 sayılı Kanun’un disiplin hükümleri uygulanır; ancak mevzuat dışı menfaat karşılığı özel ders vermek ya da özel derse yönlendirmek aylıktan kesme cezası gerektiren özel fiiller arasında sayılır.",
+            "Aynı bentte öğretmenlik mesleğiyle bağdaşmayacak olumsuz örnek davranışlar, öğrenci başarı değerlendirmesinde taraflı davranma ve Bakanlıkça onaylanan öğretim programı amaçlarına aykırı faaliyetler de aylıktan kesme yaptırımına bağlanmıştır."
+          ]
         }
       ]
     },
@@ -46174,7 +47226,7 @@ window.AGS_KOC_EB_DATA = {
       "id": "yargi-deneme-4",
       "ad": "Yargı MEB-AGS Deneme 4",
       "sureDk": 40,
-      "mevzuatSayisi": 8,
+      "mevzuatSayisi": 0,
       "kaynak": {
         "kod": "DENEME",
         "pdfSayfaAraligi": [
@@ -47217,6 +48269,357 @@ window.AGS_KOC_EB_DATA = {
             "Öğretmen merkezli olarak yürütülen gösterim (gösteri/demonstrasyon), anlatımın görsel ve işitsel araçlarla somutlaştırılmış hâlidir ve “göster-izlet” esasına dayanır.",
             "Öğretmenin harita üzerinde uygulamalar yaparak Marmara Bölgesi'nin fiziki özelliklerini görme ve işitme duyularına hitap edecek şekilde aktarması doğrudan gösterim tekniğine örnektir."
           ]
+        },
+        {
+          "id": "dn4-q73",
+          "dersId": "tc-anayasasi",
+          "konuId": "any-yasama-tbmm",
+          "altKavram": "tbmm-gorev-yetki",
+          "soru": "1982 Anayasası’na göre Türkiye Büyük Millet Meclisi tatilde ya da ara vermede bulunduğu sırada ülke ani bir silahlı saldırıya uğrar ve silahlı kuvvet kullanılmasına gecikmeksizin karar verilmesi zorunlu hâle gelirse, Türk Silahlı Kuvvetlerinin kullanılmasına kim karar verir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 73,
+            "basiliSayfa": 105,
+            "pdfSayfa": 110
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Cumhurbaşkanı karar verir"
+            },
+            {
+              "metin": "TBMM hemen toplanır ve karar verir",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Millî Güvenlik Kurulu karar verir",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Genelkurmay Başkanı karar verir",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "İçişleri Bakanı karar verir",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "T.C. Anayasası’nın 92. maddesi uyarınca savaş hâli ilan etme ve uluslararası hukukun gerektirdiği istisnalar dışında TSK’nın yurt dışına gönderilmesine veya yabancı kuvvetlerin Türkiye’de bulunmasına izin verme yetkisi kural olarak TBMM’ye aittir.",
+            "Ancak TBMM tatilde ya da ara vermedeyken ülkenin ani bir silahlı saldırıya uğraması ve derhâl karar alınmasının kaçınılmaz olması durumunda Cumhurbaşkanı da Türk Silahlı Kuvvetlerinin kullanılmasına karar verebilir."
+          ]
+        },
+        {
+          "id": "dn4-q74",
+          "dersId": "tc-anayasasi",
+          "konuId": "any-yargi-ve-anayasa-degisikligi",
+          "altKavram": "yuksek-mahkemeler",
+          "soru": "1982 Anayasası hükümlerine göre aşağıdakilerden hangisi yüksek mahkemeler arasında yer almaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 74,
+            "basiliSayfa": 105,
+            "pdfSayfa": 110
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Uyuşmazlık Mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Anayasa Mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Yargıtay",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Danıştay",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Sayıştay"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "T.C. Anayasası’nın 146–158. maddelerinde sayılan yüksek mahkemeler dört tanedir: Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi.",
+            "Sayıştay, TBMM adına mali denetim yapan anayasal bir yargı/denetim kuruluşu olmakla birlikte yüksek mahkeme değildir."
+          ]
+        },
+        {
+          "id": "dn4-q75",
+          "dersId": "kanun-1739-metk",
+          "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+          "altKavram": "okul-oncesi",
+          "soru": "1739 sayılı Millî Eğitim Temel Kanunu’na göre aşağıdakilerden hangisi okul öncesi eğitimin amaç ve görevleri arasında yer alır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 75,
+            "basiliSayfa": 105,
+            "pdfSayfa": 110
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bütün öğrencilere asgari ortak bir genel kültür vermek suretiyle onlara kişi ve toplum sorunlarını tanımak ve çözüm yolları aramak bilincini kazandırmak.",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "Her Türk çocuğunu millî ahlak anlayışına uygun olarak yetiştirmek.",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlamak.",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Her Türk çocuğuna iyi bir vatandaş olmak için gerekli temel bilgi, beceri, davranış ve alışkanlıkları kazandırmak.",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Çocukların Türkçeyi doğru ve güzel konuşmalarını sağlamak."
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "1739 sayılı Kanun’un 20. maddesi okul öncesi eğitimin dört temel amaç ve görevini belirler: beden, zihin ve duygu gelişimi ile iyi alışkanlıklar kazandırmak; ilköğretime hazırlamak; elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı sunmak; Türkçeyi doğru ve güzel konuşmalarını sağlamak.",
+            "İyi vatandaşlık, millî ahlak ve ilgi-istidat-kabiliyet doğrultusunda üst öğrenime hazırlama maddeleri ilköğretimin; asgari ortak genel kültürle kişi ve toplum sorunlarını tanıma bilinci kazandırma ise ortaöğretimin amaç ve görevlerindendir."
+          ]
+        },
+        {
+          "id": "dn4-q76",
+          "dersId": "kanun-1739-metk",
+          "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+          "altKavram": "ilkogretim",
+          "soru": "I. Her Türk çocuğuna iyi vatandaş olma yönünde gereken temel bilgi, beceri, davranış ve alışkanlıkları kazandırmak; onu millî ahlak anlayışı doğrultusunda yetiştirmek.\nII. Her Türk çocuğunu ilgi, istidat ve kabiliyetlerine göre geliştirerek hayata ve bir üst öğrenime hazırlamak.\n\n1739 sayılı Millî Eğitim Temel Kanunu’na göre bu maddeler hangi eğitim kademesinin ya da türünün amaç ve görevleri arasındadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 76,
+            "basiliSayfa": 106,
+            "pdfSayfa": 111
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yükseköğretim",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Ortaöğretim",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "İlköğretim"
+            },
+            {
+              "metin": "Okul öncesi",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Yaygın Eğitim",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu’nun 23. maddesinde ilköğretimin iki temel amaç ve görevi sayılır: iyi vatandaşlık için gerekli temel bilgi, beceri, davranış ve alışkanlıkları kazandırarak millî ahlak anlayışına uygun yetiştirmek; ayrıca çocukları ilgi, istidat ve kabiliyetleri doğrultusunda hayata ve üst öğrenime hazırlamak."
+          ]
+        },
+        {
+          "id": "dn4-q77",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "arsa-ve-100m-kurali",
+          "soru": "“Satın alma veya kamulaştırmak, köy okulları için ----, şehir ve kasaba okulları için ---- aittir.”\n\n222 sayılı İlköğretim ve Eğitim Kanunu’na göre bu cümledeki boşluklara sırasıyla hangileri getirilmelidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 77,
+            "basiliSayfa": 106,
+            "pdfSayfa": 111
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Köy Muhtarlığına / Valiliğe",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "Özel İdareye / İl Millî Eğitim Müdürlüğüne",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "İl Millî Eğitim Müdürlüğüne / Özel İdareye",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "Köy Muhtarlığına / Kaymakamlığa",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "Köy Tüzel Kişiliğine / Özel İdareye"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "222 sayılı İlköğretim ve Eğitim Kanunu’nun 63. maddesine göre okul için satın alma ve kamulaştırma yetkisi köy okullarında köy tüzel kişiliğine, şehir ve kasaba okullarında ise özel idareye aittir."
+          ]
+        },
+        {
+          "id": "dn4-q78",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "ogretim-yili-takvim",
+          "soru": "222 sayılı İlköğretim ve Eğitim Kanunu uyarınca muhtarlar, okul müdürüyle iş birliği hâlinde köy ve mahallelerindeki mecburi öğrenim çağındaki çocukların künyelerini dersler başlamadan kaç gün önce hazırlar?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 78,
+            "basiliSayfa": 106,
+            "pdfSayfa": 111
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "15"
+            },
+            {
+              "metin": "10",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "7",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "5",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "3",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "222 sayılı Kanun’un 47. maddesi gereğince muhtarlar, her yıl dersler başlamadan en az 15 gün önce okul müdürüyle iş birliği yaparak mecburi öğrenim çağındaki çocukların künyelerini gösteren 3 nüsha çizelge hazırlar.",
+            "Bu çizelgelerin birer nüshası okul idaresine ve ilçe eğitim müdürlüğüne verilir, üçüncü nüsha muhtarda saklanır; kayıt yükümlülüğü veli, vasi veya aile başkanlarına duyurulur."
+          ]
+        },
+        {
+          "id": "dn4-q79",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "hazirlik-egitimi-ve-basari",
+          "siralamaSabit": true,
+          "soru": "I. Kamu haklarından mahrum bulunmamak\nII. Türk vatandaşı olmak\nIII. Sağlık durumu bakımından öğretmenlik görevini yapmaya engel bir durumu bulunmamak\nIV. Askerlikle ilgisi bulunmamak\nV. ÖSYM Başkanlığınca yapılan sınavlardan alanlara göre Bakanlıkça belirlenecek puana sahip olmak\n\n7528 sayılı Öğretmenlik Mesleği Kanunu’na göre bu koşullardan hangileri hazırlık eğitimine alınacaklarda aranan şartlar arasındadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 79,
+            "basiliSayfa": 106,
+            "pdfSayfa": 111
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I, II, III, IV ve V"
+            },
+            {
+              "metin": "II, III ve V",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "I, II ve IV",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "I ve V",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "7528 sayılı Öğretmenlik Mesleği Kanunu’nun 9. maddesinin birinci fıkrası (a–g bentleri; ç dâhil), hazırlık eğitimine alınacak adaylarda Türk vatandaşı olma, kamu haklarından mahrum olmama, belirli suçlardan (5237 s. TCK m. 53 süreleri geçse bile kasten işlenen suçtan 1 yıl veya daha fazla hapis ya da sayılan katalog suçlar) mahkûm olmama ve memurluktan çıkarılmama/25. maddeyle öğretmenliği sona ermeme şartlarını arar.",
+            "Aynı fıkrada askerlikle ilgisi bulunmama (veya yapmış, ertelemiş, yedek sınıfa geçirilmiş olma), Bakanlıkça belirlenen yükseköğretim programından mezun olma, ÖSYM sınavından alanlara göre Bakanlıkça belirlenen puana sahip olma ve öğretmenliğe engel sağlık durumu bulunmama koşulları da yer aldığından beş öncülün tamamı doğrudur."
+          ]
+        },
+        {
+          "id": "dn4-q80",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "hazirlik-egitimi-ve-basari",
+          "soru": "“Hazırlık eğitiminde her bir teorik dersten en az ... yazılı sınav yapılır. Her bir dersten not ortalaması yüz üzerinden ... ve üzerinde olanlar başarılı sayılır.”\n\n7528 sayılı Öğretmenlik Mesleği Kanunu’na göre bu ifadede boş bırakılan yerlere sırasıyla aşağıdakilerden hangileri gelmelidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 80,
+            "basiliSayfa": 106,
+            "pdfSayfa": 111
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 123) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bir / Yetmiş",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "İki / Yetmiş",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "İki / Altmış"
+            },
+            {
+              "metin": "Üç / Altmış",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Üç / Yüz",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "7528 sayılı Kanun’un 10. maddesinin birinci fıkrasına göre hazırlık eğitiminde her teorik dersten en az 2 yazılı sınav yapılır ve not ortalaması 100 üzerinden 60 ve üzerinde olanlar ilgili dersten başarılı sayılır.",
+            "Başarısız olunan her teorik ders için ek bir sınav hakkı tanınır; ek sınavdan da en az 60 alanlar başarılı sayılırken ek sınavlar sonucunda herhangi bir dersten kalanların Akademiyle ilişiği kesilir."
+          ]
         }
       ]
     },
@@ -47224,7 +48627,7 @@ window.AGS_KOC_EB_DATA = {
       "id": "yargi-deneme-5",
       "ad": "Yargı MEB-AGS Deneme 5",
       "sureDk": 40,
-      "mevzuatSayisi": 8,
+      "mevzuatSayisi": 0,
       "kaynak": {
         "kod": "DENEME",
         "pdfSayfaAraligi": [
@@ -48265,6 +49668,352 @@ window.AGS_KOC_EB_DATA = {
           "cozum": [
             "İnternet tabanlı öğretme-öğrenme yaklaşımını bilgisayar destekli yaklaşımdan ayıran en önemli özellik özel hazırlanmış web ortamlarını kullanmasıdır.",
             "Bilgisayar destekli öğretimde ise özel hazırlanmış bilgisayar programları kullanılır. Bu nedenle doğru özellikler teknoloji destekli – bireysel öğrenme ilkelerine göre – web ortamı şeklindedir."
+          ]
+        },
+        {
+          "id": "dn5-q73",
+          "dersId": "tc-anayasasi",
+          "soru": "T.C. Anayasasına göre Kamu Denetçiliği Kurumu hangi organa veya yüksek kuruma bağlı olarak kurulmuştur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 73,
+            "basiliSayfa": 134,
+            "pdfSayfa": 139
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "TBMM Başkanlığı"
+            },
+            {
+              "metin": "Cumhurbaşkanlığı",
+              "yanilgiNotu": "Cumhurbaşkanlığına bağlı denetim organı Devlet Denetleme Kuruludur; Kamu Denetçiliği Kurumu yürütmeye değil yasama çatısı altında TBMM Başkanlığına bağlıdır."
+            },
+            {
+              "metin": "Danıştay",
+              "yanilgiNotu": "Danıştay idari yargının en yüksek inceleme merciidir; Kamu Denetçiliği Kurumu idari yargı mercii olmayıp TBMM Başkanlığına bağlıdır."
+            },
+            {
+              "metin": "Anayasa Mahkemesi",
+              "yanilgiNotu": "Anayasa Mahkemesi anayasa yargısı yüksek mahkemesidir; Kamu Denetçiliği Kurumu bu mahkemeye değil TBMM Başkanlığına bağlıdır."
+            },
+            {
+              "metin": "Uyuşmazlık Mahkemesi",
+              "yanilgiNotu": "Uyuşmazlık Mahkemesi adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını çözer; Kamu Denetçiliği Kurumu TBMM Başkanlığına bağlıdır."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "T.C. Anayasasının 74. maddesi uyarınca idarenin işleyişine ilişkin şikâyetleri incelemek üzere kurulan Kamu Denetçiliği Kurumu, Türkiye Büyük Millet Meclisi (TBMM) Başkanlığına bağlıdır."
+          ]
+        },
+        {
+          "id": "dn5-q74",
+          "dersId": "tc-anayasasi",
+          "siralamaSabit": true,
+          "soru": "I. Silahaltında bulunan erbaş Erdal\nII. 18 yaşını doldurmuş Tuğrul\nIII. Okuma-yazma bilmeyen Ülkü\nIV. Askerî öğrenci Çağrı\n\nT.C. Anayasasına göre sayılan kişilerden hangisi veya hangileri oy kullanamaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 74,
+            "basiliSayfa": 134,
+            "pdfSayfa": 139
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız Çağrı",
+              "yanilgiNotu": "Askerî öğrenci Çağrı oy kullanamaz; ancak silahaltındaki erbaş Erdal da oy kullanma yasağı kapsamındadır."
+            },
+            {
+              "metin": "Tuğrul ve Ülkü",
+              "yanilgiNotu": "18 yaşını dolduran vatandaş ile okuma-yazma bilmeyen vatandaş oy kullanabilir; engel oluşturulan grup silahaltındaki er/erbaşlar ve askerî öğrencilerdir."
+            },
+            {
+              "metin": "Erdal ve Çağrı"
+            },
+            {
+              "metin": "Erdal, Tuğrul ve Çağrı",
+              "yanilgiNotu": "Erdal ve Çağrı oy kullanamaz; ancak 18 yaşını doldurmuş vatandaş olan Tuğrul seçme hakkına sahiptir."
+            },
+            {
+              "metin": "Erdal, Tuğrul, Çağrı ve Ülkü",
+              "yanilgiNotu": "18 yaşını doldurmuş Tuğrul ile okuma-yazma bilmeyen Ülkü oy kullanabilir; yalnızca silahaltındaki erbaş ve askerî öğrenci oy kullanamaz."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "T.C. Anayasasının 67. maddesine göre 18 yaşını dolduran her Türk vatandaşı seçme ve halkoylamasına katılma hakkına sahiptir; okuma-yazma bilmemek oy kullanmaya engel değildir.",
+            "Aynı maddeye göre silahaltında bulunan er ve erbaşlar, askerî öğrenciler ve taksirli suçlardan hüküm giyenler hariç ceza infaz kurumlarındaki hükümlüler oy kullanamaz.",
+            "Bu nedenle silahaltındaki erbaş Erdal ve askerî öğrenci Çağrı oy kullanamaz; Tuğrul ve Ülkü kullanabilir."
+          ]
+        },
+        {
+          "id": "dn5-q75",
+          "dersId": "kanun-1739-metk",
+          "soru": "1739 sayılı Millî Eğitim Temel Kanununa göre “Atatürk İnkılâp ve İlkeleri ve Atatürk Milliyetçiliği” ilkesiyle ilgili verilen ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 75,
+            "basiliSayfa": 134,
+            "pdfSayfa": 139
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Her derece ve türdeki ders programlarının hazırlanıp uygulanmasında ve tüm eğitim etkinliklerinde Atatürk inkılâp ve ilkeleri ile Anayasada belirtilen Atatürk Milliyetçiliği esas alınır.",
+              "yanilgiNotu": "Bu ifade 1739 sayılı Kanunun 10. maddesinde yer alan doğru bir hükümdür."
+            },
+            {
+              "metin": "Millî ahlak ve kültürün yozlaşmadan, kendine özgü yapısıyla evrensel kültür içinde korunmasına, geliştirilmesine ve öğretilmesine özen gösterilir.",
+              "yanilgiNotu": "Bu ifade 1739 sayılı Kanunun 10. maddesinde yer alan doğru bir hükümdür."
+            },
+            {
+              "metin": "Millî birlik ve bütünlüğün temel ögelerinden Türk dilinin, eğitimin ilköğretim kademesinde özellikleri bozulmadan ve aşırılığa gidilmeden öğretilmesine önem verilir."
+            },
+            {
+              "metin": "Millî birlik ve bütünlüğün temel ögelerinden Türk dilinin, eğitimin her kademesinde özellikleri bozulmadan ve aşırılığa gidilmeden öğretilmesine önem verilir.",
+              "yanilgiNotu": "Türk dilinin eğitimin her kademesinde öğretilmesini öngören bu ifade 1739 sayılı Kanunun 10. maddesine uygundur."
+            },
+            {
+              "metin": "Türk dilinin çağdaş eğitim ve bilim dili olarak zenginleştirilmesine çalışılır; bunun için Atatürk Kültür, Dil ve Tarih Yüksek Kurumuyla iş birliği yapılarak Millî Eğitim Bakanlığınca gerekli önlemler alınır.",
+              "yanilgiNotu": "Bu ifade 1739 sayılı Kanunun 10. maddesinde yer alan doğru bir hükümdür."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanununun 10. maddesi uyarınca Atatürk inkılâp ve ilkeleri ile Atatürk Milliyetçiliği tüm eğitim program ve etkinliklerinin temelini oluşturur; millî ahlak ve kültür evrensel kültür içinde korunup geliştirilir.",
+            "Aynı maddede Türk dilinin yalnızca ilköğretim kademesinde değil, eğitimin her kademesinde özellikleri bozulmadan ve aşırılığa kaçılmadan öğretilmesine önem verileceği ve çağdaş eğitim/bilim dili olarak zenginleşmesi için Atatürk Kültür, Dil ve Tarih Yüksek Kurumu ile iş birliği yapılarak Millî Eğitim Bakanlığınca önlem alınacağı hükme bağlanmıştır.",
+            "Dolayısıyla öğretimi ilköğretim kademesiyle sınırlayan ifade yanlıştır."
+          ]
+        },
+        {
+          "id": "dn5-q76",
+          "dersId": "kanun-1739-metk",
+          "konuId": "k1739-amaclar-ve-temel-ilkeler",
+          "altKavram": "yoneltme-ve-egitim-hakki",
+          "soru": "1739 sayılı Millî Eğitim Temel Kanununa göre “Millî eğitim hizmeti, Türk vatandaşlarının istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenlenir.” hükmü hangi temel ilkeyi ifade eder?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 76,
+            "basiliSayfa": 134,
+            "pdfSayfa": 139
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Her yerde eğitim",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları"
+            },
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanununun 5. maddesinde düzenlenen “Ferdin ve toplumun ihtiyaçları” ilkesi, millî eğitim hizmetinin vatandaşların istek ve kabiliyetleri ile toplumun ihtiyaçlarına göre düzenlenmesini öngörür."
+          ]
+        },
+        {
+          "id": "dn5-q77",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "arsa-ve-100m-kurali",
+          "siralamaSabit": true,
+          "soru": "I. Millî Eğitim Bakanlığı\nII. Kültür ve Turizm Bakanlığı\nIII. Aile ve Sosyal Hizmetler Bakanlığı\nIV. Sağlık Bakanlığı\nV. İçişleri Bakanlığı\n\n222 sayılı İlköğretim ve Eğitim Kanununa göre turizmin yoğun olduğu yörelerde okulların tatil olduğu dönemlerde ilgili iş yerleri ile okullar arasında 100 metre şartı aranmaz. Bu uygulamaya dair esaslar hangi bakanlıkların ortak yönetmeliğiyle düzenlenir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 77,
+            "basiliSayfa": 135,
+            "pdfSayfa": 140
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "I, II, IV ve V"
+            },
+            {
+              "metin": "I, III, IV ve V",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "I, II, III, IV ve V",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "222 sayılı İlköğretim ve Eğitim Kanununun 61. maddesine göre turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde 100 metre şartı aranmamasına ilişkin esaslar; İçişleri, Millî Eğitim, Sağlık ve Kültür ve Turizm bakanlıklarının müştereken hazırlayacakları yönetmelikle belirlenir.",
+            "Aile ve Sosyal Hizmetler Bakanlığı bu ortak yönetmeliği hazırlayan bakanlıklar arasında yer almaz."
+          ]
+        },
+        {
+          "id": "dn5-q78",
+          "dersId": "kanun-222-ilkogretim",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "ogretim-yili-takvim",
+          "soru": "222 sayılı İlköğretim ve Eğitim Kanununa göre “İlköğretim Haftası” ne zaman kutlanır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 78,
+            "basiliSayfa": 135,
+            "pdfSayfa": 140
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Eylül ayının ilk haftası",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Eylül ayının ikinci haftası",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Eylül ayının üçüncü haftası"
+            },
+            {
+              "metin": "Ekim ayının ilk haftası",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Ekim ayının ikinci haftası",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "222 sayılı İlköğretim ve Eğitim Kanununun 51. maddesi gereği her yıl Eylül ayının üçüncü haftası “İlköğretim Haftası”dır; Millî Eğitim Bakanlığınca hazırlanacak programa göre bu hafta boyunca çeşitli etkinliklerle ilköğretimin önemi vurgulanır."
+          ]
+        },
+        {
+          "id": "dn5-q79",
+          "dersId": "kanun-7528-omk",
+          "soru": "7528 sayılı Öğretmenlik Mesleği Kanununa göre verilen bilgilerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 79,
+            "basiliSayfa": 135,
+            "pdfSayfa": 140
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Aile birliği mazeretine bağlı yer değiştirmelerde sözleşmeli öğretmen, eşine tabidir."
+            },
+            {
+              "metin": "Askerlik yükümlülüğü olan öğretmen adaylarının askerlik hizmetleri, Akademideki eğitim süresince ertelenir.",
+              "yanilgiNotu": "7528 sayılı Kanunun 14/2. maddesi uyarınca bu hüküm doğrudur."
+            },
+            {
+              "metin": "Öğretmen adayları hazırlık eğitimi süresince 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu kapsamında genel sağlık sigortalısı sayılır.",
+              "yanilgiNotu": "7528 sayılı Kanunun 14/3. maddesi uyarınca bu hüküm doğrudur."
+            },
+            {
+              "metin": "Hazırlık eğitimi sürecinde öğretmen adaylarına her ay 23.310 gösterge rakamının memur aylık katsayısıyla çarpımı tutarında ödeme yapılır.",
+              "yanilgiNotu": "7528 sayılı Kanunun 14/1. maddesi uyarınca bu hüküm doğrudur."
+            },
+            {
+              "metin": "Sözleşmeli öğretmenler, can güvenliği ve sağlık mazeretleri dışında üç yıl süreyle başka bir yere atanamaz.",
+              "yanilgiNotu": "7528 sayılı Kanunun 15/2. maddesi uyarınca bu hüküm doğrudur."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "7528 sayılı Öğretmenlik Mesleği Kanununun 14. maddesine göre öğretmen adaylarına hazırlık eğitiminde her ay 23.310 gösterge rakamının memur aylık katsayısıyla çarpımı kadar ödeme yapılır (14/1), askerlik yükümlülükleri eğitim süresince ertelenir (14/2) ve adaylar 5510 sayılı Kanun kapsamında genel sağlık sigortalısı sayılır (14/3).",
+            "15/2. maddeye göre sözleşmeli öğretmenler can güvenliği ve sağlık mazeretleri hariç üç yıl süreyle başka yere atanamaz.",
+            "Aynı maddeye göre aile birliği mazeretine bağlı yer değiştirmelerde sözleşmeli öğretmen eşine değil, öğretmenin eşi bu öğretmene tabidir; dolayısıyla öğretmenin eşine tabi olduğunu belirten ifade yanlıştır."
+          ]
+        },
+        {
+          "id": "dn5-q80",
+          "dersId": "kanun-7528-omk",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "sozlesmeli-kadrolu-yer-degisikligi",
+          "soru": "7528 sayılı Öğretmenlik Mesleği Kanununa göre üç yıllık çalışma süresini tamamlayıp görev yaptıkları yerde öğretmen kadrolarına atananlar, mazerete bağlı yer değiştirmeler hariç kaç yıl süreyle yer değiştiremezler?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 80,
+            "basiliSayfa": 135,
+            "pdfSayfa": 140
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 151) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Beş",
+              "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+            },
+            {
+              "metin": "Dört",
+              "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+            },
+            {
+              "metin": "Üç",
+              "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+            },
+            {
+              "metin": "İki",
+              "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+            },
+            {
+              "metin": "Bir"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "7528 sayılı Öğretmenlik Mesleği Kanununun 16/1. maddesi uyarınca üç yıllık çalışma süresini tamamlayan sözleşmeli öğretmenler talepleri hâlinde görev yaptıkları yerde öğretmen kadrolarına atanır.",
+            "Bu şekilde kadroya atananlar, mazerete bağlı yer değiştirmeler hariç olmak üzere bir yıl süreyle yer değiştiremezler."
           ]
         }
       ]
