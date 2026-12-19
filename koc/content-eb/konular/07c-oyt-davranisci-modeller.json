@@ -459,7 +459,9 @@
       "dogru": 4,
       "cozum": [
         "Kendine uygun bir çözüm yolu bulma, öğrenmeyi yönetmeye ilişkin bir yoldur; Gagne'nin öğrenme ürünlerinden **bilişsel strateji** (dikkat, depolama, geri çağırma, yeniden örgütleme, transfer gibi öğrenmeyi yönetme yolları) kapsamındadır."
-      ]
+      ],
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "Dayanak dolaylı: SB anahtarı (E) kitap notlarıyla yalnızca eleme yoluyla tutuyor; kitapta \"kendine uygun çözüm yolu bulma\" ifadesi birebir yok. Anahtara dokunulmadı."
     },
     {
       "id": "oyt3-kt-4",
@@ -625,6 +627,134 @@
       "dogru": 0,
       "cozum": [
         "Zihinsel beceriler sekiz basamaklı bir hiyerarşi oluşturur; en basit öğrenme işaretle öğrenme, en karmaşık öğrenme ise problem çözmedir."
+      ]
+    },
+    {
+      "id": "oyt1-al-2",
+      "rol": "alistirma",
+      "altKavram": "tam-ogrenme",
+      "soru": "Tam öğrenme uygulamalarında öğrenciler arasındaki öğrenme hızı ve düzeyi farklılıklarını azaltmak için tamamlayıcı öğrenme etkinliklerine yer verilir. Aşağıdakilerden hangisi bu tamamlayıcı öğrenmeler için önerilen yöntemler arasında yer almaz?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 1,
+        "basiliSayfa": 307,
+        "pdfSayfa": 302
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 307 örnek soru (D) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Ek süre içinde öncekinden farklı bir yöntemle yapılan öğretim",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Programlı öğretim olanaklarından yararlanarak yapılan öğretim",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Konuyu farklı bir öğretim tekniği ile tekrar anlatma",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Öğrenme eksikliklerini iş birlikli çalışmalarla giderme"
+        },
+        {
+          "metin": "Eğitsel oyunlarla öğretim yapma",
+          "yanilgi": "programli-tam-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Tam öğrenme yaklaşımında tamamlayıcı (ek) öğretim **homojen** oluşturulan küçük gruplarla yürütülür; **iş birlikli çalışma** yaptırılmaz.",
+        "İş birlikli öğrenme ise heterojen gruplarla gerçekleştirilir."
+      ]
+    },
+    {
+      "id": "oyt1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "okulda-ogrenme",
+      "soru": "Beş ögesi bulunan öğrenme modelinin üçü öğrenci niteliklerine (yetenek, öğretimden yararlanma, sebat), ikisi ise öğretme sürecine (fırsat, öğretimin niteliği) aittir. Öğrenme düzeyi, etkin öğrenmede geçen sürenin gerekli süreye oranıdır. Bu model aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 2,
+        "basiliSayfa": 307,
+        "pdfSayfa": 302
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 307 örnek soru (A) ile uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Carroll'un okulda öğrenme modeli"
+        },
+        {
+          "metin": "Slavin'in etkili öğretim modeli",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Gagne'nin öğretim modeli",
+          "yanilgi": "gagne-urun-karisikligi"
+        },
+        {
+          "metin": "Skinner'in programlı öğrenme modeli",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Glaser'in temel öğretme modeli",
+          "yanilgi": "programli-tam-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "3 öğrenci niteliği ve 2 öğretim süreci ögesi ile harcanan/gerekli süre oranı doğrudan **Carroll'un okulda öğrenme modeli**ne aittir."
+      ]
+    },
+    {
+      "id": "oyt1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "tam-ogrenme",
+      "soru": "Aşağıda verilen öğretme modeli ve bu modelin kuramcısı eşleştirmelerinden hangisi yanlıştır?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Örnek Soru",
+        "soruNo": 3,
+        "basiliSayfa": 306,
+        "pdfSayfa": 301
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "KITAP basılı s. 306 örnek soru (C) ile uyumlu; B şıkkındaki 'Ausebel' dizgi hatası 'Ausubel' olarak düzeltildi."
+      },
+      "secenekler": [
+        {
+          "metin": "Temel Öğrenme Modeli – Glaser",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Anlamlı Öğrenme Modeli – Ausubel",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Tam Öğrenme Modeli – A. Bandura"
+        },
+        {
+          "metin": "Buluş Yoluyla Öğrenme Modeli – Bruner",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Programlı Öğrenme Modeli – Skinner",
+          "yanilgi": "programli-tam-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Tam Öğrenme Modeli A. Bandura'ya değil **B. Bloom**'a aittir.",
+        "Diğer dört eşleştirme doğrudur."
       ]
     }
   ]

@@ -475,3 +475,13 @@ function validateEb(paket) {
 }
 
 module.exports = { validateEb };
+
+if (require.main === module) {
+  const { errors } = require('./build-eb.js').buildEb();
+  if (errors.length) {
+    console.error(errors.length + ' hata bulundu:');
+    errors.forEach((m) => console.error('  - ' + m));
+    process.exit(1);
+  }
+  console.log('validate-eb: içerik temiz');
+}
