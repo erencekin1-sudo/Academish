@@ -1,0 +1,247 @@
+{
+  "id": "ut-kanun-7528-omk",
+  "dersId": "kanun-7528-omk",
+  "ad": "7528 Sayılı Öğretmenlik Mesleği Kanunu — Ünite Sonu Testi",
+  "aciklama": "Kapsam–tanımlar–kariyer, hazırlık eğitimi–atama–disiplin ve Millî Eğitim Akademisi–geçici maddeler başlıklarını tarayan 12 soruluk doğrulanmış karma test.",
+  "sorular": [
+    {
+      "id": "ut-7528-1",
+      "konuId": "k7528-kapsam-hak-odev-ve-kariyer",
+      "altKavram": "kapsam-ve-tanimlar",
+      "soru": "7528 sayılı Kanuna göre MEB dışındaki diğer kamu kurum ve kuruluşlarında görev yapan öğretmenler hangi maddeler bakımından Kanun kapsamındadır?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 621, "pdfSayfa": 599 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 621 Kapsam (c) bendiyle doğrulandı." },
+      "secenekler": [
+        { "metin": "5 ve 6'ncı maddeler", "yanilgi": "kapsam-madde-karisikligi" },
+        { "metin": "20 ve 33'üncü maddeler" },
+        { "metin": "24 ve 25'inci maddeler", "yanilgi": "kapsam-madde-karisikligi" },
+        { "metin": "5, 6, 20, 24, 25 ve 33'üncü maddeler", "yanilgi": "kapsam-madde-karisikligi" },
+        { "metin": "Tüm maddeler", "yanilgi": "kapsam-madde-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kapsam maddesine göre MEB dışındaki diğer kamu kurum ve kuruluşlarında görev yapan öğretmenlere yalnızca **20 ve 33'üncü maddeler** uygulanır.",
+        "Altı maddelik kapsam (5, 6, 20, 24, 25 ve 33) özel öğretim kurumlarına özgüdür."
+      ]
+    },
+    {
+      "id": "ut-7528-2",
+      "konuId": "k7528-kapsam-hak-odev-ve-kariyer",
+      "altKavram": "ogretmen-yonetici-sorumluluklari",
+      "soru": "Öğretmen ve yöneticilere başarı belgesi, üstün başarı belgesi ve ödül verilmesi hangi kanun maddesi kapsamında düzenlenir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 633, "pdfSayfa": 611 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 633 Başarı ve Üstün Başarı Belgesi ile Ödül maddesiyle doğrulandı." },
+      "secenekler": [
+        { "metin": "1739 sayılı Kanunun 43'üncü maddesi", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "657 sayılı Kanunun 122'nci maddesi" },
+        { "metin": "5580 sayılı Kanunun 9'uncu maddesi", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "657 sayılı Kanunun 72'nci maddesi", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "2547 sayılı Kanunun 38'inci maddesi", "yanilgi": "kanun-no-gorev-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "7528 sayılı Kanuna göre öğretmen ve yöneticilere **657 sayılı Devlet Memurları Kanununun 122'nci maddesi** kapsamında başarı belgesi, üstün başarı belgesi ve ödül verilebilir."
+      ]
+    },
+    {
+      "id": "ut-7528-3",
+      "konuId": "k7528-kapsam-hak-odev-ve-kariyer",
+      "altKavram": "kariyer-basamaklari",
+      "siralamaSabit": true,
+      "soru": "Uzman öğretmen veya başöğretmen ünvanı alanlara kaç derece verilir ve bu ünvanlardan hangi tarihten itibaren yararlanılır?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 632, "pdfSayfa": 610 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 632 Öğretmenlik Mesleğinde Kariyer (5)-(6) fıkralarıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "Birer derece / sertifikanın düzenlendiği tarihten itibaren" },
+        { "metin": "İkişer derece / atama onay tarihinden itibaren", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "Birer derece / takip eden öğretim yılı başından itibaren", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "Yalnızca başöğretmenliğe bir derece / başvuru tarihinden itibaren", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "Kademe ilerlemesi verilmez / eğitim bitiş tarihinden itibaren", "yanilgi": "kariyer-basamak-yil-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Uzman öğretmen veya başöğretmen ünvanı alanlara her ünvan için ayrı ayrı **bir derece** verilir.",
+        "Bu ünvanlardan **sertifikanın düzenlendiği tarihten** itibaren yararlanılır (öğretmen ünvanında ise onay tarihinden)."
+      ]
+    },
+    {
+      "id": "ut-7528-4",
+      "konuId": "k7528-kapsam-hak-odev-ve-kariyer",
+      "altKavram": "kariyer-basamaklari",
+      "soru": "Geçici Madde 3 uyarınca yürürlük tarihinde görevde bulunan öğretmen ve uzman öğretmenler, diğer şartları taşımaları hâlinde en az kaç yıllık çalışma süresini tamamlayarak uzman öğretmenlikte 10 yıl şartı aranmaksızın başöğretmenliğe başvurabilir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 637, "pdfSayfa": 615 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 637 Geçici Madde 3 (1) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "On", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "On iki", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "On beş", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "Yirmi" },
+        { "metin": "Yirmi beş", "yanilgi": "kariyer-basamak-yil-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Geçici Madde 3'e göre öğretmenlikte ve/veya uzman öğretmenlikte **20 yıllık** çalışma süresini tamamlayanlar, uzman öğretmenlikte en az 10 yıl hizmeti olma şartı aranmaksızın başöğretmen ünvanına başvurabilir."
+      ]
+    },
+    {
+      "id": "ut-7528-5",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "hazirlik-egitimi-ve-basari",
+      "siralamaSabit": true,
+      "soru": "Hazırlık eğitiminin uygulama aşamasında uygulama öğretmeninin, adayla aynı alanda olmak şartıyla belirlenme öncelik sırası aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 624, "pdfSayfa": 602 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 624 Hazırlık Eğitiminde Başarı (5) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "En fazla hizmet süresi olan – uzman öğretmen – başöğretmen", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Uzman öğretmen – başöğretmen – en fazla hizmet süresi olan", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Başöğretmen – uzman öğretmen – en fazla hizmet süresi olan" },
+        { "metin": "Başöğretmen – en fazla hizmet süresi olan – uzman öğretmen", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Yüksek lisanslı öğretmen – uzman öğretmen – başöğretmen", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Uygulama öğretmeni önceliği sırasıyla **başöğretmen → uzman öğretmen → en fazla hizmet süresi bulunan öğretmen** şeklindedir."
+      ]
+    },
+    {
+      "id": "ut-7528-6",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "aday-disiplin-cezalari",
+      "soru": "Öğretmen adaylarına hazırlık eğitimi sürecinde her ay memur aylık katsayısıyla çarpılarak ödenen gösterge rakamı kaçtır ve kaydı dondurulanlara ödeme yapılır mı?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 629, "pdfSayfa": 607 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 629 Öğretmen Adaylarına İlişkin Mali ve Sosyal Hükümler (1) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "15.000 gösterge; tam ödeme yapılır", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "20.000 gösterge; yarım ödeme yapılır", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "23.310 gösterge; ödeme yapılmaz" },
+        { "metin": "23.310 gösterge; yarım ödeme yapılır", "yanilgi": "devam-izin-esigi-karisikligi" },
+        { "metin": "30.000 gösterge; ödeme yapılmaz", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğretmen adaylarına her ay **23.310 gösterge** rakamının memur aylık katsayısıyla çarpımı tutarında ödeme yapılır (damga vergisi hariç vergi/kesinti yok).",
+        "10'uncu maddenin 4'üncü fıkrası uyarınca kaydı dondurulanlara bu süre boyunca **ödeme yapılmaz**."
+      ]
+    },
+    {
+      "id": "ut-7528-7",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "sozlesmeli-kadrolu-yer-degisikligi",
+      "siralamaSabit": true,
+      "soru": "Sözleşmeli öğretmenlerin (can güvenliği ve sağlık hariç) başka yere atanamama süresi ile kadrolu öğretmenliğe atandıktan sonra (mazeret hariç) yer değiştirememe süresi sırasıyla kaç yıldır?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 630, "pdfSayfa": 608 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 630 Sözleşmeli Öğretmenlikte İstihdam (2) ve Kadrolu Öğretmenliğe Atama (1) fıkralarıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "1 yıl / 3 yıl", "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi" },
+        { "metin": "2 yıl / 2 yıl", "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi" },
+        { "metin": "3 yıl / 1 yıl" },
+        { "metin": "3 yıl / 2 yıl", "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi" },
+        { "metin": "4 yıl / 1 yıl", "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Sözleşmeli öğretmenler can güvenliği ve sağlık hariç **3 yıl** başka yere atanamaz.",
+        "3 yıllık süreyi tamamlayıp kadroya atananlar ise mazeret hariç **1 yıl** süreyle yer değiştiremez."
+      ]
+    },
+    {
+      "id": "ut-7528-8",
+      "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "altKavram": "ogretmen-disiplin-sona-erme-siddet",
+      "soru": "Eğitim çalışanlarına görevleri sebebiyle işlenen TCK m. 86 (kasten yaralama), m. 106 (tehdit), m. 125 (hakaret) ve m. 265 (görevi yaptırmamak için direnme) suçlarına ilişkin hangi hüküm uygulanır?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 636, "pdfSayfa": 614 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 636 Eğitim Çalışanlarının Şiddetten Korunması (1) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "Cezalar üçte bir oranında artırılır; erteleme hükümleri uygulanır.", "yanilgi": "ogretmen-disiplin-siddet-karisikligi" },
+        { "metin": "Cezalar yarı oranında artırılır; hapis cezasının ertelenmesi hükümleri uygulanmaz." },
+        { "metin": "Cezalar bir kat artırılır; yalnızca şikâyete bağlı kovuşturma yapılır.", "yanilgi": "ogretmen-disiplin-siddet-karisikligi" },
+        { "metin": "Cezalar yarı oranında artırılır; TCK m. 51 erteleme hükümleri saklıdır.", "yanilgi": "ogretmen-disiplin-siddet-karisikligi" },
+        { "metin": "Yalnızca kasten yaralama suçunda artırım yapılır.", "yanilgi": "ogretmen-disiplin-siddet-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Belirtilen dört suçta ilgili maddelere göre tayin edilecek cezalar **yarı oranında artırılır** ve 5237 sayılı TCK'nın **51'inci maddesindeki** hapis cezasının ertelenmesi hükümleri **uygulanmaz**."
+      ]
+    },
+    {
+      "id": "ut-7528-9",
+      "konuId": "k7528-milli-egitim-akademisi",
+      "altKavram": "akademi-baskanligi-ve-akademik-kurul",
+      "siralamaSabit": true,
+      "soru": "Öğretmen adayının Akademiden çıkarma cezasına yaptığı itiraz hangi kurul tarafından ve kaç gün içinde karara bağlanır?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 629, "pdfSayfa": 607 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 629 Disiplin cezalarına itiraz (9)(a)-(b) ve s. 635 Akademik Kurul (6) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "Disiplin Kurulu / 20 gün", "yanilgi": "akademik-kurul-birim-karisikligi" },
+        { "metin": "Akademi İzleme ve Yönlendirme Kurulu / 15 gün", "yanilgi": "izleme-kurulu-uye-karisikligi" },
+        { "metin": "Akademik Kurul / 30 gün" },
+        { "metin": "Akademik Kurul / 20 gün", "yanilgi": "akademik-kurul-birim-karisikligi" },
+        { "metin": "Disiplin Kurulu / 30 gün", "yanilgi": "akademik-kurul-birim-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kınama ve ödeme kesintisi itirazları Disiplin Kurulunca 20 günde; **Akademiden çıkarma** itirazları ise **Akademik Kurul** tarafından **30 gün** içinde karara bağlanır."
+      ]
+    },
+    {
+      "id": "ut-7528-10",
+      "konuId": "k7528-milli-egitim-akademisi",
+      "altKavram": "egitim-personeli-ve-ek-ders",
+      "siralamaSabit": true,
+      "soru": "Profesör, doçent ve doktor öğretim üyesi dışındaki Akademi eğitim personelinin haftalık asgari ders yükü ile alabileceği en çok ek ders saati sırasıyla aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 635, "pdfSayfa": 613 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 635 Eğitim Personeli (4)(b) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "10 saat asgari / 20 saat ek ders", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "12 saat asgari / 18 saat ek ders", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "15 saat asgari / 15 saat ek ders" },
+        { "metin": "15 saat asgari / 20 saat ek ders", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "15 saat asgari / 30 saat ek ders", "yanilgi": "gorevlendirme-saat-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Profesör, doçent ve doktor öğretim üyesi dışındaki eğitim personeli haftada asgari **15 saat** ders vermekle yükümlüdür ve en çok **15 saate kadar** ek ders ücreti alabilir."
+      ]
+    },
+    {
+      "id": "ut-7528-11",
+      "konuId": "k7528-milli-egitim-akademisi",
+      "altKavram": "egitim-personeli-ve-ek-ders",
+      "siralamaSabit": true,
+      "soru": "Akademi sözleşmeli eğitim personelinde; yeni sözleşme yapılıncaya kadar uzatma süresi üst sınırı ile araştırma, proje ve yayın gibi bilimsel çalışmalara haftalık ayrıca ek ders ödenebilecek üst sınır sırasıyla aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 635, "pdfSayfa": 613 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 635 (3) ve s. 636 (6) fıkralarıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "1 ay / haftada 3 saat", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "3 ay / haftada 5 saat" },
+        { "metin": "3 ay / haftada 10 saat", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "6 ay / haftada 5 saat", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "6 ay / haftada 15 saat", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "1 yıllık sözleşme sona erdiğinde yeni sözleşme yapılıncaya kadar **3 aya kadar** uzatılabilir.",
+        "Bilimsel çalışmalarda görevlendirilenlere **haftada 5 saati geçmemek** kaydıyla ayrıca ek ders ücreti ödenir."
+      ]
+    },
+    {
+      "id": "ut-7528-12",
+      "konuId": "k7528-milli-egitim-akademisi",
+      "altKavram": "akademide-gorevlendirme-ve-gecici-maddeler",
+      "soru": "Akademide yükseköğretim kurumlarıyla iş birliği yapılarak geçici olarak öğretim elemanı görevlendirilmesi hangi kanun maddesine göre yapılır?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 636, "pdfSayfa": 614 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 636 Akademide Görevlendirme (1) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "2914 sayılı Kanunun 11'inci maddesi", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "657 sayılı Kanunun 72'nci maddesi", "yanilgi": "gecici-madde-yururluk-karisikligi" },
+        { "metin": "2547 sayılı Kanunun 38'inci maddesi" },
+        { "metin": "1739 sayılı Kanunun 43'üncü maddesi", "yanilgi": "akademi-gorev-butce-karisikligi" },
+        { "metin": "5580 sayılı Kanunun 8'inci maddesi", "yanilgi": "akademi-gorev-butce-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Akademide geçici öğretim elemanı görevlendirmesi **2547 sayılı Yükseköğretim Kanununun 38'inci maddesi** uyarınca yapılır ve çalışma süresi yükseköğretim kurumlarında geçmiş sayılır."
+      ]
+    }
+  ]
+}

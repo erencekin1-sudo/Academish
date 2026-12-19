@@ -1,0 +1,322 @@
+{
+  "id": "any-yurutme-cumhurbaskani-idare",
+  "dersId": "tc-anayasasi",
+  "sira": 3,
+  "ad": "Yürütme: Cumhurbaşkanı, MGK, OHAL ve İdare",
+  "onkosullar": ["any-yasama-tbmm"],
+  "ozet": "Yürütme yetkisi ve görevi Cumhurbaşkanına aittir. Cumhurbaşkanı 40 yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından halk tarafından 5 yıllığına ve en fazla 2 defa seçilir.\nCumhurbaşkanlığına siyasi parti grupları, son genel seçimde tek başına veya birlikte en az %5 oy alan partiler ile en az 100.000 seçmen aday gösterebilir.\nCB yardımcıları ve bakanlar ile Cumhurbaşkanının ceza sorumluluğunda salt çoğunluk önerge, 1 ay görüşme, 3/5 gizli oy soruşturma, 15 kişilik komisyon (2+1 ay), 10+10 gün dağıtım–görüşme, 2/3 Yüce Divan ve 3+3 ay yargılama süreleri geçerlidir.\nOHAL'i Cumhurbaşkanı en fazla 6 ay ilan eder; TBMM her defasında en fazla 4 ay uzatır; OHAL CBK'ları 3 ay içinde TBMM'de karara bağlanır. DDK yargı organlarını denetleyemez. Mahalli idare seçimleri 5 yılda bir yapılır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "560-565", "pdfSayfa": "543-548" },
+    { "kod": "KITAP", "basiliSayfa": "571-576", "pdfSayfa": "554-559" }
+  ],
+  "kavramlar": [
+    {
+      "id": "cb-secim-gorev",
+      "ad": "Cumhurbaşkanı Adaylığı, Seçimi ve Görevleri",
+      "tanim": "40 yaş, yükseköğrenim, milletvekili seçilme yeterliliği ve Türk vatandaşlığı şartlarıyla halk tarafından 5 yıllığına (en fazla 2 kez) seçilir. Parti grupları, en az %5 oy alan partiler veya 100.000 seçmen aday gösterebilir. Devletin başı ve yürütmenin sahibidir.",
+      "karisir": ["cb-ceza-sorumlulugu"]
+    },
+    {
+      "id": "cbk-yonetmelik",
+      "ad": "Cumhurbaşkanlığı Kararnamesi ve Yönetmelik",
+      "tanim": "Yürütmeye ilişkin konularda çıkarılan düzenleyici işlemlerdir. Temel haklar, kişi hak ve ödevleri ile siyasi hak ve ödevler CBK ile düzenlenemez; kanunda açıkça düzenlenen konuda çıkarılamaz; kanunla çatışırsa kanun uygulanır; TBMM aynı konuda kanun çıkarırsa CBK hükümsüz olur.",
+      "karisir": ["ohal-yonetimi"]
+    },
+    {
+      "id": "cb-ceza-sorumlulugu",
+      "ad": "Ceza Sorumluluğu ve Makamın Boşalması",
+      "tanim": "Cumhurbaşkanı ile CB yardımcıları/bakanlar hakkında görevleriyle ilgili suçlarda aynı soruşturma ve Yüce Divan usulü uygulanır (salt çoğunluk önerge → 3/5 soruşturma → 15 üye komisyon → 2/3 Yüce Divan). Makam boşalırsa 45 gün içinde CB seçimi yapılır.",
+      "karisir": ["cb-secim-gorev"]
+    },
+    {
+      "id": "ddk-ve-mgk",
+      "ad": "Devlet Denetleme Kurulu ve MGK",
+      "tanim": "DDK, CB'ye bağlı olarak idari denetim ve soruşturma yapar; yargı organları görev alanı dışındadır. MGK, CB başkanlığında CB yardımcıları, Adalet, Millî Savunma, İçişleri ve Dışişleri Bakanları, Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanlarından oluşur.",
+      "karisir": ["ohal-yonetimi"]
+    },
+    {
+      "id": "ohal-yonetimi",
+      "ad": "Olağanüstü Hâl (OHAL) Yönetimi",
+      "tanim": "Savaş, seferberlik, ayaklanma, şiddet, ağır ekonomik bunalım, afet veya salgın gibi hâllerde CB en fazla 6 ay süreyle OHAL ilan edebilir; aynı gün Resmî Gazete'de yayımlanıp TBMM onayına sunulur. TBMM her defasında en fazla 4 ay uzatır; OHAL CBK'ları 3 ay içinde karara bağlanır.",
+      "karisir": ["cbk-yonetmelik", "ddk-ve-mgk"]
+    },
+    {
+      "id": "idare-ve-mahalli",
+      "ad": "İdare Esasları ve Mahalli İdareler",
+      "tanim": "İdare merkezden ve yerinden yönetim esaslarına dayanır; kamu tüzelkişiliği kanunla veya CBK ile kurulur; yargı yerindelik denetimi yapamaz. Mahalli idare seçimleri 5 yılda bir yapılır; geçici görevden uzaklaştırma yetkisi İçişleri Bakanına, birlik kurma izni CB'ye aittir.",
+      "karisir": ["ddk-ve-mgk"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Cumhurbaşkanı Adaylığı, Seçimi ve Görevleri",
+      "metin": "Cumhurbaşkanı **40 yaşını** doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından doğrudan halk tarafından seçilir. Görev süresi **5 yıldır**; bir kimse en fazla **2 defa** seçilebilir. Seçilen milletvekilinin TBMM üyeliği sona erer.\n**Aday gösterebilme:** siyasi parti grupları, en son genel seçimlerde tek başına veya birlikte toplam geçerli oyların en az **%5'ini** almış siyasi partiler ile en az **100.000 seçmen**. İlk oylamada geçerli oyların salt çoğunluğu sağlanamazsa izleyen **ikinci Pazar** günü ilk iki aday arasında ikinci oylama yapılır (tek aday kalırsa referandum şeklinde yapılır).\nTBMM üye tamsayısının **3/5 çoğunluğuyla** veya Cumhurbaşkanının kararıyla seçimler birlikte yenilenebilir. Cumhurbaşkanının ikinci döneminde TBMM seçimlerin yenilenmesine karar verirse Cumhurbaşkanı **bir defa daha aday olabilir**.\n**Temel görevler:** yürütme yetkisi; kanun yayımlama ve geri gönderme; CB yardımcıları ve bakanları atama/görevden alma; üst kademe yöneticilerini atama; milletlerarası andlaşmaları onaylama ve yayımlama; gerekli görürse anayasa değişikliklerini halkoyuna sunma; millî güvenlik politikalarını belirleme; TSK Başkomutanlığını temsil; sürekli hastalık, sakatlık veya kocama nedeniyle cezayı hafifletme/kaldırma."
+    },
+    {
+      "baslik": "CBK, Yönetmelik ve Ceza Sorumluluğu",
+      "metin": "Cumhurbaşkanı yürütmeye ilişkin konularda **Cumhurbaşkanlığı kararnamesi (CBK)** çıkarabilir. Temel haklar, kişi hak ve ödevleri ile siyasi hak ve ödevler CBK ile düzenlenemez. Münhasıran kanunla düzenlenmesi gereken veya kanunda açıkça düzenlenen konularda CBK çıkarılamaz; kanunla çatışırsa **kanun** uygulanır; TBMM aynı konuda kanun çıkarırsa CBK **hükümsüz** olur. Kararname ve yönetmelikler farklı tarih yoksa Resmî Gazete'de yayım günü yürürlüğe girer.",
+      "tablo": {
+        "basliklar": ["Aşama (CB, CB Yard. ve Bakanlar)", "Süre / Sayı / Çoğunluk"],
+        "satirlar": [
+          ["Soruşturma önergesi", "TBMM üye tamsayısının salt çoğunluğu"],
+          ["Önergenin görüşülmesi", "En geç 1 ay içinde"],
+          ["Soruşturma açılması kararı", "3/5 gizli oy"],
+          ["Soruşturma komisyonu", "15 kişi (partilerin 3 katı aday arasından ad çekme)"],
+          ["Komisyon raporu", "2 ay (+ kesin 1 ay ek süre)"],
+          ["Dağıtım ve Genel Kurul görüşmesi", "10 gün içinde dağıtım; dağıtımdan 10 gün içinde görüşme"],
+          ["Yüce Divana sevk kararı", "2/3 gizli oy"],
+          ["Yüce Divan yargılaması", "3 ay (+ bir defaya mahsus kesin 3 ay ek süre)"]
+        ]
+      },
+      "ornek": "Hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı **seçim kararı alamaz**. Makam boşalırsa **45 gün** içinde seçim yapılır: genel seçime **1 yıl veya daha az** kalmışsa TBMM seçimi birlikte yenilenir; **1 yıldan fazla** kalmışsa kalan süreyi tamamlayan CB için bu süre dönemden sayılmaz."
+    },
+    {
+      "baslik": "DDK, Millî Savunma, MGK ve OHAL Yönetimi",
+      "metin": "**Devlet Denetleme Kurulu (DDK)** Cumhurbaşkanlığına bağlıdır; başkan ve üyelerini CB atar. Kamu kurum ve kuruluşları, kamu kurumu niteliğindeki meslek kuruluşları, işçi–işveren meslek kuruluşları, kamuya yararlı dernek ve vakıflarda idari denetim yapar; **yargı organları** görev alanı dışındadır.\n**Millî Savunma:** Başkomutanlık TBMM'nin manevi varlığından ayrılamaz, CB temsil eder. Millî güvenliğin sağlanmasından ve Silahlı Kuvvetlerin yurt savunmasına hazırlanmasından TBMM'ye **Cumhurbaşkanı** sorumludur. **Genelkurmay Başkanını** Cumhurbaşkanı atar; savaşta Başkomutanlık görevini CB namına yerine getirir.\n**MGK:** CB başkanlığında; CB yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları, Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanlarından oluşur (**Jandarma Genel Komutanı yer almaz**). Gündemi CB yardımcıları ve Genelkurmay Başkanının önerileri dikkate alınarak **Cumhurbaşkanı** düzenler. Genel Sekreterlik teşkilat ve görevleri **CBK** ile düzenlenir.",
+      "uyari": "**OHAL İlanı:** Süresi **6 ayı** geçmemek üzere **Cumhurbaşkanı** ilan eder; aynı gün Resmî Gazete'de yayımlanıp TBMM onayına sunulur. TBMM kısaltabilir, uzatabilir veya kaldırabilir; CB talebiyle her defasında en fazla **4 ay** uzatır (savaşta 4 ay sınırı aranmaz). OHAL CBK'ları (savaş ve mücbir sebep hariç) **3 ay** içinde TBMM'de karara bağlanır; aksi hâlde kendiliğinden yürürlükten kalkar."
+    },
+    {
+      "baslik": "İdare Esasları ve Mahalli İdareler",
+      "metin": "İdare kuruluş ve görevleriyle bir bütündür; **merkezden yönetim** ve **yerinden yönetim** esaslarına dayanır. Kamu tüzelkişiliği **kanunla** veya **Cumhurbaşkanlığı kararnamesiyle** kurulur. CB, bakanlıklar ve kamu tüzelkişileri kanun ve CBK'ların uygulanması için yönetmelik çıkarabilir.\nİdarenin her türlü eylem ve işlemine yargı yolu açıktır; **yerindelik denetimi** yapılamaz. Dava açma süresi yazılı bildirimden başlar. YAŞ terfi işlemleri ile kadrosuzluk nedeniyle emekliye ayırma hariç her türlü ilişik kesmeye yargı yolu açıktır.\n**Mahalli idareler** (il, belediye, köy) seçimleri **5 yılda bir** yapılır. Görevleriyle ilgili bir suç sebebiyle soruşturma veya kovuşturma açılan mahalli idare organları veya üyelerini **İçişleri Bakanı** geçici tedbir olarak kesin hükme kadar görevden uzaklaştırabilir. Mahalli idarelerin kendi aralarında birlik kurması **Cumhurbaşkanının iznine** bağlıdır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Cumhurbaşkanı makamının boşalmasında genel seçime 1 yıldan fazla süre varsa nasıl hareket edilir?",
+      "adimlar": [
+        "Makam boşaldığında **45 gün** içinde Cumhurbaşkanı seçimi yapılır.",
+        "Genel seçime **1 yıldan fazla** kaldığı için TBMM seçimleri yenilenmez; seçilen CB, TBMM seçim tarihine kadar görev yapar ve bu kalan süre **dönemden sayılmaz**."
+      ],
+      "cevap": "45 günde yalnız CB seçimi yapılır; kalan süre dönemden sayılmaz."
+    },
+    {
+      "soru": "Savaş ve mücbir sebep dışında olağanüstü hâl sırasında çıkarılan CBK'lar kaç ay içinde TBMM'de görüşülüp karara bağlanmalıdır?",
+      "adimlar": [
+        "OHAL ilan süresi en fazla **6 ay**, TBMM'nin her defasında uzatma sınırı **4 ay**dır.",
+        "OHAL CBK'larının TBMM'de görüşülüp karara bağlanma süresi ise **3 ay**dır; aksi hâlde kendiliğinden yürürlükten kalkar."
+      ],
+      "cevap": "3 ay."
+    }
+  ],
+  "ipuclari": [
+    "OHAL 6–4–3 kuralı: **6 ay** (CB ilanı) → **4 ay** (TBMM her uzatma) → **3 ay** (OHAL CBK'nın TBMM'de karara bağlanması).",
+    "MGK'da **4 Bakan** (Adalet, Millî Savunma, İçişleri, Dışişleri) + **Genelkurmay + 3 Kuvvet Komutanı** (Kara, Deniz, Hava) vardır; **Jandarma Genel Komutanı yoktur**.",
+    "Seçmen imzası **100.000**, parti oy barajı **%5**, CB yaşı **40**, görev süresi **5 yıl**, boşalmada seçim **45 gün**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "cb-secim-adaylik-karisikligi",
+      "ad": "CB Adaylık, Yaş ve Seçilme Şartlarını Karıştırma",
+      "neden": "Milletvekili şartları (18 yaş, ilkokul) ile CB şartları (40 yaş, yükseköğrenim) ya da eski '20/30 milletvekili' ifadesi yeni %5 / 100.000 seçmen kuralıyla karıştırılıyor.",
+      "hatirlatma": "CB: 40 yaş, yükseköğrenim, 5 yıl, en fazla 2 kez. Adaylık: parti grupları, %5 oy alan partiler veya 100.000 seçmen.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["cb-secim-gorev"]
+    },
+    {
+      "id": "cb-ceza-sure-karisikligi",
+      "ad": "Ceza Sorumluluğu Süre ve Çoğunluklarını Karıştırma",
+      "neden": "Önerge (salt çoğunluk), soruşturma (3/5) ve Yüce Divan (2/3) oranları ile 1–2+1–10+10–3+3 süreleri yer değiştiriyor.",
+      "hatirlatma": "Sıra: salt ç. önerge → 1 ay görüşme → 3/5 gizli oy → 15 kişi (2+1 ay) → 10+10 gün → 2/3 Yüce Divan → 3+3 ay.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["cb-ceza-sorumlulugu"]
+    },
+    {
+      "id": "cbk-mgk-ohal-hatasi",
+      "ad": "MGK Üyeleri, OHAL ve Millî Savunma Yetkilerini Karıştırma",
+      "neden": "Jandarma Genel Komutanının MGK'da olduğu, OHAL'i Genelkurmay/MGK'nın ilan ettiği veya millî güvenlikten Millî Savunma Bakanının sorumlu olduğu sanılıyor.",
+      "hatirlatma": "MGK gündemi ve OHAL ilanı CB'dedir; millî güvenlikten TBMM'ye CB sorumludur; Genelkurmay Başkanı savaşta CB namına Başkomutanlık yapar; Jandarma MGK'da yoktur.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["ddk-ve-mgk", "ohal-yonetimi", "cbk-yonetmelik"]
+    },
+    {
+      "id": "ddk-idare-hatasi",
+      "ad": "DDK Görev Alanını ve İdare Kurallarını Karıştırma",
+      "neden": "DDK'nın yargıyı denetleyebildiği ya da mahalli idarelerde geçici uzaklaştırmanın CB veya valiye ait olduğu düşünülüyor.",
+      "hatirlatma": "DDK yargı organlarını denetleyemez. Mahalli idarelerde geçici görevden uzaklaştırma İçişleri Bakanı, birlik kurma izni CB yetkisindedir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["ddk-ve-mgk", "idare-ve-mahalli"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "any3-al-1",
+      "rol": "alistirma",
+      "altKavram": "ddk-ve-mgk",
+      "soru": "Cumhurbaşkanlığına bağlı olarak kurulan Devlet Denetleme Kurulunun görev alanı dışında kalan yapı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 563, "pdfSayfa": 546 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 563 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "Her düzeydeki işçi ve işveren meslek kuruluşları", "yanilgi": "ddk-idare-hatasi" },
+        { "metin": "Kamu kurumu niteliğindeki meslek kuruluşları", "yanilgi": "ddk-idare-hatasi" },
+        { "metin": "Yargı organları" },
+        { "metin": "Kamuya yararlı dernek ve vakıflar", "yanilgi": "ddk-idare-hatasi" },
+        { "metin": "Sermayesinin yarısından fazlasına kamu kurumunun katıldığı kuruluşlar", "yanilgi": "ddk-idare-hatasi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Devlet Denetleme Kurulu idarede her türlü araştırma, inceleme ve denetlemeyi yapar; ancak **yargı organları** görev alanı dışındadır."
+      ]
+    },
+    {
+      "id": "any3-al-2",
+      "rol": "alistirma",
+      "altKavram": "ddk-ve-mgk",
+      "soru": "Aşağıdakilerden hangisi Millî Güvenlik Kurulunda yer almaz?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 564, "pdfSayfa": 547 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 564 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "Genelkurmay Başkanı", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Cumhurbaşkanı yardımcıları", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Hava Kuvvetleri Komutanı", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Jandarma Genel Komutanı" },
+        { "metin": "İçişleri Bakanı", "yanilgi": "cbk-mgk-ohal-hatasi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "MGK'da Cumhurbaşkanı, CB yardımcıları, dört bakan (Adalet, Millî Savunma, İçişleri, Dışişleri), Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları bulunur; **Jandarma Genel Komutanı** yer almaz."
+      ]
+    },
+    {
+      "id": "any3-al-3",
+      "rol": "alistirma",
+      "altKavram": "cb-secim-gorev",
+      "soru": "Genelkurmay Başkanının atanması aşağıdakilerden hangisiyle gerçekleşir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 563, "pdfSayfa": 546 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 563 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bakanlar Kurulunun kararıyla", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Cumhurbaşkanınca doğrudan atanır." },
+        { "metin": "Yüksek Askerî Şûra teklifiyle Cumhurbaşkanınca atanır.", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Millî Savunma Bakanının teklifi ve CB onayıyla atanır.", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "CB teklifi üzerine MGK tarafından atanır.", "yanilgi": "cbk-mgk-ohal-hatasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Genelkurmay Başkanı **Cumhurbaşkanınca atanır** ve savaşta Başkomutanlık görevlerini CB namına yerine getirir."
+      ]
+    },
+    {
+      "id": "any3-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "cb-secim-gorev",
+      "soru": "Aşağıdakilerden hangisi Cumhurbaşkanı seçilebilme şartlarından biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 5, "basiliSayfa": 571, "pdfSayfa": 554 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 556, 560 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "40 yaşını doldurmuş olmak", "yanilgi": "cb-secim-adaylik-karisikligi" },
+        { "metin": "Yükseköğrenim yapmış olmak", "yanilgi": "cb-secim-adaylik-karisikligi" },
+        { "metin": "Türk vatandaşı olmak", "yanilgi": "cb-secim-adaylik-karisikligi" },
+        { "metin": "Taksirli suçlardan hüküm giymemiş olmak" },
+        { "metin": "Milletvekili seçilme yeterliliğine sahip olmak", "yanilgi": "cb-secim-adaylik-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Seçilme engelinde **taksirli suçlar hariç** toplam bir yıl veya daha fazla hapis cezası aranır; dolayısıyla taksirli suçlardan hüküm giymemiş olma şartı yoktur."
+      ]
+    },
+    {
+      "id": "any3-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "cb-secim-gorev",
+      "soru": "Son genel seçimlerde toplam geçerli oyların tek başına veya birlikte en az yüzde kaçını almış siyasi partiler Cumhurbaşkanlığına aday gösterebilir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 6, "basiliSayfa": 571, "pdfSayfa": 554 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 560 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "%2", "yanilgi": "cb-secim-adaylik-karisikligi" },
+        { "metin": "%5" },
+        { "metin": "%10", "yanilgi": "cb-secim-adaylik-karisikligi" },
+        { "metin": "%15", "yanilgi": "cb-secim-adaylik-karisikligi" },
+        { "metin": "%20", "yanilgi": "cb-secim-adaylik-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Siyasi parti grupları, en az 100.000 seçmen ve son genel seçimlerde tek başına veya birlikte en az **%5** oy almış siyasi partiler CB adayı gösterebilir."
+      ]
+    },
+    {
+      "id": "any3-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "cb-secim-gorev",
+      "soru": "Aşağıdakilerden hangisi Cumhurbaşkanının görevlerinden biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 7, "basiliSayfa": 571, "pdfSayfa": 554 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 558–561 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Üst kademe kamu yöneticilerini atamak", "yanilgi": "cb-secim-adaylik-karisikligi" },
+        { "metin": "Kanunları yayımlamak", "yanilgi": "cb-secim-adaylik-karisikligi" },
+        { "metin": "Milletlerarası andlaşmaların onaylanmasını uygun bulmak" },
+        { "metin": "Türk Silahlı Kuvvetlerinin kullanılmasına karar vermek", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Ülkenin iç ve dış siyaseti hakkında Meclise mesaj vermek", "yanilgi": "cb-secim-adaylik-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Milletlerarası andlaşmaların onaylanmasını **uygun bulmak** TBMM'nin görevidir; Cumhurbaşkanı andlaşmaları onaylar ve yayımlar."
+      ]
+    },
+    {
+      "id": "any3-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "ddk-ve-mgk",
+      "soru": "Millî Güvenlik Kurulunun gündemi kim tarafından düzenlenir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 9, "basiliSayfa": 572, "pdfSayfa": 555 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 564 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "MGK Genel Sekreteri", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Cumhurbaşkanı" },
+        { "metin": "Genelkurmay Başkanı", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Cumhurbaşkanı yardımcıları", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Millî Savunma Bakanı", "yanilgi": "cbk-mgk-ohal-hatasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "MGK gündemi, CB yardımcıları ve Genelkurmay Başkanının önerileri dikkate alınarak **Cumhurbaşkanınca** düzenlenir."
+      ]
+    },
+    {
+      "id": "any3-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "cb-secim-gorev",
+      "soru": "Millî güvenliğin sağlanmasından ve Silahlı Kuvvetlerin yurt savunmasına hazırlanmasından TBMM'ye karşı kim sorumludur?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 11, "basiliSayfa": 572, "pdfSayfa": 555 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 563 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Millî Savunma Bakanı", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Millî Güvenlik Kurulu", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Cumhurbaşkanı" },
+        { "metin": "İçişleri Bakanı", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Cumhurbaşkanı yardımcıları", "yanilgi": "cbk-mgk-ohal-hatasi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Millî güvenliğin sağlanmasından ve Silahlı Kuvvetlerin yurt savunmasına hazırlanmasından TBMM'ye karşı **Cumhurbaşkanı** sorumludur."
+      ]
+    },
+    {
+      "id": "any3-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "cb-secim-gorev",
+      "soru": "Genelkurmay Başkanı savaşta Başkomutanlık görevlerini kimin namına yerine getirir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 12, "basiliSayfa": 572, "pdfSayfa": 555 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 563 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Millî Savunma Bakanı", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Millî Güvenlik Kurulu", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "Cumhurbaşkanı" },
+        { "metin": "TBMM", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "İçişleri Bakanı", "yanilgi": "cbk-mgk-ohal-hatasi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Başkomutanlık TBMM'nin manevi varlığından ayrılamaz ve CB tarafından temsil edilir; Genelkurmay Başkanı savaşta bu görevi **Cumhurbaşkanlığı namına** yürütür."
+      ]
+    },
+    {
+      "id": "any3-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "ohal-yonetimi",
+      "soru": "Olağanüstü hâl ilanına aşağıdakilerden hangisi karar verir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 13, "basiliSayfa": 572, "pdfSayfa": 555 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "KITAP HATASI: s. 573 cevap anahtarında A (Genelkurmay Başkanı) basılmış; aynı kitabın s. 564 anlatımına göre doğrusu C (Cumhurbaşkanı) olmalıdır."
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "id": "ut-turk-milli-egitim-sistemi",
+  "dersId": "turk-milli-egitim-sistemi",
+  "ad": "Türk Millî Eğitim Sistemi — Ünite Sonu Testi",
+  "aciklama": "Türk millî eğitim sisteminin kademeleri, temel ilkeleri, örgün-yaygın-informal ayrımı ile 1 sayılı CBK kapsamında merkez, taşra ve yurt dışı teşkilatını ölçen 12 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-tmes-1",
+      "konuId": "tmes-yapisi-ve-orgutlenme",
+      "altKavram": "genel-ve-kademe-amaclari",
+      "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre aşağıdakilerden hangisi okul öncesi eğitiminin amaç ve görevleri arasında **yer almaz**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 9, "basiliSayfa": 47, "pdfSayfa": 45 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 9.B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Çocukların beden, zihin ve duygu gelişimi ile iyi alışkanlıklar kazanmasını sağlamak", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Her Türk çocuğuna iyi bir vatandaş olmak için gereken temel bilgi, beceri ve davranışları kazandırmak" },
+        { "metin": "Çocukları ilköğretime hazırlamak", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı oluşturmak", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Türkçeyi doğru ve güzel konuşmalarını sağlamak", "yanilgi": "kademe-amaci-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İyi bir vatandaş olmak için gerekli temel bilgi, beceri, davranış ve alışkanlıkları kazandırmak okul öncesinin değil **ilköğretim**in amaç ve görevleri arasındadır."
+      ]
+    },
+    {
+      "id": "ut-tmes-2",
+      "konuId": "tmes-yapisi-ve-orgutlenme",
+      "altKavram": "genel-ve-kademe-amaclari",
+      "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi yükseköğretimin amaç ve görevleri arasında **yer almaz**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 10, "basiliSayfa": 48, "pdfSayfa": 46 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 10.D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrencileri ilgi ve yetenekleri ölçüsünde ülkenin yüksek düzey insan gücü ihtiyacına göre yetiştirmek", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Bilimsel, teknik ve kültürel sorunları çözmek için derinlemesine araştırma yapmak", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Bilim verilerini söz ve yazıyla halka yayarak yaygın eğitim hizmetinde bulunmak", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Tüm öğrencilere asgari ortak genel kültür vererek kişi ve toplum sorunlarını tanıma bilinci kazandırmak" },
+        { "metin": "Araştırma sonuçlarını ve bilim ile tekniğin ilerlemesini gösteren yayınlar yapmak", "yanilgi": "kademe-amaci-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Bütün öğrencilere asgari ortak genel kültür vermek suretiyle kalkınma bilinci kazandırmak **ortaöğretim**in amaç ve görevidir."
+      ]
+    },
+    {
+      "id": "ut-tmes-3",
+      "konuId": "tmes-yapisi-ve-orgutlenme",
+      "altKavram": "orgun-yaygin-egitim",
+      "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi yaygın eğitimin amaç ve görevleri arasında **yer almaz**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 12, "basiliSayfa": 48, "pdfSayfa": 46 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 12.E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Çeşitli mesleklerde çalışanlara mesleki gelişim bilgi ve becerisi kazandırmak", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Okuma-yazma öğretmek ve eksik eğitimleri tamamlamak için sürekli imkân hazırlamak", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Toplu yaşama, dayanışma ve birlikte çalışma alışkanlıkları kazandırmak", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Boş zamanları verimli değerlendirme alışkanlıkları kazandırmak", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Kamuoyunu aydınlatıcı bilim verilerini söz ve yazıyla halka yaymak ve yaygın eğitim hizmetinde bulunmak" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Bilim verilerini söz ve yazıyla halka yaymak ifadesi 1739 sayılı Kanun'da yaygın eğitimin değil **yükseköğretim**in amaç ve görevleri arasında yer alır."
+      ]
+    },
+    {
+      "id": "ut-tmes-4",
+      "konuId": "tmes-yapisi-ve-orgutlenme",
+      "altKavram": "temel-ilkeler",
+      "siralamaSabit": true,
+      "soru": "I. Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı olmaksızın herkese açıktır.\nII. Hazırlık sınıfları konulabilir; başarı ölçümünde rehberlik ve objektif ölçme-değerlendirme yöntemleri kullanılır.\nIII. İlköğretimden sonraki kurumlardan vatandaşlar ilgi ve yetenekleri ölçüsünde yararlanır.\nIV. Maddi imkândan yoksun başarılı öğrencilere burs, kredi ve parasız yatılılık sağlanır; özel eğitim ve korunmaya muhtaç çocuklara özel tedbir alınır.\nYukarıdaki öncüllerde aşağıdaki temel ilkelerden hangisinin açıklaması **verilmemiştir**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 5, "basiliSayfa": 47, "pdfSayfa": 45 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 5.B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Genellik ve eşitlik", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Süreklilik" },
+        { "metin": "Yöneltme", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Eğitim hakkı", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Fırsat ve imkân eşitliği", "yanilgi": "ilke-kavram-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İlk öncül genellik ve eşitliği, ikinci öncül yöneltmeyi, üçüncü öncül eğitim hakkını ve dördüncü öncül fırsat ve imkân eşitliğini açıklar.",
+        "Yaşam boyu eğitimi ifade eden **süreklilik** ilkesine dair bir açıklama verilmemiştir."
+      ]
+    },
+    {
+      "id": "ut-tmes-5",
+      "konuId": "tmes-yapisi-ve-orgutlenme",
+      "altKavram": "temel-ilkeler",
+      "soru": "Aşağıdakilerden hangisi **planlılık** ilkesiyle ilgili bir durum **değildir**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 6, "basiliSayfa": 47, "pdfSayfa": 45 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 6.E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İnsan gücü ile istihdam ilişkilerinin dikkate alınması", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Meslek kademeleri ile unvan, yetki ve sorumlulukların kanunla tespiti", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Kurumların yer, personel, bina, araç ve kapasite standartlarının önceden belirlenmesi", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Sanayileşme ve tarımda modernleşme için mesleki ve teknik eğitime ağırlık verilmesi", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Bireylerin genel ve mesleki eğitimlerinin hayat boyunca devam etmesi" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Eğitimin hayat boyunca devam etmesi planlılık değil **süreklilik** ilkesinin gereğidir."
+      ]
+    },
+    {
+      "id": "ut-tmes-6",
+      "konuId": "tmes-yapisi-ve-orgutlenme",
+      "altKavram": "orgun-yaygin-egitim",
+      "soru": "Aşağıdaki durumlardan hangisinde **informal** eğitimden söz edilebilir?",
+      "kaynak": { "kod": "SB", "test": "TMES T2", "soruNo": 4, "basiliSayfa": 49, "pdfSayfa": 47 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T2 4.C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Halk eğitim merkezindeki dikiş-nakış kursuna katılmak", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Öğretmenden çarpım tablosunu öğrenmek", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Babaanneden geleneksel tarhana yapımını öğrenmek" },
+        { "metin": "Banka personelinin görevde yükselme seminerine katılması", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Sürücü kursuna giderek araç kullanmayı öğrenmek", "yanilgi": "orgun-yaygin-siniri" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Okul, halk eğitim, hizmet içi seminer ve sürücü kursu planlı olduğu için formal eğitimdir.",
+        "Aile içinde kendiliğinden gerçekleşen öğrenme **informal eğitim** örneğidir."
+      ]
+    },
+    {
+      "id": "ut-tmes-7",
+      "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+      "altKavram": "meb-gorevleri",
+      "soru": "Millî Eğitim Bakanlığının görevleri dikkate alındığında aşağıdakilerden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 2, "basiliSayfa": 46, "pdfSayfa": 44 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 2.C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yurt dışında yaşayan Türk vatandaşlarının eğitim sorunlarına yönelik iş birliği yapmak", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Askerî ortaöğretim kurumlarının program ve denklik süreçlerinde iş birliğinde bulunmak", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Yükseköğretim kurumları da dâhil olmak üzere eğitim kurumlarını açmak, izin vermek ve denetlemek" },
+        { "metin": "Özel yetenekli bireyler için özel eğitim ve öğretim programları tasarlayıp koordine etmek", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Her kademe için ulusal politika ve strateji belirlemek, uygulamak ve denetlemek", "yanilgi": "birim-gorev-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "1 sayılı CBK'ye göre MEB, **yükseköğretim kurumları dışındaki** eğitim ve öğretim kurumlarını açar, izin verir ve denetler."
+      ]
+    },
+    {
+      "id": "ut-tmes-8",
+      "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+      "altKavram": "hizmet-birimleri",
+      "siralamaSabit": true,
+      "soru": "• Zorunlu eğitim dışında eğitim-öğretimi yaygınlaştıracak politikalar oluşturmak ve uygulamak.\n• Örgün eğitime girmemiş veya ayrılmış vatandaşlara yaygın eğitim yoluyla genel ve mesleki-teknik eğitim vermek.\n• Yaygın eğitim programlarını ve ders araç-gereçlerini hazırlatıp Talim ve Terbiye Kuruluna sunmak.\nYukarıdaki görevler aşağıdaki MEB birimlerinden hangisine aittir?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 3, "basiliSayfa": 46, "pdfSayfa": 44 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 3.C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Talim ve Terbiye Kurulu Başkanlığı", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Hayat Boyu Öğrenme Genel Müdürlüğü" },
+        { "metin": "Temel Eğitim Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Zorunlu eğitim dışındaki yaygın eğitim ve hayat boyu öğrenme politika ve programları **Hayat Boyu Öğrenme Genel Müdürlüğü**nün görev alanıdır."
+      ]
+    },
+    {
+      "id": "ut-tmes-9",
+      "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+      "altKavram": "tasra-yurtdisi-yonetim",
+      "soru": "Millî Eğitim Bakanlığının merkez teşkilatı hakkında aşağıdakilerden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "SB", "test": "TMES T2", "soruNo": 8, "basiliSayfa": 50, "pdfSayfa": 48 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T2 8.C) ile uyumlu. Çeldiriciler 1 sayılı CBK diline uygun sadeleştirildi." },
+      "secenekler": [
+        { "metin": "1 sayılı CBK'de merkez teşkilatında toplam 22 hizmet birimi sayılmıştır.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Talim ve Terbiye Kurulu Başkanlığı merkez teşkilatında yer alır.", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Merkez teşkilatındaki birimler doğrudan illerde ve ilçelerde eğitim hizmetlerini yürütür." },
+        { "metin": "Merkez teşkilatı eğitim politikalarının belirlenmesi ve koordinasyonunu sağlar.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Bakanlık merkez birimleri aracılığıyla politikalarını oluşturur ve yürütür.", "yanilgi": "teskilat-kademe-hiyerarsi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İllerde ve ilçelerde eğitim hizmetlerini doğrudan yürüten yapı merkez teşkilatı değil, il ve ilçe millî eğitim müdürlüklerinden oluşan **taşra teşkilatı**dır."
+      ]
+    },
+    {
+      "id": "ut-tmes-10",
+      "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+      "altKavram": "ttkb-ve-sura",
+      "soru": "1 sayılı CBK'ye göre Talim ve Terbiye Kurulu Başkanlığının oluşumu, çalışma usul ve esasları ile diğer hususlar aşağıdakilerden hangisiyle düzenlenir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 533, "pdfSayfa": 517 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false },
+      "secenekler": [
+        { "metin": "Millî Eğitim Şûrası kararıyla", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Bakanlık genelgesiyle", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Cumhurbaşkanı tarafından çıkarılan yönetmelikle" },
+        { "metin": "YÖK kararıyla", "yanilgi": "yuksekogretim-yetki-siniri" },
+        { "metin": "İl millî eğitim müdürlüklerinin ortak yönergesiyle", "yanilgi": "teskilat-kademe-hiyerarsi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "1 sayılı CBK'de Talim ve Terbiye Kurulu Başkanlığının oluşumu, çalışma usul ve esasları ile diğer hususların **Cumhurbaşkanı tarafından çıkarılan yönetmelikle** düzenleneceği hükme bağlanmıştır."
+      ]
+    },
+    {
+      "id": "ut-tmes-11",
+      "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+      "altKavram": "teftis-kurulu",
+      "soru": "1 sayılı CBK'ye göre Teftiş Kurulu Başkanlığı, görev kapsamındaki denetim, inceleme ve soruşturma işlerini kimin emri/onayı üzerine ve kimler aracılığıyla yürütür?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 534, "pdfSayfa": 518 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false },
+      "secenekler": [
+        { "metin": "Bakan yardımcısının emri — ilçe şube müdürleri", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Bakanın emri veya onayı — Bakanlık Maarif Müfettişleri" },
+        { "metin": "Şûra başkanının onayı — okul müdürleri", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "TTKB başkanının emri — ihtisas komisyonları", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Valinin onayı — eğitim müfettiş yardımcıları", "yanilgi": "teskilat-kademe-hiyerarsi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Teftiş Kurulu Başkanlığı **Bakanın emri veya onayı** üzerine çalışır ve denetim, inceleme ve soruşturma hizmetlerini **Bakanlık Maarif Müfettişleri** aracılığıyla yürütür."
+      ]
+    },
+    {
+      "id": "ut-tmes-12",
+      "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+      "altKavram": "tasra-yurtdisi-yonetim",
+      "soru": "1 sayılı CBK'de taşra teşkilatı ile ilgili aşağıdakilerden hangisi **doğrudur**?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 535, "pdfSayfa": 519 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false },
+      "secenekler": [
+        { "metin": "İlçe millî eğitim müdürlükleri yalnızca Bakanlığa bağlı olup il müdürlüğüne karşı sorumlu değildir.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Tüm il ve ilçelerdeki müdürlükler nüfusa bakılmaksızın aynı tip ve statüde kurulmak zorundadır.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "İl millî eğitim müdürlüklerinde rehberlik, denetim ve soruşturma için eğitim müfettişi ve yardımcısı istihdam edilebilir." },
+        { "metin": "Taşra teşkilatında yalnızca illerde müdürlük kurulur; ilçelerde kurulmaz.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Taşra birimleri doğrudan yurt dışı teşkilatına bağlı çalışır.", "yanilgi": "teskilat-kademe-hiyerarsi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "1 sayılı CBK'ye göre her il ve ilçede bir millî eğitim müdürlüğü kurulur; ilçe MEM'ler il MEM'lere karşı da sorumludur; nüfus ve gelişme durumuna göre farklı tip/statülerde kurulabilir.",
+        "İl millî eğitim müdürlüklerinde rehberlik, işbaşında yetiştirme, denetim, değerlendirme, inceleme, araştırma ve soruşturma hizmetleri için **eğitim müfettişi ve eğitim müfettiş yardımcısı** istihdam edilebilir."
+      ]
+    }
+  ]
+}

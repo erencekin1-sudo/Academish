@@ -1,0 +1,236 @@
+{
+  "id": "ut-tc-anayasasi",
+  "dersId": "tc-anayasasi",
+  "ad": "T.C. Anayasası — Ünite Sonu Testi",
+  "aciklama": "Genel esaslar, temel hak ve ödevler, yasama (TBMM), yürütme (Cumhurbaşkanı–MGK–OHAL–idare), yargı, yüksek mahkemeler ve mali hükümlerden derlenmiş 12 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-any-1",
+      "konuId": "any-genel-esaslar-ve-temel-haklar",
+      "altKavram": "genel-esaslar",
+      "soru": "1982 Anayasası'ndaki 'Hiçbir kimse veya organ kaynağını Anayasa'dan almayan bir Devlet yetkisini kullanamaz.' hükmü hangi genel esasla ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 546, "pdfSayfa": 529 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 546 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "Devletin temel amaç ve görevleri", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "Cumhuriyetin nitelikleri", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "Kanun önünde eşitlik", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "Egemenlik" },
+        { "metin": "Anayasanın bağlayıcılığı", "yanilgi": "tarih-ve-yapi-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Egemenlik kayıtsız şartsız milletindir; yetkili organlar eliyle kullanılır ve hiçbir kişi veya organ kaynağını Anayasa'dan almayan bir devlet yetkisi kullanamaz."
+      ]
+    },
+    {
+      "id": "ut-any-2",
+      "konuId": "any-genel-esaslar-ve-temel-haklar",
+      "altKavram": "siyasi-haklar",
+      "soru": "Bir seçmenin milletvekili seçimlerinde oy kullanabilmesi için en az kaç yaşını doldurmuş olması gerekir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 17, "basiliSayfa": 573, "pdfSayfa": 556 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 554 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "30", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "25", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "20", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "18" },
+        { "metin": "15", "yanilgi": "sure-ve-yas-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Oy kullanma ve halkoylamasına katılma yaşı **18**'dir; siyasi parti üyeliği için de 18 yaş aranır."
+      ]
+    },
+    {
+      "id": "ut-any-3",
+      "konuId": "any-genel-esaslar-ve-temel-haklar",
+      "altKavram": "sosyal-ekonomik-haklar",
+      "soru": "Sendika kurma hakkı ile konut hakkı 1982 Anayasası'nda hangi bölümde birlikte yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 556, "pdfSayfa": 539 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 556 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "Genel esaslar", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "Kişinin hakları ve ödevleri", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Sosyal ve ekonomik haklar ve ödevler" },
+        { "metin": "Siyasi haklar ve ödevler", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Temel haklar genel hükümleri", "yanilgi": "hak-kategorisi-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Konut dokunulmazlığı kişi hakkı iken **konut hakkı** ve **sendika kurma hakkı** sosyal ve ekonomik haklar ve ödevler bölümündedir."
+      ]
+    },
+    {
+      "id": "ut-any-4",
+      "konuId": "any-yasama-tbmm",
+      "altKavram": "ara-secim",
+      "soru": "Seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren kaç yıl içinde yapılacak seçimlerde uygulanmaz?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 557, "pdfSayfa": 540 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 557 örnek soru çözümü (1 yıl) ile uyumlu." },
+      "secenekler": [
+        { "metin": "4", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "3", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "2", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "1" },
+        { "metin": "6 ay", "yanilgi": "yasama-sure-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Seçim kanunu değişiklikleri yürürlüğe girdiği tarihten başlayarak **1 yıl** içinde yapılacak seçimlerde uygulanamaz."
+      ]
+    },
+    {
+      "id": "ut-any-5",
+      "konuId": "any-yasama-tbmm",
+      "altKavram": "tbmm-gorev-yetki",
+      "soru": "1982 Anayasası'na göre aşağıdakilerden hangisi TBMM'nin görev ve yetkilerinden biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 558, "pdfSayfa": 541 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 558 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "Milletlerarası andlaşmaların onaylanmasını uygun bulmak", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Özel af ilanına karar vermek", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Para basılmasına karar vermek", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Savaş ilanına karar vermek", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Kanun hükmünde kararname çıkarmak" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Andlaşmayı uygun bulma, 3/5 çoğunlukla af, para basma ve savaş ilanı TBMM'nin görevidir; **kanun hükmünde kararname çıkarmak** görevleri arasında yer almaz."
+      ]
+    },
+    {
+      "id": "ut-any-6",
+      "konuId": "any-yasama-tbmm",
+      "altKavram": "denetim-yollari",
+      "soru": "Milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yönelttiği yazılı sorular en geç kaç gün içinde cevaplandırılır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 560, "pdfSayfa": 543 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 560 tablosuyla doğrulandı." },
+      "secenekler": [
+        { "metin": "5", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "7", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "10", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "15" },
+        { "metin": "30", "yanilgi": "yasama-sure-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Yazılı soru, CB yardımcıları ve bakanlara yazılı olarak en geç **15 gün** içinde cevaplanmak üzere yöneltilir."
+      ]
+    },
+    {
+      "id": "ut-any-7",
+      "konuId": "any-yurutme-cumhurbaskani-idare",
+      "altKavram": "ohal-yonetimi",
+      "soru": "Cumhurbaşkanının olağanüstü hâl ilan süresi en çok ne kadardır ve TBMM her defasında en fazla ne kadar uzatabilir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 564, "pdfSayfa": 547 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 564 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "6 ay – 4 ay" },
+        { "metin": "6 ay – 6 ay", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "4 ay – 3 ay", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "3 ay – 3 ay", "yanilgi": "cbk-mgk-ohal-hatasi" },
+        { "metin": "1 yıl – 6 ay", "yanilgi": "cbk-mgk-ohal-hatasi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Cumhurbaşkanı en fazla **6 ay** için OHAL ilan eder; TBMM her defasında en fazla **4 ay** uzatabilir (savaşta 4 ay sınırı aranmaz). OHAL CBK'ları 3 ayda karara bağlanır."
+      ]
+    },
+    {
+      "id": "ut-any-8",
+      "konuId": "any-yurutme-cumhurbaskani-idare",
+      "altKavram": "cb-ceza-sorumlulugu",
+      "soru": "Cumhurbaşkanı hakkında soruşturma açılmasına karar verilebilmesi ve Yüce Divana sevk edilebilmesi için TBMM üye tamsayısının gizli oyla aranan çoğunlukları sırasıyla hangileridir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 562, "pdfSayfa": 545 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 562 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "Salt çoğunluk – 3/5", "yanilgi": "cb-ceza-sure-karisikligi" },
+        { "metin": "3/5 – 2/3" },
+        { "metin": "2/3 – 3/5", "yanilgi": "cb-ceza-sure-karisikligi" },
+        { "metin": "1/5 – 2/3", "yanilgi": "cb-ceza-sure-karisikligi" },
+        { "metin": "Salt çoğunluk – 2/3", "yanilgi": "cb-ceza-sure-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Önerge salt çoğunlukla verilir; soruşturma açılması **3/5**, Yüce Divana sevk ise **2/3** gizli oyla kararlaştırılır."
+      ]
+    },
+    {
+      "id": "ut-any-9",
+      "konuId": "any-yurutme-cumhurbaskani-idare",
+      "altKavram": "idare-ve-mahalli",
+      "soru": "Görevleriyle ilgili bir suç sebebiyle haklarında soruşturma veya kovuşturma açılan mahalli idare organları veya üyelerini kesin hükme kadar geçici olarak görevden uzaklaştırmaya kim yetkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 565, "pdfSayfa": 548 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 565 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "Cumhurbaşkanı", "yanilgi": "ddk-idare-hatasi" },
+        { "metin": "İçişleri Bakanı" },
+        { "metin": "Danıştay", "yanilgi": "ddk-idare-hatasi" },
+        { "metin": "Vali", "yanilgi": "ddk-idare-hatasi" },
+        { "metin": "TBMM Başkanı", "yanilgi": "ddk-idare-hatasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Geçici tedbir olarak kesin hükme kadar uzaklaştırma yetkisi **İçişleri Bakanına** aittir; birlik kurma izni ise Cumhurbaşkanındadır."
+      ]
+    },
+    {
+      "id": "ut-any-10",
+      "konuId": "any-yargi-ve-anayasa-degisikligi",
+      "altKavram": "aym-yapi-uyelik",
+      "soru": "Anayasa Mahkemesi üyeliğine seçilme yaşı, görev süresi ve emeklilik yaşı sırasıyla hangileridir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 566, "pdfSayfa": 549 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 566 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "40 – 12 – 65", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "45 – 12 – 65" },
+        { "metin": "45 – 9 – 65", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "45 – 12 – 67", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "50 – 10 – 65", "yanilgi": "aym-uyelik-sure-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "AYM üyeleri **45 yaşını** doldurmuş kişiler arasından **12 yıl** için seçilir ve **65 yaşını** doldurunca emekliye ayrılır."
+      ]
+    },
+    {
+      "id": "ut-any-11",
+      "konuId": "any-yargi-ve-anayasa-degisikligi",
+      "altKavram": "hsk-ve-sayistay",
+      "soru": "Sayıştay kesin hükümleri hakkında, yazılı bildirim tarihinden itibaren kaç gün içinde ve kaç kere düzeltme istenebilir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 569, "pdfSayfa": 552 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 569 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "7 gün içinde bir kere", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "10 gün içinde iki kere", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "15 gün içinde bir kere" },
+        { "metin": "30 gün içinde bir kere", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "60 gün içinde iki kere", "yanilgi": "hsk-butce-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Sayıştay kesin hükümleri hakkında **bir kereye mahsus** olmak üzere yazılı bildirimden itibaren **15 gün** içinde düzeltme istenebilir; idari yargı yoluna başvurulamaz."
+      ]
+    },
+    {
+      "id": "ut-any-12",
+      "konuId": "any-yargi-ve-anayasa-degisikligi",
+      "altKavram": "butce-kesinhesap",
+      "soru": "Merkezi yönetim kesinhesap kanun teklifi ilgili mali yılın sonundan itibaren en geç ne zaman TBMM'ye sunulur ve Sayıştay genel uygunluk bildirimini kaç gün içinde verir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 570, "pdfSayfa": 553 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 570 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "6 ay – 75 gün" },
+        { "metin": "6 ay – 55 gün", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "75 gün – 55 gün", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "3 ay – 60 gün", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "1 yıl – 90 gün", "yanilgi": "hsk-butce-sure-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kesinhesap kanun teklifi mali yıl sonundan başlayarak en geç **6 ay** sonra sunulur; Sayıştay genel uygunluk bildirimini teklifin verilmesinden itibaren en geç **75 gün** içinde Meclise sunar."
+      ]
+    }
+  ]
+}

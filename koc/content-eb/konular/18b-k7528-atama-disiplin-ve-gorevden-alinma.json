@@ -1,0 +1,530 @@
+{
+  "id": "k7528-atama-disiplin-ve-gorevden-alinma",
+  "dersId": "kanun-7528-omk",
+  "sira": 2,
+  "ad": "Hazırlık Eğitimi, Atama, Disiplin ve Görevden Alınma",
+  "onkosullar": ["k7528-kapsam-hak-odev-ve-kariyer"],
+  "ozet": "Öğretmenlik en az lisans düzeyinde kaynak program ve Akademi hazırlık eğitimi gerektiren özel bir ihtisas mesleğidir; hazırlık eğitimi 4 dönem (mezuniyete göre 3 dönem) sürer.\nTeorik derslerde en az 2 yazılı ve 60 başarı eşiği, uygulamalı derslerde 3 değerlendirme (%20–%30–%50) ve 70 eşiği uygulanır; atamaya esas puan %40 teorik + %60 uygulamalıdır.\nÖğretmen adaylarının disiplin cezaları Kınama (2 gün), Ödeme Kesintisi (1/10; 4 gün) ve Akademiden Çıkarma (6 gün) olmak üzere 3 tanedir; Disiplin Kurulu 5 asıl ve 5 yedek üyeden oluşur.\nSözleşmeli öğretmenler 3 yıl, ardından kadroya geçtiklerinde mazeret hariç 1 yıl yer değiştiremez; yöneticiler 60 puan eşiğiyle 4 ders yılı (aynı kurum–ünvanda en fazla 8 ders yılı) görevlendirilir.\nGörevdeki öğretmen–yöneticiler için kınama ve aylıktan kesme özel hükümleri ile TCK'daki belirli suçlarda öğretmenliğin sona ermesi ve eğitim çalışanlarına şiddette yarı oranında artırım (erteleme yok) uygulanır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "623-630", "pdfSayfa": "601-608" },
+    { "kod": "KITAP", "basiliSayfa": "632-633", "pdfSayfa": "610-611" },
+    { "kod": "KITAP", "basiliSayfa": "636", "pdfSayfa": "614" },
+    { "kod": "KITAP", "basiliSayfa": "639-643", "pdfSayfa": "617-621" }
+  ],
+  "kavramlar": [
+    {
+      "id": "hazirlik-egitimi-ve-basari",
+      "ad": "Hazırlık Eğitimi ve Başarı Ölçütleri",
+      "tanim": "Akademide verilen 4 (programa göre 3) dönemlik teorik ve uygulamalı eğitim; en az 2 yazılı ve 60 teorik eşiği, %20–%30–%50 ağırlıklı ve 70 uygulamalı eşiği, %40–%60 atamaya esas puan ve devam–izin kurallarıdır.",
+      "karisir": ["aday-disiplin-cezalari"]
+    },
+    {
+      "id": "aday-disiplin-cezalari",
+      "ad": "Öğretmen Adayı Disiplin Cezaları",
+      "tanim": "Hazırlık eğitimindeki öğretmen adaylarına uygulanan üç disiplin cezasıdır: Kınama (mazeretsiz 2 gün), Ödeme Kesintisi (1/10; mazeretsiz 4 gün) ve Akademiden Çıkarma (mazeretsiz 6 gün).",
+      "karisir": ["disiplin-kurulu-ve-sureler", "ogretmen-disiplin-sona-erme-siddet"]
+    },
+    {
+      "id": "disiplin-kurulu-ve-sureler",
+      "ad": "Disiplin Kurulu, Soruşturma ve Süreler",
+      "tanim": "5 asıl (3 Akademik Kurul + 2 daire başkanı) ve 5 yedek üyeden oluşan kurulun çalışma usulü ile raportörlük (10 gün), soruşturma (30+30 gün), savunma (en az 10 gün), ceza verme (10 gün/1 ay), zamanaşımı (6 ay/1 yıl/2 yıl) ve itiraz (5 iş günü; 20/30 gün) süreleridir.",
+      "karisir": ["aday-disiplin-cezalari"]
+    },
+    {
+      "id": "sozlesmeli-kadrolu-yer-degisikligi",
+      "ad": "Sözleşmeli–Kadrolu İstihdam ve Yer Değişikliği",
+      "tanim": "657 4/B sözleşmeli istihdamda 3 yıl, kadroya atanmada mazeret hariç 1 yıl yer değiştirme yasağı; mazeretsiz başlamamada 1 yıl bekletilme; hizmet puanı ve mazeret nakilleri (aylıksız izinde 3. yıl sonu öncelik) düzenlemeleridir.",
+      "karisir": ["yonetici-ve-proje-okullari"]
+    },
+    {
+      "id": "yonetici-ve-proje-okullari",
+      "ad": "Yönetici Görevlendirme ve Proje Okulları",
+      "tanim": "İlk defa yönetici olacakların 60 puan eşiğiyle Akademi programına alınıp yazılı sınavda 60 ve üzeriyle 4 ders yılı (aynı kurum–ünvanda en fazla 8 ders yılı) görevlendirilmesi ve proje okullarına Bakan onayıyla atama esaslarıdır.",
+      "karisir": ["sozlesmeli-kadrolu-yer-degisikligi"]
+    },
+    {
+      "id": "ogretmen-disiplin-sona-erme-siddet",
+      "ad": "Öğretmen Disiplin, Sona Erme ve Şiddetten Korunma",
+      "tanim": "Görevdeki öğretmen–yöneticiler için kınama ve aylıktan kesme fiilleri, TCK kapsamındaki ağır suçlarda öğretmenliğin sona ermesi ve görevi nedeniyle işlenen TCK m. 86, 106, 125, 265 suçlarında yarı oranında artırım ile erteleme yasağıdır.",
+      "karisir": ["aday-disiplin-cezalari"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Öğretmenlerin Nitelikleri, Hazırlık Eğitimi ve Alım Şartları",
+      "metin": "Öğretmenlik; genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi bakımından hazırlığı gerektiren **özel bir ihtisas mesleğidir**. Öğretmenler, en az **lisans** düzeyinde kaynak yükseköğretim programlarından (veya denkliği kabul edilmiş yurt dışı programlardan) mezun olup hazırlık eğitimini başaranlar arasından seçilir; nitelikler ve kaynak programlar Bakanlıkça belirlenir.\nHazırlık eğitimi Akademi tarafından verilir ve süresi **4 dönemdir**; adayın mezun olduğu yükseköğretim programına göre **3 dönem** uygulanabilir.\n**Hazırlık eğitimine alınacaklarda (9'uncu madde)** Türk vatandaşı olma, kamu haklarından mahrum olmama, askerlikle ilişiği olmama, sağlık engelinin bulunmaması, devlet memurluğundan çıkarılmamış veya 25'inci maddeye göre öğretmenliği sona ermemiş olma, 5237 sayılı TCK m. 53 süreleri geçse bile kasten işlenen bir suçtan **1 yıl veya daha fazla** hapis ya da sayılan katalog suçlardan mahkûm olmama şartları aranır. 2828 sayılı, 3713 sayılı Kanun kapsamındakiler ile millî sporcularda ÖSYM sınav puanı şartı aranmaz; herkese **7315 sayılı Kanuna** göre güvenlik soruşturması ve arşiv araştırması yapılır."
+    },
+    {
+      "baslik": "Hazırlık Eğitiminde Başarı, Devam–İzin ve İlişik Kesme",
+      "metin": "Hazırlık eğitiminde devam zorunludur. Teorik ve uygulamalı başarı eşikleri ile mazeret izinleri sınavda doğrudan sayısal olarak yoklanır.\n**Uygulama öğretmeni** önceliği, aynı alanda olmak şartıyla sırasıyla: **başöğretmen → uzman öğretmen → en fazla hizmet süresi bulunan öğretmen** şeklindedir. Aynı alanda öğretmen yoksa aynı sırayla farklı alandan görevlendirilir.\n**Akademi ile ilişiğin kesilmesi:** (a) 9'uncu madde şartlarını taşımadığının sonradan anlaşılması veya kaybetme, (b) Akademiden çıkarma cezası alma, (c) hazırlık eğitiminde başarısız olma hâllerinde gerçekleşir.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Kural / Eşik", "Başarısızlık / Sonuç"],
+        "satirlar": [
+          ["Teorik dersler", "En az **2 yazılı sınav**; ortalama **100 üzerinden 60**", "1 ek sınav hakkı (60 eşiği); yine başarısızsa ilişik kesilir"],
+          ["Uygulamalı dersler", "**3 değerlendirme** (eğitim personeli + müdür + uygulama öğretmeni aritmetik ort.); ağırlık **%20 / %30 / %50**; eşik **100 üzerinden 70**", "Başarısızsa doğrudan Akademiyle ilişik kesilir"],
+          ["Atamaya esas başarı puanı", "Teorik ortalamanın **%40**'ı + uygulamalı ortalamanın **%60**'ı", "10'uncu madde 3'üncü fıkra kapsamında yerleştirme sırası"],
+          ["Sağlık mazereti", "Belgeye dayalı toplam **20 gün ve üzeri** katılamama", "İlk programa alınmak üzere **kayıt dondurulur** (bu sürede ödeme yapılmaz)"],
+          ["Diğer mazeret izni", "Sağlık dışındaki mazeretler", "Hazırlık eğitimi süresince **10 güne kadar** izin"]
+        ]
+      }
+    },
+    {
+      "baslik": "Öğretmen Adaylarının Disiplin Cezaları ve Mali–Sosyal Hükümler",
+      "metin": "Öğretmen adaylarına uygulanabilecek disiplin cezaları **Kınama**, **Ödeme Kesintisi** ve **Akademiden Çıkarma** olmak üzere üç tanedir (*Uyarma* veya *Aylıktan Kesme* aday cezası değildir).\n**Mali ve sosyal hükümler:** Adaylara her ay **23.310 gösterge** rakamının memur aylık katsayısıyla çarpımı tutarında ödeme yapılır (damga vergisi hariç vergi/kesinti yok; 10'uncu maddenin 4'üncü fıkrası uyarınca kaydı dondurulanlara ödeme yapılmaz). Askerlikleri eğitim süresince ertelenir; **5510 sayılı Kanun** kapsamında genel sağlık sigortalısı sayılırlar ve primleri Bakanlık bütçesinden karşılanır.",
+      "tablo": {
+        "basliklar": ["Disiplin Cezası", "Mazeretsiz Devamsızlık", "Öne Çıkan Fiiller ve Oran / Yetkili"],
+        "satirlar": [
+          ["**Kınama**", "Toplam **2 gün**", "Düzen bozma/geç gelme alışkanlığı, kopyaya teşebbüs, imkânlardan haksız yararlanma, kaba/yaralayıcı söz, ses–görüntü paylaşma (Merkez müdürü)"],
+          ["**Ödeme Kesintisi**", "Toplam **4 gün**", "14'üncü madde ödemesinden **1/10** kesinti; kasıtlı yanlış bilgi, alkol/sarhoşluk, demirbaş–bilişim zararı, tehdit, kopya çekme/çektirme (Merkez müdürü)"],
+          ["**Akademiden Çıkarma**", "Toplam **6 gün**", "Terör propagandası, şiddet/cebir, uyuşturucu, 6136 silah/patlayıcı, bilişim yoluyla haksız çıkar, vücut dokunulmazlığı ihlali, sahte belge, başkasını sınava sokma, soruşturmacıyı tehdit, yüz kızartıcı fiil (Disiplin Kurulu)"]
+        ]
+      }
+    },
+    {
+      "baslik": "Disiplin Kurulu, Soruşturma, Zamanaşımı ve İtiraz Süreleri",
+      "metin": "**Disiplin Kurulu**; Akademi Başkanı tarafından Akademik Kurul üyelerinden **3** ve daire başkanlarından **2** olmak üzere **5 asıl** (aynı usulle **5 yedek**) üyeden oluşur. İlk toplantısında kendi üyeleri arasından bir **Başkan** seçer. Kurul **Başkanın çağrısı** üzerine **üye tam sayısı** ile toplanır ve **oy çokluğu** ile karar alır; gündemi Başkan belirler. Kendi yürüttüğü dosyanın toplantısına üye katılamaz.\n**Soruşturma açma yetkisi** eğitim ve uygulama merkezi müdürüne aittir; gizlilik esastır. Adayın Akademiden ayrılmış olması veya ceza kovuşturması açılması disiplin sürecini engellemez. **Tekerrür:** Aynı fiilin tekrarında bir üst ceza; farklı fiillerde aynı derece cezanın **3'üncü uygulamasında** bir üst ceza verilir. Tebligat **7201 sayılı Kanuna** göre yapılır.",
+      "tablo": {
+        "basliklar": ["Aşama / İşlem", "Süre / Yetkili Merci"],
+        "satirlar": [
+          ["Raportör dosya incelemesi", "En geç **10 gün** (Başkanın görevlendirdiği üye)"],
+          ["Soruşturmanın sonuçlanması", "En geç **30 gün** (gerekçeyle **30 güne kadar** ek süre)"],
+          ["Savunma süresi", "**10 günden az olamaz** (sözlüye davet edilen de 10 gün içinde yazılı verebilir)"],
+          ["Ceza verme süresi", "Kınama ve Ödeme Kesintisi: müdür **10 gün** / Çıkarma: Disiplin Kurulu **azami 1 ay**"],
+          ["Ceza zamanaşımı", "Öğrenmeden: Kınama–Kesinti **6 ay**, Çıkarma **1 yıl**; fiilden: nihai **2 yıl**; yargı iptali sonrası: **1 ay**"],
+          ["İtiraz ve karar süreleri", "Tebliği izleyen **5 iş günü** içinde; Disiplin Kurulu **20 gün** (Kınama/Kesinti), Akademik Kurul **30 gün** (Çıkarma); kabulde müdür **15 gün** içinde alt ceza takdir edebilir"]
+        ]
+      },
+      "uyari": "Akademik Kurulda itiraz oylamasında eşitlik hâlinde **Başkanın oyu** yönünde çoğunluk sağlanmış sayılır; Disiplin Kurulu üyesi olan Akademik Kurul üyeleri bu itiraz toplantılarına katılamaz."
+    },
+    {
+      "baslik": "Sözleşmeli–Kadrolu Atama, Yer Değişikliği ve Yönetici Görevlendirme",
+      "metin": "Hazırlık eğitimini bitirenler **657 sayılı Kanun 4/B** kapsamında sözleşmeli öğretmen olarak atanır. İki tercih döneminde de yerleşemeyenler **kura** ile yerleştirilir; mazeretsiz göreve başlamayan veya ayrılanlar yeniden başvuramaz ve **1 yıl** süreyle hazırlık eğitimine alınmaz.\n**Hizmet puanı** 657 4/A kadrosundaki öğretmen ve yöneticilere her takvim yılı için verilir. **Sağlık ve can güvenliği** mazereti nakilleri yıl içinde takvime bağlı olmadan; diğer mazeret nakilleri yarıyıl/yaz tatilinde yapılır. Mazeret naklinde puanı yetmeyenlere talebi hâlinde aylıksız izin verilebilir; **3'üncü yılın sonuna kadar** atanamazlarsa öncelikle uygun boş kadrolara atanırlar. Norm fazlası atamalar valilikçe il içi resen yapılabilir.\n**Proje okulları** (ulusal/uluslararası proje yürüten veya Bakan onayıyla merkeze bağlanan kurumlar) öğretmen ve yönetici atamaları **Bakan tarafından** yapılır; 2547 sayılı Kanun m. 38 kapsamında öğretim elemanlarına okul müdürlüğü verilebilir.",
+      "tablo": {
+        "basliklar": ["Konu", "Doğrulanmış Kural / Süre"],
+        "satirlar": [
+          ["Sözleşmeli yer değiştirme", "Can güvenliği ve sağlık hariç **3 yıl** başka yere atanamaz"],
+          ["Kadrolu öğretmenliğe atama", "3 yıl sonunda talep hâlinde kadro; mazeret hariç **1 yıl** yer değiştiremez; iş sonu tazminatı ödenmez (emekli ikramiyesinde sayılır); **adaylık uygulanmaz**"],
+          ["Yönetici yetiştirme ve sınav", "İlk defa görevlendirmede yazılı/sözlü **60 puan** eşiğiyle Akademi programı; program sonu yazılı sınavda **60 ve üzeri** ile **vali onayı**"],
+          ["Yönetici görev süresi", "**4 ders yılı**; aynı kurumda aynı ünvanla **en fazla 8 ders yılı** (kazanılmış hak doğurmaz)"]
+        ]
+      }
+    },
+    {
+      "baslik": "Öğretmen–Yönetici Disiplin, Sona Erme ve Şiddetten Korunma",
+      "metin": "Görevdeki öğretmen ve yöneticilere **657 sayılı Kanunun** disiplin hükümleri uygulanır; ancak 7528 sayılı Kanun iki özel fiil–ceza eşleştirmesi getirir:\n- **Kınama:** Öğrencilere ve eğitim süreçlerine ilişkin ses veya görüntüleri ilgili mevzuatta belirlenen usuller dışında paylaşmak.\n- **Aylıktan kesme:** Mevzuat dışı menfaat karşılığı özel ders vermek/yönlendirmek, meslekle bağdaşmayan olumsuz örnek davranışlar, ders başarısı değerlendirmesinde taraflı davranmak, Bakanlıkça onaylanan öğretim programının amaçlarına aykırı faaliyet yapmak.\n**Öğretmenliğin sona ermesi:** 5237 sayılı TCK'da düzenlenen uyuşturucu/uyarıcı imal–ticaret–kolaylaştırma–satın alma–bulundurma–kullanma, hayâsızca hareketler, müstehcenlik, fuhuş ve cinsel dokunulmazlığa karşı suçlardan mahkûm olanların öğretmenliği sona erer.\n**Eğitim çalışanlarının şiddetten korunması:** Görevleri sebebiyle işlenen TCK **m. 86** (kasten yaralama), **m. 106** (tehdit), **m. 125** (hakaret) ve **m. 265** (görevi yaptırmamak için direnme) suçlarında cezalar **yarı oranında artırılır** ve TCK **m. 51** (hapis cezasının ertelenmesi) **uygulanmaz**."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir öğretmen adayı uygulamalı ders değerlendirmelerinde sırasıyla 60, 70 ve 80 puan almıştır. Uygulamalı ders başarı puanı kaçtır ve başarılı sayılır mı?",
+      "adimlar": [
+        "Ağırlıklar **%20**, **%30** ve **%50** şeklindedir.",
+        "Hesaplama: 60 × 0,20 = 12; 70 × 0,30 = 21; 80 × 0,50 = 40; toplam = 12 + 21 + 40 = **73**.",
+        "Uygulamalı başarı eşiği **70** olduğundan aday **başarılı** sayılır."
+      ],
+      "cevap": "73 puan; 70 eşiğinin üzerinde olduğu için başarılıdır."
+    },
+    {
+      "soru": "Kınama cezası alan bir öğretmen adayı tebliği izleyen hangi sürede nereye itiraz eder ve itiraz kaç günde sonuçlanır?",
+      "adimlar": [
+        "Tebliği izleyen **5 iş günü** içinde eğitim ve uygulama merkezi yönetimi aracılığıyla itiraz edilir.",
+        "Kınama ve ödeme kesintisi itirazına **Disiplin Kurulu** bakar (Akademiden çıkarmaya Akademik Kurul bakar).",
+        "Disiplin Kurulu itirazı **20 gün** içinde karara bağlar."
+      ],
+      "cevap": "5 iş günü içinde Disiplin Kuruluna itiraz edilir; 20 günde karara bağlanır."
+    }
+  ],
+  "ipuclari": [
+    "Mazeretsiz devamsızlık merdiveni: **2 gün = Kınama**, **4 gün = Ödeme Kesintisi (1/10)**, **6 gün = Akademiden Çıkarma**.",
+    "Puan eşikleri: Teorik **60** (%40), Uygulamalı **70** (%60; alt ağırlıklar 20–30–50), Yönetici giriş ve bitiş **60**.",
+    "Süre zinciri: Raportör **10 gün**, savunma **≥10 gün**, müdür ceza **10 gün**, soruşturma **30 (+30) gün**, itiraz **5 iş günü**, Disiplin Kurulu itiraz **20 gün**, Akademik Kurul itiraz **30 gün**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "hazirlik-donem-ve-basari-karisikligi",
+      "ad": "Hazırlık dönemi sayısını veya teorik–uygulamalı puan eşiklerini/ağırlıklarını karıştırmak",
+      "neden": "Teorik 60/uygulamalı 70 eşikleri, 4/3 dönem sırası ve %20–%30–%50 ile %40–%60 ağırlıkları birbirine karıştırılıyor.",
+      "hatirlatma": "Hazırlık **4 (programa göre 3) dönem**dir; teorik **60 (%40)**, uygulamalı **70 (%60; değerlendirme %20–%30–%50)**.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["hazirlik-egitimi-ve-basari"]
+    },
+    {
+      "id": "devam-izin-esigi-karisikligi",
+      "ad": "Sağlık mazereti kayıt dondurma günü ile diğer mazeret izin sınırını karıştırmak",
+      "neden": "20 gün ve 10 gün eşikleri veya yazılı sınav sayısı (2 yerine 3) ters hatırlanıyor.",
+      "hatirlatma": "Her teorik dersten en az **2 yazılı**; sağlık mazereti **20 gün ve üzeri** kayıt dondurma; diğer mazeret izni **10 güne kadar**.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["hazirlik-egitimi-ve-basari"]
+    },
+    {
+      "id": "aday-ceza-turu-ve-gun-karisikligi",
+      "ad": "657 cezalarını aday cezası sanmak veya 2–4–6 gün merdivenini ve 1/10 oranını karıştırmak",
+      "neden": "Uyarma ve aylıktan kesme gibi 657 cezaları öğretmen adaylarına da uygulanıyor sanılıyor.",
+      "hatirlatma": "Aday cezaları yalnızca **Kınama (2 gün)**, **Ödeme Kesintisi (1/10; 4 gün)** ve **Akademiden Çıkarma (6 gün)**dır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["aday-disiplin-cezalari"]
+    },
+    {
+      "id": "disiplin-kurulu-ve-sure-karisikligi",
+      "ad": "Disiplin Kurulu üye sayısı, yetkili merci ve soruşturma/savunma/itiraz sürelerini karıştırmak",
+      "neden": "10, 15, 20, 30 günlük süreler ile Disiplin Kurulu Başkanı ve merkez müdürü rolleri yer değiştiriyor.",
+      "hatirlatma": "Kurul **5 asıl** (üye tam sayısı, Başkan çağrısı); soruşturmayı **müdür** açar; raportör **10**, savunma **≥10**, soruşturma **30**, itiraz **5 iş günü**, Kurul itiraz kararı **20 gün**.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["disiplin-kurulu-ve-sureler"]
+    },
+    {
+      "id": "istihdam-yer-degisikligi-yil-karisikligi",
+      "ad": "Sözleşmeli ve kadrolu yer değiştirme yasaklarını ters çevirmek",
+      "neden": "3 yıl ve 1 yıl süreleri yer değiştiriyor.",
+      "hatirlatma": "Sözleşmelide **3 yıl**; kadroya geçiş sonrasında mazeret hariç **1 yıl** yer değiştirilemez.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["sozlesmeli-kadrolu-yer-degisikligi"]
+    },
+    {
+      "id": "yonetici-sinav-ve-gorev-karisikligi",
+      "ad": "Yönetici yetiştirme sınav taban puanı veya görev süresi sınırlarını karıştırmak",
+      "neden": "Uygulamalı ders eşiği (70) ile yönetici sınav eşiği (60) karıştırılıyor.",
+      "hatirlatma": "Yönetici yetiştirme giriş ve program sonu sınav eşiği **60 puan**; görev süresi **4 ders yılı**, aynı kurum–ünvanda **en fazla 8 ders yılı**dır.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["yonetici-ve-proje-okullari"]
+    },
+    {
+      "id": "ogretmen-disiplin-siddet-karisikligi",
+      "ad": "Görevdeki öğretmen cezalarını veya şiddetten korunma TCK artırımlarını karıştırmak",
+      "neden": "Adaylara ait ödeme kesintisi ile öğretmenlere ait aylıktan kesme karıştırılıyor.",
+      "hatirlatma": "Öğretmenlerde ses/görüntü paylaşma **kınama**, özel ders/taraflı not **aylıktan kesme**; şiddet suçlarında (m. 86, 106, 125, 265) **yarı oranında artırım** ve erteleme yasağı vardır.",
+      "ilgiliAdim": 5,
+      "karisanKavramlar": ["ogretmen-disiplin-sona-erme-siddet"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "k7528b-al-1",
+      "rol": "alistirma",
+      "altKavram": "hazirlik-egitimi-ve-basari",
+      "soru": "7528 sayılı Kanuna göre öğretmen adaylarından uygulamalı ders başarı puanı 100 üzerinden en az kaç olanlar başarılı sayılır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 2, "basiliSayfa": 624, "pdfSayfa": 602 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 624 Örnek Soru çözümü (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Altmış", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Yetmiş" },
+        { "metin": "Yetmiş beş", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Seksen", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Doksan", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Teorik derslerde eşik 60 iken **uygulamalı ders başarı puanında** eşik 100 üzerinden **70**'tir; altında kalanların Akademiyle ilişiği kesilir."
+      ]
+    },
+    {
+      "id": "k7528b-al-2",
+      "rol": "alistirma",
+      "altKavram": "aday-disiplin-cezalari",
+      "soru": "Hazırlık eğitimine mazeretsiz olarak toplam 6 gün katılmayan öğretmen adayına hangi disiplin cezası verilir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 3, "basiliSayfa": 626, "pdfSayfa": 604 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 626 Örnek Soru çözümü (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Uyarma", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Kınama", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Aylıktan Kesme", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Akademiden Çıkarma" },
+        { "metin": "Ödeme Kesintisi", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Mazeretsiz devamsızlıkta 2 gün Kınama, 4 gün Ödeme Kesintisi, **6 gün** ise **Akademiden Çıkarma** cezasını gerektirir."
+      ]
+    },
+    {
+      "id": "k7528b-al-3",
+      "rol": "alistirma",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "7528 sayılı Kanuna göre öğretmen adayına disiplin cezası verilmeden önce tanınan savunma süresi en az kaç gün olmalıdır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 4, "basiliSayfa": 629, "pdfSayfa": 607 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 629 Örnek Soru çözümü (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İki", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Üç", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Beş", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Yedi", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "On" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Disiplin cezaları adayın savunması alındıktan sonra verilir ve savunma için verilen süre **10 günden az olamaz**."
+      ]
+    },
+    {
+      "id": "k7528b-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "hazirlik-egitimi-ve-basari",
+      "siralamaSabit": true,
+      "soru": "Hazırlık eğitiminin süresi ... dönemdir; bu süre adayın mezun olduğu yükseköğretim programına göre ... dönem olarak uygulanabilir. Boşluklara sırasıyla hangi sayılar gelir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 639, "pdfSayfa": 617 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İki / Dört", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Üç / Dört", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Dört / İki", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Dört / Üç" },
+        { "metin": "On / On dört", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Hazırlık eğitiminin genel süresi **4 dönem**dir; mezuniyet programına göre **3 dönem** uygulanabilir."
+      ]
+    },
+    {
+      "id": "k7528b-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "hazirlik-egitimi-ve-basari",
+      "soru": "7528 sayılı Kanuna göre 'Hazırlık Eğitiminde Başarı' hakkında verilen aşağıdaki bilgilerden hangisi doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 7, "basiliSayfa": 639, "pdfSayfa": 617 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Her bir teorik dersten en az üç yazılı sınav yapılır.", "yanilgi": "devam-izin-esigi-karisikligi" },
+        { "metin": "Teorik derslerin her birinde başarı notu alt sınırı 100 üzerinden yetmiştir.", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Belgeye dayalı sağlık mazeretiyle toplam yirmi gün ve üzeri katılamayanların kayıtları, sonraki ilk programa alınmak üzere dondurulur." },
+        { "metin": "Atamaya esas puan, teorik ortalamanın yüzde kırkı ile uygulamalı ortalamanın yüzde yetmişinin toplamıdır.", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "Sağlık dışındaki mazeretlerde hazırlık eğitimi süresince on beş güne kadar izin verilebilir.", "yanilgi": "devam-izin-esigi-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Teorik dersten en az **2 yazılı** ve **60** eşiği uygulanır; atamaya esas ağırlıklar **%40 + %60**'tır; sağlık dışı izin üst sınırı **10 gün**dür.",
+        "Belgeye dayalı sağlık mazereti **20 gün ve üzeri** olduğunda adayın kaydı sonraki ilk programa alınmak üzere dondurulur."
+      ]
+    },
+    {
+      "id": "k7528b-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "aday-disiplin-cezalari",
+      "siralamaSabit": true,
+      "soru": "I. Uyarma\nII. Kınama\nIII. Ödeme Kesintisi\nIV. Akademiden Çıkarma\n7528 sayılı Kanuna göre yukarıdakilerden hangileri öğretmen adaylarına uygulanan disiplin cezaları arasındadır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 8, "basiliSayfa": 639, "pdfSayfa": 617 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "III ve IV", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "I, III ve IV", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "II, III ve IV" },
+        { "metin": "I, II, III ve IV", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Öğretmen adaylarının disiplin cezaları **Kınama, Ödeme Kesintisi ve Akademiden Çıkarma** olup Uyarma bu listede yoktur."
+      ]
+    },
+    {
+      "id": "k7528b-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "aday-disiplin-cezalari",
+      "soru": "Hazırlık eğitimine mazeretsiz olarak toplam dört gün katılmayan bir öğretmen adayına aşağıdaki cezalardan hangisi uygulanır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 9, "basiliSayfa": 639, "pdfSayfa": 617 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Uyarma", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Kınama", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Aylıktan Kesme", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Ödeme Kesintisi" },
+        { "metin": "Akademiden Çıkarma", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Mazeretsiz devamsızlıkta **toplam 4 gün** katılmamak **Ödeme Kesintisi** cezasını gerektirir."
+      ]
+    },
+    {
+      "id": "k7528b-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "hazirlik-egitimi-ve-basari",
+      "siralamaSabit": true,
+      "soru": "Uygulamalı ders başarı puanı belirlenirken birinci, ikinci ve üçüncü değerlendirme puanlarının sırasıyla yüzde kaçı alınır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 640, "pdfSayfa": 618 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "%10 / %20 / %30", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "%20 / %30 / %40", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "%20 / %40 / %50", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "%20 / %30 / %70", "yanilgi": "hazirlik-donem-ve-basari-karisikligi" },
+        { "metin": "%20 / %30 / %50" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Uygulamalı ders puanı birinci değerlendirmenin **%20**'si, ikincinin **%30**'u ve üçüncünün **%50**'si toplanarak hesaplanır."
+      ]
+    },
+    {
+      "id": "k7528b-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "aday-disiplin-cezalari",
+      "soru": "7528 sayılı Kanuna göre 'Ödeme Kesintisi' cezasında öğretmen adayına yapılan ödemeden hangi oranda kesinti yapılır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 11, "basiliSayfa": 640, "pdfSayfa": 618 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "1/10" },
+        { "metin": "1/8", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "1/30", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "2/20", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "1/50", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ödeme Kesintisi, 14'üncü maddede düzenlenen aylık ödemeden **1/10** oranında kesinti yapılmasıdır."
+      ]
+    },
+    {
+      "id": "k7528b-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "aday-disiplin-cezalari",
+      "soru": "Hazırlık eğitimine mazeretsiz toplam iki gün katılmayan öğretmen adayına hangi disiplin cezası verilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 12, "basiliSayfa": 640, "pdfSayfa": 618 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Uyarma", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Kınama" },
+        { "metin": "Aylıktan Kesme", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Ödeme Kesintisi", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" },
+        { "metin": "Akademiden Çıkarma", "yanilgi": "aday-ceza-turu-ve-gun-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Mazeretsiz **2 gün** katılmama **Kınama** cezasını gerektirir."
+      ]
+    },
+    {
+      "id": "k7528b-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "7528 sayılı Kanuna göre her bir eğitim programı süresi için belirlenen Disiplin Kurulu kaç asıl üyeden oluşur?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 13, "basiliSayfa": 640, "pdfSayfa": 618 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Üç", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Beş" },
+        { "metin": "Yedi", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Dokuz", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "On bir", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Disiplin Kurulu, Akademik Kuruldan **3** ve daire başkanlarından **2** olmak üzere toplam **5 asıl** (ve 5 yedek) üyeden oluşur."
+      ]
+    },
+    {
+      "id": "k7528b-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "Disiplin Kurulu ve disiplin cezalarının uygulanmasına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 14, "basiliSayfa": 640, "pdfSayfa": 618 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Disiplin Kurulu, Disiplin Kurulu Başkanının çağrısı üzerine belirlenen yer, gün ve saatte toplanır." },
+        { "metin": "Toplantı gündemini hazırlama ve düzeni sağlama görevi eğitim ve uygulama merkezi müdüründedir.", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Disiplin Kurulu üye tam sayısının salt çoğunluğu ile toplanır.", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Raportör üye dosya incelemesini en geç on beş gün içinde tamamlar.", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Öğretmen adayları hakkında disiplin soruşturması açmaya Disiplin Kurulu Başkanı yetkilidir.", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Gündemi düzenleyen **Disiplin Kurulu Başkanı**dır; kurul **üye tam sayısı** ile toplanır; raportör süresi **10 gün**dür; soruşturma açmaya **eğitim ve uygulama merkezi müdürü** yetkilidir.",
+        "Kurulun Başkanın çağrısı üzerine toplanacağı ifadesi doğrudur."
+      ]
+    },
+    {
+      "id": "k7528b-kt-10",
+      "rol": "konuTesti",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "Öğretmen adayına yönelik disiplin soruşturmasının, soruşturmaya başlanılmasından itibaren en geç kaç gün içinde sonuçlandırılması esastır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 15, "basiliSayfa": 640, "pdfSayfa": 618 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yedi", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "On", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "On beş", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Otuz" },
+        { "metin": "Kırk beş", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Soruşturmanın en geç **30 gün** içinde sonuçlandırılması esastır; gerekçeyle 30 güne kadar ek süre verilebilir."
+      ]
+    },
+    {
+      "id": "k7528b-kt-11",
+      "rol": "konuTesti",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "7528 sayılı Kanuna göre disiplin cezaları ve uygulanmasına dair aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 16, "basiliSayfa": 641, "pdfSayfa": 619 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Kınama cezası eğitim ve uygulama merkezi müdürü tarafından verilir.", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Ödeme Kesintisi cezası eğitim ve uygulama merkezi müdürü tarafından verilir.", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Akademiden Çıkarma cezası Disiplin Kurulu tarafından verilir.", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Akademiden Çıkarma dosyası tevdi edildiğinden itibaren azami bir ay içinde karara bağlanır.", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Disiplin cezalarında savunma için verilen süre yedi günden az olamaz." }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Savunma süresi yedi gün değil, **10 günden az olamaz**."
+      ]
+    },
+    {
+      "id": "k7528b-kt-12",
+      "rol": "konuTesti",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "Öğretmen adayı, disiplin cezasına karşı cezanın tebliğini izleyen kaç iş günü içinde itiraz edebilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 17, "basiliSayfa": 641, "pdfSayfa": 619 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Üç", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Beş" },
+        { "metin": "Yedi", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "On", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "On beş", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Aday, tebliği izleyen **5 iş günü** içinde eğitim ve uygulama merkezi yönetimi aracılığıyla itiraz edebilir."
+      ]
+    },
+    {
+      "id": "k7528b-kt-13",
+      "rol": "konuTesti",
+      "altKavram": "yonetici-ve-proje-okullari",
+      "soru": "Eğitim kurumu müdürü veya müdür yardımcısı olarak ilk defa görevlendirileceklerin katılacağı yönetici yetiştirme programına alınabilmek için yazılı ve/veya sözlü sınavlardan en az kaç puan almak gerekir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 19, "basiliSayfa": 641, "pdfSayfa": 619 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (B) ve s. 632 Yönetici Görevlendirme metniyle uyumlu. (Not: KITAP soru kökünde yanlışlıkla 'Hazırlık Eğitiminde Başarı' başlığı ve çoğul ifade basılmıştır.)" },
+      "secenekler": [
+        { "metin": "Elli", "yanilgi": "yonetici-sinav-ve-gorev-karisikligi" },
+        { "metin": "Altmış" },
+        { "metin": "Yetmiş", "yanilgi": "yonetici-sinav-ve-gorev-karisikligi" },
+        { "metin": "Seksen", "yanilgi": "yonetici-sinav-ve-gorev-karisikligi" },
+        { "metin": "Doksan", "yanilgi": "yonetici-sinav-ve-gorev-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yönetici yetiştirme programına alınacak adaylar yazılı ve/veya sözlü sınavlardan **60 ve üzerinde** puan alanlar arasından belirlenir."
+      ]
+    },
+    {
+      "id": "k7528b-kt-14",
+      "rol": "konuTesti",
+      "altKavram": "disiplin-kurulu-ve-sureler",
+      "soru": "Öğretmen adayının kınama veya ödeme kesintisi cezasına yaptığı itiraz, Disiplin Kurulu tarafından en geç kaç gün içinde karara bağlanır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 20, "basiliSayfa": 641, "pdfSayfa": 619 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Beş", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "On", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "On beş", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" },
+        { "metin": "Yirmi" },
+        { "metin": "Otuz", "yanilgi": "disiplin-kurulu-ve-sure-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İtirazlar **Disiplin Kurulu** tarafından **20 gün** içinde (Akademiden çıkarma itirazları Akademik Kurul tarafından 30 gün içinde) karara bağlanır."
+      ]
+    }
+  ]
+}

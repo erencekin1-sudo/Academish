@@ -1,0 +1,199 @@
+{
+  "id": "ut-kanun-222-ilkogretim",
+  "dersId": "kanun-222-ilkogretim",
+  "ad": "222 Sayılı İlköğretim ve Eğitim Kanunu — Ünite Sonu Testi",
+  "aciklama": "222 sayılı Kanun kapsamında kurumlar, görevliler, takvim, mecburi çağ, devam-tebliğ, 100 m kuralı, arazi-bahçe ölçüleri ve gelir-gider oranlarından derlenmiş 10 soruluk karma test.",
+  "sorular": [
+    {
+      "id": "ut-222-1",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "istege-bagli-kurumlar",
+      "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre aşağıdakilerden hangisi mecburi ilköğretim kurumları arasında yer almaz?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Teşkilat", "soruNo": 1, "basiliSayfa": 83, "pdfSayfa": 77 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: E (Okul öncesi eğitim kurumları)." },
+      "secenekler": [
+        { "metin": "Gezici okullar", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "Yatılı ilköğretim okulları", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "Yetiştirici ve tamamlayıcı sınıflar ve kurslar", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "Özel eğitime muhtaç çocuklar için açılan okul ve sınıflar", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "Okul öncesi eğitim kurumları" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Okul öncesi eğitim kurumları ile yalın tamamlayıcı sınıflar ve kurslar isteğe bağlıdır; diğer dört kurum türü mecburi gruptadır."
+      ]
+    },
+    {
+      "id": "ut-222-2",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "mecburi-kurumlar",
+      "soru": "222 sayılı Kanun'un teşkilat hükümleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Teşkilat", "soruNo": 2, "basiliSayfa": 83, "pdfSayfa": 77 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: C." },
+      "secenekler": [
+        { "metin": "Şehirlerde yatılı veya pansiyonlu okullar açılamaz.", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" },
+        { "metin": "Okul öncesi eğitim kurumları mecburi ilköğretim kurumları arasındadır.", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "Okul öncesi kurumları gerçek ve tüzel kişiler, belediyeler, özel idareler ve Devletçe açılabilir." },
+        { "metin": "İmkân ve şartlara göre ilkokullar liselerle birlikte kurulabilir.", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" },
+        { "metin": "Özel eğitim okul ve sınıfları isteğe bağlı ilköğretim kurumlarıdır.", "yanilgi": "mecburi-istege-bagli-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Okul öncesi kurumları gerçek ve tüzel kişilerle belediyeler, özel idareler ve Devlet tarafından açılabilir.",
+        "Liselerle birlikte kurulabilecek olan ilkokullar değil ortaokullardır; özel eğitim mecburi, okul öncesi isteğe bağlıdır."
+      ]
+    },
+    {
+      "id": "ut-222-3",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "gorevliler-ve-yetki",
+      "soru": "222 sayılı Kanun'a göre aşağıdakilerden hangisi ilköğretim kurumlarında bulunan görevliler arasında sayılmamıştır?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "İlde İlköğretim Görevlileri", "soruNo": 3, "basiliSayfa": 90, "pdfSayfa": 84 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 90 / PDF 84 anahtar: E (Emniyet personeli)." },
+      "secenekler": [
+        { "metin": "Rehberlik uzmanları", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Özel eğitim öğretmenleri", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Usta öğreticiler", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Yardımcı hizmetler sınıfına dâhil personel", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Emniyet personeli" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kanun'da müdür/yardımcıları, öğretmenler (usta öğreticiler dâhil), rehberlik uzmanları ile sağlık, teknik, genel idare ve yardımcı hizmet personeli sayılmış; emniyet personeli yer almamıştır."
+      ]
+    },
+    {
+      "id": "ut-222-4",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "gorevliler-ve-yetki",
+      "soru": "222 sayılı Kanun'a göre ilköğretim okullarındaki öğretmenlerin yaz tatili ve görevleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Açılma-Kapanma", "soruNo": 5, "basiliSayfa": 93, "pdfSayfa": 87 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 93 / PDF 87 anahtar: B." },
+      "secenekler": [
+        { "metin": "Yaz tatili, sınavların bitiminden yeni öğretim yılının başına kadar sürer.", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Öğretmenler, yaz tatilindeki aralıksız 2 aylık izinleri içinde mesleki çalışmalara katılmakla yükümlüdür." },
+        { "metin": "Müdür ve müdür yardımcıları tatil aylarında okul işlerini düzenlemek şartıyla sırayla izin kullanır.", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Tek öğretmenli okullarda yaz tatili iznini bölge müfettişleriyle ilçe eğitim müdürü ayarlar.", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Öğretmenlere kanun veya Cumhurbaşkanlığı kararnamesi dışında meslek dışı görev yüklenemez.", "yanilgi": "takvim-izin-ve-gorev-tuzagi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğretmenler yaz tatili içinde aralıksız 2 ay izinlidir ve bu izin süresi içinde meslekle ilgili çalışmalara katılmakla yükümlü değildir."
+      ]
+    },
+    {
+      "id": "ut-222-5",
+      "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "altKavram": "ogretim-yili-takvim",
+      "soru": "222 sayılı Kanun'a göre her yıl Eylül ayının kaçıncı haftası 'İlköğretim Haftası' olarak kutlanır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 14, "basiliSayfa": 615, "pdfSayfa": 594 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: C (Üç)." },
+      "secenekler": [
+        { "metin": "Birinci", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "İkinci", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "Üçüncü" },
+        { "metin": "Dördüncü", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "Son haftası", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kanun gereği her yıl Eylül ayının üçüncü haftası İlköğretim Haftası'dır."
+      ]
+    },
+    {
+      "id": "ut-222-6",
+      "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+      "altKavram": "arsa-ve-100m-kurali",
+      "soru": "222 sayılı Kanun'a göre okulların arsa ve arazi işleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 7, "basiliSayfa": 614, "pdfSayfa": 593 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: E." },
+      "secenekler": [
+        { "metin": "Okula gelir sağlamak amacıyla seçilen topraklar 50 dekardan fazla olamaz.", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "Köy okullarının bitişiğinde veya yakınında 2 ila 10 dekarlık uygulama bahçesi bulunur.", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "Okullar için sağlanan toprak ve tesisler bulundukları yere göre köy veya özel idareler adına tescil edilir.", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" },
+        { "metin": "Köy lojmanlarının çevresinde ev başına 500–1000 m² öğretmen bahçesi ayrılır.", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "Satın alma veya kamulaştırma yetkisi şehir ve kasaba okulları için İl Millî Eğitim Müdürlüğüne aittir." }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Satın alma ve kamulaştırma yetkisi köy okulları için köy tüzel kişiliğine, şehir ve kasaba okulları için İl Millî Eğitim Müdürlüğüne değil özel idareye aittir."
+      ]
+    },
+    {
+      "id": "ut-222-7",
+      "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+      "altKavram": "arsa-ve-100m-kurali",
+      "soru": "222 sayılı Kanun'a göre meyhane, kahvehane, kıraathane, bar, elektronik oyun merkezleri ve açık alkollü içki satılan yerlerin okullara kapıdan kapıya en az 100 m uzaklıkta olması şartı hangi durumda aranmaz?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 13, "basiliSayfa": 615, "pdfSayfa": 594 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: A." },
+      "secenekler": [
+        { "metin": "Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde" },
+        { "metin": "Özel eğitime muhtaç bireylerin devam ettiği öğretim kurumlarında", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" },
+        { "metin": "İlkokulların bulunduğu köy merkezlerinde", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" },
+        { "metin": "Ortaokulların eğitim verdiği dönemlerde", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" },
+        { "metin": "Ortaöğretim kurumlarının yoğunlaştığı şehir merkezlerinde", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "100 metre uzaklık koşulu, yalnızca turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde aranmaz."
+      ]
+    },
+    {
+      "id": "ut-222-8",
+      "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+      "altKavram": "gelir-gider-planlama",
+      "soru": "222 sayılı Kanun'a göre ilköğretime ait gelir kaynaklarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 9, "basiliSayfa": 612, "pdfSayfa": 591 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 612 / PDF 591 örnek soru cevabı: B (%15 değil %20)." },
+      "secenekler": [
+        { "metin": "Her yıl Devlet gelirlerinin en az %3'ü oranında Devlet bütçesinden yardım yapılır.", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Özel idare bütçelerine yıllık gelirlerinin en az %15'i oranında ödenek konur." },
+        { "metin": "Faizler ilköğretimin gelir kaynakları arasındadır.", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Mahkemelerce hükmolunanlar dâhil bu Kanun'a göre kesilen para cezaları gelirdir.", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Arazi ve uygulama bahçesi geliri hariç köy bütçelerinin en az %10'u ödenek ayrılır.", "yanilgi": "oran-gider-muafiyet-tuzagi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İl özel idareleri, 1960 mali yılında tahsis edilen miktardan az olmamak üzere yıllık gelirlerinin en az %15'ini değil %20'sini ilköğretime ayırmak zorundadır."
+      ]
+    },
+    {
+      "id": "ut-222-9",
+      "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+      "altKavram": "gelir-arazi-ve-bahceler",
+      "soru": "222 sayılı Kanun'a göre her köy okulunun bitişiğinde veya yakınında bulunması gereken uygulama bahçesi en fazla kaç dekar olabilir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 8, "basiliSayfa": 610, "pdfSayfa": 589 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 610 / PDF 589 örnek soru cevabı: A (10)." },
+      "secenekler": [
+        { "metin": "10" },
+        { "metin": "25", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "40", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "50", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "60", "yanilgi": "arazi-olcu-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Uygulama bahçesi en az 2 dekar, en fazla 10 dekar olabilir; 50 dekar üst sınırı okula gelir sağlamak için seçilen araziye aittir."
+      ]
+    },
+    {
+      "id": "ut-222-10",
+      "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+      "altKavram": "devam-ve-izin-sureleri",
+      "soru": "222 sayılı Kanun'a göre özrü nedeniyle okula gidemeyen çocuğun durumunu okul idaresine bildirme süresi ile muhtar/mülki amirin devamsızlık tebliğ süresi sırasıyla en geç kaç gündür?",
+      "kaynak": { "kod": "KITAP", "test": "Okula Devam Özet", "basiliSayfa": 608, "pdfSayfa": 587 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı s. 608 / PDF 587 ve Anahtar Notlar s. 616–617 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "3 gün — 3 gün" },
+        { "metin": "3 gün — 15 gün", "yanilgi": "izin-teblig-sure-karisikligi" },
+        { "metin": "15 gün — 3 gün", "yanilgi": "izin-teblig-sure-karisikligi" },
+        { "metin": "7 gün — 15 gün", "yanilgi": "izin-teblig-sure-karisikligi" },
+        { "metin": "10 gün — 10 gün", "yanilgi": "izin-teblig-sure-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Özür bildirimi de muhtar veya mülki amirin yapacağı tebliğ de en geç 3 gün içinde gerçekleştirilir; 15 gün yalnızca zorlayıcı sebep dışındaki aile/tarım izni üst sınırıdır."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+{
+  "id": "any-yargi-ve-anayasa-degisikligi",
+  "dersId": "tc-anayasasi",
+  "sira": 4,
+  "ad": "Yargı, Yüksek Mahkemeler, Mali Hükümler ve Anayasa Değişikliği Denetimi",
+  "onkosullar": ["any-yurutme-cumhurbaskani-idare"],
+  "ozet": "Yargı bağımsızdır; hâkimler 65 yaşını bitirinceye kadar hizmet görür. Yüksek mahkemeler dört tanedir: Anayasa Mahkemesi (AYM), Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi (Sayıştay yüksek mahkeme değildir).\nAYM 15 üyeden oluşur (TBMM 3, CB 12); üyelik şartı 45 yaş ve 20 yıl deneyim; görev süresi 12 yıl; Başkan ve 2 başkanvekili 4 yıl. Şekil denetiminde 10 gün (CB veya 1/5), doğrudan iptal davasında 60 gün (CB, en fazla 2 parti grubu, 1/5).\nHSK 13 üyeli ve 2 dairelidir (Adalet Bakanı + Müsteşar + CB 4 + TBMM 7; görev 4 yıl). Sayıştay kesin hükümlerinde 15 gün içinde düzeltme istenebilir. Bütçe teklifi mali yılbaşından en az 75 gün önce sunulur; komisyon 55 günde kabul eder; kesinhesap 6 ayda sunulur ve Sayıştay 75 günde genel uygunluk bildirimi verir.\nKaynak kesitte Anayasa değişikliğinin teklif/kabul usulü ayrı başlıkta verilmemiş, yalnızca CB'nin halkoyuna sunma yetkisi ve AYM'nin şekil denetimi kapsamında yer almıştır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "565-570", "pdfSayfa": "548-553" },
+    { "kod": "KITAP", "basiliSayfa": "573", "pdfSayfa": "556" },
+    { "kod": "KITAP", "basiliSayfa": "576-577", "pdfSayfa": "559-560" }
+  ],
+  "kavramlar": [
+    {
+      "id": "aym-yapi-uyelik",
+      "ad": "Anayasa Mahkemesi Yapısı ve Üyeliği",
+      "tanim": "15 üyeli (TBMM 3, CB 12) yüksek mahkemedir. Üyelik için 45 yaş ve (öğretim üyeleri için Prof./Doç. dışında) en az 20 yıl deneyim aranır. Üyeler 12 yıl için seçilir, yeniden seçilemez, 65 yaşında emekli olur. 2 bölüm (başkanvekili + 4 üye) ve Genel Kurul (en az 10 üye) hâlinde çalışır.",
+      "karisir": ["yuksek-mahkemeler"]
+    },
+    {
+      "id": "aym-denetim-degisiklik",
+      "ad": "AYM Denetimi, İptal Davası ve Anayasa Değişikliği",
+      "tanim": "Kanun, CBK ve İçtüzüğü şekil–esas bakımından, Anayasa değişikliğini ise yalnızca şekil (teklif ve oylama çoğunluğu, ivedilikle görüşülememe) bakımından denetler; OHAL/savaş CBK'larına dava açılamaz. Şekil denetimi 10 gün (CB veya 1/5), doğrudan iptal davası 60 gündür (CB, en fazla 2 parti grubu, 1/5).",
+      "karisir": ["aym-yapi-uyelik"]
+    },
+    {
+      "id": "yuksek-mahkemeler",
+      "ad": "Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi",
+      "tanim": "Yargıtay adli yargıda, Danıştay idari yargıda son inceleme merciidir. Uyuşmazlık Mahkemesi adli–idari görev ve hüküm uyuşmazlıklarını kesin çözer; başkanını AYM kendi üyeleri arasından görevlendirir. Sayıştay yüksek mahkeme değildir.",
+      "karisir": ["aym-yapi-uyelik", "hsk-ve-sayistay"]
+    },
+    {
+      "id": "hsk-ve-sayistay",
+      "ad": "HSK ve Sayıştay",
+      "tanim": "HSK 13 üyeli, 2 daireli yargı kuruludur; meslekten çıkarma dışındaki kararlarına yargı yolu kapalıdır. Sayıştay TBMM adına mali denetim yapar; kesin hükümlerine 15 gün içinde bir kereye mahsus düzeltme istenebilir, idari yargı yoluna başvurulamaz.",
+      "karisir": ["yuksek-mahkemeler"]
+    },
+    {
+      "id": "butce-kesinhesap",
+      "ad": "Bütçe ve Kesinhesap Hükümleri",
+      "tanim": "CB bütçe teklifini mali yılbaşından en az 75 gün önce TBMM'ye sunar; Komisyon 55 günde kabul eder. Kesinhesap teklifi mali yıl sonundan en geç 6 ay sonra sunulur; Sayıştay genel uygunluk bildirimini 75 günde Meclise verir.",
+      "karisir": ["hsk-ve-sayistay"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Yargı Temel İlkeleri ve Anayasa Mahkemesi",
+      "metin": "Hâkimler görevlerinde bağımsızdır, azlolunamaz ve **65 yaşını** bitirinceye kadar hizmet görür; idari görevleri yönünden Adalet Bakanlığına bağlıdırlar. Duruşmalar açıktır (genel ahlak/kamu güvenliği istisnası); kararlar gerekçelidir. Disiplin mahkemeleri dışında askerî mahkeme kurulamaz.\n**Anayasa Mahkemesi (AYM) 15 üyeden** oluşur: **TBMM 3 üye** (2 Sayıştay, 1 baro/serbest avukat; 1. tur 2/3, 2. tur salt çoğunluk, 3. tur en çok oy alan 2 aday arasında en fazla oy), **Cumhurbaşkanı 12 üye** (3 Yargıtay, 2 Danıştay, 3 YÖK [en az 2 hukukçu], 4 üst kademe/serbest avukat/birinci sınıf hâkim–savcı/en az 5 yıl AYM raportörü). Üyeler **45 yaşını** doldurmalı; öğretim üyeleri Prof./Doç., diğerleri en az **20 yıl** deneyim sahibi olmalıdır. Görev süresi **12 yıl** (2 defa seçilemez), emeklilik **65 yaş**, Başkan ve 2 başkanvekili **4 yıl** (yeniden seçilebilir).\nAYM **2 bölüm** (başkanvekili başkanlığında **4 üye**) ve **Genel Kurul** (Başkan veya belirleyeceği başkanvekili başkanlığında en az **10 üye**) hâlinde çalışır. **Anayasa değişikliğinde iptal, siyasi parti kapatma ve Devlet yardımından yoksun bırakmada** toplantıya katılan üyelerin **2/3 oy çokluğu** gerekir.",
+      "uyari": "Kitap metninde s. 566'da 'askerî hâkimlerin yaş haddi' ve 'savaş hâlinde askerî mahkemeler kurulabilir' ibareleri korunmuştur."
+    },
+    {
+      "baslik": "AYM Denetimi, Yüce Divan ve Anayasa Değişikliği",
+      "metin": "AYM; kanun, CBK ve TBMM İçtüzüğünü şekil ve esas bakımından, **Anayasa değişikliklerini ise sadece şekil bakımından** (teklif ve oylama çoğunluğu, ivedilikle görüşülememe) denetler. **OHAL ve savaş hâllerinde çıkarılan CBK'lara** şekil ve esas bakımından dava açılamaz. Bireysel başvuru için olağan kanun yollarının tüketilmiş olması şarttır.\n**Yüce Divan** sıfatıyla CB, TBMM Başkanı, CB yardımcıları, bakanlar, AYM/Yargıtay/Danıştay/HSK/Sayıştay başkan ve üyeleri, Başsavcılar, Cumhuriyet Başsavcıvekili ile Genelkurmay Başkanı ve Kara–Deniz–Hava Kuvvetleri Komutanlarını yargılar; savcılık görevini Cumhuriyet Başsavcısı veya vekili yapar.",
+      "tablo": {
+        "basliklar": ["Denetim Türü", "Başvuru Yetkilileri", "Süre ve Özel Kural"],
+        "satirlar": [
+          ["Şekil bakımından denetim", "Cumhurbaşkanı veya TBMM üyelerinin 1/5'i", "10 gün (def'i yoluyla ileri sürülemez)"],
+          ["Doğrudan iptal davası (şekil/esas)", "CB, TBMM'de en fazla üyeye sahip 2 parti grubu, 1/5 üye", "60 gün (Resmî Gazete yayımından)"],
+          ["Anayasa değişikliği denetimi", "Yalnızca şekil denetimi", "İptal için toplantıya katılanların 2/3'ü"]
+        ]
+      },
+      "uyari": "Kaynak kesitte (`pdf 528–560`) **Anayasa değişikliği usulü (m. 175 teklif/kabul oranları)** ayrı başlık olarak yer almamaktadır; yalnızca CB'nin halkoyuna sunma yetkisi (s. 561) ve AYM şekil denetimi (s. 567) işlenmiştir. Ayrıca s. 567'de 'II. İptal Davası' altında verilen **5 ay** süresi kitapta ayrı başlık açılmayan itiraz (somut norm denetimi) yoluna ait bir yerleştirme hatasıdır."
+    },
+    {
+      "baslik": "Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi",
+      "metin": "Türkiye'de dört yüksek mahkeme vardır: **AYM, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi**. **Sayıştay** yüksek mahkeme değildir.\n- **Yargıtay:** Adliye mahkemelerince verilen kararların son inceleme mercii. Üyelerini HSK seçer (salt çoğunluk, gizli oy). Başkan, başkanvekilleri ve daire başkanlarını Yargıtay Genel Kurulu **4 yıl** için seçer. Cumhuriyet Başsavcısı ve vekilini, Yargıtay Genel Kurulunun belirleyeceği 5'er aday arasından **Cumhurbaşkanı 4 yıl** için seçer.\n- **Danıştay:** İdari mahkemelerce verilen kararların son inceleme mercii; kamu hizmetiyle ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında **2 ay** içinde görüş bildirir. Üyelerinin **3/4'ü HSK**, **1/4'ü CB** tarafından seçilir. Başkan, başsavcı, başkanvekilleri ve daire başkanları **4 yıl** için seçilir.\n- **Uyuşmazlık Mahkemesi:** Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin çözer. Başkanını **AYM** kendi üyeleri arasından görevlendirir. Diğer mahkemelerle AYM arasındaki görev uyuşmazlığında **AYM kararı** esas alınır."
+    },
+    {
+      "baslik": "HSK, Sayıştay ve Bütçe–Kesinhesap",
+      "metin": "**Hâkimler ve Savcılar Kurulu (HSK):** **13 üye**, **2 daire**. Başkanı Adalet Bakanı, tabii üyesi Adalet Bakanlığı Müsteşarıdır *(kitap metni)*. **4 üye CB** (3 adli + 1 idari hâkim/savcı), **7 üye TBMM** (3 Yargıtay + 1 Danıştay + 3 öğretim üyesi/avukat; en az 1'i öğretim üyesi ve en az 1'i avukat). Görev süresi **4 yıl** (1 kez daha seçilebilir). Seçimler süre dolmadan **30 gün** önce veya boşalmadan itibaren **30 gün** içinde yapılır. Karma Komisyon ve TBMM turları: **2/3 → 3/5 → en çok oy alan 2 aday arasında ad çekme**. Meslekten çıkarma dışındaki kararlarına yargı yolu kapalıdır. Genel Sekreteri, Kurulun teklif ettiği **3 aday** arasından Başkan atar.\n**Sayıştay:** Merkezi yönetim bütçesi kapsamındaki kamu idareleri, sosyal güvenlik kurumları ve mahalli idarelerin hesaplarını TBMM adına denetler ve kesin hükme bağlar. Kesin hükümlere karşı bir kereye mahsus **15 gün** içinde düzeltme istenebilir; idari yargı yolu yoktur. Vergi vb. mali yükümlülüklerde Danıştay–Sayıştay uyuşmazlığında **Danıştay** kararı esas alınır.",
+      "tablo": {
+        "basliklar": ["Bütçe / Kesinhesap Aşaması", "Süre ve Yetkili"],
+        "satirlar": [
+          ["Bütçe kanun teklifinin sunulması", "Mali yılbaşından en az 75 gün önce (CB → TBMM)"],
+          ["Bütçe Komisyonu kabulü", "55 gün içinde (sonra Genel Kurul, mali yılbaşına kadar)"],
+          ["Kesinhesap kanun teklifi", "İlgili mali yıl sonundan itibaren en geç 6 ay (CB → TBMM)"],
+          ["Sayıştay genel uygunluk bildirimi", "Kesinhesap teklifinden itibaren en geç 75 gün"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Yargıtay, Danıştay, Sayıştay ve Uyuşmazlık Mahkemesi arasından hangisi yüksek mahkeme değildir ve kesin hükümlerine kaç gün içinde düzeltme istenebilir?",
+      "adimlar": [
+        "Dört yüksek mahkeme: AYM, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesidir; **Sayıştay** yüksek mahkeme değildir.",
+        "Sayıştay kesin hükümlerine bir kereye mahsus yazılı bildirimden itibaren **15 gün** içinde düzeltme istenebilir."
+      ],
+      "cevap": "Sayıştay; 15 gün."
+    },
+    {
+      "soru": "Merkezi yönetim bütçe kanun teklifi TBMM'ye ne zaman sunulur ve Komisyon kaç gün içinde kabul eder?",
+      "adimlar": [
+        "Cumhurbaşkanı bütçe teklifini mali yılbaşından en az **75 gün** önce TBMM'ye sunar.",
+        "Bütçe Komisyonu **55 gün** içinde kabul ettiği metni Genel Kurula gönderir."
+      ],
+      "cevap": "75 gün önce sunulur; 55 gün içinde Komisyonda kabul edilir."
+    }
+  ],
+  "ipuclari": [
+    "AYM sayıları: **15 üye** (3 TBMM + 12 CB), **45 yaş**, **20 yıl** deneyim, **12 yıl** görev, **65 yaş** emeklilik, **2 bölüm** (4 üye) / **Genel Kurul** (10 üye).",
+    "Yargıtay = **Adli**, Danıştay = **İdari**, Uyuşmazlık = **Adli–İdari arası** (başkanı AYM'den), Sayıştay = **yüksek mahkeme değil**.",
+    "Bütçe 75–55 / 6–75: **75 gün** önce teklif → **55 gün** komisyon; **6 ay** kesinhesap → **75 gün** Sayıştay genel uygunluk."
+  ],
+  "yanilgilar": [
+    {
+      "id": "yuksek-mahkeme-karisikligi",
+      "ad": "Yüksek Mahkemeleri ve Görev Alanlarını Karıştırma",
+      "neden": "Sayıştay yüksek mahkeme sanılıyor veya Yargıtay (adli) ile Danıştay (idari) yer değiştiriliyor.",
+      "hatirlatma": "Yüksek mahkemeler: AYM, Yargıtay (adli), Danıştay (idari), Uyuşmazlık Mahkemesi. Sayıştay yüksek mahkeme değildir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["yuksek-mahkemeler", "hsk-ve-sayistay"]
+    },
+    {
+      "id": "aym-uyelik-sure-karisikligi",
+      "ad": "AYM Üye Sayısı, Dağılımı ve Sürelerini Karıştırma",
+      "neden": "AYM üye sayısı (15) HSK (13) veya eski sayılarla (11/17) ya da 10 gün / 60 gün süreleriyle karıştırılıyor.",
+      "hatirlatma": "AYM: 15 üye (3 TBMM, 12 CB), 45 yaş, 20 yıl deneyim, 12 yıl görev, Başkan 4 yıl, 65 yaş emeklilik.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["aym-yapi-uyelik"]
+    },
+    {
+      "id": "hsk-butce-sure-karisikligi",
+      "ad": "HSK Yapısı, Sayıştay ve Bütçe Sürelerini Karıştırma",
+      "neden": "HSK üye sayısı (13) ile AYM (15), bütçe (75/55) ile kesinhesap (6 ay/75 gün) ve Sayıştay düzeltme süresi (15 gün) karıştırılıyor.",
+      "hatirlatma": "HSK 13 üye, 2 daire, 4 yıl, 30 gün; Sayıştay düzeltme 15 gün; bütçe 75 gün önce/55 gün komisyon; kesinhesap 6 ay/75 gün.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["hsk-ve-sayistay", "butce-kesinhesap"]
+    },
+    {
+      "id": "denetim-kapsam-hatasi",
+      "ad": "Anayasa Yargısı Denetim Kapsamını Karıştırma",
+      "neden": "Anayasa değişikliklerinin esas bakımından denetlenebileceği ya da OHAL CBK'larına iptal davası açılabileceği sanılıyor.",
+      "hatirlatma": "Anayasa değişiklikleri yalnız şekil yönünden denetlenir; OHAL ve savaş CBK'larına şekil/esas dava açılamaz. Şekil: 10 gün; iptal: 60 gün.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["aym-denetim-degisiklik"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "any4-al-1",
+      "rol": "alistirma",
+      "altKavram": "yuksek-mahkemeler",
+      "soru": "1982 Anayasası'na göre aşağıdakilerden hangisi yüksek mahkeme değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 568, "pdfSayfa": 551 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 568 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yargıtay", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Danıştay", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Sayıştay" },
+        { "metin": "Anayasa Mahkemesi", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Uyuşmazlık Mahkemesi", "yanilgi": "yuksek-mahkeme-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yüksek mahkemeler Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesidir; **Sayıştay** yüksek mahkeme sayılmaz."
+      ]
+    },
+    {
+      "id": "any4-al-2",
+      "rol": "alistirma",
+      "altKavram": "aym-denetim-degisiklik",
+      "soru": "Anayasa Mahkemesinde kanunların şekil bakımından denetlenmesi istemi, kanunun yayımlandığı tarihten itibaren kaç gün geçtikten sonra ileri sürülemez?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 567, "pdfSayfa": 550 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 567 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "7", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "10" },
+        { "metin": "15", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "30", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "60", "yanilgi": "aym-uyelik-sure-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Şekil bozukluğuna dayalı iptal davası kanunun yayımından itibaren **10 gün** geçtikten sonra açılamaz ve def'i yoluyla ileri sürülemez."
+      ]
+    },
+    {
+      "id": "any4-al-3",
+      "rol": "alistirma",
+      "altKavram": "butce-kesinhesap",
+      "soru": "Cumhurbaşkanı merkezi yönetim bütçe kanun teklifini mali yılbaşından en az kaç gün önce TBMM'ye sunar?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 570, "pdfSayfa": 553 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 570 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "30", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "45", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "55", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "60", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "75" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Bütçe kanun teklifi mali yılbaşından en az **75 gün** önce TBMM'ye sunulur; Bütçe Komisyonu 55 günde kabul eder."
+      ]
+    },
+    {
+      "id": "any4-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "yuksek-mahkemeler",
+      "soru": "İdari mahkemelerce verilen karar ve hükümlerin son inceleme mercii aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 14, "basiliSayfa": 572, "pdfSayfa": 555 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 568 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Yargıtay", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Bölge idare mahkemesi", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Uyuşmazlık Mahkemesi", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Danıştay" },
+        { "metin": "Sayıştay", "yanilgi": "yuksek-mahkeme-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İdari mahkemelerce verilen karar ve hükümlerin son inceleme mercii **Danıştay**dır."
+      ]
+    },
+    {
+      "id": "any4-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "yuksek-mahkemeler",
+      "soru": "Adliye mahkemelerince verilen karar ve hükümlerin son olarak incelendiği mahkeme aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 15, "basiliSayfa": 573, "pdfSayfa": 556 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 568 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Uyuşmazlık Mahkemesi", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Bölge idare mahkemesi", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Anayasa Mahkemesi", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Danıştay", "yanilgi": "yuksek-mahkeme-karisikligi" },
+        { "metin": "Yargıtay" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Adliye mahkemelerince verilen karar ve hükümlerin son inceleme mercii **Yargıtay**dır."
+      ]
+    },
+    {
+      "id": "any4-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "aym-yapi-uyelik",
+      "soru": "Anayasa Mahkemesi kaç üyeden oluşur?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 16, "basiliSayfa": 573, "pdfSayfa": 556 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 566 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "22", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "17", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "15" },
+        { "metin": "11", "yanilgi": "aym-uyelik-sure-karisikligi" },
+        { "metin": "9", "yanilgi": "aym-uyelik-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Anayasa Mahkemesi **15 üyeden** oluşur: 3 üyeyi TBMM, 12 üyeyi Cumhurbaşkanı seçer."
+      ]
+    },
+    {
+      "id": "any4-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "butce-kesinhesap",
+      "soru": "Bütçe ve kesin hesap kanun tekliflerini kabul etme yetkisi aşağıdakilerden hangisine aittir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 18, "basiliSayfa": 573, "pdfSayfa": 556 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 558, 570 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Danıştay", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "Sayıştay", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "TBMM" },
+        { "metin": "Anayasa Mahkemesi", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "Cumhurbaşkanı", "yanilgi": "hsk-butce-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bütçe ve kesin hesap kanun tekliflerini görüşmek ve kabul etmek **TBMM**'nin görevidir; teklifleri CB sunar."
+      ]
+    },
+    {
+      "id": "any4-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "hsk-ve-sayistay",
+      "soru": "Hâkimler ve Savcılar Kurulu (HSK) kaç üyeden oluşur ve kaç daire hâlinde çalışır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 568, "pdfSayfa": 551 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 568 ve s. 577 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "11 üye – 2 daire", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "13 üye – 2 daire" },
+        { "metin": "13 üye – 3 daire", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "15 üye – 2 daire", "yanilgi": "hsk-butce-sure-karisikligi" },
+        { "metin": "22 üye – 3 daire", "yanilgi": "hsk-butce-sure-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "HSK **13 üyeden** oluşur ve **2 daire** hâlinde çalışır."
+      ]
+    },
+    {
+      "id": "any4-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "aym-denetim-degisiklik",
+      "soru": "Anayasa Mahkemesinde doğrudan doğruya iptal davası açma hakkı ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 567, "pdfSayfa": 550 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 567 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "OHAL CBK'larına karşı esas bakımından 60 günde iptal davası açılabilir.", "yanilgi": "denetim-kapsam-hatasi" },
+        { "metin": "Anayasa değişiklikleri hem şekil hem esas bakımından denetlenir.", "yanilgi": "denetim-kapsam-hatasi" },
+        { "metin": "Doğrudan iptal davası açma hakkı Resmî Gazete yayımından başlayarak 60 gün sonra düşer." },
+        { "metin": "TBMM'de en az 3 siyasi parti grubu doğrudan iptal davası açabilir.", "yanilgi": "denetim-kapsam-hatasi" },
+        { "metin": "Kanunların şekil denetimi 60 gün içinde def'i yoluyla ileri sürülebilir.", "yanilgi": "denetim-kapsam-hatasi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Doğrudan iptal davası CB, TBMM'de en fazla üyeye sahip **2 siyasi parti grubu** ve üye tamsayısının en az **1/5'i** tarafından Resmî Gazete yayımından itibaren **60 gün** içinde açılabilir.",
+        "OHAL CBK'larına dava açılamaz ve Anayasa değişiklikleri yalnız şekil yönünden denetlenir."
+      ]
+    }
+  ]
+}

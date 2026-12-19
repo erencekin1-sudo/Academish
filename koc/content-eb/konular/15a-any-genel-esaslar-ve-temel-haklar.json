@@ -1,0 +1,332 @@
+{
+  "id": "any-genel-esaslar-ve-temel-haklar",
+  "dersId": "tc-anayasasi",
+  "sira": 1,
+  "ad": "Genel Esaslar ve Temel Hak ve Ödevler",
+  "onkosullar": [],
+  "ozet": "1982 Anayasası 7 Kasım 1982'de halkoylamasıyla kabul edilmiş, 9 Kasım 1982'de Resmî Gazete'de yayımlanarak yürürlüğe girmiştir; 7 kısım ve 177 maddeden oluşur.\nGenel Esaslar (m. 1–11) on bir başlıkta düzenlenir; 1, 2 ve 3'üncü maddeler değiştirilemez ve değiştirilmesi teklif edilemez.\nTemel hak ve ödevler (m. 12–74) dört bölümdür: Genel Hükümler (m. 12–16), Kişinin Hakları ve Ödevleri (m. 17–40, negatif statü), Sosyal ve Ekonomik Haklar ve Ödevler (m. 41–65, pozitif statü) ve Siyasi Haklar ve Ödevler (m. 66–74, aktif statü).\nHakların sınırlanması ancak kanunla yapılır; gözaltı (48 saat / toplu suç 4 gün), arama–el koyma, basın toplatma ve dernek kapatmada idari kararın 24 saatte hâkime sunulup 48 saatte karara bağlanması ile düzeltme–cevapta 7 günlük hâkim kararı temel süre kurallarıdır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "545-556", "pdfSayfa": "528-539" },
+    { "kod": "KITAP", "basiliSayfa": "571-574", "pdfSayfa": "554-557" }
+  ],
+  "kavramlar": [
+    {
+      "id": "genel-esaslar",
+      "ad": "1982 Anayasası ve Genel Esaslar",
+      "tanim": "7 kısım ve 177 maddeden oluşan 1982 Anayasası'nın 1–11'inci maddelerinde devletin şekli, Cumhuriyetin nitelikleri, bütünlüğü ve sembolleri, değiştirilemez hükümler, amaç ve görevleri, egemenlik, üç erk, eşitlik ile anayasanın üstünlüğü düzenlenir.",
+      "karisir": ["temel-hak-genel"]
+    },
+    {
+      "id": "degistirilemez-maddeler",
+      "ad": "Değiştirilemeyecek Hükümler",
+      "tanim": "Anayasanın 1'inci (devletin şekli: Cumhuriyet), 2'nci (Cumhuriyetin nitelikleri) ve 3'üncü (bütünlük, resmî dil Türkçe, bayrak, İstiklal Marşı, başkent Ankara) madde hükümlerinin değiştirilemeyeceğini ve değiştirilmesinin teklif edilemeyeceğini öngören güvencedir.",
+      "karisir": ["genel-esaslar"]
+    },
+    {
+      "id": "temel-hak-genel",
+      "ad": "Temel Haklarda Sınırlama ve Durdurma",
+      "tanim": "Temel hakların özüne dokunulmaksızın yalnızca ilgili maddedeki sebeplerle ve ancak kanunla sınırlanabilmesini; savaş, seferberlik ve OHAL'de çekirdek haklara dokunmamak kaydıyla kısmen veya tamamen durdurulabilmesini kapsayan genel hükümlerdir.",
+      "karisir": ["kisi-haklari"]
+    },
+    {
+      "id": "kisi-haklari",
+      "ad": "Kişinin Hakları ve Ödevleri (Negatif Statü)",
+      "tanim": "Bireyin devlet müdahalesinden korunan özel alanını çizen ve 15 başlıkta (m. 17–40) düzenlenen koruyucu haklardır: yaşama ve dokunulmazlık, zorla çalıştırma yasağı, kişi hürriyeti, özel hayat, konut, haberleşme, seyahat, din–düşünce–basın, toplantı–dernek, mülkiyet, hak arama, ispat ve hakların korunması.",
+      "karisir": ["sosyal-ekonomik-haklar", "siyasi-haklar"]
+    },
+    {
+      "id": "sosyal-ekonomik-haklar",
+      "ad": "Sosyal ve Ekonomik Haklar (Pozitif Statü)",
+      "tanim": "Bireye devletten olumlu davranış, hizmet veya yardım isteme olanağı tanıyan ve 13 başlıkta (m. 41–65) toplanan haklardır: aile ve çocuk, eğitim ve öğrenim, kamu yararı, çalışma ve sözleşme, sendika–toplu sözleşme–grev–lokavt, ücret, sağlık–çevre–konut, gençlik–spor, sosyal güvenlik, tarih–kültür–sanat.",
+      "karisir": ["kisi-haklari", "siyasi-haklar"]
+    },
+    {
+      "id": "siyasi-haklar",
+      "ad": "Siyasi Haklar ve Ödevler (Aktif Statü)",
+      "tanim": "Bireyin siyasi iktidarın kullanılmasına katılmasını sağlayan ve 7 başlıkta (m. 66–74) yer alan hak ve ödevlerdir: Türk vatandaşlığı, seçme–seçilme, siyasi partiler, kamu hizmetine girme ve mal bildirimi, vatan hizmeti, vergi ödevi, dilekçe–bilgi edinme–Kamu Denetçisine başvurma.",
+      "karisir": ["kisi-haklari", "sosyal-ekonomik-haklar"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "1982 Anayasası ve Genel Esaslar (m. 1–11)",
+      "metin": "1982 Anayasası, Millî Güvenlik Konseyi ile Danışma Meclisinden (Kurucu Meclis) oluşan yapı tarafından hazırlanmış, **7 Kasım 1982**'de halkoylamasında kabul edilmiş ve **9 Kasım 1982**'de Resmî Gazete'de yayımlanarak yürürlüğe girmiştir. Toplam **7 kısım** ve **177 madde** içerir.\n**Genel Esaslar** 11 başlıkta toplanır: devletin şekli (Cumhuriyet), Cumhuriyetin nitelikleri, devletin bütünlüğü ve sembolleri, değiştirilemeyecek hükümler (m. 1–3), devletin temel amaç ve görevleri, egemenlik, yasama yetkisi (TBMM, devredilemez), yürütme yetkisi ve görevi (Cumhurbaşkanı), yargı yetkisi (bağımsız ve tarafsız mahkemeler), kanun önünde eşitlik ile anayasanın bağlayıcılığı ve üstünlüğü.\nHiçbir kişi veya organ kaynağını Anayasa'dan almayan bir devlet yetkisi kullanamaz; bu doğrudan **egemenlik** ilkesiyle ilişkilidir. Kadın–erkek eşitliğini yaşama geçirmek için ve çocuklar, yaşlılar, özürlüler, şehitlerin dul ve yetimleri ile malul ve gaziler için alınan önlemler eşitlik ilkesine aykırı sayılmaz.",
+      "tablo": {
+        "basliklar": ["Kapsam", "Değiştirilemez Madde İçeriği (m. 1–3)"],
+        "satirlar": [
+          ["m. 1 — Devletin şekli", "Türkiye Devleti bir Cumhuriyettir"],
+          ["m. 2 — Cumhuriyetin nitelikleri", "İnsan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıç ilkelerine dayanan, demokratik, lâik ve sosyal hukuk devleti"],
+          ["m. 3 — Bütünlük ve semboller", "Ülkesi ve milletiyle bölünmez bütün; dil Türkçe; beyaz ay yıldızlı al bayrak; İstiklal Marşı; başkent Ankara"],
+          ["m. 4 — Koruma hükmü", "1, 2 ve 3'üncü maddeler değiştirilemez ve değiştirilmesi teklif edilemez"]
+        ]
+      },
+      "uyari": "Kitap metninde s. 546'da eşitlik hükmü sayılırken 'özürlüler' sözcüğü yer alır; kaynak metne sadık kalınmıştır. Ayrıca 'zorla çalıştırma yasağı' ve 'temel hakların niteliği' Genel Esaslar değil, Temel Hak ve Ödevler kısmındadır."
+    },
+    {
+      "baslik": "Temel Haklarda Genel Hükümler ve Sınırlama (m. 12–16)",
+      "metin": "Temel hak ve ödevler dört bölümdür: **Genel Hükümler** (5 başlık), **Kişinin Hakları ve Ödevleri** (15 başlık), **Sosyal ve Ekonomik Haklar ve Ödevler** (13 başlık) ve **Siyasi Haklar ve Ödevler** (7 başlık).\nTemel haklar **özlerine dokunulmaksızın**, yalnızca ilgili maddedeki sebeplere bağlı olarak ve **ancak kanunla** sınırlanabilir; sınırlamalar Anayasa'nın sözüne ve ruhuna, demokratik toplum düzenine, lâik Cumhuriyetin gereklerine ve **ölçülülük** ilkesine aykırı olamaz. Yabancılar için sınırlama ise milletlerarası hukuka uygun biçimde **kanunla** yapılır.\nSavaş, seferberlik ve olağanüstü hâllerde milletlerarası hukuk yükümlülükleri ihlal edilmemek kaydıyla kullanım kısmen veya tamamen durdurulabilir. Buna rağmen **çekirdek alan** korunur: savaş hukukuna uygun ölümler dışında yaşama hakkı ile maddi–manevi varlık; din, vicdan, düşünce ve kanaatini açıklamaya zorlanamama; suç ve cezaların geçmişe yürütülememesi; suçluluğu mahkeme kararıyla saptanana dek suçlu sayılamama."
+    },
+    {
+      "baslik": "Üç Hak Kategorisi: Negatif, Pozitif ve Aktif Statü",
+      "metin": "Sınav sorularında en sık karıştırılan nokta hangi hakkın hangi bölümde yer aldığıdır. **Kişi hakları** devleti sınırlar (mülkiyet, toplantı ve gösteri yürüyüşü, konut, haberleşme, hak arama hürriyeti, ispat hakkı); **sosyal ve ekonomik haklar** devletten hizmet/düzenleme ister (eğitim ve öğrenim, çalışma ve sözleşme, sendika, grev–lokavt, konut hakkı, sosyal güvenlik); **siyasi haklar** ise yönetime katılmayı sağlar (Türk vatandaşlığı, seçme–seçilme, siyasi partiler, kamu hizmetine girme ve mal bildirimi, vatan hizmeti, vergi ödevi, dilekçe–bilgi edinme–Kamu Denetçisine başvurma).",
+      "tablo": {
+        "basliklar": ["Bölüm", "Statü Adı", "Sık Karışan Örnek Haklar"],
+        "satirlar": [
+          ["Kişinin Hakları ve Ödevleri (m. 17–40)", "Negatif (koruyucu)", "Mülkiyet, konut dokunulmazlığı, haberleşme, toplantı–gösteri, dernek, hak arama, ispat"],
+          ["Sosyal ve Ekonomik Haklar (m. 41–65)", "Pozitif (isteme)", "Eğitim ve öğrenim, çalışma ve sözleşme, sendika, grev–lokavt, konut hakkı, sosyal güvenlik"],
+          ["Siyasi Haklar ve Ödevler (m. 66–74)", "Aktif (katılma)", "Türk vatandaşlığı, seçme–seçilme, siyasi parti, mal bildirimi, vergi, dilekçe–Kamu Denetçisi"]
+        ]
+      },
+      "uyari": "**Konut dokunulmazlığı** kişi haklarındayken **konut hakkı** sosyal ve ekonomik haklardadır. **Dernek kurma** kişi haklarındayken **sendika kurma** sosyal ve ekonomik haklardadır. **Özel teşebbüs / çalışma ve sözleşme** ise sosyal ve ekonomik haklardadır."
+    },
+    {
+      "baslik": "Haklarda Kritik Süreler, Yaşlar ve Siyasi Hak Kuralları",
+      "metin": "Kişinin hak ve ödevlerinde idari müdahalelerin yargı denetimine sunulması sıkı saat ve gün sınırlarına bağlanmıştır. **Siyasi haklarda** ise oy kullanma ve siyasi parti üyeliği yaşı **18**'dir. Silahaltındaki er ve erbaşlar, askerî öğrenciler ve taksirli suçlar hariç ceza infaz kurumundaki hükümlüler oy kullanamaz. **Seçim kanunu değişiklikleri** yürürlüğe girdiği tarihten itibaren **1 yıl** içinde yapılacak seçimlerde uygulanmaz.\nSiyasi partiler önceden izin almadan kurulur, ticari faaliyete girişemez. Kapatma davasını **Yargıtay Cumhuriyet Başsavcısı** açar, **Anayasa Mahkemesi** kesin karara bağlar. Kapatmaya beyan/faaliyetiyle neden olanlar kararın Resmî Gazete'de gerekçeli yayımından başlayarak **5 yıl** başka partinin kurucusu, üyesi, yöneticisi ve deneticisi olamaz.\n**Kamu Başdenetçisi**, TBMM tarafından gizli oyla **4 yıl** için seçilir: ilk iki turda üye tamsayısının **2/3**'ü, üçüncü turda **salt çoğunluk**, dördüncü turda ise üçüncü turda en çok oy alan iki aday arasından **en fazla oy alan** seçilir.",
+      "tablo": {
+        "basliklar": ["Kural / İşlem", "Süre veya Oran", "Not"],
+        "satirlar": [
+          ["Gözaltında hâkim önüne çıkarma", "48 saat (toplu suçta 4 gün)", "Yol süresi hariç; OHAL ve savaşta uzatılabilir"],
+          ["Konut arama ve el koyma", "24 saat sunma / 48 saat onay", "Aksi hâlde el koyma kendiliğinden kalkar"],
+          ["Basın dağıtım önleme / toplatma", "24 saat bildirim / 48 saat onay", "Aksi hâlde karar hükümsüz sayılır"],
+          ["Dernek kapatma / faaliyetten alıkoyma", "24 saat sunma / 48 saat karar", "Aksi hâlde idari karar kendiliğinden kalkar"],
+          ["Düzeltme ve cevap hakkı", "7 gün", "Hâkim başvurudan itibaren en geç 7 günde karar verir"],
+          ["Seçme / parti üyeliği yaşı", "18 yaş", "Vatandaşlık ve aktif katılım hakkı"],
+          ["Seçim kanunu değişikliği bekleme", "1 yıl", "Yürürlükten itibaren 1 yıl içinde uygulanmaz"],
+          ["Kapatılan parti üye yasağı", "5 yıl", "Gerekçeli kararın Resmî Gazete yayımından başlar"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Konut dokunulmazlığı, sendika kurma hakkı, dilekçe hakkı ve konut hakkı Anayasa'nın hangi bölümlerinde yer alır?",
+      "adimlar": [
+        "**Konut dokunulmazlığı** özel hayatın gizliliği ve korunması kapsamında **Kişinin Hakları ve Ödevleri** bölümündedir.",
+        "**Sendika kurma hakkı** ile **konut hakkı** devletten olumlu düzenleme/hizmet beklenen **Sosyal ve Ekonomik Haklar ve Ödevler** bölümündedir.",
+        "**Dilekçe hakkı** yönetime/kamuya başvuru ve katılım aracı olduğundan **Siyasi Haklar ve Ödevler** bölümündedir."
+      ],
+      "cevap": "Konut dokunulmazlığı: Kişi; Sendika kurma ve konut hakkı: Sosyal ve Ekonomik; Dilekçe: Siyasi."
+    },
+    {
+      "soru": "Gecikmesinde sakınca bulunan bir hâlde yetkili merciin yazılı emriyle yapılan konut aramasında ve el koymada hangi iki saat sınırı uygulanır?",
+      "adimlar": [
+        "İlk adım merciin kararı görevli hâkimin onayına sunmasıdır; süre **24 saat**tir.",
+        "İkinci adım hâkimin el koymadan itibaren kararını açıklamasıdır; süre **48 saat**tir. Bu süre aşılırsa el koyma kendiliğinden kalkar."
+      ],
+      "cevap": "24 saatte hâkim onayına sunulur, 48 saatte karar açıklanır."
+    }
+  ],
+  "ipuclari": [
+    "Üçlü ayrım kestirmesi: Dokunma (kişi) → **24/48 saat** koruma kalkanı; iste/hizmet al (sosyal–ekonomik) → eğitim, çalışma, sendika, konut; oy ver/devlete katıl (siyasi) → vatandaşlık, parti, vergi, mal bildirimi, dilekçe.",
+    "Çiftleri karıştırma: **konut dokunulmazlığı** (kişi) ≠ **konut hakkı** (sosyal–ekonomik); **dernek** (kişi) ≠ **sendika** (sosyal–ekonomik).",
+    "Tarihleri ayırt et: **7 Kasım 1982** halkoylaması kabul tarihi, **9 Kasım 1982** Resmî Gazete yayım ve yürürlük tarihidir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "tarih-ve-yapi-karisikligi",
+      "ad": "Anayasa Tarihlerini ve Genel Esasları Karıştırma",
+      "neden": "Halkoylaması tarihi (7 Kasım) ile yürürlük tarihi (9 Kasım) ya da Genel Esaslar başlıklarıyla Temel Hak başlıkları birbirine karıştırılıyor.",
+      "hatirlatma": "7 Kasım kabul, 9 Kasım yürürlük; 7 kısım, 177 madde; zorla çalıştırma yasağı Genel Esaslar'da değil Kişi Hakları'ndadır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["genel-esaslar", "degistirilemez-maddeler"]
+    },
+    {
+      "id": "hak-kategorisi-karisikligi",
+      "ad": "Negatif, Pozitif ve Aktif Hak Kategorilerini Karıştırma",
+      "neden": "Benzer ad taşıyan haklar (konut dokunulmazlığı–konut hakkı, dernek–sendika, özel teşebbüs–mülkiyet) yanlış bölüme yerleştiriliyor.",
+      "hatirlatma": "Eğitim, çalışma–sözleşme, sendika, grev ve konut hakkı sosyal–ekonomiktir; vatandaşlık, vergi, mal bildirimi ve dilekçe siyasidir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["kisi-haklari", "sosyal-ekonomik-haklar", "siyasi-haklar"]
+    },
+    {
+      "id": "sure-ve-yas-karisikligi",
+      "ad": "Haklardaki Saat, Gün, Yıl ve Yaş Sınırlarını Karıştırma",
+      "neden": "24 saat / 48 saat, 4 gün, 7 gün, 1 yıl ve 5 yıl sınırları ile seçme yaşı (18) birbirinin yerine yazılıyor.",
+      "hatirlatma": "Gözaltı 48 saat / toplu suç 4 gün; onay süreleri 24/48 saat; düzeltme–cevap 7 gün; seçim kanunu bekleme 1 yıl; kapatılan parti yasağı 5 yıl; oy yaşı 18.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["kisi-haklari", "siyasi-haklar"]
+    },
+    {
+      "id": "sinirlama-araci-hatasi",
+      "ad": "Sınırlama Aracı ve İstisna Hatası",
+      "neden": "Temel hak veya suç–ceza düzenlemelerinin kanun yerine tüzük, yönetmelik veya KHK ile yapılabileceği düşünülüyor.",
+      "hatirlatma": "Temel hakların sınırlanması, zorla çalıştırma istisnalarının şekil–şartları, grev erteleme ve suç–ceza hükümleri ancak kanunla düzenlenir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["temel-hak-genel"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "any1-al-1",
+      "rol": "alistirma",
+      "altKavram": "degistirilemez-maddeler",
+      "soru": "1982 Anayasası'na göre aşağıdakilerden hangisi değiştirilemez ve değiştirilmesi teklif edilemez hükümlerden biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 545, "pdfSayfa": 528 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 545 (m. 1–4) ile doğrulandı." },
+      "secenekler": [
+        { "metin": "Devletin şeklinin Cumhuriyet olması", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "Resmî dilin Türkçe olması", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "Başkentin Ankara olması", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "Millî marşın İstiklal Marşı olması", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "Yasama yetkisinin TBMM'ye ait olması" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Anayasa'nın 4'üncü maddesi yalnızca 1, 2 ve 3'üncü maddeleri (Cumhuriyet, nitelikleri, bütünlük, dil, bayrak, İstiklal Marşı, başkent Ankara) değiştirilemez kılar.",
+        "Yasama yetkisinin TBMM'ye ait olması 7'nci maddededir ve değiştirilemez hükümler kapsamında değildir."
+      ]
+    },
+    {
+      "id": "any1-al-2",
+      "rol": "alistirma",
+      "altKavram": "kisi-haklari",
+      "soru": "Basında düzeltme ve cevap yazısı yayımlanmadığında, yayımlanmasının gerekip gerekmediğine hâkim başvurudan itibaren en geç kaç gün içinde karar verir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 550, "pdfSayfa": 533 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 550 örnek soru çözümü (7 gün) ile uyumlu." },
+      "secenekler": [
+        { "metin": "7" },
+        { "metin": "10", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "15", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "30", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "60", "yanilgi": "sure-ve-yas-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Düzeltme ve cevap yayımlanmazsa ilgili kişinin başvurusundan başlayarak hâkim en geç **7 gün** içinde kararını verir."
+      ]
+    },
+    {
+      "id": "any1-al-3",
+      "rol": "alistirma",
+      "altKavram": "siyasi-haklar",
+      "soru": "TBMM tarafından gizli oyla 4 yıl için seçilen Kamu Başdenetçisinin ilk iki oylamasında hangi çoğunluk aranır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 555, "pdfSayfa": 538 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 555 ile doğrulandı." },
+      "secenekler": [
+        { "metin": "Üye tamsayısının salt çoğunluğu", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "Üye tamsayısının 3/5'i", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "Üye tamsayısının 2/3'ü" },
+        { "metin": "Toplantıya katılanların 2/3'ü", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "Üye tamsayısının 1/5'i", "yanilgi": "sure-ve-yas-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kamu Başdenetçisi seçiminde ilk iki turda üye tamsayısının **2/3'ü** aranır; üçüncü turda salt çoğunluk, dördüncü turda ise en çok oy alan iki aday arasından en fazla oy alan seçilir."
+      ]
+    },
+    {
+      "id": "any1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "genel-esaslar",
+      "soru": "1982 Anayasası hangi tarihte Resmî Gazete'de yayımlanarak yürürlüğe girmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 1, "basiliSayfa": 571, "pdfSayfa": 554 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 545 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "7 Kasım 1982", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "9 Kasım 1982" },
+        { "metin": "19 Aralık 1982", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "12 Eylül 1982", "yanilgi": "tarih-ve-yapi-karisikligi" },
+        { "metin": "12 Ekim 1982", "yanilgi": "tarih-ve-yapi-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Anayasa **7 Kasım 1982**'de halkoylamasıyla kabul edilmiş, **9 Kasım 1982**'de Resmî Gazete'de yayımlanarak yürürlüğe girmiştir."
+      ]
+    },
+    {
+      "id": "any1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "kisi-haklari",
+      "soru": "Yakalanan veya tutuklanan kişi, tutulma yerine en yakın mahkemeye gönderilmesi için gerekli süre hariç en geç kaç saatte, toplu işlenen suçlarda ise en çok kaç günde hâkim önüne çıkarılır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 548, "pdfSayfa": 531 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 548 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "48 saat – 4 gün" },
+        { "metin": "36 saat – 3 gün", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "24 saat – 2 gün", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "12 saat – 3 gün", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "24 saat – 7 gün", "yanilgi": "sure-ve-yas-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kişi hürriyeti ve güvenliği hükmüne göre bireysel suçlarda en geç **48 saat**, toplu suçlarda en çok **4 gün** içinde hâkim önüne çıkarılma zorunludur."
+      ]
+    },
+    {
+      "id": "any1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "kisi-haklari",
+      "soru": "Gecikmesinde sakınca bulunan hâllerde yetkili merciin yazılı konut arama kararı en geç kaç saat içinde görevli hâkimin onayına sunulur?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 549, "pdfSayfa": 532 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 549 örnek soru çözümü (24 saat) ile uyumlu." },
+      "secenekler": [
+        { "metin": "12", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "24" },
+        { "metin": "48", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "72", "yanilgi": "sure-ve-yas-karisikligi" },
+        { "metin": "96", "yanilgi": "sure-ve-yas-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Yetkili merciin yazılı emri **24 saat** içinde görevli hâkimin onayına sunulur; hâkim kararını el koymadan itibaren 48 saat içinde açıklar."
+      ]
+    },
+    {
+      "id": "any1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "kisi-haklari",
+      "soru": "Meşru vasıta ve yollardan yararlanarak yargı mercileri önünde davacı veya davalı olarak iddia, savunma ve adil yargılanma hakkına sahip olunması ile hiçbir mahkemenin görev ve yetkisi içindeki davaya bakmaktan kaçınamaması hangi hak kapsamındadır?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 19, "basiliSayfa": 573, "pdfSayfa": 556 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 551 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Seyahat hürriyeti", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Toplantı hak ve hürriyeti", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Çalışma hakkı", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Sendika kurma hakkı", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Hak arama hürriyeti" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "İddia, savunma, adil yargılanma ve mahkemenin davaya bakmaktan kaçınamaması **hak arama hürriyeti**nin güvencesidir."
+      ]
+    },
+    {
+      "id": "any1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "sosyal-ekonomik-haklar",
+      "soru": "Eğitim ve öğrenim hakkı ve ödevi 1982 Anayasası'nın hangi bölümünde düzenlenmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 20, "basiliSayfa": 573, "pdfSayfa": 556 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 552 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Sosyal ve ekonomik haklar ve ödevler" },
+        { "metin": "Siyasi haklar ve ödevler", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Kişi hakları ve ödevleri", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Temel haklar ve ödevler genel hükümleri", "yanilgi": "hak-kategorisi-karisikligi" },
+        { "metin": "Genel esaslar", "yanilgi": "tarih-ve-yapi-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Eğitim ve öğrenim hakkı ve ödevi (m. 42), devletten olumlu hizmet ve düzenleme istenen **sosyal ve ekonomik haklar ve ödevler** bölümündedir."
+      ]
+    },
+    {
+      "id": "any1-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "temel-hak-genel",
+      "soru": "1982 Anayasası'na göre suç ve cezalarla ilgili aşağıdakilerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 551, "pdfSayfa": 534 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 551 örnek soru çözümü ile uyumlu; tüzük/yönetmelik yanlıştır." },
+      "secenekler": [
+        { "metin": "İşlendiği zaman kanunun suç saymadığı fiilden kimse cezalandırılamaz.", "yanilgi": "sinirlama-araci-hatasi" },
+        { "metin": "Ceza ve ceza yerine geçen güvenlik tedbirleri tüzük veya yönetmelikle konulabilir." },
+        { "metin": "Ceza sorumluluğu kişiseldir.", "yanilgi": "sinirlama-araci-hatasi" },
+        { "metin": "Yalnızca sözleşmeden doğan yükümlülüğü yerine getirmeme nedeniyle özgürlük kısıtlanamaz.", "yanilgi": "sinirlama-araci-hatasi" },
+        { "metin": "Suçluluğu hükmen sabit oluncaya kadar kimse suçlu sayılamaz.", "yanilgi": "sinirlama-araci-hatasi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Suç ve ceza ile ceza yerine geçen güvenlik tedbirleri tüzük ya da yönetmelikle değil, **ancak kanunla** konulabilir."
+      ]
+    }
+  ]
+}

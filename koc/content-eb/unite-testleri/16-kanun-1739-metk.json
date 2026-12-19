@@ -1,0 +1,236 @@
+{
+  "id": "ut-kanun-1739-metk",
+  "dersId": "kanun-1739-metk",
+  "ad": "1739 Sayılı Millî Eğitim Temel Kanunu — Ünite Sonu Testi",
+  "aciklama": "Amaç ve 14 temel ilke, örgün/yaygın eğitim yapısı ile öğretmenlik, okul binaları, araç-gereçler ve devletin görev-sorumluluklarını kapsayan 12 soruluk karma ünite testi.",
+  "sorular": [
+    {
+      "id": "ut-1739-1",
+      "konuId": "k1739-amaclar-ve-temel-ilkeler",
+      "altKavram": "esitlik-ve-firsat",
+      "soru": "1739 sayılı Kanun'a göre eğitim kurumlarının dil, ırk, cinsiyet, engellilik ve din ayrımı gözetmeksizin herkese açık olması ve hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaması hangi ilkedir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 582, "pdfSayfa": 563 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 582 Örnek Soru (C)." },
+      "secenekler": [
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Ferdin ve toplumun ihtiyaçları", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Genellik ve eşitlik" },
+        { "metin": "Fırsat ve imkân eşitliği", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Demokrasi eğitimi", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ayrım gözetmeksizin açıklık ve imtiyaz yasağı **Genellik ve eşitlik** ilkesini tanımlar."
+      ]
+    },
+    {
+      "id": "ut-1739-2",
+      "konuId": "k1739-amaclar-ve-temel-ilkeler",
+      "altKavram": "sureklilik-ve-her-yerde",
+      "soru": "'Resmî, özel ve gönüllü her kuruluşun eğitimle ilgili faaliyetleri millî eğitim amaçlarına uygunluğu bakımından MEB denetimine tabidir.' hükmü hangi temel ilke içinde yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 586, "pdfSayfa": 567 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 586 Örnek Soru (D) ile aynı ilke ayrımı." },
+      "secenekler": [
+        { "metin": "Süreklilik", "yanilgi": "sureklilik-heryerde-karisikligi" },
+        { "metin": "Planlılık", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Genellik ve eşitlik", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Her yerde eğitim" },
+        { "metin": "Bilimsellik", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Eğitimin evde, çevrede, işyerinde sürmesi ve tüm kuruluşların eğitim faaliyetlerinin MEB denetimine tabi olması **Her yerde eğitim** ilkesidir."
+      ]
+    },
+    {
+      "id": "ut-1739-3",
+      "konuId": "k1739-amaclar-ve-temel-ilkeler",
+      "altKavram": "bilimsellik-planlilik-karma-kampus",
+      "soru": "1739 sayılı Kanun'a göre okul-aile birlikleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Temel İlkeler Özeti", "basiliSayfa": 19, "pdfSayfa": 15 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 585 okul-aile birliği metniyle doğrulandı (MEVZUAT-CS anahtar sayfası set içinde yok)." },
+      "secenekler": [
+        { "metin": "Aynî ve nakdî bağış kabul edebilir.", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Öğrenci velilerinden her ay düzenli olarak belirlediği tutarda bağış toplar." },
+        { "metin": "Maddi katkı için sosyal ve kültürel etkinlikler ile kampanyalar düzenleyebilir.", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Okul bünyesindeki açık alan, kantin ve salon gibi yerleri işletebilir veya işlettirebilir.", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Gelirleri her türlü vergi, resim ve harçtan muaftır.", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "1739 sayılı Kanun uyarınca öğrenci velileri **hiçbir surette bağış yapmaya zorlanamaz**; düzenli aylık zorunlu bağış toplama yetkisi yoktur."
+      ]
+    },
+    {
+      "id": "ut-1739-4",
+      "konuId": "k1739-amaclar-ve-temel-ilkeler",
+      "altKavram": "ataturk-demokrasi-laiklik",
+      "soru": "Türk dilinin çağdaş bir eğitim ve bilim dili olarak zenginleştirilmesi sürecinde MEB'in işbirliği yaptığı kurum hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 583, "pdfSayfa": 564 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 583 Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "Yükseköğretim Kurulu", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu" },
+        { "metin": "Kültür ve Turizm Bakanlığı", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Millî Eğitim Şûrası", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Devlet Planlama Teşkilatı", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Türk dilinin çağdaş eğitim ve bilim dili hâlinde zenginleştirilmesi için MEB, **Atatürk Kültür, Dil ve Tarih Yüksek Kurumu** ile işbirliği yapar."
+      ]
+    },
+    {
+      "id": "ut-1739-5",
+      "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+      "altKavram": "ilkogretim",
+      "soru": "1739 sayılı Kanun'a göre ilköğretimin son ders yılında (8. sınıf) öğrencilere ortaöğretimdeki okul ve programların hangi mesleklerin yolunu açacağını tanıtıcı rehberlik çalışmaları ne zaman yapılır?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 587, "pdfSayfa": 568 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 587 ilköğretim amaçları metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "İlk ders yılının başında", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "7. sınıfın ilk yarısında", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "8. sınıfın ikinci yarısında" },
+        { "metin": "Lise 1. sınıfın ilk ayında", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "Yaz tatili başında", "yanilgi": "yoneltme-kademe-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Tanıtıcı mesleki rehberlik çalışmaları ilköğretimin son ders yılı olan **8. sınıfın ikinci yarısında** rehberlik servislerince yürütülür."
+      ]
+    },
+    {
+      "id": "ut-1739-6",
+      "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+      "altKavram": "ortaogretim",
+      "soru": "Hangi yükseköğretim kurumlarına hangi ortaöğretim programlarını bitirenlerin nasıl gireceği ve giriş şartları kim tarafından tespit edilir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 588, "pdfSayfa": 569 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 588 ortaöğretim-yöneltme metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "MEB ile işbirliği yaparak Yükseköğretim Kurulu" },
+        { "metin": "Tek başına Millî Eğitim Bakanlığı", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "Cumhurbaşkanlığı", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "İl millî eğitim müdürlükleri", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "Okul-aile birlikleri", "yanilgi": "yoneltme-kademe-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yatay ve dikey geçiş şartlarını MEB düzenler; yükseköğretime giriş şartlarını ise MEB ile işbirliği yaparak **Yükseköğretim Kurulu** tespit eder."
+      ]
+    },
+    {
+      "id": "ut-1739-7",
+      "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+      "altKavram": "yuksekogretim",
+      "soru": "1739 sayılı Kanun'a göre yükseköğretimin asgari süresi ve sayılan yükseköğretim kurum türü sayısı sırasıyla hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 589, "pdfSayfa": 570 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 589 yükseköğretim kapsam ve kuruluş metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "En az 4 yıl – 5 tür", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "En az 2 yıl – 6 tür", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "En az 2 yıl – 7 tür" },
+        { "metin": "En az 3 yıl – 7 tür", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "En az 4 yıl – 7 tür", "yanilgi": "yuksek-yaygin-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yükseköğretim ortaöğretime dayalı **en az 2 yıllık** kurumları kapsar ve **7 kurum türünden** oluşur (üniversite, fakülte, enstitü, yüksekokul, konservatuvar, meslek yüksekokulu, uygulama ve araştırma merkezi)."
+      ]
+    },
+    {
+      "id": "ut-1739-8",
+      "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+      "altKavram": "yaygin-egitim",
+      "soru": "Mesleki ve teknik yaygın eğitim yürüten bakanlıklar ile özerk eğitim kurumları ve resmi-özel işletmeler arasında MEB'ce sağlanacak koordinasyon ve işbirliğinin esasları hangi mevzuatla düzenlenir?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Temel İlkeler Özeti", "basiliSayfa": 11, "pdfSayfa": 7 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 590 yaygın eğitim metni ve KT Q14 anahtarıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "Tebliğ", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Kanun" },
+        { "metin": "Genelge", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Yönetmelik", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Cumhurbaşkanlığı kararnamesi", "yanilgi": "yuksek-yaygin-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Genel yaygın eğitim programlarının düzenlenişi yönetmelikle saptanır; mesleki-teknik yaygın eğitimdeki koordinasyon ve işbirliği esasları ise **kanunla** düzenlenir."
+      ]
+    },
+    {
+      "id": "ut-1739-9",
+      "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+      "altKavram": "ogretmenlik-meslegi",
+      "soru": "1739 sayılı Kanun'a göre öğretmenlik formasyonu veren ve öğretmen yetiştiren MEB'e bağlı 'Eğitim Yüksekokulları' ne ile kurulabilir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 591, "pdfSayfa": 572 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 591 metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "MEB genelgesi ile", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Yükseköğretim Kurulu kararı ile", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Cumhurbaşkanı kararı ile" },
+        { "metin": "İl millî eğitim müdürlüğü onayı ile", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Valilik oluru ile", "yanilgi": "yetki-merci-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "MEB'e bağlı öğretmen yetiştiren Eğitim Yüksekokulları **Cumhurbaşkanı kararı** ile kurulabilir."
+      ]
+    },
+    {
+      "id": "ut-1739-10",
+      "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+      "altKavram": "ogretmen-izinleri",
+      "soru": "İkinci görev olarak okul/kurum yöneticiliği verilenler ile Bakanlık merkez teşkilatı ve il/ilçe millî eğitim müdürlüklerinde görevlendirilen öğretmenlerin yıllık izinleri hangi kanun maddelerine göre kullanılır?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 592, "pdfSayfa": 573 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 592 izin ve tatiller metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "657 sayılı DMK md. 102 ve md. 103/1" },
+        { "metin": "5018 sayılı Kanun md. 46", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "4046 sayılı Özelleştirme Kanunu", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "657 sayılı DMK md. 46", "yanilgi": "izin-sure-karisikligi" },
+        { "metin": "5018 sayılı Kanun md. 102", "yanilgi": "bina-kitap-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Bu görevliler yıllık izinlerini **657 sayılı Devlet Memurları Kanununun 102. maddesi ve 103. maddesinin birinci fıkrası** hükümlerine göre kullanırlar."
+      ]
+    },
+    {
+      "id": "ut-1739-11",
+      "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+      "altKavram": "okul-binalari-tesisleri",
+      "soru": "MEB'e tahsisli Hazine taşınmazlarının satışından elde edilen gelirler genel bütçenin hangi işaretli cetveline gelir kaydedilir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 592, "pdfSayfa": 573 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 592 okul binaları ve tesisleri metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "(A) işaretli cetvel", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "(B) işaretli cetvel" },
+        { "metin": "(C) işaretli cetvel", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "(D) işaretli cetvel", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "(E) işaretli cetvel", "yanilgi": "bina-kitap-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Taşınmaz satış gelirleri genel bütçenin **(B) işaretli cetveline** gelir kaydedilir ve okul yapımı ile onarımında kullanılmak üzere MEB bütçesine ödenek yazılır."
+      ]
+    },
+    {
+      "id": "ut-1739-12",
+      "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+      "altKavram": "gorev-ve-sorumluluk",
+      "soru": "Diğer bakanlıklara bağlı okulların MEB gözetim ve denetimi sonucu uygun ortam ve nitelik taşımadığı belirlenirse denkliklerinin iptaline dair esaslar hangi mevzuatla belirlenir?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Görev ve Sorumluluklar", "soruNo": 10, "basiliSayfa": 78, "pdfSayfa": 74 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS PDF 75 cevap anahtarı (10: C) ile uyumlu (2009 MEB-Müfettişlik)." },
+      "secenekler": [
+        { "metin": "Anayasa", "yanilgi": "mevzuat-turu-karisikligi" },
+        { "metin": "Kanun", "yanilgi": "mevzuat-turu-karisikligi" },
+        { "metin": "Cumhurbaşkanınca çıkarılan bir yönetmelik" },
+        { "metin": "MEB'ce çıkarılan yönetmelik", "yanilgi": "mevzuat-turu-karisikligi" },
+        { "metin": "MEB'ce çıkarılan genelge", "yanilgi": "mevzuat-turu-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Diğer bakanlıklara bağlı okulların denklik iptaline ilişkin esaslar **Cumhurbaşkanınca çıkarılan bir yönetmelik** ile düzenlenir."
+      ]
+    }
+  ]
+}

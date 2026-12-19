@@ -1,0 +1,348 @@
+{
+  "id": "k1739-ogretmenlik-bina-arac-gorevler",
+  "dersId": "kanun-1739-metk",
+  "sira": 3,
+  "ad": "Öğretmenlik Mesleği, Okul Binaları, Araç-Gereçler ve Devletin Görevleri",
+  "onkosullar": ["k1739-orgun-ve-yaygin-egitim-yapisi"],
+  "ozet": "MEB'e bağlı Eğitim Yüksekokulları Cumhurbaşkanı kararıyla kurulur; uzman ve usta öğreticiler örgün, yaygın ve hizmet içi eğitimde geçici veya sürekli görevlendirilebilir.\nÖğretmenler yaz tatilinde aralıksız 2 ay izinli olup rehberlik ve telafi görevlendirmelerinde izinleri 1 aydan az olamaz. Okul binaları MEB'ce planlanır; Hazine taşınmazları 5018 sayılı Kanun md. 46'ya bağlı olmaksızın satılabilir veya 4046 sayılı Kanun'la özelleştirilebilir.\nÖzel kesimce gönderilen ders kitabı taslakları ücret karşılığı incelenir. Yürütme, gözetim ve denetim MEB'e aittir; askerî eğitim kurumlarının dereceleri ve müfredatı MSB ile birlikte belirlenir; diğer bakanlıklara bağlı okulların denklik iptali esasları Cumhurbaşkanınca çıkarılan yönetmelikle düzenlenir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "591-594", "pdfSayfa": "572-575" },
+    { "kod": "KITAP", "basiliSayfa": "598", "pdfSayfa": "579" },
+    { "kod": "KITAP", "basiliSayfa": "601", "pdfSayfa": "582" },
+    { "kod": "MEVZUAT-CS", "basiliSayfa": "78-79", "pdfSayfa": "74-75" }
+  ],
+  "kavramlar": [
+    {
+      "id": "ogretmenlik-meslegi",
+      "ad": "Eğitim Yüksekokulu, Usta Öğreticiler ve Hizmet İçi Yetişme",
+      "tanim": "MEB'e bağlı Eğitim Yüksekokulları Cumhurbaşkanı kararıyla kurulabilir. Uzman ve usta öğreticiler örgün/yaygın eğitimde ve hizmet içi kurs, seminer ve konferanslarda geçici veya sürekli görevlendirilebilir. Öğretmenlerin yaz-akşam okulları, hizmet içi belgeleri, yurt içi-dışı izinleri ve konutları yönetmelik ve bütçe ödenekleriyle düzenlenir.",
+      "karisir": ["ogretmen-izinleri"]
+    },
+    {
+      "id": "ogretmen-izinleri",
+      "ad": "Öğretmenlerin İzin ve Tatilleri",
+      "tanim": "Öğretmenler yaz tatilinde aralıksız 2 ay izinlidir; kalan tatillerde mesleki çalışma yapar. Rehberlik öğretmenleri (tercih/alan/öğrenci tanılama) ve telafi eğitimi nedeniyle (2 haftadan fazla ara verilmesi hâlinde) izni kısaltılan öğretmenlerin izinleri 1 aydan az olamaz. Yöneticilik/merkez-il-ilçe MEM görevlileri 657 sayılı DMK md. 102 ve md. 103/1'e tabidir; müdür ve müdür yardımcıları sıra ile izin kullanır.",
+      "karisir": ["ogretmenlik-meslegi"]
+    },
+    {
+      "id": "okul-binalari-tesisleri",
+      "ad": "Okul Binaları ve Tesisleri",
+      "tanim": "MEB planlar ve yaptırır; bütçeye her yıl ödenek konur ve vatandaş yardımları teşvik edilir. MEB'e tahsisli Hazine taşınmazlarının tahsis kaldırması ve 5018 sayılı Kanun md. 46'ya bağlı olmaksızın satışına (kaynakta) Maliye Bakanı yetkilidir; 4046 sayılı Kanun'la özelleştirme ve genel bütçenin (B) işaretli cetveline gelir kaydı yapılır.",
+      "karisir": ["egitim-arac-gerecleri"]
+    },
+    {
+      "id": "egitim-arac-gerecleri",
+      "ad": "Eğitim Araç-Gereçleri ve Ders Kitaplarının İncelenmesi",
+      "tanim": "Ders kitapları, yardımcı basılı malzemeler ve diğer araç-gereçleri MEB sağlar, geliştirir, standartlaştırır; süre/telif/fiyatını tespit eder. Hazırlama, inceleme ve redaksiyona ücret ödenir; özel kesimce ders kitabı olarak gönderilen eserler ücret karşılığı incelenir. Yarışma ödülleri ve kabul/inceleme esasları MEB yönetmeliğiyle düzenlenir.",
+      "karisir": ["okul-binalari-tesisleri"]
+    },
+    {
+      "id": "gorev-ve-sorumluluk",
+      "ad": "Devletin Eğitim ve Öğretim Alanındaki Görev ve Sorumluluğu",
+      "tanim": "Yürütme, gözetim ve denetim MEB'e aittir. Askerî okullar hariç kanuna aykırı eğitim faaliyeti yasaktır. İlköğretim, lise veya dengi okullar MEB izni olmadan açılamaz; askerî eğitim kurumlarının dereceleri ve müfredatı MSB ile birlikte belirlenir; diğer bakanlıklara bağlı okulların denklik iptali esasları Cumhurbaşkanınca çıkarılan yönetmelikle düzenlenir. Yurt dışı eğitimde askerî öğrenciler hariç MEB sorumludur.",
+      "karisir": ["ogretmenlik-meslegi"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Öğretmenlik Mesleği ve İzin-Tatil Süreleri",
+      "metin": "Kaynak kitapta bu bölümün ana başlığı (*5. Öğretmenlik Mesleği*) dizgide atlanmıştır ve adaylık/kariyer basamaklarına dair hükümler bu baskıda yer almamaktadır. Mevcut metin şu başlıkları kapsar:\n- **Eğitim Yüksekokulu:** MEB'e bağlı ve öğretmenlik formasyonu veren eğitim yüksekokulları **Cumhurbaşkanı kararı** ile kurulabilir.\n- **Uzman ve usta öğreticiler:** Örgün/yaygın kurumlar ile hizmet içi kurs, seminer ve konferanslarda **geçici veya sürekli** görevlendirilebilir; şartlar, görev ve yetkiler yönetmelikle saptanır.\n- **Hizmet içi, yurt içi-dışı yetişme ve konutlar:** Yaz/akşam okullarıyla üst öğrenim; kurs/seminer belgelerinin atama-yükselme-nakillerde değerlendirilmesi ve aylıklı/aylıksız izin yönetmelikle belirlenir. Mahrumiyet bölgeleri öncelikli **öğretmen konutları** okul binalarıyla birlikte planlanır.",
+      "tablo": {
+        "basliklar": ["Personel / Durum", "İzin Süresi / Dayanak"],
+        "satirlar": [
+          ["Öğretmen (olağan)", "Yaz tatilinde aralıksız 2 ay izin; kalan tatilde mesleki çalışma"],
+          ["Rehberlik öğretmeni (tercih, alan seçimi, tanılama)", "İzin/tatilde görevlendirilebilir; izni 1 aydan az olamaz"],
+          ["Salgın/afet/hava koşulları nedeniyle telafi", "Eğitim 2 haftadan fazla yapılamazsa kısaltılabilir; izni 1 aydan az olamaz"],
+          ["İkinci görev yönetici, yüz yüze eğitim olmayan kurum, merkez ve il/ilçe MEM görevlisi", "657 sayılı DMK md. 102 ve md. 103/1 yıllık izin hükümleri"],
+          ["Okul müdürü ve müdür yardımcısı", "Tatil aylarında okul işlerini ayarlamak şartıyla sıra ile"]
+        ]
+      },
+      "uyari": "Bu baskıda öğretmen adaylığı ve kariyer basamaklarına ilişkin ayrı bir hüküm bulunmamaktadır; yalnızca yukarıdaki alt başlıklar kapsanmaktadır."
+    },
+    {
+      "baslik": "Okul Binaları, Tesisler ve Taşınmaz Değerlendirmesi",
+      "metin": "Okul bina ve tesisleri çevrenin ihtiyaçları ve program özelliklerine göre **MEB** tarafından planlanıp yaptırılır; her yıl MEB bütçesine ödenek konur ve vatandaş yardımları teşvik edilir.\n- MEB'e tahsisli Hazine mülkiyetindeki taşınmazların, MEB ile mutabık kalınarak tahsisini kaldırmaya ve **5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 46. maddesine bağlı olmaksızın** satmaya kaynak metne göre **Maliye Bakanı** yetkilidir.\n- MEB'in uygun gördükleri **24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun** uyarınca Özelleştirme İdaresi Başkanlığına bildirilir ve Özelleştirme Yüksek Kurulunca kapsama alınır; giderler düşüldükten sonra gelir Hazineye aktarılır.\n- Taşınmaz satış gelirleri genel bütçenin **(B) işaretli cetveline** gelir kaydedilir; okul yapımı ve onarımı için MEB bütçesine ödenek kaydetmeye kaynakta **Maliye Bakanı** yetkilidir."
+    },
+    {
+      "baslik": "Eğitim Araç ve Gereçleri ile Ders Kitapları",
+      "metin": "Eğitim araç-gereçleri; ders kitapları, öğretmen ve öğrencilere kaynak veya yardımcı basılı malzemeler ve millî eğitimin genel amaçlarına yararlı diğer eserleri kapsar. MEB bunları sağlama, geliştirme, standartlaştırma, kullanılma süresi/telif/fiyat belirleme ve paralı veya parasız sunma görevini; hazırlama-imal-satın alma, komisyon/yarışma veya özel kesimden seçme-tavsiye yollarıyla yürütür.\n- MEB'ce hazırlanacak veya hazırlatılacak kitapların hazırlama, inceleme ve redaksiyonunda görev alanlara **ücret ödenir**.\n- Yarışma ödülünün ödeme usul-esasları ve miktarı **yönetmelikle** belirlenir.\n- Özel kesimce hazırlanan ve ders kitabı olarak okutulmak üzere MEB'e gönderilen eserler **ücret karşılığı** incelenir (ücretsiz değildir!).\n- Kabul, uygunluk süresi, telif, inceleme ücreti, yayınevi kriterleri ve ders kitabı dışı araçların esasları MEB yönetmeliğiyle düzenlenir."
+    },
+    {
+      "baslik": "Eğitim ve Öğretim Alanındaki Görev ve Sorumluluk",
+      "metin": "Devletin bu alandaki görevleri dört alt başlıkta toplanır:",
+      "tablo": {
+        "basliklar": ["Başlık", "Temel Hüküm / Yetkili Merci"],
+        "satirlar": [
+          ["Yürütme, gözetim ve denetim", "Devlet adına MEB sorumludur"],
+          ["Yasaklık", "Askerî maksatlarla açılacak okullar hariç kanuna aykırı eğitim faaliyeti yapılamaz"],
+          ["Okul açma yetkisi", "İlköğretim, lise veya dengi okul MEB izni olmadan açılamaz; derecelerin tayini MEB'e aittir. Askerî eğitim kurumlarının dereceleri ve müfredatı MSB ile birlikte tespit edilir. Diğer bakanlıklara bağlı lise ve dengi okulların program/yönetmelikleri birlikte yapılır, MEB onaylar."],
+          ["Denklik iptali mevzuatı", "Diğer bakanlıklara bağlı okullar MEB denetimindedir; uygun ortam/nitelik taşımayanların denkliği MEB'ce iptal edilir. Esasları Cumhurbaşkanınca çıkarılan yönetmelikle düzenlenir."],
+          ["Yurt dışı eğitim", "Türk vatandaşlarının yurt dışı eğitim, öğrenim ve ihtisas hizmetlerinden (askerî öğrenciler hariç) MEB sorumludur"]
+        ]
+      },
+      "uyari": "Kitabın s. 594 ana metninde '(Askerî liseler dâhil)' ibaresi yer almazken aynı sayfadaki Örnek Soru, s. 598 KT Q17 ve s. 601 Anahtar Notlar'da bu ibare korunmuştur. Çıkmış sorularda (2009, 2010 MEB-Müfettişlik) temel ölçüt, askerî eğitim kurumlarının derecelerinin **yalnız MSB** tarafından değil **MSB ile MEB birlikte** tespit edilmesidir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Salgın hastalık nedeniyle bir ilde eğitim 3 hafta yapılamamış ve telafi ders yılı içinde bitirilememiştir. Yaz tatilinde öğretmenlerin izin durumu nasıl olur?",
+      "adimlar": [
+        "Ara verme **2 haftadan fazla** olduğu ve telafi ders yılı içinde tamamlanamadığı için MEB yaz tatilinde izinleri kısaltabilir.",
+        "Ancak öğretmenlerin yaz tatili izni bu durumda dahi **1 aydan az olamaz**."
+      ],
+      "cevap": "İzin kısaltılabilir, ancak 1 aydan az olamaz."
+    },
+    {
+      "soru": "Diğer bakanlıklara bağlı okullardan uygun eğitim ortamı ve niteliği taşımayanların denkliğinin iptaline ilişkin esaslar hangi mevzuatla düzenlenir?",
+      "adimlar": [
+        "MEB yönetmeliği değil, kanunun özel olarak atıf yaptığı üst yürütme düzenlemesi aranmalıdır.",
+        "1739'a göre bu esaslar **Cumhurbaşkanınca çıkarılan yönetmelik** ile düzenlenir."
+      ],
+      "cevap": "Cumhurbaşkanınca çıkarılan yönetmelik"
+    },
+    {
+      "soru": "Özel kesimce hazırlanan ve ders kitabı olarak okutulmak üzere MEB'e gönderilen eserlerin inceleme ücreti durumu nedir?",
+      "adimlar": [
+        "MEB'in görevlendirdiği hazırlama/inceleme/redaksiyon ekibine ücret ödenir.",
+        "Özel kesimce gönderilen eserler de ücretsiz değil **ücret karşılığı** incelenir."
+      ],
+      "cevap": "Ücret karşılığı incelenir."
+    }
+  ],
+  "ipuclari": [
+    "İstisna iki kez karşımıza çıkar: **Yasaklık**ta *askerî maksatlı okullar hariç*; **Yurt dışı eğitim**de *askerî öğrenciler hariç*.",
+    "**Askerî eğitim kurumları dereceleri** = yalnız MSB değil, **MSB ve MEB birlikte**. **Diğer bakanlık lise/dengi program ve yönetmelikleri** = birlikte yapılır, **MEB onaylar**.",
+    "**Denklik iptali esasları** = MEB yönetmeliği veya Cumhurbaşkanlığı kararnamesi değil, **Cumhurbaşkanınca çıkarılan yönetmelik**.",
+    "Taşınmazlarda **5018 md. 46**'ya bağlı olmaksızın satış, **4046 sayılı Kanun**la özelleştirme ve genel bütçenin **(B) işaretli cetveli** sayısını birlikte hatırla."
+  ],
+  "yanilgilar": [
+    {
+      "id": "yetki-merci-karisikligi",
+      "ad": "Okul açma, askerî kurum derecesi ve Eğitim Yüksekokulu yetkilerini karıştırma",
+      "neden": "MSB, MEB ve Cumhurbaşkanı yetkileri birbirine karıştırılır.",
+      "hatirlatma": "Eğitim Yüksekokulu: Cumhurbaşkanı kararı. Askerî kurum dereceleri: MSB ile MEB birlikte. Diğer bakanlık lise programları: birlikte yapılır, MEB onaylar.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["ogretmenlik-meslegi", "gorev-ve-sorumluluk"]
+    },
+    {
+      "id": "mevzuat-turu-karisikligi",
+      "ad": "Denklik iptali ve diğer yönetmelik türlerini karıştırma",
+      "neden": "Cumhurbaşkanınca çıkarılan yönetmelik yerine MEB yönetmeliği, CB kararnamesi veya kanun seçilir.",
+      "hatirlatma": "Denklik iptali esasları Cumhurbaşkanınca çıkarılan yönetmelikle; kitap kabul/inceleme ve usta öğretici esasları MEB yönetmeliğiyle düzenlenir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["gorev-ve-sorumluluk", "egitim-arac-gerecleri"]
+    },
+    {
+      "id": "izin-sure-karisikligi",
+      "ad": "Öğretmen izin sürelerini ve 657 atfını karıştırma",
+      "neden": "2 ay, 1 ay ve 2 hafta eşikleri ile kimlerin 657'ye tabi olduğu karışır.",
+      "hatirlatma": "Olağan yaz izni aralıksız 2 ay; rehberlik veya 2 haftadan fazla ara vermeli telafi durumunda en az 1 ay. İkinci görev yönetici ve MEM görevlileri 657 md. 102 ve md. 103/1'e tabidir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["ogretmen-izinleri"]
+    },
+    {
+      "id": "bina-kitap-karisikligi",
+      "ad": "Ders kitabı inceleme ücreti ile taşınmaz kanun atıflarını karıştırma",
+      "neden": "'Ücretsiz incelenir' ifadesi doğru sanılır; 5018 ve 4046 sayılı kanunların rolleri karışır.",
+      "hatirlatma": "Özel kesim kitapları ücret karşılığı incelenir. 5018 md. 46'ya bağlı olmaksızın satış, 4046 sayılı Kanun'la özelleştirme, (B) işaretli cetvele gelir kaydı yapılır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["okul-binalari-tesisleri", "egitim-arac-gerecleri"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "k1739c-al-1",
+      "rol": "alistirma",
+      "altKavram": "ogretmenlik-meslegi",
+      "siralamaSabit": true,
+      "soru": "I. Geçici veya sürekli olarak görevlendirilebilirler.\nII. Örgün ve yaygın eğitim kurumlarında görevlendirilebilirler.\nIII. Hizmet içi eğitim kurslarında görev alabilirler.\nUzman ve usta öğreticilerle ilgili yukarıdaki bilgilerden hangileri doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 591, "pdfSayfa": 572 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 591 Örnek Soru (C)." },
+      "secenekler": [
+        { "metin": "Yalnız I", "yanilgi": "izin-sure-karisikligi" },
+        { "metin": "I ve II", "yanilgi": "izin-sure-karisikligi" },
+        { "metin": "I, II ve III" },
+        { "metin": "I ve III", "yanilgi": "izin-sure-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "izin-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Uzman ve usta öğreticiler örgün ve yaygın eğitim kurumları ile hizmet içi kurs, seminer ve konferanslarda geçici veya sürekli görevlendirilebilir; **üç ifade de** doğrudur."
+      ]
+    },
+    {
+      "id": "k1739c-al-2",
+      "rol": "alistirma",
+      "altKavram": "egitim-arac-gerecleri",
+      "soru": "1739 sayılı Kanun'a göre okullarda okutulacak kitapların tespiti ve ücret ödenmesiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 593, "pdfSayfa": 574 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 593 Örnek Soru (B)." },
+      "secenekler": [
+        { "metin": "Ders kitabı yarışmalarında derece alanların ödül usul-esasları ve miktarı yönetmelikle belirlenir.", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "Özel kesimce ders kitabı olarak okutulmak üzere MEB'e gönderilen eserler ücretsiz incelenir." },
+        { "metin": "MEB'ce hazırlanan veya hazırlatılan kitapların hazırlama, inceleme ve redaksiyon ekibine ücret ödenir.", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "Ders kitabı dışındaki araçların kullanımı ve hangilerinden inceleme ücreti alınacağı yönetmelikle belirlenir.", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "Ders kitaplarının inceleme işlemleri ve alınacak ücret miktarı MEB yönetmeliğiyle düzenlenir.", "yanilgi": "mevzuat-turu-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Özel kesimce hazırlanan ve okullarda ders kitabı olarak okutulmak üzere MEB'e gönderilen eserler ücretsiz değil **ücret karşılığı** incelenir."
+      ]
+    },
+    {
+      "id": "k1739c-al-3",
+      "rol": "alistirma",
+      "altKavram": "gorev-ve-sorumluluk",
+      "soru": "'Askerî maksatlarla açılacak okullar hariç, bu kanun hükümlerine aykırı hiçbir eğitim faaliyetinde bulunulamaz.' hükmü hangi görev ve sorumluluk başlığında yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 594, "pdfSayfa": 575 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 594 Örnek Soru (D)." },
+      "secenekler": [
+        { "metin": "Yürütme", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Gözetim ve denetim", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Okul açma yetkisi", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Yasaklık" },
+        { "metin": "Yurt dışı eğitim", "yanilgi": "yetki-merci-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Askerî okullar istisnası dışında kanuna aykırı eğitim faaliyetini yasaklayan hüküm **Yasaklık** başlığı altındadır."
+      ]
+    },
+    {
+      "id": "k1739c-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "gorev-ve-sorumluluk",
+      "siralamaSabit": true,
+      "soru": "I. Türkiye'de ilköğretim okulu, lise veya dengi okullar MEB izni olmaksızın açılamaz.\nII. MEB veya diğer bir bakanlıkça açılan okullar (askerî liseler dâhil) ile özel okulların derecelerinin tayini MEB'e aittir.\nIII. Askerî eğitim kurumlarının dereceleri yalnız Millî Savunma Bakanlığı tarafından tespit edilir.\n'Okul açma yetkisi'yle ilgili yukarıdakilerden hangileri doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 17, "basiliSayfa": 598, "pdfSayfa": 579 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (E: I ve II) ile uyumlu; II. öncülde 'askerî liseler dâhil' eski ifadesi korunmuştur." },
+      "secenekler": [
+        { "metin": "Yalnız I", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "I, II ve III", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "I ve II" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "İlk iki öncül kaynak anahtarına göre doğru kabul edilir.",
+        "Üçüncü öncül yanlıştır; askerî eğitim kurumlarının dereceleri ve müfredatı MSB ile **MEB birlikte** tespit eder."
+      ]
+    },
+    {
+      "id": "k1739c-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "gorev-ve-sorumluluk",
+      "soru": "Diğer bakanlıklara bağlı okullardan uygun eğitim ortamı ve niteliği taşımayanların denkliği MEB'ce iptal edilir. Bu işleme ilişkin esaslar hangi mevzuatla düzenlenir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 18, "basiliSayfa": 598, "pdfSayfa": 579 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yönerge", "yanilgi": "mevzuat-turu-karisikligi" },
+        { "metin": "Cumhurbaşkanlığı kararnamesi", "yanilgi": "mevzuat-turu-karisikligi" },
+        { "metin": "Cumhurbaşkanınca çıkarılan yönetmelik" },
+        { "metin": "Millî Eğitim Bakanlığınca çıkarılan yönetmelik", "yanilgi": "mevzuat-turu-karisikligi" },
+        { "metin": "Kanun", "yanilgi": "mevzuat-turu-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Diğer bakanlıklara bağlı okulların denklik iptaline ait esaslar **Cumhurbaşkanınca çıkarılan yönetmelik** ile düzenlenir."
+      ]
+    },
+    {
+      "id": "k1739c-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "gorev-ve-sorumluluk",
+      "soru": "1739 sayılı Kanun'da 'okul açma yetkisi' kapsamında askerî eğitim kurumlarının dereceleri hangi iki merci tarafından birlikte tespit edilir?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Görev ve Sorumluluklar", "soruNo": 9, "basiliSayfa": 78, "pdfSayfa": 74 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS PDF 75 cevap anahtarı (9: B) ile uyumlu (2010 MEB-Müfettişlik)." },
+      "secenekler": [
+        { "metin": "Millî Savunma Bakanlığı – Cumhurbaşkanlığı", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Millî Savunma Bakanlığı – Millî Eğitim Bakanlığı" },
+        { "metin": "Genelkurmay Başkanlığı – Millî Eğitim Bakanlığı", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Genelkurmay Başkanlığı – Millî Savunma Bakanlığı", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Genelkurmay Başkanlığı – Cumhurbaşkanlığı", "yanilgi": "yetki-merci-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Askerî eğitim kurumlarının dereceleri ve müfredatı **Millî Savunma Bakanlığı ile Millî Eğitim Bakanlığı** tarafından birlikte belirlenir."
+      ]
+    },
+    {
+      "id": "k1739c-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "gorev-ve-sorumluluk",
+      "soru": "1739 sayılı Kanun'un 'okul açma yetkisi' hükümlerine göre aşağıdakilerden hangisi yanlıştır?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Görev ve Sorumluluklar", "soruNo": 11, "basiliSayfa": 79, "pdfSayfa": 75 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS PDF 75 cevap anahtarı (11: A) ile uyumlu (2009 MEB-Müfettişlik)." },
+      "secenekler": [
+        { "metin": "Askerî eğitim kurumlarının dereceleri Millî Savunma Bakanlığı tarafından tespit edilir." },
+        { "metin": "Türkiye'de ilköğretim okulu, lise veya dengi okullar MEB izni olmaksızın açılamaz.", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Diğer bakanlıklara bağlı lise ve dengi okulların program-yönetmelikleri birlikte yapılır ve MEB'ce onanır.", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Diğer bakanlıklara bağlı okullar MEB gözetim ve denetimine tabidir.", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "MEB veya diğer bakanlıkça açılan okullar ile özel okulların derecelerinin tayini MEB'e aittir.", "yanilgi": "yetki-merci-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Askerî eğitim kurumlarının dereceleri yalnız Millî Savunma Bakanlığınca değil, **MEB ile birlikte** tespit edilir."
+      ]
+    },
+    {
+      "id": "k1739c-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "ogretmen-izinleri",
+      "soru": "Salgın hastalık nedeniyle eğitim 2 haftadan fazla yapılamayıp telafi ders yılı içinde bitirilemediğinde ya da rehberlik öğretmenleri tercih döneminde görevlendirildiğinde, öğretmenlerin izin süresi aşağıdakilerden hangisinden az olamaz?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 592, "pdfSayfa": 573 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 592 öğretmenlerin izin ve tatilleri metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "15 gün", "yanilgi": "izin-sure-karisikligi" },
+        { "metin": "20 gün", "yanilgi": "izin-sure-karisikligi" },
+        { "metin": "1 ay" },
+        { "metin": "2 ay", "yanilgi": "izin-sure-karisikligi" },
+        { "metin": "6 hafta", "yanilgi": "izin-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Olağan yaz tatili izni aralıksız **2 ay**dır; rehberlik görevlendirmesi veya 2 haftadan fazla kesinti sonrası yaz telafisi hâlinde izinler **1 aydan az olamaz**."
+      ]
+    },
+    {
+      "id": "k1739c-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "okul-binalari-tesisleri",
+      "soru": "1739 sayılı Kanun'a göre MEB'e tahsisli Hazine taşınmazlarının satışında bağlı olunmayan kanun maddesi ile özelleştirme işlemlerinde uygulanan kanun numarası sırasıyla hangileridir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 592, "pdfSayfa": 573 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 592 okul binaları ve tesisleri metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "657 sayılı Kanun md. 102 – 5018 sayılı Kanun", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "5018 sayılı Kanun md. 46 – 4046 sayılı Kanun" },
+        { "metin": "4046 sayılı Kanun md. 46 – 657 sayılı Kanun", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "5018 sayılı Kanun md. 103 – 1739 sayılı Kanun", "yanilgi": "bina-kitap-karisikligi" },
+        { "metin": "657 sayılı Kanun md. 46 – 4046 sayılı Kanun", "yanilgi": "bina-kitap-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "MEB'e tahsisli Hazine taşınmazları **5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 46. maddesine** bağlı olmaksızın satılabilir.",
+        "Özelleştirme işlemleri ise **24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun** uyarınca yürütülür."
+      ]
+    },
+    {
+      "id": "k1739c-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "gorev-ve-sorumluluk",
+      "soru": "Türk vatandaşlarının yurt dışında eğitim, öğrenim ve ihtisas görmeleriyle ilgili devlet hizmetlerinin düzenlenmesinden aşağıdakilerden hangisi hariç olmak üzere MEB sorumludur?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Özeti", "basiliSayfa": 594, "pdfSayfa": 575 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 594 yurt dışı eğitim metniyle doğrulandı." },
+      "secenekler": [
+        { "metin": "Tıp ihtisası öğrencileri", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Öğretmen adayları", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Lisansüstü burslular", "yanilgi": "yetki-merci-karisikligi" },
+        { "metin": "Askerî öğrenciler" },
+        { "metin": "Güzel sanatlar öğrencileri", "yanilgi": "yetki-merci-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Yurt dışındaki eğitim, öğrenim ve ihtisas hizmetlerinin düzenlenmesinde **askerî öğrenciler hariç** Millî Eğitim Bakanlığı sorumludur."
+      ]
+    }
+  ]
+}

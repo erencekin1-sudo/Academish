@@ -76,5 +76,35 @@
     "ad": "Eğitim ve Öğretimde Etik",
     "sira": 13,
     "aciklama": "Etik-ahlak ayrımı, etik kuramlar, öğretmenlik meslek etiği ve okul yönetiminde etik."
+  },
+  {
+    "id": "turk-milli-egitim-sistemi",
+    "ad": "Türk Millî Eğitim Sistemi",
+    "sira": 14,
+    "aciklama": "Türk millî eğitim sisteminin genel yapısı, örgütlenmesi, merkez-taşra-yurt dışı teşkilatı."
+  },
+  {
+    "id": "tc-anayasasi",
+    "ad": "T.C. Anayasası",
+    "sira": 15,
+    "aciklama": "Genel esaslar, temel hak ve ödevler, yasama (TBMM), yürütme (Cumhurbaşkanı-idare), yargı ve anayasa değişikliği."
+  },
+  {
+    "id": "kanun-1739-metk",
+    "ad": "1739 Sayılı Millî Eğitim Temel Kanunu",
+    "sira": 16,
+    "aciklama": "Genel amaçlar, temel ilkeler, örgün-yaygın eğitim yapısı, öğretmenlik, bina-araç ve görevler."
+  },
+  {
+    "id": "kanun-222-ilkogretim",
+    "ad": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+    "sira": 17,
+    "aciklama": "İlköğretim kurumları, görevliler, mecburi çağ, devam-cezalar, arsa-arazi ve gelirler."
+  },
+  {
+    "id": "kanun-7528-omk",
+    "ad": "7528 Sayılı Öğretmenlik Mesleği Kanunu",
+    "sira": 18,
+    "aciklama": "Kapsam, hak-ödev ve kariyer basamakları, atama-disiplin-görevden alınma ve Millî Eğitim Akademisi."
   }
 ]

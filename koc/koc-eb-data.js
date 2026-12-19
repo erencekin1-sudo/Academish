@@ -78,6 +78,36 @@ window.AGS_KOC_EB_DATA = {
       "ad": "Eğitim ve Öğretimde Etik",
       "sira": 13,
       "aciklama": "Etik-ahlak ayrımı, etik kuramlar, öğretmenlik meslek etiği ve okul yönetiminde etik."
+    },
+    {
+      "id": "turk-milli-egitim-sistemi",
+      "ad": "Türk Millî Eğitim Sistemi",
+      "sira": 14,
+      "aciklama": "Türk millî eğitim sisteminin genel yapısı, örgütlenmesi, merkez-taşra-yurt dışı teşkilatı."
+    },
+    {
+      "id": "tc-anayasasi",
+      "ad": "T.C. Anayasası",
+      "sira": 15,
+      "aciklama": "Genel esaslar, temel hak ve ödevler, yasama (TBMM), yürütme (Cumhurbaşkanı-idare), yargı ve anayasa değişikliği."
+    },
+    {
+      "id": "kanun-1739-metk",
+      "ad": "1739 Sayılı Millî Eğitim Temel Kanunu",
+      "sira": 16,
+      "aciklama": "Genel amaçlar, temel ilkeler, örgün-yaygın eğitim yapısı, öğretmenlik, bina-araç ve görevler."
+    },
+    {
+      "id": "kanun-222-ilkogretim",
+      "ad": "222 Sayılı İlköğretim ve Eğitim Kanunu",
+      "sira": 17,
+      "aciklama": "İlköğretim kurumları, görevliler, mecburi çağ, devam-cezalar, arsa-arazi ve gelirler."
+    },
+    {
+      "id": "kanun-7528-omk",
+      "ad": "7528 Sayılı Öğretmenlik Mesleği Kanunu",
+      "sira": 18,
+      "aciklama": "Kapsam, hak-ödev ve kariyer basamakları, atama-disiplin-görevden alınma ve Millî Eğitim Akademisi."
     }
   ],
   "konular": [
@@ -11190,6 +11220,6148 @@ window.AGS_KOC_EB_DATA = {
           "dogru": 0,
           "cozum": [
             "Başarısızlığa egoyu koruyacak mantıklı kılıf ve bahaneler üretme **mantığa bürüme (akılcılaştırma)**dır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1739-amaclar-ve-temel-ilkeler",
+      "dersId": "kanun-1739-metk",
+      "sira": 1,
+      "ad": "1739 Sayılı Kanun: Kapsam, Amaçlar ve 14 Temel İlke",
+      "onkosullar": [],
+      "ozet": "1739 sayılı Millî Eğitim Temel Kanunu; Türk millî eğitiminin amaç ve ilkelerini, sistemin genel yapısını, öğretmenlik mesleğini, okul bina-tesislerini, eğitim araç-gereçlerini ve devletin eğitim alanındaki görev ve sorumluluğunu bir bütün olarak düzenler.\nGenel amaçlar yurttaşlık/değerler, dengeli kişilik/bilimsel düşünce ve mesleğe hazırlama olmak üzere üç boyutta toplanır; özel amaçlar bunlara ve 14 temel ilkeye uygun belirlenir.\nTemel ilkeler a'dan m'ye (ç dâhil) 14 başlıkta sıralanır. Sınavlarda en sık Genellik ve eşitlik, Fırsat ve imkân eşitliği, Eğitim hakkı, Yöneltme, Süreklilik, Demokrasi eğitimi, Laiklik, Bilimsellik, Planlılık ve Okul-aile işbirliği birbirinden ayırt edilir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "581-586",
+          "pdfSayfa": "562-567"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "595-599",
+          "pdfSayfa": "576-580"
+        },
+        {
+          "kod": "MEVZUAT-CS",
+          "basiliSayfa": "7-20",
+          "pdfSayfa": "3-16"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "kapsam-ve-amaclar",
+          "ad": "Kapsam, Genel Amaçlar ve Özel Amaçlar",
+          "tanim": "1739 sayılı Kanun eğitim sisteminin temel hükümlerini altı başlıkta birleştirir. Genel amaçlar bütün fertleri değerlerine bağlı yurttaş, dengeli/bilimsel düşünen birey ve meslek sahibi üretken kişi olarak yetiştirir; özel amaçlar her kurum türü için genel amaçlara ve temel ilkelere uygun saptanır.",
+          "karisir": [
+            "esitlik-ve-firsat"
+          ]
+        },
+        {
+          "id": "esitlik-ve-firsat",
+          "ad": "Genellik ve Eşitlik – Fırsat ve İmkân Eşitliği",
+          "tanim": "Genellik ve eşitlik ayrımcılığı ve imtiyazı yasaklar (dil, ırk, cinsiyet, engellilik, din; kişi, aile, zümre, sınıf). Fırsat ve imkân eşitliği ise dezavantajları dengelemek için aktif destek sağlar: kadın-erkek eşitliği, parasız yatılılık/burs/kredi ve özel eğitime veya korunmaya muhtaç çocuklara özel tedbirler.",
+          "karisir": [
+            "yoneltme-ve-egitim-hakki"
+          ]
+        },
+        {
+          "id": "yoneltme-ve-egitim-hakki",
+          "ad": "Yöneltme ve Eğitim Hakkı",
+          "tanim": "Eğitim hakkı, ilköğretimi her Türk vatandaşının hakkı sayar ve sonraki kademelerden ilgi, istidat ve kabiliyet ölçüsünde yararlanmayı düzenler. Yöneltme ise fertlerin ilgi-istidat-kabiliyetine göre program/okullara yönlendirilmesini, ortaöğretime hazırlık sınıfları konulabilmesini ve rehberlik ile objektif ölçmenin kullanılmasını kapsar.",
+          "karisir": [
+            "esitlik-ve-firsat",
+            "sureklilik-ve-her-yerde"
+          ]
+        },
+        {
+          "id": "sureklilik-ve-her-yerde",
+          "ad": "Süreklilik ve Her Yerde Eğitim",
+          "tanim": "Süreklilik genel ve mesleki eğitimin hayat boyunca devamını ve yetişkinlerin sürekli eğitimini vurgular. Her yerde eğitim ise eğitimin mekânını genişletir: evde, çevrede, işyerlerinde ve her fırsatta eğitim yapılır; resmi, özel ve gönüllü kuruluşların eğitim faaliyetleri MEB denetimindedir.",
+          "karisir": [
+            "yoneltme-ve-egitim-hakki"
+          ]
+        },
+        {
+          "id": "ataturk-demokrasi-laiklik",
+          "ad": "Atatürk Milliyetçiliği, Demokrasi Eğitimi ve Laiklik",
+          "tanim": "Atatürk inkılap-ilkeleri ve milliyetçiliği tüm programların temelidir; Türk dilinin geliştirilmesinde Atatürk Kültür, Dil ve Tarih Yüksek Kurulu ile işbirliği yapılır. Demokrasi eğitimi demokrasi bilinci ve yurt yönetimi sorumluluğu kazandırır, siyasi-ideolojik telkini yasaklar. Laiklik gereği din kültürü ve ahlak öğretimi ilköğretim ile lise ve dengi okullarda zorunlu derslerdendir.",
+          "karisir": [
+            "bilimsellik-planlilik-karma-kampus"
+          ]
+        },
+        {
+          "id": "bilimsellik-planlilik-karma-kampus",
+          "ad": "Bilimsellik, Planlılık, Karma Eğitim ve Kampüs–Okul-Aile İşbirliği",
+          "tanim": "Bilimsellik program, metot ve araçların bilimsel/teknolojik yeniliklerle geliştirilmesini sağlar. Planlılık eğitim-insangücü-istihdam dengesi, mesleki-teknik eğitim ağırlığı, kanunla meslek kademeleri ve optimal büyüklük standartlarını içerir. Karma eğitim esastır (zorunluluk hâlinde ayrı okul olabilir). Eğitim kampüsleri ve okul-aile birlikleri ortak işbirliği ve mali muafiyet esaslarını düzenler.",
+          "karisir": [
+            "ataturk-demokrasi-laiklik"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Kanunun Kapsamı ve Amaçlar Çerçevesi",
+          "metin": "1739 sayılı Millî Eğitim Temel Kanunu; Türk millî eğitiminin amaç ve ilkelerini, sistemin genel yapısını, öğretmenlik mesleğini, okul bina ve tesislerini, eğitim araç-gereçlerini ve devletin eğitim-öğretim alanındaki görev ve sorumluluklarını bir sistem bütünlüğü içinde kapsar.\n**Genel amaçlar** bütün fertler için üç kademeli bir yetiştirme hedefi çizer: (1) Atatürk inkılap ve ilkeleri ile demokratik, laik ve sosyal hukuk devletine bağlı, millî-ahlaki-manevi değerleri koruyan yurttaş; (2) beden-zihin-ahlak-ruh-duygu dengesine, bilimsel düşünme gücüne ve geniş dünya görüşüne sahip birey; (3) ilgi, istidat ve kabiliyetleri doğrultusunda hayata ve bir mesleğe hazırlanmış üretken kişi. Nihai hedef toplumun refahı, kalkınma ve Türk Milletini çağdaş uygarlığın seçkin ortağı yapmaktır. **Özel amaçlar** ise her derece ve türdeki eğitim kurumunun amaçlarını bu genel çerçeveye ve 14 temel ilkeye uyumlu biçimde belirler.",
+          "uyari": "İncelenen kaynak kitapta ve çıkmış soru seçkisinde 1739 sayılı Kanun'un kendi madde numaraları verilmemektedir; sorularda da doğrudan ilke ve hüküm adları ölçülür."
+        },
+        {
+          "baslik": "Eşitlik, Fırsat, Eğitim Hakkı ve Yöneltme İlkeleri",
+          "metin": "Türk millî eğitiminin ilk 5 ilkesi en çok karşılaştırma ve ayırma sorusuna konu olan gruptur. Özellikle **Genellik ve eşitlik** ile **Fırsat ve imkân eşitliği**, **Eğitim hakkı** ile **Yöneltme** arasındaki anahtar sözcükleri ayırmak belirleyicidir.",
+          "tablo": {
+            "basliklar": [
+              "İlke",
+              "Ayırt Edici Anahtar",
+              "Tipik Hüküm"
+            ],
+            "satirlar": [
+              [
+                "a. Genellik ve eşitlik",
+                "Ayrım yok, imtiyaz yok",
+                "Dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmez; kişi, aile, zümre, sınıfa imtiyaz tanınamaz"
+              ],
+              [
+                "b. Ferdin ve toplumun ihtiyaçları",
+                "İstek/kabiliyet + toplum ihtiyacı",
+                "Millî eğitim hizmeti vatandaşların istek-kabiliyetleri ve toplumun ihtiyaçlarına göre düzenlenir"
+              ],
+              [
+                "c. Yöneltme",
+                "Hazırlık sınıfı, rehberlik, objektif ölçme",
+                "İlgi-istidat-kabiliyete göre program/okullara yönlendirme; ortaöğretime hazırlık sınıfı konulabilir"
+              ],
+              [
+                "ç. Eğitim hakkı",
+                "İlköğretim her vatandaşın hakkı",
+                "İlköğretim hakkı; sonraki kademelerden ilgi, istidat ve kabiliyet ölçüsünde yararlanma"
+              ],
+              [
+                "d. Fırsat ve imkân eşitliği",
+                "Burs, kredi, parasız yatılılık, özel tedbir",
+                "Kadın-erkek eşitliği; yoksul başarılılara en yüksek kademeye dek yardım; özel eğitime/korunmaya muhtaç çocuklara özel tedbir"
+              ]
+            ]
+          },
+          "ornek": "'İlköğretim sonrası okullardan ilgi, istidat ve kabiliyet ölçüsünde yararlanma' cümlesi **Eğitim hakkı**na; 'burs, kredi ve parasız yatılılık' veya 'özel eğitime muhtaç çocuklara özel tedbir' ifadesi **Fırsat ve imkân eşitliği**ne aittir."
+        },
+        {
+          "baslik": "Süreklilik, Atatürk Milliyetçiliği, Demokrasi Eğitimi ve Laiklik",
+          "metin": "Bu dört ilke eğitimin zaman boyutunu ve temel anayasal değer eksenini kurar. **Süreklilik** hayat boyu eğitim ve yetişkin eğitimiyle öne çıkar; **Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği** programların temelini ve Türk dilinin korunup geliştirilmesini (Atatürk Kültür, Dil ve Tarih Yüksek Kurulu + MEB işbirliği) düzenler.",
+          "tablo": {
+            "basliklar": [
+              "İlke",
+              "Öne Çıkan Hüküm"
+            ],
+            "satirlar": [
+              [
+                "e. Süreklilik",
+                "Genel ve mesleki eğitim hayat boyu sürer; yetişkinlerin sürekli eğitimi de eğitim görevidir"
+              ],
+              [
+                "f. Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği",
+                "Her kademe programında temel alınır; millî kültür evrensel kültür içinde korunur; Türk dilinin bilim dili olması için AKDTYK ile işbirliği"
+              ],
+              [
+                "g. Demokrasi eğitimi",
+                "Demokrasi bilinci, yurt yönetimi anlayışı, sorumluluk ve manevi değerlere saygı; Atatürk milliyetçiliğine aykırı siyasi-ideolojik telkin ve günlük siyasi tartışma yasağı"
+              ],
+              [
+                "h. Laiklik",
+                "Laiklik esastır; din kültürü ve ahlak öğretimi ilköğretim okulları ile lise ve dengi okullarda zorunlu dersler arasındadır"
+              ]
+            ]
+          },
+          "uyari": "**Din kültürü ve ahlak öğretiminin zorunlu olması** sınavlarda sıkça 'Demokrasi eğitimi' sanılır; kanunda doğrudan **Laiklik** ilkesi altında düzenlenir. **Manevi değerlere saygı** ise **Demokrasi eğitimi** başlığındadır."
+        },
+        {
+          "baslik": "Bilimsellik, Planlılık ve Karma Eğitim",
+          "metin": "Eğitimin yöntem, kalkınma ve cinsiyet düzeni boyutları üç ilkede toplanır. **Planlılık**, eğitim–insangücü–istihdam dengesi ile mesleki-teknik eğitimi ve bina/donatım standartlarını birleştirir.",
+          "tablo": {
+            "basliklar": [
+              "İlke",
+              "Ayırt Edici Hükümler"
+            ],
+            "satirlar": [
+              [
+                "i. Bilimsellik",
+                "Program, metot ve araçların bilimsel/teknolojik yeniliklerle geliştirilmesi; araştırma-değerlendirmeye dayalı verimlilik; bilgi-teknoloji üreten kurumların donatılıp teşvik edilmesi"
+              ],
+              [
+                "j. Planlılık",
+                "Kalkınma hedefleri, eğitim-insangücü-istihdam ilişkisi, sanayi/tarımda modernleşme, mesleki-teknik eğitime ağırlık; meslek kademelerinin kanunla tespiti; yer/personel/bina/optimal büyüklük standartları"
+              ],
+              [
+                "k. Karma eğitim",
+                "Kız ve erkek karma eğitim esastır; eğitimin türü, imkân ve zorunluluklara göre bazı okullar yalnız kız veya yalnız erkek öğrencilere ayrılabilir"
+              ]
+            ]
+          },
+          "uyari": "Kaynak kitabın `i. Bilimsellik` madde listesinde *'bilgi ve teknoloji üretmekle görevli kurumların donatılıp desteklenmesi'* cümlesi yer almasa da hemen altındaki Örnek Soru ve çıkmış soru seçkisindeki Şube Müdürlüğü sorusu bu cümleyi **Bilimsellik** olarak doğrulamaktadır."
+        },
+        {
+          "baslik": "Eğitim Kampüsleri, Okul-Aile İşbirliği ve Her Yerde Eğitim",
+          "metin": "Son iki ilke okulun çevresi, ailesi ve toplumla bütünleşmesini düzenler. **Eğitim kampüsleri** aynı alanda birden çok örgün/yaygın eğitim kurumunu ortak yönetimde buluşturur; ortak alan, kantin ve salon gelirleri kampüsün ortak giderlerinde harcanır.\n**Okul-aile birlikleri**, okul ve maddi imkândan yoksun öğrencilerin zorunlu ihtiyaçları için aynî-nakdî bağış kabul edebilir, sosyal-kültürel etkinlik/kampanya düzenleyebilir, kantin/açık alan/salon işletebilir veya işlettirebilir. **Veliler hiçbir surette bağışa zorlanamaz.** Birlik gelirleri her türlü **vergi, resim ve harçtan muaftır**. Çıkmış sorularda birliklerin *kamu tüzel kişiliğine sahip olduğu*, *yönetmelik çıkarabildiği* veya *velilerden düzenli aylık aidat toplayabildiği* iddiaları yanlıştır.\n**Her yerde eğitim** gereği amaçlar yalnız okulda değil evde, çevrede ve işyerlerinde de gerçekleştirilir; resmi, özel ve gönüllü her kuruluşun eğitim faaliyeti millî eğitim amaçlarına uygunluk yönünden **MEB denetimine** tabidir.",
+          "uyari": "Kaynak kitap (eski metin) kampüs ve okul-aile birliği yönetmeliğini **Maliye Bakanlığı ve MEB** müşterek yönetmeliği olarak yazar; 2018 çıkmış sorusunda (MEVZUAT-CS) güncel bakanlık adı **Hazine ve Maliye Bakanlığı ve MEB** olarak geçmektedir."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Üç ayrı cümle veriliyor: (1) Hiçbir zümreye imtiyaz tanınamaz, (2) Yoksul başarılı öğrencilere burs ve kredi verilir, (3) Eğitim hayat boyu sürer. Bu hükümler sırasıyla hangi temel ilkelere aittir?",
+          "adimlar": [
+            "İmtiyaz yasağı doğrudan **Genellik ve eşitlik** ilkesinin özüdür.",
+            "Maddi yetersizliği dengeleyen burs, kredi ve parasız yatılılık **Fırsat ve imkân eşitliği**dir.",
+            "Hayat boyu süren genel ve mesleki eğitim ise **Süreklilik**tir."
+          ],
+          "cevap": "Genellik ve eşitlik – Fırsat ve imkân eşitliği – Süreklilik"
+        },
+        {
+          "soru": "Bir kurumda meslek kademeleri ve bunların unvan, yetki ve sorumluluklarının kanunla tespit edilmesi hangi ilke kapsamındadır?",
+          "adimlar": [
+            "Cümle mesleki ve teknik eğitim kurumlarının kuruluş ve programlarının meslek kademelerine göre düzenlenmesine işaret eder.",
+            "Eğitim–insangücü–istihdam ilişkisi, meslek kademeleri ve optimal büyüklük standartları **Planlılık** ilkesindedir."
+          ],
+          "cevap": "Planlılık"
+        },
+        {
+          "soru": "'Ortaöğretime hazırlık sınıfı konulabilir' ifadesi ile 'İlköğretim sonrası kurumlardan ilgi ve kabiliyet ölçüsünde yararlanılır' ifadesini ayırt edin.",
+          "adimlar": [
+            "Hazırlık sınıfları öğrencinin programa ve okula doğru yönlendirilmesi için açılır → **Yöneltme**.",
+            "Vatandaşın hangi kademeden ne ölçüde yararlanacağını belirleyen ifade → **Eğitim hakkı**."
+          ],
+          "cevap": "İlk ifade Yöneltme, ikinci ifade Eğitim hakkıdır."
+        }
+      ],
+      "ipuclari": [
+        "**'Kariyer'** veya **'liyakat'** 1739 sayılı Kanun'un 14 temel ilkesinden biri değildir; çıkmış sorularda güçlü çeldirici olarak kullanılır.",
+        "**Zaman = Süreklilik**, **Mekân = Her yerde eğitim**: 'hayat boyunca / yetişkin' görürsen Süreklilik, 'evde, çevrede, işyerlerinde / gönüllü kuruluş denetimi' görürsen Her yerde eğitim seç.",
+        "**Yasak = Genellik ve eşitlik**, **Destek = Fırsat ve imkân eşitliği**: 'ayrım/imtiyaz yok' Genellik ve eşitlik; 'burs, kredi, parasız yatılılık, özel eğitime muhtaç çocuklara özel tedbir' Fırsat ve imkân eşitliğidir.",
+        "Okul-aile birlikleri yönetmelik çıkaramaz ve kamu tüzel kişiliğine sahip değildir; esasları **Hazine ve Maliye Bakanlığı (kitapta Maliye Bakanlığı) ile MEB** müşterek yönetmeliğiyle belirlenir."
+      ],
+      "yanilgilar": [
+        {
+          "id": "kapsam-karisikligi",
+          "ad": "1739 kapsamını başka eğitim kanunlarıyla karıştırma",
+          "neden": "İlköğretim ve Eğitim Kanunu, Özel Öğretim Kurumları Kanunu veya DMK ile sistemin genel çerçevesini koyan 1739'un kapsamı karıştırılır.",
+          "hatirlatma": "Amaç ve ilkeler, genel yapı, öğretmenlik, bina-tesis, araç-gereç ve devletin görev-sorumluluğunu bir bütün olarak 1739 sayılı Kanun kapsar.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "kapsam-ve-amaclar"
+          ]
+        },
+        {
+          "id": "esitlik-firsat-karisikligi",
+          "ad": "Genellik-eşitlik ile fırsat-imkân eşitliğini karıştırma",
+          "neden": "İki ilke de 'eşitlik' kelimesi içerdiğinden imtiyaz yasağı ile maddi/özel destek hükümleri yer değiştirir.",
+          "hatirlatma": "Ayrım/imtiyaz yasağı Genellik ve eşitlik; burs, kredi, parasız yatılılık ve özel eğitim/korunma tedbirleri Fırsat ve imkân eşitliğidir.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "esitlik-ve-firsat"
+          ]
+        },
+        {
+          "id": "yoneltme-hak-karisikligi",
+          "ad": "Yöneltme, Eğitim hakkı ve Ferdin-toplumun ihtiyaçlarını karıştırma",
+          "neden": "Üç ilke de 'ilgi, istidat ve kabiliyet' ifadelerini barındırdığı için ayırt edici cümleler karışır.",
+          "hatirlatma": "Hazırlık sınıfı ve rehberlik = Yöneltme; ilköğretim hakkı ve sonrası kademelerden yararlanma = Eğitim hakkı; vatandaş istek-kabiliyeti ile toplum ihtiyacı dengesi = Ferdin ve toplumun ihtiyaçları.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "yoneltme-ve-egitim-hakki"
+          ]
+        },
+        {
+          "id": "sureklilik-heryerde-karisikligi",
+          "ad": "Süreklilik ile Her yerde eğitimi karıştırma",
+          "neden": "İkisi de okul dışı/hayat boyu öğrenmeyi çağrıştırır.",
+          "hatirlatma": "Süreklilik zamanı (hayat boyu, yetişkin eğitimi); Her yerde eğitim mekânı (ev, çevre, işyeri) ve MEB denetimini vurgular.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "sureklilik-ve-her-yerde"
+          ]
+        },
+        {
+          "id": "deger-ilke-karisikligi",
+          "ad": "Laiklik, Demokrasi eğitimi, Bilimsellik ve Planlılık sınırlarını karıştırma",
+          "neden": "Din kültürü dersi, manevi değerler, teknoloji desteği veya meslek kademeleri yanlış ilkeye atanır.",
+          "hatirlatma": "Din kültürü zorunlu ders = Laiklik; manevi değer ve siyasi telkin yasağı = Demokrasi; bilgi-teknoloji teşviki = Bilimsellik; meslek kademeleri ve optimal büyüklük = Planlılık.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "ataturk-demokrasi-laiklik",
+            "bilimsellik-planlilik-karma-kampus"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "k1739a-al-1",
+          "rol": "alistirma",
+          "altKavram": "kapsam-ve-amaclar",
+          "soru": "Türk millî eğitim sisteminin genel yapısı, öğretmenlik mesleği, okul bina-tesisleri, araç-gereçleri ve devletin eğitim alanındaki görev ve sorumluluğunu bir bütün olarak düzenleyen kanun hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 581,
+            "pdfSayfa": 562
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 581 Örnek Soru (A)."
+          },
+          "secenekler": [
+            {
+              "metin": "Millî Eğitim Temel Kanunu"
+            },
+            {
+              "metin": "İlköğretim ve Eğitim Kanunu",
+              "yanilgi": "kapsam-karisikligi"
+            },
+            {
+              "metin": "MEB Teşkilat ve Görevleri Hakkında KHK",
+              "yanilgi": "kapsam-karisikligi"
+            },
+            {
+              "metin": "İlk ve Orta Tedrisat Muallimlerinin Terfi ve Tecziyeleri Hakkında Kanun",
+              "yanilgi": "kapsam-karisikligi"
+            },
+            {
+              "metin": "Devlet Memurları Kanunu",
+              "yanilgi": "kapsam-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Amaç-ilkeler, genel yapı, öğretmenlik, bina-tesis, araç-gereç ve devletin görev-sorumluluğunu tek çatı altında toplayan yasa **1739 sayılı Millî Eğitim Temel Kanunu**dur."
+          ]
+        },
+        {
+          "id": "k1739a-al-2",
+          "rol": "alistirma",
+          "altKavram": "ataturk-demokrasi-laiklik",
+          "soru": "1739 sayılı Kanun'a göre din kültürü ve ahlak öğretiminin ilköğretim okulları ile lise ve dengi okullarda zorunlu dersler arasında sayılması hangi temel ilke altında yer alır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 584,
+            "pdfSayfa": 565
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 584 Örnek Soru (A)."
+          },
+          "secenekler": [
+            {
+              "metin": "Laiklik"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Demokrasi eğitimi",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Din kültürü ve ahlak öğretiminin ilköğretim ile lise ve dengi okullarda zorunlu ders olması doğrudan **Laiklik** ilkesi içinde hükme bağlanmıştır."
+          ]
+        },
+        {
+          "id": "k1739a-al-3",
+          "rol": "alistirma",
+          "altKavram": "bilimsellik-planlilik-karma-kampus",
+          "soru": "1739 sayılı Kanun'un temel ilkeleri arasında aşağıdakilerden hangisi 'Bilimsellik' ilkesiyle ilişkilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 584,
+            "pdfSayfa": 565
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 584 Örnek Soru (D)."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitimde hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Eğitim kurumlarının amaçları için okul ile aile arasında işbirliği sağlanır.",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Eğitimin türü ve zorunluluklara göre bazı okullar yalnız kız veya erkeklere ayrılabilir.",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Bilgi ve teknoloji üreten, kültürü geliştiren kurumlar donatılıp maddi-manevi desteklenir."
+            },
+            {
+              "metin": "Millî ahlak ve kültür evrensel kültür içinde yozlaşmadan korunup geliştirilir.",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İmtiyaz yasağı Genellik ve eşitlik, okul-aile işbirliği Kampüs/İşbirliği, ayrı okullar Karma eğitim, millî kültür Atatürk milliyetçiliği ilkesine aittir.",
+            "Bilgi ve teknoloji üreten kurumların donatılıp desteklenmesi **Bilimsellik** ilkesiyle ilgilidir."
+          ]
+        },
+        {
+          "id": "k1739a-al-4",
+          "rol": "alistirma",
+          "altKavram": "bilimsellik-planlilik-karma-kampus",
+          "soru": "1739 sayılı Kanun'da, meslek kademeleri ile unvan, yetki ve sorumlulukların kanunla tespit edilmesi ve mesleki eğitim kurumlarının buna göre düzenlenmesi hangi ilkenin kapsamındadır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 585,
+            "pdfSayfa": 566
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 585 Örnek Soru (A)."
+          },
+          "secenekler": [
+            {
+              "metin": "Planlılık"
+            },
+            {
+              "metin": "Süreklilik",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            },
+            {
+              "metin": "Yöneltme",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Meslek kademeleri, yetki-sorumlulukların kanunla saptanması ve eğitim-insangücü-istihdam uyumu **Planlılık** ilkesinin gereğidir."
+          ]
+        },
+        {
+          "id": "k1739a-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "esitlik-ve-firsat",
+          "soru": "I. Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı olmaksızın herkese açıktır.\nII. Eğitimde hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.\nBu iki ifade hangi temel ilkeyi tanımlar?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 1,
+            "basiliSayfa": 595,
+            "pdfSayfa": 576
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Genellik ve eşitlik"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Planlılık",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Ayrım gözetmeksizin açıklık ve imtiyaz yasağı **Genellik ve eşitlik** ilkesidir."
+          ]
+        },
+        {
+          "id": "k1739a-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "yoneltme-ve-egitim-hakki",
+          "soru": "Millî eğitim hizmetinin Türk vatandaşlarının istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenlenmesi hangi temel ilkeyle ilgilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 2,
+            "basiliSayfa": 595,
+            "pdfSayfa": 576
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Her yerde eğitim",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları"
+            },
+            {
+              "metin": "Süreklilik",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bireyin istek-kabiliyeti ile toplumun ihtiyaçlarını dengeleyen ilke **Ferdin ve toplumun ihtiyaçları**dır."
+          ]
+        },
+        {
+          "id": "k1739a-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "yoneltme-ve-egitim-hakki",
+          "soru": "Ortaöğretim kurumlarına, eğitim programlarının hedeflerine uygun hazırlık sınıflarının konulabilmesi hangi temel ilkenin doğrudan sonucudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 3,
+            "basiliSayfa": 595,
+            "pdfSayfa": 576
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Demokrasi eğitimi",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Planlılık",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Yöneltme"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Ortaöğretim kurumlarına program hedeflerine uygun hazırlık sınıfları konulabilmesi **Yöneltme** ilkesinde düzenlenir."
+          ]
+        },
+        {
+          "id": "k1739a-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "yoneltme-ve-egitim-hakki",
+          "soru": "I. İlköğretim görmek her Türk vatandaşının hakkıdır.\nII. İlköğretim sonrası eğitim kurumlarından vatandaşlar ilgi, istidat ve kabiliyetleri ölçüsünde yararlanır.\nBu açıklamalar hangi temel ilkeyle ilgilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 4,
+            "basiliSayfa": 595,
+            "pdfSayfa": 576
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Eğitim hakkı"
+            },
+            {
+              "metin": "Demokrasi eğitimi",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İlköğretimin hak olması ve sonraki kademelerden ilgi-istidat-kabiliyet ölçüsünde yararlanma **Eğitim hakkı** ilkesidir."
+          ]
+        },
+        {
+          "id": "k1739a-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "esitlik-ve-firsat",
+          "soru": "Özel eğitime ve korunmaya muhtaç çocukları yetiştirmek için özel tedbirler alınması 1739 sayılı Kanun'da hangi temel ilkenin gereğidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 5,
+            "basiliSayfa": 595,
+            "pdfSayfa": 576
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Laiklik",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Özel eğitime ve korunmaya muhtaç çocuklar için özel tedbir alınması **Fırsat ve imkân eşitliği** ilkesinde yer alır."
+          ]
+        },
+        {
+          "id": "k1739a-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "esitlik-ve-firsat",
+          "siralamaSabit": true,
+          "soru": "I. Parasız yatılılık\nII. Burs\nIII. Kredi\nYukarıdaki destek araçları 1739 sayılı Kanun'da hangi temel ilkeyle ilişkilendirilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 6,
+            "basiliSayfa": 595,
+            "pdfSayfa": 576
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Fırsat ve imkân eşitliği"
+            },
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Her yerde eğitim",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Maddi imkândan yoksun başarılı öğrencilerin en yüksek kademelere kadar öğrenim görmesini sağlayan parasız yatılılık, burs ve kredi **Fırsat ve imkân eşitliği** ilkesinin araçlarıdır."
+          ]
+        },
+        {
+          "id": "k1739a-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "sureklilik-ve-her-yerde",
+          "soru": "Gençlerin eğitimi yanında, hayata ve iş alanlarına olumlu uyumlarını desteklemek üzere yetişkinlerin sürekli eğitimi için gerekli tedbirleri almayı görev sayan ilke hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 7,
+            "basiliSayfa": 596,
+            "pdfSayfa": 577
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Süreklilik"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Planlılık",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Eğitimin hayat boyunca devamı ve yetişkinlerin sürekli eğitimi **Süreklilik** ilkesinin gereğidir."
+          ]
+        },
+        {
+          "id": "k1739a-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "ataturk-demokrasi-laiklik",
+          "siralamaSabit": true,
+          "soru": "I. Yurttaşların sahip olması gereken demokrasi bilincinin geliştirilmesi\nII. Yurt yönetimine ait bilgi, sorumluluk duygusu ve manevi değerlere saygının kazandırılması\nIII. Atatürk milliyetçiliğine aykırı siyasi ve ideolojik telkinlere ve günlük siyasi tartışmalara meydan verilmemesi\n1739 sayılı Kanun'a göre yukarıdakilerden hangileri Demokrasi eğitimi ilkesiyle ilgilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 8,
+            "basiliSayfa": 596,
+            "pdfSayfa": 577
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "I ve II",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "I, II ve III"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Demokrasi bilinci, yurt yönetimi sorumluluğu ve manevi değerlere saygı ile siyasi-ideolojik telkin yasağının **üçü de** Demokrasi eğitimi ilkesinde yer alır."
+          ]
+        },
+        {
+          "id": "k1739a-kt-9",
+          "rol": "konuTesti",
+          "altKavram": "bilimsellik-planlilik-karma-kampus",
+          "soru": "1739 sayılı Kanun metnine göre okul-aile birliklerinin kuruluşu, işleyişi, bağış kabulü, harcanması ve denetlenmesi hangi iki kurumun müştereken hazırlayacağı yönetmelikle düzenlenir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 10,
+            "basiliSayfa": 596,
+            "pdfSayfa": 577
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (B) ile uyumlu; eski bakanlık adı 'Maliye Bakanlığı' korunmuştur (2018 MEVZUAT-CS sorusunda güncel ad 'Hazine ve Maliye Bakanlığı'dır)."
+          },
+          "secenekler": [
+            {
+              "metin": "Cumhurbaşkanlığı – Maliye Bakanlığı",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Maliye Bakanlığı – Millî Eğitim Bakanlığı"
+            },
+            {
+              "metin": "Millî Eğitim Bakanlığı – Çalışma ve Sosyal Güvenlik Bakanlığı",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanlığı – Çalışma ve Sosyal Güvenlik Bakanlığı",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Millî Eğitim Bakanlığı – Kültür ve Turizm Bakanlığı",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Okul-aile birlikleri ve eğitim kampüsleriyle ilgili usul ve esaslar kaynak kitapta **Maliye Bakanlığı ve Millî Eğitim Bakanlığı** müşterek yönetmeliğiyle (güncel adıyla Hazine ve Maliye Bakanlığı – MEB) düzenlenir."
+          ]
+        },
+        {
+          "id": "k1739a-kt-10",
+          "rol": "konuTesti",
+          "altKavram": "esitlik-ve-firsat",
+          "soru": "Maddi imkânlardan yoksun başarılı öğrencilerin en yüksek eğitim kademelerine dek öğrenim görebilmeleri için parasız yatılılık, burs, kredi ve benzeri yardımların yapılması hangi ilkenin açıklamasıdır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 16,
+            "basiliSayfa": 598,
+            "pdfSayfa": 579
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Fırsat ve imkân eşitliği"
+            },
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Demokrasi eğitimi",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Yoksul başarılı öğrencilere yüksek kademelere kadar maddi yardım sağlanması doğrudan **Fırsat ve imkân eşitliği** ilkesidir."
+          ]
+        },
+        {
+          "id": "k1739a-kt-11",
+          "rol": "konuTesti",
+          "altKavram": "bilimsellik-planlilik-karma-kampus",
+          "soru": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu'nda sayılan 14 temel ilkeden biri değildir?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Temel İlkeler Özeti",
+            "basiliSayfa": 16,
+            "pdfSayfa": 12
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 582-586 14 temel ilke listesiyle doğrulandı (MEVZUAT-CS bu bölümün anahtar sayfası set içinde yok)."
+          },
+          "secenekler": [
+            {
+              "metin": "Planlılık",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Kariyer"
+            },
+            {
+              "metin": "Yöneltme",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Süreklilik",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Planlılık, Yöneltme, Süreklilik ve Bilimsellik 1739 sayılı Kanun'un 14 temel ilkesi arasındadır.",
+            "**Kariyer** ise bu 14 temel ilkeden biri değildir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1739-orgun-ve-yaygin-egitim-yapisi",
+      "dersId": "kanun-1739-metk",
+      "sira": 2,
+      "ad": "Türk Millî Eğitim Sisteminin Genel Yapısı: Örgün ve Yaygın Eğitim",
+      "onkosullar": [
+        "k1739-amaclar-ve-temel-ilkeler"
+      ],
+      "ozet": "Türk millî eğitim sistemi örgün ve yaygın eğitim olmak üzere iki ana bölümden oluşur.\nÖrgün eğitim dört kademelidir: okul öncesi eğitimi, ilköğretim (6–14 yaş, 31 Aralık'ta 72 ay, 4+4 yıl), ortaöğretim (4 yıl zorunlu) ve yükseköğretim (en az 2 yıl, 7 kurum türü).\nYaygın eğitim örgün eğitim yanında veya dışında yürütülen tüm faaliyetleri kapsar; genel ve mesleki-teknik olmak üzere iki temel bölüme ayrılır. Mesleki-teknik yaygın eğitimde koordinasyon ve işbirliği esasları kanunla düzenlenir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "586-591",
+          "pdfSayfa": "567-572"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "596-601",
+          "pdfSayfa": "577-582"
+        },
+        {
+          "kod": "MEVZUAT-CS",
+          "basiliSayfa": "11",
+          "pdfSayfa": "7"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "okul-oncesi",
+          "ad": "Okul Öncesi Eğitimi",
+          "tanim": "Çocukların beden, zihin, duygu gelişimi ve iyi alışkanlıklar kazanmasını, ilköğretime hazırlanmasını, elverişsiz çevre çocukları için ortak yetişme ortamı yaratılmasını ve Türkçeyi doğru-güzel konuşmalarını amaçlar. Bağımsız anaokulu, ilköğretime bağlı anasınıfı ve diğer öğretim kurumlarına bağlı uygulama sınıfları olarak açılır.",
+          "karisir": [
+            "ilkogretim"
+          ]
+        },
+        {
+          "id": "ilkogretim",
+          "ad": "İlköğretim",
+          "tanim": "Mecburi ilköğretim çağı 6–14 yaş grubudur; 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar kaydedilir. 4 yıl zorunlu ilkokul ve 4 yıl zorunlu ortaokuldan oluşur; devlet okullarında parasızdır. 8. sınıfın ikinci yarısında rehberlik servislerince mesleki ve okul tanıtımı yapılır.",
+          "karisir": [
+            "okul-oncesi",
+            "ortaogretim"
+          ]
+        },
+        {
+          "id": "ortaogretim",
+          "ad": "Ortaöğretim",
+          "tanim": "İlköğretime dayalı 4 yıllık zorunlu örgün veya yaygın genel, mesleki ve teknik öğretim kurumlarını kapsar. Yöneltme ilköğretimde başlar, ortaöğretimde devam eder. Seyrek nüfusta çok programlı liseler kurulabilir. Yükseköğretime giriş şartları MEB ile işbirliğiyle Yükseköğretim Kurulu tarafından belirlenir.",
+          "karisir": [
+            "ilkogretim",
+            "yuksekogretim"
+          ]
+        },
+        {
+          "id": "yuksekogretim",
+          "ad": "Yükseköğretim",
+          "tanim": "Ortaöğretime dayalı en az 2 yıllık yükseköğrenim kurumlarını kapsar. 7 kurum türü vardır: üniversite, fakülte, enstitü, yüksekokul, konservatuvar, meslek yüksekokulu ve uygulama-araştırma merkezi. Bilimsel öğretim, araştırma, yayın ve toplumu aydınlatma görevlerini yürütür.",
+          "karisir": [
+            "ortaogretim",
+            "yaygin-egitim"
+          ]
+        },
+        {
+          "id": "yaygin-egitim",
+          "ad": "Yaygın Eğitim",
+          "tanim": "Örgün eğitim yanında veya dışında düzenlenen tüm eğitim faaliyetleridir. Genel ve mesleki-teknik olmak üzere iki temel bölümden oluşur. Okuma-yazma, çağdaş gelişmelere uyum, millî kültür, dayanışma/örgütlenme, sağlıklı yaşam/beslenme, boş zaman değerlendirme ve mesleki gelişim amaçlarını taşır.",
+          "karisir": [
+            "yuksekogretim"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "İki Ana Bölüm ve Örgün Eğitim Kademeleri Özeti",
+          "metin": "1739 sayılı Kanun'a göre Türk millî eğitim sistemi **örgün eğitim** ve **yaygın eğitim** olmak üzere iki ana bölüme ayrılır. Örgün eğitim okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kademelerini; yaygın eğitim ise örgün eğitimin yanında veya dışında kalan tüm faaliyetleri kapsar.",
+          "tablo": {
+            "basliklar": [
+              "Kademe / Bölüm",
+              "Süre / Yaş Ölçütü",
+              "Kurum Türleri / Öne Çıkan Yapı"
+            ],
+            "satirlar": [
+              [
+                "Okul öncesi",
+                "Kaynakta yaş sınırı yok",
+                "Bağımsız anaokulu, anasınıfı (ilköğretime bağlı), uygulama sınıfı (diğer kurumlara bağlı)"
+              ],
+              [
+                "İlköğretim",
+                "6–14 yaş; 31 Aralık'ta 72 ay; 4+4 yıl",
+                "İlkokul, ortaokul, imam-hatip ortaokulu; bölge okulu + pansiyon / yatılı bölge okulu"
+              ],
+              [
+                "Ortaöğretim",
+                "İlköğretime dayalı 4 yıl zorunlu",
+                "Lise, teknik lise, tarım meslek lisesi, çok programlı lise, imam-hatip lisesi, güzel sanatlar okulu"
+              ],
+              [
+                "Yükseköğretim",
+                "Ortaöğretime dayalı en az 2 yıl",
+                "Üniversite, fakülte, enstitü, yüksekokul, konservatuvar, MYO, uygulama ve araştırma merkezi"
+              ],
+              [
+                "Yaygın eğitim",
+                "Örgün yanında veya dışında",
+                "Genel + Mesleki-teknik (2 temel bölüm)"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Okul Öncesi Eğitimi: Amaçlar ve Kuruluş",
+          "metin": "Okul öncesi eğitimin dört temel amacı vardır: (1) beden, zihin ve duygu gelişmesiyle iyi alışkanlıklar kazandırmak; (2) çocukları ilköğretime hazırlamak; (3) elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı yaratmak; (4) Türkçeyi doğru ve güzel konuşmalarını sağlamak.\nKuruluş biçiminde üç ayrım kritik sorudur: **bağımsız anaokulları**, **ilköğretim okuluna bağlı anasınıfları** ve **ilgili diğer öğretim kurumlarına bağlı uygulama sınıfları**. Açılma öncelikleri MEB yönetmeliğiyle belirlenir.",
+          "uyari": "Kaynak kitap İş Kanunu'na tabi işyerlerinde okul öncesi kurum şartları için **MEB ve Çalışma Bakanlığınca birlikte çıkarılacak tüzük** ifadesini korumuştur (eski norm; günümüzde tüzük kaldırılmıştır). Ayrıca *'her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlama'* okul öncesinin değil **ilköğretimin** amacıdır."
+        },
+        {
+          "baslik": "İlköğretim: Kapsam, Yaş/Ay Ölçütü ve Kuruluş",
+          "metin": "Mecburi ilköğretim çağı **6–14 yaş** grubudur. İlkokul birinci sınıflara o yılın **31 Aralık** tarihinde **72 ayını** dolduran çocukların kaydı yapılır; erken başlama ve erteleme yönetmelikle düzenlenir. İlköğretim kız ve erkek bütün vatandaşlar için zorunludur ve devlet okullarında parasızdır.\nİlköğretim kurumları **4 yıl süreli zorunlu ilkokul** ile **4 yıl süreli zorunlu ortaokuldan** (ortaokullar ve imam-hatip ortaokulları) oluşur. Bağımsız kurulmaları esastır; imkân ve şartlara göre ortaokullar ilkokul veya liselerle birlikte kurulabilir. Ortaokul ve liselerde Kur'an-ı Kerim ve Hz. Peygamberimizin hayatı isteğe bağlı seçmeli ders olarak okutulur. Son ders yılının (**8. sınıf**) ikinci yarısında rehberlik servisleri ortaöğretim ve meslek tanıtımı yapar. Nüfusu az ve dağınık yerlerde köyler gruplaştırılarak **ilköğretim bölge okulları ve pansiyonlar**, gruplaştırma yapılamazsa **yatılı ilköğretim bölge okulları** kurulur."
+        },
+        {
+          "baslik": "Ortaöğretim ve Yükseköğretim",
+          "metin": "**Ortaöğretim**, ilköğretime dayalı **4 yıllık zorunlu** örgün veya yaygın genel, mesleki ve teknik kurumların tümüdür; bitirenlere ortaöğretim diploması verilir. Öğrencilere asgari ortak genel kültür ve kalkınma bilinci kazandırır; yükseköğretime, hem mesleğe hem yükseköğretime veya hayata/iş alanlarına hazırlar. **Yöneltme ilköğretimde başlar; yanılmaları önlemek ve yeniden yöneltmek için ortaöğretimde de devam eder.** Yatay-dikey geçiş şartları MEB'ce; yükseköğretime giriş şartları MEB ile işbirliğiyle **Yükseköğretim Kurulu (YÖK)** tarafından saptanır. Güzel sanatlar alanında özel yetenekli çocuklar için ilköğretim ve ortaöğretim düzeyinde ayrı okullar açılabilir.\n**Yükseköğretim**, ortaöğretime dayalı **en az 2 yıllık** kurumları kapsar; **7 kurum türünden** oluşur (üniversite, fakülte, enstitü, yüksekokul, konservatuvar, meslek yüksekokulu, uygulama ve araştırma merkezi). Bilimsel öğretim, araştırma, yayın, hükümetle işbirliğiyle çözüm önerme ve halka bilim verilerini yayma görevleri vardır. Öğretim elemanları ve işleyiş özel kanunlarda; harç/ücret, burs ve kredi esasları kaynakta **Maliye Bakanlığı** ile birlikte hazırlanacak yönetmelikle belirlenir.",
+          "uyari": "Konu Testi Q19'da zorunlu ortaöğretimin başlangıç yılı olarak **2012–2013** anahtarlanmış olsa da bu yıl konu anlatımı ve Anahtar Notlar sayfalarında açıkça yer almamaktadır."
+        },
+        {
+          "baslik": "Yaygın Eğitim ve Mevzuat Ayrımı",
+          "metin": "Yaygın eğitim; örgün eğitim sistemine hiç girmemiş, bir kademesinde bulunan veya çıkmış vatandaşlara yönelik olarak **okuma-yazma öğretme**, **çağımızın bilimsel-teknolojik-iktisadi-sosyal-kültürel gelişmelerine uyum sağlama**, millî kültür değerlerini koruma, toplu yaşama/dayanışma/örgütlenme, beslenme ve sağlıklı yaşama, boş zaman değerlendirme, kısa süreli/kademeli meslek edindirme ve hizmet içi gelişim sağlar.\nÖrgün eğitimle birbirini tamamlayan bir bütünlük içinde **genel** ve **mesleki-teknik** olmak üzere iki temel bölüme ayrılır. Konu Testi Q14'e göre genel yaygın eğitim programlarının düzenleniş şekli **yönetmelikle** tespit edilir ve resmi-özel-gönüllü kuruluşlar arası koordinasyonu **MEB** sağlar; buna karşılık mesleki-teknik yaygın eğitim yürüten bakanlıklar, özerk kurumlar ve işletmeler arasında MEB'ce sağlanacak koordinasyon ve işbirliği esasları **kanunla** düzenlenir."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "MEB'e bağlı diğer öğretim kurumları bünyesinde açılabilen okul öncesi eğitim kurumu hangisidir?",
+          "adimlar": [
+            "Okul öncesi kurumların üç açılış biçimi vardır: bağımsız anaokulu, ilköğretime bağlı anasınıfı ve ilgili diğer öğretim kurumlarına bağlı **uygulama sınıfları**.",
+            "Soru 'diğer öğretim kurumları bünyesinde' dediği için cevap **uygulama sınıfları**dır."
+          ],
+          "cevap": "Uygulama sınıfları"
+        },
+        {
+          "soru": "'Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uymalarını sağlayıcı eğitim imkânları hazırlamak' hangi bölümün görevidir?",
+          "adimlar": [
+            "Yükseköğretim bilimsel öğretim, araştırma, yayın ve kamuoyunu aydınlatmaya odaklanır.",
+            "Vatandaşların çağdaş gelişmelere uyumunu sağlayan eğitim imkânları hazırlamak doğrudan **Yaygın eğitim**in özel amaçları arasındadır."
+          ],
+          "cevap": "Yaygın eğitim"
+        },
+        {
+          "soru": "Mecburi ilköğretim çağı, ilkokul 1. sınıfa kayıt tarihi ve doldurulması gereken ay ölçütünü yazınız.",
+          "adimlar": [
+            "Mecburi ilköğretim çağı **6–14 yaş** grubudur.",
+            "İlkokul 1. sınıfa o yılın **31 Aralık** tarihinde **72 ay**ını dolduran çocuklar kaydedilir."
+          ],
+          "cevap": "6–14 yaş / 31 Aralık / 72 ay"
+        }
+      ],
+      "ipuclari": [
+        "Okul öncesi = **bağımsız anaokulu**, **ilköğretime bağlı anasınıfı**, **diğer kurumlara bağlı uygulama sınıfı** (üçlü eşleşmeyi ezberle).",
+        "Yöneltme **ilköğretimde başlar**, yanılmaları önlemek için **ortaöğretimde devam eder**. İlköğretimde mesleki tanıtım **8. sınıfın ikinci yarısında** yapılır.",
+        "Yükseköğretim = **en az 2 yıl** ve **7 kurum türü**. *'Çağdaş gelişmelere uyum'*, *'beslenme/sağlıklı yaşam'*, *'boş zaman'* ve *'dayanışma/örgütlenme'* görürsen **Yaygın eğitim** seç.",
+        "Mesleki-teknik yaygın eğitimde bakanlıklar, özerk kurumlar ve işletmeler arası koordinasyon ve işbirliği esasları yönetmelikle değil **kanunla** düzenlenir."
+      ],
+      "yanilgilar": [
+        {
+          "id": "okul-oncesi-ilkogretim-karisikligi",
+          "ad": "Okul öncesi ile ilköğretim amaçlarını veya kurum türlerini karıştırma",
+          "neden": "İki kademe de çocuğun temel gelişimine yöneliktir; ayrıca anaokulu, anasınıfı ve uygulama sınıfı adları benzerdir.",
+          "hatirlatma": "İlgi-istidat yönünden hayata ve üst öğrenime hazırlama ilköğretimin amacıdır. Diğer kurumlara bağlı okul öncesi birim uygulama sınıfıdır.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "okul-oncesi",
+            "ilkogretim"
+          ]
+        },
+        {
+          "id": "yas-tarih-karisikligi",
+          "ad": "İlköğretim yaş, ay veya tarih ölçütünü karıştırma",
+          "neden": "6–14 yaş, 31 Aralık ve 72 ay sayıları 30 Eylül / 68–69 ay gibi çeldiricilerle karıştırılır.",
+          "hatirlatma": "1739'daki ölçüt: 6–14 yaş grubu, o yılın 31 Aralık tarihinde 72 ayını doldurma.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "ilkogretim"
+          ]
+        },
+        {
+          "id": "yoneltme-kademe-karisikligi",
+          "ad": "Yöneltmenin başladığı ve sürdüğü kademeleri karıştırma",
+          "neden": "Rehberlik ve alan seçimi ortaöğretimle özdeşleştirildiği için başlangıç kademesi yanlış seçilir.",
+          "hatirlatma": "Yöneltme ilköğretimde başlar, ortaöğretimde devam eder.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "ilkogretim",
+            "ortaogretim"
+          ]
+        },
+        {
+          "id": "yuksek-yaygin-karisikligi",
+          "ad": "Yükseköğretim ve yaygın eğitim görevleri ile mevzuat düzeyini karıştırma",
+          "neden": "İkisi de toplumsal aydınlanmaya ve mesleki gelişime değinir.",
+          "hatirlatma": "Bilimsel öğretim, araştırma ve yayın yükseköğretimdedir; çağdaş gelişmelere uyum, dayanışma, beslenme ve boş zaman yaygın eğitimdedir. Mesleki-teknik yaygın eğitim koordinasyonu kanunla düzenlenir.",
+          "ilgiliAdim": 4,
+          "karisanKavramlar": [
+            "yuksekogretim",
+            "yaygin-egitim"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "k1739b-al-1",
+          "rol": "alistirma",
+          "altKavram": "okul-oncesi",
+          "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi okul öncesi eğitimin amaç ve görevlerinden biri değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 587,
+            "pdfSayfa": 568
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 587 Örnek Soru (D)."
+          },
+          "secenekler": [
+            {
+              "metin": "Çocukların Türkçeyi doğru ve güzel konuşmalarını sağlamak",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Çocukların beden, zihin ve duygu gelişmesini sağlamak",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı yaratmak",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlamak"
+            },
+            {
+              "metin": "Çocukların iyi alışkanlıklar kazanmasını sağlamak",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İlgi, istidat ve kabiliyetleri yönünden hayata ve üst öğrenime hazırlama okul öncesi eğitimin değil **ilköğretimin** amacıdır."
+          ]
+        },
+        {
+          "id": "k1739b-al-2",
+          "rol": "alistirma",
+          "altKavram": "okul-oncesi",
+          "soru": "1739 sayılı Kanun'a göre MEB'e bağlı diğer öğretim kurumları bünyesinde açılabilen okul öncesi eğitim kurumu hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 587,
+            "pdfSayfa": 568
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 587 Örnek Soru (C)."
+          },
+          "secenekler": [
+            {
+              "metin": "Anaokulları",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Anasınıfları",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Uygulama sınıfları"
+            },
+            {
+              "metin": "İş okulları",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Kreşler",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Anaokulları bağımsız, anasınıfları ilköğretim okuluna bağlı, **uygulama sınıfları** ise ilgili diğer öğretim kurumlarına bağlı olarak açılır."
+          ]
+        },
+        {
+          "id": "k1739b-al-3",
+          "rol": "alistirma",
+          "altKavram": "ortaogretim",
+          "soru": "1739 sayılı Kanun'a göre 'Yöneltme ...... başlar; yanılmaları önlemek ve muhtemel gelişmelere göre yeniden yöneltmeyi sağlamak için ...... de devam eder.' boşluklarına sırasıyla neler gelmelidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 589,
+            "pdfSayfa": 570
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 589 Örnek Soru (B)."
+          },
+          "secenekler": [
+            {
+              "metin": "okul öncesinde – ilköğretimde",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "ilköğretimde – ortaöğretimde"
+            },
+            {
+              "metin": "okul öncesinde – ortaöğretimde",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "ortaöğretimde – yükseköğretimde",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "ilköğretimde – yükseköğretimde",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kanun hükmüne göre yöneltme **ilköğretimde** başlar ve yanılmaları önlemek üzere **ortaöğretimde** de devam eder."
+          ]
+        },
+        {
+          "id": "k1739b-al-4",
+          "rol": "alistirma",
+          "altKavram": "yuksekogretim",
+          "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi yükseköğretimin amaç ve görevlerinden değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 590,
+            "pdfSayfa": 571
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 590 Örnek Soru (B)."
+          },
+          "secenekler": [
+            {
+              "metin": "Çeşitli kademelerde bilimsel öğretim yapmak",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uyum sağlayıcı eğitim imkânları hazırlamak"
+            },
+            {
+              "metin": "Türk toplumunun genel seviyesini yükseltici bilim verilerini söz ve yazıyla halka yaymak",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Bilimsel, teknik ve kültürel sorunları çözmek için bilimleri derinleştirecek araştırmalar yapmak",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Araştırma sonuçlarını gösteren ve bilim-tekniğin ilerlemesini sağlayan yayınlar yapmak",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uyum sağlayıcı eğitim imkânları hazırlamak yükseköğretimin değil **yaygın eğitimin** amaç ve görevidir."
+          ]
+        },
+        {
+          "id": "k1739b-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "okul-oncesi",
+          "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi okul öncesi eğitimin amaç ve görevlerinden biridir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 9,
+            "basiliSayfa": 596,
+            "pdfSayfa": 577
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Her Türk çocuğuna iyi vatandaşlık için gerekli temel bilgi, beceri ve alışkanlıkları kazandırmak",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Her Türk çocuğunu millî ahlak anlayışına uygun yetiştirmek",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Elverişsiz çevre ve ailelerden gelen çocuklar için ortak bir yetişme ortamı yaratmak"
+            },
+            {
+              "metin": "Her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden hayata ve üst öğrenime hazırlamak",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Bütün öğrencilere yurdun sosyal ve kültürel kalkınmasına katkı bilinci kazandırmak",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı yaratmak **okul öncesi eğitimin** amaçlarındandır; diğerleri ilköğretim veya ortaöğretime aittir."
+          ]
+        },
+        {
+          "id": "k1739b-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "yaygin-egitim",
+          "siralamaSabit": true,
+          "soru": "I. Toplu yaşama, dayanışma, yardımlaşma, birlikte çalışma ve örgütlenme anlayışı kazandırmak\nII. Toplumun genel seviyesini yükseltici bilim verilerini söz ve yazıyla halka yaymak\nIII. Millî kültür değerlerini koruyucu, geliştirici ve benimsetici eğitim yapmak\nIV. Öğrencileri yükseköğretime veya hem mesleğe hem yükseköğretime hazırlamak\nYukarıdakilerden hangileri yaygın eğitimin amaç ve görevlerindendir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 11,
+            "basiliSayfa": 596,
+            "pdfSayfa": 577
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız IV",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "I, III ve IV",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "II ve IV",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "I ve III"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "İkinci ifade yükseköğretimin, dördüncü ifade ortaöğretimin görevidir.",
+            "Birinci ve üçüncü ifadeler doğrudan **yaygın eğitimin** amaç ve görevlerindendir."
+          ]
+        },
+        {
+          "id": "k1739b-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "yuksekogretim",
+          "soru": "Aşağıdakilerden hangisi 1739 sayılı Kanun'da yükseköğretimin amaç ve görevleri arasında sayılmamıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 12,
+            "basiliSayfa": 597,
+            "pdfSayfa": 578
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Çeşitli kademelerde bilimsel öğretim yapmak",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uyum sağlayan eğitim imkânları hazırlamak"
+            },
+            {
+              "metin": "Toplumun genel seviyesini yükseltici bilim verilerini söz ve yazıyla halka yaymak",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Bilimsel, teknik ve kültürel sorunları çözmek üzere araştırma-inceleme yapmak",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Öğrencileri bilim politikasına ve yüksek seviyeli insan gücü ihtiyacına göre yetiştirmek",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Vatandaşların çağdaş bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelere uyumunu sağlayıcı eğitim imkânları hazırlamak **yaygın eğitimin** görevidir."
+          ]
+        },
+        {
+          "id": "k1739b-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "okul-oncesi",
+          "siralamaSabit": true,
+          "soru": "I. Anaokulları\nII. Anasınıfları\nIII. Uygulama sınıfları\n1739 sayılı Kanun'a göre yukarıdakilerden hangileri MEB'e bağlı diğer öğretim kurumları bünyesinde açılabilen okul öncesi eğitim kurumudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 13,
+            "basiliSayfa": 597,
+            "pdfSayfa": 578
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız III"
+            },
+            {
+              "metin": "I ve II",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Anaokulları bağımsız kurulur, anasınıfları ilköğretim okullarına bağlıdır; yalnızca **uygulama sınıfları** ilgili diğer öğretim kurumlarına bağlı açılır."
+          ]
+        },
+        {
+          "id": "k1739b-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "yaygin-egitim",
+          "siralamaSabit": true,
+          "soru": "I. Genel yaygın eğitim programlarının düzenleniş şekli yönetmelikle tespit edilir.\nII. Genel, mesleki ve teknik yaygın eğitimdeki resmi, özel ve gönüllü kuruluşlar arası koordinasyon MEB'ce sağlanır.\nIII. Mesleki-teknik yaygın eğitim yürüten bakanlıklar, özerk kurumlar ve işletmeler arasındaki koordinasyon esasları yönetmelikle düzenlenir.\nBu üç ifade Doğru (D) – Yanlış (Y) olarak sıralandığında sonuç hangisi olur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 14,
+            "basiliSayfa": 597,
+            "pdfSayfa": 578
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (B: D-D-Y) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "D – D – D",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "D – D – Y"
+            },
+            {
+              "metin": "Y – D – Y",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Y – Y – Y",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "D – Y – D",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İlk iki ifade doğrudur.",
+            "Üçüncü ifade yanlıştır; mesleki-teknik yaygın eğitimdeki bakanlıklar, özerk kurumlar ve işletmeler arası koordinasyon ve işbirliği esasları yönetmelikle değil **kanunla** düzenlenir."
+          ]
+        },
+        {
+          "id": "k1739b-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "yuksekogretim",
+          "siralamaSabit": true,
+          "soru": "I. Çeşitli kademelerde bilimsel öğretim yapmak\nII. Araştırma sonuçlarını gösteren, bilim ve tekniğin ilerlemesini sağlayan yayınlar yapmak\nBu iki görev 1739 sayılı Kanun'a göre hangi bölümün amaç ve görevlerindendir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 15,
+            "basiliSayfa": 597,
+            "pdfSayfa": 578
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "İlköğretim",
+              "yanilgi": "okul-oncesi-ilkogretim-karisikligi"
+            },
+            {
+              "metin": "Ortaöğretim",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "Yükseköğretim"
+            },
+            {
+              "metin": "Yaygın eğitim",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Hayat boyu öğrenme",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Bilimsel öğretim yapmak ve bilimsel araştırma sonuçlarını yayınlamak **yükseköğretimin** görevlerindendir."
+          ]
+        },
+        {
+          "id": "k1739b-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "ilkogretim",
+          "soru": "'Mecburi ilköğretim çağı, ----- yaş grubundaki çocukları kapsar. İlkokulların birinci sınıflarına o yılın ----- tarihinde ----- ayını dolduran çocukların kaydı yapılır.' boşluklarına sırasıyla neler getirilmelidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 20,
+            "basiliSayfa": 598,
+            "pdfSayfa": 579
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "6–14 / 31 Aralık / 72"
+            },
+            {
+              "metin": "6–13 / 30 Eylül / 69",
+              "yanilgi": "yas-tarih-karisikligi"
+            },
+            {
+              "metin": "5–14 / 31 Ekim / 67",
+              "yanilgi": "yas-tarih-karisikligi"
+            },
+            {
+              "metin": "6–14 / 30 Eylül / 68",
+              "yanilgi": "yas-tarih-karisikligi"
+            },
+            {
+              "metin": "7–14 / 1 Haziran / 70",
+              "yanilgi": "yas-tarih-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "1739 sayılı Kanun'a göre mecburi ilköğretim çağı **6–14 yaş** grubudur ve birinci sınıfa o yılın **31 Aralık** tarihinde **72 ay**ını dolduran çocuklar kaydedilir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k1739-ogretmenlik-bina-arac-gorevler",
+      "dersId": "kanun-1739-metk",
+      "sira": 3,
+      "ad": "Öğretmenlik Mesleği, Okul Binaları, Araç-Gereçler ve Devletin Görevleri",
+      "onkosullar": [
+        "k1739-orgun-ve-yaygin-egitim-yapisi"
+      ],
+      "ozet": "MEB'e bağlı Eğitim Yüksekokulları Cumhurbaşkanı kararıyla kurulur; uzman ve usta öğreticiler örgün, yaygın ve hizmet içi eğitimde geçici veya sürekli görevlendirilebilir.\nÖğretmenler yaz tatilinde aralıksız 2 ay izinli olup rehberlik ve telafi görevlendirmelerinde izinleri 1 aydan az olamaz. Okul binaları MEB'ce planlanır; Hazine taşınmazları 5018 sayılı Kanun md. 46'ya bağlı olmaksızın satılabilir veya 4046 sayılı Kanun'la özelleştirilebilir.\nÖzel kesimce gönderilen ders kitabı taslakları ücret karşılığı incelenir. Yürütme, gözetim ve denetim MEB'e aittir; askerî eğitim kurumlarının dereceleri ve müfredatı MSB ile birlikte belirlenir; diğer bakanlıklara bağlı okulların denklik iptali esasları Cumhurbaşkanınca çıkarılan yönetmelikle düzenlenir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "591-594",
+          "pdfSayfa": "572-575"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "598",
+          "pdfSayfa": "579"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "601",
+          "pdfSayfa": "582"
+        },
+        {
+          "kod": "MEVZUAT-CS",
+          "basiliSayfa": "78-79",
+          "pdfSayfa": "74-75"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "ogretmenlik-meslegi",
+          "ad": "Eğitim Yüksekokulu, Usta Öğreticiler ve Hizmet İçi Yetişme",
+          "tanim": "MEB'e bağlı Eğitim Yüksekokulları Cumhurbaşkanı kararıyla kurulabilir. Uzman ve usta öğreticiler örgün/yaygın eğitimde ve hizmet içi kurs, seminer ve konferanslarda geçici veya sürekli görevlendirilebilir. Öğretmenlerin yaz-akşam okulları, hizmet içi belgeleri, yurt içi-dışı izinleri ve konutları yönetmelik ve bütçe ödenekleriyle düzenlenir.",
+          "karisir": [
+            "ogretmen-izinleri"
+          ]
+        },
+        {
+          "id": "ogretmen-izinleri",
+          "ad": "Öğretmenlerin İzin ve Tatilleri",
+          "tanim": "Öğretmenler yaz tatilinde aralıksız 2 ay izinlidir; kalan tatillerde mesleki çalışma yapar. Rehberlik öğretmenleri (tercih/alan/öğrenci tanılama) ve telafi eğitimi nedeniyle (2 haftadan fazla ara verilmesi hâlinde) izni kısaltılan öğretmenlerin izinleri 1 aydan az olamaz. Yöneticilik/merkez-il-ilçe MEM görevlileri 657 sayılı DMK md. 102 ve md. 103/1'e tabidir; müdür ve müdür yardımcıları sıra ile izin kullanır.",
+          "karisir": [
+            "ogretmenlik-meslegi"
+          ]
+        },
+        {
+          "id": "okul-binalari-tesisleri",
+          "ad": "Okul Binaları ve Tesisleri",
+          "tanim": "MEB planlar ve yaptırır; bütçeye her yıl ödenek konur ve vatandaş yardımları teşvik edilir. MEB'e tahsisli Hazine taşınmazlarının tahsis kaldırması ve 5018 sayılı Kanun md. 46'ya bağlı olmaksızın satışına (kaynakta) Maliye Bakanı yetkilidir; 4046 sayılı Kanun'la özelleştirme ve genel bütçenin (B) işaretli cetveline gelir kaydı yapılır.",
+          "karisir": [
+            "egitim-arac-gerecleri"
+          ]
+        },
+        {
+          "id": "egitim-arac-gerecleri",
+          "ad": "Eğitim Araç-Gereçleri ve Ders Kitaplarının İncelenmesi",
+          "tanim": "Ders kitapları, yardımcı basılı malzemeler ve diğer araç-gereçleri MEB sağlar, geliştirir, standartlaştırır; süre/telif/fiyatını tespit eder. Hazırlama, inceleme ve redaksiyona ücret ödenir; özel kesimce ders kitabı olarak gönderilen eserler ücret karşılığı incelenir. Yarışma ödülleri ve kabul/inceleme esasları MEB yönetmeliğiyle düzenlenir.",
+          "karisir": [
+            "okul-binalari-tesisleri"
+          ]
+        },
+        {
+          "id": "gorev-ve-sorumluluk",
+          "ad": "Devletin Eğitim ve Öğretim Alanındaki Görev ve Sorumluluğu",
+          "tanim": "Yürütme, gözetim ve denetim MEB'e aittir. Askerî okullar hariç kanuna aykırı eğitim faaliyeti yasaktır. İlköğretim, lise veya dengi okullar MEB izni olmadan açılamaz; askerî eğitim kurumlarının dereceleri ve müfredatı MSB ile birlikte belirlenir; diğer bakanlıklara bağlı okulların denklik iptali esasları Cumhurbaşkanınca çıkarılan yönetmelikle düzenlenir. Yurt dışı eğitimde askerî öğrenciler hariç MEB sorumludur.",
+          "karisir": [
+            "ogretmenlik-meslegi"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Öğretmenlik Mesleği ve İzin-Tatil Süreleri",
+          "metin": "Kaynak kitapta bu bölümün ana başlığı (*5. Öğretmenlik Mesleği*) dizgide atlanmıştır ve adaylık/kariyer basamaklarına dair hükümler bu baskıda yer almamaktadır. Mevcut metin şu başlıkları kapsar:\n- **Eğitim Yüksekokulu:** MEB'e bağlı ve öğretmenlik formasyonu veren eğitim yüksekokulları **Cumhurbaşkanı kararı** ile kurulabilir.\n- **Uzman ve usta öğreticiler:** Örgün/yaygın kurumlar ile hizmet içi kurs, seminer ve konferanslarda **geçici veya sürekli** görevlendirilebilir; şartlar, görev ve yetkiler yönetmelikle saptanır.\n- **Hizmet içi, yurt içi-dışı yetişme ve konutlar:** Yaz/akşam okullarıyla üst öğrenim; kurs/seminer belgelerinin atama-yükselme-nakillerde değerlendirilmesi ve aylıklı/aylıksız izin yönetmelikle belirlenir. Mahrumiyet bölgeleri öncelikli **öğretmen konutları** okul binalarıyla birlikte planlanır.",
+          "tablo": {
+            "basliklar": [
+              "Personel / Durum",
+              "İzin Süresi / Dayanak"
+            ],
+            "satirlar": [
+              [
+                "Öğretmen (olağan)",
+                "Yaz tatilinde aralıksız 2 ay izin; kalan tatilde mesleki çalışma"
+              ],
+              [
+                "Rehberlik öğretmeni (tercih, alan seçimi, tanılama)",
+                "İzin/tatilde görevlendirilebilir; izni 1 aydan az olamaz"
+              ],
+              [
+                "Salgın/afet/hava koşulları nedeniyle telafi",
+                "Eğitim 2 haftadan fazla yapılamazsa kısaltılabilir; izni 1 aydan az olamaz"
+              ],
+              [
+                "İkinci görev yönetici, yüz yüze eğitim olmayan kurum, merkez ve il/ilçe MEM görevlisi",
+                "657 sayılı DMK md. 102 ve md. 103/1 yıllık izin hükümleri"
+              ],
+              [
+                "Okul müdürü ve müdür yardımcısı",
+                "Tatil aylarında okul işlerini ayarlamak şartıyla sıra ile"
+              ]
+            ]
+          },
+          "uyari": "Bu baskıda öğretmen adaylığı ve kariyer basamaklarına ilişkin ayrı bir hüküm bulunmamaktadır; yalnızca yukarıdaki alt başlıklar kapsanmaktadır."
+        },
+        {
+          "baslik": "Okul Binaları, Tesisler ve Taşınmaz Değerlendirmesi",
+          "metin": "Okul bina ve tesisleri çevrenin ihtiyaçları ve program özelliklerine göre **MEB** tarafından planlanıp yaptırılır; her yıl MEB bütçesine ödenek konur ve vatandaş yardımları teşvik edilir.\n- MEB'e tahsisli Hazine mülkiyetindeki taşınmazların, MEB ile mutabık kalınarak tahsisini kaldırmaya ve **5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 46. maddesine bağlı olmaksızın** satmaya kaynak metne göre **Maliye Bakanı** yetkilidir.\n- MEB'in uygun gördükleri **24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun** uyarınca Özelleştirme İdaresi Başkanlığına bildirilir ve Özelleştirme Yüksek Kurulunca kapsama alınır; giderler düşüldükten sonra gelir Hazineye aktarılır.\n- Taşınmaz satış gelirleri genel bütçenin **(B) işaretli cetveline** gelir kaydedilir; okul yapımı ve onarımı için MEB bütçesine ödenek kaydetmeye kaynakta **Maliye Bakanı** yetkilidir."
+        },
+        {
+          "baslik": "Eğitim Araç ve Gereçleri ile Ders Kitapları",
+          "metin": "Eğitim araç-gereçleri; ders kitapları, öğretmen ve öğrencilere kaynak veya yardımcı basılı malzemeler ve millî eğitimin genel amaçlarına yararlı diğer eserleri kapsar. MEB bunları sağlama, geliştirme, standartlaştırma, kullanılma süresi/telif/fiyat belirleme ve paralı veya parasız sunma görevini; hazırlama-imal-satın alma, komisyon/yarışma veya özel kesimden seçme-tavsiye yollarıyla yürütür.\n- MEB'ce hazırlanacak veya hazırlatılacak kitapların hazırlama, inceleme ve redaksiyonunda görev alanlara **ücret ödenir**.\n- Yarışma ödülünün ödeme usul-esasları ve miktarı **yönetmelikle** belirlenir.\n- Özel kesimce hazırlanan ve ders kitabı olarak okutulmak üzere MEB'e gönderilen eserler **ücret karşılığı** incelenir (ücretsiz değildir!).\n- Kabul, uygunluk süresi, telif, inceleme ücreti, yayınevi kriterleri ve ders kitabı dışı araçların esasları MEB yönetmeliğiyle düzenlenir."
+        },
+        {
+          "baslik": "Eğitim ve Öğretim Alanındaki Görev ve Sorumluluk",
+          "metin": "Devletin bu alandaki görevleri dört alt başlıkta toplanır:",
+          "tablo": {
+            "basliklar": [
+              "Başlık",
+              "Temel Hüküm / Yetkili Merci"
+            ],
+            "satirlar": [
+              [
+                "Yürütme, gözetim ve denetim",
+                "Devlet adına MEB sorumludur"
+              ],
+              [
+                "Yasaklık",
+                "Askerî maksatlarla açılacak okullar hariç kanuna aykırı eğitim faaliyeti yapılamaz"
+              ],
+              [
+                "Okul açma yetkisi",
+                "İlköğretim, lise veya dengi okul MEB izni olmadan açılamaz; derecelerin tayini MEB'e aittir. Askerî eğitim kurumlarının dereceleri ve müfredatı MSB ile birlikte tespit edilir. Diğer bakanlıklara bağlı lise ve dengi okulların program/yönetmelikleri birlikte yapılır, MEB onaylar."
+              ],
+              [
+                "Denklik iptali mevzuatı",
+                "Diğer bakanlıklara bağlı okullar MEB denetimindedir; uygun ortam/nitelik taşımayanların denkliği MEB'ce iptal edilir. Esasları Cumhurbaşkanınca çıkarılan yönetmelikle düzenlenir."
+              ],
+              [
+                "Yurt dışı eğitim",
+                "Türk vatandaşlarının yurt dışı eğitim, öğrenim ve ihtisas hizmetlerinden (askerî öğrenciler hariç) MEB sorumludur"
+              ]
+            ]
+          },
+          "uyari": "Kitabın s. 594 ana metninde '(Askerî liseler dâhil)' ibaresi yer almazken aynı sayfadaki Örnek Soru, s. 598 KT Q17 ve s. 601 Anahtar Notlar'da bu ibare korunmuştur. Çıkmış sorularda (2009, 2010 MEB-Müfettişlik) temel ölçüt, askerî eğitim kurumlarının derecelerinin **yalnız MSB** tarafından değil **MSB ile MEB birlikte** tespit edilmesidir."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Salgın hastalık nedeniyle bir ilde eğitim 3 hafta yapılamamış ve telafi ders yılı içinde bitirilememiştir. Yaz tatilinde öğretmenlerin izin durumu nasıl olur?",
+          "adimlar": [
+            "Ara verme **2 haftadan fazla** olduğu ve telafi ders yılı içinde tamamlanamadığı için MEB yaz tatilinde izinleri kısaltabilir.",
+            "Ancak öğretmenlerin yaz tatili izni bu durumda dahi **1 aydan az olamaz**."
+          ],
+          "cevap": "İzin kısaltılabilir, ancak 1 aydan az olamaz."
+        },
+        {
+          "soru": "Diğer bakanlıklara bağlı okullardan uygun eğitim ortamı ve niteliği taşımayanların denkliğinin iptaline ilişkin esaslar hangi mevzuatla düzenlenir?",
+          "adimlar": [
+            "MEB yönetmeliği değil, kanunun özel olarak atıf yaptığı üst yürütme düzenlemesi aranmalıdır.",
+            "1739'a göre bu esaslar **Cumhurbaşkanınca çıkarılan yönetmelik** ile düzenlenir."
+          ],
+          "cevap": "Cumhurbaşkanınca çıkarılan yönetmelik"
+        },
+        {
+          "soru": "Özel kesimce hazırlanan ve ders kitabı olarak okutulmak üzere MEB'e gönderilen eserlerin inceleme ücreti durumu nedir?",
+          "adimlar": [
+            "MEB'in görevlendirdiği hazırlama/inceleme/redaksiyon ekibine ücret ödenir.",
+            "Özel kesimce gönderilen eserler de ücretsiz değil **ücret karşılığı** incelenir."
+          ],
+          "cevap": "Ücret karşılığı incelenir."
+        }
+      ],
+      "ipuclari": [
+        "İstisna iki kez karşımıza çıkar: **Yasaklık**ta *askerî maksatlı okullar hariç*; **Yurt dışı eğitim**de *askerî öğrenciler hariç*.",
+        "**Askerî eğitim kurumları dereceleri** = yalnız MSB değil, **MSB ve MEB birlikte**. **Diğer bakanlık lise/dengi program ve yönetmelikleri** = birlikte yapılır, **MEB onaylar**.",
+        "**Denklik iptali esasları** = MEB yönetmeliği veya Cumhurbaşkanlığı kararnamesi değil, **Cumhurbaşkanınca çıkarılan yönetmelik**.",
+        "Taşınmazlarda **5018 md. 46**'ya bağlı olmaksızın satış, **4046 sayılı Kanun**la özelleştirme ve genel bütçenin **(B) işaretli cetveli** sayısını birlikte hatırla."
+      ],
+      "yanilgilar": [
+        {
+          "id": "yetki-merci-karisikligi",
+          "ad": "Okul açma, askerî kurum derecesi ve Eğitim Yüksekokulu yetkilerini karıştırma",
+          "neden": "MSB, MEB ve Cumhurbaşkanı yetkileri birbirine karıştırılır.",
+          "hatirlatma": "Eğitim Yüksekokulu: Cumhurbaşkanı kararı. Askerî kurum dereceleri: MSB ile MEB birlikte. Diğer bakanlık lise programları: birlikte yapılır, MEB onaylar.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "ogretmenlik-meslegi",
+            "gorev-ve-sorumluluk"
+          ]
+        },
+        {
+          "id": "mevzuat-turu-karisikligi",
+          "ad": "Denklik iptali ve diğer yönetmelik türlerini karıştırma",
+          "neden": "Cumhurbaşkanınca çıkarılan yönetmelik yerine MEB yönetmeliği, CB kararnamesi veya kanun seçilir.",
+          "hatirlatma": "Denklik iptali esasları Cumhurbaşkanınca çıkarılan yönetmelikle; kitap kabul/inceleme ve usta öğretici esasları MEB yönetmeliğiyle düzenlenir.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "gorev-ve-sorumluluk",
+            "egitim-arac-gerecleri"
+          ]
+        },
+        {
+          "id": "izin-sure-karisikligi",
+          "ad": "Öğretmen izin sürelerini ve 657 atfını karıştırma",
+          "neden": "2 ay, 1 ay ve 2 hafta eşikleri ile kimlerin 657'ye tabi olduğu karışır.",
+          "hatirlatma": "Olağan yaz izni aralıksız 2 ay; rehberlik veya 2 haftadan fazla ara vermeli telafi durumunda en az 1 ay. İkinci görev yönetici ve MEM görevlileri 657 md. 102 ve md. 103/1'e tabidir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "ogretmen-izinleri"
+          ]
+        },
+        {
+          "id": "bina-kitap-karisikligi",
+          "ad": "Ders kitabı inceleme ücreti ile taşınmaz kanun atıflarını karıştırma",
+          "neden": "'Ücretsiz incelenir' ifadesi doğru sanılır; 5018 ve 4046 sayılı kanunların rolleri karışır.",
+          "hatirlatma": "Özel kesim kitapları ücret karşılığı incelenir. 5018 md. 46'ya bağlı olmaksızın satış, 4046 sayılı Kanun'la özelleştirme, (B) işaretli cetvele gelir kaydı yapılır.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "okul-binalari-tesisleri",
+            "egitim-arac-gerecleri"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "k1739c-al-1",
+          "rol": "alistirma",
+          "altKavram": "ogretmenlik-meslegi",
+          "siralamaSabit": true,
+          "soru": "I. Geçici veya sürekli olarak görevlendirilebilirler.\nII. Örgün ve yaygın eğitim kurumlarında görevlendirilebilirler.\nIII. Hizmet içi eğitim kurslarında görev alabilirler.\nUzman ve usta öğreticilerle ilgili yukarıdaki bilgilerden hangileri doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 591,
+            "pdfSayfa": 572
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 591 Örnek Soru (C)."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgi": "izin-sure-karisikligi"
+            },
+            {
+              "metin": "I ve II",
+              "yanilgi": "izin-sure-karisikligi"
+            },
+            {
+              "metin": "I, II ve III"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "izin-sure-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "izin-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Uzman ve usta öğreticiler örgün ve yaygın eğitim kurumları ile hizmet içi kurs, seminer ve konferanslarda geçici veya sürekli görevlendirilebilir; **üç ifade de** doğrudur."
+          ]
+        },
+        {
+          "id": "k1739c-al-2",
+          "rol": "alistirma",
+          "altKavram": "egitim-arac-gerecleri",
+          "soru": "1739 sayılı Kanun'a göre okullarda okutulacak kitapların tespiti ve ücret ödenmesiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 593,
+            "pdfSayfa": 574
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 593 Örnek Soru (B)."
+          },
+          "secenekler": [
+            {
+              "metin": "Ders kitabı yarışmalarında derece alanların ödül usul-esasları ve miktarı yönetmelikle belirlenir.",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "Özel kesimce ders kitabı olarak okutulmak üzere MEB'e gönderilen eserler ücretsiz incelenir."
+            },
+            {
+              "metin": "MEB'ce hazırlanan veya hazırlatılan kitapların hazırlama, inceleme ve redaksiyon ekibine ücret ödenir.",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "Ders kitabı dışındaki araçların kullanımı ve hangilerinden inceleme ücreti alınacağı yönetmelikle belirlenir.",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "Ders kitaplarının inceleme işlemleri ve alınacak ücret miktarı MEB yönetmeliğiyle düzenlenir.",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Özel kesimce hazırlanan ve okullarda ders kitabı olarak okutulmak üzere MEB'e gönderilen eserler ücretsiz değil **ücret karşılığı** incelenir."
+          ]
+        },
+        {
+          "id": "k1739c-al-3",
+          "rol": "alistirma",
+          "altKavram": "gorev-ve-sorumluluk",
+          "soru": "'Askerî maksatlarla açılacak okullar hariç, bu kanun hükümlerine aykırı hiçbir eğitim faaliyetinde bulunulamaz.' hükmü hangi görev ve sorumluluk başlığında yer alır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 594,
+            "pdfSayfa": 575
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 594 Örnek Soru (D)."
+          },
+          "secenekler": [
+            {
+              "metin": "Yürütme",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Gözetim ve denetim",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Okul açma yetkisi",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Yasaklık"
+            },
+            {
+              "metin": "Yurt dışı eğitim",
+              "yanilgi": "yetki-merci-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Askerî okullar istisnası dışında kanuna aykırı eğitim faaliyetini yasaklayan hüküm **Yasaklık** başlığı altındadır."
+          ]
+        },
+        {
+          "id": "k1739c-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "gorev-ve-sorumluluk",
+          "siralamaSabit": true,
+          "soru": "I. Türkiye'de ilköğretim okulu, lise veya dengi okullar MEB izni olmaksızın açılamaz.\nII. MEB veya diğer bir bakanlıkça açılan okullar (askerî liseler dâhil) ile özel okulların derecelerinin tayini MEB'e aittir.\nIII. Askerî eğitim kurumlarının dereceleri yalnız Millî Savunma Bakanlığı tarafından tespit edilir.\n'Okul açma yetkisi'yle ilgili yukarıdakilerden hangileri doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 17,
+            "basiliSayfa": 598,
+            "pdfSayfa": 579
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (E: I ve II) ile uyumlu; II. öncülde 'askerî liseler dâhil' eski ifadesi korunmuştur."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "I ve II"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "İlk iki öncül kaynak anahtarına göre doğru kabul edilir.",
+            "Üçüncü öncül yanlıştır; askerî eğitim kurumlarının dereceleri ve müfredatı MSB ile **MEB birlikte** tespit eder."
+          ]
+        },
+        {
+          "id": "k1739c-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "gorev-ve-sorumluluk",
+          "soru": "Diğer bakanlıklara bağlı okullardan uygun eğitim ortamı ve niteliği taşımayanların denkliği MEB'ce iptal edilir. Bu işleme ilişkin esaslar hangi mevzuatla düzenlenir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Testi",
+            "soruNo": 18,
+            "basiliSayfa": 598,
+            "pdfSayfa": 579
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yönerge",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanlığı kararnamesi",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanınca çıkarılan yönetmelik"
+            },
+            {
+              "metin": "Millî Eğitim Bakanlığınca çıkarılan yönetmelik",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            },
+            {
+              "metin": "Kanun",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Diğer bakanlıklara bağlı okulların denklik iptaline ait esaslar **Cumhurbaşkanınca çıkarılan yönetmelik** ile düzenlenir."
+          ]
+        },
+        {
+          "id": "k1739c-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "gorev-ve-sorumluluk",
+          "soru": "1739 sayılı Kanun'da 'okul açma yetkisi' kapsamında askerî eğitim kurumlarının dereceleri hangi iki merci tarafından birlikte tespit edilir?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Görev ve Sorumluluklar",
+            "soruNo": 9,
+            "basiliSayfa": 78,
+            "pdfSayfa": 74
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS PDF 75 cevap anahtarı (9: B) ile uyumlu (2010 MEB-Müfettişlik)."
+          },
+          "secenekler": [
+            {
+              "metin": "Millî Savunma Bakanlığı – Cumhurbaşkanlığı",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Millî Savunma Bakanlığı – Millî Eğitim Bakanlığı"
+            },
+            {
+              "metin": "Genelkurmay Başkanlığı – Millî Eğitim Bakanlığı",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Genelkurmay Başkanlığı – Millî Savunma Bakanlığı",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Genelkurmay Başkanlığı – Cumhurbaşkanlığı",
+              "yanilgi": "yetki-merci-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Askerî eğitim kurumlarının dereceleri ve müfredatı **Millî Savunma Bakanlığı ile Millî Eğitim Bakanlığı** tarafından birlikte belirlenir."
+          ]
+        },
+        {
+          "id": "k1739c-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "gorev-ve-sorumluluk",
+          "soru": "1739 sayılı Kanun'un 'okul açma yetkisi' hükümlerine göre aşağıdakilerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Görev ve Sorumluluklar",
+            "soruNo": 11,
+            "basiliSayfa": 79,
+            "pdfSayfa": 75
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS PDF 75 cevap anahtarı (11: A) ile uyumlu (2009 MEB-Müfettişlik)."
+          },
+          "secenekler": [
+            {
+              "metin": "Askerî eğitim kurumlarının dereceleri Millî Savunma Bakanlığı tarafından tespit edilir."
+            },
+            {
+              "metin": "Türkiye'de ilköğretim okulu, lise veya dengi okullar MEB izni olmaksızın açılamaz.",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Diğer bakanlıklara bağlı lise ve dengi okulların program-yönetmelikleri birlikte yapılır ve MEB'ce onanır.",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Diğer bakanlıklara bağlı okullar MEB gözetim ve denetimine tabidir.",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "MEB veya diğer bakanlıkça açılan okullar ile özel okulların derecelerinin tayini MEB'e aittir.",
+              "yanilgi": "yetki-merci-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Askerî eğitim kurumlarının dereceleri yalnız Millî Savunma Bakanlığınca değil, **MEB ile birlikte** tespit edilir."
+          ]
+        },
+        {
+          "id": "k1739c-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "ogretmen-izinleri",
+          "soru": "Salgın hastalık nedeniyle eğitim 2 haftadan fazla yapılamayıp telafi ders yılı içinde bitirilemediğinde ya da rehberlik öğretmenleri tercih döneminde görevlendirildiğinde, öğretmenlerin izin süresi aşağıdakilerden hangisinden az olamaz?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 592,
+            "pdfSayfa": 573
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 592 öğretmenlerin izin ve tatilleri metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "15 gün",
+              "yanilgi": "izin-sure-karisikligi"
+            },
+            {
+              "metin": "20 gün",
+              "yanilgi": "izin-sure-karisikligi"
+            },
+            {
+              "metin": "1 ay"
+            },
+            {
+              "metin": "2 ay",
+              "yanilgi": "izin-sure-karisikligi"
+            },
+            {
+              "metin": "6 hafta",
+              "yanilgi": "izin-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Olağan yaz tatili izni aralıksız **2 ay**dır; rehberlik görevlendirmesi veya 2 haftadan fazla kesinti sonrası yaz telafisi hâlinde izinler **1 aydan az olamaz**."
+          ]
+        },
+        {
+          "id": "k1739c-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "okul-binalari-tesisleri",
+          "soru": "1739 sayılı Kanun'a göre MEB'e tahsisli Hazine taşınmazlarının satışında bağlı olunmayan kanun maddesi ile özelleştirme işlemlerinde uygulanan kanun numarası sırasıyla hangileridir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 592,
+            "pdfSayfa": 573
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 592 okul binaları ve tesisleri metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "657 sayılı Kanun md. 102 – 5018 sayılı Kanun",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "5018 sayılı Kanun md. 46 – 4046 sayılı Kanun"
+            },
+            {
+              "metin": "4046 sayılı Kanun md. 46 – 657 sayılı Kanun",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "5018 sayılı Kanun md. 103 – 1739 sayılı Kanun",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "657 sayılı Kanun md. 46 – 4046 sayılı Kanun",
+              "yanilgi": "bina-kitap-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "MEB'e tahsisli Hazine taşınmazları **5018 sayılı Kamu Malî Yönetimi ve Kontrol Kanununun 46. maddesine** bağlı olmaksızın satılabilir.",
+            "Özelleştirme işlemleri ise **24/11/1994 tarihli ve 4046 sayılı Özelleştirme Uygulamaları Hakkında Kanun** uyarınca yürütülür."
+          ]
+        },
+        {
+          "id": "k1739c-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "gorev-ve-sorumluluk",
+          "soru": "Türk vatandaşlarının yurt dışında eğitim, öğrenim ve ihtisas görmeleriyle ilgili devlet hizmetlerinin düzenlenmesinden aşağıdakilerden hangisi hariç olmak üzere MEB sorumludur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 594,
+            "pdfSayfa": 575
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 594 yurt dışı eğitim metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Tıp ihtisası öğrencileri",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Öğretmen adayları",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Lisansüstü burslular",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Askerî öğrenciler"
+            },
+            {
+              "metin": "Güzel sanatlar öğrencileri",
+              "yanilgi": "yetki-merci-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Yurt dışındaki eğitim, öğrenim ve ihtisas hizmetlerinin düzenlenmesinde **askerî öğrenciler hariç** Millî Eğitim Bakanlığı sorumludur."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+      "dersId": "kanun-222-ilkogretim",
+      "sira": 1,
+      "ad": "222 Sayılı Kanun: Kurumlar, Görevliler, Takvim ve Mecburi Çağ",
+      "onkosullar": [],
+      "ozet": "222 sayılı Kanun kapsamında ilköğretim; 6–14 yaş grubundaki çocuklar için mecburi, Devlet okullarında parasız temel eğitimdir ve 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduranlar kaydedilir.\nİlköğretim 4+4 yıllık zorunlu ilkokul ve ortaokuldan oluşur; kurumlar mecburi (ilköğretim okulları, yetiştirici-tamamlayıcı sınıf/kurslar, özel eğitim) ve isteğe bağlı (okul öncesi, tamamlayıcı sınıf/kurslar) olarak ayrılır.\nİlde görevli personelin nitelik, görev ve atanma esasları ile açılma-kapanma ve ara verme zamanları yönetmelikle belirlenir; öğretmenler yaz tatilinde aralıksız 2 ay izinlidir.\nBir öğretim yılı derslerin başlamasından 1 hafta öncesinden son sınıf sınavları bitimine dek sürer; künye çizelgesi en az 15 gün önce 3 nüsha hazırlanır, bitiremeyenlere en çok 2 yıl ek süre verilir ve birleştirilmiş sınıflar dâhil öğretmen başına en fazla 40 öğrenci düşebilir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "605-608",
+          "pdfSayfa": "584-587"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "613-616",
+          "pdfSayfa": "592-595"
+        },
+        {
+          "kod": "MEVZUAT-CS",
+          "basiliSayfa": "83-96",
+          "pdfSayfa": "77-90"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "mecburi-ilkogretim-cagi",
+          "ad": "Mecburi İlköğretim Çağı",
+          "tanim": "6–14 yaş aralığındaki çocukları kapsayan zorunlu öğrenim dönemidir. İlkokul 1. sınıfa ilgili yılın 31 Aralık tarihinde 72 ayını dolduranlar alınır; erken başlama veya erteleme yönetmelikle düzenlenir.",
+          "karisir": [
+            "ogretim-yili-takvim"
+          ]
+        },
+        {
+          "id": "mecburi-kurumlar",
+          "ad": "Mecburi İlköğretim Kurumları",
+          "tanim": "Gündüzlü, pansiyonlu, yatılı ve gezici ilköğretim okulları; yetiştirici ve tamamlayıcı sınıflar ve kurslar ile özel eğitime muhtaç çocuklar için açılan okul ve sınıflardır.",
+          "karisir": [
+            "istege-bagli-kurumlar"
+          ]
+        },
+        {
+          "id": "istege-bagli-kurumlar",
+          "ad": "İsteğe Bağlı İlköğretim Kurumları",
+          "tanim": "Mecburi öğrenim çağına gelmemiş çocuklara yönelik okul öncesi eğitim kurumları ile çağ dışına çıkmış yurttaşlara yönelik tamamlayıcı sınıflar ve kurslardır.",
+          "karisir": [
+            "mecburi-kurumlar"
+          ]
+        },
+        {
+          "id": "aile-baskani",
+          "ad": "Aile Başkanı",
+          "tanim": "Veli veya vasi statüsünde olmadığı hâlde ilköğretime devam zorunluluğu bulunan çocukları sürekli olarak yanında bulunduran, barındıran veya çalıştıran kişidir.",
+          "karisir": [
+            "gorevliler-ve-yetki"
+          ]
+        },
+        {
+          "id": "ogretim-yili-takvim",
+          "ad": "Öğretim Yılı ve Takvim",
+          "tanim": "Derslerin başlamasından 1 hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar geçen süredir. İlköğretim Haftası her yıl Eylül ayının 3. haftasıdır; künye çizelgesi en az 15 gün önce 3 nüsha hazırlanır.",
+          "karisir": [
+            "mecburi-ilkogretim-cagi"
+          ]
+        },
+        {
+          "id": "gorevliler-ve-yetki",
+          "ad": "İlde İlköğretim Görevlileri",
+          "tanim": "Müdür ve yardımcıları, öğretmenler (sınıf, branş, okul öncesi, özel eğitim, gezici ve usta öğreticiler), rehberlik uzmanları ile sağlık, teknik, genel idare ve yardımcı hizmet personelidir; esasları yönetmelikle belirlenir.",
+          "karisir": [
+            "aile-baskani"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Temel İlkeler, Mecburi Çağ ve 72 Ay Ölçütü",
+          "metin": "222 sayılı Kanun ilköğretimi, tüm yurttaşların millî amaçlar doğrultusunda bedensel, zihinsel ve ahlaki gelişimini sağlayan temel eğitim olarak tanımlar. İlköğretim çağındaki kız ve erkek çocuklar için **zorunludur** ve Devlet okullarında **parasızdır**. Türk vatandaşı çocuklar ilköğrenimlerini resmî veya özel Türk ilköğretim okullarında tamamlamakla yükümlüdür.\nYurt dışında bulunma, ikamet yerinde okul olmaması ya da sağlık sorunu nedeniyle devam edemeyip özel olarak eğitim görenler, sınavla ve yaşlarına uygun sınıflara veya mezuniyet sınavlarına kabul edilir.",
+          "tablo": {
+            "basliklar": [
+              "Ölçüt",
+              "Kanundaki Hüküm"
+            ],
+            "satirlar": [
+              [
+                "Mecburi çağ aralığı",
+                "6–14 yaş grubu"
+              ],
+              [
+                "1. sınıf kayıt koşulu",
+                "İlgili yılın 31 Aralık tarihinde 72 ayını doldurma"
+              ],
+              [
+                "Erken başlama / erteleme",
+                "Çocuğun gelişim durumuna göre yönetmelikle düzenlenir"
+              ],
+              [
+                "Öğrenim yapısı",
+                "4 yıl zorunlu ilkokul + 4 yıl zorunlu ortaokul"
+              ],
+              [
+                "İlköğretim Haftası",
+                "Her yıl Eylül ayının üçüncü haftası"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "İlköğretim Kurumları: Mecburi ve İsteğe Bağlı Ayrımı",
+          "metin": "İlkokul ve ortaokulun **bağımsız okullar** şeklinde kurulması esastır; ancak imkân ve koşullara göre **ortaokullar**, ilkokullarla ya da liselerle birlikte kurulabilir (ilkokullar liselerle birlikte kurulmaz). Şehir ve kasabalarda ihtiyaca göre yatılı veya pansiyonlu okullar açılabilir.\nNüfusun az veya dağınık olduğu yerlerde köyler **gruplaştırılarak** merkezi köylerde ilköğretim bölge okulları ve bunlara bağlı pansiyonlar kurulur; gruplaştırmanın **mümkün olmadığı** yerlerde ise yatılı ilköğretim bölge okulları veya gezici öğretmenli gezici okullar açılır. Köy halkı yayla, otlak veya bağa taşındığında köy okulu da onlarla birlikte göçüp günlük çalışmasını sürdürür.",
+          "tablo": {
+            "basliklar": [
+              "Sınıf",
+              "Kapsanan Kurumlar",
+              "Kimler Açabilir / Hedef Kitle"
+            ],
+            "satirlar": [
+              [
+                "Mecburi",
+                "İlköğretim okulları (gündüzlü, pansiyonlu, yatılı, gezici); yetiştirici ve tamamlayıcı sınıf-kurslar; özel eğitim okul ve sınıfları",
+                "Yetiştirici ve tamamlayıcı: gerçek/tüzel kişiler, belediyeler, özel idareler, Devlet (köyler sayılmamıştır)"
+              ],
+              [
+                "İsteğe bağlı",
+                "Okul öncesi eğitim kurumları; tamamlayıcı sınıf ve kurslar",
+                "Okul öncesi: çağ öncesi çocuklar. Tamamlayıcı: çağ dışına çıkmış yurttaşlar. Aynı 4 aktör açabilir."
+              ]
+            ]
+          },
+          "uyari": "Sınavda en sık yapılan tuzak: 'Yetiştirici ve tamamlayıcı' ile 'özel eğitim' kurumları **mecburidir**; 'tamamlayıcı' (yalın adıyla) ve 'okul öncesi' kurumları **isteğe bağlıdır**."
+        },
+        {
+          "baslik": "İlde Görevliler, Yaz Tatili ve Meslek Dışı Görev Yasağı",
+          "metin": "İlköğretim kurumlarındaki görevlilerin nitelikleri, görev-yetkileri ile atanma usul ve esasları **yönetmelikle** tespit edilir. Kurumun türü, büyüklüğü, anasınıfı ve özel eğitim sınıfı varlığına göre müdür/müdür yardımcıları, öğretmenler, rehberlik uzmanları ve sağlık-teknik-genel idare-yardımcı hizmetler personeli görev yapar.\nAçılma, kapanma ve öğretime ara verme zamanları **Millî Eğitim Bakanlığınca çıkarılacak yönetmelikle** belirlenir. Yaz tatili **sınavların bitiminden yeni öğretim yılının başına kadar** sürer. Öğretmenler kanunlarla veya Cumhurbaşkanlığı kararnameleriyle verilen işler dışında meslek dışı bir görevle yükümlü tutulamaz.",
+          "tablo": {
+            "basliklar": [
+              "Konu",
+              "Doğru Hüküm",
+              "Sık Yapılan Yanlış"
+            ],
+            "satirlar": [
+              [
+                "Görevli listesi",
+                "Sınıf, branş, okul öncesi, özel eğitim, gezici öğr., usta öğretici, rehberlik uzmanı, sağlık/teknik/GİH/yardımcı hizmetler",
+                "Emniyet personelini bu listede saymak"
+              ],
+              [
+                "Yaz tatili süresi",
+                "Sınav bitiminden yeni öğretim yılı başına kadar",
+                "Sabit 1 Temmuz–1 Eylül sanmak"
+              ],
+              [
+                "Öğretmen yaz izni",
+                "Yaz tatilinde aralıksız 2 ay; izin içinde mesleki çalışma zorunluluğu yoktur",
+                "Aralıksız 3 ay sanmak"
+              ],
+              [
+                "Tek öğretmenli okul izni",
+                "Bölge ilköğretim müfettişleri ile ilçe eğitim müdürünce ayarlanır",
+                "Kaymakamca ayarlandığını sanmak"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Kayıt ve Kabul: Öğretim Yılı, Çizelge, Uzatma ve Mevcut",
+          "metin": "Çocuğun zamanında kaydından veli, vasi veya **aile başkanı** sorumludur. Aile başkanı, veli/vasi olmadığı hâlde çocuğu sürekli yanında bulunduran, barındıran veya çalıştıran kişidir. Kaydı yapılmayan çocukları okul müdürü **re'sen** kaydeder ve bildirir; yine gelmezse devamsız öğrenci işlemi uygulanır.\nNüfus cüzdanı olmayan veya nüfus kaydı bulunmayan çocukların yaşları, çocuklar görülerek **ihtiyar kurullarınca** saptanıp çizelgeye eklenir.",
+          "tablo": {
+            "basliklar": [
+              "Kural",
+              "Sayı / Süre",
+              "Uygulama Notu"
+            ],
+            "satirlar": [
+              [
+                "Bir öğretim yılı",
+                "Derslerden 1 hafta önce → son sınıf sınavları bitimi",
+                "Karne günü ya da 2 hafta önce değildir"
+              ],
+              [
+                "Künye çizelgesi",
+                "Derslerden en az 15 gün önce, 3 nüsha",
+                "Muhtar + okul müdürü hazırlar (okul, ilçe MEM, muhtar)"
+              ],
+              [
+                "Ek devam süresi",
+                "En çok 2 öğretim yılı daha",
+                "Bitiremeyene tasdikname verilip kaydı silinir"
+              ],
+              [
+                "Öğretmen başına öğrenci",
+                "En fazla 40 öğrenci",
+                "Birleştirilmiş sınıflar dâhildir"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Aşağıdaki kurumlardan hangisi 222 sayılı Kanun'a göre isteğe bağlı ilköğretim kurumudur: (1) Gezici okullar, (2) Özel eğitim okul ve sınıfları, (3) Tamamlayıcı sınıflar ve kurslar?",
+          "adimlar": [
+            "Gezici okullar gündüzlü/yatılı/pansiyonlu okullarla birlikte mecburi ilköğretim okulları arasındadır.",
+            "Özel eğitime muhtaç çocuklar için açılan okul ve sınıflar da mecburi gruptadır.",
+            "Yalın 'tamamlayıcı sınıflar ve kurslar' çağ dışına çıkmış yurttaşlar içindir ve okul öncesi kurumlarla birlikte isteğe bağlı gruptadır."
+          ],
+          "cevap": "Tamamlayıcı sınıflar ve kurslar"
+        },
+        {
+          "soru": "Bir ilköğretim okulunda dersler 9 Eylül'de başlayıp son sınıf sınavları 20 Haziran'da bitiyor. Kanun'a göre öğretim yılının başlangıcı ve muhtar künye çizelgesinin en geç hazırlanma tarihi nedir?",
+          "adimlar": [
+            "Bir öğretim yılı derslerin başlamasından 1 hafta önce başladığı için başlangıç 2 Eylül'dür; bitiş son sınıf sınavlarının bittiği 20 Haziran'dır.",
+            "Muhtarlar künye çizelgesini derslere başlamadan en az 15 gün önce 3 nüsha hâlinde hazırlar; 9 Eylül'den 15 gün önce 25 Ağustos'tur."
+          ],
+          "cevap": "Öğretim yılı: 2 Eylül–20 Haziran; çizelge en geç 25 Ağustos (3 nüsha)."
+        },
+        {
+          "soru": "Tek öğretmenli bir köy okulunda görevli öğretmenin yaz tatili iznini kim ayarlar ve öğretmen yaz tatili içinde aralıksız kaç ay izinlidir?",
+          "adimlar": [
+            "Tek öğretmenli okullarda yaz tatili izni, okulun korunması gözetilerek bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından düzenlenir (kaymakam değildir).",
+            "Öğretmenler yaz tatilinde aralıksız 2 ay izinlidir ve bu izin süresi içinde mesleki çalışmalara katılmakla yükümlü değildir."
+          ],
+          "cevap": "Bölge ilköğretim müfettişleri + ilçe eğitim müdürü; aralıksız 2 ay."
+        }
+      ],
+      "ipuclari": [
+        "'Yetiştirici ve tamamlayıcı' = **mecburi** (çağ içi); yalın 'tamamlayıcı' = **isteğe bağlı** (çağ dışı) ayrımını kelime kelime kontrol et.",
+        "Bağımsız kurulma esastır; ortaokul ilkokul veya liseyle kurulabilir, ancak ilkokul liseyle birlikte kurulmaz.",
+        "Takvim sayıları üçlüsü: öğretim yılı **1 hafta önce**, muhtar çizelgesi **15 gün önce / 3 nüsha**, İlköğretim Haftası **Eylül'ün 3. haftası**.",
+        "Öğretmen başı üst sınır **40**, ek devam **en çok 2 yıl**, 1. sınıf kayıt **31 Aralık'ta 72 ay**, yaz tatili öğretmen izni **aralıksız 2 ay**."
+      ],
+      "yanilgilar": [
+        {
+          "id": "mecburi-istege-bagli-karisikligi",
+          "ad": "Mecburi ve isteğe bağlı ilköğretim kurumlarını karıştırmak",
+          "neden": "Özel eğitim sınıfları veya 'yetiştirici ve tamamlayıcı' kursların isteğe bağlı; 'tamamlayıcı' kursların veya okul öncesinin mecburi olduğu sanılıyor.",
+          "hatirlatma": "Mecburi = ilköğretim okulları (gündüzlü/yatılı/pansiyonlu/gezici) + yetiştirici ve tamamlayıcı sınıf/kurslar + özel eğitim. İsteğe bağlı = okul öncesi + tamamlayıcı sınıf/kurslar.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "mecburi-kurumlar",
+            "istege-bagli-kurumlar"
+          ]
+        },
+        {
+          "id": "cag-ve-ay-tuzagi",
+          "ad": "Mecburi çağ ve 72 ay kayıt ölçütünü karıştırmak",
+          "neden": "1. sınıf kayıt sınırı olan 72 ay yerine 60, 66, 68 veya 70 ay seçiliyor ya da erken başlama/ertelemenin kanun/tüzükle düzenlendiği sanılıyor.",
+          "hatirlatma": "Mecburi çağ 6–14 yaş; 1. sınıf kaydı ilgili yılın 31 Aralık tarihinde 72 ayını dolduranlar içindir. Erken başlama ve erteleme yönetmelikle belirlenir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "mecburi-ilkogretim-cagi"
+          ]
+        },
+        {
+          "id": "kurum-birliktelik-ve-acma-yetkisi",
+          "ad": "Okulların birlikte kurulma, gruplaştırma ve kurs açma yetkilerini karıştırmak",
+          "neden": "İlkokulun liseyle kurulabileceği, köylerin yetiştirici/tamamlayıcı kurs açabileceği ya da gruplaştırmanın olmadığı yerde pansiyonlu bölge okulu açılacağı sanılıyor.",
+          "hatirlatma": "Bağımsız kurulma esastır; ortaokul ilkokul veya liseyle kurulabilir. Gruplaştırma mümkünse bölge okulu+pansiyon, değilse YİBO veya gezici okul. Kurs açma yetkisi listesinde 'köyler' yoktur.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "mecburi-kurumlar",
+            "istege-bagli-kurumlar"
+          ]
+        },
+        {
+          "id": "takvim-izin-ve-gorev-tuzagi",
+          "ad": "Yaz tatili, izin süresi, görevli listesi ve düzenleyici mercii karıştırmak",
+          "neden": "Yaz tatili 1 Temmuz–1 Eylül, öğretmen izni aralıksız 3 ay, tek öğretmenli okul izin mercii kaymakam sanılıyor ya da emniyet personeli görevli sayılıyor.",
+          "hatirlatma": "Yaz tatili sınav bitiminden yeni öğretim yılı başına kadardır; öğretmenler aralıksız 2 ay izinlidir (izin içinde mesleki çalışma zorunlu değil). Tek öğretmenli okul iznini müfettiş + ilçe eğitim müdürü ayarlar; görevli nitelik ve ataması yönetmelikle düzenlenir.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "gorevliler-ve-yetki",
+            "ogretim-yili-takvim"
+          ]
+        },
+        {
+          "id": "kayit-uzatma-ve-mevcut-tuzagi",
+          "ad": "Öğretim yılı tanımı, çizelge, ek süre, mevcut ve aile başkanını karıştırmak",
+          "neden": "Öğretim yılı 2 hafta önceden/karne gününe dek sanılıyor; çizelge 10 gün/2 nüsha, mevcut 30/45, ek süre 1/3 yıl olarak karıştırılıyor.",
+          "hatirlatma": "Öğretim yılı: 1 hafta önce → son sınıf sınav bitimi. Çizelge: 15 gün önce / 3 nüsha. Ek süre: en çok 2 yıl (sonra tasdikname). Mevcut: en fazla 40 (birleştirilmiş dâhil). Veli/vasi dışında çocuğu barındıran/çalıştıran = aile başkanı.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "ogretim-yili-takvim",
+            "aile-baskani"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "k222a-al-1",
+          "rol": "alistirma",
+          "altKavram": "mecburi-ilkogretim-cagi",
+          "soru": "222 sayılı Kanun'a göre ilkokulların 1. sınıfına ilgili yılın 31 Aralık tarihinde kaç ayını dolduran çocukların kaydı yapılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 605,
+            "pdfSayfa": 584
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 605 / PDF 584 örnek soru cevabı: E (72)."
+          },
+          "secenekler": [
+            {
+              "metin": "60",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "66",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "68",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "70",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "72"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Mecburi ilköğretim çağı 6–14 yaş grubunu kapsar ve ilkokul 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar kaydedilir."
+          ]
+        },
+        {
+          "id": "k222a-al-2",
+          "rol": "alistirma",
+          "altKavram": "mecburi-kurumlar",
+          "soru": "222 sayılı Kanun'a göre yetiştirici ve tamamlayıcı sınıflar ile kurslar aşağıdakilerden hangisi tarafından açılamaz?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Teşkilat",
+            "soruNo": 3,
+            "basiliSayfa": 84,
+            "pdfSayfa": 78
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: C (Köyler)."
+          },
+          "secenekler": [
+            {
+              "metin": "Özel idareler",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            },
+            {
+              "metin": "Belediyeler",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            },
+            {
+              "metin": "Köyler"
+            },
+            {
+              "metin": "Gerçek kişiler",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            },
+            {
+              "metin": "Tüzel kişiler",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Bu sınıf ve kurslar gerçek ve tüzel kişiler, belediyeler, özel idareler ile Devlet tarafından açılabilir; köyler sayılmamıştır."
+          ]
+        },
+        {
+          "id": "k222a-al-3",
+          "rol": "alistirma",
+          "altKavram": "ogretim-yili-takvim",
+          "soru": "222 sayılı Kanun'a göre birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı en fazla kaç olabilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 4,
+            "basiliSayfa": 608,
+            "pdfSayfa": 587
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 608 / PDF 587 örnek soru cevabı: D (40)."
+          },
+          "secenekler": [
+            {
+              "metin": "25",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "30",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "35",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "40"
+            },
+            {
+              "metin": "45",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Kanun gereği birleştirilmiş sınıflar da dâhil bir öğretmene düşen öğrenci sayısı 40'tan fazla olamaz."
+          ]
+        },
+        {
+          "id": "k222a-al-4",
+          "rol": "alistirma",
+          "altKavram": "gorevliler-ve-yetki",
+          "soru": "222 sayılı Kanun'a göre ilköğretim kurumlarındaki görevlilerin nitelikleri, görev-yetkileri ve atanma esasları aşağıdakilerden hangisi ile tespit edilir?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "İlde İlköğretim Görevlileri",
+            "soruNo": 1,
+            "basiliSayfa": 89,
+            "pdfSayfa": 83
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 90 / PDF 84 anahtar: D (Yönetmelik)."
+          },
+          "secenekler": [
+            {
+              "metin": "Yönerge",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Tebliğ",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Genelge",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Yönetmelik"
+            },
+            {
+              "metin": "Cumhurbaşkanlığı kararnamesi",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İlköğretim kurumlarındaki görevlilerin nitelikleri, görev ve yetkileri ile atanma usul ve esasları yönetmelikle belirlenir."
+          ]
+        },
+        {
+          "id": "k222a-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "istege-bagli-kurumlar",
+          "soru": "I. Okul öncesi eğitim kurumları\nII. Yetiştirici ve tamamlayıcı sınıf ve kurslar\nIII. Özel eğitime muhtaç çocuklar için kurulacak okul ve sınıflar\n222 sayılı Kanun'a göre yukarıdaki kurumlardan hangileri mecburi olmayıp isteğe bağlıdır?",
+          "siralamaSabit": true,
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Teşkilat",
+            "soruNo": 4,
+            "basiliSayfa": 84,
+            "pdfSayfa": 78
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: A (Yalnız I)."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I"
+            },
+            {
+              "metin": "Yalnız II",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Okul öncesi eğitim kurumları ile yalın tamamlayıcı sınıflar ve kurslar isteğe bağlıdır.",
+            "Yetiştirici-tamamlayıcı sınıf/kurslar ile özel eğitime muhtaç çocuklar için açılan okul ve sınıflar ise mecburi kurumlar arasındadır."
+          ]
+        },
+        {
+          "id": "k222a-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "mecburi-kurumlar",
+          "soru": "222 sayılı Kanun'a göre ilköğretim teşkilatıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Teşkilat",
+            "soruNo": 6,
+            "basiliSayfa": 85,
+            "pdfSayfa": 79
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: C."
+          },
+          "secenekler": [
+            {
+              "metin": "İlköğretim, 4 yıl zorunlu ilkokul ile 4 yıl zorunlu ortaokuldan oluşur.",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "Şehir ve kasabalarda ihtiyaca göre yatılı veya pansiyonlu okullar açılabilir.",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            },
+            {
+              "metin": "İlkokul ve ortaokulun bağımsız okullar olarak kurulması yalnızca istisnai durumlarda mümkündür."
+            },
+            {
+              "metin": "Özel eğitim okul ve sınıfları mecburi ilköğretim kurumlarındandır.",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "Okul öncesi eğitim kurumları isteğe bağlı grupta yer alır.",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İlkokul ve ortaokulun bağımsız okullar hâlinde kurulması istisnai değil **esastır**; yalnızca imkân ve şartlara göre ortaokullar ilkokul veya liselerle birlikte kurulabilir."
+          ]
+        },
+        {
+          "id": "k222a-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "mecburi-kurumlar",
+          "soru": "222 sayılı Kanun'a göre nüfusun az veya dağınık olduğu yerlere ilişkin aşağıdaki hükümlerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 2,
+            "basiliSayfa": 606,
+            "pdfSayfa": 585
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 606 / PDF 585 örnek soru cevabı: C."
+          },
+          "secenekler": [
+            {
+              "metin": "İlköğretim, 4 yıl süreli zorunlu ilkokul ve 4 yıl süreli zorunlu ortaokuldan oluşur.",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            },
+            {
+              "metin": "İmkân ve şartlara göre ortaokullar ilkokul veya liselerle birlikte kurulabilir.",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            },
+            {
+              "metin": "Köylerin gruplaştırılmasının mümkün olmadığı yerlerde ilköğretim bölge okulları ve bunlara bağlı pansiyonlar açılır."
+            },
+            {
+              "metin": "Şehir ve kasabalarda ihtiyaca göre yatılı veya pansiyonlu okullar kurulabilir.",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            },
+            {
+              "metin": "Mecburi ilköğretim çağı 6–14 yaş aralığındaki çocukları kapsar.",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İlköğretim bölge okulları ve bunlara bağlı pansiyonlar köyler **gruplaştırılarak** merkezi köylerde açılır.",
+            "Gruplaştırmanın mümkün olmadığı yerlerde ise **yatılı ilköğretim bölge okulları** veya **gezici okullar** açılır."
+          ]
+        },
+        {
+          "id": "k222a-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "gorevliler-ve-yetki",
+          "soru": "222 sayılı Kanun'a göre okul açılma, kapanma ve öğretmen izinlerine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Açılma-Kapanma",
+            "soruNo": 3,
+            "basiliSayfa": 92,
+            "pdfSayfa": 86
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 93 / PDF 87 anahtar: A."
+          },
+          "secenekler": [
+            {
+              "metin": "Tek öğretmenli okullarda yaz tatili izinleri, okulun korunması gözetilerek kaymakam tarafından ayarlanır."
+            },
+            {
+              "metin": "Müdür ve müdür yardımcıları tatilde okul işlerini düzenlemek koşuluyla sırayla izin kullanır.",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Açılma, kapanma ve ara verme zamanları MEB yönetmeliğiyle belirlenir.",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Yaz tatili sınavların bitiminden yeni öğretim yılının başına kadar sürer.",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Öğretmenlere kanun veya Cumhurbaşkanlığı kararnamesi dışında meslek dışı görev verilemez.",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Tek öğretmenli okullardaki öğretmenlerin yaz tatili izinleri kaymakamca değil, **bölge ilköğretim müfettişleri ile ilçe eğitim müdürü** tarafından ayarlanır."
+          ]
+        },
+        {
+          "id": "k222a-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "gorevliler-ve-yetki",
+          "soru": "I. Öğretmenler yaz tatilinde aralıksız 3 ay izinlidir.\nII. Yaz tatili sınavların bitiminden yeni öğretim yılı başına dek sürer.\nIII. Tek öğretmenli okullarda öğretmen izinleri müfettişler ve ilçe millî eğitim müdürünce ayarlanır.\n222 sayılı Kanun'a göre yukarıdaki yargılardan hangileri doğrudur?",
+          "siralamaSabit": true,
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Açılma-Kapanma",
+            "soruNo": 4,
+            "basiliSayfa": 92,
+            "pdfSayfa": 86
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 93 / PDF 87 anahtar: D (II ve III)."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "I ve II",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "II ve III"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Öğretmenler yaz tatili içinde aralıksız 3 ay değil **2 ay** izinlidir ve bu izin süresi içinde meslekle ilgili çalışmalara katılmakla yükümlü değildir.",
+            "Diğer iki yargı kanun metniyle birebir uyumludur."
+          ]
+        },
+        {
+          "id": "k222a-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "ogretim-yili-takvim",
+          "soru": "Mecburi öğrenim çağını tamamladığı öğretim yılı sonuna dek ilköğretim okulunu bitiremeyen çocuklara 222 sayılı Kanun'a göre ne kadar ek devam süresi verilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 10,
+            "basiliSayfa": 614,
+            "pdfSayfa": 593
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: B (en çok 2 öğretim yılı)."
+          },
+          "secenekler": [
+            {
+              "metin": "En çok 1 öğretim yılı daha",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "En çok 2 öğretim yılı daha"
+            },
+            {
+              "metin": "En az 2 öğretim yılı daha",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "En çok bir dönem daha",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "En çok 18 yaşına kadar",
+              "yanilgi": "cag-ve-ay-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Bu durumdaki çocuklara **en çok 2 öğretim yılı daha** devam izni verilir; bu süre sonunda da bitiremeyenlere tasdikname verilip kayıtları silinir."
+          ]
+        },
+        {
+          "id": "k222a-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "ogretim-yili-takvim",
+          "soru": "222 sayılı Kanun'a göre 'bir öğretim yılı' aşağıdaki sürelerden hangisini ifade eder?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 11,
+            "basiliSayfa": 615,
+            "pdfSayfa": 594
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: A."
+          },
+          "secenekler": [
+            {
+              "metin": "Derslerin başlamasından 1 hafta öncesinden son sınıf sınavlarının bittiği güne kadar"
+            },
+            {
+              "metin": "Derslerin başlamasından 2 hafta öncesinden son sınıf sınavlarının bittiği güne kadar",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "Derslerin başlamasından 2 hafta öncesinden karnelerin verildiği güne kadar",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "Derslerin başlamasından 1 hafta öncesinden karnelerin verildiği güne kadar",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "1 Eylül ile 1 Temmuz tarihleri arasındaki dönem",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Kanun'a göre bir öğretim yılı, okulda derslerin başlamasından **1 hafta önceki tarihten**, **son sınıf sınavlarının bittiği güne** kadar geçen süredir."
+          ]
+        },
+        {
+          "id": "k222a-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "ogretim-yili-takvim",
+          "soru": "222 sayılı Kanun'a göre muhtarlar, okul müdürüyle iş birliği içinde mecburi öğrenim çağındaki çocukların künye çizelgelerini dersler başlamadan en az kaç gün önce hazırlar?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 12,
+            "basiliSayfa": 615,
+            "pdfSayfa": 594
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: E (15)."
+          },
+          "secenekler": [
+            {
+              "metin": "3",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "5",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "7",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "10",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "15"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Muhtarlar her yıl derslere başlamadan **en az 15 gün önce** 3 nüsha künye çizelgesi hazırlayarak birer nüshasını okul idaresi ile ilçe eğitim müdürlüğüne verir."
+          ]
+        },
+        {
+          "id": "k222a-kt-9",
+          "rol": "konuTesti",
+          "altKavram": "aile-baskani",
+          "soru": "222 sayılı Kanun'da veli veya vasi durumunda olmadığı hâlde ilköğretime devama mecbur çocukları sürekli yanında bulunduran, barındıran yahut çalıştıran kişi hangi deyimle adlandırılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Kayıt ve Kabul Özet",
+            "basiliSayfa": 607,
+            "pdfSayfa": 586
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı s. 607 / PDF 586 metni ve MEVZUAT-CS s. 94 Q2 (anahtar tarama dışı) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Aile başkanı"
+            },
+            {
+              "metin": "Kanuni temsilci",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "Vekil",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "Vesayet makamı",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "Mümessil",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Kanun metni bu konumdaki kişiyi açıkça **aile başkanı** olarak tanımlar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k222-devam-cezalar-arsa-ve-gelirler",
+      "dersId": "kanun-222-ilkogretim",
+      "sira": 2,
+      "ad": "222 Sayılı Kanun: Okula Devam, Cezalar, Arsa-Arazi ve Gelirler",
+      "onkosullar": [
+        "k222-kurumlar-gorevliler-ve-mecburi-cag"
+      ],
+      "ozet": "Özür bildirim ve tebliğ süreleri en geç 3 gün, zorlayıcı sebepler dışındaki aile/tarım izinleri yılda en çok 15 gündür.\nTebliğe rağmen göndermeyen veliye devam etmediği her gün için 15 TL, cezaya rağmen direnenlere 500 TL, cevap vermeyen/yanlış beyan verenlere 100 TL, çalıştırma ve izinsiz kurs yasağını delenlere 400–1000 TL idari para cezası mahalli mülki amirce verilir.\nUmuma açık/içkili yerler okula kapıdan kapıya en az 100 m uzak olmalıdır (turizm yörelerinde tatilde aranmaz); gelir arazisi en fazla 50 dekar, uygulama bahçesi 2–10 dekar, öğretmen bahçesi 500–1000 m²'dir.\nGelirlerde Devlet en az %3, il özel idaresi en az %20, köy bütçesi en az %10 pay ayırır; MEB özel faslı 1961–1971 için %3, sonrası için %2'dir; giderlerin %70'i m. 78(a) yapım işlerine ayrılır; belgeler damga resminden muaftır.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "608-612",
+          "pdfSayfa": "587-591"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "613-618",
+          "pdfSayfa": "592-597"
+        },
+        {
+          "kod": "MEVZUAT-CS",
+          "basiliSayfa": "123-124",
+          "pdfSayfa": "117-118"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "devam-ve-izin-sureleri",
+          "ad": "Okula Devam, İzin ve Tebliğ Süreleri",
+          "tanim": "Özür nedeniyle gidemeyen çocuğun durumunu bildirme ve devamsızlık tebliği en geç 3 gündür; zorlayıcı sebepler dışında aile yanında kalma ve tarım işleri için yılda en çok 15 gün izin verilir.",
+          "karisir": [
+            "idari-para-cezalari"
+          ]
+        },
+        {
+          "id": "idari-para-cezalari",
+          "ad": "İdari Para Cezaları ve Yetkili Makam",
+          "tanim": "222 sayılı Kanun'da öngörülen 15 TL/gün, 100 TL, 400–1000 TL ve 500 TL tutarındaki idari para cezalarının tamamı mahalli mülki amir tarafından verilir.",
+          "karisir": [
+            "calistirma-ve-kurs-yasagi",
+            "devam-ve-izin-sureleri"
+          ]
+        },
+        {
+          "id": "calistirma-ve-kurs-yasagi",
+          "ad": "Çalıştırma ve İzinsiz Kurs Yasağı",
+          "tanim": "Devam etmeyen çağ çocukları hiçbir iş yerinde çalıştırılamaz; devamını belgeleyenler yalnızca ders saatleri dışında çalıştırılabilir. MEB izni dışındaki özel kurs ve dershanelere kabul yasaktır.",
+          "karisir": [
+            "idari-para-cezalari"
+          ]
+        },
+        {
+          "id": "arsa-ve-100m-kurali",
+          "ad": "Arsa Komisyonu, 100 m Kuralı ve Kamulaştırma",
+          "tanim": "Arsayı müfettiş/ilçe eğitim müdürü başkanlığında Tarım, Tapu, Maliye temsilcileri ve muhtar seçer. Umuma açık/içkili yerler okula kapıdan kapıya en az 100 m uzak olmalıdır. Satın alma/kamulaştırma köyde köy tüzel kişiliğine, şehir-kasabada özel idareye aittir.",
+          "karisir": [
+            "gelir-arazi-ve-bahceler"
+          ]
+        },
+        {
+          "id": "gelir-arazi-ve-bahceler",
+          "ad": "Gelir Arazisi, Uygulama ve Öğretmen Bahçesi",
+          "tanim": "Okula gelir sağlayacak toprak en fazla 50 dekar, köy okulu uygulama bahçesi 2–10 dekar, köy öğretmen lojmanı bahçesi ev başına 500–1000 m²'dir (kiraya veya ortaklığa verilemez).",
+          "karisir": [
+            "arsa-ve-100m-kurali"
+          ]
+        },
+        {
+          "id": "gelir-gider-planlama",
+          "ad": "Gelir Kaynakları, Gider Oranları ve Muafiyet",
+          "tanim": "Devlet %3, özel idare %20, köy %10 asgari pay ayırır. Ödeneklerin %70'i m. 78(a) yapım işlerine, %30'u m. 78(b) ihtiyaçlarına gider. Personel masrafı hariç gelir/giderler vergiden, ithal araçlar gümrük resminden, öğrenci belgeleri damga resminden muaftır.",
+          "karisir": [
+            "gelir-arazi-ve-bahceler"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Okula Devam, Özür Bildirimi, İzinler ve Tebliğ",
+          "metin": "Veli, vasi veya aile başkanı, çocuğun devamını sağlamak ve özrü varsa durumunu **en geç 3 gün** içinde okul idaresine bildirmekle yükümlüdür. Devamsızlık nedenleri okul idaresi ve müfettişlerce giderilemezse köylerde **muhtara**, diğer yerlerde **mülki amirlere** bildirilir. Mülki amirler, müfettişler ve zabıta teşkilatı tedbir almakla görevlidir.\nHastalık, sel, kar, deprem ve yangın gibi zorlayıcı nedenlerle gelemeyenler **izinli sayılır**. Bunun dışındaki aile yanında kalmayı gerektiren hâllerde (ölüm, yaralanma, düğün, askere gitme, bağ-bahçe-tarla-sürüde tarım ve hastalık savaşı) okul idaresince bir yıl içinde **en çok 15 gün** izin verilebilir.",
+          "tablo": {
+            "basliklar": [
+              "Aşama / Durum",
+              "Süre",
+              "Görevli / Merci"
+            ],
+            "satirlar": [
+              [
+                "Özür durumunu bildirme",
+                "En geç 3 gün",
+                "Veli / vasi / aile başkanı → Okul idaresi"
+              ],
+              [
+                "Zorlayıcı sebep dışı izin",
+                "Yılda en çok 15 gün",
+                "Okul idaresi"
+              ],
+              [
+                "Devamsızlığı tebliğ etme",
+                "En geç 3 gün",
+                "Köyde muhtar, diğer yerlerde mülki amir"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "İdari Para Cezaları, Çalıştırma ve İzinsiz Kurs Yasağı",
+          "metin": "Çocuğunu göndermeyen, izni aşan, geç nakil yaptıran, izini kaybettiren veya özürsüz bildirimde bulunmayanların veli/vasi/aile başkanlarına hemen bildirim yapılır. Tüm idari para cezaları **mahalli mülki amir** tarafından kesilir.\nDevam etmeyen çağ çocukları hiçbir resmî veya özel iş yerinde ücretli ya da ücretsiz çalıştırılamaz. Devam ettiğini belgeleyenler ise çocuk çalıştırma mevzuatına uyulmak kaydıyla yalnızca **ders zamanları dışında** çalıştırılabilir. Ayrıca MEB izni dışındaki özel kurs ve dershanelere kayıt yasaktır.",
+          "tablo": {
+            "basliklar": [
+              "Aykırılık / Fiil",
+              "Ceza Tutarı (KITAP)",
+              "Uygulayan Makam"
+            ],
+            "satirlar": [
+              [
+                "Tebliğe rağmen göndermeme",
+                "Devam edilmeyen her gün için 15 TL",
+                "Mahalli mülki amir"
+              ],
+              [
+                "Bu cezaya rağmen göndermeme / sebep bildirmeme",
+                "500 TL",
+                "Mahalli mülki amir"
+              ],
+              [
+                "Usulen sorulana cevap vermeme / yanlış beyan",
+                "100 TL",
+                "Mahalli mülki amir"
+              ],
+              [
+                "Çalıştırma veya izinsiz kurs/dershane yasağı ihlali",
+                "400 TL – 1000 TL",
+                "Mahalli mülki amir"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Arsa-Arazi İşleri, 100 m Kuralı ve Yapım-Donatım",
+          "metin": "Okul arsası, uygulama bahçesi ve gelir sağlayacak arazi; **bölge ilköğretim müfettişleri (İl Eğitim Denetmenleri) veya ilçe eğitim müdürü** başkanlığında **Tarım, Tapu ve Maliye** dairelerinden birer eleman ile **mahalle/köy muhtarından** oluşan komisyonca seçilir. Kamu arazileri valilik kanalıyla Maliye Bakanlığı veya ilgili merci tasdikiyle parasız tahsis edilir; tahsis olmazsa rızayla satın alınır veya kamulaştırılır.\nYapım işlerinde taş, kum, kireç tedariki ve tuğla/kireç üretimi resme tabi değildir; orman gereçlerinde **6831 sayılı Orman Kanunu m. 18** uygulanır ve kereste temininde **%10 temeddü hissesi alınmaz**. Ferağ ve intikal işlemlerinden vergi, harç ve resim alınmaz.",
+          "tablo": {
+            "basliklar": [
+              "Ölçüt / Kural",
+              "Değer / Yetkili",
+              "Önemli İstisna / Koşul"
+            ],
+            "satirlar": [
+              [
+                "Umuma açık / açık alkollü yer mesafesi",
+                "Kapıdan kapıya en az 100 m",
+                "Turizm yoğun yörelerde okul tatilinde aranmaz (4 bakanlık yönetmeliği: İçişleri, MEB, Sağlık, Kültür ve Turizm)"
+              ],
+              [
+                "Satın alma / kamulaştırma / tapu",
+                "Köy: köy tüzel kişiliği · Şehir/kasaba: özel idare",
+                "İl MEM veya belediye değildir"
+              ],
+              [
+                "Gelir sağlayacak arazi",
+                "En fazla 50 dekar",
+                "Fazlası seçilemez"
+              ],
+              [
+                "Köy okulu uygulama bahçesi",
+                "2 dekar – 10 dekar",
+                "Gelir okul ve öğrenci beslenmesine ayrılır"
+              ],
+              [
+                "Öğretmen bahçesi (köy lojmanı)",
+                "500 m² – 1000 m² (ev başına)",
+                "Parasızdır; kira veya ortaklığa verilemez"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Gelir Kaynakları, Gider Oranları, Planlama ve Konutlar",
+          "metin": "222 sayılı Kanun ilköğretim için üç ana kamu payı ile para cezaları (mahkeme cezaları dâhil), vakıf gelirleri, bağış ve vasiyetler (vergi matrahından indirilir), faizler, hurda/enkaz/artan arsa satış bedelleri ve müteahhit gecikme tazminatı/teminat iratlarını gelir sayar. Ödenek koymayan idarelerin bütçesine onay makamınca doğrudan eklenir.\nİlköğretimin gelir ve giderleri (**personel masrafları hariç**) her türlü resim ve vergiden, ithal ders araç-gereçleri **Gümrük Resminden**, öğrenci/mezun belgeleri ve suretleri **Damga Resminden** muaftır. Köydeki öğretmen konutları **parasız** tahsis edilir ve başka işe kullanılamaz; şehir-kasabadaki konutlar yalnızca o okulun öğretmen ve müdürlerine verilebilir, kiralarını **il daimi komisyonu** belirler.",
+          "tablo": {
+            "basliklar": [
+              "Kalem",
+              "Oran / Süre",
+              "Kapsam / Not"
+            ],
+            "satirlar": [
+              [
+                "Devlet bütçesi yardımı",
+                "En az %3",
+                "Yıllık Devlet gelirlerinden"
+              ],
+              [
+                "İl özel idaresi ödeneği",
+                "En az %20",
+                "1960 mali yılı tutarından az olmamak üzere"
+              ],
+              [
+                "Köy bütçesi ödeneği",
+                "En az %10",
+                "Arazi ve uygulama bahçesi geliri hariç"
+              ],
+              [
+                "MEB bütçesi özel fasıl",
+                "1961–1971: %3 · sonrası: %2",
+                "Gelecek yıllara geçici taahhüt ve masraflar"
+              ],
+              [
+                "Gider dağılımı",
+                "%70 m. 78(a) · %30 m. 78(b)",
+                "m. 78(a): okul ve öğretmen lojmanı yapımı"
+              ],
+              [
+                "Planlama",
+                "10 yıllık plan / 3'er yıllık plan",
+                "Valilik 3 yıllık planı il genel meclisinde onanır"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Köy okuluna gelir sağlamak için ayrılacak arazi ile uygulama bahçesi ve öğretmen bahçesinin en yüksek sınırlarını yan yana sıralayınız.",
+          "adimlar": [
+            "Gelir sağlayacak toprak 50 dekardan fazla olamaz.",
+            "Köy okulu uygulama bahçesi en az 2, en çok 10 dekardır.",
+            "Köy lojmanı öğretmen bahçesi her ev için 500–1000 m²'dir ve kiraya ya da ortaklığa verilemez."
+          ],
+          "cevap": "Gelir arazisi: en fazla 50 dekar · Uygulama bahçesi: en fazla 10 dekar · Öğretmen bahçesi: en fazla 1000 m²."
+        },
+        {
+          "soru": "İl özel idaresinin yıllık gelirleri 1.000.000 TL, bir köyün genel gelirleri (arazi ve uygulama bahçesi hariç) 100.000 TL ise 222 sayılı Kanun'a göre ayrılacak asgari ödenekler kaçar TL'dir?",
+          "adimlar": [
+            "İl özel idaresi yıllık gelirinin en az %20'sini ayırır (1960 baz tutarından az olmamak kaydıyla): 200.000 TL.",
+            "Köy bütçesi genel gelirlerin en az %10'unu ayırır: 10.000 TL."
+          ],
+          "cevap": "İl özel idaresi: en az 200.000 TL (%20); köy: en az 10.000 TL (%10)."
+        },
+        {
+          "soru": "Okul yakınına açılmak istenen bir kahvehane için 100 metre kuralı ne zaman aranmaz ve bu konudaki yönetmeliği hangi bakanlıklar birlikte hazırlar?",
+          "adimlar": [
+            "Kapıdan kapıya en az 100 m uzaklık şartı, yalnızca turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde aranmaz.",
+            "Esaslar İçişleri, Millî Eğitim, Sağlık ile Kültür ve Turizm bakanlıklarının müşterek yönetmeliğiyle belirlenir."
+          ],
+          "cevap": "Turizm yoğun yörelerde okul tatil dönemlerinde; 4 bakanlık (İçişleri, MEB, Sağlık, Kültür ve Turizm)."
+        }
+      ],
+      "ipuclari": [
+        "Süre ikilisi: **3 gün** (özür bildirimi ve tebliğ) vs **15 gün** (aile yanında kalma / tarım izni).",
+        "Ceza merdiveni: her gün **15 TL** → direnirse **500 TL**; cevap vermeme/yanlış beyan **100 TL**; çalıştırma ve izinsiz kurs **400–1000 TL**; veren makam hep **mahalli mülki amir**.",
+        "Üç arazi ölçüsü: gelir **≤ 50 dekar**, uygulama bahçesi **2–10 dekar**, öğretmen bahçesi **500–1000 m²**; umuma açık yer **≥ 100 m**.",
+        "Oran dizisi: Devlet **%3**, özel idare **%20**, köy **%10**, MEB özel fasıl **%3 / %2**, gider dağılımı **%70 m.78(a) / %30 m.78(b)**."
+      ],
+      "yanilgilar": [
+        {
+          "id": "izin-teblig-sure-karisikligi",
+          "ad": "Özür bildirimi, tebliğ ve aile/tarım izni sürelerini karıştırmak",
+          "neden": "3 günlük bildirim/tebliğ süreleri ile yılda 15 günlük aile-tarım izni birbirine ya da 10/30 güne karıştırılıyor.",
+          "hatirlatma": "Özür bildirimi ve muhtar/mülki amir tebliği en geç 3 gündür; zorlayıcı sebep dışındaki aile/tarım izni yılda en çok 15 gündür.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "devam-ve-izin-sureleri"
+          ]
+        },
+        {
+          "id": "ceza-tutar-ve-merci-tuzagi",
+          "ad": "İdari para cezalarının tutarlarını veya yetkili makamını karıştırmak",
+          "neden": "Günlük 15 TL, 100 TL, 400–1000 TL ve 500 TL tutarları karıştırılıyor ya da cezayı okul müdürü, muhtar veya mahkemenin kestiği sanılıyor.",
+          "hatirlatma": "Tebliğe rağmen her gün 15 TL; direnirse 500 TL; yanlış beyan/cevap vermeme 100 TL; çalıştırma ve izinsiz kurs 400–1000 TL. Yetkili makam her zaman mahalli mülki amirdir.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "idari-para-cezalari",
+            "calistirma-ve-kurs-yasagi"
+          ]
+        },
+        {
+          "id": "arazi-olcu-karisikligi",
+          "ad": "Arazi, bahçe ölçüleri ile 100 m uzaklık kuralını karıştırmak",
+          "neden": "50 dekar gelir arazisi sınırı, 2–10 dekar uygulama bahçesi, 500–1000 m² öğretmen bahçesi ve 100 m mesafe birbirinin yerine seçiliyor.",
+          "hatirlatma": "Gelir arazisi: en fazla 50 dekar. Uygulama bahçesi: 2–10 dekar. Öğretmen bahçesi: 500–1000 m². İçkili/umuma açık yer: kapıdan kapıya en az 100 m.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "gelir-arazi-ve-bahceler",
+            "arsa-ve-100m-kurali"
+          ]
+        },
+        {
+          "id": "kamulastirma-komisyon-istisna-tuzagi",
+          "ad": "Kamulaştırma yetkisini ve 100 m istisnasını karıştırmak",
+          "neden": "Şehir/kasaba okulu kamulaştırmasının İl MEM'e veya belediyeye ait olduğu sanılıyor; turizm tatil istisnası gözden kaçırılıyor.",
+          "hatirlatma": "Satın alma ve kamulaştırma köy okulu için köy tüzel kişiliğine, şehir/kasaba okulu için özel idareye aittir. 100 m şartı turizm yörelerinde tatilde aranmaz.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "arsa-ve-100m-kurali"
+          ]
+        },
+        {
+          "id": "oran-gider-muafiyet-tuzagi",
+          "ad": "Gelir-gider oranlarını, gelir türlerini ve damga muafiyetini karıştırmak",
+          "neden": "Özel idare %15 sanılıyor, Özel İletişim Vergisi gelir sanılıyor, %70 m.78(a) payı küçük onarım/sağlığa atfediliyor veya öğrenci belgelerinin damga resmine tabi olduğu düşünülüyor.",
+          "hatirlatma": "Devlet %3, özel idare %20, köy %10; %70 okul/lojman yapımına (m.78a). Özel İletişim Vergisi gelir değildir. Öğrenci ve mezun belgeleri damga resminden muaftır.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "gelir-gider-planlama"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "k222b-al-1",
+          "rol": "alistirma",
+          "altKavram": "devam-ve-izin-sureleri",
+          "soru": "222 sayılı Kanun'a göre aile yanında kalmayı gerektiren ölüm, düğün, askere gitme veya bağ-bahçe işleri gibi sebeplerle okul idaresince öğrencilere yılda en çok kaç gün izin verilebilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 5,
+            "basiliSayfa": 609,
+            "pdfSayfa": 588
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 609 / PDF 588 örnek soru cevabı: B (15)."
+          },
+          "secenekler": [
+            {
+              "metin": "10",
+              "yanilgi": "izin-teblig-sure-karisikligi"
+            },
+            {
+              "metin": "15"
+            },
+            {
+              "metin": "20",
+              "yanilgi": "izin-teblig-sure-karisikligi"
+            },
+            {
+              "metin": "30",
+              "yanilgi": "izin-teblig-sure-karisikligi"
+            },
+            {
+              "metin": "40",
+              "yanilgi": "izin-teblig-sure-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Zorlayıcı sebepler dışındaki bu hâllerde okul idarelerince bir yıl içinde 15 günü geçmemek üzere izin verilir."
+          ]
+        },
+        {
+          "id": "k222b-al-2",
+          "rol": "alistirma",
+          "altKavram": "idari-para-cezalari",
+          "soru": "222 sayılı Kanun'da yer alan idari para cezalarını vermeye aşağıdakilerden hangisi yetkilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 8,
+            "basiliSayfa": 614,
+            "pdfSayfa": 593
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: D (Mahalli mülki amir)."
+          },
+          "secenekler": [
+            {
+              "metin": "Okul müdürü",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "İdare mahkemesi",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "İl millî eğitim müdürü",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "Mahalli mülki amir"
+            },
+            {
+              "metin": "Muhtar",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "222 sayılı Kanun'da yazılı idari para cezalarının tamamı mahalli mülki amir tarafından verilir."
+          ]
+        },
+        {
+          "id": "k222b-al-3",
+          "rol": "alistirma",
+          "altKavram": "arsa-ve-100m-kurali",
+          "soru": "222 sayılı Kanun'a göre meyhane, kahvehane, bar, elektronik oyun merkezleri ile açık alkollü içki satılan yerlerin okul binalarından kapıdan kapıya en az kaç metre uzaklıkta bulunması gerekir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 7,
+            "basiliSayfa": 609,
+            "pdfSayfa": 588
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 609 / PDF 588 örnek soru cevabı: B (100)."
+          },
+          "secenekler": [
+            {
+              "metin": "50",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "100"
+            },
+            {
+              "metin": "150",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "200",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "250",
+              "yanilgi": "arazi-olcu-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Bu iş yerleri okul binalarından kapıdan kapıya en az 100 m uzaklıkta olmalıdır; yalnızca turizm yoğun yörelerde okulların tatil dönemlerinde bu şart aranmaz."
+          ]
+        },
+        {
+          "id": "k222b-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "calistirma-ve-kurs-yasagi",
+          "soru": "MEB izni dışındaki özel kurs ve dershanelere öğrenci kabulü ile çalıştırma yasağına aykırı davrananlara 222 sayılı Kanun'a göre hangi aralıkta idari para cezası verilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 1,
+            "basiliSayfa": 613,
+            "pdfSayfa": 592
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: D (400-1000 TL)."
+          },
+          "secenekler": [
+            {
+              "metin": "100–500 TL",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "250–1000 TL",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "15–100 TL",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "400–1000 TL"
+            },
+            {
+              "metin": "500–1000 TL",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Çalıştırma yasağı ile izinsiz özel kurs/dershaneye kabul yasağını ihlal edenlere 400 TL'den 1000 TL'ye kadar idari para cezası uygulanır."
+          ]
+        },
+        {
+          "id": "k222b-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "gelir-arazi-ve-bahceler",
+          "soru": "222 sayılı Kanun'a göre her köy okulunun bitişiğinde veya yakınında bulunması gereken uygulama bahçesinin büyüklük sınırı aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 2,
+            "basiliSayfa": 613,
+            "pdfSayfa": 592
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: E (2–10 dekar)."
+          },
+          "secenekler": [
+            {
+              "metin": "En fazla 50 dekar",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "En az 10, en çok 50 dekar",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "En fazla 100 dekar",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "En az 5, en çok 10 dekar",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "En az 2, en çok 10 dekar"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Köy okulu uygulama bahçesi 2 dekardan az ve 10 dekardan çok olamaz; okula gelir sağlayacak toprak ise en fazla 50 dekardır."
+          ]
+        },
+        {
+          "id": "k222b-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "idari-para-cezalari",
+          "soru": "Okul idareleri ve mülki amirliklerce usulen sorulan sorulara cevap vermekten kaçınanlar ile gerçeğe aykırı beyanda bulunanlara kaç TL idari para cezası verilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 6,
+            "basiliSayfa": 614,
+            "pdfSayfa": 593
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: A (100)."
+          },
+          "secenekler": [
+            {
+              "metin": "100"
+            },
+            {
+              "metin": "50",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "200",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "250",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "500",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Usulen sorulacak sorulara cevap vermeyenler ile gerçeğe uymayan beyanda bulunanlara 100 TL idari para cezası uygulanır."
+          ]
+        },
+        {
+          "id": "k222b-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "idari-para-cezalari",
+          "soru": "Muhtarlık veya mülki amir tebliğine rağmen çocuğunu okula göndermeyen veli ya da vasiye, çocuğun devam etmediği her gün için kaç TL idari para cezası verilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 15,
+            "basiliSayfa": 615,
+            "pdfSayfa": 594
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: C (15)."
+          },
+          "secenekler": [
+            {
+              "metin": "5",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "10",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "15"
+            },
+            {
+              "metin": "20",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            },
+            {
+              "metin": "50",
+              "yanilgi": "ceza-tutar-ve-merci-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Tebliğe rağmen okula gönderilmeyen çocuğun devam etmediği her gün için 15 TL idari para cezası kesilir; bu cezaya rağmen gönderilmezse ayrıca 500 TL uygulanır."
+          ]
+        },
+        {
+          "id": "k222b-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "arsa-ve-100m-kurali",
+          "soru": "I. Köy okulları için muhtara\nII. Şehir ve kasaba okulları için özel idareye\nIII. Köy okulları için köy tüzel kişiliğine\nIV. Şehir ve kasaba okulları için belediye başkanına\n222 sayılı Kanun'a göre okul için gerekli toprakların satın alınması veya kamulaştırılması yetkisi yukarıdakilerden hangilerine aittir?",
+          "siralamaSabit": true,
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 9,
+            "basiliSayfa": 614,
+            "pdfSayfa": 593
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: B (II ve III)."
+          },
+          "secenekler": [
+            {
+              "metin": "II ve IV",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "II ve III"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "I ve IV",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "I, II ve IV",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Satın alma ve kamulaştırma yetkisi köy okulları için köy tüzel kişiliğine, şehir ve kasaba okulları için ise özel idareye aittir."
+          ]
+        },
+        {
+          "id": "k222b-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "gelir-gider-planlama",
+          "soru": "222 sayılı Kanun'a göre aşağıdakilerden hangisi ilköğretime ait gelir kaynakları arasında yer almaz?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 5,
+            "basiliSayfa": 614,
+            "pdfSayfa": 593
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: C."
+          },
+          "secenekler": [
+            {
+              "metin": "Yıllık Devlet gelirlerinin en az %3'ü oranında Devlet bütçesi yardımı",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Faizler",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Özel İletişim Vergileri"
+            },
+            {
+              "metin": "1960 mali yılından az olmamak üzere özel idare yıllık gelirlerinin en az %20'si",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Müteahhit gecikme tazminatı ile irat kaydedilen teminat akçeleri",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kanun'da sayılan gelir kaynakları arasında Özel İletişim Vergileri bulunmaz; diğer seçeneklerin tamamı kanundaki gelir kalemlerindendir."
+          ]
+        },
+        {
+          "id": "k222b-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "gelir-gider-planlama",
+          "soru": "222 sayılı Kanun'a göre Devlet bütçesinden konulan ödenek ile diğer giderlerin %70'i münhasıran aşağıdaki ihtiyaçlardan hangisine harcanır?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Gelir-Gider ve Planlama",
+            "soruNo": 3,
+            "basiliSayfa": 123,
+            "pdfSayfa": 117
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 123 / PDF 117 anahtar: D."
+          },
+          "secenekler": [
+            {
+              "metin": "Küçük onarımlara",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Öğrencilerin esaslı hastalıklarının tedavisine",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Öğrencilerin yiyecek ve giyecek eksiklerinin giderilmesine",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Köy, kasaba ve şehir ilköğretim kurumları ile öğretmen lojmanlarının yapımına"
+            },
+            {
+              "metin": "Pansiyonlu okullarla tamamlayıcı kurs ve sınıfların giderlerine",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bu ödenek ve giderlerin %70'i m. 78(a) kapsamındaki köy, kasaba ve şehir ilköğretim kurumları ile öğretmen lojmanlarının yapımına; %30'u ise m. 78(b) ihtiyaçlarına sarf edilir."
+          ]
+        },
+        {
+          "id": "k222b-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "gelir-gider-planlama",
+          "soru": "222 sayılı Kanun'a göre konutlar, yapı malzemeleri ve vergi muafiyetleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Türlü Hükümler",
+            "soruNo": 1,
+            "basiliSayfa": 124,
+            "pdfSayfa": 118
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 124 / PDF 118 anahtar: B."
+          },
+          "secenekler": [
+            {
+              "metin": "Köylerdeki öğretmen konutları parasız tahsis edilir ve başka amaçla kullanılamaz.",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Mecburi ilköğretim kurumlarında öğrenci ve mezunlara verilecek belgeler ve suretleri Damga Resmine tabidir."
+            },
+            {
+              "metin": "Şehir ve kasaba okullarındaki öğretmen-müdür konutları yalnızca aynı okulda görevlilere verilebilir.",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Şehir ve kasabadaki konutların kira bedellerini il daimi komisyonu belirler.",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Devlet İktisadi Teşekküllerinde üretilen yapı malzemeleri bedeli karşılığı tercihan verilir.",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Mecburi ilköğretim kurumlarına kayıtlı, devam eden veya mezun olacak öğrencilere verilecek belgeler ve suretleri Damga Resmine tabi değil, muaftır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k7528-kapsam-hak-odev-ve-kariyer",
+      "dersId": "kanun-7528-omk",
+      "sira": 1,
+      "ad": "Kapsam, Tanımlar, Temel İlkeler, Hak–Ödev ve Kariyer Basamakları",
+      "onkosullar": [],
+      "ozet": "7528 sayılı Öğretmenlik Mesleği Kanunu; MEB'e bağlı resmi öğretmen ve yöneticileri, belirtilen maddeler bakımından özel öğretim kurumları ile diğer kamu kurumlarındaki öğretmenleri ve Millî Eğitim Akademisini kapsar.\nTanımlar bölümünde özellikle bir dönemin 10 haftadan az, 14 haftadan fazla olamayacağı ve hazırlık eğitiminin teorik–uygulamalı bütünlüğü öne çıkar.\nTemel ilkelerde liyakat ve kariyer, kararlara katılım ve mesleğe giriş öncesinde yetiştirilip meslek içinde sürekli gelişim esastır.\nÖğretmen ve yöneticiler 1739 sayılı Kanun doğrultusunda görev yapar; öğretmenler açık mevzuat hükmü, olağanüstü hâl, genel afet ve salgın hastalık dışında rızaları olmaksızın meslekleriyle ilgisiz işlerde görevlendirilemez.\nBireysel mesleki gelişim planları 5'er yıllık hazırlanır; kariyer basamakları Öğretmen, Uzman Öğretmen (10 yıl) ve Başöğretmen (uzmanlıkta 10 yıl; geçiş hükmüyle 20 yıl) olmak üzere 3 basamaktan oluşur ve her ünvan için 1 derece verilir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "621-623",
+          "pdfSayfa": "599-601"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "631-633",
+          "pdfSayfa": "609-611"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "637-639",
+          "pdfSayfa": "615-617"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "641-643",
+          "pdfSayfa": "619-621"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "kapsam-ve-tanimlar",
+          "ad": "Kapsam ve Temel Tanımlar",
+          "tanim": "Kanunun uygulandığı personel ve kurum sınırları ile dönem (10–14 hafta), eğitim kurumu, eğitim personeli, eğitim ve uygulama merkezi, hazırlık eğitimi, kademe, öğretmen ve öğretmen adayı tanımlarıdır.",
+          "karisir": [
+            "temel-ilkeler"
+          ]
+        },
+        {
+          "id": "temel-ilkeler",
+          "ad": "Temel İlkeler",
+          "tanim": "Öğretmen ve yöneticilerin nitelik/görevlerinin meslek gereklerine göre belirlenmesi, liyakat ve kariyer, kararlara katılımın teşviki ile mesleğe giriş öncesinde yetiştirilip meslek içinde sürekli gelişimlerinin sağlanması ilkeleridir.",
+          "karisir": [
+            "kapsam-ve-tanimlar"
+          ]
+        },
+        {
+          "id": "ogretmen-yonetici-sorumluluklari",
+          "ad": "Öğretmen ve Yöneticilerin Hak, Ödev ve Sorumlulukları",
+          "tanim": "1739 sayılı Millî Eğitim Temel Kanunu çerçevesinde öğretim, rehberlik, nöbet, sınav, yönetim ve denetim görevleri ile öğretmenlerin rıza dışı görevlendirme yasağının istisnaları ve 657 m. 122 ödül hükümleridir.",
+          "karisir": [
+            "mesleki-gelisim"
+          ]
+        },
+        {
+          "id": "mesleki-gelisim",
+          "ad": "Mesleki Gelişim",
+          "tanim": "Bakanlıkça merkezi veya mahalli düzenlenen, okul türü–kademesi ve atama alanına göre 5'er yıllık bireysel mesleki gelişim planlarıyla sürdürülen ve düzenli izlenen gelişim faaliyetleridir.",
+          "karisir": [
+            "kariyer-basamaklari",
+            "ogretmen-yonetici-sorumluluklari"
+          ]
+        },
+        {
+          "id": "kariyer-basamaklari",
+          "ad": "Öğretmenlik Mesleğinde Kariyer",
+          "tanim": "Öğretmen, uzman öğretmen ve başöğretmen olmak üzere 3 basamaktan oluşan; 10 yıl hizmet, kademe ilerlemesinin durdurulması cezası bulunmama ve Akademi eğitimini tamamlama koşullarına dayanan ilerleme sistemidir.",
+          "karisir": [
+            "mesleki-gelisim"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Kapsam ve Temel Tanımlar",
+          "metin": "7528 sayılı Kanunun kapsamı dört grupta toplanır. Sınavlarda özellikle özel öğretim kurumları ile diğer kamu kurumlarına hangi maddelerin uygulandığı ayırt edici sorulur.\n**Tanımlar** arasında en sık sorulan sayı **Dönem** tanımıdır: Programı ve takvimi Bakanlıkça belirlenen öğretmenliğe hazırlık eğitiminin **10 haftadan az, 14 haftadan fazla** olmayacak şekilde planlanan her bölümü bir dönemi ifade eder.\nDiğer temel tanımlar: **Kademe** anaokulu, ilkokul, ortaokul ve lise düzeyleridir. **Eğitim personeli** 30'uncu madde kapsamında istihdam edilenlerdir. **Öğretmen adayı** Akademide hazırlık eğitimine alınan kişidir.",
+          "tablo": {
+            "basliklar": [
+              "Kapsam Grubu",
+              "Uygulama Sınırı / Madde Atıfları"
+            ],
+            "satirlar": [
+              [
+                "MEB'e bağlı eğitim kurumları",
+                "Görev yapan öğretmen ve yöneticilerin tümü"
+              ],
+              [
+                "Özel öğretim kurumları (5580 sayılı Kanun)",
+                "Özel kanun hükümleri saklı kalmak üzere yalnızca **5, 6, 20, 24, 25 ve 33'üncü maddeler** bakımından öğretmenler ile öğretmenliğe atanma şartını taşıyan yöneticiler"
+              ],
+              [
+                "MEB dışındaki diğer kamu kurum ve kuruluşları",
+                "Yalnızca **20 ve 33'üncü maddeler** bakımından görev yapan öğretmenler"
+              ],
+              [
+                "Millî Eğitim Akademisi",
+                "Kuruluşu, organları, hizmet birimleri, görevleri ve personeline ilişkin hususlar"
+              ]
+            ]
+          },
+          "ornek": "Bir öğretmen adayı için hazırlık eğitimi takvimi belirlenirken 11 ya da 13 haftalık bir bölüm planlanabilir; ancak 8 hafta veya 15 hafta dönem tanımına aykırıdır."
+        },
+        {
+          "baslik": "Temel İlkeler",
+          "metin": "Kanun, öğretmen ve yöneticilere ilişkin dört temel ilkeyi hükme bağlar:\n1. Nitelikler ile görev, yetki ve sorumlulukların öğretmenlik mesleğinin gereklerine göre belirlenmesi.\n2. Atama, görevlendirme ve meslek içinde ilerlemelerde **liyakat ve kariyer** esaslarına uyulması.\n3. Eğitim öğretim faaliyetleri ve meslekleriyle ilgili kararlara katılımlarının teşvik edilmesi ve uygun ortam sağlanması.\n4. Mesleğe giriş **öncesinde** yetiştirilmelerinin ve meslek içinde sürekli gelişimlerinin sağlanması.",
+          "uyari": "Soru seçeneklerinde sıkça 'mesleğe giriş **sonrasında** yetiştirilme' şeklinde ters çevrilen tuzak kullanılır; Kanundaki ifade 'mesleğe giriş **öncesinde** yetiştirilmelerinin ve meslek içinde sürekli gelişimlerinin sağlanması' biçimindedir."
+        },
+        {
+          "baslik": "Öğretmenlerin ve Yöneticilerin Hak, Ödev ve Sorumlulukları",
+          "metin": "Öğretmenler eğitim öğretim faaliyetlerini **1739 sayılı Millî Eğitim Temel Kanunu**ndaki genel amaç ve temel ilkeler ile Bakanlık öğretim programlarına uygun planlar ve yürütür. Derse girmek, nöbet tutmak, merkezi veya mahalli sınavlarda görev almak, kurul–komisyon, tören–toplantı ve kulüp etkinliklerine katılmak, rehberlik hizmetlerini yürütmek ve uygulamalı eğitimleri koordine etmek görevleri arasındadır.\nÖğretmenler **mevzuatta açıkça belirlenen hususlar** ile **olağanüstü hâl, genel afet ve salgın hastalık** durumları dışında meslekleriyle ilgili olmayan işlerde **rızaları olmadan** görevlendirilemez. Ayrıca öğretmen ve yöneticilere **657 sayılı Kanunun 122'nci maddesi** kapsamında başarı belgesi, üstün başarı belgesi ve ödül verilebilir.",
+          "tablo": {
+            "basliklar": [
+              "Boyut",
+              "Öğretmenler",
+              "Yöneticiler"
+            ],
+            "satirlar": [
+              [
+                "Temel Görev",
+                "Öğretim, rehberlik, sınav, nöbet, kulüp ve kurul görevleri",
+                "Anayasa, kanun ve mevzuat doğrultusunda yönetim ve denetim"
+              ],
+              [
+                "Program / Gelişim",
+                "1739 sayılı Kanun ve Bakanlık programlarına uygun planlama; okul içi ve dışı imkânları kullanma",
+                "Programların amaçlarına uygun yürütülmesini sağlama ve gelişime liderlik etme"
+              ],
+              [
+                "Kaynak / Ortam",
+                "Öğrenme biçimleri ve kişilik haklarına saygı; olumsuz söz ve davranışlardan koruma",
+                "Sağlıklı, güvenli, huzurlu ortam; tüm kaynakların etkin, etkili ve verimli kullanımı"
+              ],
+              [
+                "Düzenleyici İşlem",
+                "Okul tür ve kademelerine göre Bakanlık yönetmeliği",
+                "Okul tür ve kademelerine göre Bakanlık yönetmeliği"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Mesleki Gelişim",
+          "metin": "Bakanlık; öğretmen ve yöneticilerin mesleki gelişimlerinde süreklilik sağlamak amacıyla planlı, sürdürülebilir, izlenebilir ve uygulamayla bütünleşik faaliyetler düzenler. Bu faaliyetler **merkezi** veya **mahalli** olarak gerçekleştirilebilir.\nİçerik belirlenirken talep ve ihtiyaçlar, eğitimdeki değişim–gelişmeler ile Bakanlık politikaları gözetilir. Her öğretmen ve yönetici için okul türü, kademe ve atama alanı dikkate alınarak **5'er yıllık** dönemleri içeren **bireysel mesleki gelişim planları** hazırlanır. Uygulamalar düzenli olarak izlenir ve değerlendirme sonuçları yeni planlamalarda dikkate alınır.",
+          "ornek": "Bir ortaokul matematik öğretmeninin bireysel mesleki gelişim planı 2 ya da 3 yıllık değil, **5 yıllık** dönem esas alınarak oluşturulur."
+        },
+        {
+          "baslik": "Öğretmenlik Mesleğinde Kariyer Basamakları",
+          "metin": "Öğretmenlik mesleği **Öğretmen**, **Uzman Öğretmen** ve **Başöğretmen** olmak üzere **3 kariyer basamağından** oluşur; *aday öğretmen* bu üç basamaktan biri değildir.\nKademe ilerlemesinin durdurulması cezası alanlar, cezaları özlük dosyasından **silindikten sonra** uzman öğretmen veya başöğretmen ünvanı için başvurabilir. Öğretmen ünvanından atamaya yetkili amirin onay tarihinden itibaren, uzman öğretmen/başöğretmen ünvanından ise **sertifikanın düzenlendiği tarihten** itibaren yararlanılır.\nHer iki ileri ünvan için de ayrı ayrı olmak üzere **bir derece** verilir. Ayrıca **Geçici Madde 3** uyarınca yürürlük tarihinde görevde olan öğretmen ve uzman öğretmenler, öğretmenlikte ve/veya uzman öğretmenlikte **20 yıllık** çalışma süresini tamamlamaları hâlinde uzman öğretmenlikte 10 yıl şartı aranmaksızın başöğretmen ünvanına başvurabilir.",
+          "tablo": {
+            "basliklar": [
+              "Kariyer Basamağı",
+              "Hizmet Süresi Şartı",
+              "Diğer Temel Şartlar ve Hak"
+            ],
+            "satirlar": [
+              [
+                "Öğretmen",
+                "Hazırlık eğitimi ve istihdam sonrası",
+                "Onay tarihinden itibaren yararlanma"
+              ],
+              [
+                "Uzman Öğretmen",
+                "Öğretmenlikte en az **10 yıl**",
+                "Kademe ilerlemesinin durdurulması cezası bulunmama + Akademi eğitimi; **1 derece**"
+              ],
+              [
+                "Başöğretmen",
+                "Uzman öğretmenlikte en az **10 yıl** (Geçici m. 3 ile toplam **20 yıl**)",
+                "Kademe ilerlemesinin durdurulması cezası bulunmama + Akademi eğitimi; **1 derece**"
+              ]
+            ]
+          },
+          "uyari": "Kitap s. 632'de 'Öğretmenler**d**en' yerine 'Öğretmenler**c**en' dizgi hatası yer alır; ayrıca kariyer tablosu ilk fıkranın başında verildiği için '(1) Öğretmenlik mesleği;' ibaresi kısmen düşmüştür. Doğru ifade üç basamaklı kariyer yapısıdır."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "7528 sayılı Kanuna göre MEB dışındaki bir kamu kurumunda çalışan öğretmene hangi maddeler uygulanır ve özel öğretim kurumlarındaki kapsamdan farkı nedir?",
+          "adimlar": [
+            "Kapsam (c) bendine göre MEB dışındaki diğer kamu kurum ve kuruluşlarındaki öğretmenlere yalnızca **20 ve 33'üncü maddeler** uygulanır.",
+            "Kapsam (b) bendine göre özel öğretim kurumlarındaki öğretmenler ile öğretmenliğe atanma şartını taşıyan yöneticilere ise **5, 6, 20, 24, 25 ve 33'üncü maddeler** uygulanır.",
+            "Dolayısıyla 5, 6, 24 ve 25'inci maddeler özel öğretim kapsamına dâhilken diğer kamu kurumlarındaki öğretmenler için kapsam dışıdır."
+          ],
+          "cevap": "Diğer kamu kurumları: 20 ve 33; özel öğretim kurumları: 5, 6, 20, 24, 25 ve 33."
+        },
+        {
+          "soru": "Uzman öğretmenlikte 4 yılı dolmuş, ancak yürürlük tarihinde görevde bulunan ve öğretmenlikte toplam 20 yıllık hizmetini tamamlamış bir öğretmen başöğretmenlik için başvurabilir mi?",
+          "adimlar": [
+            "Genel kural (20'nci madde) uyarınca uzman öğretmenlikte en az **10 yıl** hizmet aranır.",
+            "Ancak **Geçici Madde 3** yürürlük tarihinde görevde bulunan öğretmen ve uzman öğretmenler için 20 yıllık çalışma süresi şartıyla **uzman öğretmenlikte 10 yıl şartını** istisna tutar.",
+            "Diğer şartları (kademe ilerlemesinin durdurulması cezası bulunmama ve ilgili Akademi eğitimi) sağlaması kaydıyla başvurabilir."
+          ],
+          "cevap": "Evet, Geçici Madde 3 kapsamında diğer şartları sağlamak kaydıyla başvurabilir."
+        }
+      ],
+      "ipuclari": [
+        "Dönem = **10–14 hafta**; bireysel mesleki gelişim planı = **5'er yıl**; kariyer = **3 basamak** (10 yıl uzman, 10 yıl başöğretmen, geçişte toplam 20 yıl, her ünvan +1 derece).",
+        "Öğretmenlerin dayanak kanunu **1739 sayılı** Millî Eğitim Temel Kanunudur; şıklarda geçen 222 sayılı İlköğretim ve Eğitim Kanunu klasik çeldiricidir.",
+        "Kapsam madde ezberi: Diğer kamu = **20, 33** (2 madde); Özel öğretim = **5, 6, 20, 24, 25, 33** (6 madde)."
+      ],
+      "yanilgilar": [
+        {
+          "id": "kapsam-madde-karisikligi",
+          "ad": "Kanunun kapsamına giren grupları veya madde numaralarını karıştırmak",
+          "neden": "Özel öğretim kurumları ve MEB dışındaki kamu kurumlarına uygulanan maddelerin farklı olduğu gözden kaçırılıyor.",
+          "hatirlatma": "Diğer kamu kurumları yalnızca 20 ve 33'üncü maddeler; özel öğretim kurumları 5, 6, 20, 24, 25 ve 33'üncü maddeler bakımından kapsamdadır.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "kapsam-ve-tanimlar"
+          ]
+        },
+        {
+          "id": "tanim-sure-karisikligi",
+          "ad": "Dönem süresinin alt ve üst hafta sınırlarını karıştırmak",
+          "neden": "10–14 hafta aralığı yerine yaygın dönem süreleri olan 15 veya 20 hafta tahmin ediliyor.",
+          "hatirlatma": "Hazırlık eğitiminde bir dönem en az **10 hafta**, en fazla **14 hafta** olarak planlanır.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "kapsam-ve-tanimlar"
+          ]
+        },
+        {
+          "id": "temel-ilke-zaman-ters",
+          "ad": "Mesleğe giriş öncesi yetiştirme ilkesini sonrası gibi okumak",
+          "neden": "'Giriş sonrasında yetiştirme' ifadesi günlük kullanım nedeniyle makul görünüp gözden kaçabiliyor.",
+          "hatirlatma": "Temel ilke, mesleğe giriş **öncesinde** yetiştirilme ve meslek içinde sürekli gelişimin sağlanmasıdır.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "temel-ilkeler"
+          ]
+        },
+        {
+          "id": "kanun-no-gorev-karisikligi",
+          "ad": "Eğitim kanun numaralarını veya rıza dışı görevlendirme istisnalarını karıştırmak",
+          "neden": "1739 yerine 222 sayılı Kanun gibi yakın mevzuat numaraları çeldirici olarak kullanılıyor.",
+          "hatirlatma": "Öğretmenlik görevlerinin temel atfı **1739 sayılı** Millî Eğitim Temel Kanunudur; rıza dışı görevlendirme yalnızca mevzuat, olağanüstü hâl, genel afet ve salgın hastalık hâllerinde mümkündür.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "ogretmen-yonetici-sorumluluklari"
+          ]
+        },
+        {
+          "id": "mesleki-gelisim-periyot-karisikligi",
+          "ad": "Bireysel mesleki gelişim planı süresini yanlış hatırlamak",
+          "neden": "Yönetici görev süresi (4 yıl) veya sözleşmeli süresi (3 yıl) ile 5 yıllık plan süresi karıştırılıyor.",
+          "hatirlatma": "Bireysel mesleki gelişim planları **5'er yıllık** dönemler hâlinde hazırlanır.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "mesleki-gelisim"
+          ]
+        },
+        {
+          "id": "kariyer-basamak-yil-karisikligi",
+          "ad": "Aday öğretmenliği kariyer basamağı saymak veya lisans–özel ihtisas ifadelerini ters okumak",
+          "neden": "Eski dönemdeki adaylık alışkanlığı veya 'genel ihtisas / lisansüstü' gibi dikkat dağıtıcı değiştiriciler yanıltıyor.",
+          "hatirlatma": "Kariyer yalnızca **3 basamaktır** (Öğretmen, Uzman Öğretmen, Başöğretmen); öğretmenlik en az **lisans** gerektiren **özel** bir ihtisas mesleğidir.",
+          "ilgiliAdim": 4,
+          "karisanKavramlar": [
+            "kariyer-basamaklari"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "k7528a-al-1",
+          "rol": "alistirma",
+          "altKavram": "kapsam-ve-tanimlar",
+          "soru": "7528 sayılı Kanuna göre öğretmenliğe hazırlık eğitiminde planlanan bir dönem en fazla kaç haftadan oluşabilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 621,
+            "pdfSayfa": 599
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 621 Örnek Soru çözümü (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Beş",
+              "yanilgi": "tanim-sure-karisikligi"
+            },
+            {
+              "metin": "On",
+              "yanilgi": "tanim-sure-karisikligi"
+            },
+            {
+              "metin": "On dört"
+            },
+            {
+              "metin": "On beş",
+              "yanilgi": "tanim-sure-karisikligi"
+            },
+            {
+              "metin": "Yirmi",
+              "yanilgi": "tanim-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kanunun tanımlar bölümüne göre bir dönem **10 haftadan az, 14 haftadan fazla** olmayacak şekilde planlanır.",
+            "Bu nedenle üst sınır **on dört** haftadır."
+          ]
+        },
+        {
+          "id": "k7528a-al-2",
+          "rol": "alistirma",
+          "altKavram": "mesleki-gelisim",
+          "soru": "Bakanlıkça öğretmen ve yöneticilerin mesleki gelişimi için okul türü, kademe ve atama alanı dikkate alınarak hazırlanan bireysel mesleki gelişim planları kaçar yıllık dönemleri kapsar?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 5,
+            "basiliSayfa": 631,
+            "pdfSayfa": 609
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 631 Örnek Soru çözümü (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "İkişer",
+              "yanilgi": "mesleki-gelisim-periyot-karisikligi"
+            },
+            {
+              "metin": "Üçer",
+              "yanilgi": "mesleki-gelisim-periyot-karisikligi"
+            },
+            {
+              "metin": "Beşer"
+            },
+            {
+              "metin": "Yedişer",
+              "yanilgi": "mesleki-gelisim-periyot-karisikligi"
+            },
+            {
+              "metin": "Onar",
+              "yanilgi": "mesleki-gelisim-periyot-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Mesleki gelişim düzenlemesine göre bireysel mesleki gelişim planları **5'er yıllık** dönemleri kapsar."
+          ]
+        },
+        {
+          "id": "k7528a-al-3",
+          "rol": "alistirma",
+          "altKavram": "ogretmen-yonetici-sorumluluklari",
+          "soru": "7528 sayılı Kanuna göre öğretmenlerin, rızaları dışında meslekleriyle ilgili olmayan iş ve faaliyetlerde görevlendirilebilmesine olanak tanıyan hâllerden biri aşağıdakilerden hangisi değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 622,
+            "pdfSayfa": 600
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 622 Öğretmenlerin Hak, Ödev ve Sorumlulukları (3). fıkra."
+          },
+          "secenekler": [
+            {
+              "metin": "Olağanüstü hâl",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "Genel afet",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "Salgın hastalık",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "Mevzuatta açıkça belirlenen hususlar",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "Kurum içi personel yetersizliğine dair sözlü talep"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Öğretmenler yalnızca **mevzuatta açıkça belirlenen hususlar**, **olağanüstü hâl**, **genel afet** ve **salgın hastalık** hâllerinde rızaları dışında meslekleriyle ilgisiz işlerde görevlendirilebilir.",
+            "Kurum içi sözlü personel talebi bu istisnalar arasında yer almaz."
+          ]
+        },
+        {
+          "id": "k7528a-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "kapsam-ve-tanimlar",
+          "siralamaSabit": true,
+          "soru": "I. Millî Eğitim Akademisinin kuruluş, organ, hizmet birimleri, görev ve personeli\nII. 20 ve 33'üncü maddeler yönünden MEB dışındaki kamu kurumlarında görevli öğretmenler\nIII. 5, 6, 20, 24, 25 ve 33'üncü maddeler yönünden özel öğretim kurumlarındaki öğretmenler ile atanma şartını taşıyan yöneticiler\nIV. MEB'e bağlı eğitim kurumlarındaki öğretmen ve yöneticiler\n7528 sayılı Kanun yukarıdakilerden hangilerini kapsar?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 1,
+            "basiliSayfa": 638,
+            "pdfSayfa": 616
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız III",
+              "yanilgi": "kapsam-madde-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "kapsam-madde-karisikligi"
+            },
+            {
+              "metin": "III ve IV",
+              "yanilgi": "kapsam-madde-karisikligi"
+            },
+            {
+              "metin": "I, III ve IV",
+              "yanilgi": "kapsam-madde-karisikligi"
+            },
+            {
+              "metin": "I, II, III ve IV"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Kanunun kapsam maddesinde sayılan dört grubun tamamı (Akademi, diğer kamu kurumları, özel öğretim kurumları ve MEB kadroları) verilen madde sınırlarıyla doğrudur."
+          ]
+        },
+        {
+          "id": "k7528a-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "kapsam-ve-tanimlar",
+          "siralamaSabit": true,
+          "soru": "Öğretmenliğe hazırlık eğitiminde 'dönem', ... haftadan az ve ... haftadan fazla olmayacak şekilde planlanan her bölümü ifade eder. Boşluklara sırasıyla hangi sayılar gelmelidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 2,
+            "basiliSayfa": 638,
+            "pdfSayfa": 616
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Beş / On",
+              "yanilgi": "tanim-sure-karisikligi"
+            },
+            {
+              "metin": "Yedi / On",
+              "yanilgi": "tanim-sure-karisikligi"
+            },
+            {
+              "metin": "On / On dört"
+            },
+            {
+              "metin": "On / On beş",
+              "yanilgi": "tanim-sure-karisikligi"
+            },
+            {
+              "metin": "On / Yirmi",
+              "yanilgi": "tanim-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Dönem tanımı **10 haftadan az, 14 haftadan fazla** olmayacak biçimde belirlenmiştir."
+          ]
+        },
+        {
+          "id": "k7528a-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "temel-ilkeler",
+          "soru": "7528 sayılı Kanunun 'Temel İlkeler' bölümüne ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 3,
+            "basiliSayfa": 638,
+            "pdfSayfa": 616
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğretmen ve yöneticilerin mesleğe giriş sonrasında yetiştirilmeleri ve sürekli gelişimleri esastır."
+            },
+            {
+              "metin": "Atama, görevlendirme ve meslek içi ilerlemede liyakat ve kariyer esasları gözetilir.",
+              "yanilgi": "temel-ilke-zaman-ters"
+            },
+            {
+              "metin": "Nitelikler ile görev, yetki ve sorumluluklar mesleğin gereklerine göre saptanır.",
+              "yanilgi": "temel-ilke-zaman-ters"
+            },
+            {
+              "metin": "Eğitim süreçleri ve meslekleriyle ilgili kararlara katılımları teşvik edilir.",
+              "yanilgi": "temel-ilke-zaman-ters"
+            },
+            {
+              "metin": "Mesleğe giriş öncesinde yetiştirilmeleri ve meslek içinde sürekli gelişimleri esastır.",
+              "yanilgi": "temel-ilke-zaman-ters"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Temel ilkede yetiştirme zamanı 'mesleğe giriş **sonrasında**' değil, 'mesleğe giriş **öncesinde**' olarak belirtilmiştir."
+          ]
+        },
+        {
+          "id": "k7528a-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "ogretmen-yonetici-sorumluluklari",
+          "soru": "7528 sayılı Kanuna göre 'Öğretmenlerin Hak, Ödev ve Sorumlulukları' ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 4,
+            "basiliSayfa": 638,
+            "pdfSayfa": 616
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencilerin öğrenme biçimleri, ilgi ve yetenekleri dikkate alınır; kişilik haklarına saygı gösterilir.",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "Görev yapılan kurumdaki sorumluluklar aksatılmadan mesleki gelişim sürdürülür.",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "Faaliyetler 222 sayılı Millî Eğitim Temel Kanunu ilkeleri ve öğretim programlarına göre planlanır."
+            },
+            {
+              "metin": "Etkili öğretim için okul içi ve okul dışı imkânlardan yararlanılır.",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "Öğrencilerin bedensel, zihinsel, duygusal, sosyal ve ahlaki gelişimi için aile ve meslektaşlarla iş birliği yapılır.",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Türk millî eğitiminin genel amaç ve temel ilkelerini düzenleyen kanun **1739 sayılı** Millî Eğitim Temel Kanunudur; 222 sayılı Kanun ifadesi yanlıştır."
+          ]
+        },
+        {
+          "id": "k7528a-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "kariyer-basamaklari",
+          "siralamaSabit": true,
+          "soru": "I. Başöğretmen\nII. Uzman Öğretmen\nIII. Öğretmen\nIV. Aday Öğretmen\n7528 sayılı Kanuna göre yukarıdakilerden hangileri öğretmenlik mesleğinin kariyer basamaklarındandır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 18,
+            "basiliSayfa": 641,
+            "pdfSayfa": 619
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "III ve IV",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "I, II ve III"
+            },
+            {
+              "metin": "II, III ve IV",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "I, II, III ve IV",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kanuna göre kariyer **Öğretmen, Uzman Öğretmen ve Başöğretmen** olmak üzere **3 basamaktan** oluşur.",
+            "Aday öğretmenlik bu basamakların dışında yer alır."
+          ]
+        },
+        {
+          "id": "k7528a-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "kariyer-basamaklari",
+          "siralamaSabit": true,
+          "soru": "I. Öğretmenlik, genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi hazırlığı gerektiren genel bir ihtisas mesleğidir.\nII. İstihdam edileceklerde aranacak nitelikler ile kaynak yükseköğretim programları Bakanlıkça belirlenir.\nIII. Öğretmen olarak istihdam edilecekler en az lisansüstü düzeyinde kaynak programlardan mezun olanlardan seçilir.\n7528 sayılı Kanuna göre yukarıdakilerden hangisi/hangileri doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 623,
+            "pdfSayfa": 601
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 623 Öğretmenlerin Nitelikleri ve Seçimi maddesiyle doğrulandı. (KITAP s. 639 KT S5'in s. 641 anahtarı hatalı biçimde 'Yalnız I' demiştir; doğru hüküm Yalnız II'dir.)"
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "Yalnız II"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Birinci öncül yanlıştır; öğretmenlik 'genel' değil, **özel bir ihtisas mesleğidir**.",
+            "Üçüncü öncül yanlıştır; kaynak yükseköğretim şartı en az lisansüstü değil, **en az lisans** düzeyidir.",
+            "Yalnızca ikinci öncül metinle örtüşür."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k7528-atama-disiplin-ve-gorevden-alinma",
+      "dersId": "kanun-7528-omk",
+      "sira": 2,
+      "ad": "Hazırlık Eğitimi, Atama, Disiplin ve Görevden Alınma",
+      "onkosullar": [
+        "k7528-kapsam-hak-odev-ve-kariyer"
+      ],
+      "ozet": "Öğretmenlik en az lisans düzeyinde kaynak program ve Akademi hazırlık eğitimi gerektiren özel bir ihtisas mesleğidir; hazırlık eğitimi 4 dönem (mezuniyete göre 3 dönem) sürer.\nTeorik derslerde en az 2 yazılı ve 60 başarı eşiği, uygulamalı derslerde 3 değerlendirme (%20–%30–%50) ve 70 eşiği uygulanır; atamaya esas puan %40 teorik + %60 uygulamalıdır.\nÖğretmen adaylarının disiplin cezaları Kınama (2 gün), Ödeme Kesintisi (1/10; 4 gün) ve Akademiden Çıkarma (6 gün) olmak üzere 3 tanedir; Disiplin Kurulu 5 asıl ve 5 yedek üyeden oluşur.\nSözleşmeli öğretmenler 3 yıl, ardından kadroya geçtiklerinde mazeret hariç 1 yıl yer değiştiremez; yöneticiler 60 puan eşiğiyle 4 ders yılı (aynı kurum–ünvanda en fazla 8 ders yılı) görevlendirilir.\nGörevdeki öğretmen–yöneticiler için kınama ve aylıktan kesme özel hükümleri ile TCK'daki belirli suçlarda öğretmenliğin sona ermesi ve eğitim çalışanlarına şiddette yarı oranında artırım (erteleme yok) uygulanır.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "623-630",
+          "pdfSayfa": "601-608"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "632-633",
+          "pdfSayfa": "610-611"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "636",
+          "pdfSayfa": "614"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "639-643",
+          "pdfSayfa": "617-621"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "hazirlik-egitimi-ve-basari",
+          "ad": "Hazırlık Eğitimi ve Başarı Ölçütleri",
+          "tanim": "Akademide verilen 4 (programa göre 3) dönemlik teorik ve uygulamalı eğitim; en az 2 yazılı ve 60 teorik eşiği, %20–%30–%50 ağırlıklı ve 70 uygulamalı eşiği, %40–%60 atamaya esas puan ve devam–izin kurallarıdır.",
+          "karisir": [
+            "aday-disiplin-cezalari"
+          ]
+        },
+        {
+          "id": "aday-disiplin-cezalari",
+          "ad": "Öğretmen Adayı Disiplin Cezaları",
+          "tanim": "Hazırlık eğitimindeki öğretmen adaylarına uygulanan üç disiplin cezasıdır: Kınama (mazeretsiz 2 gün), Ödeme Kesintisi (1/10; mazeretsiz 4 gün) ve Akademiden Çıkarma (mazeretsiz 6 gün).",
+          "karisir": [
+            "disiplin-kurulu-ve-sureler",
+            "ogretmen-disiplin-sona-erme-siddet"
+          ]
+        },
+        {
+          "id": "disiplin-kurulu-ve-sureler",
+          "ad": "Disiplin Kurulu, Soruşturma ve Süreler",
+          "tanim": "5 asıl (3 Akademik Kurul + 2 daire başkanı) ve 5 yedek üyeden oluşan kurulun çalışma usulü ile raportörlük (10 gün), soruşturma (30+30 gün), savunma (en az 10 gün), ceza verme (10 gün/1 ay), zamanaşımı (6 ay/1 yıl/2 yıl) ve itiraz (5 iş günü; 20/30 gün) süreleridir.",
+          "karisir": [
+            "aday-disiplin-cezalari"
+          ]
+        },
+        {
+          "id": "sozlesmeli-kadrolu-yer-degisikligi",
+          "ad": "Sözleşmeli–Kadrolu İstihdam ve Yer Değişikliği",
+          "tanim": "657 4/B sözleşmeli istihdamda 3 yıl, kadroya atanmada mazeret hariç 1 yıl yer değiştirme yasağı; mazeretsiz başlamamada 1 yıl bekletilme; hizmet puanı ve mazeret nakilleri (aylıksız izinde 3. yıl sonu öncelik) düzenlemeleridir.",
+          "karisir": [
+            "yonetici-ve-proje-okullari"
+          ]
+        },
+        {
+          "id": "yonetici-ve-proje-okullari",
+          "ad": "Yönetici Görevlendirme ve Proje Okulları",
+          "tanim": "İlk defa yönetici olacakların 60 puan eşiğiyle Akademi programına alınıp yazılı sınavda 60 ve üzeriyle 4 ders yılı (aynı kurum–ünvanda en fazla 8 ders yılı) görevlendirilmesi ve proje okullarına Bakan onayıyla atama esaslarıdır.",
+          "karisir": [
+            "sozlesmeli-kadrolu-yer-degisikligi"
+          ]
+        },
+        {
+          "id": "ogretmen-disiplin-sona-erme-siddet",
+          "ad": "Öğretmen Disiplin, Sona Erme ve Şiddetten Korunma",
+          "tanim": "Görevdeki öğretmen–yöneticiler için kınama ve aylıktan kesme fiilleri, TCK kapsamındaki ağır suçlarda öğretmenliğin sona ermesi ve görevi nedeniyle işlenen TCK m. 86, 106, 125, 265 suçlarında yarı oranında artırım ile erteleme yasağıdır.",
+          "karisir": [
+            "aday-disiplin-cezalari"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Öğretmenlerin Nitelikleri, Hazırlık Eğitimi ve Alım Şartları",
+          "metin": "Öğretmenlik; genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi bakımından hazırlığı gerektiren **özel bir ihtisas mesleğidir**. Öğretmenler, en az **lisans** düzeyinde kaynak yükseköğretim programlarından (veya denkliği kabul edilmiş yurt dışı programlardan) mezun olup hazırlık eğitimini başaranlar arasından seçilir; nitelikler ve kaynak programlar Bakanlıkça belirlenir.\nHazırlık eğitimi Akademi tarafından verilir ve süresi **4 dönemdir**; adayın mezun olduğu yükseköğretim programına göre **3 dönem** uygulanabilir.\n**Hazırlık eğitimine alınacaklarda (9'uncu madde)** Türk vatandaşı olma, kamu haklarından mahrum olmama, askerlikle ilişiği olmama, sağlık engelinin bulunmaması, devlet memurluğundan çıkarılmamış veya 25'inci maddeye göre öğretmenliği sona ermemiş olma, 5237 sayılı TCK m. 53 süreleri geçse bile kasten işlenen bir suçtan **1 yıl veya daha fazla** hapis ya da sayılan katalog suçlardan mahkûm olmama şartları aranır. 2828 sayılı, 3713 sayılı Kanun kapsamındakiler ile millî sporcularda ÖSYM sınav puanı şartı aranmaz; herkese **7315 sayılı Kanuna** göre güvenlik soruşturması ve arşiv araştırması yapılır."
+        },
+        {
+          "baslik": "Hazırlık Eğitiminde Başarı, Devam–İzin ve İlişik Kesme",
+          "metin": "Hazırlık eğitiminde devam zorunludur. Teorik ve uygulamalı başarı eşikleri ile mazeret izinleri sınavda doğrudan sayısal olarak yoklanır.\n**Uygulama öğretmeni** önceliği, aynı alanda olmak şartıyla sırasıyla: **başöğretmen → uzman öğretmen → en fazla hizmet süresi bulunan öğretmen** şeklindedir. Aynı alanda öğretmen yoksa aynı sırayla farklı alandan görevlendirilir.\n**Akademi ile ilişiğin kesilmesi:** (a) 9'uncu madde şartlarını taşımadığının sonradan anlaşılması veya kaybetme, (b) Akademiden çıkarma cezası alma, (c) hazırlık eğitiminde başarısız olma hâllerinde gerçekleşir.",
+          "tablo": {
+            "basliklar": [
+              "Ölçüt",
+              "Kural / Eşik",
+              "Başarısızlık / Sonuç"
+            ],
+            "satirlar": [
+              [
+                "Teorik dersler",
+                "En az **2 yazılı sınav**; ortalama **100 üzerinden 60**",
+                "1 ek sınav hakkı (60 eşiği); yine başarısızsa ilişik kesilir"
+              ],
+              [
+                "Uygulamalı dersler",
+                "**3 değerlendirme** (eğitim personeli + müdür + uygulama öğretmeni aritmetik ort.); ağırlık **%20 / %30 / %50**; eşik **100 üzerinden 70**",
+                "Başarısızsa doğrudan Akademiyle ilişik kesilir"
+              ],
+              [
+                "Atamaya esas başarı puanı",
+                "Teorik ortalamanın **%40**'ı + uygulamalı ortalamanın **%60**'ı",
+                "10'uncu madde 3'üncü fıkra kapsamında yerleştirme sırası"
+              ],
+              [
+                "Sağlık mazereti",
+                "Belgeye dayalı toplam **20 gün ve üzeri** katılamama",
+                "İlk programa alınmak üzere **kayıt dondurulur** (bu sürede ödeme yapılmaz)"
+              ],
+              [
+                "Diğer mazeret izni",
+                "Sağlık dışındaki mazeretler",
+                "Hazırlık eğitimi süresince **10 güne kadar** izin"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Öğretmen Adaylarının Disiplin Cezaları ve Mali–Sosyal Hükümler",
+          "metin": "Öğretmen adaylarına uygulanabilecek disiplin cezaları **Kınama**, **Ödeme Kesintisi** ve **Akademiden Çıkarma** olmak üzere üç tanedir (*Uyarma* veya *Aylıktan Kesme* aday cezası değildir).\n**Mali ve sosyal hükümler:** Adaylara her ay **23.310 gösterge** rakamının memur aylık katsayısıyla çarpımı tutarında ödeme yapılır (damga vergisi hariç vergi/kesinti yok; 10'uncu maddenin 4'üncü fıkrası uyarınca kaydı dondurulanlara ödeme yapılmaz). Askerlikleri eğitim süresince ertelenir; **5510 sayılı Kanun** kapsamında genel sağlık sigortalısı sayılırlar ve primleri Bakanlık bütçesinden karşılanır.",
+          "tablo": {
+            "basliklar": [
+              "Disiplin Cezası",
+              "Mazeretsiz Devamsızlık",
+              "Öne Çıkan Fiiller ve Oran / Yetkili"
+            ],
+            "satirlar": [
+              [
+                "**Kınama**",
+                "Toplam **2 gün**",
+                "Düzen bozma/geç gelme alışkanlığı, kopyaya teşebbüs, imkânlardan haksız yararlanma, kaba/yaralayıcı söz, ses–görüntü paylaşma (Merkez müdürü)"
+              ],
+              [
+                "**Ödeme Kesintisi**",
+                "Toplam **4 gün**",
+                "14'üncü madde ödemesinden **1/10** kesinti; kasıtlı yanlış bilgi, alkol/sarhoşluk, demirbaş–bilişim zararı, tehdit, kopya çekme/çektirme (Merkez müdürü)"
+              ],
+              [
+                "**Akademiden Çıkarma**",
+                "Toplam **6 gün**",
+                "Terör propagandası, şiddet/cebir, uyuşturucu, 6136 silah/patlayıcı, bilişim yoluyla haksız çıkar, vücut dokunulmazlığı ihlali, sahte belge, başkasını sınava sokma, soruşturmacıyı tehdit, yüz kızartıcı fiil (Disiplin Kurulu)"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Disiplin Kurulu, Soruşturma, Zamanaşımı ve İtiraz Süreleri",
+          "metin": "**Disiplin Kurulu**; Akademi Başkanı tarafından Akademik Kurul üyelerinden **3** ve daire başkanlarından **2** olmak üzere **5 asıl** (aynı usulle **5 yedek**) üyeden oluşur. İlk toplantısında kendi üyeleri arasından bir **Başkan** seçer. Kurul **Başkanın çağrısı** üzerine **üye tam sayısı** ile toplanır ve **oy çokluğu** ile karar alır; gündemi Başkan belirler. Kendi yürüttüğü dosyanın toplantısına üye katılamaz.\n**Soruşturma açma yetkisi** eğitim ve uygulama merkezi müdürüne aittir; gizlilik esastır. Adayın Akademiden ayrılmış olması veya ceza kovuşturması açılması disiplin sürecini engellemez. **Tekerrür:** Aynı fiilin tekrarında bir üst ceza; farklı fiillerde aynı derece cezanın **3'üncü uygulamasında** bir üst ceza verilir. Tebligat **7201 sayılı Kanuna** göre yapılır.",
+          "tablo": {
+            "basliklar": [
+              "Aşama / İşlem",
+              "Süre / Yetkili Merci"
+            ],
+            "satirlar": [
+              [
+                "Raportör dosya incelemesi",
+                "En geç **10 gün** (Başkanın görevlendirdiği üye)"
+              ],
+              [
+                "Soruşturmanın sonuçlanması",
+                "En geç **30 gün** (gerekçeyle **30 güne kadar** ek süre)"
+              ],
+              [
+                "Savunma süresi",
+                "**10 günden az olamaz** (sözlüye davet edilen de 10 gün içinde yazılı verebilir)"
+              ],
+              [
+                "Ceza verme süresi",
+                "Kınama ve Ödeme Kesintisi: müdür **10 gün** / Çıkarma: Disiplin Kurulu **azami 1 ay**"
+              ],
+              [
+                "Ceza zamanaşımı",
+                "Öğrenmeden: Kınama–Kesinti **6 ay**, Çıkarma **1 yıl**; fiilden: nihai **2 yıl**; yargı iptali sonrası: **1 ay**"
+              ],
+              [
+                "İtiraz ve karar süreleri",
+                "Tebliği izleyen **5 iş günü** içinde; Disiplin Kurulu **20 gün** (Kınama/Kesinti), Akademik Kurul **30 gün** (Çıkarma); kabulde müdür **15 gün** içinde alt ceza takdir edebilir"
+              ]
+            ]
+          },
+          "uyari": "Akademik Kurulda itiraz oylamasında eşitlik hâlinde **Başkanın oyu** yönünde çoğunluk sağlanmış sayılır; Disiplin Kurulu üyesi olan Akademik Kurul üyeleri bu itiraz toplantılarına katılamaz."
+        },
+        {
+          "baslik": "Sözleşmeli–Kadrolu Atama, Yer Değişikliği ve Yönetici Görevlendirme",
+          "metin": "Hazırlık eğitimini bitirenler **657 sayılı Kanun 4/B** kapsamında sözleşmeli öğretmen olarak atanır. İki tercih döneminde de yerleşemeyenler **kura** ile yerleştirilir; mazeretsiz göreve başlamayan veya ayrılanlar yeniden başvuramaz ve **1 yıl** süreyle hazırlık eğitimine alınmaz.\n**Hizmet puanı** 657 4/A kadrosundaki öğretmen ve yöneticilere her takvim yılı için verilir. **Sağlık ve can güvenliği** mazereti nakilleri yıl içinde takvime bağlı olmadan; diğer mazeret nakilleri yarıyıl/yaz tatilinde yapılır. Mazeret naklinde puanı yetmeyenlere talebi hâlinde aylıksız izin verilebilir; **3'üncü yılın sonuna kadar** atanamazlarsa öncelikle uygun boş kadrolara atanırlar. Norm fazlası atamalar valilikçe il içi resen yapılabilir.\n**Proje okulları** (ulusal/uluslararası proje yürüten veya Bakan onayıyla merkeze bağlanan kurumlar) öğretmen ve yönetici atamaları **Bakan tarafından** yapılır; 2547 sayılı Kanun m. 38 kapsamında öğretim elemanlarına okul müdürlüğü verilebilir.",
+          "tablo": {
+            "basliklar": [
+              "Konu",
+              "Doğrulanmış Kural / Süre"
+            ],
+            "satirlar": [
+              [
+                "Sözleşmeli yer değiştirme",
+                "Can güvenliği ve sağlık hariç **3 yıl** başka yere atanamaz"
+              ],
+              [
+                "Kadrolu öğretmenliğe atama",
+                "3 yıl sonunda talep hâlinde kadro; mazeret hariç **1 yıl** yer değiştiremez; iş sonu tazminatı ödenmez (emekli ikramiyesinde sayılır); **adaylık uygulanmaz**"
+              ],
+              [
+                "Yönetici yetiştirme ve sınav",
+                "İlk defa görevlendirmede yazılı/sözlü **60 puan** eşiğiyle Akademi programı; program sonu yazılı sınavda **60 ve üzeri** ile **vali onayı**"
+              ],
+              [
+                "Yönetici görev süresi",
+                "**4 ders yılı**; aynı kurumda aynı ünvanla **en fazla 8 ders yılı** (kazanılmış hak doğurmaz)"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Öğretmen–Yönetici Disiplin, Sona Erme ve Şiddetten Korunma",
+          "metin": "Görevdeki öğretmen ve yöneticilere **657 sayılı Kanunun** disiplin hükümleri uygulanır; ancak 7528 sayılı Kanun iki özel fiil–ceza eşleştirmesi getirir:\n- **Kınama:** Öğrencilere ve eğitim süreçlerine ilişkin ses veya görüntüleri ilgili mevzuatta belirlenen usuller dışında paylaşmak.\n- **Aylıktan kesme:** Mevzuat dışı menfaat karşılığı özel ders vermek/yönlendirmek, meslekle bağdaşmayan olumsuz örnek davranışlar, ders başarısı değerlendirmesinde taraflı davranmak, Bakanlıkça onaylanan öğretim programının amaçlarına aykırı faaliyet yapmak.\n**Öğretmenliğin sona ermesi:** 5237 sayılı TCK'da düzenlenen uyuşturucu/uyarıcı imal–ticaret–kolaylaştırma–satın alma–bulundurma–kullanma, hayâsızca hareketler, müstehcenlik, fuhuş ve cinsel dokunulmazlığa karşı suçlardan mahkûm olanların öğretmenliği sona erer.\n**Eğitim çalışanlarının şiddetten korunması:** Görevleri sebebiyle işlenen TCK **m. 86** (kasten yaralama), **m. 106** (tehdit), **m. 125** (hakaret) ve **m. 265** (görevi yaptırmamak için direnme) suçlarında cezalar **yarı oranında artırılır** ve TCK **m. 51** (hapis cezasının ertelenmesi) **uygulanmaz**."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir öğretmen adayı uygulamalı ders değerlendirmelerinde sırasıyla 60, 70 ve 80 puan almıştır. Uygulamalı ders başarı puanı kaçtır ve başarılı sayılır mı?",
+          "adimlar": [
+            "Ağırlıklar **%20**, **%30** ve **%50** şeklindedir.",
+            "Hesaplama: 60 × 0,20 = 12; 70 × 0,30 = 21; 80 × 0,50 = 40; toplam = 12 + 21 + 40 = **73**.",
+            "Uygulamalı başarı eşiği **70** olduğundan aday **başarılı** sayılır."
+          ],
+          "cevap": "73 puan; 70 eşiğinin üzerinde olduğu için başarılıdır."
+        },
+        {
+          "soru": "Kınama cezası alan bir öğretmen adayı tebliği izleyen hangi sürede nereye itiraz eder ve itiraz kaç günde sonuçlanır?",
+          "adimlar": [
+            "Tebliği izleyen **5 iş günü** içinde eğitim ve uygulama merkezi yönetimi aracılığıyla itiraz edilir.",
+            "Kınama ve ödeme kesintisi itirazına **Disiplin Kurulu** bakar (Akademiden çıkarmaya Akademik Kurul bakar).",
+            "Disiplin Kurulu itirazı **20 gün** içinde karara bağlar."
+          ],
+          "cevap": "5 iş günü içinde Disiplin Kuruluna itiraz edilir; 20 günde karara bağlanır."
+        }
+      ],
+      "ipuclari": [
+        "Mazeretsiz devamsızlık merdiveni: **2 gün = Kınama**, **4 gün = Ödeme Kesintisi (1/10)**, **6 gün = Akademiden Çıkarma**.",
+        "Puan eşikleri: Teorik **60** (%40), Uygulamalı **70** (%60; alt ağırlıklar 20–30–50), Yönetici giriş ve bitiş **60**.",
+        "Süre zinciri: Raportör **10 gün**, savunma **≥10 gün**, müdür ceza **10 gün**, soruşturma **30 (+30) gün**, itiraz **5 iş günü**, Disiplin Kurulu itiraz **20 gün**, Akademik Kurul itiraz **30 gün**."
+      ],
+      "yanilgilar": [
+        {
+          "id": "hazirlik-donem-ve-basari-karisikligi",
+          "ad": "Hazırlık dönemi sayısını veya teorik–uygulamalı puan eşiklerini/ağırlıklarını karıştırmak",
+          "neden": "Teorik 60/uygulamalı 70 eşikleri, 4/3 dönem sırası ve %20–%30–%50 ile %40–%60 ağırlıkları birbirine karıştırılıyor.",
+          "hatirlatma": "Hazırlık **4 (programa göre 3) dönem**dir; teorik **60 (%40)**, uygulamalı **70 (%60; değerlendirme %20–%30–%50)**.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "hazirlik-egitimi-ve-basari"
+          ]
+        },
+        {
+          "id": "devam-izin-esigi-karisikligi",
+          "ad": "Sağlık mazereti kayıt dondurma günü ile diğer mazeret izin sınırını karıştırmak",
+          "neden": "20 gün ve 10 gün eşikleri veya yazılı sınav sayısı (2 yerine 3) ters hatırlanıyor.",
+          "hatirlatma": "Her teorik dersten en az **2 yazılı**; sağlık mazereti **20 gün ve üzeri** kayıt dondurma; diğer mazeret izni **10 güne kadar**.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "hazirlik-egitimi-ve-basari"
+          ]
+        },
+        {
+          "id": "aday-ceza-turu-ve-gun-karisikligi",
+          "ad": "657 cezalarını aday cezası sanmak veya 2–4–6 gün merdivenini ve 1/10 oranını karıştırmak",
+          "neden": "Uyarma ve aylıktan kesme gibi 657 cezaları öğretmen adaylarına da uygulanıyor sanılıyor.",
+          "hatirlatma": "Aday cezaları yalnızca **Kınama (2 gün)**, **Ödeme Kesintisi (1/10; 4 gün)** ve **Akademiden Çıkarma (6 gün)**dır.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "aday-disiplin-cezalari"
+          ]
+        },
+        {
+          "id": "disiplin-kurulu-ve-sure-karisikligi",
+          "ad": "Disiplin Kurulu üye sayısı, yetkili merci ve soruşturma/savunma/itiraz sürelerini karıştırmak",
+          "neden": "10, 15, 20, 30 günlük süreler ile Disiplin Kurulu Başkanı ve merkez müdürü rolleri yer değiştiriyor.",
+          "hatirlatma": "Kurul **5 asıl** (üye tam sayısı, Başkan çağrısı); soruşturmayı **müdür** açar; raportör **10**, savunma **≥10**, soruşturma **30**, itiraz **5 iş günü**, Kurul itiraz kararı **20 gün**.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "disiplin-kurulu-ve-sureler"
+          ]
+        },
+        {
+          "id": "istihdam-yer-degisikligi-yil-karisikligi",
+          "ad": "Sözleşmeli ve kadrolu yer değiştirme yasaklarını ters çevirmek",
+          "neden": "3 yıl ve 1 yıl süreleri yer değiştiriyor.",
+          "hatirlatma": "Sözleşmelide **3 yıl**; kadroya geçiş sonrasında mazeret hariç **1 yıl** yer değiştirilemez.",
+          "ilgiliAdim": 4,
+          "karisanKavramlar": [
+            "sozlesmeli-kadrolu-yer-degisikligi"
+          ]
+        },
+        {
+          "id": "yonetici-sinav-ve-gorev-karisikligi",
+          "ad": "Yönetici yetiştirme sınav taban puanı veya görev süresi sınırlarını karıştırmak",
+          "neden": "Uygulamalı ders eşiği (70) ile yönetici sınav eşiği (60) karıştırılıyor.",
+          "hatirlatma": "Yönetici yetiştirme giriş ve program sonu sınav eşiği **60 puan**; görev süresi **4 ders yılı**, aynı kurum–ünvanda **en fazla 8 ders yılı**dır.",
+          "ilgiliAdim": 4,
+          "karisanKavramlar": [
+            "yonetici-ve-proje-okullari"
+          ]
+        },
+        {
+          "id": "ogretmen-disiplin-siddet-karisikligi",
+          "ad": "Görevdeki öğretmen cezalarını veya şiddetten korunma TCK artırımlarını karıştırmak",
+          "neden": "Adaylara ait ödeme kesintisi ile öğretmenlere ait aylıktan kesme karıştırılıyor.",
+          "hatirlatma": "Öğretmenlerde ses/görüntü paylaşma **kınama**, özel ders/taraflı not **aylıktan kesme**; şiddet suçlarında (m. 86, 106, 125, 265) **yarı oranında artırım** ve erteleme yasağı vardır.",
+          "ilgiliAdim": 5,
+          "karisanKavramlar": [
+            "ogretmen-disiplin-sona-erme-siddet"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "k7528b-al-1",
+          "rol": "alistirma",
+          "altKavram": "hazirlik-egitimi-ve-basari",
+          "soru": "7528 sayılı Kanuna göre öğretmen adaylarından uygulamalı ders başarı puanı 100 üzerinden en az kaç olanlar başarılı sayılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 2,
+            "basiliSayfa": 624,
+            "pdfSayfa": 602
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 624 Örnek Soru çözümü (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Altmış",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Yetmiş"
+            },
+            {
+              "metin": "Yetmiş beş",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Seksen",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Doksan",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Teorik derslerde eşik 60 iken **uygulamalı ders başarı puanında** eşik 100 üzerinden **70**'tir; altında kalanların Akademiyle ilişiği kesilir."
+          ]
+        },
+        {
+          "id": "k7528b-al-2",
+          "rol": "alistirma",
+          "altKavram": "aday-disiplin-cezalari",
+          "soru": "Hazırlık eğitimine mazeretsiz olarak toplam 6 gün katılmayan öğretmen adayına hangi disiplin cezası verilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 3,
+            "basiliSayfa": 626,
+            "pdfSayfa": 604
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 626 Örnek Soru çözümü (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Uyarma",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Kınama",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Aylıktan Kesme",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Akademiden Çıkarma"
+            },
+            {
+              "metin": "Ödeme Kesintisi",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Mazeretsiz devamsızlıkta 2 gün Kınama, 4 gün Ödeme Kesintisi, **6 gün** ise **Akademiden Çıkarma** cezasını gerektirir."
+          ]
+        },
+        {
+          "id": "k7528b-al-3",
+          "rol": "alistirma",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "7528 sayılı Kanuna göre öğretmen adayına disiplin cezası verilmeden önce tanınan savunma süresi en az kaç gün olmalıdır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 4,
+            "basiliSayfa": 629,
+            "pdfSayfa": 607
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 629 Örnek Soru çözümü (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "İki",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Üç",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Beş",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Yedi",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "On"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Disiplin cezaları adayın savunması alındıktan sonra verilir ve savunma için verilen süre **10 günden az olamaz**."
+          ]
+        },
+        {
+          "id": "k7528b-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "hazirlik-egitimi-ve-basari",
+          "siralamaSabit": true,
+          "soru": "Hazırlık eğitiminin süresi ... dönemdir; bu süre adayın mezun olduğu yükseköğretim programına göre ... dönem olarak uygulanabilir. Boşluklara sırasıyla hangi sayılar gelir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 6,
+            "basiliSayfa": 639,
+            "pdfSayfa": 617
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "İki / Dört",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Üç / Dört",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Dört / İki",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Dört / Üç"
+            },
+            {
+              "metin": "On / On dört",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Hazırlık eğitiminin genel süresi **4 dönem**dir; mezuniyet programına göre **3 dönem** uygulanabilir."
+          ]
+        },
+        {
+          "id": "k7528b-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "hazirlik-egitimi-ve-basari",
+          "soru": "7528 sayılı Kanuna göre 'Hazırlık Eğitiminde Başarı' hakkında verilen aşağıdaki bilgilerden hangisi doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 7,
+            "basiliSayfa": 639,
+            "pdfSayfa": 617
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Her bir teorik dersten en az üç yazılı sınav yapılır.",
+              "yanilgi": "devam-izin-esigi-karisikligi"
+            },
+            {
+              "metin": "Teorik derslerin her birinde başarı notu alt sınırı 100 üzerinden yetmiştir.",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Belgeye dayalı sağlık mazeretiyle toplam yirmi gün ve üzeri katılamayanların kayıtları, sonraki ilk programa alınmak üzere dondurulur."
+            },
+            {
+              "metin": "Atamaya esas puan, teorik ortalamanın yüzde kırkı ile uygulamalı ortalamanın yüzde yetmişinin toplamıdır.",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Sağlık dışındaki mazeretlerde hazırlık eğitimi süresince on beş güne kadar izin verilebilir.",
+              "yanilgi": "devam-izin-esigi-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Teorik dersten en az **2 yazılı** ve **60** eşiği uygulanır; atamaya esas ağırlıklar **%40 + %60**'tır; sağlık dışı izin üst sınırı **10 gün**dür.",
+            "Belgeye dayalı sağlık mazereti **20 gün ve üzeri** olduğunda adayın kaydı sonraki ilk programa alınmak üzere dondurulur."
+          ]
+        },
+        {
+          "id": "k7528b-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "aday-disiplin-cezalari",
+          "siralamaSabit": true,
+          "soru": "I. Uyarma\nII. Kınama\nIII. Ödeme Kesintisi\nIV. Akademiden Çıkarma\n7528 sayılı Kanuna göre yukarıdakilerden hangileri öğretmen adaylarına uygulanan disiplin cezaları arasındadır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 8,
+            "basiliSayfa": 639,
+            "pdfSayfa": 617
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "III ve IV",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "I, III ve IV",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "II, III ve IV"
+            },
+            {
+              "metin": "I, II, III ve IV",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Öğretmen adaylarının disiplin cezaları **Kınama, Ödeme Kesintisi ve Akademiden Çıkarma** olup Uyarma bu listede yoktur."
+          ]
+        },
+        {
+          "id": "k7528b-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "aday-disiplin-cezalari",
+          "soru": "Hazırlık eğitimine mazeretsiz olarak toplam dört gün katılmayan bir öğretmen adayına aşağıdaki cezalardan hangisi uygulanır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 9,
+            "basiliSayfa": 639,
+            "pdfSayfa": 617
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Uyarma",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Kınama",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Aylıktan Kesme",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Ödeme Kesintisi"
+            },
+            {
+              "metin": "Akademiden Çıkarma",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Mazeretsiz devamsızlıkta **toplam 4 gün** katılmamak **Ödeme Kesintisi** cezasını gerektirir."
+          ]
+        },
+        {
+          "id": "k7528b-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "hazirlik-egitimi-ve-basari",
+          "siralamaSabit": true,
+          "soru": "Uygulamalı ders başarı puanı belirlenirken birinci, ikinci ve üçüncü değerlendirme puanlarının sırasıyla yüzde kaçı alınır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 10,
+            "basiliSayfa": 640,
+            "pdfSayfa": 618
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "%10 / %20 / %30",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "%20 / %30 / %40",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "%20 / %40 / %50",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "%20 / %30 / %70",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "%20 / %30 / %50"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Uygulamalı ders puanı birinci değerlendirmenin **%20**'si, ikincinin **%30**'u ve üçüncünün **%50**'si toplanarak hesaplanır."
+          ]
+        },
+        {
+          "id": "k7528b-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "aday-disiplin-cezalari",
+          "soru": "7528 sayılı Kanuna göre 'Ödeme Kesintisi' cezasında öğretmen adayına yapılan ödemeden hangi oranda kesinti yapılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 11,
+            "basiliSayfa": 640,
+            "pdfSayfa": 618
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "1/10"
+            },
+            {
+              "metin": "1/8",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "1/30",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "2/20",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "1/50",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Ödeme Kesintisi, 14'üncü maddede düzenlenen aylık ödemeden **1/10** oranında kesinti yapılmasıdır."
+          ]
+        },
+        {
+          "id": "k7528b-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "aday-disiplin-cezalari",
+          "soru": "Hazırlık eğitimine mazeretsiz toplam iki gün katılmayan öğretmen adayına hangi disiplin cezası verilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 12,
+            "basiliSayfa": 640,
+            "pdfSayfa": 618
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Uyarma",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Kınama"
+            },
+            {
+              "metin": "Aylıktan Kesme",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Ödeme Kesintisi",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "Akademiden Çıkarma",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Mazeretsiz **2 gün** katılmama **Kınama** cezasını gerektirir."
+          ]
+        },
+        {
+          "id": "k7528b-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "7528 sayılı Kanuna göre her bir eğitim programı süresi için belirlenen Disiplin Kurulu kaç asıl üyeden oluşur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 13,
+            "basiliSayfa": 640,
+            "pdfSayfa": 618
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Üç",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Beş"
+            },
+            {
+              "metin": "Yedi",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Dokuz",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "On bir",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Disiplin Kurulu, Akademik Kuruldan **3** ve daire başkanlarından **2** olmak üzere toplam **5 asıl** (ve 5 yedek) üyeden oluşur."
+          ]
+        },
+        {
+          "id": "k7528b-kt-9",
+          "rol": "konuTesti",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "Disiplin Kurulu ve disiplin cezalarının uygulanmasına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 14,
+            "basiliSayfa": 640,
+            "pdfSayfa": 618
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Disiplin Kurulu, Disiplin Kurulu Başkanının çağrısı üzerine belirlenen yer, gün ve saatte toplanır."
+            },
+            {
+              "metin": "Toplantı gündemini hazırlama ve düzeni sağlama görevi eğitim ve uygulama merkezi müdüründedir.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Disiplin Kurulu üye tam sayısının salt çoğunluğu ile toplanır.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Raportör üye dosya incelemesini en geç on beş gün içinde tamamlar.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Öğretmen adayları hakkında disiplin soruşturması açmaya Disiplin Kurulu Başkanı yetkilidir.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Gündemi düzenleyen **Disiplin Kurulu Başkanı**dır; kurul **üye tam sayısı** ile toplanır; raportör süresi **10 gün**dür; soruşturma açmaya **eğitim ve uygulama merkezi müdürü** yetkilidir.",
+            "Kurulun Başkanın çağrısı üzerine toplanacağı ifadesi doğrudur."
+          ]
+        },
+        {
+          "id": "k7528b-kt-10",
+          "rol": "konuTesti",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "Öğretmen adayına yönelik disiplin soruşturmasının, soruşturmaya başlanılmasından itibaren en geç kaç gün içinde sonuçlandırılması esastır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 15,
+            "basiliSayfa": 640,
+            "pdfSayfa": 618
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yedi",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "On",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "On beş",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Otuz"
+            },
+            {
+              "metin": "Kırk beş",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Soruşturmanın en geç **30 gün** içinde sonuçlandırılması esastır; gerekçeyle 30 güne kadar ek süre verilebilir."
+          ]
+        },
+        {
+          "id": "k7528b-kt-11",
+          "rol": "konuTesti",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "7528 sayılı Kanuna göre disiplin cezaları ve uygulanmasına dair aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 16,
+            "basiliSayfa": 641,
+            "pdfSayfa": 619
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Kınama cezası eğitim ve uygulama merkezi müdürü tarafından verilir.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Ödeme Kesintisi cezası eğitim ve uygulama merkezi müdürü tarafından verilir.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Akademiden Çıkarma cezası Disiplin Kurulu tarafından verilir.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Akademiden Çıkarma dosyası tevdi edildiğinden itibaren azami bir ay içinde karara bağlanır.",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Disiplin cezalarında savunma için verilen süre yedi günden az olamaz."
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Savunma süresi yedi gün değil, **10 günden az olamaz**."
+          ]
+        },
+        {
+          "id": "k7528b-kt-12",
+          "rol": "konuTesti",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "Öğretmen adayı, disiplin cezasına karşı cezanın tebliğini izleyen kaç iş günü içinde itiraz edebilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 17,
+            "basiliSayfa": 641,
+            "pdfSayfa": 619
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Üç",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Beş"
+            },
+            {
+              "metin": "Yedi",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "On",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "On beş",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Aday, tebliği izleyen **5 iş günü** içinde eğitim ve uygulama merkezi yönetimi aracılığıyla itiraz edebilir."
+          ]
+        },
+        {
+          "id": "k7528b-kt-13",
+          "rol": "konuTesti",
+          "altKavram": "yonetici-ve-proje-okullari",
+          "soru": "Eğitim kurumu müdürü veya müdür yardımcısı olarak ilk defa görevlendirileceklerin katılacağı yönetici yetiştirme programına alınabilmek için yazılı ve/veya sözlü sınavlardan en az kaç puan almak gerekir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 19,
+            "basiliSayfa": 641,
+            "pdfSayfa": 619
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (B) ve s. 632 Yönetici Görevlendirme metniyle uyumlu. (Not: KITAP soru kökünde yanlışlıkla 'Hazırlık Eğitiminde Başarı' başlığı ve çoğul ifade basılmıştır.)"
+          },
+          "secenekler": [
+            {
+              "metin": "Elli",
+              "yanilgi": "yonetici-sinav-ve-gorev-karisikligi"
+            },
+            {
+              "metin": "Altmış"
+            },
+            {
+              "metin": "Yetmiş",
+              "yanilgi": "yonetici-sinav-ve-gorev-karisikligi"
+            },
+            {
+              "metin": "Seksen",
+              "yanilgi": "yonetici-sinav-ve-gorev-karisikligi"
+            },
+            {
+              "metin": "Doksan",
+              "yanilgi": "yonetici-sinav-ve-gorev-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Yönetici yetiştirme programına alınacak adaylar yazılı ve/veya sözlü sınavlardan **60 ve üzerinde** puan alanlar arasından belirlenir."
+          ]
+        },
+        {
+          "id": "k7528b-kt-14",
+          "rol": "konuTesti",
+          "altKavram": "disiplin-kurulu-ve-sureler",
+          "soru": "Öğretmen adayının kınama veya ödeme kesintisi cezasına yaptığı itiraz, Disiplin Kurulu tarafından en geç kaç gün içinde karara bağlanır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 20,
+            "basiliSayfa": 641,
+            "pdfSayfa": 619
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 641 KT cevap anahtarı (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Beş",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "On",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "On beş",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            },
+            {
+              "metin": "Yirmi"
+            },
+            {
+              "metin": "Otuz",
+              "yanilgi": "disiplin-kurulu-ve-sure-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İtirazlar **Disiplin Kurulu** tarafından **20 gün** içinde (Akademiden çıkarma itirazları Akademik Kurul tarafından 30 gün içinde) karara bağlanır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "k7528-milli-egitim-akademisi",
+      "dersId": "kanun-7528-omk",
+      "sira": 3,
+      "ad": "Millî Eğitim Akademisi, Eğitim Personeli ve Geçici Maddeler",
+      "onkosullar": [
+        "k7528-atama-disiplin-ve-gorevden-alinma"
+      ],
+      "ozet": "Millî Eğitim Akademisi Bakanlığa bağlı kurulmuştur; giderleri Bakanlık bütçesinde yer alır ve gerekli görülen yerlerde eğitim ve uygulama merkezleri açılabilir.\nAkademi İzleme ve Yönlendirme Kurulu 7 üyeden oluşur ve yılda en az 2 kez toplanır; sekretaryası Akademi Başkanlığınca yürütülür.\nAkademi Başkanlığı en fazla 10 hizmet biriminden oluşur; Akademik Kurul 1 başkan (Akademi Başkanı) ve 10 üyeden oluşup standartları, programları ve Akademiden çıkarma itirazlarını karara bağlar.\nEğitim personeli 1 yıllık sözleşmeyle (en fazla 3 ay uzatma) istihdam edilir; Prof./Doç./Dr. Öğr. Üyesi haftada 10 asgari + en çok 20 ek ders, diğerleri 15 + 15 ders verir; saat başı göstergeler 320 / 270 / 220 / 160'tır; bilimsel çalışma üst sınırı 5 saat, dışarıdan görevlendirmede ek ders sınırı 30 saattir.\nGeçici maddelerle 240 ders saatlik adaylık programı (1–2 yıl), 20 yıllık başöğretmenlik geçişi ve 1/1/2025 – 1/9/2025 yürürlük tarihleri düzenlenmiştir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "633-637",
+          "pdfSayfa": "611-615"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "643-644",
+          "pdfSayfa": "621-622"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "akademi-kurulus-ve-gorevler",
+          "ad": "Akademinin Kuruluşu ve Görevleri",
+          "tanim": "Öğretmen adaylarının hazırlanması, öğretmen–yönetici ve diğer personelin mesleki gelişimi, kariyer ilerlemesi ve görevde yükselmesi için Bakanlığa bağlı kurulan Akademi ile hizmet ve araştırma görevleridir.",
+          "karisir": [
+            "akademi-baskanligi-ve-akademik-kurul"
+          ]
+        },
+        {
+          "id": "izleme-ve-yonlendirme-kurulu",
+          "ad": "Akademi İzleme ve Yönlendirme Kurulu",
+          "tanim": "Bakan/Bakan Yardımcısı başkanlığında toplam 7 üyeden oluşan, politika ve strateji belirleyip yılda en az 2 kez toplanan kuruldur.",
+          "karisir": [
+            "akademi-baskanligi-ve-akademik-kurul"
+          ]
+        },
+        {
+          "id": "akademi-baskanligi-ve-akademik-kurul",
+          "ad": "Akademi Başkanlığı ve Akademik Kurul",
+          "tanim": "Doğrudan Bakana bağlı Akademi Başkanı, sayısı 10'u geçmeyen hizmet birimleri ile 1 başkan + 10 üyeden oluşan Akademik Kuruldur.",
+          "karisir": [
+            "izleme-ve-yonlendirme-kurulu"
+          ]
+        },
+        {
+          "id": "egitim-personeli-ve-ek-ders",
+          "ad": "Eğitim Personeli ve Ek Ders Hükümleri",
+          "tanim": "657 4/B çerçevesinde 1 yıllık sözleşme (3 aya kadar uzatma), ünvana göre asgari–ek ders saatleri (10+20 veya 15+15), gösterge rakamları (320/270/220/160), 5 saat bilimsel çalışma ve mesleki yasaklardır.",
+          "karisir": [
+            "akademide-gorevlendirme-ve-gecici-maddeler"
+          ]
+        },
+        {
+          "id": "akademide-gorevlendirme-ve-gecici-maddeler",
+          "ad": "Akademide Görevlendirme, Geçici Maddeler ve Yürürlük",
+          "tanim": "2547 m. 38 geçici görevlendirme, dışarıdan yüksek öğrenimli uzmanlara haftada 30 saate kadar ek ders, Geçici m. 1–2–3 geçiş kuralları ve 1/1/2025 – 1/9/2025 yürürlük takvimidir.",
+          "karisir": [
+            "egitim-personeli-ve-ek-ders"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Akademinin Kuruluşu ve Görevleri",
+          "metin": "Millî Eğitim Akademisi doğrudan **Bakanlığa bağlı** olarak kurulmuştur. Gerekli görülen yerlerde Akademi bünyesinde **eğitim ve uygulama merkezleri** açılabilir. Personel, denetim, bakım–onarım, güvenlik ve taşınır–taşınmaz ihtiyaçları Bakanlığın ilgili birimlerince karşılanır; gider ödenekleri **Bakanlık bütçesinde** yer alır.\n**Başlıca görevleri:** Öğretmenliğe hazırlık ve yönetici yetiştirme programlarını hazırlamak/uygulamak; kariyer basamakları ve görevde yükselme eğitimleri düzenlemek; yeterlikleri belirleyip güncellemek; dijital yeterlik kazandıracak faaliyetler planlamak; eğitim ihtiyaçlarını izleyip etkinliğini değerlendirmek; talep ve uygun görüş hâlinde giderleri kurumlarınca/kendilerince karşılanmak şartıyla **özel öğretim** ve **diğer kamu kurum** personeline eğitim vermek; yayın, Ar-Ge ve proje yürütmek; yurt içi/yurt dışı üniversitelerle iş birliği yapmak."
+        },
+        {
+          "baslik": "Akademi İzleme ve Yönlendirme Kurulu, Akademi Başkanlığı ve Akademik Kurul",
+          "metin": "**Akademi İzleme ve Yönlendirme Kurulu** politika ve stratejileri belirler, çalışmaları izler ve değerlendirir. **Yılda en az 2 kez** toplanır; gündeme göre ilgili Bakanlık hizmet birimi amirleri Başkanın davetiyle katılır. **Sekretarya hizmetleri Akademi Başkanlığı** tarafından yürütülür.\n**Akademi Başkanlığı**; Akademi Başkanı, Akademik Kurul ve sayısı **10'u geçmemek üzere** hizmet birimlerinden oluşur. Akademi Başkanı, Akademinin en üst amiri olup **doğrudan Bakana bağlı** görev yapar.\n**Akademik Kurul**; Akademi Başkanı başkanlığında **1 başkan ve 10 üyeden** (toplam 11 kişi) oluşur. Standartları, yeterlikleri, eğitim programlarını ve yıllık çalışma planını hazırlayıp Bakan onayına sunar; ayrıca **Akademiden çıkarma cezalarına yapılan itirazları** inceler ve karara bağlar.",
+          "tablo": {
+            "basliklar": [
+              "Akademi İzleme ve Yönlendirme Kurulu Üyesi",
+              "Sayı"
+            ],
+            "satirlar": [
+              [
+                "Bakan veya görevlendireceği bir Bakan Yardımcısı (Başkan)",
+                "1"
+              ],
+              [
+                "Akademi Başkanı",
+                "1"
+              ],
+              [
+                "Özel Öğretim Kurumları Genel Müdürü",
+                "1"
+              ],
+              [
+                "Personel Genel Müdürü",
+                "1"
+              ],
+              [
+                "Bir Yükseköğretim Kurulu (YÖK) üyesi",
+                "1"
+              ],
+              [
+                "Bakan tarafından diğer kamu kurum–kuruluşları ile üniversitelerden belirlenecek birer temsilci",
+                "2"
+              ],
+              [
+                "**Toplam**",
+                "**7 üye**"
+              ]
+            ]
+          },
+          "uyari": "Kitap s. 634 ve s. 644'teki tablo başlığında dizgi hatasıyla 'AKADEMİK İZLEME VE YÖNLENDİRME KURULU' ve ilk satırda 'Baknın' yazılmıştır; doğrusu **Akademi İzleme ve Yönlendirme Kurulu**dur."
+        },
+        {
+          "baslik": "Eğitim Personeli, Ders Yükü, Ek Ders Göstergeleri ve Yasaklar",
+          "metin": "Bakanlık, Akademi eğitim faaliyetlerini yürütmek üzere **657 sayılı Kanun 4/B** çerçevesinde eğitim personeli istihdam edebilir. **Hizmet sözleşmesi** Bakan veya yetkili kılması hâlinde Akademi Başkanı ile yazılı olarak **1 yıllık** yapılır; süre bitiminde yeni sözleşme yapılıncaya kadar **3 aya kadar** uzatılabilir.\nSözleşmeli eğitim personeli kazanç getirici başka iş yapamaz, resmi/özel başka yerde görev alamaz, siyasi partilere üye olamaz. İstihdam edildiği birimde **yönetici olarak görevlendirilebilir**, ancak bu yöneticilik görevi için ilave ücret ödenmez.\nAyrıca araştırma, proje, yayın ve benzeri bilimsel çalışmalarda görevlendirilenlere **haftada 5 saati geçmemek** kaydıyla ayrıca ek ders ücreti ödenir. 657 4/A veya 2914 kadrosundan geçenlerin sözleşmesi feshedildiğinde (yönetici kadroları hariç) önceki kadrosuna kendiliğinden dönmüş sayılırlar ve kendilerine iş sonu tazminatı ödenmez.",
+          "tablo": {
+            "basliklar": [
+              "Ünvan",
+              "Haftalık Asgari Ders",
+              "En Çok Ek Ders",
+              "Saat Başı Gösterge"
+            ],
+            "satirlar": [
+              [
+                "Profesör",
+                "10 saat",
+                "20 saat",
+                "**320**"
+              ],
+              [
+                "Doçent",
+                "10 saat",
+                "20 saat",
+                "**270**"
+              ],
+              [
+                "Doktor Öğretim Üyesi",
+                "10 saat",
+                "20 saat",
+                "**220**"
+              ],
+              [
+                "Diğer eğitim personeli (a, b, c dışındakiler)",
+                "15 saat",
+                "15 saat",
+                "**160**"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Akademide Görevlendirme, Geçici Maddeler ve Yürürlük",
+          "metin": "Akademide yükseköğretim kurumlarıyla iş birliği yapılarak **2547 sayılı Kanunun 38'inci maddesi** uyarınca geçici öğretim elemanı görevlendirilebilir; çalışma süreleri yükseköğretim kurumlarında geçmiş sayılır. **Eğitim personeli dışında**, yüksek öğrenimli olmak koşuluyla Akademide ders vermek üzere görevlendirilenlere **haftada 30 saate kadar** ek ders görevi verilebilir (ünvana göre 30'uncu maddenin 5'inci fıkrasındaki göstergelerden ödenir).\nBu Kanunda hüküm bulunmayan hâllerde hazırlık eğitimi alan öğretmen adayları hariç **657 sayılı Kanun** ve ilgili mevzuat uygulanır.",
+          "tablo": {
+            "basliklar": [
+              "Düzenleme",
+              "Tarih / Sayı / Hüküm"
+            ],
+            "satirlar": [
+              [
+                "Geçici Madde 1",
+                "**1/9/2025**'e kadar yürürlükten kaldırılan atama/yönetici hükümleri; **1/1/2025**'e kadar ÖYGGM görevleri sürdürür"
+              ],
+              [
+                "Geçici Madde 2",
+                "Aday Öğretmen Yetiştirme Programı: en az **240 ders saati** hizmet içi eğitim + danışman nezaretinde uygulama; adaylık **1 yıldan az, 2 yıldan çok olamaz**; 3 yılı tamamlayıp kadroya geçene adaylık uygulanmaz"
+              ],
+              [
+                "Geçici Madde 3",
+                "Yürürlükte görevde olanlar **20 yıllık** çalışma süresiyle (uzmanlıkta 10 yıl şartı hariç) başöğretmenliğe başvurabilir"
+              ],
+              [
+                "Yürürlük (a) — 7–15 ve 21. maddeler",
+                "**1/9/2025** tarihinde yürürlüğe girer"
+              ],
+              [
+                "Yürürlük (b) — 26–32. maddeler",
+                "**1/1/2025** tarihinde yürürlüğe girer"
+              ],
+              [
+                "Yürürlük (c) — Diğer maddeler",
+                "**Yayımı tarihinde** yürürlüğe girer"
+              ]
+            ]
+          },
+          "uyari": "Kitap s. 637'de Geçici Madde 3'ün hemen altında yer alan yürürlük fıkrasının ('Yürürlük') başlığı atlanmıştır; tarihlerin 7–15 ve 21 için **1/9/2025**, 26–32 için **1/1/2025** olduğunu unutma."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Akademide eğitim personeli olarak görev yapan bir doçent, haftada 25 saat ders verdiğinde kaç saat ek ders ücreti alabilir ve gösterge rakamı nedir?",
+          "adimlar": [
+            "Doçent ünvanındaki eğitim personeli haftada asgari **10 saat** ders vermekle yükümlüdür; en çok **20 saat** ek ders alabilir.",
+            "25 saat − 10 asgari saat = **15 saat** ek ders (20 saat üst sınırının içinde olduğu için tamamı ödenir).",
+            "Doçent için ders saati başına gösterge rakamı **270**'tir."
+          ],
+          "cevap": "15 saat ek ders; saat başı gösterge 270."
+        },
+        {
+          "soru": "Akademik Kurulda toplam kaç kişi görev alır ve Akademi İzleme ve Yönlendirme Kurulu üye sayısından farkı nedir?",
+          "adimlar": [
+            "**Akademik Kurul** 1 başkan (Akademi Başkanı) ve 10 üyeden oluşur; toplam **11 kişi**dir.",
+            "**Akademi İzleme ve Yönlendirme Kurulu** ise toplam **7 üye**den oluşur (yılda en az 2 kez toplanır).",
+            "Hizmet birimi üst sınırı olan **10** sayısı ise Akademik Kurul üye sayısıyla aynı, toplam kurul mevcudundan 1 eksiktir."
+          ],
+          "cevap": "Akademik Kurul 11 kişi (1+10), İzleme ve Yönlendirme Kurulu 7 üyedir."
+        }
+      ],
+      "ipuclari": [
+        "Akademi sayıları: İzleme Kurulu **7 üye** (yılda **≥2** toplantı); Hizmet birimi **≤10**; Akademik Kurul **1+10**; Sözleşme **1 yıl (+3 ay)**.",
+        "Ders yükü & gösterge: Prof/Doç/Dr. Öğr. Üyesi **10 asgari + 20 ek**, diğerleri **15 + 15**; göstergeler **320–270–220–160** (50'şer azalır, son adım 60!). Bilimsel çalışma **5 saat**, dışarıdan görevlendirme **30 saat**.",
+        "Yürürlük takvimi: Akademi maddeleri (26–32) **1/1/2025**'te, hazırlık eğitimi ve atama maddeleri (7–15 ve 21) **1/9/2025**'te yürürlüğe girer."
+      ],
+      "yanilgilar": [
+        {
+          "id": "akademi-gorev-butce-karisikligi",
+          "ad": "Akademinin bağlılığını veya bütçe kaynağını yanlış hatırlamak",
+          "neden": "Akademi özerk bir üniversite ya da döner sermayeli yapı sanılabiliyor.",
+          "hatirlatma": "Millî Eğitim Akademisi **Bakanlığa bağlı**dır ve gider ödenekleri **Bakanlık bütçesinde** yer alır.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "akademi-kurulus-ve-gorevler"
+          ]
+        },
+        {
+          "id": "izleme-kurulu-uye-karisikligi",
+          "ad": "Akademi İzleme ve Yönlendirme Kurulu üyelerini veya toplantı sayısını karıştırmak",
+          "neden": "Teftiş Kurulu Başkanı, Talim ve Terbiye Kurulu Başkanı gibi Bakanlık birimleri doğal üye sanılıyor.",
+          "hatirlatma": "Kurul **7 üye**lidir (Bakan/Yrd., Akademi Bşk., Özel Öğretim GM, Personel GM, 1 YÖK üyesi, 2 temsilci) ve **yılda en az 2 kez** toplanır.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "izleme-ve-yonlendirme-kurulu"
+          ]
+        },
+        {
+          "id": "akademik-kurul-birim-karisikligi",
+          "ad": "Disiplin Kurulu, Akademik Kurul ve hizmet birimi sayılarını birbirine karıştırmak",
+          "neden": "5, 7, 10 ve 1+10 sayıları yakın olduğu için karıştırılıyor.",
+          "hatirlatma": "Disiplin Kurulu **5 asıl**, İzleme Kurulu **7**, hizmet birimleri **en fazla 10**, Akademik Kurul **1 başkan + 10 üye**dir.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "akademi-baskanligi-ve-akademik-kurul"
+          ]
+        },
+        {
+          "id": "egitim-personeli-saat-gosterge-karisikligi",
+          "ad": "Eğitim personelinin asgari/ek ders saatlerini veya gösterge rakamlarını karıştırmak",
+          "neden": "10+20 ile 15+15 veya 320–270–220–160 basamakları yer değiştirebiliyor.",
+          "hatirlatma": "Prof/Doç/Dr. Öğr. Üyesi **10 asgari + 20 ek**, diğerleri **15 + 15**; göstergeler sırasıyla **320, 270, 220, 160**; bilimsel çalışma **5 saat**tir.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "egitim-personeli-ve-ek-ders"
+          ]
+        },
+        {
+          "id": "gorevlendirme-saat-karisikligi",
+          "ad": "Dışarıdan görevlendirilenlerin 30 saat sınırını kadrolu eğitim personeliyle karıştırmak",
+          "neden": "Eğitim personelinin ek ders tavanı (15 veya 20) ile dışarıdan görevlendirme tavanı (30) birbirine karışıyor.",
+          "hatirlatma": "Eğitim personeli dışında yüksek öğrenimli olarak görevlendirilenlere haftada **30 saate kadar** ek ders görevi verilebilir.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "akademide-gorevlendirme-ve-gecici-maddeler"
+          ]
+        },
+        {
+          "id": "gecici-madde-yururluk-karisikligi",
+          "ad": "1/1/2025 ve 1/9/2025 yürürlük tarihlerini veya 240 ders saatlik adaylık koşulunu ters hatırlamak",
+          "neden": "İki geçiş tarihi ve adaylık süresi sınırları birbiriyle karıştırılıyor.",
+          "hatirlatma": "26–32. maddeler (Akademi) **1/1/2025**, 7–15 ve 21. maddeler **1/9/2025**; Geçici m. 2 adaylık programı **en az 240 ders saati** ve **1–2 yıl**dır.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "akademide-gorevlendirme-ve-gecici-maddeler"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "k7528c-al-1",
+          "rol": "alistirma",
+          "altKavram": "izleme-ve-yonlendirme-kurulu",
+          "soru": "7528 sayılı Kanuna göre aşağıdakilerden hangisi 'Akademi İzleme ve Yönlendirme Kurulu' üyeleri arasında yer almaz?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 6,
+            "basiliSayfa": 634,
+            "pdfSayfa": 612
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 634 Örnek Soru çözümü (D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Bakan Yardımcısı",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            },
+            {
+              "metin": "Personel Genel Müdürü",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            },
+            {
+              "metin": "Özel Öğretim Kurumları Genel Müdürü",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            },
+            {
+              "metin": "Teftiş Kurulu Başkanı"
+            },
+            {
+              "metin": "Akademi Başkanı",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Kurul; Bakan/Bakan Yardımcısı, Akademi Başkanı, Özel Öğretim Kurumları Genel Müdürü, Personel Genel Müdürü, bir YÖK üyesi ile kamu ve üniversitelerden birer temsilciden oluşan **7 üyedir**.",
+            "**Teftiş Kurulu Başkanı** kurul üyeleri arasında değildir."
+          ]
+        },
+        {
+          "id": "k7528c-al-2",
+          "rol": "alistirma",
+          "altKavram": "akademide-gorevlendirme-ve-gecici-maddeler",
+          "soru": "Eğitim personeli dışında, yüksek öğrenimli olmak şartıyla Akademide ders vermek üzere görevlendirilenlere haftada en fazla kaç saate kadar ek ders görevi verilebilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 7,
+            "basiliSayfa": 636,
+            "pdfSayfa": 614
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 636 Örnek Soru çözümü (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yedi",
+              "yanilgi": "gorevlendirme-saat-karisikligi"
+            },
+            {
+              "metin": "On",
+              "yanilgi": "gorevlendirme-saat-karisikligi"
+            },
+            {
+              "metin": "On beş",
+              "yanilgi": "gorevlendirme-saat-karisikligi"
+            },
+            {
+              "metin": "Yirmi",
+              "yanilgi": "gorevlendirme-saat-karisikligi"
+            },
+            {
+              "metin": "Otuz"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Akademide görevlendirme hükmüne göre eğitim personeli dışındaki yüksek öğrenimli kişilere haftada **30 saate kadar** ek ders görevi verilebilir."
+          ]
+        },
+        {
+          "id": "k7528c-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "izleme-ve-yonlendirme-kurulu",
+          "siralamaSabit": true,
+          "soru": "Akademi İzleme ve Yönlendirme Kurulu kaç üyeden oluşur ve yılda en az kaç kez toplanır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 634,
+            "pdfSayfa": 612
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 634 Akademi İzleme ve Yönlendirme Kurulu (1)-(3) fıkralarıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "5 üye / yılda en az 1 kez",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            },
+            {
+              "metin": "7 üye / yılda en az 2 kez"
+            },
+            {
+              "metin": "7 üye / yılda en az 4 kez",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            },
+            {
+              "metin": "10 üye / yılda en az 2 kez",
+              "yanilgi": "akademik-kurul-birim-karisikligi"
+            },
+            {
+              "metin": "11 üye / yılda en az 3 kez",
+              "yanilgi": "akademik-kurul-birim-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Akademi İzleme ve Yönlendirme Kurulu **7 üyeden** oluşur ve **yılda en az 2 kez** toplanır; sekretaryasını Akademi Başkanlığı yürütür."
+          ]
+        },
+        {
+          "id": "k7528c-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "akademi-baskanligi-ve-akademik-kurul",
+          "soru": "7528 sayılı Kanuna göre Akademi Başkanlığı ve Akademik Kurul yapısına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 634,
+            "pdfSayfa": 612
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 634-635 Akademi Başkanlığı ve Akademik Kurul (1)-(6) fıkralarıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hizmet birimlerinin sayısı 15'i geçemez.",
+              "yanilgi": "akademik-kurul-birim-karisikligi"
+            },
+            {
+              "metin": "Akademik Kurul 1 başkan ve 7 üyeden oluşur.",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            },
+            {
+              "metin": "Akademi Başkanı doğrudan Bakana bağlıdır ve Akademik Kurul 1 başkan ile 10 üyeden oluşur."
+            },
+            {
+              "metin": "Akademiden çıkarma itirazları Akademi İzleme ve Yönlendirme Kurulunca karara bağlanır.",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            },
+            {
+              "metin": "Akademinin giderleri kendi özerk döner sermayesinden karşılanır.",
+              "yanilgi": "akademi-gorev-butce-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Hizmet birimleri **en fazla 10**, Akademik Kurul **1 başkan + 10 üye**dir; Akademi Başkanı **doğrudan Bakana bağlıdır**.",
+            "Akademiden çıkarma itirazlarını **Akademik Kurul** karara bağlar ve Akademinin giderleri Bakanlık bütçesindedir."
+          ]
+        },
+        {
+          "id": "k7528c-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "egitim-personeli-ve-ek-ders",
+          "siralamaSabit": true,
+          "soru": "Akademide sözleşmeli eğitim personeli olarak istihdam edilen profesör, doçent ve doktor öğretim üyelerinin haftalık asgari ders yükü ile alabilecekleri en çok ek ders saati sırasıyla aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 635,
+            "pdfSayfa": 613
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 635 Eğitim Personeli (4)(a) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "10 saat asgari / 20 saat ek ders"
+            },
+            {
+              "metin": "15 saat asgari / 15 saat ek ders",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "10 saat asgari / 30 saat ek ders",
+              "yanilgi": "gorevlendirme-saat-karisikligi"
+            },
+            {
+              "metin": "15 saat asgari / 20 saat ek ders",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "20 saat asgari / 10 saat ek ders",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Profesör, doçent ve doktor öğretim üyeleri haftada asgari **10 saat** ders verir; aşan görevler için en çok **20 saate kadar** ek ders ücreti alır.",
+            "Bu ünvanlar dışındaki eğitim personeli için sınır **15 asgari + 15 ek ders**tir."
+          ]
+        },
+        {
+          "id": "k7528c-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "egitim-personeli-ve-ek-ders",
+          "siralamaSabit": true,
+          "soru": "Akademi eğitim personeline fiilen yaptıkları ders görevi karşılığında ödenecek ek ders ücretinde esas alınan gösterge rakamları; profesör, doçent, doktor öğretim üyesi ve diğerleri için sırasıyla hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 636,
+            "pdfSayfa": 614
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 636 Eğitim Personeli (5) fıkrası tablosuyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "300 / 250 / 200 / 150",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "320 / 270 / 220 / 160"
+            },
+            {
+              "metin": "320 / 270 / 210 / 160",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "320 / 260 / 220 / 170",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "350 / 270 / 220 / 160",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kanundaki ek ders göstergeleri sırasıyla Profesör **320**, Doçent **270**, Doktor Öğretim Üyesi **220** ve diğerleri **160** şeklindedir."
+          ]
+        },
+        {
+          "id": "k7528c-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "akademide-gorevlendirme-ve-gecici-maddeler",
+          "siralamaSabit": true,
+          "soru": "7528 sayılı Kanunun Geçici Madde 2 hükmüne göre Aday Öğretmen Yetiştirme Programı kapsamında planlanan hizmet içi eğitimin asgari ders saati ile adaylık sürecinin alt ve üst yıl sınırları sırasıyla aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 637,
+            "pdfSayfa": 615
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 637 Geçici Madde 2 (1) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "120 ders saati / 1–2 yıl",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            },
+            {
+              "metin": "180 ders saati / 1–3 yıl",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            },
+            {
+              "metin": "240 ders saati / 1–2 yıl"
+            },
+            {
+              "metin": "240 ders saati / 2–3 yıl",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            },
+            {
+              "metin": "300 ders saati / 1–2 yıl",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Geçici Madde 2'ye göre hizmet içi eğitim **en az 240 ders saati** olarak planlanır ve adaylık süreci **1 yıldan az, 2 yıldan çok olamaz**."
+          ]
+        },
+        {
+          "id": "k7528c-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "akademide-gorevlendirme-ve-gecici-maddeler",
+          "siralamaSabit": true,
+          "soru": "7528 sayılı Kanunun 7–15 ve 21'inci maddeleri ile 26–32'nci maddeleri sırasıyla hangi tarihlerde yürürlüğe girer?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 637,
+            "pdfSayfa": 615
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 637 Yürürlük fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "1/1/2025 / 1/9/2025",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            },
+            {
+              "metin": "1/9/2025 / 1/1/2025"
+            },
+            {
+              "metin": "Yayımı tarihi / 1/9/2025",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            },
+            {
+              "metin": "1/9/2025 / Yayımı tarihi",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            },
+            {
+              "metin": "1/1/2025 / Yayımı tarihi",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "7–15 ve 21'inci maddeler **1/9/2025**, 26–32'nci maddeler **1/1/2025** tarihinde, diğer maddeler yayımı tarihinde yürürlüğe girer."
           ]
         }
       ]
@@ -23325,6 +29497,2403 @@ window.AGS_KOC_EB_DATA = {
       ]
     },
     {
+      "id": "any-genel-esaslar-ve-temel-haklar",
+      "dersId": "tc-anayasasi",
+      "sira": 1,
+      "ad": "Genel Esaslar ve Temel Hak ve Ödevler",
+      "onkosullar": [],
+      "ozet": "1982 Anayasası 7 Kasım 1982'de halkoylamasıyla kabul edilmiş, 9 Kasım 1982'de Resmî Gazete'de yayımlanarak yürürlüğe girmiştir; 7 kısım ve 177 maddeden oluşur.\nGenel Esaslar (m. 1–11) on bir başlıkta düzenlenir; 1, 2 ve 3'üncü maddeler değiştirilemez ve değiştirilmesi teklif edilemez.\nTemel hak ve ödevler (m. 12–74) dört bölümdür: Genel Hükümler (m. 12–16), Kişinin Hakları ve Ödevleri (m. 17–40, negatif statü), Sosyal ve Ekonomik Haklar ve Ödevler (m. 41–65, pozitif statü) ve Siyasi Haklar ve Ödevler (m. 66–74, aktif statü).\nHakların sınırlanması ancak kanunla yapılır; gözaltı (48 saat / toplu suç 4 gün), arama–el koyma, basın toplatma ve dernek kapatmada idari kararın 24 saatte hâkime sunulup 48 saatte karara bağlanması ile düzeltme–cevapta 7 günlük hâkim kararı temel süre kurallarıdır.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "545-556",
+          "pdfSayfa": "528-539"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "571-574",
+          "pdfSayfa": "554-557"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "genel-esaslar",
+          "ad": "1982 Anayasası ve Genel Esaslar",
+          "tanim": "7 kısım ve 177 maddeden oluşan 1982 Anayasası'nın 1–11'inci maddelerinde devletin şekli, Cumhuriyetin nitelikleri, bütünlüğü ve sembolleri, değiştirilemez hükümler, amaç ve görevleri, egemenlik, üç erk, eşitlik ile anayasanın üstünlüğü düzenlenir.",
+          "karisir": [
+            "temel-hak-genel"
+          ]
+        },
+        {
+          "id": "degistirilemez-maddeler",
+          "ad": "Değiştirilemeyecek Hükümler",
+          "tanim": "Anayasanın 1'inci (devletin şekli: Cumhuriyet), 2'nci (Cumhuriyetin nitelikleri) ve 3'üncü (bütünlük, resmî dil Türkçe, bayrak, İstiklal Marşı, başkent Ankara) madde hükümlerinin değiştirilemeyeceğini ve değiştirilmesinin teklif edilemeyeceğini öngören güvencedir.",
+          "karisir": [
+            "genel-esaslar"
+          ]
+        },
+        {
+          "id": "temel-hak-genel",
+          "ad": "Temel Haklarda Sınırlama ve Durdurma",
+          "tanim": "Temel hakların özüne dokunulmaksızın yalnızca ilgili maddedeki sebeplerle ve ancak kanunla sınırlanabilmesini; savaş, seferberlik ve OHAL'de çekirdek haklara dokunmamak kaydıyla kısmen veya tamamen durdurulabilmesini kapsayan genel hükümlerdir.",
+          "karisir": [
+            "kisi-haklari"
+          ]
+        },
+        {
+          "id": "kisi-haklari",
+          "ad": "Kişinin Hakları ve Ödevleri (Negatif Statü)",
+          "tanim": "Bireyin devlet müdahalesinden korunan özel alanını çizen ve 15 başlıkta (m. 17–40) düzenlenen koruyucu haklardır: yaşama ve dokunulmazlık, zorla çalıştırma yasağı, kişi hürriyeti, özel hayat, konut, haberleşme, seyahat, din–düşünce–basın, toplantı–dernek, mülkiyet, hak arama, ispat ve hakların korunması.",
+          "karisir": [
+            "sosyal-ekonomik-haklar",
+            "siyasi-haklar"
+          ]
+        },
+        {
+          "id": "sosyal-ekonomik-haklar",
+          "ad": "Sosyal ve Ekonomik Haklar (Pozitif Statü)",
+          "tanim": "Bireye devletten olumlu davranış, hizmet veya yardım isteme olanağı tanıyan ve 13 başlıkta (m. 41–65) toplanan haklardır: aile ve çocuk, eğitim ve öğrenim, kamu yararı, çalışma ve sözleşme, sendika–toplu sözleşme–grev–lokavt, ücret, sağlık–çevre–konut, gençlik–spor, sosyal güvenlik, tarih–kültür–sanat.",
+          "karisir": [
+            "kisi-haklari",
+            "siyasi-haklar"
+          ]
+        },
+        {
+          "id": "siyasi-haklar",
+          "ad": "Siyasi Haklar ve Ödevler (Aktif Statü)",
+          "tanim": "Bireyin siyasi iktidarın kullanılmasına katılmasını sağlayan ve 7 başlıkta (m. 66–74) yer alan hak ve ödevlerdir: Türk vatandaşlığı, seçme–seçilme, siyasi partiler, kamu hizmetine girme ve mal bildirimi, vatan hizmeti, vergi ödevi, dilekçe–bilgi edinme–Kamu Denetçisine başvurma.",
+          "karisir": [
+            "kisi-haklari",
+            "sosyal-ekonomik-haklar"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "1982 Anayasası ve Genel Esaslar (m. 1–11)",
+          "metin": "1982 Anayasası, Millî Güvenlik Konseyi ile Danışma Meclisinden (Kurucu Meclis) oluşan yapı tarafından hazırlanmış, **7 Kasım 1982**'de halkoylamasında kabul edilmiş ve **9 Kasım 1982**'de Resmî Gazete'de yayımlanarak yürürlüğe girmiştir. Toplam **7 kısım** ve **177 madde** içerir.\n**Genel Esaslar** 11 başlıkta toplanır: devletin şekli (Cumhuriyet), Cumhuriyetin nitelikleri, devletin bütünlüğü ve sembolleri, değiştirilemeyecek hükümler (m. 1–3), devletin temel amaç ve görevleri, egemenlik, yasama yetkisi (TBMM, devredilemez), yürütme yetkisi ve görevi (Cumhurbaşkanı), yargı yetkisi (bağımsız ve tarafsız mahkemeler), kanun önünde eşitlik ile anayasanın bağlayıcılığı ve üstünlüğü.\nHiçbir kişi veya organ kaynağını Anayasa'dan almayan bir devlet yetkisi kullanamaz; bu doğrudan **egemenlik** ilkesiyle ilişkilidir. Kadın–erkek eşitliğini yaşama geçirmek için ve çocuklar, yaşlılar, özürlüler, şehitlerin dul ve yetimleri ile malul ve gaziler için alınan önlemler eşitlik ilkesine aykırı sayılmaz.",
+          "tablo": {
+            "basliklar": [
+              "Kapsam",
+              "Değiştirilemez Madde İçeriği (m. 1–3)"
+            ],
+            "satirlar": [
+              [
+                "m. 1 — Devletin şekli",
+                "Türkiye Devleti bir Cumhuriyettir"
+              ],
+              [
+                "m. 2 — Cumhuriyetin nitelikleri",
+                "İnsan haklarına saygılı, Atatürk milliyetçiliğine bağlı, başlangıç ilkelerine dayanan, demokratik, lâik ve sosyal hukuk devleti"
+              ],
+              [
+                "m. 3 — Bütünlük ve semboller",
+                "Ülkesi ve milletiyle bölünmez bütün; dil Türkçe; beyaz ay yıldızlı al bayrak; İstiklal Marşı; başkent Ankara"
+              ],
+              [
+                "m. 4 — Koruma hükmü",
+                "1, 2 ve 3'üncü maddeler değiştirilemez ve değiştirilmesi teklif edilemez"
+              ]
+            ]
+          },
+          "uyari": "Kitap metninde s. 546'da eşitlik hükmü sayılırken 'özürlüler' sözcüğü yer alır; kaynak metne sadık kalınmıştır. Ayrıca 'zorla çalıştırma yasağı' ve 'temel hakların niteliği' Genel Esaslar değil, Temel Hak ve Ödevler kısmındadır."
+        },
+        {
+          "baslik": "Temel Haklarda Genel Hükümler ve Sınırlama (m. 12–16)",
+          "metin": "Temel hak ve ödevler dört bölümdür: **Genel Hükümler** (5 başlık), **Kişinin Hakları ve Ödevleri** (15 başlık), **Sosyal ve Ekonomik Haklar ve Ödevler** (13 başlık) ve **Siyasi Haklar ve Ödevler** (7 başlık).\nTemel haklar **özlerine dokunulmaksızın**, yalnızca ilgili maddedeki sebeplere bağlı olarak ve **ancak kanunla** sınırlanabilir; sınırlamalar Anayasa'nın sözüne ve ruhuna, demokratik toplum düzenine, lâik Cumhuriyetin gereklerine ve **ölçülülük** ilkesine aykırı olamaz. Yabancılar için sınırlama ise milletlerarası hukuka uygun biçimde **kanunla** yapılır.\nSavaş, seferberlik ve olağanüstü hâllerde milletlerarası hukuk yükümlülükleri ihlal edilmemek kaydıyla kullanım kısmen veya tamamen durdurulabilir. Buna rağmen **çekirdek alan** korunur: savaş hukukuna uygun ölümler dışında yaşama hakkı ile maddi–manevi varlık; din, vicdan, düşünce ve kanaatini açıklamaya zorlanamama; suç ve cezaların geçmişe yürütülememesi; suçluluğu mahkeme kararıyla saptanana dek suçlu sayılamama."
+        },
+        {
+          "baslik": "Üç Hak Kategorisi: Negatif, Pozitif ve Aktif Statü",
+          "metin": "Sınav sorularında en sık karıştırılan nokta hangi hakkın hangi bölümde yer aldığıdır. **Kişi hakları** devleti sınırlar (mülkiyet, toplantı ve gösteri yürüyüşü, konut, haberleşme, hak arama hürriyeti, ispat hakkı); **sosyal ve ekonomik haklar** devletten hizmet/düzenleme ister (eğitim ve öğrenim, çalışma ve sözleşme, sendika, grev–lokavt, konut hakkı, sosyal güvenlik); **siyasi haklar** ise yönetime katılmayı sağlar (Türk vatandaşlığı, seçme–seçilme, siyasi partiler, kamu hizmetine girme ve mal bildirimi, vatan hizmeti, vergi ödevi, dilekçe–bilgi edinme–Kamu Denetçisine başvurma).",
+          "tablo": {
+            "basliklar": [
+              "Bölüm",
+              "Statü Adı",
+              "Sık Karışan Örnek Haklar"
+            ],
+            "satirlar": [
+              [
+                "Kişinin Hakları ve Ödevleri (m. 17–40)",
+                "Negatif (koruyucu)",
+                "Mülkiyet, konut dokunulmazlığı, haberleşme, toplantı–gösteri, dernek, hak arama, ispat"
+              ],
+              [
+                "Sosyal ve Ekonomik Haklar (m. 41–65)",
+                "Pozitif (isteme)",
+                "Eğitim ve öğrenim, çalışma ve sözleşme, sendika, grev–lokavt, konut hakkı, sosyal güvenlik"
+              ],
+              [
+                "Siyasi Haklar ve Ödevler (m. 66–74)",
+                "Aktif (katılma)",
+                "Türk vatandaşlığı, seçme–seçilme, siyasi parti, mal bildirimi, vergi, dilekçe–Kamu Denetçisi"
+              ]
+            ]
+          },
+          "uyari": "**Konut dokunulmazlığı** kişi haklarındayken **konut hakkı** sosyal ve ekonomik haklardadır. **Dernek kurma** kişi haklarındayken **sendika kurma** sosyal ve ekonomik haklardadır. **Özel teşebbüs / çalışma ve sözleşme** ise sosyal ve ekonomik haklardadır."
+        },
+        {
+          "baslik": "Haklarda Kritik Süreler, Yaşlar ve Siyasi Hak Kuralları",
+          "metin": "Kişinin hak ve ödevlerinde idari müdahalelerin yargı denetimine sunulması sıkı saat ve gün sınırlarına bağlanmıştır. **Siyasi haklarda** ise oy kullanma ve siyasi parti üyeliği yaşı **18**'dir. Silahaltındaki er ve erbaşlar, askerî öğrenciler ve taksirli suçlar hariç ceza infaz kurumundaki hükümlüler oy kullanamaz. **Seçim kanunu değişiklikleri** yürürlüğe girdiği tarihten itibaren **1 yıl** içinde yapılacak seçimlerde uygulanmaz.\nSiyasi partiler önceden izin almadan kurulur, ticari faaliyete girişemez. Kapatma davasını **Yargıtay Cumhuriyet Başsavcısı** açar, **Anayasa Mahkemesi** kesin karara bağlar. Kapatmaya beyan/faaliyetiyle neden olanlar kararın Resmî Gazete'de gerekçeli yayımından başlayarak **5 yıl** başka partinin kurucusu, üyesi, yöneticisi ve deneticisi olamaz.\n**Kamu Başdenetçisi**, TBMM tarafından gizli oyla **4 yıl** için seçilir: ilk iki turda üye tamsayısının **2/3**'ü, üçüncü turda **salt çoğunluk**, dördüncü turda ise üçüncü turda en çok oy alan iki aday arasından **en fazla oy alan** seçilir.",
+          "tablo": {
+            "basliklar": [
+              "Kural / İşlem",
+              "Süre veya Oran",
+              "Not"
+            ],
+            "satirlar": [
+              [
+                "Gözaltında hâkim önüne çıkarma",
+                "48 saat (toplu suçta 4 gün)",
+                "Yol süresi hariç; OHAL ve savaşta uzatılabilir"
+              ],
+              [
+                "Konut arama ve el koyma",
+                "24 saat sunma / 48 saat onay",
+                "Aksi hâlde el koyma kendiliğinden kalkar"
+              ],
+              [
+                "Basın dağıtım önleme / toplatma",
+                "24 saat bildirim / 48 saat onay",
+                "Aksi hâlde karar hükümsüz sayılır"
+              ],
+              [
+                "Dernek kapatma / faaliyetten alıkoyma",
+                "24 saat sunma / 48 saat karar",
+                "Aksi hâlde idari karar kendiliğinden kalkar"
+              ],
+              [
+                "Düzeltme ve cevap hakkı",
+                "7 gün",
+                "Hâkim başvurudan itibaren en geç 7 günde karar verir"
+              ],
+              [
+                "Seçme / parti üyeliği yaşı",
+                "18 yaş",
+                "Vatandaşlık ve aktif katılım hakkı"
+              ],
+              [
+                "Seçim kanunu değişikliği bekleme",
+                "1 yıl",
+                "Yürürlükten itibaren 1 yıl içinde uygulanmaz"
+              ],
+              [
+                "Kapatılan parti üye yasağı",
+                "5 yıl",
+                "Gerekçeli kararın Resmî Gazete yayımından başlar"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Konut dokunulmazlığı, sendika kurma hakkı, dilekçe hakkı ve konut hakkı Anayasa'nın hangi bölümlerinde yer alır?",
+          "adimlar": [
+            "**Konut dokunulmazlığı** özel hayatın gizliliği ve korunması kapsamında **Kişinin Hakları ve Ödevleri** bölümündedir.",
+            "**Sendika kurma hakkı** ile **konut hakkı** devletten olumlu düzenleme/hizmet beklenen **Sosyal ve Ekonomik Haklar ve Ödevler** bölümündedir.",
+            "**Dilekçe hakkı** yönetime/kamuya başvuru ve katılım aracı olduğundan **Siyasi Haklar ve Ödevler** bölümündedir."
+          ],
+          "cevap": "Konut dokunulmazlığı: Kişi; Sendika kurma ve konut hakkı: Sosyal ve Ekonomik; Dilekçe: Siyasi."
+        },
+        {
+          "soru": "Gecikmesinde sakınca bulunan bir hâlde yetkili merciin yazılı emriyle yapılan konut aramasında ve el koymada hangi iki saat sınırı uygulanır?",
+          "adimlar": [
+            "İlk adım merciin kararı görevli hâkimin onayına sunmasıdır; süre **24 saat**tir.",
+            "İkinci adım hâkimin el koymadan itibaren kararını açıklamasıdır; süre **48 saat**tir. Bu süre aşılırsa el koyma kendiliğinden kalkar."
+          ],
+          "cevap": "24 saatte hâkim onayına sunulur, 48 saatte karar açıklanır."
+        }
+      ],
+      "ipuclari": [
+        "Üçlü ayrım kestirmesi: Dokunma (kişi) → **24/48 saat** koruma kalkanı; iste/hizmet al (sosyal–ekonomik) → eğitim, çalışma, sendika, konut; oy ver/devlete katıl (siyasi) → vatandaşlık, parti, vergi, mal bildirimi, dilekçe.",
+        "Çiftleri karıştırma: **konut dokunulmazlığı** (kişi) ≠ **konut hakkı** (sosyal–ekonomik); **dernek** (kişi) ≠ **sendika** (sosyal–ekonomik).",
+        "Tarihleri ayırt et: **7 Kasım 1982** halkoylaması kabul tarihi, **9 Kasım 1982** Resmî Gazete yayım ve yürürlük tarihidir."
+      ],
+      "yanilgilar": [
+        {
+          "id": "tarih-ve-yapi-karisikligi",
+          "ad": "Anayasa Tarihlerini ve Genel Esasları Karıştırma",
+          "neden": "Halkoylaması tarihi (7 Kasım) ile yürürlük tarihi (9 Kasım) ya da Genel Esaslar başlıklarıyla Temel Hak başlıkları birbirine karıştırılıyor.",
+          "hatirlatma": "7 Kasım kabul, 9 Kasım yürürlük; 7 kısım, 177 madde; zorla çalıştırma yasağı Genel Esaslar'da değil Kişi Hakları'ndadır.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "genel-esaslar",
+            "degistirilemez-maddeler"
+          ]
+        },
+        {
+          "id": "hak-kategorisi-karisikligi",
+          "ad": "Negatif, Pozitif ve Aktif Hak Kategorilerini Karıştırma",
+          "neden": "Benzer ad taşıyan haklar (konut dokunulmazlığı–konut hakkı, dernek–sendika, özel teşebbüs–mülkiyet) yanlış bölüme yerleştiriliyor.",
+          "hatirlatma": "Eğitim, çalışma–sözleşme, sendika, grev ve konut hakkı sosyal–ekonomiktir; vatandaşlık, vergi, mal bildirimi ve dilekçe siyasidir.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "kisi-haklari",
+            "sosyal-ekonomik-haklar",
+            "siyasi-haklar"
+          ]
+        },
+        {
+          "id": "sure-ve-yas-karisikligi",
+          "ad": "Haklardaki Saat, Gün, Yıl ve Yaş Sınırlarını Karıştırma",
+          "neden": "24 saat / 48 saat, 4 gün, 7 gün, 1 yıl ve 5 yıl sınırları ile seçme yaşı (18) birbirinin yerine yazılıyor.",
+          "hatirlatma": "Gözaltı 48 saat / toplu suç 4 gün; onay süreleri 24/48 saat; düzeltme–cevap 7 gün; seçim kanunu bekleme 1 yıl; kapatılan parti yasağı 5 yıl; oy yaşı 18.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "kisi-haklari",
+            "siyasi-haklar"
+          ]
+        },
+        {
+          "id": "sinirlama-araci-hatasi",
+          "ad": "Sınırlama Aracı ve İstisna Hatası",
+          "neden": "Temel hak veya suç–ceza düzenlemelerinin kanun yerine tüzük, yönetmelik veya KHK ile yapılabileceği düşünülüyor.",
+          "hatirlatma": "Temel hakların sınırlanması, zorla çalıştırma istisnalarının şekil–şartları, grev erteleme ve suç–ceza hükümleri ancak kanunla düzenlenir.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "temel-hak-genel"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "any1-al-1",
+          "rol": "alistirma",
+          "altKavram": "degistirilemez-maddeler",
+          "soru": "1982 Anayasası'na göre aşağıdakilerden hangisi değiştirilemez ve değiştirilmesi teklif edilemez hükümlerden biri değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 545,
+            "pdfSayfa": 528
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 545 (m. 1–4) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Devletin şeklinin Cumhuriyet olması",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "Resmî dilin Türkçe olması",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "Başkentin Ankara olması",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "Millî marşın İstiklal Marşı olması",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "Yasama yetkisinin TBMM'ye ait olması"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Anayasa'nın 4'üncü maddesi yalnızca 1, 2 ve 3'üncü maddeleri (Cumhuriyet, nitelikleri, bütünlük, dil, bayrak, İstiklal Marşı, başkent Ankara) değiştirilemez kılar.",
+            "Yasama yetkisinin TBMM'ye ait olması 7'nci maddededir ve değiştirilemez hükümler kapsamında değildir."
+          ]
+        },
+        {
+          "id": "any1-al-2",
+          "rol": "alistirma",
+          "altKavram": "kisi-haklari",
+          "soru": "Basında düzeltme ve cevap yazısı yayımlanmadığında, yayımlanmasının gerekip gerekmediğine hâkim başvurudan itibaren en geç kaç gün içinde karar verir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 550,
+            "pdfSayfa": 533
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 550 örnek soru çözümü (7 gün) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "7"
+            },
+            {
+              "metin": "10",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "15",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "30",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "60",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Düzeltme ve cevap yayımlanmazsa ilgili kişinin başvurusundan başlayarak hâkim en geç **7 gün** içinde kararını verir."
+          ]
+        },
+        {
+          "id": "any1-al-3",
+          "rol": "alistirma",
+          "altKavram": "siyasi-haklar",
+          "soru": "TBMM tarafından gizli oyla 4 yıl için seçilen Kamu Başdenetçisinin ilk iki oylamasında hangi çoğunluk aranır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 555,
+            "pdfSayfa": 538
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 555 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Üye tamsayısının salt çoğunluğu",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "Üye tamsayısının 3/5'i",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "Üye tamsayısının 2/3'ü"
+            },
+            {
+              "metin": "Toplantıya katılanların 2/3'ü",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "Üye tamsayısının 1/5'i",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kamu Başdenetçisi seçiminde ilk iki turda üye tamsayısının **2/3'ü** aranır; üçüncü turda salt çoğunluk, dördüncü turda ise en çok oy alan iki aday arasından en fazla oy alan seçilir."
+          ]
+        },
+        {
+          "id": "any1-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "genel-esaslar",
+          "soru": "1982 Anayasası hangi tarihte Resmî Gazete'de yayımlanarak yürürlüğe girmiştir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 1,
+            "basiliSayfa": 571,
+            "pdfSayfa": 554
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 545 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "7 Kasım 1982",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "9 Kasım 1982"
+            },
+            {
+              "metin": "19 Aralık 1982",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "12 Eylül 1982",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "12 Ekim 1982",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Anayasa **7 Kasım 1982**'de halkoylamasıyla kabul edilmiş, **9 Kasım 1982**'de Resmî Gazete'de yayımlanarak yürürlüğe girmiştir."
+          ]
+        },
+        {
+          "id": "any1-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "kisi-haklari",
+          "soru": "Yakalanan veya tutuklanan kişi, tutulma yerine en yakın mahkemeye gönderilmesi için gerekli süre hariç en geç kaç saatte, toplu işlenen suçlarda ise en çok kaç günde hâkim önüne çıkarılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 548,
+            "pdfSayfa": 531
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 548 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "48 saat – 4 gün"
+            },
+            {
+              "metin": "36 saat – 3 gün",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "24 saat – 2 gün",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "12 saat – 3 gün",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "24 saat – 7 gün",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Kişi hürriyeti ve güvenliği hükmüne göre bireysel suçlarda en geç **48 saat**, toplu suçlarda en çok **4 gün** içinde hâkim önüne çıkarılma zorunludur."
+          ]
+        },
+        {
+          "id": "any1-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "kisi-haklari",
+          "soru": "Gecikmesinde sakınca bulunan hâllerde yetkili merciin yazılı konut arama kararı en geç kaç saat içinde görevli hâkimin onayına sunulur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 549,
+            "pdfSayfa": 532
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 549 örnek soru çözümü (24 saat) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "12",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "24"
+            },
+            {
+              "metin": "48",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "72",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "96",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Yetkili merciin yazılı emri **24 saat** içinde görevli hâkimin onayına sunulur; hâkim kararını el koymadan itibaren 48 saat içinde açıklar."
+          ]
+        },
+        {
+          "id": "any1-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "kisi-haklari",
+          "soru": "Meşru vasıta ve yollardan yararlanarak yargı mercileri önünde davacı veya davalı olarak iddia, savunma ve adil yargılanma hakkına sahip olunması ile hiçbir mahkemenin görev ve yetkisi içindeki davaya bakmaktan kaçınamaması hangi hak kapsamındadır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 19,
+            "basiliSayfa": 573,
+            "pdfSayfa": 556
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 551 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Seyahat hürriyeti",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Toplantı hak ve hürriyeti",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Çalışma hakkı",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Sendika kurma hakkı",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Hak arama hürriyeti"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "İddia, savunma, adil yargılanma ve mahkemenin davaya bakmaktan kaçınamaması **hak arama hürriyeti**nin güvencesidir."
+          ]
+        },
+        {
+          "id": "any1-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "sosyal-ekonomik-haklar",
+          "soru": "Eğitim ve öğrenim hakkı ve ödevi 1982 Anayasası'nın hangi bölümünde düzenlenmiştir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 20,
+            "basiliSayfa": 573,
+            "pdfSayfa": 556
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 552 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Sosyal ve ekonomik haklar ve ödevler"
+            },
+            {
+              "metin": "Siyasi haklar ve ödevler",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Kişi hakları ve ödevleri",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Temel haklar ve ödevler genel hükümleri",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Genel esaslar",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Eğitim ve öğrenim hakkı ve ödevi (m. 42), devletten olumlu hizmet ve düzenleme istenen **sosyal ve ekonomik haklar ve ödevler** bölümündedir."
+          ]
+        },
+        {
+          "id": "any1-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "temel-hak-genel",
+          "soru": "1982 Anayasası'na göre suç ve cezalarla ilgili aşağıdakilerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 551,
+            "pdfSayfa": 534
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 551 örnek soru çözümü ile uyumlu; tüzük/yönetmelik yanlıştır."
+          },
+          "secenekler": [
+            {
+              "metin": "İşlendiği zaman kanunun suç saymadığı fiilden kimse cezalandırılamaz.",
+              "yanilgi": "sinirlama-araci-hatasi"
+            },
+            {
+              "metin": "Ceza ve ceza yerine geçen güvenlik tedbirleri tüzük veya yönetmelikle konulabilir."
+            },
+            {
+              "metin": "Ceza sorumluluğu kişiseldir.",
+              "yanilgi": "sinirlama-araci-hatasi"
+            },
+            {
+              "metin": "Yalnızca sözleşmeden doğan yükümlülüğü yerine getirmeme nedeniyle özgürlük kısıtlanamaz.",
+              "yanilgi": "sinirlama-araci-hatasi"
+            },
+            {
+              "metin": "Suçluluğu hükmen sabit oluncaya kadar kimse suçlu sayılamaz.",
+              "yanilgi": "sinirlama-araci-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Suç ve ceza ile ceza yerine geçen güvenlik tedbirleri tüzük ya da yönetmelikle değil, **ancak kanunla** konulabilir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "any-yasama-tbmm",
+      "dersId": "tc-anayasasi",
+      "sira": 2,
+      "ad": "Yasama: Türkiye Büyük Millet Meclisi",
+      "onkosullar": [
+        "any-genel-esaslar-ve-temel-haklar"
+      ],
+      "ozet": "Yasama yetkisi Türk Milleti adına TBMM'ye aittir ve devredilemez; TBMM genel oyla seçilen 600 milletvekilinden oluşur.\nMilletvekili seçilebilmek için 18 yaşını doldurmuş ve en az ilkokul mezunu olmak gerekir; TBMM ve Cumhurbaşkanlığı seçimleri 5 yılda bir aynı günde yapılır.\nAra seçim kuralı: her dönemde 1 defa, 30 ay geçmeden yok, boşalma %5'i bulursa 3 ay içinde karar, genel seçime 1 yıl kala yok, il/çevrede üye kalmazsa 90 günden sonraki ilk Pazar.\nTBMM kanun yapar, bütçe ve kesin hesabı kabul eder, para basma ve savaş ilanına karar verir, andlaşmaları uygun bulur, 3/5 çoğunlukla genel ve özel af çıkarır; yazılı soru, Meclis araştırması, genel görüşme ve Meclis soruşturmasıyla bilgi edinme ve denetim yapar.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "556-560",
+          "pdfSayfa": "539-543"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "570-575",
+          "pdfSayfa": "553-558"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "tbmm-secim-yeterlilik",
+          "ad": "Milletvekili Seçilme Yeterliliği ve YSK",
+          "tanim": "600 üyeli TBMM için seçilme yaşı 18'dir; en az ilkokul mezuniyeti, Türk vatandaşlığı, kısıtlı/kamu hizmetinden yasaklı olmama, askerlikle ilişiği olmama ve belli mahkûmiyet engellerinin bulunmaması gerekir. Seçimlerin yönetim ve denetimini 7 asıl, 4 yedek üyeli YSK yürütür.",
+          "karisir": [
+            "ara-secim"
+          ]
+        },
+        {
+          "id": "ara-secim",
+          "ad": "Ara Seçim ve Seçim Erteleme",
+          "tanim": "Savaş sebebiyle seçimler 1 yıl ertelenebilir. TBMM üyeliklerinde boşalma hâlinde her yasama döneminde 1 kez, genel seçimden 30 ay geçtikten sonra ara seçim yapılır; %5 boşalmada 3 ay içinde, il/çevrede üye kalmaması hâlinde 90 günden sonraki ilk Pazar yapılır; son 1 yılda ara seçim yapılmaz.",
+          "karisir": [
+            "tbmm-secim-yeterlilik"
+          ]
+        },
+        {
+          "id": "uyelik-dusmesi",
+          "ad": "Milletvekilliğinin Düşmesi",
+          "tanim": "İstifada Başkanlık Divanı tespiti sonrası Genel Kurul kararıyla; kesin hüküm giyme veya kısıtlanmada kesin mahkeme kararının Genel Kurula bildirilmesiyle; izinsiz/özürsüz 1 ayda toplam 5 birleşim günü devamsızlıkta Genel Kurulun üye tamsayısı salt çoğunluğuyla gerçekleşir.",
+          "karisir": [
+            "tbmm-gorev-yetki"
+          ]
+        },
+        {
+          "id": "tbmm-gorev-yetki",
+          "ad": "TBMM'nin Görev, Yetki ve Kanun Süreci",
+          "tanim": "Kanun koyma–değiştirme–kaldırma, bütçe ve kesin hesap tekliflerini kabul, para basılması, savaş ilanı, TSK'nın yurt dışına gönderilmesi/yabancı kuvvet izni, andlaşmaların onaylanmasını uygun bulma ve 3/5 çoğunlukla af ilanı TBMM'nin başlıca görevleridir.",
+          "karisir": [
+            "denetim-yollari"
+          ]
+        },
+        {
+          "id": "baskanlik-divani",
+          "ad": "TBMM Başkanlık Divanı ve Toplantı",
+          "tanim": "Divan; Meclis Başkanı, Başkanvekilleri, Kâtip Üyeler ve İdare Amirlerinden oluşur (parti grup başkanları yer almaz). Bir dönemde iki seçim yapılır; ilk devre 2 yıldır. Meclis her yıl Ekim'in ilk günü kendiliğinden toplanır ve en çok 3 ay tatil yapabilir.",
+          "karisir": [
+            "denetim-yollari"
+          ]
+        },
+        {
+          "id": "denetim-yollari",
+          "ad": "TBMM Bilgi Edinme ve Denetim Yolları",
+          "tanim": "Meclis araştırması (belli konuda inceleme), genel görüşme (Genel Kurulda görüşme), Meclis soruşturması (Cumhurbaşkanı yardımcıları ve bakanlar hakkında soruşturma) ve yazılı soru (en geç 15 günde cevaplanmak üzere CB yardımcıları ve bakanlara soru) araçlarından oluşur.",
+          "karisir": [
+            "tbmm-gorev-yetki"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "TBMM Yapısı, Seçilme Yeterliliği ve YSK",
+          "metin": "1982 Anayasası'na göre yasama yetkisi TBMM'nindir ve devredilemez. TBMM genel oyla seçilen **600 milletvekilinden** oluşur. TBMM ve Cumhurbaşkanlığı seçimleri **5 yılda bir** aynı günde yapılır.\nMilletvekili seçilmek için **18 yaşını** doldurmuş, Türk vatandaşı ve en az **ilkokul mezunu** olmak; kısıtlı, askerlikle ilişkili veya kamu hizmetinden yasaklı olmamak gerekir. Taksirli suçlar hariç toplam **1 yıl** veya daha fazla hapis cezası ile ağır hapis cezası alanlar; ayrıca zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık, ihale fesadı, devlet sırrını açığa vurma ve terör eylemlerinden hüküm giyenler **affa uğramış olsalar bile** seçilemezler.\nSeçimlerin baştan sona düzen içinde yönetimini, dürüstlüğünü ve itirazları kesin karara bağlama görevini **Yüksek Seçim Kurulu (YSK)** yürütür: **7 asıl, 4 yedek** üyeden oluşur, kararları aleyhine başka mercie başvurulamaz.",
+          "uyari": "Kitabın Anahtar Notlar bölümünde (basılı s. 574) dizgi hatasıyla '6000 milletvekili' yazılmıştır; asıl anlatımda (s. 556) ve Anayasa'da doğru sayı **600**'dür."
+        },
+        {
+          "baslik": "Ara Seçim, Seçim Erteleme ve Üyeliğin Düşmesi",
+          "metin": "Savaş sebebiyle yeni seçim yapılamazsa TBMM seçimlerin **1 yıl** geriye bırakılmasına karar verebilir; sebep ortadan kalkmazsa bu işlem tekrarlanabilir.\nMilletvekilliğinin düşmesi üç farklı usulle gerçekleşir: **istifada** geçerliliğin Başkanlık Divanınca tespiti üzerine **Genel Kurul kararı**; **kesin hüküm giyme veya kısıtlanmada** mahkeme kararının **Genel Kurula bildirilmesi**; özürsüz/izinsiz **1 ay içinde toplam 5 birleşim günü** katılmamada Divan tespiti sonrası **Genel Kurulda üye tamsayısının salt çoğunluğu**.",
+          "tablo": {
+            "basliklar": [
+              "Kural",
+              "Süre / Sayı / Oran"
+            ],
+            "satirlar": [
+              [
+                "Normal seçim dönemi",
+                "5 yılda bir (CB seçimiyle aynı günde)"
+              ],
+              [
+                "Savaş sebebiyle erteleme",
+                "1 yıl (sebep sürerse tekrarlanabilir)"
+              ],
+              [
+                "Ara seçim sıklığı ve alt sınır",
+                "Her dönemde 1 defa; genel seçimden 30 ay geçmedikçe yok"
+              ],
+              [
+                "Zorunlu ara seçim (%5 boşalma)",
+                "3 ay içinde ara seçim kararı"
+              ],
+              [
+                "İl/çevrede hiç üye kalmazsa",
+                "Boşalmayı izleyen 90 günden sonraki ilk Pazar"
+              ],
+              [
+                "Ara seçim yasağı (son dönem)",
+                "Genel seçimlere 1 yıl kala yapılamaz"
+              ],
+              [
+                "Devamsızlıktan üyelik düşmesi",
+                "1 ayda toplam 5 birleşim günü + salt çoğunluk"
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Görev ve Yetkiler, Kanun Süreci ve Andlaşmalar",
+          "metin": "Kanun teklif etmeye **milletvekilleri** yetkilidir. Cumhurbaşkanı kabul edilen kanunları **15 gün** içinde yayımlar veya tekrar görüşülmek üzere geri gönderir. **Bütçe kanunları** geri gönderilemez. TBMM geri gönderilen kanunu **üye tamsayısının salt çoğunluğuyla** aynen kabul ederse Cumhurbaşkanı yayımlar; değişiklik yapılırsa yeniden geri gönderilebilir.\n**Genel ve özel af** ilanı TBMM üye tamsayısının **3/5 çoğunluğuyla** yapılır. Ekonomik, ticari veya teknik olup süresi **1 yılı aşmayan** ve mali yük/kişi hâli/mülkiyet hakkına dokunmayan milletlerarası andlaşmalar yayımından itibaren **2 ay** içinde TBMM bilgisine sunulur. Usulüne göre yürürlüğe giren andlaşmalar **kanun hükmündedir**, Anayasa'ya aykırılık iddiasıyla **AYM'ye başvurulamaz**. Temel haklara ilişkin andlaşmalarla kanunlar farklı hüküm içerirse **andlaşma hükümleri** esas alınır.\nTSK'nın yabancı ülkelere gönderilmesine veya yabancı kuvvetlerin Türkiye'de bulunmasına izin verme yetkisi **TBMM**'nindir; tatil/ara vermede ani silahlı saldırı olursa **Cumhurbaşkanı** karar verebilir."
+        },
+        {
+          "baslik": "Toplantı, Başkanlık Divanı ve Denetim Yolları",
+          "metin": "TBMM her yıl **Ekim** ayının ilk günü kendiliğinden toplanır; bir yasama yılında en çok **3 ay** tatil yapabilir. Ara verme veya tatilde Cumhurbaşkanı ya da Meclis Başkanı (doğrudan veya üyelerin **1/5**'inin yazılı istemiyle) Meclisi toplantıya çağırır.\n**Başkanlık Divanı**; Meclis Başkanı, Başkanvekilleri, Kâtip Üyeler ve İdare Amirlerinden oluşur (**siyasi parti grup başkanları** Divanda yer almaz). Bir yasama döneminde **2 seçim** yapılır: ilk seçilenler **2 yıl**, ikinci devre yasama dönemi sonuna kadar görev yapar. Adaylık başvurusu Meclisin toplandığı günden itibaren **5 gün** içinde yapılır; seçim aday gösterme süresinin bitiminden itibaren **5 gün** içinde gizli oyla tamamlanır. Siyasi parti grupları Başkanlık için aday gösteremez.",
+          "tablo": {
+            "basliklar": [
+              "TBMM Başkanlığı Oylama Turu",
+              "Aranan Çoğunluk"
+            ],
+            "satirlar": [
+              [
+                "1. Tur",
+                "Üye tamsayısının 2/3'ü"
+              ],
+              [
+                "2. Tur",
+                "Üye tamsayısının 2/3'ü"
+              ],
+              [
+                "3. Tur",
+                "Üye tamsayısının salt çoğunluğu"
+              ],
+              [
+                "4. Tur",
+                "3. oylamada en çok oy alan 2 aday arasında en fazla oy alan"
+              ]
+            ]
+          },
+          "ornek": "**Bilgi edinme ve denetim yolları** dört araçtan oluşur: Meclis araştırması (inceleme), genel görüşme (Genel Kurulda görüşme), Meclis soruşturması (CB yardımcıları ve bakanlar hakkında) ve yazılı soru (CB yardımcıları ve bakanlara, en geç **15 gün** içinde cevaplanmak üzere)."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "TBMM Başkanlığı seçiminde 1 ve 2'nci turlarda sonuç alınamayıp 3'üncü tura geçilirse hangi çoğunluk aranır?",
+          "adimlar": [
+            "İlk iki turda üye tamsayısının **2/3'ü** aranır.",
+            "3'üncü turda üye tamsayısının **salt çoğunluğu** yeterlidir; yine sağlanamazsa 4'üncü turda 3'üncü turun ilk iki adayı arasında en çok oy alan seçilir."
+          ],
+          "cevap": "Üye tamsayısının salt çoğunluğu."
+        },
+        {
+          "soru": "Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili olarak yürütülen TBMM denetim aracı hangisidir?",
+          "adimlar": [
+            "Belli bir konuda inceleme **Meclis araştırması**, Genel Kurulda görüşme **genel görüşme**, 15 günde cevaplanan soru **yazılı soru**dur.",
+            "CB yardımcıları ve bakanlar hakkında yapılan soruşturma ise **Meclis soruşturması**dır."
+          ],
+          "cevap": "Meclis soruşturması."
+        }
+      ],
+      "ipuclari": [
+        "Ara seçim dörtlü rakamı: **30 ay** (ilk eşik) – **%5** (3 ay içinde) – **90 gün + ilk Pazar** (üye kalmazsa) – **1 yıl kala** (yasak).",
+        "TBMM Başkanlığı ile Kamu Başdenetçisi seçim turları aynı kalıptadır: **2/3 → 2/3 → salt çoğunluk → ilk 2 aday arasında en çok oy**.",
+        "15 gün ikilisi: CB'nin kanunu yayımlama/geri gönderme süresi **15 gün**; yazılı soruyu cevaplama süresi en geç **15 gün**."
+      ],
+      "yanilgilar": [
+        {
+          "id": "yasama-sure-karisikligi",
+          "ad": "Yasama Süreleri ve Yaşlarını Karıştırma",
+          "neden": "Ara seçim eşikleri (30 ay, 3 ay, 90 gün, 1 yıl), milletvekili seçilme yaşı (18), tatil (3 ay) ve 15 günlük süreler birbirine karıştırılıyor.",
+          "hatirlatma": "Seçilme yaşı 18; son 1 yılda ara seçim yok; 30 ay geçmeden yok; %5 boşalmada 3 ay; ilde üye kalmazsa 90 gün sonrası ilk Pazar; kanun yayım ve yazılı soru 15 gün.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "ara-secim",
+            "tbmm-secim-yeterlilik"
+          ]
+        },
+        {
+          "id": "tbmm-cb-yetki-karisikligi",
+          "ad": "TBMM ve Cumhurbaşkanı Yetkilerini Karıştırma",
+          "neden": "Andlaşmayı uygun bulma ile onaylama, TSK izni ile atama, bütçe kabulü ile sunma yetkileri yer değiştiriliyor.",
+          "hatirlatma": "TBMM: kanun, bütçe–kesin hesap kabul, para basma, savaş ilanı, TSK yurt dışı izni, andlaşmayı uygun bulma, 3/5 af. CB: kanun yayımlama, andlaşmayı onay–yayım.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "tbmm-gorev-yetki"
+          ]
+        },
+        {
+          "id": "denetim-araci-karisikligi",
+          "ad": "Denetim Araçlarının Tanımlarını Karıştırma",
+          "neden": "Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru tanımları birbiri yerine seçiliyor.",
+          "hatirlatma": "Araştırma = inceleme; genel görüşme = Genel Kurulda görüşme; soruşturma = CB yard. ve bakanlar hakkında soruşturma; yazılı soru = 15 günde cevap.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "denetim-yollari"
+          ]
+        },
+        {
+          "id": "divan-ve-dusme-hatasi",
+          "ad": "Başkanlık Divanı ve Üyelik Düşme Usullerini Karıştırma",
+          "neden": "Siyasi parti grup başkanlarının Divan üyesi olduğu veya devamsızlıkta üyeliğin kendiliğinden düştüğü sanılıyor.",
+          "hatirlatma": "Divan: Başkan, Başkanvekilleri, Kâtip Üyeler, İdare Amirleri. İstifa ve devamsızlıkta Genel Kurul kararı; kesin hüküm/kısıtlanmada Genel Kurula bildirim gerekir.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "baskanlik-divani",
+            "uyelik-dusmesi"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "any2-al-1",
+          "rol": "alistirma",
+          "altKavram": "tbmm-secim-yeterlilik",
+          "soru": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 556,
+            "pdfSayfa": 539
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 556 ile doğrulandı; s. 574'teki '6000' dizgi hatasıdır."
+          },
+          "secenekler": [
+            {
+              "metin": "450",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "550",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "600"
+            },
+            {
+              "metin": "650",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "500",
+              "yanilgi": "yasama-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "TBMM genel oyla seçilen **600 milletvekilinden** oluşur."
+          ]
+        },
+        {
+          "id": "any2-al-2",
+          "rol": "alistirma",
+          "altKavram": "tbmm-gorev-yetki",
+          "soru": "Cumhurbaşkanı, TBMM'ce kabul edilen kanunları kaç gün içinde yayımlar veya geri gönderir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 559,
+            "pdfSayfa": 542
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 559 örnek soru çözümü (15 gün) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "7",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "10",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "15"
+            },
+            {
+              "metin": "30",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "60",
+              "yanilgi": "yasama-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Cumhurbaşkanı, TBMM tarafından kabul edilen kanunları **15 gün** içinde yayımlar ya da tekrar görüşülmek üzere Meclise geri gönderir."
+          ]
+        },
+        {
+          "id": "any2-al-3",
+          "rol": "alistirma",
+          "altKavram": "baskanlik-divani",
+          "soru": "Aşağıdakilerden hangisi TBMM Başkanlık Divanında yer almaz?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 560,
+            "pdfSayfa": 543
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 560 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "İdare amirleri",
+              "yanilgi": "divan-ve-dusme-hatasi"
+            },
+            {
+              "metin": "Meclis Başkanı",
+              "yanilgi": "divan-ve-dusme-hatasi"
+            },
+            {
+              "metin": "Başkanvekilleri",
+              "yanilgi": "divan-ve-dusme-hatasi"
+            },
+            {
+              "metin": "Siyasi parti grup başkanları"
+            },
+            {
+              "metin": "Kâtip üyeler",
+              "yanilgi": "divan-ve-dusme-hatasi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Başkanlık Divanı Meclis Başkanı, Başkanvekilleri, Kâtip Üyeler ve İdare Amirlerinden oluşur; **siyasi parti grup başkanları** Divanda yer almaz."
+          ]
+        },
+        {
+          "id": "any2-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "ara-secim",
+          "soru": "Genel seçimlere kaç yıl kala ara seçim yapılamaz?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 2,
+            "basiliSayfa": 571,
+            "pdfSayfa": 554
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 557 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "1"
+            },
+            {
+              "metin": "2",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "3",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "4",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "5",
+              "yanilgi": "yasama-sure-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Genel seçimlere **1 yıl** kala ara seçim yapılamaz; ayrıca genel seçimden 30 ay geçmedikçe de ara seçime gidilemez."
+          ]
+        },
+        {
+          "id": "any2-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "tbmm-secim-yeterlilik",
+          "soru": "TBMM seçimlerinin başlamasından bitimine kadar düzen içinde yürütülmesi ve bütün itirazların kesin karara bağlanması görevi hangi kurula aittir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 3,
+            "basiliSayfa": 571,
+            "pdfSayfa": 554
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 557 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yüksek Seçim Kurulu"
+            },
+            {
+              "metin": "Danıştay",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Yargıtay",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Anayasa Mahkemesi",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Sayıştay",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Seçimlerin yönetim, denetim, itiraz ve tutanak kabul görevleri **Yüksek Seçim Kurulu (YSK)** tarafından yürütülür; kurul 7 asıl ve 4 yedek üyeden oluşur."
+          ]
+        },
+        {
+          "id": "any2-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "tbmm-secim-yeterlilik",
+          "soru": "Aşağıdakilerden hangisi milletvekili seçilme yeterliliklerinden biri değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 4,
+            "basiliSayfa": 571,
+            "pdfSayfa": 554
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 556 (18 yaş) anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "En az ilkokul mezunu olmak",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "Askerlikle ilişiği olmamak",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "Ağır hapis cezası almamış olmak",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "En az 25 yaşında olmak"
+            },
+            {
+              "metin": "Türk vatandaşı olmak",
+              "yanilgi": "yasama-sure-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Milletvekili seçilebilmek için **18 yaşını** doldurmuş olmak yeterlidir; 25 yaş şartı geçerli değildir."
+          ]
+        },
+        {
+          "id": "any2-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "denetim-yollari",
+          "soru": "Aşağıdakilerden hangisi 'Meclis soruşturması' kavramını doğru tanımlar?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 8,
+            "basiliSayfa": 572,
+            "pdfSayfa": 555
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 560 tablosuyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "En geç 15 günde cevaplanmak üzere CB yardımcıları ve bakanlara yazılı soru sorulmasıdır.",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "Toplumu ve devleti ilgilendiren belli bir konunun TBMM Genel Kurulunda görüşülmesidir.",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "Belli bir konuda bilgi edinmek için yapılan incelemeden ibarettir.",
+              "yanilgi": "denetim-araci-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanı yardımcıları ve bakanlar hakkında yapılan soruşturmadır."
+            },
+            {
+              "metin": "Parti gruplarının bakanlara yönelttiği sözlü soru uygulamasıdır.",
+              "yanilgi": "denetim-araci-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Meclis soruşturması, **Cumhurbaşkanı yardımcıları ve bakanlar** hakkında yapılan soruşturmayı ifade eder."
+          ]
+        },
+        {
+          "id": "any2-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "tbmm-gorev-yetki",
+          "soru": "Türk Silahlı Kuvvetlerinin yabancı ülkelere gönderilmesine veya yabancı silahlı kuvvetlerin Türkiye'de bulunmasına izin verme yetkisi genel kural olarak kime aittir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 10,
+            "basiliSayfa": 572,
+            "pdfSayfa": 555
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 559 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "TBMM"
+            },
+            {
+              "metin": "Genelkurmay Başkanlığı",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Dışişleri Bakanlığı",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Millî Savunma Bakanlığı",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanı",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "TSK'nın yabancı ülkelere gönderilmesine ve yabancı kuvvetlerin Türkiye'de bulunmasına izin verme yetkisi **TBMM**'nindir; Cumhurbaşkanı yalnızca tatil/ara vermede ani silahlı saldırı hâlinde TSK kullanılmasına karar verebilir."
+          ]
+        },
+        {
+          "id": "any2-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "uyelik-dusmesi",
+          "soru": "Milletvekilliğinin düşmesi ile ilgili aşağıdakilerden hangisi doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 558,
+            "pdfSayfa": 541
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 558 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "İstifa eden milletvekilinin düşmesine Başkanlık Divanı karar verir.",
+              "yanilgi": "divan-ve-dusme-hatasi"
+            },
+            {
+              "metin": "Bir ayda 5 birleşim günü katılmayan milletvekilinin üyeliği kendiliğinden sona erer.",
+              "yanilgi": "divan-ve-dusme-hatasi"
+            },
+            {
+              "metin": "Kesin hüküm giyme veya kısıtlanmada üyelik, kesin mahkeme kararının Genel Kurula bildirilmesiyle düşer."
+            },
+            {
+              "metin": "Üyelikle bağdaşmayan görevde ısrar edenin üyeliği bilginin sunulmasıyla kendiliğinden düşer.",
+              "yanilgi": "divan-ve-dusme-hatasi"
+            },
+            {
+              "metin": "Özürlü olsa dahi 5 oturum katılmayanın üyeliği düşer.",
+              "yanilgi": "divan-ve-dusme-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kesin hüküm giyme veya kısıtlanma hâlinde milletvekilliği, bu husustaki kesin mahkeme kararının **TBMM Genel Kuruluna bildirilmesiyle** düşer.",
+            "İstifada ve özürsüz/izinsiz devamsızlıkta ise Başkanlık Divanı tespiti sonrası Genel Kurul kararı gerekir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "any-yurutme-cumhurbaskani-idare",
+      "dersId": "tc-anayasasi",
+      "sira": 3,
+      "ad": "Yürütme: Cumhurbaşkanı, MGK, OHAL ve İdare",
+      "onkosullar": [
+        "any-yasama-tbmm"
+      ],
+      "ozet": "Yürütme yetkisi ve görevi Cumhurbaşkanına aittir. Cumhurbaşkanı 40 yaşını doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından halk tarafından 5 yıllığına ve en fazla 2 defa seçilir.\nCumhurbaşkanlığına siyasi parti grupları, son genel seçimde tek başına veya birlikte en az %5 oy alan partiler ile en az 100.000 seçmen aday gösterebilir.\nCB yardımcıları ve bakanlar ile Cumhurbaşkanının ceza sorumluluğunda salt çoğunluk önerge, 1 ay görüşme, 3/5 gizli oy soruşturma, 15 kişilik komisyon (2+1 ay), 10+10 gün dağıtım–görüşme, 2/3 Yüce Divan ve 3+3 ay yargılama süreleri geçerlidir.\nOHAL'i Cumhurbaşkanı en fazla 6 ay ilan eder; TBMM her defasında en fazla 4 ay uzatır; OHAL CBK'ları 3 ay içinde TBMM'de karara bağlanır. DDK yargı organlarını denetleyemez. Mahalli idare seçimleri 5 yılda bir yapılır.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "560-565",
+          "pdfSayfa": "543-548"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "571-576",
+          "pdfSayfa": "554-559"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "cb-secim-gorev",
+          "ad": "Cumhurbaşkanı Adaylığı, Seçimi ve Görevleri",
+          "tanim": "40 yaş, yükseköğrenim, milletvekili seçilme yeterliliği ve Türk vatandaşlığı şartlarıyla halk tarafından 5 yıllığına (en fazla 2 kez) seçilir. Parti grupları, en az %5 oy alan partiler veya 100.000 seçmen aday gösterebilir. Devletin başı ve yürütmenin sahibidir.",
+          "karisir": [
+            "cb-ceza-sorumlulugu"
+          ]
+        },
+        {
+          "id": "cbk-yonetmelik",
+          "ad": "Cumhurbaşkanlığı Kararnamesi ve Yönetmelik",
+          "tanim": "Yürütmeye ilişkin konularda çıkarılan düzenleyici işlemlerdir. Temel haklar, kişi hak ve ödevleri ile siyasi hak ve ödevler CBK ile düzenlenemez; kanunda açıkça düzenlenen konuda çıkarılamaz; kanunla çatışırsa kanun uygulanır; TBMM aynı konuda kanun çıkarırsa CBK hükümsüz olur.",
+          "karisir": [
+            "ohal-yonetimi"
+          ]
+        },
+        {
+          "id": "cb-ceza-sorumlulugu",
+          "ad": "Ceza Sorumluluğu ve Makamın Boşalması",
+          "tanim": "Cumhurbaşkanı ile CB yardımcıları/bakanlar hakkında görevleriyle ilgili suçlarda aynı soruşturma ve Yüce Divan usulü uygulanır (salt çoğunluk önerge → 3/5 soruşturma → 15 üye komisyon → 2/3 Yüce Divan). Makam boşalırsa 45 gün içinde CB seçimi yapılır.",
+          "karisir": [
+            "cb-secim-gorev"
+          ]
+        },
+        {
+          "id": "ddk-ve-mgk",
+          "ad": "Devlet Denetleme Kurulu ve MGK",
+          "tanim": "DDK, CB'ye bağlı olarak idari denetim ve soruşturma yapar; yargı organları görev alanı dışındadır. MGK, CB başkanlığında CB yardımcıları, Adalet, Millî Savunma, İçişleri ve Dışişleri Bakanları, Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanlarından oluşur.",
+          "karisir": [
+            "ohal-yonetimi"
+          ]
+        },
+        {
+          "id": "ohal-yonetimi",
+          "ad": "Olağanüstü Hâl (OHAL) Yönetimi",
+          "tanim": "Savaş, seferberlik, ayaklanma, şiddet, ağır ekonomik bunalım, afet veya salgın gibi hâllerde CB en fazla 6 ay süreyle OHAL ilan edebilir; aynı gün Resmî Gazete'de yayımlanıp TBMM onayına sunulur. TBMM her defasında en fazla 4 ay uzatır; OHAL CBK'ları 3 ay içinde karara bağlanır.",
+          "karisir": [
+            "cbk-yonetmelik",
+            "ddk-ve-mgk"
+          ]
+        },
+        {
+          "id": "idare-ve-mahalli",
+          "ad": "İdare Esasları ve Mahalli İdareler",
+          "tanim": "İdare merkezden ve yerinden yönetim esaslarına dayanır; kamu tüzelkişiliği kanunla veya CBK ile kurulur; yargı yerindelik denetimi yapamaz. Mahalli idare seçimleri 5 yılda bir yapılır; geçici görevden uzaklaştırma yetkisi İçişleri Bakanına, birlik kurma izni CB'ye aittir.",
+          "karisir": [
+            "ddk-ve-mgk"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Cumhurbaşkanı Adaylığı, Seçimi ve Görevleri",
+          "metin": "Cumhurbaşkanı **40 yaşını** doldurmuş, yükseköğrenim yapmış, milletvekili seçilme yeterliliğine sahip Türk vatandaşları arasından doğrudan halk tarafından seçilir. Görev süresi **5 yıldır**; bir kimse en fazla **2 defa** seçilebilir. Seçilen milletvekilinin TBMM üyeliği sona erer.\n**Aday gösterebilme:** siyasi parti grupları, en son genel seçimlerde tek başına veya birlikte toplam geçerli oyların en az **%5'ini** almış siyasi partiler ile en az **100.000 seçmen**. İlk oylamada geçerli oyların salt çoğunluğu sağlanamazsa izleyen **ikinci Pazar** günü ilk iki aday arasında ikinci oylama yapılır (tek aday kalırsa referandum şeklinde yapılır).\nTBMM üye tamsayısının **3/5 çoğunluğuyla** veya Cumhurbaşkanının kararıyla seçimler birlikte yenilenebilir. Cumhurbaşkanının ikinci döneminde TBMM seçimlerin yenilenmesine karar verirse Cumhurbaşkanı **bir defa daha aday olabilir**.\n**Temel görevler:** yürütme yetkisi; kanun yayımlama ve geri gönderme; CB yardımcıları ve bakanları atama/görevden alma; üst kademe yöneticilerini atama; milletlerarası andlaşmaları onaylama ve yayımlama; gerekli görürse anayasa değişikliklerini halkoyuna sunma; millî güvenlik politikalarını belirleme; TSK Başkomutanlığını temsil; sürekli hastalık, sakatlık veya kocama nedeniyle cezayı hafifletme/kaldırma."
+        },
+        {
+          "baslik": "CBK, Yönetmelik ve Ceza Sorumluluğu",
+          "metin": "Cumhurbaşkanı yürütmeye ilişkin konularda **Cumhurbaşkanlığı kararnamesi (CBK)** çıkarabilir. Temel haklar, kişi hak ve ödevleri ile siyasi hak ve ödevler CBK ile düzenlenemez. Münhasıran kanunla düzenlenmesi gereken veya kanunda açıkça düzenlenen konularda CBK çıkarılamaz; kanunla çatışırsa **kanun** uygulanır; TBMM aynı konuda kanun çıkarırsa CBK **hükümsüz** olur. Kararname ve yönetmelikler farklı tarih yoksa Resmî Gazete'de yayım günü yürürlüğe girer.",
+          "tablo": {
+            "basliklar": [
+              "Aşama (CB, CB Yard. ve Bakanlar)",
+              "Süre / Sayı / Çoğunluk"
+            ],
+            "satirlar": [
+              [
+                "Soruşturma önergesi",
+                "TBMM üye tamsayısının salt çoğunluğu"
+              ],
+              [
+                "Önergenin görüşülmesi",
+                "En geç 1 ay içinde"
+              ],
+              [
+                "Soruşturma açılması kararı",
+                "3/5 gizli oy"
+              ],
+              [
+                "Soruşturma komisyonu",
+                "15 kişi (partilerin 3 katı aday arasından ad çekme)"
+              ],
+              [
+                "Komisyon raporu",
+                "2 ay (+ kesin 1 ay ek süre)"
+              ],
+              [
+                "Dağıtım ve Genel Kurul görüşmesi",
+                "10 gün içinde dağıtım; dağıtımdan 10 gün içinde görüşme"
+              ],
+              [
+                "Yüce Divana sevk kararı",
+                "2/3 gizli oy"
+              ],
+              [
+                "Yüce Divan yargılaması",
+                "3 ay (+ bir defaya mahsus kesin 3 ay ek süre)"
+              ]
+            ]
+          },
+          "ornek": "Hakkında soruşturma açılmasına karar verilen Cumhurbaşkanı **seçim kararı alamaz**. Makam boşalırsa **45 gün** içinde seçim yapılır: genel seçime **1 yıl veya daha az** kalmışsa TBMM seçimi birlikte yenilenir; **1 yıldan fazla** kalmışsa kalan süreyi tamamlayan CB için bu süre dönemden sayılmaz."
+        },
+        {
+          "baslik": "DDK, Millî Savunma, MGK ve OHAL Yönetimi",
+          "metin": "**Devlet Denetleme Kurulu (DDK)** Cumhurbaşkanlığına bağlıdır; başkan ve üyelerini CB atar. Kamu kurum ve kuruluşları, kamu kurumu niteliğindeki meslek kuruluşları, işçi–işveren meslek kuruluşları, kamuya yararlı dernek ve vakıflarda idari denetim yapar; **yargı organları** görev alanı dışındadır.\n**Millî Savunma:** Başkomutanlık TBMM'nin manevi varlığından ayrılamaz, CB temsil eder. Millî güvenliğin sağlanmasından ve Silahlı Kuvvetlerin yurt savunmasına hazırlanmasından TBMM'ye **Cumhurbaşkanı** sorumludur. **Genelkurmay Başkanını** Cumhurbaşkanı atar; savaşta Başkomutanlık görevini CB namına yerine getirir.\n**MGK:** CB başkanlığında; CB yardımcıları, Adalet, Millî Savunma, İçişleri, Dışişleri Bakanları, Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanlarından oluşur (**Jandarma Genel Komutanı yer almaz**). Gündemi CB yardımcıları ve Genelkurmay Başkanının önerileri dikkate alınarak **Cumhurbaşkanı** düzenler. Genel Sekreterlik teşkilat ve görevleri **CBK** ile düzenlenir.",
+          "uyari": "**OHAL İlanı:** Süresi **6 ayı** geçmemek üzere **Cumhurbaşkanı** ilan eder; aynı gün Resmî Gazete'de yayımlanıp TBMM onayına sunulur. TBMM kısaltabilir, uzatabilir veya kaldırabilir; CB talebiyle her defasında en fazla **4 ay** uzatır (savaşta 4 ay sınırı aranmaz). OHAL CBK'ları (savaş ve mücbir sebep hariç) **3 ay** içinde TBMM'de karara bağlanır; aksi hâlde kendiliğinden yürürlükten kalkar."
+        },
+        {
+          "baslik": "İdare Esasları ve Mahalli İdareler",
+          "metin": "İdare kuruluş ve görevleriyle bir bütündür; **merkezden yönetim** ve **yerinden yönetim** esaslarına dayanır. Kamu tüzelkişiliği **kanunla** veya **Cumhurbaşkanlığı kararnamesiyle** kurulur. CB, bakanlıklar ve kamu tüzelkişileri kanun ve CBK'ların uygulanması için yönetmelik çıkarabilir.\nİdarenin her türlü eylem ve işlemine yargı yolu açıktır; **yerindelik denetimi** yapılamaz. Dava açma süresi yazılı bildirimden başlar. YAŞ terfi işlemleri ile kadrosuzluk nedeniyle emekliye ayırma hariç her türlü ilişik kesmeye yargı yolu açıktır.\n**Mahalli idareler** (il, belediye, köy) seçimleri **5 yılda bir** yapılır. Görevleriyle ilgili bir suç sebebiyle soruşturma veya kovuşturma açılan mahalli idare organları veya üyelerini **İçişleri Bakanı** geçici tedbir olarak kesin hükme kadar görevden uzaklaştırabilir. Mahalli idarelerin kendi aralarında birlik kurması **Cumhurbaşkanının iznine** bağlıdır."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Cumhurbaşkanı makamının boşalmasında genel seçime 1 yıldan fazla süre varsa nasıl hareket edilir?",
+          "adimlar": [
+            "Makam boşaldığında **45 gün** içinde Cumhurbaşkanı seçimi yapılır.",
+            "Genel seçime **1 yıldan fazla** kaldığı için TBMM seçimleri yenilenmez; seçilen CB, TBMM seçim tarihine kadar görev yapar ve bu kalan süre **dönemden sayılmaz**."
+          ],
+          "cevap": "45 günde yalnız CB seçimi yapılır; kalan süre dönemden sayılmaz."
+        },
+        {
+          "soru": "Savaş ve mücbir sebep dışında olağanüstü hâl sırasında çıkarılan CBK'lar kaç ay içinde TBMM'de görüşülüp karara bağlanmalıdır?",
+          "adimlar": [
+            "OHAL ilan süresi en fazla **6 ay**, TBMM'nin her defasında uzatma sınırı **4 ay**dır.",
+            "OHAL CBK'larının TBMM'de görüşülüp karara bağlanma süresi ise **3 ay**dır; aksi hâlde kendiliğinden yürürlükten kalkar."
+          ],
+          "cevap": "3 ay."
+        }
+      ],
+      "ipuclari": [
+        "OHAL 6–4–3 kuralı: **6 ay** (CB ilanı) → **4 ay** (TBMM her uzatma) → **3 ay** (OHAL CBK'nın TBMM'de karara bağlanması).",
+        "MGK'da **4 Bakan** (Adalet, Millî Savunma, İçişleri, Dışişleri) + **Genelkurmay + 3 Kuvvet Komutanı** (Kara, Deniz, Hava) vardır; **Jandarma Genel Komutanı yoktur**.",
+        "Seçmen imzası **100.000**, parti oy barajı **%5**, CB yaşı **40**, görev süresi **5 yıl**, boşalmada seçim **45 gün**."
+      ],
+      "yanilgilar": [
+        {
+          "id": "cb-secim-adaylik-karisikligi",
+          "ad": "CB Adaylık, Yaş ve Seçilme Şartlarını Karıştırma",
+          "neden": "Milletvekili şartları (18 yaş, ilkokul) ile CB şartları (40 yaş, yükseköğrenim) ya da eski '20/30 milletvekili' ifadesi yeni %5 / 100.000 seçmen kuralıyla karıştırılıyor.",
+          "hatirlatma": "CB: 40 yaş, yükseköğrenim, 5 yıl, en fazla 2 kez. Adaylık: parti grupları, %5 oy alan partiler veya 100.000 seçmen.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "cb-secim-gorev"
+          ]
+        },
+        {
+          "id": "cb-ceza-sure-karisikligi",
+          "ad": "Ceza Sorumluluğu Süre ve Çoğunluklarını Karıştırma",
+          "neden": "Önerge (salt çoğunluk), soruşturma (3/5) ve Yüce Divan (2/3) oranları ile 1–2+1–10+10–3+3 süreleri yer değiştiriyor.",
+          "hatirlatma": "Sıra: salt ç. önerge → 1 ay görüşme → 3/5 gizli oy → 15 kişi (2+1 ay) → 10+10 gün → 2/3 Yüce Divan → 3+3 ay.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "cb-ceza-sorumlulugu"
+          ]
+        },
+        {
+          "id": "cbk-mgk-ohal-hatasi",
+          "ad": "MGK Üyeleri, OHAL ve Millî Savunma Yetkilerini Karıştırma",
+          "neden": "Jandarma Genel Komutanının MGK'da olduğu, OHAL'i Genelkurmay/MGK'nın ilan ettiği veya millî güvenlikten Millî Savunma Bakanının sorumlu olduğu sanılıyor.",
+          "hatirlatma": "MGK gündemi ve OHAL ilanı CB'dedir; millî güvenlikten TBMM'ye CB sorumludur; Genelkurmay Başkanı savaşta CB namına Başkomutanlık yapar; Jandarma MGK'da yoktur.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "ddk-ve-mgk",
+            "ohal-yonetimi",
+            "cbk-yonetmelik"
+          ]
+        },
+        {
+          "id": "ddk-idare-hatasi",
+          "ad": "DDK Görev Alanını ve İdare Kurallarını Karıştırma",
+          "neden": "DDK'nın yargıyı denetleyebildiği ya da mahalli idarelerde geçici uzaklaştırmanın CB veya valiye ait olduğu düşünülüyor.",
+          "hatirlatma": "DDK yargı organlarını denetleyemez. Mahalli idarelerde geçici görevden uzaklaştırma İçişleri Bakanı, birlik kurma izni CB yetkisindedir.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "ddk-ve-mgk",
+            "idare-ve-mahalli"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "any3-al-1",
+          "rol": "alistirma",
+          "altKavram": "ddk-ve-mgk",
+          "soru": "Cumhurbaşkanlığına bağlı olarak kurulan Devlet Denetleme Kurulunun görev alanı dışında kalan yapı aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 563,
+            "pdfSayfa": 546
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 563 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Her düzeydeki işçi ve işveren meslek kuruluşları",
+              "yanilgi": "ddk-idare-hatasi"
+            },
+            {
+              "metin": "Kamu kurumu niteliğindeki meslek kuruluşları",
+              "yanilgi": "ddk-idare-hatasi"
+            },
+            {
+              "metin": "Yargı organları"
+            },
+            {
+              "metin": "Kamuya yararlı dernek ve vakıflar",
+              "yanilgi": "ddk-idare-hatasi"
+            },
+            {
+              "metin": "Sermayesinin yarısından fazlasına kamu kurumunun katıldığı kuruluşlar",
+              "yanilgi": "ddk-idare-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Devlet Denetleme Kurulu idarede her türlü araştırma, inceleme ve denetlemeyi yapar; ancak **yargı organları** görev alanı dışındadır."
+          ]
+        },
+        {
+          "id": "any3-al-2",
+          "rol": "alistirma",
+          "altKavram": "ddk-ve-mgk",
+          "soru": "Aşağıdakilerden hangisi Millî Güvenlik Kurulunda yer almaz?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 564,
+            "pdfSayfa": 547
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 564 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Genelkurmay Başkanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Cumhurbaşkanı yardımcıları",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Hava Kuvvetleri Komutanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Jandarma Genel Komutanı"
+            },
+            {
+              "metin": "İçişleri Bakanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "MGK'da Cumhurbaşkanı, CB yardımcıları, dört bakan (Adalet, Millî Savunma, İçişleri, Dışişleri), Genelkurmay Başkanı ile Kara, Deniz ve Hava Kuvvetleri Komutanları bulunur; **Jandarma Genel Komutanı** yer almaz."
+          ]
+        },
+        {
+          "id": "any3-al-3",
+          "rol": "alistirma",
+          "altKavram": "cb-secim-gorev",
+          "soru": "Genelkurmay Başkanının atanması aşağıdakilerden hangisiyle gerçekleşir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 563,
+            "pdfSayfa": 546
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 563 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Bakanlar Kurulunun kararıyla",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Cumhurbaşkanınca doğrudan atanır."
+            },
+            {
+              "metin": "Yüksek Askerî Şûra teklifiyle Cumhurbaşkanınca atanır.",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Millî Savunma Bakanının teklifi ve CB onayıyla atanır.",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "CB teklifi üzerine MGK tarafından atanır.",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Genelkurmay Başkanı **Cumhurbaşkanınca atanır** ve savaşta Başkomutanlık görevlerini CB namına yerine getirir."
+          ]
+        },
+        {
+          "id": "any3-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "cb-secim-gorev",
+          "soru": "Aşağıdakilerden hangisi Cumhurbaşkanı seçilebilme şartlarından biri değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 5,
+            "basiliSayfa": 571,
+            "pdfSayfa": 554
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 556, 560 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "40 yaşını doldurmuş olmak",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            },
+            {
+              "metin": "Yükseköğrenim yapmış olmak",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            },
+            {
+              "metin": "Türk vatandaşı olmak",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            },
+            {
+              "metin": "Taksirli suçlardan hüküm giymemiş olmak"
+            },
+            {
+              "metin": "Milletvekili seçilme yeterliliğine sahip olmak",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Seçilme engelinde **taksirli suçlar hariç** toplam bir yıl veya daha fazla hapis cezası aranır; dolayısıyla taksirli suçlardan hüküm giymemiş olma şartı yoktur."
+          ]
+        },
+        {
+          "id": "any3-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "cb-secim-gorev",
+          "soru": "Son genel seçimlerde toplam geçerli oyların tek başına veya birlikte en az yüzde kaçını almış siyasi partiler Cumhurbaşkanlığına aday gösterebilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 6,
+            "basiliSayfa": 571,
+            "pdfSayfa": 554
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 560 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "%2",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            },
+            {
+              "metin": "%5"
+            },
+            {
+              "metin": "%10",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            },
+            {
+              "metin": "%15",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            },
+            {
+              "metin": "%20",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Siyasi parti grupları, en az 100.000 seçmen ve son genel seçimlerde tek başına veya birlikte en az **%5** oy almış siyasi partiler CB adayı gösterebilir."
+          ]
+        },
+        {
+          "id": "any3-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "cb-secim-gorev",
+          "soru": "Aşağıdakilerden hangisi Cumhurbaşkanının görevlerinden biri değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 7,
+            "basiliSayfa": 571,
+            "pdfSayfa": 554
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 558–561 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Üst kademe kamu yöneticilerini atamak",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            },
+            {
+              "metin": "Kanunları yayımlamak",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            },
+            {
+              "metin": "Milletlerarası andlaşmaların onaylanmasını uygun bulmak"
+            },
+            {
+              "metin": "Türk Silahlı Kuvvetlerinin kullanılmasına karar vermek",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Ülkenin iç ve dış siyaseti hakkında Meclise mesaj vermek",
+              "yanilgi": "cb-secim-adaylik-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Milletlerarası andlaşmaların onaylanmasını **uygun bulmak** TBMM'nin görevidir; Cumhurbaşkanı andlaşmaları onaylar ve yayımlar."
+          ]
+        },
+        {
+          "id": "any3-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "ddk-ve-mgk",
+          "soru": "Millî Güvenlik Kurulunun gündemi kim tarafından düzenlenir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 9,
+            "basiliSayfa": 572,
+            "pdfSayfa": 555
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 564 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "MGK Genel Sekreteri",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Cumhurbaşkanı"
+            },
+            {
+              "metin": "Genelkurmay Başkanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Cumhurbaşkanı yardımcıları",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Millî Savunma Bakanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "MGK gündemi, CB yardımcıları ve Genelkurmay Başkanının önerileri dikkate alınarak **Cumhurbaşkanınca** düzenlenir."
+          ]
+        },
+        {
+          "id": "any3-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "cb-secim-gorev",
+          "soru": "Millî güvenliğin sağlanmasından ve Silahlı Kuvvetlerin yurt savunmasına hazırlanmasından TBMM'ye karşı kim sorumludur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 11,
+            "basiliSayfa": 572,
+            "pdfSayfa": 555
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 563 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Millî Savunma Bakanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Millî Güvenlik Kurulu",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Cumhurbaşkanı"
+            },
+            {
+              "metin": "İçişleri Bakanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Cumhurbaşkanı yardımcıları",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Millî güvenliğin sağlanmasından ve Silahlı Kuvvetlerin yurt savunmasına hazırlanmasından TBMM'ye karşı **Cumhurbaşkanı** sorumludur."
+          ]
+        },
+        {
+          "id": "any3-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "cb-secim-gorev",
+          "soru": "Genelkurmay Başkanı savaşta Başkomutanlık görevlerini kimin namına yerine getirir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 12,
+            "basiliSayfa": 572,
+            "pdfSayfa": 555
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 563 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Millî Savunma Bakanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Millî Güvenlik Kurulu",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "Cumhurbaşkanı"
+            },
+            {
+              "metin": "TBMM",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "İçişleri Bakanı",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Başkomutanlık TBMM'nin manevi varlığından ayrılamaz ve CB tarafından temsil edilir; Genelkurmay Başkanı savaşta bu görevi **Cumhurbaşkanlığı namına** yürütür."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "any-yargi-ve-anayasa-degisikligi",
+      "dersId": "tc-anayasasi",
+      "sira": 4,
+      "ad": "Yargı, Yüksek Mahkemeler, Mali Hükümler ve Anayasa Değişikliği Denetimi",
+      "onkosullar": [
+        "any-yurutme-cumhurbaskani-idare"
+      ],
+      "ozet": "Yargı bağımsızdır; hâkimler 65 yaşını bitirinceye kadar hizmet görür. Yüksek mahkemeler dört tanedir: Anayasa Mahkemesi (AYM), Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi (Sayıştay yüksek mahkeme değildir).\nAYM 15 üyeden oluşur (TBMM 3, CB 12); üyelik şartı 45 yaş ve 20 yıl deneyim; görev süresi 12 yıl; Başkan ve 2 başkanvekili 4 yıl. Şekil denetiminde 10 gün (CB veya 1/5), doğrudan iptal davasında 60 gün (CB, en fazla 2 parti grubu, 1/5).\nHSK 13 üyeli ve 2 dairelidir (Adalet Bakanı + Müsteşar + CB 4 + TBMM 7; görev 4 yıl). Sayıştay kesin hükümlerinde 15 gün içinde düzeltme istenebilir. Bütçe teklifi mali yılbaşından en az 75 gün önce sunulur; komisyon 55 günde kabul eder; kesinhesap 6 ayda sunulur ve Sayıştay 75 günde genel uygunluk bildirimi verir.\nKaynak kesitte Anayasa değişikliğinin teklif/kabul usulü ayrı başlıkta verilmemiş, yalnızca CB'nin halkoyuna sunma yetkisi ve AYM'nin şekil denetimi kapsamında yer almıştır.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "565-570",
+          "pdfSayfa": "548-553"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "573",
+          "pdfSayfa": "556"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "576-577",
+          "pdfSayfa": "559-560"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "aym-yapi-uyelik",
+          "ad": "Anayasa Mahkemesi Yapısı ve Üyeliği",
+          "tanim": "15 üyeli (TBMM 3, CB 12) yüksek mahkemedir. Üyelik için 45 yaş ve (öğretim üyeleri için Prof./Doç. dışında) en az 20 yıl deneyim aranır. Üyeler 12 yıl için seçilir, yeniden seçilemez, 65 yaşında emekli olur. 2 bölüm (başkanvekili + 4 üye) ve Genel Kurul (en az 10 üye) hâlinde çalışır.",
+          "karisir": [
+            "yuksek-mahkemeler"
+          ]
+        },
+        {
+          "id": "aym-denetim-degisiklik",
+          "ad": "AYM Denetimi, İptal Davası ve Anayasa Değişikliği",
+          "tanim": "Kanun, CBK ve İçtüzüğü şekil–esas bakımından, Anayasa değişikliğini ise yalnızca şekil (teklif ve oylama çoğunluğu, ivedilikle görüşülememe) bakımından denetler; OHAL/savaş CBK'larına dava açılamaz. Şekil denetimi 10 gün (CB veya 1/5), doğrudan iptal davası 60 gündür (CB, en fazla 2 parti grubu, 1/5).",
+          "karisir": [
+            "aym-yapi-uyelik"
+          ]
+        },
+        {
+          "id": "yuksek-mahkemeler",
+          "ad": "Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi",
+          "tanim": "Yargıtay adli yargıda, Danıştay idari yargıda son inceleme merciidir. Uyuşmazlık Mahkemesi adli–idari görev ve hüküm uyuşmazlıklarını kesin çözer; başkanını AYM kendi üyeleri arasından görevlendirir. Sayıştay yüksek mahkeme değildir.",
+          "karisir": [
+            "aym-yapi-uyelik",
+            "hsk-ve-sayistay"
+          ]
+        },
+        {
+          "id": "hsk-ve-sayistay",
+          "ad": "HSK ve Sayıştay",
+          "tanim": "HSK 13 üyeli, 2 daireli yargı kuruludur; meslekten çıkarma dışındaki kararlarına yargı yolu kapalıdır. Sayıştay TBMM adına mali denetim yapar; kesin hükümlerine 15 gün içinde bir kereye mahsus düzeltme istenebilir, idari yargı yoluna başvurulamaz.",
+          "karisir": [
+            "yuksek-mahkemeler"
+          ]
+        },
+        {
+          "id": "butce-kesinhesap",
+          "ad": "Bütçe ve Kesinhesap Hükümleri",
+          "tanim": "CB bütçe teklifini mali yılbaşından en az 75 gün önce TBMM'ye sunar; Komisyon 55 günde kabul eder. Kesinhesap teklifi mali yıl sonundan en geç 6 ay sonra sunulur; Sayıştay genel uygunluk bildirimini 75 günde Meclise verir.",
+          "karisir": [
+            "hsk-ve-sayistay"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "Yargı Temel İlkeleri ve Anayasa Mahkemesi",
+          "metin": "Hâkimler görevlerinde bağımsızdır, azlolunamaz ve **65 yaşını** bitirinceye kadar hizmet görür; idari görevleri yönünden Adalet Bakanlığına bağlıdırlar. Duruşmalar açıktır (genel ahlak/kamu güvenliği istisnası); kararlar gerekçelidir. Disiplin mahkemeleri dışında askerî mahkeme kurulamaz.\n**Anayasa Mahkemesi (AYM) 15 üyeden** oluşur: **TBMM 3 üye** (2 Sayıştay, 1 baro/serbest avukat; 1. tur 2/3, 2. tur salt çoğunluk, 3. tur en çok oy alan 2 aday arasında en fazla oy), **Cumhurbaşkanı 12 üye** (3 Yargıtay, 2 Danıştay, 3 YÖK [en az 2 hukukçu], 4 üst kademe/serbest avukat/birinci sınıf hâkim–savcı/en az 5 yıl AYM raportörü). Üyeler **45 yaşını** doldurmalı; öğretim üyeleri Prof./Doç., diğerleri en az **20 yıl** deneyim sahibi olmalıdır. Görev süresi **12 yıl** (2 defa seçilemez), emeklilik **65 yaş**, Başkan ve 2 başkanvekili **4 yıl** (yeniden seçilebilir).\nAYM **2 bölüm** (başkanvekili başkanlığında **4 üye**) ve **Genel Kurul** (Başkan veya belirleyeceği başkanvekili başkanlığında en az **10 üye**) hâlinde çalışır. **Anayasa değişikliğinde iptal, siyasi parti kapatma ve Devlet yardımından yoksun bırakmada** toplantıya katılan üyelerin **2/3 oy çokluğu** gerekir.",
+          "uyari": "Kitap metninde s. 566'da 'askerî hâkimlerin yaş haddi' ve 'savaş hâlinde askerî mahkemeler kurulabilir' ibareleri korunmuştur."
+        },
+        {
+          "baslik": "AYM Denetimi, Yüce Divan ve Anayasa Değişikliği",
+          "metin": "AYM; kanun, CBK ve TBMM İçtüzüğünü şekil ve esas bakımından, **Anayasa değişikliklerini ise sadece şekil bakımından** (teklif ve oylama çoğunluğu, ivedilikle görüşülememe) denetler. **OHAL ve savaş hâllerinde çıkarılan CBK'lara** şekil ve esas bakımından dava açılamaz. Bireysel başvuru için olağan kanun yollarının tüketilmiş olması şarttır.\n**Yüce Divan** sıfatıyla CB, TBMM Başkanı, CB yardımcıları, bakanlar, AYM/Yargıtay/Danıştay/HSK/Sayıştay başkan ve üyeleri, Başsavcılar, Cumhuriyet Başsavcıvekili ile Genelkurmay Başkanı ve Kara–Deniz–Hava Kuvvetleri Komutanlarını yargılar; savcılık görevini Cumhuriyet Başsavcısı veya vekili yapar.",
+          "tablo": {
+            "basliklar": [
+              "Denetim Türü",
+              "Başvuru Yetkilileri",
+              "Süre ve Özel Kural"
+            ],
+            "satirlar": [
+              [
+                "Şekil bakımından denetim",
+                "Cumhurbaşkanı veya TBMM üyelerinin 1/5'i",
+                "10 gün (def'i yoluyla ileri sürülemez)"
+              ],
+              [
+                "Doğrudan iptal davası (şekil/esas)",
+                "CB, TBMM'de en fazla üyeye sahip 2 parti grubu, 1/5 üye",
+                "60 gün (Resmî Gazete yayımından)"
+              ],
+              [
+                "Anayasa değişikliği denetimi",
+                "Yalnızca şekil denetimi",
+                "İptal için toplantıya katılanların 2/3'ü"
+              ]
+            ]
+          },
+          "uyari": "Kaynak kesitte (`pdf 528–560`) **Anayasa değişikliği usulü (m. 175 teklif/kabul oranları)** ayrı başlık olarak yer almamaktadır; yalnızca CB'nin halkoyuna sunma yetkisi (s. 561) ve AYM şekil denetimi (s. 567) işlenmiştir. Ayrıca s. 567'de 'II. İptal Davası' altında verilen **5 ay** süresi kitapta ayrı başlık açılmayan itiraz (somut norm denetimi) yoluna ait bir yerleştirme hatasıdır."
+        },
+        {
+          "baslik": "Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi",
+          "metin": "Türkiye'de dört yüksek mahkeme vardır: **AYM, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesi**. **Sayıştay** yüksek mahkeme değildir.\n- **Yargıtay:** Adliye mahkemelerince verilen kararların son inceleme mercii. Üyelerini HSK seçer (salt çoğunluk, gizli oy). Başkan, başkanvekilleri ve daire başkanlarını Yargıtay Genel Kurulu **4 yıl** için seçer. Cumhuriyet Başsavcısı ve vekilini, Yargıtay Genel Kurulunun belirleyeceği 5'er aday arasından **Cumhurbaşkanı 4 yıl** için seçer.\n- **Danıştay:** İdari mahkemelerce verilen kararların son inceleme mercii; kamu hizmetiyle ilgili imtiyaz şartlaşma ve sözleşmeleri hakkında **2 ay** içinde görüş bildirir. Üyelerinin **3/4'ü HSK**, **1/4'ü CB** tarafından seçilir. Başkan, başsavcı, başkanvekilleri ve daire başkanları **4 yıl** için seçilir.\n- **Uyuşmazlık Mahkemesi:** Adli ve idari yargı mercileri arasındaki görev ve hüküm uyuşmazlıklarını kesin çözer. Başkanını **AYM** kendi üyeleri arasından görevlendirir. Diğer mahkemelerle AYM arasındaki görev uyuşmazlığında **AYM kararı** esas alınır."
+        },
+        {
+          "baslik": "HSK, Sayıştay ve Bütçe–Kesinhesap",
+          "metin": "**Hâkimler ve Savcılar Kurulu (HSK):** **13 üye**, **2 daire**. Başkanı Adalet Bakanı, tabii üyesi Adalet Bakanlığı Müsteşarıdır *(kitap metni)*. **4 üye CB** (3 adli + 1 idari hâkim/savcı), **7 üye TBMM** (3 Yargıtay + 1 Danıştay + 3 öğretim üyesi/avukat; en az 1'i öğretim üyesi ve en az 1'i avukat). Görev süresi **4 yıl** (1 kez daha seçilebilir). Seçimler süre dolmadan **30 gün** önce veya boşalmadan itibaren **30 gün** içinde yapılır. Karma Komisyon ve TBMM turları: **2/3 → 3/5 → en çok oy alan 2 aday arasında ad çekme**. Meslekten çıkarma dışındaki kararlarına yargı yolu kapalıdır. Genel Sekreteri, Kurulun teklif ettiği **3 aday** arasından Başkan atar.\n**Sayıştay:** Merkezi yönetim bütçesi kapsamındaki kamu idareleri, sosyal güvenlik kurumları ve mahalli idarelerin hesaplarını TBMM adına denetler ve kesin hükme bağlar. Kesin hükümlere karşı bir kereye mahsus **15 gün** içinde düzeltme istenebilir; idari yargı yolu yoktur. Vergi vb. mali yükümlülüklerde Danıştay–Sayıştay uyuşmazlığında **Danıştay** kararı esas alınır.",
+          "tablo": {
+            "basliklar": [
+              "Bütçe / Kesinhesap Aşaması",
+              "Süre ve Yetkili"
+            ],
+            "satirlar": [
+              [
+                "Bütçe kanun teklifinin sunulması",
+                "Mali yılbaşından en az 75 gün önce (CB → TBMM)"
+              ],
+              [
+                "Bütçe Komisyonu kabulü",
+                "55 gün içinde (sonra Genel Kurul, mali yılbaşına kadar)"
+              ],
+              [
+                "Kesinhesap kanun teklifi",
+                "İlgili mali yıl sonundan itibaren en geç 6 ay (CB → TBMM)"
+              ],
+              [
+                "Sayıştay genel uygunluk bildirimi",
+                "Kesinhesap teklifinden itibaren en geç 75 gün"
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Yargıtay, Danıştay, Sayıştay ve Uyuşmazlık Mahkemesi arasından hangisi yüksek mahkeme değildir ve kesin hükümlerine kaç gün içinde düzeltme istenebilir?",
+          "adimlar": [
+            "Dört yüksek mahkeme: AYM, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesidir; **Sayıştay** yüksek mahkeme değildir.",
+            "Sayıştay kesin hükümlerine bir kereye mahsus yazılı bildirimden itibaren **15 gün** içinde düzeltme istenebilir."
+          ],
+          "cevap": "Sayıştay; 15 gün."
+        },
+        {
+          "soru": "Merkezi yönetim bütçe kanun teklifi TBMM'ye ne zaman sunulur ve Komisyon kaç gün içinde kabul eder?",
+          "adimlar": [
+            "Cumhurbaşkanı bütçe teklifini mali yılbaşından en az **75 gün** önce TBMM'ye sunar.",
+            "Bütçe Komisyonu **55 gün** içinde kabul ettiği metni Genel Kurula gönderir."
+          ],
+          "cevap": "75 gün önce sunulur; 55 gün içinde Komisyonda kabul edilir."
+        }
+      ],
+      "ipuclari": [
+        "AYM sayıları: **15 üye** (3 TBMM + 12 CB), **45 yaş**, **20 yıl** deneyim, **12 yıl** görev, **65 yaş** emeklilik, **2 bölüm** (4 üye) / **Genel Kurul** (10 üye).",
+        "Yargıtay = **Adli**, Danıştay = **İdari**, Uyuşmazlık = **Adli–İdari arası** (başkanı AYM'den), Sayıştay = **yüksek mahkeme değil**.",
+        "Bütçe 75–55 / 6–75: **75 gün** önce teklif → **55 gün** komisyon; **6 ay** kesinhesap → **75 gün** Sayıştay genel uygunluk."
+      ],
+      "yanilgilar": [
+        {
+          "id": "yuksek-mahkeme-karisikligi",
+          "ad": "Yüksek Mahkemeleri ve Görev Alanlarını Karıştırma",
+          "neden": "Sayıştay yüksek mahkeme sanılıyor veya Yargıtay (adli) ile Danıştay (idari) yer değiştiriliyor.",
+          "hatirlatma": "Yüksek mahkemeler: AYM, Yargıtay (adli), Danıştay (idari), Uyuşmazlık Mahkemesi. Sayıştay yüksek mahkeme değildir.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "yuksek-mahkemeler",
+            "hsk-ve-sayistay"
+          ]
+        },
+        {
+          "id": "aym-uyelik-sure-karisikligi",
+          "ad": "AYM Üye Sayısı, Dağılımı ve Sürelerini Karıştırma",
+          "neden": "AYM üye sayısı (15) HSK (13) veya eski sayılarla (11/17) ya da 10 gün / 60 gün süreleriyle karıştırılıyor.",
+          "hatirlatma": "AYM: 15 üye (3 TBMM, 12 CB), 45 yaş, 20 yıl deneyim, 12 yıl görev, Başkan 4 yıl, 65 yaş emeklilik.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "aym-yapi-uyelik"
+          ]
+        },
+        {
+          "id": "hsk-butce-sure-karisikligi",
+          "ad": "HSK Yapısı, Sayıştay ve Bütçe Sürelerini Karıştırma",
+          "neden": "HSK üye sayısı (13) ile AYM (15), bütçe (75/55) ile kesinhesap (6 ay/75 gün) ve Sayıştay düzeltme süresi (15 gün) karıştırılıyor.",
+          "hatirlatma": "HSK 13 üye, 2 daire, 4 yıl, 30 gün; Sayıştay düzeltme 15 gün; bütçe 75 gün önce/55 gün komisyon; kesinhesap 6 ay/75 gün.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "hsk-ve-sayistay",
+            "butce-kesinhesap"
+          ]
+        },
+        {
+          "id": "denetim-kapsam-hatasi",
+          "ad": "Anayasa Yargısı Denetim Kapsamını Karıştırma",
+          "neden": "Anayasa değişikliklerinin esas bakımından denetlenebileceği ya da OHAL CBK'larına iptal davası açılabileceği sanılıyor.",
+          "hatirlatma": "Anayasa değişiklikleri yalnız şekil yönünden denetlenir; OHAL ve savaş CBK'larına şekil/esas dava açılamaz. Şekil: 10 gün; iptal: 60 gün.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "aym-denetim-degisiklik"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "any4-al-1",
+          "rol": "alistirma",
+          "altKavram": "yuksek-mahkemeler",
+          "soru": "1982 Anayasası'na göre aşağıdakilerden hangisi yüksek mahkeme değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 568,
+            "pdfSayfa": 551
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 568 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yargıtay",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Danıştay",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Sayıştay"
+            },
+            {
+              "metin": "Anayasa Mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Uyuşmazlık Mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Yüksek mahkemeler Anayasa Mahkemesi, Yargıtay, Danıştay ve Uyuşmazlık Mahkemesidir; **Sayıştay** yüksek mahkeme sayılmaz."
+          ]
+        },
+        {
+          "id": "any4-al-2",
+          "rol": "alistirma",
+          "altKavram": "aym-denetim-degisiklik",
+          "soru": "Anayasa Mahkemesinde kanunların şekil bakımından denetlenmesi istemi, kanunun yayımlandığı tarihten itibaren kaç gün geçtikten sonra ileri sürülemez?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 567,
+            "pdfSayfa": 550
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 567 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "7",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "10"
+            },
+            {
+              "metin": "15",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "30",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "60",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Şekil bozukluğuna dayalı iptal davası kanunun yayımından itibaren **10 gün** geçtikten sonra açılamaz ve def'i yoluyla ileri sürülemez."
+          ]
+        },
+        {
+          "id": "any4-al-3",
+          "rol": "alistirma",
+          "altKavram": "butce-kesinhesap",
+          "soru": "Cumhurbaşkanı merkezi yönetim bütçe kanun teklifini mali yılbaşından en az kaç gün önce TBMM'ye sunar?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 570,
+            "pdfSayfa": 553
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 570 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "30",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "45",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "55",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "60",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "75"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Bütçe kanun teklifi mali yılbaşından en az **75 gün** önce TBMM'ye sunulur; Bütçe Komisyonu 55 günde kabul eder."
+          ]
+        },
+        {
+          "id": "any4-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "yuksek-mahkemeler",
+          "soru": "İdari mahkemelerce verilen karar ve hükümlerin son inceleme mercii aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 14,
+            "basiliSayfa": 572,
+            "pdfSayfa": 555
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 568 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yargıtay",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Bölge idare mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Uyuşmazlık Mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Danıştay"
+            },
+            {
+              "metin": "Sayıştay",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İdari mahkemelerce verilen karar ve hükümlerin son inceleme mercii **Danıştay**dır."
+          ]
+        },
+        {
+          "id": "any4-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "yuksek-mahkemeler",
+          "soru": "Adliye mahkemelerince verilen karar ve hükümlerin son olarak incelendiği mahkeme aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 15,
+            "basiliSayfa": 573,
+            "pdfSayfa": 556
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 568 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Uyuşmazlık Mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Bölge idare mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Anayasa Mahkemesi",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Danıştay",
+              "yanilgi": "yuksek-mahkeme-karisikligi"
+            },
+            {
+              "metin": "Yargıtay"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Adliye mahkemelerince verilen karar ve hükümlerin son inceleme mercii **Yargıtay**dır."
+          ]
+        },
+        {
+          "id": "any4-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "aym-yapi-uyelik",
+          "soru": "Anayasa Mahkemesi kaç üyeden oluşur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 16,
+            "basiliSayfa": 573,
+            "pdfSayfa": 556
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 566 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "22",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "17",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "15"
+            },
+            {
+              "metin": "11",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "9",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Anayasa Mahkemesi **15 üyeden** oluşur: 3 üyeyi TBMM, 12 üyeyi Cumhurbaşkanı seçer."
+          ]
+        },
+        {
+          "id": "any4-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "butce-kesinhesap",
+          "soru": "Bütçe ve kesin hesap kanun tekliflerini kabul etme yetkisi aşağıdakilerden hangisine aittir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 18,
+            "basiliSayfa": 573,
+            "pdfSayfa": 556
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 558, 570 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Danıştay",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "Sayıştay",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "TBMM"
+            },
+            {
+              "metin": "Anayasa Mahkemesi",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanı",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Bütçe ve kesin hesap kanun tekliflerini görüşmek ve kabul etmek **TBMM**'nin görevidir; teklifleri CB sunar."
+          ]
+        },
+        {
+          "id": "any4-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "hsk-ve-sayistay",
+          "soru": "Hâkimler ve Savcılar Kurulu (HSK) kaç üyeden oluşur ve kaç daire hâlinde çalışır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 568,
+            "pdfSayfa": 551
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 568 ve s. 577 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "11 üye – 2 daire",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "13 üye – 2 daire"
+            },
+            {
+              "metin": "13 üye – 3 daire",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "15 üye – 2 daire",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "22 üye – 3 daire",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "HSK **13 üyeden** oluşur ve **2 daire** hâlinde çalışır."
+          ]
+        },
+        {
+          "id": "any4-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "aym-denetim-degisiklik",
+          "soru": "Anayasa Mahkemesinde doğrudan doğruya iptal davası açma hakkı ile ilgili aşağıdakilerden hangisi doğrudur?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 567,
+            "pdfSayfa": 550
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 567 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "OHAL CBK'larına karşı esas bakımından 60 günde iptal davası açılabilir.",
+              "yanilgi": "denetim-kapsam-hatasi"
+            },
+            {
+              "metin": "Anayasa değişiklikleri hem şekil hem esas bakımından denetlenir.",
+              "yanilgi": "denetim-kapsam-hatasi"
+            },
+            {
+              "metin": "Doğrudan iptal davası açma hakkı Resmî Gazete yayımından başlayarak 60 gün sonra düşer."
+            },
+            {
+              "metin": "TBMM'de en az 3 siyasi parti grubu doğrudan iptal davası açabilir.",
+              "yanilgi": "denetim-kapsam-hatasi"
+            },
+            {
+              "metin": "Kanunların şekil denetimi 60 gün içinde def'i yoluyla ileri sürülebilir.",
+              "yanilgi": "denetim-kapsam-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Doğrudan iptal davası CB, TBMM'de en fazla üyeye sahip **2 siyasi parti grubu** ve üye tamsayısının en az **1/5'i** tarafından Resmî Gazete yayımından itibaren **60 gün** içinde açılabilir.",
+            "OHAL CBK'larına dava açılamaz ve Anayasa değişiklikleri yalnız şekil yönünden denetlenir."
+          ]
+        }
+      ]
+    },
+    {
       "id": "tet-islamiyet-oncesi-ve-selcuklu",
       "dersId": "turk-egitim-tarihi",
       "sira": 1,
@@ -25319,6 +33888,1521 @@ window.AGS_KOC_EB_DATA = {
           "dogru": 0,
           "cozum": [
             "**1 Kasım 1928**'de yeni Türk harflerinin kabulüyle yaygın eğitim kapsamında okuma-yazma kursları, halkevleri, tiyatrolar ve kitaplıklar açılmıştır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tmes-yapisi-ve-orgutlenme",
+      "dersId": "turk-milli-egitim-sistemi",
+      "sira": 1,
+      "ad": "Türk Millî Eğitim Sisteminin Yapısı, İlkeleri, Öğretmenlik Mesleği ve TYMM",
+      "onkosullar": [],
+      "ozet": "Türk Millî Eğitim Sistemi, T.C. Anayasası ve 14/6/1973 tarihli ve 1739 sayılı Millî Eğitim Temel Kanunu'na dayanır; örgün ve yaygın eğitim olmak üzere iki ana yapıdan oluşur.\nÖrgün eğitim; okul öncesi (3–6 yaş, zorunlu değil), ilköğretim (1–4 ilkokul ve 5–8 ortaokul, zorunlu ve ücretsiz), ortaöğretim (zorunlu, genellikle 4 yıl) ve yükseköğretimden oluşur.\nSistemin temel ilkeleri arasında genellik ve eşitlik, fırsat ve imkân eşitliği, yöneltme, eğitim hakkı, süreklilik, bilimsellik, planlılık, laiklik, demokrasi eğitimi ve karma eğitim öne çıkar.\n7528 sayılı Öğretmenlik Mesleği Kanunu öğretmenliği özel bir ihtisas mesleği sayar; en az lisans mezuniyeti ve hazırlık eğitiminde başarı arar. Türkiye Yüzyılı Maarif Modeli ise 'yetkin ve erdemli insan' profilini dört bütünlük boyutu ve on bileşen üzerinden kurgular.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "529-531",
+          "pdfSayfa": "513-515"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "537-542",
+          "pdfSayfa": "521-526"
+        },
+        {
+          "kod": "SB",
+          "basiliSayfa": "46-51",
+          "pdfSayfa": "44-49"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "orgun-yaygin-egitim",
+          "ad": "Örgün ve Yaygın Eğitim",
+          "tanim": "Örgün eğitim belirli yaş gruplarına yönelik düzenli ve kademeli okul eğitimidir; yaygın eğitim ise örgün eğitim dışında kalan bireylerin genel kültür, mesleki bilgi ve becerilerini geliştiren yaşam boyu eğitim faaliyetleridir.",
+          "karisir": [
+            "genel-ve-kademe-amaclari"
+          ]
+        },
+        {
+          "id": "genel-ve-kademe-amaclari",
+          "ad": "Genel Amaçlar ve Kademe Amaçları",
+          "tanim": "1739 sayılı Kanun hem tüm sistem için geçerli genel amaçları hem de okul öncesi, ilköğretim, ortaöğretim, yükseköğretim ve yaygın eğitimin kendine özgü amaç ve görevlerini ayrı ayrı belirler.",
+          "karisir": [
+            "orgun-yaygin-egitim",
+            "temel-ilkeler"
+          ]
+        },
+        {
+          "id": "temel-ilkeler",
+          "ad": "Türk Millî Eğitiminin Temel İlkeleri",
+          "tanim": "Eğitim-öğretim hizmetlerinin yürütülmesinde esas alınan bağlayıcı ilkelerdir: genellik ve eşitlik, ferdin ve toplumun ihtiyaçları, fırsat ve imkân eşitliği, yöneltme, eğitim hakkı, süreklilik, bilimsellik, demokrasi eğitimi, laiklik, planlılık, karma eğitim, her yerde eğitim ve okul-aile iş birliği.",
+          "karisir": [
+            "genel-ve-kademe-amaclari"
+          ]
+        },
+        {
+          "id": "ogretmenlik-meslegi",
+          "ad": "Öğretmenlik Mesleği (7528 Sayılı Kanun)",
+          "tanim": "Genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi hazırlığı gerektiren özel bir ihtisas mesleğidir; seçim için en az lisans düzeyinde mezuniyet ve hazırlık eğitiminde başarı şarttır.",
+          "karisir": [
+            "temel-ilkeler"
+          ]
+        },
+        {
+          "id": "tymm-ogrenci-profili",
+          "ad": "TYMM Öğrenci Profili",
+          "tanim": "Türkiye Yüzyılı Maarif Modeli'nin merkezinde insan yer alır; bilme ile sorumluluğu bütünleştiren nihai öğrenci profili 'yetkin ve erdemli insan'dır ve on bileşenden oluşur.",
+          "karisir": [
+            "dort-butunluk-boyutu"
+          ]
+        },
+        {
+          "id": "dort-butunluk-boyutu",
+          "ad": "Dört Bütünlük ve Olgunluk Boyutu",
+          "tanim": "TYMM öğrenci profilinin dayandığı dört felsefi eksendir: ontolojik bütünlük (ruh ve beden), epistemolojik bütünlük (bilgi ve bilgelik), zamansal bütünlük (geçmişten geleceğe eğitim) ve aksiyolojik olgunluk (ahlaki bilinç ve estetik bakış açısı).",
+          "karisir": [
+            "tymm-ogrenci-profili"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "TMES Genel Yapısı, Amaçlar ve Eğitim Kademeleri",
+          "metin": "Türk Millî Eğitim Sistemi, devletin gözetim ve denetimi altında **T.C. Anayasası** ve **14/6/1973 tarihli, 1739 sayılı Millî Eğitim Temel Kanunu** çerçevesinde yürütülür. Sistem; Atatürk ilke ve inkılaplarına bağlı, laik, demokratik, millî ve evrensel değerleri dengeleyen, bilimsel düşünen ve üretken bireyler yetiştirmeyi amaçlar.\nGenel yapı **örgün** ve **yaygın** eğitim olarak ikiye ayrılır. Halk eğitim merkezleri, mesleki eğitim merkezleri ve Olgunlaşma Enstitüsü yaygın eğitim kapsamındaki başlıca kurumlardandır. Planlı ve programlı bir kurs veya seminer kapsamındaki öğrenmeler **formal (yaygın)**; aile içinde kendiliğinden gerçekleşen öğrenmeler ise **informal** eğitimdir.",
+          "tablo": {
+            "basliklar": [
+              "Kademe / Yapı",
+              "Zorunluluk ve Süre",
+              "Temel Kapsam ve Ayırt Edici Hedef"
+            ],
+            "satirlar": [
+              [
+                "Okul Öncesi",
+                "Zorunlu değil · 3–6 yaş",
+                "Bedensel, zihinsel, duygusal ve sosyal gelişimi destekler; Türkçeyi doğru konuşma ve ilköğretime hazırlık sağlar."
+              ],
+              [
+                "İlköğretim",
+                "Zorunlu ve ücretsiz · 1–4 (ilkokul) ve 5–8 (ortaokul)",
+                "İyi bir vatandaş için temel bilgi, beceri, davranış ve alışkanlıkları kazandırır."
+              ],
+              [
+                "Ortaöğretim (Lise)",
+                "Zorunlu · genellikle 4 yıl",
+                "Genel, mesleki ve Anadolu liseleri; asgari ortak genel kültür kazandırır, yükseköğretime veya iş hayatına hazırlar."
+              ],
+              [
+                "Yükseköğretim",
+                "Zorunlu değil · ön lisans, lisans, yüksek lisans, doktora",
+                "Üniversite, fakülte, yüksekokul, MYO, enstitü, konservatuvar, uygulama ve araştırma merkezleri; bilimsel araştırma ve yayın yapar. (ÖSYM sınavlarıyla kabul.)"
+              ],
+              [
+                "Yaygın Eğitim",
+                "Zorunlu değil · yaşam boyu",
+                "Okuma-yazma, meslek edindirme, hobi ve eksik eğitimi tamamlama; Halk Eğitim Merkezleri, Mesleki Eğitim Merkezleri, Olgunlaşma Enstitüsü."
+              ]
+            ]
+          },
+          "uyari": "Kademe amaçları sorularda sıkça birbiriyle yer değiştirilir: **iyi vatandaş için temel bilgi** ilköğretim; **asgari ortak genel kültür** ortaöğretim; **bilim verilerini sözle ve yazıyla halka yayma** yükseköğretim amaçları arasındadır. Ayrıca **Millî Eğitim Akademisi** yükseköğretim kurumları arasında sayılmaz."
+        },
+        {
+          "baslik": "Türk Millî Eğitiminin Temel İlkeleri",
+          "metin": "1739 sayılı Kanun'da sistemin işleyişine yön veren temel ilkeler tanımlanmıştır. Sorularda genellikle kısa bir örnek durum veya öncül verilip hangi ilkeye karşılık geldiği sorgulanır.",
+          "tablo": {
+            "basliklar": [
+              "İlke",
+              "Ayırt Edici Anahtar İfade"
+            ],
+            "satirlar": [
+              [
+                "Genellik ve eşitlik",
+                "Dil, din, ırk, cinsiyet ve engellilik ayrımı olmaksızın herkese açık olma."
+              ],
+              [
+                "Ferdin ve toplumun ihtiyaçları",
+                "Bireyin istek ve yeteneği ile toplumun gereksinimleri arasında denge."
+              ],
+              [
+                "Fırsat ve imkân eşitliği",
+                "Maddi imkândan yoksun başarılı öğrencilere burs, kredi, parasız yatılılık ve özel tedbirler."
+              ],
+              [
+                "Yöneltme",
+                "İlgi ve yeteneğe göre yönlendirme; hazırlık sınıfları, rehberlik ve objektif ölçme."
+              ],
+              [
+                "Eğitim hakkı",
+                "Her bireyin eğitim hakkının devlet güvencesinde olması; ilköğretimden sonra kabiliyet ölçüsünde yararlanma."
+              ],
+              [
+                "Süreklilik",
+                "Eğitimin okul sıralarıyla sınırlı olmayıp yaşam boyu devam etmesi."
+              ],
+              [
+                "Bilimsellik",
+                "Program, yöntem ve araçların bilimsel veriler ile teknolojik yeniliklere göre sürekli geliştirilmesi."
+              ],
+              [
+                "Atatürk inkılap/ilkeleri ve milliyetçiliği",
+                "Her kademe programında ve faaliyetinde Anayasadaki Atatürk milliyetçiliği ve inkılaplarının esas alınması."
+              ],
+              [
+                "Demokrasi eğitimi",
+                "Demokrasi bilinci, yurt yönetimi bilgisi, sorumluluk ve manevi değerlere saygı."
+              ],
+              [
+                "Laiklik",
+                "Din ve devlet işlerinin ayrılığı; dinî baskı ve ayrımcılık yasağı."
+              ],
+              [
+                "Planlılık",
+                "Eğitim–insangücü–istihdam ilişkisi, kalkınma hedefleri, sanayi ve tarımda modernleşme, mesleki-teknik eğitime ağırlık."
+              ],
+              [
+                "Karma eğitim",
+                "Kız ve erkek karma eğitim esas; tür, imkân ve zorunluluklara göre ayrılabilir."
+              ]
+            ]
+          },
+          "uyari": "Kitap s. 530'da 13 ilke sıralanırken **Atatürk ilke ve inkılaplarına bağlılık** maddesi iki kez tekrarlanmıştır (4. ve 9. maddeler). Buna karşılık 1739 sayılı Kanun'da yer alan **Her yerde eğitim** ve **Eğitim kampüsleri ve okul ile ailenin iş birliği** ilkeleri kitap listesinde eksiktir. Ayrıca s. 531'deki örnek soru çözümünde süreklilik ilkesi için sehven '2. madde' yazılmıştır; 2. madde genel amaçları düzenler."
+        },
+        {
+          "baslik": "7528 Sayılı Kanun, Öğretmenlik Etiği ve Atatürk'ün Eğitim Felsefesi",
+          "metin": "Öğretmenlik mesleğine ilişkin esaslar **7528 sayılı Öğretmenlik Mesleği Kanunu**nda düzenlenmiştir. Kanunda öğretmenlik; genel kültür, özel alan eğitimi ve meslek bilgisi hazırlığı gerektiren **özel bir ihtisas mesleği** olarak tanımlanır.\nÖğretmenlerin ödev ve sorumlulukları **9 bent (`a–ğ`)** altında sayılır. Ayrıca derse girme, nöbet tutma, merkezî/mahallî sınav görevleri, kurul-komisyon, tören-toplantı, kulüp etkinlikleri ve rehberlik görevleri bulunur. Öğretmenler, mevzuatta açıkça belirlenen durumlar ile **olağanüstü hâl, genel afet ve salgın hastalık** hâlleri dışında meslekleriyle ilgisiz işlerde rızaları olmadan görevlendirilemez. Hak, ödev ve sorumlulukların usul ve esasları Bakanlıkça çıkarılacak **yönetmelikle** düzenlenir.\n**Atatürk'ün eğitim felsefesinde** ise bilim ve fenin rehberliği, hurafelerden uzak millî ve vatansever eğitim, millî kültürün korunup geliştirilmesi, köylünün eğitimi, cehaletin giderilmesi ve işe yarar, üretken bireyler yetiştirme öne çıkar.",
+          "tablo": {
+            "basliklar": [
+              "Başlık",
+              "Temel Unsur / Şart"
+            ],
+            "satirlar": [
+              [
+                "Öğretmen Seçimi",
+                "En az lisans düzeyinde mezuniyet (veya YÖK denkliği) + hazırlık eğitiminde başarı."
+              ],
+              [
+                "Zorunlu Görevlendirme İstisnaları",
+                "Mevzuatta açıkça belirlenen hâller, olağanüstü hâl, genel afet, salgın hastalık."
+              ],
+              [
+                "Etik İlkeler (4 madde)",
+                "Saygı ve değer verme · Adalet · Gizlilik · Öğrencilere ilham verme."
+              ],
+              [
+                "Öğretmen Liderliği",
+                "Salt bilgi aktarımı yerine yenilikçi yaklaşım, okul kültürünü geliştirme ve meslektaşlara katkı."
+              ]
+            ]
+          }
+        },
+        {
+          "baslik": "Türkiye Yüzyılı Maarif Modeli (TYMM) ve Öğrenci Profili",
+          "metin": "Türkiye Yüzyılı Maarif Modeli; felsefemize dayanan öğretim programlarının temel yaklaşımı, öğrenci profili, **Erdem-Değer-Eylem Çerçevesi** ve beceriler çerçevesinden oluşan bütüncül bir modeldir. Modelin merkezinde zihinsel, duygusal, bedensel, sosyal ve manevi yönleriyle **insan** vardır; **bilme** ve **sorumluluk** birbirini tamamlayan iki ana kavramdır.\nNihai hedef **yetkin ve erdemli insan** yetiştirmektir. Öğrenci profilini oluşturan **10 bileşen** şunlardır: **ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken ve vatansever**.",
+          "tablo": {
+            "basliklar": [
+              "Bütünlük / Olgunluk Boyutu",
+              "Alt Başlık",
+              "Ayırt Edici Anlamı"
+            ],
+            "satirlar": [
+              [
+                "Ontolojik bütünlük",
+                "Ruh ve beden bütünlüğü",
+                "Fizyolojik yapı ile entelektüel, ahlaki ve duygusal yetilerin dengesi; sağlık ve akıl-vicdan uyumu."
+              ],
+              [
+                "Epistemolojik bütünlük",
+                "Bilgi ve bilgelik",
+                "Nasıl düşündüğü, bilgiye erişme ve öğrenme süreçleri; eleştirel/analitik düşünme ve bilginin yaşamda kullanımı."
+              ],
+              [
+                "Zamansal bütünlük",
+                "Geçmişten geleceğe eğitim",
+                "Yaşam boyu süreç; bireysel geçmiş ile toplumun ortak tarihsel tecrübe, kültür ve değerlerinin bütünlüğü."
+              ],
+              [
+                "Aksiyolojik olgunluk",
+                "Ahlaki bilinç ve estetik bakış açısı",
+                "Etik ve estetik değer yargılarının olgunlaşması ve eyleme yansıması; Erdem-Değer-Eylem Çerçevesi'nin temeli."
+              ]
+            ]
+          },
+          "uyari": "Kitap s. 541 Konu Testi 4. soruda anlatımda geçen **ontolojik bütünlük** terimi yerine **ontolojik büyüklük** ifadesi kullanılmıştır; kavramın özü varlık ve ruh-beden bütünlüğüyle ilgilidir."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "Bir soru kökünde 'Eğitim kurumları dil, din, ırk ve cinsiyet ayrımı yapılmaksızın herkese açıktır' ve 'Eğitim yalnızca okulla sınırlı olmayıp yaşam boyu sürer' yargıları sırasıyla hangi temel ilkeleri ifade eder?",
+          "adimlar": [
+            "İlk yargı ayrım gözetmeksizin herkesin eşit erişimini belirttiği için **genellik ve eşitlik** ilkesidir.",
+            "İkinci yargı öğrenmenin yaşam boyu devam etmesini vurguladığı için **süreklilik** ilkesidir."
+          ],
+          "cevap": "Genellik ve eşitlik – Süreklilik"
+        },
+        {
+          "soru": "Bir öğretmene rızası dışında mesleğiyle ilgisi olmayan bir görev verilebilecek istisnai durumlar 7528 sayılı Kanun'da nasıl sayılmıştır?",
+          "adimlar": [
+            "Ana kural, öğretmenlerin meslekleriyle ilgili olmayan iş ve faaliyetlerde rızaları dışında görevlendirilememesidir.",
+            "İstisnalar: mevzuatta açıkça belirlenen hususlar ile **olağanüstü hâl**, **genel afet** ve **salgın hastalık** durumlarıdır."
+          ],
+          "cevap": "Mevzuatta açıkça belirlenen hâller ile olağanüstü hâl, genel afet ve salgın hastalık"
+        },
+        {
+          "soru": "Türkiye Yüzyılı Maarif Modeli'nde bilgiye erişim, doğruluk ve eleştirel düşünme ile değerlerin eyleme dönüştürülmesi sırasıyla hangi boyutlara karşılık gelir?",
+          "adimlar": [
+            "Bilgiye nasıl erişildiği, nasıl öğrenildiği ve bilginin yaşamda kullanımı **epistemolojik bütünlük** boyutudur.",
+            "Ahlaki bilinç, etik/estetik değer yargıları ve Erdem-Değer-Eylem Çerçevesi **aksiyolojik olgunluk** boyutudur."
+          ],
+          "cevap": "Epistemolojik bütünlük – Aksiyolojik olgunluk"
+        }
+      ],
+      "ipuclari": [
+        "Yaş ve süreleri tek blokta tut: okul öncesi **3–6 yaş** (zorunlu değil), ilköğretim **1–4 + 5–8** (zorunlu ve ücretsiz), ortaöğretim genellikle **4 yıl** (zorunlu).",
+        "Yükseköğretim amacı sorusunda **bilim verilerini halka yayma** ifadesi yaygın eğitim değil **yükseköğretim** görevidir; buna dikkat et.",
+        "TYMM'de **4 boyut** için eşleşme kodlaması: ontolojik = varlık/ruh-beden, epistemolojik = bilgi/bilgelik, zamansal = geçmiş-gelecek, aksiyolojik = ahlak/estetik değer.",
+        "7528 sayılı Kanun'da görevlendirme istisnası üçlüsü: **OHAL – genel afet – salgın hastalık** (+ mevzuatta açıkça belirlenen hâller)."
+      ],
+      "yanilgilar": [
+        {
+          "id": "kademe-amaci-karisikligi",
+          "ad": "Kademe amaç ve kurumlarını karıştırma",
+          "neden": "İlköğretim, ortaöğretim, yükseköğretim ve yaygın eğitimin görev ifadeleri ile yükseköğretim kurumları listesi birbirine benzer görünür.",
+          "hatirlatma": "Temel vatandaşlık bilgisi ilköğretim, asgari ortak genel kültür ortaöğretim, bilimi halka yayma yükseköğretim görevidir. Millî Eğitim Akademisi yükseköğretim kurumu değildir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "genel-ve-kademe-amaclari",
+            "orgun-yaygin-egitim"
+          ]
+        },
+        {
+          "id": "orgun-yaygin-siniri",
+          "ad": "Örgün, yaygın ve informal eğitimi karıştırma",
+          "neden": "Okul dışındaki her öğrenme informal sanılır; oysa kurs ve seminerler planlı olduğundan yaygın (formal) eğitimdir.",
+          "hatirlatma": "Halk eğitim kursu, banka semineri ve ehliyet kursu yaygın eğitimdir; aile içi kendiliğinden öğrenme informal eğitimdir.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "orgun-yaygin-egitim"
+          ]
+        },
+        {
+          "id": "ilke-kavram-karisikligi",
+          "ad": "Temel ilkelerin anahtar ölçütlerini karıştırma",
+          "neden": "Süreklilik ile planlılık, genellik-eşitlik ile fırsat-imkân eşitliği ve bilimsellik kavramları benzer ifadeler içerir.",
+          "hatirlatma": "Ayrım yokluğu = genellik ve eşitlik; burs/yatılılık desteği = fırsat ve imkân eşitliği; insangücü-istihdam = planlılık; yaşam boyu eğitim = süreklilik.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "temel-ilkeler"
+          ]
+        },
+        {
+          "id": "ogretmen-yukumluluk-yanilgisi",
+          "ad": "7528 kapsamındaki görevlendirme ve nitelik şartlarını karıştırma",
+          "neden": "İstisnai görevlendirme hâlleri veya zorunlu hazırlık eğitimi şartı gözden kaçırılır.",
+          "hatirlatma": "Rıza dışı görevlendirme yalnızca mevzuat, OHAL, genel afet ve salgın hastalık hâllerinde mümkündür; en az lisans ve hazırlık eğitimi başarısı aranır.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "ogretmenlik-meslegi"
+          ]
+        },
+        {
+          "id": "tymm-boyut-karisikligi",
+          "ad": "TYMM öğrenci profili ve bütünlük boyutlarını karıştırma",
+          "neden": "Ontolojik, epistemolojik, zamansal ve aksiyolojik terimleri günlük dilde sık kullanılmadığından birbirine karıştırılır.",
+          "hatirlatma": "Ontoloji = varlık/ruh-beden, epistemoloji = bilgi-bilgelik, zamansal = tarihsel süreklilik, aksiyoloji = ahlak ve estetik değer. Profil = yetkin ve erdemli insan.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "tymm-ogrenci-profili",
+            "dort-butunluk-boyutu"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "tmes1-al-1",
+          "rol": "alistirma",
+          "altKavram": "orgun-yaygin-egitim",
+          "soru": "Türk Millî Eğitim Sistemi'nde okul öncesi eğitimin yaş aralığı ve ortaöğretimin genel süresi aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 529,
+            "pdfSayfa": 513
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false
+          },
+          "secenekler": [
+            {
+              "metin": "2–5 yaş · genellikle 3 yıl",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "3–6 yaş · genellikle 4 yıl"
+            },
+            {
+              "metin": "4–7 yaş · genellikle 4 yıl",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "3–6 yaş · genellikle 5 yıl",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "3–5 yaş · genellikle 3 yıl",
+              "yanilgi": "kademe-amaci-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kitapta okul öncesi eğitim zorunlu olmayan ve **3–6 yaş** arasındaki çocuklara yönelik kademe olarak tanımlanır.",
+            "Ortaöğretim (lise) zorunludur ve genellikle **4 yıl** sürer."
+          ]
+        },
+        {
+          "id": "tmes1-al-2",
+          "rol": "alistirma",
+          "altKavram": "ogretmenlik-meslegi",
+          "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmenlerin meslekleriyle ilgili olmayan iş ve faaliyetlerde rızaları dışında görevlendirilebilmeleri için aşağıdakilerden hangisi istisnai durumlar arasında **yer almaz**?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 537,
+            "pdfSayfa": 521
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false
+          },
+          "secenekler": [
+            {
+              "metin": "Olağanüstü hâl",
+              "yanilgi": "ogretmen-yukumluluk-yanilgisi"
+            },
+            {
+              "metin": "Genel afet",
+              "yanilgi": "ogretmen-yukumluluk-yanilgisi"
+            },
+            {
+              "metin": "Salgın hastalık",
+              "yanilgi": "ogretmen-yukumluluk-yanilgisi"
+            },
+            {
+              "metin": "Mevzuatta açıkça belirlenen hususlar",
+              "yanilgi": "ogretmen-yukumluluk-yanilgisi"
+            },
+            {
+              "metin": "Okul idaresinin yıllık performans hedefi"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "7528 sayılı Kanun'da istisnalar mevzuatta açıkça belirlenen hususlar ile **olağanüstü hâl, genel afet ve salgın hastalık** olarak sayılmıştır.",
+            "Okul idaresinin yıllık performans hedefi bu istisnalar arasında yer almaz."
+          ]
+        },
+        {
+          "id": "tmes1-al-3",
+          "rol": "alistirma",
+          "altKavram": "temel-ilkeler",
+          "soru": "Bakanlık, hastane sınıflarında görev alacak öğretmenler için görev öncesinde uyum eğitimi düzenlemeyi planlamaktadır. Bu uygulama temel ilkelerden en çok hangisini destekler?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 1,
+            "basiliSayfa": 531,
+            "pdfSayfa": 515
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 531 cevabı (B) ile uyumlu. Not: Çözüm metninde sehven '1739 Md. 2' yazılmıştır; Md. 2 genel amaçları düzenler."
+          },
+          "secenekler": [
+            {
+              "metin": "Bilimsellik",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Süreklilik"
+            },
+            {
+              "metin": "Karma eğitim",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Yöneltme",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Okul aile iş birliği",
+              "yanilgi": "ilke-kavram-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Eğitimin yaşamın ve meslek hayatının farklı aşamalarında devam etmesini vurgulayan temel ilke **süreklilik**tir."
+          ]
+        },
+        {
+          "id": "tmes1-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "genel-ve-kademe-amaclari",
+          "soru": "Öğrencilerin kendi yeteneklerini fark etmesi ve bu yetenekleri geliştirmesi, eğitimin hangi temel amacı kapsamındadır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 1,
+            "basiliSayfa": 541,
+            "pdfSayfa": 525
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (1-C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Psikolojik",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Tarihî",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Bireysel"
+            },
+            {
+              "metin": "Felsefi",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Toplumsal",
+              "yanilgi": "kademe-amaci-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Bireyin kendi gizil güçlerini keşfetmesi ve geliştirmesi doğrudan eğitimin **bireysel** amacına karşılık gelir."
+          ]
+        },
+        {
+          "id": "tmes1-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "dort-butunluk-boyutu",
+          "soru": "Kişinin ahlaki, etik ve değer temelli bir yaşam sürmeye yönelik farkındalık ve yetkinlik düzeyi Türkiye Yüzyılı Maarif Modeli'nde hangi kavramla karşılanır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 2,
+            "basiliSayfa": 541,
+            "pdfSayfa": 525
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (2-A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Aksiyolojik olgunluk"
+            },
+            {
+              "metin": "Ontolojik bütünlük",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Duygusal yeti",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Epistemolojik bütünlük",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Estetik olgunluk",
+              "yanilgi": "tymm-boyut-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Etik ve değer yargılarının olgunlaşmasını, ahlaki bilincin eyleme yansımasını tanımlayan boyut **aksiyolojik olgunluk**tur."
+          ]
+        },
+        {
+          "id": "tmes1-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "dort-butunluk-boyutu",
+          "soru": "Bilgi edinme, anlama ve paylaşma süreçlerinde tutarlılık, doğruluk ve etik ilkelerle hareket etme aşağıdaki kavramlardan hangisiyle ifade edilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 3,
+            "basiliSayfa": 541,
+            "pdfSayfa": 525
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (3-D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Aksiyolojik olgunluk",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Ontolojik bütünlük",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Duygusal yeti",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Epistemolojik bütünlük"
+            },
+            {
+              "metin": "Estetik olgunluk",
+              "yanilgi": "tymm-boyut-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bilgiye erişme, anlama, öğrenme ve kullanma süreçlerine odaklanan boyut **epistemolojik bütünlük**tür."
+          ]
+        },
+        {
+          "id": "tmes1-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "genel-ve-kademe-amaclari",
+          "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre aşağıdakilerden hangisi yükseköğretimin amaç ve görevleri arasında **yer almaz**?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 5,
+            "basiliSayfa": 541,
+            "pdfSayfa": 525
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (5-B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Çeşitli kademelerde bilimsel öğretim yürütmek",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Bireylerin zihin gelişiminin yanında beden ve duygu yönünden de gelişimini amaçlamak"
+            },
+            {
+              "metin": "Bilim verilerini söz ve yazıyla halka yayarak yaygın eğitim hizmetinde bulunmak",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Bilimsel, teknik ve kültürel sorunları çözmeye yönelik derinlemesine araştırma yapmak",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Araştırma sonuçlarını ve bilim-tekniği ilerleten yayınlar hazırlamak",
+              "yanilgi": "kademe-amaci-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Bilimsel öğretim, araştırma, yayın ve bilim verilerini halka yayma yükseköğretimin amaç ve görevlerindendir.",
+            "Bireylerin zihin, beden ve duygu gelişimini amaçlayan genel ifade yükseköğretime özgü amaç/görevler arasında sayılmaz."
+          ]
+        },
+        {
+          "id": "tmes1-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "genel-ve-kademe-amaclari",
+          "soru": "\"Askerî maksatlarla açılacak okullar hariç, bu kanun hükümlerine aykırı hiçbir eğitim faaliyeti yürütülemez.\" hükmü, 1739 sayılı Kanun'da devletin hangi görev ve sorumluluk başlığıyla ilgilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 6,
+            "basiliSayfa": 542,
+            "pdfSayfa": 526
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (6-D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yürütme",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Gözetim ve denetim",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Okul açma yetkisi",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Yasaklık"
+            },
+            {
+              "metin": "Yurt dışı eğitim",
+              "yanilgi": "kademe-amaci-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Kanuna aykırı eğitim faaliyetlerinin engellenmesini düzenleyen bu ifade **yasaklık** başlığı altındadır."
+          ]
+        },
+        {
+          "id": "tmes1-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "tymm-ogrenci-profili",
+          "soru": "Türkiye Yüzyılı Maarif Modeli'nde benimsenen öğrenci profili aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 10,
+            "basiliSayfa": 542,
+            "pdfSayfa": 526
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (10-E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Saygın ve saygılı insan",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Bilge ve cesur insan",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "İnanan ve inandıran insan",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Kendini gerçekleştiren ve onurlandıran insan",
+              "yanilgi": "tymm-boyut-karisikligi"
+            },
+            {
+              "metin": "Yetkin ve erdemli insan"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli'nin nihai öğrenci profili **yetkin ve erdemli insan** olarak tanımlanmıştır."
+          ]
+        },
+        {
+          "id": "tmes1-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "temel-ilkeler",
+          "soru": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu'nda sayılan temel ilkelerden biri **değildir**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 8,
+            "basiliSayfa": 47,
+            "pdfSayfa": 45
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 8.E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Her yerde eğitim",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Eğitim kampüsleri ve okul ile ailenin iş birliği",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Karma eğitim",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Yeniliklere uyum sağlama"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Her yerde eğitim, eğitim kampüsleri ve okul-aile iş birliği, karma eğitim ve bilimsellik 1739 sayılı Kanun'daki temel ilkelerdendir.",
+            "**Yeniliklere uyum sağlama** adıyla ayrı bir temel ilke bulunmaz."
+          ]
+        },
+        {
+          "id": "tmes1-kt-9",
+          "rol": "konuTesti",
+          "altKavram": "orgun-yaygin-egitim",
+          "soru": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu'nda belirtilen yükseköğretim kurumları arasında **yer almaz**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 11,
+            "basiliSayfa": 48,
+            "pdfSayfa": 46
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 11.C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Enstitüler",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Yüksekokullar",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Millî Eğitim Akademisi"
+            },
+            {
+              "metin": "Uygulama ve Araştırma Merkezleri",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Konservatuvarlar",
+              "yanilgi": "kademe-amaci-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Enstitüler, yüksekokullar, uygulama ve araştırma merkezleri ile konservatuvarlar yükseköğretim kurumları arasındadır.",
+            "**Millî Eğitim Akademisi** yükseköğretim kurumları arasında yer almaz."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tmes-merkez-tasra-yurtdisi-teskilat",
+      "dersId": "turk-milli-egitim-sistemi",
+      "sira": 2,
+      "ad": "MEB Merkez, Taşra ve Yurt Dışı Teşkilatı (1 Sayılı CBK)",
+      "onkosullar": [
+        "tmes-yapisi-ve-orgutlenme"
+      ],
+      "ozet": "Millî Eğitim Bakanlığının teşkilat yapısı Cumhurbaşkanlığı Teşkilatı Hakkında 1 sayılı Cumhurbaşkanlığı Kararnamesi'nde düzenlenir.\nMEB; merkez, taşra ve yurt dışı teşkilatından oluşur. Merkezde 17 genel müdürlük, 2 kurul başkanlığı, 1 strateji geliştirme başkanlığı, 1 müşavirlik ve 1 özel kalem müdürlüğü olmak üzere toplam 22 hizmet birimi yer alır.\nTalim ve Terbiye Kurulu Başkanlığı Bakanlığın bilimsel danışma ve inceleme organıdır; Teftiş Kurulu Başkanlığı ise Bakanın emri veya onayı üzerine rehberlik, denetim, inceleme ve soruşturma yürütür. Millî Eğitim Şûrası tavsiye niteliğinde karar alan en büyük danışma kuruludur.\nTaşrada her il ve ilçede bir millî eğitim müdürlüğü kurulur; Bakan Cumhurbaşkanına, Bakan Yardımcıları Bakana karşı sorumludur ve bakanlıklarda en fazla 15 Bakan Müşaviri istihdam edilebilir.",
+      "kaynaklar": [
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "531-536",
+          "pdfSayfa": "515-520"
+        },
+        {
+          "kod": "KITAP",
+          "basiliSayfa": "542",
+          "pdfSayfa": "526"
+        },
+        {
+          "kod": "SB",
+          "basiliSayfa": "46-50",
+          "pdfSayfa": "44-48"
+        }
+      ],
+      "kavramlar": [
+        {
+          "id": "meb-gorevleri",
+          "ad": "MEB Görevleri (1 Sayılı CBK)",
+          "tanim": "1 sayılı CBK'de 10 bent (a–h) hâlinde sayılan görevlerdir; en kritik ayrım MEB'in yalnızca yükseköğretim kurumları dışındaki eğitim-öğretim kurumlarını açma, izin verme ve denetleme yetkisine sahip olmasıdır.",
+          "karisir": [
+            "hizmet-birimleri"
+          ]
+        },
+        {
+          "id": "hizmet-birimleri",
+          "ad": "22 Hizmet Birimi ve Ortak Görevler",
+          "tanim": "MEB merkez teşkilatındaki 22 birim (17 genel müdürlük, TTKB, Teftiş Kurulu, Strateji Geliştirme Bşk., Basın ve Halkla İlişkiler Müşavirliği, Özel Kalem Müdürlüğü) ile tüm birimlerin paylaştığı 9 bentlik ortak görevlerdir.",
+          "karisir": [
+            "meb-gorevleri",
+            "ttkb-ve-sura"
+          ]
+        },
+        {
+          "id": "ttkb-ve-sura",
+          "ad": "TTKB ve Millî Eğitim Şûrası",
+          "tanim": "Talim ve Terbiye Kurulu Başkanlığı, 1 sayılı CBK'ye göre Bakanlığın bilimsel danışma ve inceleme organıdır (4 bent görev); Millî Eğitim Şûrası ise 1939'dan beri toplanan, kararları tavsiye niteliğinde olan en büyük danışma kuruludur.",
+          "karisir": [
+            "teftis-kurulu",
+            "hizmet-birimleri"
+          ]
+        },
+        {
+          "id": "teftis-kurulu",
+          "ad": "Teftiş Kurulu Başkanlığı",
+          "tanim": "Bakanın emri veya onayıyla çalışan; Bakanlık Maarif Müfettişleri aracılığıyla rehberlik, denetim, inceleme ve soruşturma yapan ve Bakan Yardımcılarının emir yetkisi dışında kalan kurul başkanlığıdır.",
+          "karisir": [
+            "ttkb-ve-sura",
+            "tasra-yurtdisi-yonetim"
+          ]
+        },
+        {
+          "id": "tasra-yurtdisi-yonetim",
+          "ad": "Taşra, Yurt Dışı Teşkilatı ve Üst Yönetim",
+          "tanim": "Her il ve ilçede kurulan millî eğitim müdürlükleri, yurt dışında mahallînden sözleşmeli öğretmen alımı ve Bakan, Bakan Yardımcıları ile en fazla 15 Bakan Müşavirinden oluşan yönetim yapısıdır.",
+          "karisir": [
+            "hizmet-birimleri",
+            "teftis-kurulu"
+          ]
+        }
+      ],
+      "anlatim": [
+        {
+          "baslik": "1 Sayılı CBK ve Millî Eğitim Bakanlığının Görevleri",
+          "metin": "MEB'in teşkilat yapısı **Cumhurbaşkanlığı Teşkilatı Hakkında 1 sayılı Cumhurbaşkanlığı Kararnamesi**nde düzenlenir. Bakanlığın görev ve yetkileri **10 bent (`a–h`)** olarak sıralanmıştır: program tasarlama ve denetleme, ulusal politika ve strateji belirleme, sistemi güncel tekniklerle yeniliklere açık geliştirme, fırsat eşitliğini güvence altına alma, kız öğrencilerin/engellilerin/özel ilgi bekleyenlerin katılımını yaygınlaştırma, özel yetenekliler için programlar oluşturma ve yurtdışındaki Türk vatandaşlarının eğitim ihtiyaçlarıyla ilgili iş birliği yürütme.\nBakanlığın görev tanımındaki en sık yoklanan sınır **yükseköğretim** ayrımıdır: MEB **yükseköğretim kurumları dışındaki** eğitim kurumlarını açar, izin verir ve denetler; yükseköğretim dışındaki kurumların denklik derecelerini belirler; yükseköğretimin ise yalnızca **millî eğitim politikası bütünlüğü içinde yürütülmesini** sağlar.",
+          "tablo": {
+            "basliklar": [
+              "Bent",
+              "Öne Çıkan Görev Alanı"
+            ],
+            "satirlar": [
+              [
+                "a–c",
+                "Program tasarlama/uygulama/denetleme · ulusal politika-strateji · sistemi yeniliklere açık, dinamik ve güncel modellerle geliştirme."
+              ],
+              [
+                "ç–e",
+                "Erişim ve fırsat eşitliği · kız öğrencilerin, engellilerin ve özel ilgi bekleyenlerin katılımı · özel yetenekliler için özel eğitim programları."
+              ],
+              [
+                "f",
+                "**Yükseköğretim dışındaki** eğitim-öğretim kurumlarını açmak, açılmasına izin vermek ve denetlemek."
+              ],
+              [
+                "g–ğ",
+                "Yurtdışındaki Türk vatandaşlarının eğitim ihtiyaçları · yükseköğretim dışı örgün/yaygın kurumların denklik dereceleri."
+              ],
+              [
+                "h",
+                "Yükseköğretimin millî eğitim politikası bütünlüğü içinde yürütülmesini sağlamak."
+              ]
+            ]
+          },
+          "uyari": "Sorularda en sık kurulan tuzak: 'Yükseköğretim kurumları **dâhil** eğitim kurumlarını açmak, izin vermek ve denetlemek' ifadesi **yanlıştır**; doğrusu 'dışındaki' şeklindedir."
+        },
+        {
+          "baslik": "Merkez Teşkilatı: 22 Hizmet Birimi ve Ortak Görevler",
+          "metin": "MEB merkez, taşra ve yurt dışı teşkilatından oluşur. 1 sayılı CBK'de merkez hizmet birimleri **`a`–`s`** bentleri arasında **toplam 22 birim** olarak sıralanır. Tüm bakanlık birimleri ayrıca kendi sorumluluk alanlarıyla ilgili **9 bentlik (`a–ğ`) ortak görevleri** (hedef-politika-standart, Ar-Ge, yöneltme, materyal araştırması, özel eğitim-PDR, ölçme-değerlendirme sonuçlarını değerlendirme, paydaş katılımı, bina/tesis planlaması, açılma-kapatılma esasları) yerine getirir.",
+          "tablo": {
+            "basliklar": [
+              "Kategori",
+              "Adet",
+              "Birimler"
+            ],
+            "satirlar": [
+              [
+                "Genel Müdürlükler (a–n)",
+                "17",
+                "Temel Eğitim · Ortaöğretim · Meslekî ve Teknik Eğitim · Din Öğretimi · Özel Eğitim ve Rehberlik · Hayat Boyu Öğrenme · Özel Öğretim Kurumları · Yenilik ve Eğitim Teknolojileri · Öğretmen Yetiştirme ve Geliştirme · Ölçme, Değerlendirme ve Sınav Hizmetleri · Yükseköğretim ve Yurt Dışı Eğitim · AB ve Dış İlişkiler · Personel · Hukuk Hizmetleri · Destek Hizmetleri · Bilgi İşlem · İnşaat ve Emlak"
+              ],
+              [
+                "Kurul Başkanlıkları (o, ö)",
+                "2",
+                "Talim ve Terbiye Kurulu Başkanlığı · Teftiş Kurulu Başkanlığı"
+              ],
+              [
+                "Diğer Birimler (p, r, s)",
+                "3",
+                "Strateji Geliştirme Başkanlığı · Basın ve Halkla İlişkiler Müşavirliği · Özel Kalem Müdürlüğü"
+              ]
+            ]
+          },
+          "ornek": "**Özel Öğretim Kurumları GM**: Dernek, vakıf veya gerçek/tüzel kişilerce açılan yurt ve pansiyonların açılış, devir, nakil ve kapatma esasları. **Hayat Boyu Öğrenme GM**: Zorunlu eğitim dışında eğitim-öğretimi yaşam boyu yaygınlaştırma politikaları."
+        },
+        {
+          "baslik": "Talim ve Terbiye Kurulu, Teftiş Kurulu ve Millî Eğitim Şûrası",
+          "metin": "**Talim ve Terbiye Kurulu Başkanlığı (TTKB):** 1 sayılı CBK'ye göre Bakanlığın **bilimsel danışma ve inceleme organı**dır. Oluşumu ve çalışma usul/esasları **Cumhurbaşkanı tarafından çıkarılan yönetmelikle** düzenlenir. **4 bentlik (`a–ç`)** görevi vardır: eğitim sistemi/program/ders kitaplarını hazırlatıp inceleme, bakanlık birimlerince hazırlanan program/kitap/kılavuzları inceleyip Bakana sunma, yurtdışı ilköğretim/ortaöğretim denklik ilke kararlarını Bakan onayına sunma ve diğer birimlerle iş birliği yapma.\n**Teftiş Kurulu Başkanlığı:** Bakanın **emri veya onayı** üzerine çalışır (**6 bent: `a–e`**). Rehberlik, kontrol ve denetim, raporlama ile önleyici-eğitici yaklaşımla inceleme ve soruşturma görevlerini **Bakanlık Maarif Müfettişleri** aracılığıyla yürütür; ayrıca eğitim müfettişlerinin koordinasyonunu sağlar.\n**Millî Eğitim Şûrası:** İlk kez **1939**'da toplanmıştır. Millî eğitimin en büyük **danışma kurulu**dur; Bakan tabii üyesi ve başkanıdır. Aldığı kararlar resmî/bağlayıcı olmayıp **tavsiye** niteliğindedir.",
+          "tablo": {
+            "basliklar": [
+              "Organ",
+              "Niteliği / Dayanak",
+              "Kritik Ayrıntı"
+            ],
+            "satirlar": [
+              [
+                "TTKB",
+                "Bilimsel danışma ve inceleme organı (4 bent)",
+                "Oluşum ve esaslar Cumhurbaşkanı yönetmeliğiyle düzenlenir."
+              ],
+              [
+                "Teftiş Kurulu",
+                "Denetim ve soruşturma kurulu (6 bent)",
+                "Bakanın emri/onayıyla çalışır; Bakan Yardımcıları bu kurula emir veremez."
+              ],
+              [
+                "Millî Eğitim Şûrası",
+                "En büyük danışma kurulu",
+                "İlk toplantı 1939; Bakan tabii üye ve başkan; kararlar tavsiye niteliğindedir."
+              ]
+            ]
+          },
+          "uyari": "Kaynaklarda eski mevzuat izleri görülebilir: KITAP s. 531 ve SB bazı sorularda TTKB için 'karar organı' ifadesini kullansa da 1 sayılı CBK metni (KITAP s. 533) 'bilimsel danışma ve inceleme organı' der. Ayrıca Teftiş Kurulu bendinde ç–d 'Bakanlık Maarif Müfettişleri', e bendi 'eğitim müfettişleri' unvanını kullanır."
+        },
+        {
+          "baslik": "Taşra, Yurt Dışı Teşkilatı ve Bakanlık Üst Yönetimi",
+          "metin": "Taşra teşkilatında **her ilde ve ilçede bir millî eğitim müdürlüğü** kurulur. İlçe MEM'ler görevlerini yürütürken **il millî eğitim müdürlüklerine karşı da sorumludur**. Sosyoekonomik gelişme, nüfus ve öğrenci sayısı gözetilerek farklı tip, statü ve yetkilerde kurulabilir; ayrı birimler açılabilir. İl MEM'lerde denetim ve soruşturma için **eğitim müfettişi** ve **eğitim müfettiş yardımcısı** istihdam edilebilir.\nYurt dışı teşkilatında; Türkiye'deki veya YÖK denkliği kabul edilen yurtdışındaki eğitim fakültelerinin ilgili bölümlerinden **lisans** düzeyinde mezun olup ilgili ülke vatandaşlığına veya **süresiz oturma ve çalışma iznine** sahip kişilerden **mahallînden sözleşmeli statüde** öğretmen olarak hizmet alınabilir.",
+          "tablo": {
+            "basliklar": [
+              "Makam / Kademe",
+              "Yetki ve Sorumluluk"
+            ],
+            "satirlar": [
+              [
+                "Bakan",
+                "Bakanlığın en üst amiri; merkez, taşra, yurt dışı ve bağlı/ilgili/ilişkili kuruluşları denetler; **Cumhurbaşkanına** karşı sorumludur."
+              ],
+              [
+                "Bakan Yardımcıları",
+                "Bakanın emrinde ve yardımcısı; **Bakanlık Teftiş Kurulu hariç** bakanlık kuruluşlarına emir verir; **Bakana** karşı sorumludur."
+              ],
+              [
+                "Bakan Müşavirliği",
+                "Bakanlıklarda sayısı **on beşi (15) geçmemek üzere** istihdam edilebilir."
+              ],
+              [
+                "Taşra (İl / İlçe MEM)",
+                "Doğrudan illerde ve ilçelerde eğitim hizmetlerini yürütür; ilçe MEM il MEM'e karşı da sorumludur."
+              ]
+            ]
+          }
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "1 sayılı CBK'ye göre bir derneğin öğrenciler için yurt açması ve kapatılmasıyla ilgili esasları belirleyip denetlemek hangi birimin görevidir; zorunlu eğitim dışındaki yaşam boyu öğrenme politikaları ise hangi birime aittir?",
+          "adimlar": [
+            "Öğrenci yurdu ve pansiyonlarının açılış, devir, nakil ve kapatılması **Özel Öğretim Kurumları Genel Müdürlüğü**nün görevidir.",
+            "Zorunlu eğitim dışında eğitim-öğretimi yaşam boyu yaygınlaştırma **Hayat Boyu Öğrenme Genel Müdürlüğü**ne aittir."
+          ],
+          "cevap": "Özel Öğretim Kurumları GM – Hayat Boyu Öğrenme GM"
+        },
+        {
+          "soru": "Bakanlık teşkilatında Bakan Yardımcılarının emir veremediği birim hangisidir ve bakanlıklarda en fazla kaç Bakan Müşaviri görevlendirilebilir?",
+          "adimlar": [
+            "1 sayılı CBK'ye göre Bakan Yardımcıları **Bakanlık Teftiş Kurulu hariç** bakanlık kuruluşlarına gereken emirleri verir.",
+            "Bakanlıklarda sayısı **on beşi (15) geçmemek üzere** Bakan Müşaviri istihdam edilebilir."
+          ],
+          "cevap": "Teftiş Kurulu Başkanlığı – En fazla 15"
+        }
+      ],
+      "ipuclari": [
+        "Sayı özeti: 1 sayılı CBK · MEB görevleri **10 bent** · hizmet birimleri **22** (17 GM + 2 kurul + 3 diğer) · TTKB **4 bent** · Teftiş Kurulu **6 bent** · ortak görevler **9 bent** · Bakan Müşaviri üst sınır **15**.",
+        "Hiyerarşi üçgeni: **Bakan → Cumhurbaşkanına**, **Bakan Yardımcısı → Bakana** (Teftiş Kurulu hariç emir yetkisi), **İlçe MEM → İl MEM'e de** karşı sorumlu.",
+        "İl/ilçe eğitim hizmetlerini **merkez değil taşra** yürütür; yurt dışındaki eğitim ataşelikleri ise **yurt dışı teşkilatı**dır."
+      ],
+      "yanilgilar": [
+        {
+          "id": "yuksekogretim-yetki-siniri",
+          "ad": "MEB'in yükseköğretim üzerindeki yetkisini abartma",
+          "neden": "'Millî Eğitim Bakanlığı' adından dolayı tüm üniversiteleri açma ve denetleme yetkisinin de MEB'e ait olduğu sanılır.",
+          "hatirlatma": "MEB yükseköğretim kurumları dışındaki kurumları açar, izin verir ve denetler; yükseköğretimin ise politika bütünlüğü içinde yürütülmesini sağlar.",
+          "ilgiliAdim": 0,
+          "karisanKavramlar": [
+            "meb-gorevleri"
+          ]
+        },
+        {
+          "id": "birim-gorev-karisikligi",
+          "ad": "Genel müdürlük ve başkanlık görevlerini karıştırma",
+          "neden": "Özellikle Özel Öğretim Kurumları, Hayat Boyu Öğrenme, TTKB ve YEĞİTEK görev alanları birbirine yakın görünür.",
+          "hatirlatma": "Yurt/pansiyon esasları Özel Öğretim Kurumları GM; zorunlu eğitim dışı yaygınlaştırma Hayat Boyu Öğrenme GM; denklik ilke kararı TTKB görevidir.",
+          "ilgiliAdim": 1,
+          "karisanKavramlar": [
+            "hizmet-birimleri",
+            "meb-gorevleri"
+          ]
+        },
+        {
+          "id": "kurul-sura-niteligi",
+          "ad": "TTKB, Şûra ve Teftiş Kurulu niteliklerini karıştırma",
+          "neden": "Üçü de danışma, inceleme veya üst kurul görünümünde olduğundan karar bağlayıcılığı karıştırılır.",
+          "hatirlatma": "Şûra kararları tavsiye niteliğindedir (resmî/bağlayıcı değildir). TTKB bilimsel danışma ve inceleme organıdır. Teftiş Kurulu Bakan emriyle denetim ve soruşturma yapar.",
+          "ilgiliAdim": 2,
+          "karisanKavramlar": [
+            "ttkb-ve-sura",
+            "teftis-kurulu"
+          ]
+        },
+        {
+          "id": "teskilat-kademe-hiyerarsi",
+          "ad": "Merkez, taşra, yurt dışı ve üst yönetim yetkilerini karıştırma",
+          "neden": "Bakan yardımcısının her birime emir verebileceği ya da merkezin il-ilçede doğrudan hizmet yürüttüğü sanılır.",
+          "hatirlatma": "Bakan yardımcıları Teftiş Kurulu hariç emir verir. Bakan Müşaviri en fazla 15'tir. İl ve ilçede hizmeti taşra teşkilatı yürütür; yurt dışı temsilcilikler yurt dışı teşkilatıdır.",
+          "ilgiliAdim": 3,
+          "karisanKavramlar": [
+            "tasra-yurtdisi-yonetim",
+            "teftis-kurulu"
+          ]
+        }
+      ],
+      "sorular": [
+        {
+          "id": "tmes2-al-1",
+          "rol": "alistirma",
+          "altKavram": "tasra-yurtdisi-yonetim",
+          "soru": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre bakanlıklarda istihdam edilebilecek Bakan Müşaviri sayısı en fazla kaçtır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 536,
+            "pdfSayfa": 520
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false
+          },
+          "secenekler": [
+            {
+              "metin": "10",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "12",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "15"
+            },
+            {
+              "metin": "20",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "25",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1 sayılı CBK'ye göre bakanlıklarda sayısı **on beşi (15) geçmemek üzere** Bakan Müşaviri istihdam edilebilir."
+          ]
+        },
+        {
+          "id": "tmes2-al-2",
+          "rol": "alistirma",
+          "altKavram": "tasra-yurtdisi-yonetim",
+          "soru": "1 sayılı CBK'ye göre MEB yurt dışı teşkilatında mahallînden sözleşmeli statüde öğretmen olarak hizmet alınacaklarda aşağıdakilerden hangisi aranan koşullardan biridir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 535,
+            "pdfSayfa": 519
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false
+          },
+          "secenekler": [
+            {
+              "metin": "En az yüksek lisans mezunu olmak",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "İlgili ülke vatandaşlığına veya süresiz oturma ve çalışma iznine sahip olmak"
+            },
+            {
+              "metin": "Türkiye'de en az beş yıl öğretmenlik yapmış olmak",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Yabancı dil sınavından belirli bir taban puan almak",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Millî Eğitim Akademisinden mezun olmak",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İlgili hükümde, eğitim fakültelerinin ilgili bölümlerinden **lisans** düzeyinde mezun olup **ilgili ülke vatandaşlığına veya süresiz oturma ve çalışma iznine** sahip olanlardan mahallînden sözleşmeli öğretmen olarak hizmet alınabileceği belirtilir."
+          ]
+        },
+        {
+          "id": "tmes2-al-3",
+          "rol": "alistirma",
+          "altKavram": "meb-gorevleri",
+          "soru": "Aşağıdakilerden hangisi 1 sayılı CBK'ye göre Millî Eğitim Bakanlığının görevleri arasında **yer almaz**?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 2,
+            "basiliSayfa": 532,
+            "pdfSayfa": 516
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 532 cevabı (C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Her kademe için ulusal politika ve strateji belirleme çalışmaları yapmak",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Kız öğrencilerin, engellilerin ve özel ilgi bekleyenlerin eğitime katılımını yaygınlaştırmak",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Yükseköğretim kurumları dâhil eğitim-öğretim kurumlarını açmak, izin vermek ve denetlemek"
+            },
+            {
+              "metin": "Özel yetenek sahibi bireylere yönelik özel eğitim ve öğretim programları tasarlamak",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Yurtdışındaki Türk vatandaşlarının eğitim ihtiyaçları için ilgili kurumlarla iş birliği yapmak",
+              "yanilgi": "birim-gorev-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "MEB **yükseköğretim kurumları dışındaki** eğitim ve öğretim kurumlarını açar, açılmasına izin verir ve denetler.",
+            "Yükseköğretim kurumlarını açmak ve denetlemek MEB'in görevleri arasında sayılmaz."
+          ]
+        },
+        {
+          "id": "tmes2-kt-1",
+          "rol": "konuTesti",
+          "altKavram": "hizmet-birimleri",
+          "soru": "1 sayılı CBK'ye göre her kademedeki öğrencilere yönelik dernek, vakıf ve gerçek/tüzel kişilerce açılan yurt, pansiyon ve benzeri kurumların açılış, devir, nakil ve kapatılmasına ilişkin esasları belirleyip denetlemek hangi birimin görevidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 3,
+            "basiliSayfa": 534,
+            "pdfSayfa": 518
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 534 cevabı (A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Özel Öğretim Kurumları Genel Müdürlüğü"
+            },
+            {
+              "metin": "Hayat Boyu Öğrenme Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Personel Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Teftiş Kurulu Başkanlığı",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Öğrenci yurtları, pansiyonlar ve benzeri kurumların açılma, devir, nakil ve kapatılma esasları **Özel Öğretim Kurumları Genel Müdürlüğü**nün görev alanındadır."
+          ]
+        },
+        {
+          "id": "tmes2-kt-2",
+          "rol": "konuTesti",
+          "altKavram": "tasra-yurtdisi-yonetim",
+          "soru": "1 sayılı CBK'ye göre Bakanlık teşkilatı hakkında aşağıdakilerden hangisi **yanlıştır**?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 4,
+            "basiliSayfa": 536,
+            "pdfSayfa": 520
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 536 cevabı (E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Bakanlık merkez, taşra ve yurt dışı teşkilatından oluşur.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Bakan, icraattan ve emri altındakilerin işlemlerinden Cumhurbaşkanına karşı sorumludur.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Bakanlıkta sayısı on beşi geçmemek üzere Bakan Müşaviri istihdam edilebilir.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Bakan yardımcıları bakanın emrinde olup hizmetleri mevzuat ve hedeflere uygun yürütür.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Bakan yardımcılarının bakanlık kuruluşlarının tamamına emir verme yetkisi vardır."
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "1 sayılı CBK'ye göre Bakan yardımcıları **Bakanlık Teftiş Kurulu hariç** bakanlık kuruluşlarına emir verme ve uygulanmasını gözetme yetkisine sahiptir."
+          ]
+        },
+        {
+          "id": "tmes2-kt-3",
+          "rol": "konuTesti",
+          "altKavram": "hizmet-birimleri",
+          "soru": "1 sayılı CBK'ye göre zorunlu eğitim dışında eğitim ve öğretimi hayat boyu devam edecek şekilde yaygınlaştırmak için çalışmalar yapmak, uygulamak, izlemek ve değerlendirmek hangi birimin görevidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 7,
+            "basiliSayfa": 542,
+            "pdfSayfa": 526
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (7-A) ile uyumlu. Not: KITAP'ta B ve E seçenekleri mükerrer basılmış olduğundan çeldiriciler tekilleştirildi."
+          },
+          "secenekler": [
+            {
+              "metin": "Hayat Boyu Öğrenme Genel Müdürlüğü"
+            },
+            {
+              "metin": "Özel Öğretim Kurumları Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Strateji Geliştirme Başkanlığı",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Talim ve Terbiye Kurulu Başkanlığı",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Temel Eğitim Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Zorunlu eğitim dışında yaşam boyu öğrenmeyi yaygınlaştırma görevi **Hayat Boyu Öğrenme Genel Müdürlüğü**ne aittir."
+          ]
+        },
+        {
+          "id": "tmes2-kt-4",
+          "rol": "konuTesti",
+          "altKavram": "ttkb-ve-sura",
+          "soru": "1 sayılı CBK'ye göre Millî Eğitim Bakanlığının \"bilimsel danışma ve inceleme organı\" aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 8,
+            "basiliSayfa": 542,
+            "pdfSayfa": 526
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (8-C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Strateji Geliştirme Başkanlığı",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Hukuk Hizmetleri Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Talim ve Terbiye Kurulu Başkanlığı"
+            },
+            {
+              "metin": "Destek Hizmetleri Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Basın ve Halkla İlişkiler Müşavirliği",
+              "yanilgi": "birim-gorev-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1 sayılı CBK açıkça **Talim ve Terbiye Kurulu Başkanlığı**nı Bakanlığın bilimsel danışma ve inceleme organı olarak tanımlar."
+          ]
+        },
+        {
+          "id": "tmes2-kt-5",
+          "rol": "konuTesti",
+          "altKavram": "meb-gorevleri",
+          "soru": "Eğitim sistemini yeniliklere açık, dinamik, ekonomik ve toplumsal gelişimin gerekleriyle uyumlu biçimde güncel teknik ve modeller ışığında tasarlamak ve geliştirmek görevi, 1 sayılı CBK'de aşağıdakilerden hangisine verilmiştir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 9,
+            "basiliSayfa": 542,
+            "pdfSayfa": 526
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 542 cevap anahtarı (9-B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim ve Öğretim Politikaları Kurulu",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Millî Eğitim Bakanlığı"
+            },
+            {
+              "metin": "Bilim, Teknoloji ve Yenilik Politikaları Kurulu",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Talim ve Terbiye Kurulu Başkanlığı",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Bu ifade 1 sayılı CBK'de doğrudan **Millî Eğitim Bakanlığı**nın genel görevleri arasında yer alır."
+          ]
+        },
+        {
+          "id": "tmes2-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "ttkb-ve-sura",
+          "soru": "Aşağıdakilerden hangisi Talim ve Terbiye Kurulu Başkanlığının görevleri arasında **yer almaz**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 4,
+            "basiliSayfa": 46,
+            "pdfSayfa": 44
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 4.E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Program ve kitapların hazırlanmasında üniversiteler, STK ve diğer kurumlarla iş birliği yapmak",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Yurt içi ve yurt dışı eğitim hareketlerini ulusal ve uluslararası gelişmelerle izlemek",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Özel ihtisas gerektiren alanlarda araştırma ve geliştirme için ihtisas komisyonları kurmak",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Öğretmenliğe atanacakların alanlarına göre kaynak yükseköğretim programları için çalışma yapmak",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Zorunlu eğitim dışında eğitim-öğretimi yaygınlaştıracak politikalar oluşturup uygulamak"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Zorunlu eğitim dışında eğitim-öğretimi yaşam boyu yaygınlaştırmak TTKB'nin değil **Hayat Boyu Öğrenme Genel Müdürlüğü**nün görevidir."
+          ]
+        },
+        {
+          "id": "tmes2-kt-7",
+          "rol": "konuTesti",
+          "altKavram": "ttkb-ve-sura",
+          "soru": "Millî Eğitim Şûraları ile ilgili aşağıdakilerden hangisi **doğru değildir**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T2",
+            "soruNo": 3,
+            "basiliSayfa": 49,
+            "pdfSayfa": 47
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T2 3.D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Millî Eğitim Bakanlığının danışma organı niteliğindedir.",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Bakan, Şûranın tabii üyesi ve başkanıdır.",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "İlk Millî Eğitim Şûrası 1939 yılında toplanmıştır.",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Alınan kararlar resmî ve bağlayıcı nitelik taşır."
+            },
+            {
+              "metin": "Türk millî eğitim sistemini geliştirmek amacıyla toplanır.",
+              "yanilgi": "kurul-sura-niteligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Millî Eğitim Şûrası bir danışma kuruludur; burada alınan kararlar resmî ve bağlayıcı değil **tavsiye** niteliğindedir."
+          ]
+        },
+        {
+          "id": "tmes2-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "tasra-yurtdisi-yonetim",
+          "soru": "Aşağıdakilerden hangisi Millî Eğitim Bakanlığının taşra teşkilatına örnek gösterilebilir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T2",
+            "soruNo": 7,
+            "basiliSayfa": 50,
+            "pdfSayfa": 48
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T2 7.A) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Denizli İl Millî Eğitim Müdürlüğü"
+            },
+            {
+              "metin": "Teftiş Kurulu Başkanlığı",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Din Öğretimi Genel Müdürlüğü",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Münih Eğitim Ataşeliği",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Talim ve Terbiye Kurulu Başkanlığı",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İl ve ilçe millî eğitim müdürlükleri **taşra teşkilatı**na girer.",
+            "Teftiş Kurulu, Din Öğretimi GM ve TTKB merkez; Münih Eğitim Ataşeliği ise yurt dışı teşkilatı birimidir."
           ]
         }
       ]
@@ -30572,6 +40656,2475 @@ window.AGS_KOC_EB_DATA = {
           "dogru": 0,
           "cozum": [
             "Kitap s. 519'da açıkça belirtildiği gibi zimmet bir yolsuzluktur ve rüşvetten farkı **bir alıcı ve vericinin olmaması**dır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ut-turk-milli-egitim-sistemi",
+      "dersId": "turk-milli-egitim-sistemi",
+      "ad": "Türk Millî Eğitim Sistemi — Ünite Sonu Testi",
+      "aciklama": "Türk millî eğitim sisteminin kademeleri, temel ilkeleri, örgün-yaygın-informal ayrımı ile 1 sayılı CBK kapsamında merkez, taşra ve yurt dışı teşkilatını ölçen 12 soruluk karma test.",
+      "sorular": [
+        {
+          "id": "ut-tmes-1",
+          "konuId": "tmes-yapisi-ve-orgutlenme",
+          "altKavram": "genel-ve-kademe-amaclari",
+          "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre aşağıdakilerden hangisi okul öncesi eğitiminin amaç ve görevleri arasında **yer almaz**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 9,
+            "basiliSayfa": 47,
+            "pdfSayfa": 45
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 9.B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Çocukların beden, zihin ve duygu gelişimi ile iyi alışkanlıklar kazanmasını sağlamak",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Her Türk çocuğuna iyi bir vatandaş olmak için gereken temel bilgi, beceri ve davranışları kazandırmak"
+            },
+            {
+              "metin": "Çocukları ilköğretime hazırlamak",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı oluşturmak",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Türkçeyi doğru ve güzel konuşmalarını sağlamak",
+              "yanilgi": "kademe-amaci-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İyi bir vatandaş olmak için gerekli temel bilgi, beceri, davranış ve alışkanlıkları kazandırmak okul öncesinin değil **ilköğretim**in amaç ve görevleri arasındadır."
+          ]
+        },
+        {
+          "id": "ut-tmes-2",
+          "konuId": "tmes-yapisi-ve-orgutlenme",
+          "altKavram": "genel-ve-kademe-amaclari",
+          "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi yükseköğretimin amaç ve görevleri arasında **yer almaz**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 10,
+            "basiliSayfa": 48,
+            "pdfSayfa": 46
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 10.D) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencileri ilgi ve yetenekleri ölçüsünde ülkenin yüksek düzey insan gücü ihtiyacına göre yetiştirmek",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Bilimsel, teknik ve kültürel sorunları çözmek için derinlemesine araştırma yapmak",
+              "yanilgi": "kademe-amaci-karisikligi"
+            },
+            {
+              "metin": "Bilim verilerini söz ve yazıyla halka yayarak yaygın eğitim hizmetinde bulunmak",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Tüm öğrencilere asgari ortak genel kültür vererek kişi ve toplum sorunlarını tanıma bilinci kazandırmak"
+            },
+            {
+              "metin": "Araştırma sonuçlarını ve bilim ile tekniğin ilerlemesini gösteren yayınlar yapmak",
+              "yanilgi": "kademe-amaci-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bütün öğrencilere asgari ortak genel kültür vermek suretiyle kalkınma bilinci kazandırmak **ortaöğretim**in amaç ve görevidir."
+          ]
+        },
+        {
+          "id": "ut-tmes-3",
+          "konuId": "tmes-yapisi-ve-orgutlenme",
+          "altKavram": "orgun-yaygin-egitim",
+          "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi yaygın eğitimin amaç ve görevleri arasında **yer almaz**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 12,
+            "basiliSayfa": 48,
+            "pdfSayfa": 46
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 12.E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Çeşitli mesleklerde çalışanlara mesleki gelişim bilgi ve becerisi kazandırmak",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Okuma-yazma öğretmek ve eksik eğitimleri tamamlamak için sürekli imkân hazırlamak",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Toplu yaşama, dayanışma ve birlikte çalışma alışkanlıkları kazandırmak",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Boş zamanları verimli değerlendirme alışkanlıkları kazandırmak",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Kamuoyunu aydınlatıcı bilim verilerini söz ve yazıyla halka yaymak ve yaygın eğitim hizmetinde bulunmak"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Bilim verilerini söz ve yazıyla halka yaymak ifadesi 1739 sayılı Kanun'da yaygın eğitimin değil **yükseköğretim**in amaç ve görevleri arasında yer alır."
+          ]
+        },
+        {
+          "id": "ut-tmes-4",
+          "konuId": "tmes-yapisi-ve-orgutlenme",
+          "altKavram": "temel-ilkeler",
+          "siralamaSabit": true,
+          "soru": "I. Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı olmaksızın herkese açıktır.\nII. Hazırlık sınıfları konulabilir; başarı ölçümünde rehberlik ve objektif ölçme-değerlendirme yöntemleri kullanılır.\nIII. İlköğretimden sonraki kurumlardan vatandaşlar ilgi ve yetenekleri ölçüsünde yararlanır.\nIV. Maddi imkândan yoksun başarılı öğrencilere burs, kredi ve parasız yatılılık sağlanır; özel eğitim ve korunmaya muhtaç çocuklara özel tedbir alınır.\nYukarıdaki öncüllerde aşağıdaki temel ilkelerden hangisinin açıklaması **verilmemiştir**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 5,
+            "basiliSayfa": 47,
+            "pdfSayfa": 45
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 5.B) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Süreklilik"
+            },
+            {
+              "metin": "Yöneltme",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgi": "ilke-kavram-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İlk öncül genellik ve eşitliği, ikinci öncül yöneltmeyi, üçüncü öncül eğitim hakkını ve dördüncü öncül fırsat ve imkân eşitliğini açıklar.",
+            "Yaşam boyu eğitimi ifade eden **süreklilik** ilkesine dair bir açıklama verilmemiştir."
+          ]
+        },
+        {
+          "id": "ut-tmes-5",
+          "konuId": "tmes-yapisi-ve-orgutlenme",
+          "altKavram": "temel-ilkeler",
+          "soru": "Aşağıdakilerden hangisi **planlılık** ilkesiyle ilgili bir durum **değildir**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 6,
+            "basiliSayfa": 47,
+            "pdfSayfa": 45
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 6.E) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "İnsan gücü ile istihdam ilişkilerinin dikkate alınması",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Meslek kademeleri ile unvan, yetki ve sorumlulukların kanunla tespiti",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Kurumların yer, personel, bina, araç ve kapasite standartlarının önceden belirlenmesi",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Sanayileşme ve tarımda modernleşme için mesleki ve teknik eğitime ağırlık verilmesi",
+              "yanilgi": "ilke-kavram-karisikligi"
+            },
+            {
+              "metin": "Bireylerin genel ve mesleki eğitimlerinin hayat boyunca devam etmesi"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Eğitimin hayat boyunca devam etmesi planlılık değil **süreklilik** ilkesinin gereğidir."
+          ]
+        },
+        {
+          "id": "ut-tmes-6",
+          "konuId": "tmes-yapisi-ve-orgutlenme",
+          "altKavram": "orgun-yaygin-egitim",
+          "soru": "Aşağıdaki durumlardan hangisinde **informal** eğitimden söz edilebilir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T2",
+            "soruNo": 4,
+            "basiliSayfa": 49,
+            "pdfSayfa": 47
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T2 4.C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Halk eğitim merkezindeki dikiş-nakış kursuna katılmak",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Öğretmenden çarpım tablosunu öğrenmek",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Babaanneden geleneksel tarhana yapımını öğrenmek"
+            },
+            {
+              "metin": "Banka personelinin görevde yükselme seminerine katılması",
+              "yanilgi": "orgun-yaygin-siniri"
+            },
+            {
+              "metin": "Sürücü kursuna giderek araç kullanmayı öğrenmek",
+              "yanilgi": "orgun-yaygin-siniri"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Okul, halk eğitim, hizmet içi seminer ve sürücü kursu planlı olduğu için formal eğitimdir.",
+            "Aile içinde kendiliğinden gerçekleşen öğrenme **informal eğitim** örneğidir."
+          ]
+        },
+        {
+          "id": "ut-tmes-7",
+          "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+          "altKavram": "meb-gorevleri",
+          "soru": "Millî Eğitim Bakanlığının görevleri dikkate alındığında aşağıdakilerden hangisi **yanlıştır**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 2,
+            "basiliSayfa": 46,
+            "pdfSayfa": 44
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 2.C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Yurt dışında yaşayan Türk vatandaşlarının eğitim sorunlarına yönelik iş birliği yapmak",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Askerî ortaöğretim kurumlarının program ve denklik süreçlerinde iş birliğinde bulunmak",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Yükseköğretim kurumları da dâhil olmak üzere eğitim kurumlarını açmak, izin vermek ve denetlemek"
+            },
+            {
+              "metin": "Özel yetenekli bireyler için özel eğitim ve öğretim programları tasarlayıp koordine etmek",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Her kademe için ulusal politika ve strateji belirlemek, uygulamak ve denetlemek",
+              "yanilgi": "birim-gorev-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1 sayılı CBK'ye göre MEB, **yükseköğretim kurumları dışındaki** eğitim ve öğretim kurumlarını açar, izin verir ve denetler."
+          ]
+        },
+        {
+          "id": "ut-tmes-8",
+          "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+          "altKavram": "hizmet-birimleri",
+          "siralamaSabit": true,
+          "soru": "• Zorunlu eğitim dışında eğitim-öğretimi yaygınlaştıracak politikalar oluşturmak ve uygulamak.\n• Örgün eğitime girmemiş veya ayrılmış vatandaşlara yaygın eğitim yoluyla genel ve mesleki-teknik eğitim vermek.\n• Yaygın eğitim programlarını ve ders araç-gereçlerini hazırlatıp Talim ve Terbiye Kuruluna sunmak.\nYukarıdaki görevler aşağıdaki MEB birimlerinden hangisine aittir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T1",
+            "soruNo": 3,
+            "basiliSayfa": 46,
+            "pdfSayfa": 44
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T1 3.C) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Talim ve Terbiye Kurulu Başkanlığı",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Hayat Boyu Öğrenme Genel Müdürlüğü"
+            },
+            {
+              "metin": "Temel Eğitim Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            },
+            {
+              "metin": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü",
+              "yanilgi": "birim-gorev-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Zorunlu eğitim dışındaki yaygın eğitim ve hayat boyu öğrenme politika ve programları **Hayat Boyu Öğrenme Genel Müdürlüğü**nün görev alanıdır."
+          ]
+        },
+        {
+          "id": "ut-tmes-9",
+          "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+          "altKavram": "tasra-yurtdisi-yonetim",
+          "soru": "Millî Eğitim Bakanlığının merkez teşkilatı hakkında aşağıdakilerden hangisi **yanlıştır**?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "TMES T2",
+            "soruNo": 8,
+            "basiliSayfa": 50,
+            "pdfSayfa": 48
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB PDF 107 cevap anahtarı (T2 8.C) ile uyumlu. Çeldiriciler 1 sayılı CBK diline uygun sadeleştirildi."
+          },
+          "secenekler": [
+            {
+              "metin": "1 sayılı CBK'de merkez teşkilatında toplam 22 hizmet birimi sayılmıştır.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Talim ve Terbiye Kurulu Başkanlığı merkez teşkilatında yer alır.",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Merkez teşkilatındaki birimler doğrudan illerde ve ilçelerde eğitim hizmetlerini yürütür."
+            },
+            {
+              "metin": "Merkez teşkilatı eğitim politikalarının belirlenmesi ve koordinasyonunu sağlar.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Bakanlık merkez birimleri aracılığıyla politikalarını oluşturur ve yürütür.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İllerde ve ilçelerde eğitim hizmetlerini doğrudan yürüten yapı merkez teşkilatı değil, il ve ilçe millî eğitim müdürlüklerinden oluşan **taşra teşkilatı**dır."
+          ]
+        },
+        {
+          "id": "ut-tmes-10",
+          "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+          "altKavram": "ttkb-ve-sura",
+          "soru": "1 sayılı CBK'ye göre Talim ve Terbiye Kurulu Başkanlığının oluşumu, çalışma usul ve esasları ile diğer hususlar aşağıdakilerden hangisiyle düzenlenir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 533,
+            "pdfSayfa": 517
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false
+          },
+          "secenekler": [
+            {
+              "metin": "Millî Eğitim Şûrası kararıyla",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Bakanlık genelgesiyle",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Cumhurbaşkanı tarafından çıkarılan yönetmelikle"
+            },
+            {
+              "metin": "YÖK kararıyla",
+              "yanilgi": "yuksekogretim-yetki-siniri"
+            },
+            {
+              "metin": "İl millî eğitim müdürlüklerinin ortak yönergesiyle",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1 sayılı CBK'de Talim ve Terbiye Kurulu Başkanlığının oluşumu, çalışma usul ve esasları ile diğer hususların **Cumhurbaşkanı tarafından çıkarılan yönetmelikle** düzenleneceği hükme bağlanmıştır."
+          ]
+        },
+        {
+          "id": "ut-tmes-11",
+          "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+          "altKavram": "teftis-kurulu",
+          "soru": "1 sayılı CBK'ye göre Teftiş Kurulu Başkanlığı, görev kapsamındaki denetim, inceleme ve soruşturma işlerini kimin emri/onayı üzerine ve kimler aracılığıyla yürütür?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 534,
+            "pdfSayfa": 518
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false
+          },
+          "secenekler": [
+            {
+              "metin": "Bakan yardımcısının emri — ilçe şube müdürleri",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Bakanın emri veya onayı — Bakanlık Maarif Müfettişleri"
+            },
+            {
+              "metin": "Şûra başkanının onayı — okul müdürleri",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "TTKB başkanının emri — ihtisas komisyonları",
+              "yanilgi": "kurul-sura-niteligi"
+            },
+            {
+              "metin": "Valinin onayı — eğitim müfettiş yardımcıları",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Teftiş Kurulu Başkanlığı **Bakanın emri veya onayı** üzerine çalışır ve denetim, inceleme ve soruşturma hizmetlerini **Bakanlık Maarif Müfettişleri** aracılığıyla yürütür."
+          ]
+        },
+        {
+          "id": "ut-tmes-12",
+          "konuId": "tmes-merkez-tasra-yurtdisi-teskilat",
+          "altKavram": "tasra-yurtdisi-yonetim",
+          "soru": "1 sayılı CBK'de taşra teşkilatı ile ilgili aşağıdakilerden hangisi **doğrudur**?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 535,
+            "pdfSayfa": 519
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false
+          },
+          "secenekler": [
+            {
+              "metin": "İlçe millî eğitim müdürlükleri yalnızca Bakanlığa bağlı olup il müdürlüğüne karşı sorumlu değildir.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Tüm il ve ilçelerdeki müdürlükler nüfusa bakılmaksızın aynı tip ve statüde kurulmak zorundadır.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "İl millî eğitim müdürlüklerinde rehberlik, denetim ve soruşturma için eğitim müfettişi ve yardımcısı istihdam edilebilir."
+            },
+            {
+              "metin": "Taşra teşkilatında yalnızca illerde müdürlük kurulur; ilçelerde kurulmaz.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            },
+            {
+              "metin": "Taşra birimleri doğrudan yurt dışı teşkilatına bağlı çalışır.",
+              "yanilgi": "teskilat-kademe-hiyerarsi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1 sayılı CBK'ye göre her il ve ilçede bir millî eğitim müdürlüğü kurulur; ilçe MEM'ler il MEM'lere karşı da sorumludur; nüfus ve gelişme durumuna göre farklı tip/statülerde kurulabilir.",
+            "İl millî eğitim müdürlüklerinde rehberlik, işbaşında yetiştirme, denetim, değerlendirme, inceleme, araştırma ve soruşturma hizmetleri için **eğitim müfettişi ve eğitim müfettiş yardımcısı** istihdam edilebilir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ut-tc-anayasasi",
+      "dersId": "tc-anayasasi",
+      "ad": "T.C. Anayasası — Ünite Sonu Testi",
+      "aciklama": "Genel esaslar, temel hak ve ödevler, yasama (TBMM), yürütme (Cumhurbaşkanı–MGK–OHAL–idare), yargı, yüksek mahkemeler ve mali hükümlerden derlenmiş 12 soruluk karma test.",
+      "sorular": [
+        {
+          "id": "ut-any-1",
+          "konuId": "any-genel-esaslar-ve-temel-haklar",
+          "altKavram": "genel-esaslar",
+          "soru": "1982 Anayasası'ndaki 'Hiçbir kimse veya organ kaynağını Anayasa'dan almayan bir Devlet yetkisini kullanamaz.' hükmü hangi genel esasla ilgilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 546,
+            "pdfSayfa": 529
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 546 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Devletin temel amaç ve görevleri",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "Cumhuriyetin nitelikleri",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "Kanun önünde eşitlik",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "Egemenlik"
+            },
+            {
+              "metin": "Anayasanın bağlayıcılığı",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Egemenlik kayıtsız şartsız milletindir; yetkili organlar eliyle kullanılır ve hiçbir kişi veya organ kaynağını Anayasa'dan almayan bir devlet yetkisi kullanamaz."
+          ]
+        },
+        {
+          "id": "ut-any-2",
+          "konuId": "any-genel-esaslar-ve-temel-haklar",
+          "altKavram": "siyasi-haklar",
+          "soru": "Bir seçmenin milletvekili seçimlerinde oy kullanabilmesi için en az kaç yaşını doldurmuş olması gerekir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Anayasa KT",
+            "soruNo": 17,
+            "basiliSayfa": 573,
+            "pdfSayfa": 556
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 573 anahtarı ve s. 554 anlatımıyla uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "30",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "25",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "20",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            },
+            {
+              "metin": "18"
+            },
+            {
+              "metin": "15",
+              "yanilgi": "sure-ve-yas-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Oy kullanma ve halkoylamasına katılma yaşı **18**'dir; siyasi parti üyeliği için de 18 yaş aranır."
+          ]
+        },
+        {
+          "id": "ut-any-3",
+          "konuId": "any-genel-esaslar-ve-temel-haklar",
+          "altKavram": "sosyal-ekonomik-haklar",
+          "soru": "Sendika kurma hakkı ile konut hakkı 1982 Anayasası'nda hangi bölümde birlikte yer alır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 556,
+            "pdfSayfa": 539
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 556 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Genel esaslar",
+              "yanilgi": "tarih-ve-yapi-karisikligi"
+            },
+            {
+              "metin": "Kişinin hakları ve ödevleri",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Sosyal ve ekonomik haklar ve ödevler"
+            },
+            {
+              "metin": "Siyasi haklar ve ödevler",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            },
+            {
+              "metin": "Temel haklar genel hükümleri",
+              "yanilgi": "hak-kategorisi-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Konut dokunulmazlığı kişi hakkı iken **konut hakkı** ve **sendika kurma hakkı** sosyal ve ekonomik haklar ve ödevler bölümündedir."
+          ]
+        },
+        {
+          "id": "ut-any-4",
+          "konuId": "any-yasama-tbmm",
+          "altKavram": "ara-secim",
+          "soru": "Seçim kanunlarında yapılan değişiklikler, yürürlüğe girdiği tarihten itibaren kaç yıl içinde yapılacak seçimlerde uygulanmaz?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 557,
+            "pdfSayfa": 540
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 557 örnek soru çözümü (1 yıl) ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "4",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "3",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "2",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "1"
+            },
+            {
+              "metin": "6 ay",
+              "yanilgi": "yasama-sure-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Seçim kanunu değişiklikleri yürürlüğe girdiği tarihten başlayarak **1 yıl** içinde yapılacak seçimlerde uygulanamaz."
+          ]
+        },
+        {
+          "id": "ut-any-5",
+          "konuId": "any-yasama-tbmm",
+          "altKavram": "tbmm-gorev-yetki",
+          "soru": "1982 Anayasası'na göre aşağıdakilerden hangisi TBMM'nin görev ve yetkilerinden biri değildir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Örnek Soru",
+            "basiliSayfa": 558,
+            "pdfSayfa": 541
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP s. 558 örnek soru çözümü ile uyumlu."
+          },
+          "secenekler": [
+            {
+              "metin": "Milletlerarası andlaşmaların onaylanmasını uygun bulmak",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Özel af ilanına karar vermek",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Para basılmasına karar vermek",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Savaş ilanına karar vermek",
+              "yanilgi": "tbmm-cb-yetki-karisikligi"
+            },
+            {
+              "metin": "Kanun hükmünde kararname çıkarmak"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Andlaşmayı uygun bulma, 3/5 çoğunlukla af, para basma ve savaş ilanı TBMM'nin görevidir; **kanun hükmünde kararname çıkarmak** görevleri arasında yer almaz."
+          ]
+        },
+        {
+          "id": "ut-any-6",
+          "konuId": "any-yasama-tbmm",
+          "altKavram": "denetim-yollari",
+          "soru": "Milletvekillerinin Cumhurbaşkanı yardımcıları ve bakanlara yönelttiği yazılı sorular en geç kaç gün içinde cevaplandırılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 560,
+            "pdfSayfa": 543
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 560 tablosuyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "5",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "7",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "10",
+              "yanilgi": "yasama-sure-karisikligi"
+            },
+            {
+              "metin": "15"
+            },
+            {
+              "metin": "30",
+              "yanilgi": "yasama-sure-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Yazılı soru, CB yardımcıları ve bakanlara yazılı olarak en geç **15 gün** içinde cevaplanmak üzere yöneltilir."
+          ]
+        },
+        {
+          "id": "ut-any-7",
+          "konuId": "any-yurutme-cumhurbaskani-idare",
+          "altKavram": "ohal-yonetimi",
+          "soru": "Cumhurbaşkanının olağanüstü hâl ilan süresi en çok ne kadardır ve TBMM her defasında en fazla ne kadar uzatabilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 564,
+            "pdfSayfa": 547
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 564 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "6 ay – 4 ay"
+            },
+            {
+              "metin": "6 ay – 6 ay",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "4 ay – 3 ay",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "3 ay – 3 ay",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            },
+            {
+              "metin": "1 yıl – 6 ay",
+              "yanilgi": "cbk-mgk-ohal-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Cumhurbaşkanı en fazla **6 ay** için OHAL ilan eder; TBMM her defasında en fazla **4 ay** uzatabilir (savaşta 4 ay sınırı aranmaz). OHAL CBK'ları 3 ayda karara bağlanır."
+          ]
+        },
+        {
+          "id": "ut-any-8",
+          "konuId": "any-yurutme-cumhurbaskani-idare",
+          "altKavram": "cb-ceza-sorumlulugu",
+          "soru": "Cumhurbaşkanı hakkında soruşturma açılmasına karar verilebilmesi ve Yüce Divana sevk edilebilmesi için TBMM üye tamsayısının gizli oyla aranan çoğunlukları sırasıyla hangileridir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 562,
+            "pdfSayfa": 545
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 562 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Salt çoğunluk – 3/5",
+              "yanilgi": "cb-ceza-sure-karisikligi"
+            },
+            {
+              "metin": "3/5 – 2/3"
+            },
+            {
+              "metin": "2/3 – 3/5",
+              "yanilgi": "cb-ceza-sure-karisikligi"
+            },
+            {
+              "metin": "1/5 – 2/3",
+              "yanilgi": "cb-ceza-sure-karisikligi"
+            },
+            {
+              "metin": "Salt çoğunluk – 2/3",
+              "yanilgi": "cb-ceza-sure-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Önerge salt çoğunlukla verilir; soruşturma açılması **3/5**, Yüce Divana sevk ise **2/3** gizli oyla kararlaştırılır."
+          ]
+        },
+        {
+          "id": "ut-any-9",
+          "konuId": "any-yurutme-cumhurbaskani-idare",
+          "altKavram": "idare-ve-mahalli",
+          "soru": "Görevleriyle ilgili bir suç sebebiyle haklarında soruşturma veya kovuşturma açılan mahalli idare organları veya üyelerini kesin hükme kadar geçici olarak görevden uzaklaştırmaya kim yetkilidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 565,
+            "pdfSayfa": 548
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 565 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Cumhurbaşkanı",
+              "yanilgi": "ddk-idare-hatasi"
+            },
+            {
+              "metin": "İçişleri Bakanı"
+            },
+            {
+              "metin": "Danıştay",
+              "yanilgi": "ddk-idare-hatasi"
+            },
+            {
+              "metin": "Vali",
+              "yanilgi": "ddk-idare-hatasi"
+            },
+            {
+              "metin": "TBMM Başkanı",
+              "yanilgi": "ddk-idare-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Geçici tedbir olarak kesin hükme kadar uzaklaştırma yetkisi **İçişleri Bakanına** aittir; birlik kurma izni ise Cumhurbaşkanındadır."
+          ]
+        },
+        {
+          "id": "ut-any-10",
+          "konuId": "any-yargi-ve-anayasa-degisikligi",
+          "altKavram": "aym-yapi-uyelik",
+          "soru": "Anayasa Mahkemesi üyeliğine seçilme yaşı, görev süresi ve emeklilik yaşı sırasıyla hangileridir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 566,
+            "pdfSayfa": 549
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 566 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "40 – 12 – 65",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "45 – 12 – 65"
+            },
+            {
+              "metin": "45 – 9 – 65",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "45 – 12 – 67",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            },
+            {
+              "metin": "50 – 10 – 65",
+              "yanilgi": "aym-uyelik-sure-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "AYM üyeleri **45 yaşını** doldurmuş kişiler arasından **12 yıl** için seçilir ve **65 yaşını** doldurunca emekliye ayrılır."
+          ]
+        },
+        {
+          "id": "ut-any-11",
+          "konuId": "any-yargi-ve-anayasa-degisikligi",
+          "altKavram": "hsk-ve-sayistay",
+          "soru": "Sayıştay kesin hükümleri hakkında, yazılı bildirim tarihinden itibaren kaç gün içinde ve kaç kere düzeltme istenebilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 569,
+            "pdfSayfa": 552
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 569 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "7 gün içinde bir kere",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "10 gün içinde iki kere",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "15 gün içinde bir kere"
+            },
+            {
+              "metin": "30 gün içinde bir kere",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "60 gün içinde iki kere",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Sayıştay kesin hükümleri hakkında **bir kereye mahsus** olmak üzere yazılı bildirimden itibaren **15 gün** içinde düzeltme istenebilir; idari yargı yoluna başvurulamaz."
+          ]
+        },
+        {
+          "id": "ut-any-12",
+          "konuId": "any-yargi-ve-anayasa-degisikligi",
+          "altKavram": "butce-kesinhesap",
+          "soru": "Merkezi yönetim kesinhesap kanun teklifi ilgili mali yılın sonundan itibaren en geç ne zaman TBMM'ye sunulur ve Sayıştay genel uygunluk bildirimini kaç gün içinde verir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Bölüm Anlatım",
+            "basiliSayfa": 570,
+            "pdfSayfa": 553
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP s. 570 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "6 ay – 75 gün"
+            },
+            {
+              "metin": "6 ay – 55 gün",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "75 gün – 55 gün",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "3 ay – 60 gün",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            },
+            {
+              "metin": "1 yıl – 90 gün",
+              "yanilgi": "hsk-butce-sure-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Kesinhesap kanun teklifi mali yıl sonundan başlayarak en geç **6 ay** sonra sunulur; Sayıştay genel uygunluk bildirimini teklifin verilmesinden itibaren en geç **75 gün** içinde Meclise sunar."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ut-kanun-1739-metk",
+      "dersId": "kanun-1739-metk",
+      "ad": "1739 Sayılı Millî Eğitim Temel Kanunu — Ünite Sonu Testi",
+      "aciklama": "Amaç ve 14 temel ilke, örgün/yaygın eğitim yapısı ile öğretmenlik, okul binaları, araç-gereçler ve devletin görev-sorumluluklarını kapsayan 12 soruluk karma ünite testi.",
+      "sorular": [
+        {
+          "id": "ut-1739-1",
+          "konuId": "k1739-amaclar-ve-temel-ilkeler",
+          "altKavram": "esitlik-ve-firsat",
+          "soru": "1739 sayılı Kanun'a göre eğitim kurumlarının dil, ırk, cinsiyet, engellilik ve din ayrımı gözetmeksizin herkese açık olması ve hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaması hangi ilkedir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 582,
+            "pdfSayfa": 563
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 582 Örnek Soru (C)."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Ferdin ve toplumun ihtiyaçları",
+              "yanilgi": "yoneltme-hak-karisikligi"
+            },
+            {
+              "metin": "Genellik ve eşitlik"
+            },
+            {
+              "metin": "Fırsat ve imkân eşitliği",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Demokrasi eğitimi",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Ayrım gözetmeksizin açıklık ve imtiyaz yasağı **Genellik ve eşitlik** ilkesini tanımlar."
+          ]
+        },
+        {
+          "id": "ut-1739-2",
+          "konuId": "k1739-amaclar-ve-temel-ilkeler",
+          "altKavram": "sureklilik-ve-her-yerde",
+          "soru": "'Resmî, özel ve gönüllü her kuruluşun eğitimle ilgili faaliyetleri millî eğitim amaçlarına uygunluğu bakımından MEB denetimine tabidir.' hükmü hangi temel ilke içinde yer alır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "basiliSayfa": 586,
+            "pdfSayfa": 567
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı 586 Örnek Soru (D) ile aynı ilke ayrımı."
+          },
+          "secenekler": [
+            {
+              "metin": "Süreklilik",
+              "yanilgi": "sureklilik-heryerde-karisikligi"
+            },
+            {
+              "metin": "Planlılık",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Genellik ve eşitlik",
+              "yanilgi": "esitlik-firsat-karisikligi"
+            },
+            {
+              "metin": "Her yerde eğitim"
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Eğitimin evde, çevrede, işyerinde sürmesi ve tüm kuruluşların eğitim faaliyetlerinin MEB denetimine tabi olması **Her yerde eğitim** ilkesidir."
+          ]
+        },
+        {
+          "id": "ut-1739-3",
+          "konuId": "k1739-amaclar-ve-temel-ilkeler",
+          "altKavram": "bilimsellik-planlilik-karma-kampus",
+          "soru": "1739 sayılı Kanun'a göre okul-aile birlikleriyle ilgili aşağıdakilerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Temel İlkeler Özeti",
+            "basiliSayfa": 19,
+            "pdfSayfa": 15
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 585 okul-aile birliği metniyle doğrulandı (MEVZUAT-CS anahtar sayfası set içinde yok)."
+          },
+          "secenekler": [
+            {
+              "metin": "Aynî ve nakdî bağış kabul edebilir.",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Öğrenci velilerinden her ay düzenli olarak belirlediği tutarda bağış toplar."
+            },
+            {
+              "metin": "Maddi katkı için sosyal ve kültürel etkinlikler ile kampanyalar düzenleyebilir.",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Okul bünyesindeki açık alan, kantin ve salon gibi yerleri işletebilir veya işlettirebilir.",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Gelirleri her türlü vergi, resim ve harçtan muaftır.",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "1739 sayılı Kanun uyarınca öğrenci velileri **hiçbir surette bağış yapmaya zorlanamaz**; düzenli aylık zorunlu bağış toplama yetkisi yoktur."
+          ]
+        },
+        {
+          "id": "ut-1739-4",
+          "konuId": "k1739-amaclar-ve-temel-ilkeler",
+          "altKavram": "ataturk-demokrasi-laiklik",
+          "soru": "Türk dilinin çağdaş bir eğitim ve bilim dili olarak zenginleştirilmesi sürecinde MEB'in işbirliği yaptığı kurum hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 583,
+            "pdfSayfa": 564
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 583 Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yükseköğretim Kurulu",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Atatürk Kültür, Dil ve Tarih Yüksek Kurumu"
+            },
+            {
+              "metin": "Kültür ve Turizm Bakanlığı",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Millî Eğitim Şûrası",
+              "yanilgi": "deger-ilke-karisikligi"
+            },
+            {
+              "metin": "Devlet Planlama Teşkilatı",
+              "yanilgi": "deger-ilke-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Türk dilinin çağdaş eğitim ve bilim dili hâlinde zenginleştirilmesi için MEB, **Atatürk Kültür, Dil ve Tarih Yüksek Kurumu** ile işbirliği yapar."
+          ]
+        },
+        {
+          "id": "ut-1739-5",
+          "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+          "altKavram": "ilkogretim",
+          "soru": "1739 sayılı Kanun'a göre ilköğretimin son ders yılında (8. sınıf) öğrencilere ortaöğretimdeki okul ve programların hangi mesleklerin yolunu açacağını tanıtıcı rehberlik çalışmaları ne zaman yapılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 587,
+            "pdfSayfa": 568
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 587 ilköğretim amaçları metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "İlk ders yılının başında",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "7. sınıfın ilk yarısında",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "8. sınıfın ikinci yarısında"
+            },
+            {
+              "metin": "Lise 1. sınıfın ilk ayında",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "Yaz tatili başında",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Tanıtıcı mesleki rehberlik çalışmaları ilköğretimin son ders yılı olan **8. sınıfın ikinci yarısında** rehberlik servislerince yürütülür."
+          ]
+        },
+        {
+          "id": "ut-1739-6",
+          "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+          "altKavram": "ortaogretim",
+          "soru": "Hangi yükseköğretim kurumlarına hangi ortaöğretim programlarını bitirenlerin nasıl gireceği ve giriş şartları kim tarafından tespit edilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 588,
+            "pdfSayfa": 569
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 588 ortaöğretim-yöneltme metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "MEB ile işbirliği yaparak Yükseköğretim Kurulu"
+            },
+            {
+              "metin": "Tek başına Millî Eğitim Bakanlığı",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanlığı",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "İl millî eğitim müdürlükleri",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            },
+            {
+              "metin": "Okul-aile birlikleri",
+              "yanilgi": "yoneltme-kademe-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Yatay ve dikey geçiş şartlarını MEB düzenler; yükseköğretime giriş şartlarını ise MEB ile işbirliği yaparak **Yükseköğretim Kurulu** tespit eder."
+          ]
+        },
+        {
+          "id": "ut-1739-7",
+          "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+          "altKavram": "yuksekogretim",
+          "soru": "1739 sayılı Kanun'a göre yükseköğretimin asgari süresi ve sayılan yükseköğretim kurum türü sayısı sırasıyla hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 589,
+            "pdfSayfa": 570
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 589 yükseköğretim kapsam ve kuruluş metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "En az 4 yıl – 5 tür",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "En az 2 yıl – 6 tür",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "En az 2 yıl – 7 tür"
+            },
+            {
+              "metin": "En az 3 yıl – 7 tür",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "En az 4 yıl – 7 tür",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Yükseköğretim ortaöğretime dayalı **en az 2 yıllık** kurumları kapsar ve **7 kurum türünden** oluşur (üniversite, fakülte, enstitü, yüksekokul, konservatuvar, meslek yüksekokulu, uygulama ve araştırma merkezi)."
+          ]
+        },
+        {
+          "id": "ut-1739-8",
+          "konuId": "k1739-orgun-ve-yaygin-egitim-yapisi",
+          "altKavram": "yaygin-egitim",
+          "soru": "Mesleki ve teknik yaygın eğitim yürüten bakanlıklar ile özerk eğitim kurumları ve resmi-özel işletmeler arasında MEB'ce sağlanacak koordinasyon ve işbirliğinin esasları hangi mevzuatla düzenlenir?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Temel İlkeler Özeti",
+            "basiliSayfa": 11,
+            "pdfSayfa": 7
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 590 yaygın eğitim metni ve KT Q14 anahtarıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Tebliğ",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Kanun"
+            },
+            {
+              "metin": "Genelge",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Yönetmelik",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanlığı kararnamesi",
+              "yanilgi": "yuksek-yaygin-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Genel yaygın eğitim programlarının düzenlenişi yönetmelikle saptanır; mesleki-teknik yaygın eğitimdeki koordinasyon ve işbirliği esasları ise **kanunla** düzenlenir."
+          ]
+        },
+        {
+          "id": "ut-1739-9",
+          "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+          "altKavram": "ogretmenlik-meslegi",
+          "soru": "1739 sayılı Kanun'a göre öğretmenlik formasyonu veren ve öğretmen yetiştiren MEB'e bağlı 'Eğitim Yüksekokulları' ne ile kurulabilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 591,
+            "pdfSayfa": 572
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 591 metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "MEB genelgesi ile",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Yükseköğretim Kurulu kararı ile",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanı kararı ile"
+            },
+            {
+              "metin": "İl millî eğitim müdürlüğü onayı ile",
+              "yanilgi": "yetki-merci-karisikligi"
+            },
+            {
+              "metin": "Valilik oluru ile",
+              "yanilgi": "yetki-merci-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "MEB'e bağlı öğretmen yetiştiren Eğitim Yüksekokulları **Cumhurbaşkanı kararı** ile kurulabilir."
+          ]
+        },
+        {
+          "id": "ut-1739-10",
+          "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+          "altKavram": "ogretmen-izinleri",
+          "soru": "İkinci görev olarak okul/kurum yöneticiliği verilenler ile Bakanlık merkez teşkilatı ve il/ilçe millî eğitim müdürlüklerinde görevlendirilen öğretmenlerin yıllık izinleri hangi kanun maddelerine göre kullanılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 592,
+            "pdfSayfa": 573
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 592 izin ve tatiller metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "657 sayılı DMK md. 102 ve md. 103/1"
+            },
+            {
+              "metin": "5018 sayılı Kanun md. 46",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "4046 sayılı Özelleştirme Kanunu",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "657 sayılı DMK md. 46",
+              "yanilgi": "izin-sure-karisikligi"
+            },
+            {
+              "metin": "5018 sayılı Kanun md. 102",
+              "yanilgi": "bina-kitap-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bu görevliler yıllık izinlerini **657 sayılı Devlet Memurları Kanununun 102. maddesi ve 103. maddesinin birinci fıkrası** hükümlerine göre kullanırlar."
+          ]
+        },
+        {
+          "id": "ut-1739-11",
+          "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+          "altKavram": "okul-binalari-tesisleri",
+          "soru": "MEB'e tahsisli Hazine taşınmazlarının satışından elde edilen gelirler genel bütçenin hangi işaretli cetveline gelir kaydedilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Konu Özeti",
+            "basiliSayfa": 592,
+            "pdfSayfa": 573
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı 592 okul binaları ve tesisleri metniyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "(A) işaretli cetvel",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "(B) işaretli cetvel"
+            },
+            {
+              "metin": "(C) işaretli cetvel",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "(D) işaretli cetvel",
+              "yanilgi": "bina-kitap-karisikligi"
+            },
+            {
+              "metin": "(E) işaretli cetvel",
+              "yanilgi": "bina-kitap-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Taşınmaz satış gelirleri genel bütçenin **(B) işaretli cetveline** gelir kaydedilir ve okul yapımı ile onarımında kullanılmak üzere MEB bütçesine ödenek yazılır."
+          ]
+        },
+        {
+          "id": "ut-1739-12",
+          "konuId": "k1739-ogretmenlik-bina-arac-gorevler",
+          "altKavram": "gorev-ve-sorumluluk",
+          "soru": "Diğer bakanlıklara bağlı okulların MEB gözetim ve denetimi sonucu uygun ortam ve nitelik taşımadığı belirlenirse denkliklerinin iptaline dair esaslar hangi mevzuatla belirlenir?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Görev ve Sorumluluklar",
+            "soruNo": 10,
+            "basiliSayfa": 78,
+            "pdfSayfa": 74
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS PDF 75 cevap anahtarı (10: C) ile uyumlu (2009 MEB-Müfettişlik)."
+          },
+          "secenekler": [
+            {
+              "metin": "Anayasa",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            },
+            {
+              "metin": "Kanun",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            },
+            {
+              "metin": "Cumhurbaşkanınca çıkarılan bir yönetmelik"
+            },
+            {
+              "metin": "MEB'ce çıkarılan yönetmelik",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            },
+            {
+              "metin": "MEB'ce çıkarılan genelge",
+              "yanilgi": "mevzuat-turu-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Diğer bakanlıklara bağlı okulların denklik iptaline ilişkin esaslar **Cumhurbaşkanınca çıkarılan bir yönetmelik** ile düzenlenir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ut-kanun-222-ilkogretim",
+      "dersId": "kanun-222-ilkogretim",
+      "ad": "222 Sayılı İlköğretim ve Eğitim Kanunu — Ünite Sonu Testi",
+      "aciklama": "222 sayılı Kanun kapsamında kurumlar, görevliler, takvim, mecburi çağ, devam-tebliğ, 100 m kuralı, arazi-bahçe ölçüleri ve gelir-gider oranlarından derlenmiş 10 soruluk karma test.",
+      "sorular": [
+        {
+          "id": "ut-222-1",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "istege-bagli-kurumlar",
+          "soru": "222 sayılı İlköğretim ve Eğitim Kanunu'na göre aşağıdakilerden hangisi mecburi ilköğretim kurumları arasında yer almaz?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Teşkilat",
+            "soruNo": 1,
+            "basiliSayfa": 83,
+            "pdfSayfa": 77
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: E (Okul öncesi eğitim kurumları)."
+          },
+          "secenekler": [
+            {
+              "metin": "Gezici okullar",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "Yatılı ilköğretim okulları",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "Yetiştirici ve tamamlayıcı sınıflar ve kurslar",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "Özel eğitime muhtaç çocuklar için açılan okul ve sınıflar",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "Okul öncesi eğitim kurumları"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Okul öncesi eğitim kurumları ile yalın tamamlayıcı sınıflar ve kurslar isteğe bağlıdır; diğer dört kurum türü mecburi gruptadır."
+          ]
+        },
+        {
+          "id": "ut-222-2",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "mecburi-kurumlar",
+          "soru": "222 sayılı Kanun'un teşkilat hükümleriyle ilgili aşağıdakilerden hangisi doğrudur?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Teşkilat",
+            "soruNo": 2,
+            "basiliSayfa": 83,
+            "pdfSayfa": 77
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: C."
+          },
+          "secenekler": [
+            {
+              "metin": "Şehirlerde yatılı veya pansiyonlu okullar açılamaz.",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            },
+            {
+              "metin": "Okul öncesi eğitim kurumları mecburi ilköğretim kurumları arasındadır.",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            },
+            {
+              "metin": "Okul öncesi kurumları gerçek ve tüzel kişiler, belediyeler, özel idareler ve Devletçe açılabilir."
+            },
+            {
+              "metin": "İmkân ve şartlara göre ilkokullar liselerle birlikte kurulabilir.",
+              "yanilgi": "kurum-birliktelik-ve-acma-yetkisi"
+            },
+            {
+              "metin": "Özel eğitim okul ve sınıfları isteğe bağlı ilköğretim kurumlarıdır.",
+              "yanilgi": "mecburi-istege-bagli-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Okul öncesi kurumları gerçek ve tüzel kişilerle belediyeler, özel idareler ve Devlet tarafından açılabilir.",
+            "Liselerle birlikte kurulabilecek olan ilkokullar değil ortaokullardır; özel eğitim mecburi, okul öncesi isteğe bağlıdır."
+          ]
+        },
+        {
+          "id": "ut-222-3",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "gorevliler-ve-yetki",
+          "soru": "222 sayılı Kanun'a göre aşağıdakilerden hangisi ilköğretim kurumlarında bulunan görevliler arasında sayılmamıştır?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "İlde İlköğretim Görevlileri",
+            "soruNo": 3,
+            "basiliSayfa": 90,
+            "pdfSayfa": 84
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 90 / PDF 84 anahtar: E (Emniyet personeli)."
+          },
+          "secenekler": [
+            {
+              "metin": "Rehberlik uzmanları",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Özel eğitim öğretmenleri",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Usta öğreticiler",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Yardımcı hizmetler sınıfına dâhil personel",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Emniyet personeli"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Kanun'da müdür/yardımcıları, öğretmenler (usta öğreticiler dâhil), rehberlik uzmanları ile sağlık, teknik, genel idare ve yardımcı hizmet personeli sayılmış; emniyet personeli yer almamıştır."
+          ]
+        },
+        {
+          "id": "ut-222-4",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "gorevliler-ve-yetki",
+          "soru": "222 sayılı Kanun'a göre ilköğretim okullarındaki öğretmenlerin yaz tatili ve görevleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "MEVZUAT-CS",
+            "test": "Açılma-Kapanma",
+            "soruNo": 5,
+            "basiliSayfa": 93,
+            "pdfSayfa": 87
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "MEVZUAT-CS basılı s. 93 / PDF 87 anahtar: B."
+          },
+          "secenekler": [
+            {
+              "metin": "Yaz tatili, sınavların bitiminden yeni öğretim yılının başına kadar sürer.",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Öğretmenler, yaz tatilindeki aralıksız 2 aylık izinleri içinde mesleki çalışmalara katılmakla yükümlüdür."
+            },
+            {
+              "metin": "Müdür ve müdür yardımcıları tatil aylarında okul işlerini düzenlemek şartıyla sırayla izin kullanır.",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Tek öğretmenli okullarda yaz tatili iznini bölge müfettişleriyle ilçe eğitim müdürü ayarlar.",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            },
+            {
+              "metin": "Öğretmenlere kanun veya Cumhurbaşkanlığı kararnamesi dışında meslek dışı görev yüklenemez.",
+              "yanilgi": "takvim-izin-ve-gorev-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Öğretmenler yaz tatili içinde aralıksız 2 ay izinlidir ve bu izin süresi içinde meslekle ilgili çalışmalara katılmakla yükümlü değildir."
+          ]
+        },
+        {
+          "id": "ut-222-5",
+          "konuId": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+          "altKavram": "ogretim-yili-takvim",
+          "soru": "222 sayılı Kanun'a göre her yıl Eylül ayının kaçıncı haftası 'İlköğretim Haftası' olarak kutlanır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 14,
+            "basiliSayfa": 615,
+            "pdfSayfa": 594
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: C (Üç)."
+          },
+          "secenekler": [
+            {
+              "metin": "Birinci",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "İkinci",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "Üçüncü"
+            },
+            {
+              "metin": "Dördüncü",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            },
+            {
+              "metin": "Son haftası",
+              "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kanun gereği her yıl Eylül ayının üçüncü haftası İlköğretim Haftası'dır."
+          ]
+        },
+        {
+          "id": "ut-222-6",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "arsa-ve-100m-kurali",
+          "soru": "222 sayılı Kanun'a göre okulların arsa ve arazi işleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 7,
+            "basiliSayfa": 614,
+            "pdfSayfa": 593
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: E."
+          },
+          "secenekler": [
+            {
+              "metin": "Okula gelir sağlamak amacıyla seçilen topraklar 50 dekardan fazla olamaz.",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "Köy okullarının bitişiğinde veya yakınında 2 ila 10 dekarlık uygulama bahçesi bulunur.",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "Okullar için sağlanan toprak ve tesisler bulundukları yere göre köy veya özel idareler adına tescil edilir.",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "Köy lojmanlarının çevresinde ev başına 500–1000 m² öğretmen bahçesi ayrılır.",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "Satın alma veya kamulaştırma yetkisi şehir ve kasaba okulları için İl Millî Eğitim Müdürlüğüne aittir."
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Satın alma ve kamulaştırma yetkisi köy okulları için köy tüzel kişiliğine, şehir ve kasaba okulları için İl Millî Eğitim Müdürlüğüne değil özel idareye aittir."
+          ]
+        },
+        {
+          "id": "ut-222-7",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "arsa-ve-100m-kurali",
+          "soru": "222 sayılı Kanun'a göre meyhane, kahvehane, kıraathane, bar, elektronik oyun merkezleri ve açık alkollü içki satılan yerlerin okullara kapıdan kapıya en az 100 m uzaklıkta olması şartı hangi durumda aranmaz?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "KT",
+            "soruNo": 13,
+            "basiliSayfa": 615,
+            "pdfSayfa": 594
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 615 / PDF 594 anahtar: A."
+          },
+          "secenekler": [
+            {
+              "metin": "Turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde"
+            },
+            {
+              "metin": "Özel eğitime muhtaç bireylerin devam ettiği öğretim kurumlarında",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "İlkokulların bulunduğu köy merkezlerinde",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "Ortaokulların eğitim verdiği dönemlerde",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            },
+            {
+              "metin": "Ortaöğretim kurumlarının yoğunlaştığı şehir merkezlerinde",
+              "yanilgi": "kamulastirma-komisyon-istisna-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "100 metre uzaklık koşulu, yalnızca turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde aranmaz."
+          ]
+        },
+        {
+          "id": "ut-222-8",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "gelir-gider-planlama",
+          "soru": "222 sayılı Kanun'a göre ilköğretime ait gelir kaynaklarıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 9,
+            "basiliSayfa": 612,
+            "pdfSayfa": 591
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 612 / PDF 591 örnek soru cevabı: B (%15 değil %20)."
+          },
+          "secenekler": [
+            {
+              "metin": "Her yıl Devlet gelirlerinin en az %3'ü oranında Devlet bütçesinden yardım yapılır.",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Özel idare bütçelerine yıllık gelirlerinin en az %15'i oranında ödenek konur."
+            },
+            {
+              "metin": "Faizler ilköğretimin gelir kaynakları arasındadır.",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Mahkemelerce hükmolunanlar dâhil bu Kanun'a göre kesilen para cezaları gelirdir.",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            },
+            {
+              "metin": "Arazi ve uygulama bahçesi geliri hariç köy bütçelerinin en az %10'u ödenek ayrılır.",
+              "yanilgi": "oran-gider-muafiyet-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İl özel idareleri, 1960 mali yılında tahsis edilen miktardan az olmamak üzere yıllık gelirlerinin en az %15'ini değil %20'sini ilköğretime ayırmak zorundadır."
+          ]
+        },
+        {
+          "id": "ut-222-9",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "gelir-arazi-ve-bahceler",
+          "soru": "222 sayılı Kanun'a göre her köy okulunun bitişiğinde veya yakınında bulunması gereken uygulama bahçesi en fazla kaç dekar olabilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Örnek Soru",
+            "soruNo": 8,
+            "basiliSayfa": 610,
+            "pdfSayfa": 589
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "KITAP basılı s. 610 / PDF 589 örnek soru cevabı: A (10)."
+          },
+          "secenekler": [
+            {
+              "metin": "10"
+            },
+            {
+              "metin": "25",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "40",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "50",
+              "yanilgi": "arazi-olcu-karisikligi"
+            },
+            {
+              "metin": "60",
+              "yanilgi": "arazi-olcu-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Uygulama bahçesi en az 2 dekar, en fazla 10 dekar olabilir; 50 dekar üst sınırı okula gelir sağlamak için seçilen araziye aittir."
+          ]
+        },
+        {
+          "id": "ut-222-10",
+          "konuId": "k222-devam-cezalar-arsa-ve-gelirler",
+          "altKavram": "devam-ve-izin-sureleri",
+          "soru": "222 sayılı Kanun'a göre özrü nedeniyle okula gidemeyen çocuğun durumunu okul idaresine bildirme süresi ile muhtar/mülki amirin devamsızlık tebliğ süresi sırasıyla en geç kaç gündür?",
+          "kaynak": {
+            "kod": "KITAP",
+            "test": "Okula Devam Özet",
+            "basiliSayfa": 608,
+            "pdfSayfa": 587
+          },
+          "dogrulama": {
+            "durum": "konuAnlatimiylaDogrulandi",
+            "kaynakSorusu": false,
+            "not": "KITAP basılı s. 608 / PDF 587 ve Anahtar Notlar s. 616–617 ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "3 gün — 3 gün"
+            },
+            {
+              "metin": "3 gün — 15 gün",
+              "yanilgi": "izin-teblig-sure-karisikligi"
+            },
+            {
+              "metin": "15 gün — 3 gün",
+              "yanilgi": "izin-teblig-sure-karisikligi"
+            },
+            {
+              "metin": "7 gün — 15 gün",
+              "yanilgi": "izin-teblig-sure-karisikligi"
+            },
+            {
+              "metin": "10 gün — 10 gün",
+              "yanilgi": "izin-teblig-sure-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Özür bildirimi de muhtar veya mülki amirin yapacağı tebliğ de en geç 3 gün içinde gerçekleştirilir; 15 gün yalnızca zorlayıcı sebep dışındaki aile/tarım izni üst sınırıdır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ut-kanun-7528-omk",
+      "dersId": "kanun-7528-omk",
+      "ad": "7528 Sayılı Öğretmenlik Mesleği Kanunu — Ünite Sonu Testi",
+      "aciklama": "Kapsam–tanımlar–kariyer, hazırlık eğitimi–atama–disiplin ve Millî Eğitim Akademisi–geçici maddeler başlıklarını tarayan 12 soruluk doğrulanmış karma test.",
+      "sorular": [
+        {
+          "id": "ut-7528-1",
+          "konuId": "k7528-kapsam-hak-odev-ve-kariyer",
+          "altKavram": "kapsam-ve-tanimlar",
+          "soru": "7528 sayılı Kanuna göre MEB dışındaki diğer kamu kurum ve kuruluşlarında görev yapan öğretmenler hangi maddeler bakımından Kanun kapsamındadır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 621,
+            "pdfSayfa": 599
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 621 Kapsam (c) bendiyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "5 ve 6'ncı maddeler",
+              "yanilgi": "kapsam-madde-karisikligi"
+            },
+            {
+              "metin": "20 ve 33'üncü maddeler"
+            },
+            {
+              "metin": "24 ve 25'inci maddeler",
+              "yanilgi": "kapsam-madde-karisikligi"
+            },
+            {
+              "metin": "5, 6, 20, 24, 25 ve 33'üncü maddeler",
+              "yanilgi": "kapsam-madde-karisikligi"
+            },
+            {
+              "metin": "Tüm maddeler",
+              "yanilgi": "kapsam-madde-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kapsam maddesine göre MEB dışındaki diğer kamu kurum ve kuruluşlarında görev yapan öğretmenlere yalnızca **20 ve 33'üncü maddeler** uygulanır.",
+            "Altı maddelik kapsam (5, 6, 20, 24, 25 ve 33) özel öğretim kurumlarına özgüdür."
+          ]
+        },
+        {
+          "id": "ut-7528-2",
+          "konuId": "k7528-kapsam-hak-odev-ve-kariyer",
+          "altKavram": "ogretmen-yonetici-sorumluluklari",
+          "soru": "Öğretmen ve yöneticilere başarı belgesi, üstün başarı belgesi ve ödül verilmesi hangi kanun maddesi kapsamında düzenlenir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 633,
+            "pdfSayfa": 611
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 633 Başarı ve Üstün Başarı Belgesi ile Ödül maddesiyle doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "1739 sayılı Kanunun 43'üncü maddesi",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "657 sayılı Kanunun 122'nci maddesi"
+            },
+            {
+              "metin": "5580 sayılı Kanunun 9'uncu maddesi",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "657 sayılı Kanunun 72'nci maddesi",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            },
+            {
+              "metin": "2547 sayılı Kanunun 38'inci maddesi",
+              "yanilgi": "kanun-no-gorev-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "7528 sayılı Kanuna göre öğretmen ve yöneticilere **657 sayılı Devlet Memurları Kanununun 122'nci maddesi** kapsamında başarı belgesi, üstün başarı belgesi ve ödül verilebilir."
+          ]
+        },
+        {
+          "id": "ut-7528-3",
+          "konuId": "k7528-kapsam-hak-odev-ve-kariyer",
+          "altKavram": "kariyer-basamaklari",
+          "siralamaSabit": true,
+          "soru": "Uzman öğretmen veya başöğretmen ünvanı alanlara kaç derece verilir ve bu ünvanlardan hangi tarihten itibaren yararlanılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 632,
+            "pdfSayfa": 610
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 632 Öğretmenlik Mesleğinde Kariyer (5)-(6) fıkralarıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Birer derece / sertifikanın düzenlendiği tarihten itibaren"
+            },
+            {
+              "metin": "İkişer derece / atama onay tarihinden itibaren",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "Birer derece / takip eden öğretim yılı başından itibaren",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "Yalnızca başöğretmenliğe bir derece / başvuru tarihinden itibaren",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "Kademe ilerlemesi verilmez / eğitim bitiş tarihinden itibaren",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Uzman öğretmen veya başöğretmen ünvanı alanlara her ünvan için ayrı ayrı **bir derece** verilir.",
+            "Bu ünvanlardan **sertifikanın düzenlendiği tarihten** itibaren yararlanılır (öğretmen ünvanında ise onay tarihinden)."
+          ]
+        },
+        {
+          "id": "ut-7528-4",
+          "konuId": "k7528-kapsam-hak-odev-ve-kariyer",
+          "altKavram": "kariyer-basamaklari",
+          "soru": "Geçici Madde 3 uyarınca yürürlük tarihinde görevde bulunan öğretmen ve uzman öğretmenler, diğer şartları taşımaları hâlinde en az kaç yıllık çalışma süresini tamamlayarak uzman öğretmenlikte 10 yıl şartı aranmaksızın başöğretmenliğe başvurabilir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 637,
+            "pdfSayfa": 615
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 637 Geçici Madde 3 (1) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "On",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "On iki",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "On beş",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            },
+            {
+              "metin": "Yirmi"
+            },
+            {
+              "metin": "Yirmi beş",
+              "yanilgi": "kariyer-basamak-yil-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Geçici Madde 3'e göre öğretmenlikte ve/veya uzman öğretmenlikte **20 yıllık** çalışma süresini tamamlayanlar, uzman öğretmenlikte en az 10 yıl hizmeti olma şartı aranmaksızın başöğretmen ünvanına başvurabilir."
+          ]
+        },
+        {
+          "id": "ut-7528-5",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "hazirlik-egitimi-ve-basari",
+          "siralamaSabit": true,
+          "soru": "Hazırlık eğitiminin uygulama aşamasında uygulama öğretmeninin, adayla aynı alanda olmak şartıyla belirlenme öncelik sırası aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 624,
+            "pdfSayfa": 602
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 624 Hazırlık Eğitiminde Başarı (5) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "En fazla hizmet süresi olan – uzman öğretmen – başöğretmen",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Uzman öğretmen – başöğretmen – en fazla hizmet süresi olan",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Başöğretmen – uzman öğretmen – en fazla hizmet süresi olan"
+            },
+            {
+              "metin": "Başöğretmen – en fazla hizmet süresi olan – uzman öğretmen",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            },
+            {
+              "metin": "Yüksek lisanslı öğretmen – uzman öğretmen – başöğretmen",
+              "yanilgi": "hazirlik-donem-ve-basari-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Uygulama öğretmeni önceliği sırasıyla **başöğretmen → uzman öğretmen → en fazla hizmet süresi bulunan öğretmen** şeklindedir."
+          ]
+        },
+        {
+          "id": "ut-7528-6",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "aday-disiplin-cezalari",
+          "soru": "Öğretmen adaylarına hazırlık eğitimi sürecinde her ay memur aylık katsayısıyla çarpılarak ödenen gösterge rakamı kaçtır ve kaydı dondurulanlara ödeme yapılır mı?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 629,
+            "pdfSayfa": 607
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 629 Öğretmen Adaylarına İlişkin Mali ve Sosyal Hükümler (1) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "15.000 gösterge; tam ödeme yapılır",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "20.000 gösterge; yarım ödeme yapılır",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            },
+            {
+              "metin": "23.310 gösterge; ödeme yapılmaz"
+            },
+            {
+              "metin": "23.310 gösterge; yarım ödeme yapılır",
+              "yanilgi": "devam-izin-esigi-karisikligi"
+            },
+            {
+              "metin": "30.000 gösterge; ödeme yapılmaz",
+              "yanilgi": "aday-ceza-turu-ve-gun-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Öğretmen adaylarına her ay **23.310 gösterge** rakamının memur aylık katsayısıyla çarpımı tutarında ödeme yapılır (damga vergisi hariç vergi/kesinti yok).",
+            "10'uncu maddenin 4'üncü fıkrası uyarınca kaydı dondurulanlara bu süre boyunca **ödeme yapılmaz**."
+          ]
+        },
+        {
+          "id": "ut-7528-7",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "sozlesmeli-kadrolu-yer-degisikligi",
+          "siralamaSabit": true,
+          "soru": "Sözleşmeli öğretmenlerin (can güvenliği ve sağlık hariç) başka yere atanamama süresi ile kadrolu öğretmenliğe atandıktan sonra (mazeret hariç) yer değiştirememe süresi sırasıyla kaç yıldır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 630,
+            "pdfSayfa": 608
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 630 Sözleşmeli Öğretmenlikte İstihdam (2) ve Kadrolu Öğretmenliğe Atama (1) fıkralarıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "1 yıl / 3 yıl",
+              "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+            },
+            {
+              "metin": "2 yıl / 2 yıl",
+              "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+            },
+            {
+              "metin": "3 yıl / 1 yıl"
+            },
+            {
+              "metin": "3 yıl / 2 yıl",
+              "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+            },
+            {
+              "metin": "4 yıl / 1 yıl",
+              "yanilgi": "istihdam-yer-degisikligi-yil-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Sözleşmeli öğretmenler can güvenliği ve sağlık hariç **3 yıl** başka yere atanamaz.",
+            "3 yıllık süreyi tamamlayıp kadroya atananlar ise mazeret hariç **1 yıl** süreyle yer değiştiremez."
+          ]
+        },
+        {
+          "id": "ut-7528-8",
+          "konuId": "k7528-atama-disiplin-ve-gorevden-alinma",
+          "altKavram": "ogretmen-disiplin-sona-erme-siddet",
+          "soru": "Eğitim çalışanlarına görevleri sebebiyle işlenen TCK m. 86 (kasten yaralama), m. 106 (tehdit), m. 125 (hakaret) ve m. 265 (görevi yaptırmamak için direnme) suçlarına ilişkin hangi hüküm uygulanır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 636,
+            "pdfSayfa": 614
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 636 Eğitim Çalışanlarının Şiddetten Korunması (1) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Cezalar üçte bir oranında artırılır; erteleme hükümleri uygulanır.",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "Cezalar yarı oranında artırılır; hapis cezasının ertelenmesi hükümleri uygulanmaz."
+            },
+            {
+              "metin": "Cezalar bir kat artırılır; yalnızca şikâyete bağlı kovuşturma yapılır.",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "Cezalar yarı oranında artırılır; TCK m. 51 erteleme hükümleri saklıdır.",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            },
+            {
+              "metin": "Yalnızca kasten yaralama suçunda artırım yapılır.",
+              "yanilgi": "ogretmen-disiplin-siddet-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Belirtilen dört suçta ilgili maddelere göre tayin edilecek cezalar **yarı oranında artırılır** ve 5237 sayılı TCK'nın **51'inci maddesindeki** hapis cezasının ertelenmesi hükümleri **uygulanmaz**."
+          ]
+        },
+        {
+          "id": "ut-7528-9",
+          "konuId": "k7528-milli-egitim-akademisi",
+          "altKavram": "akademi-baskanligi-ve-akademik-kurul",
+          "siralamaSabit": true,
+          "soru": "Öğretmen adayının Akademiden çıkarma cezasına yaptığı itiraz hangi kurul tarafından ve kaç gün içinde karara bağlanır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 629,
+            "pdfSayfa": 607
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 629 Disiplin cezalarına itiraz (9)(a)-(b) ve s. 635 Akademik Kurul (6) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Disiplin Kurulu / 20 gün",
+              "yanilgi": "akademik-kurul-birim-karisikligi"
+            },
+            {
+              "metin": "Akademi İzleme ve Yönlendirme Kurulu / 15 gün",
+              "yanilgi": "izleme-kurulu-uye-karisikligi"
+            },
+            {
+              "metin": "Akademik Kurul / 30 gün"
+            },
+            {
+              "metin": "Akademik Kurul / 20 gün",
+              "yanilgi": "akademik-kurul-birim-karisikligi"
+            },
+            {
+              "metin": "Disiplin Kurulu / 30 gün",
+              "yanilgi": "akademik-kurul-birim-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kınama ve ödeme kesintisi itirazları Disiplin Kurulunca 20 günde; **Akademiden çıkarma** itirazları ise **Akademik Kurul** tarafından **30 gün** içinde karara bağlanır."
+          ]
+        },
+        {
+          "id": "ut-7528-10",
+          "konuId": "k7528-milli-egitim-akademisi",
+          "altKavram": "egitim-personeli-ve-ek-ders",
+          "siralamaSabit": true,
+          "soru": "Profesör, doçent ve doktor öğretim üyesi dışındaki Akademi eğitim personelinin haftalık asgari ders yükü ile alabileceği en çok ek ders saati sırasıyla aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 635,
+            "pdfSayfa": 613
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 635 Eğitim Personeli (4)(b) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "10 saat asgari / 20 saat ek ders",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "12 saat asgari / 18 saat ek ders",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "15 saat asgari / 15 saat ek ders"
+            },
+            {
+              "metin": "15 saat asgari / 20 saat ek ders",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "15 saat asgari / 30 saat ek ders",
+              "yanilgi": "gorevlendirme-saat-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Profesör, doçent ve doktor öğretim üyesi dışındaki eğitim personeli haftada asgari **15 saat** ders vermekle yükümlüdür ve en çok **15 saate kadar** ek ders ücreti alabilir."
+          ]
+        },
+        {
+          "id": "ut-7528-11",
+          "konuId": "k7528-milli-egitim-akademisi",
+          "altKavram": "egitim-personeli-ve-ek-ders",
+          "siralamaSabit": true,
+          "soru": "Akademi sözleşmeli eğitim personelinde; yeni sözleşme yapılıncaya kadar uzatma süresi üst sınırı ile araştırma, proje ve yayın gibi bilimsel çalışmalara haftalık ayrıca ek ders ödenebilecek üst sınır sırasıyla aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 635,
+            "pdfSayfa": 613
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 635 (3) ve s. 636 (6) fıkralarıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "1 ay / haftada 3 saat",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "3 ay / haftada 5 saat"
+            },
+            {
+              "metin": "3 ay / haftada 10 saat",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "6 ay / haftada 5 saat",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "6 ay / haftada 15 saat",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "1 yıllık sözleşme sona erdiğinde yeni sözleşme yapılıncaya kadar **3 aya kadar** uzatılabilir.",
+            "Bilimsel çalışmalarda görevlendirilenlere **haftada 5 saati geçmemek** kaydıyla ayrıca ek ders ücreti ödenir."
+          ]
+        },
+        {
+          "id": "ut-7528-12",
+          "konuId": "k7528-milli-egitim-akademisi",
+          "altKavram": "akademide-gorevlendirme-ve-gecici-maddeler",
+          "soru": "Akademide yükseköğretim kurumlarıyla iş birliği yapılarak geçici olarak öğretim elemanı görevlendirilmesi hangi kanun maddesine göre yapılır?",
+          "kaynak": {
+            "kod": "KITAP",
+            "basiliSayfa": 636,
+            "pdfSayfa": 614
+          },
+          "dogrulama": {
+            "kaynakSorusu": false,
+            "durum": "konuAnlatimiylaDogrulandi",
+            "not": "KITAP s. 636 Akademide Görevlendirme (1) fıkrasıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "2914 sayılı Kanunun 11'inci maddesi",
+              "yanilgi": "egitim-personeli-saat-gosterge-karisikligi"
+            },
+            {
+              "metin": "657 sayılı Kanunun 72'nci maddesi",
+              "yanilgi": "gecici-madde-yururluk-karisikligi"
+            },
+            {
+              "metin": "2547 sayılı Kanunun 38'inci maddesi"
+            },
+            {
+              "metin": "1739 sayılı Kanunun 43'üncü maddesi",
+              "yanilgi": "akademi-gorev-butce-karisikligi"
+            },
+            {
+              "metin": "5580 sayılı Kanunun 8'inci maddesi",
+              "yanilgi": "akademi-gorev-butce-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Akademide geçici öğretim elemanı görevlendirmesi **2547 sayılı Yükseköğretim Kanununun 38'inci maddesi** uyarınca yapılır ve çalışma süresi yükseköğretim kurumlarında geçmiş sayılır."
           ]
         }
       ]

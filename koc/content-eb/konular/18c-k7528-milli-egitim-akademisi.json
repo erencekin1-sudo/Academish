@@ -1,0 +1,333 @@
+{
+  "id": "k7528-milli-egitim-akademisi",
+  "dersId": "kanun-7528-omk",
+  "sira": 3,
+  "ad": "Millî Eğitim Akademisi, Eğitim Personeli ve Geçici Maddeler",
+  "onkosullar": ["k7528-atama-disiplin-ve-gorevden-alinma"],
+  "ozet": "Millî Eğitim Akademisi Bakanlığa bağlı kurulmuştur; giderleri Bakanlık bütçesinde yer alır ve gerekli görülen yerlerde eğitim ve uygulama merkezleri açılabilir.\nAkademi İzleme ve Yönlendirme Kurulu 7 üyeden oluşur ve yılda en az 2 kez toplanır; sekretaryası Akademi Başkanlığınca yürütülür.\nAkademi Başkanlığı en fazla 10 hizmet biriminden oluşur; Akademik Kurul 1 başkan (Akademi Başkanı) ve 10 üyeden oluşup standartları, programları ve Akademiden çıkarma itirazlarını karara bağlar.\nEğitim personeli 1 yıllık sözleşmeyle (en fazla 3 ay uzatma) istihdam edilir; Prof./Doç./Dr. Öğr. Üyesi haftada 10 asgari + en çok 20 ek ders, diğerleri 15 + 15 ders verir; saat başı göstergeler 320 / 270 / 220 / 160'tır; bilimsel çalışma üst sınırı 5 saat, dışarıdan görevlendirmede ek ders sınırı 30 saattir.\nGeçici maddelerle 240 ders saatlik adaylık programı (1–2 yıl), 20 yıllık başöğretmenlik geçişi ve 1/1/2025 – 1/9/2025 yürürlük tarihleri düzenlenmiştir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "633-637", "pdfSayfa": "611-615" },
+    { "kod": "KITAP", "basiliSayfa": "643-644", "pdfSayfa": "621-622" }
+  ],
+  "kavramlar": [
+    {
+      "id": "akademi-kurulus-ve-gorevler",
+      "ad": "Akademinin Kuruluşu ve Görevleri",
+      "tanim": "Öğretmen adaylarının hazırlanması, öğretmen–yönetici ve diğer personelin mesleki gelişimi, kariyer ilerlemesi ve görevde yükselmesi için Bakanlığa bağlı kurulan Akademi ile hizmet ve araştırma görevleridir.",
+      "karisir": ["akademi-baskanligi-ve-akademik-kurul"]
+    },
+    {
+      "id": "izleme-ve-yonlendirme-kurulu",
+      "ad": "Akademi İzleme ve Yönlendirme Kurulu",
+      "tanim": "Bakan/Bakan Yardımcısı başkanlığında toplam 7 üyeden oluşan, politika ve strateji belirleyip yılda en az 2 kez toplanan kuruldur.",
+      "karisir": ["akademi-baskanligi-ve-akademik-kurul"]
+    },
+    {
+      "id": "akademi-baskanligi-ve-akademik-kurul",
+      "ad": "Akademi Başkanlığı ve Akademik Kurul",
+      "tanim": "Doğrudan Bakana bağlı Akademi Başkanı, sayısı 10'u geçmeyen hizmet birimleri ile 1 başkan + 10 üyeden oluşan Akademik Kuruldur.",
+      "karisir": ["izleme-ve-yonlendirme-kurulu"]
+    },
+    {
+      "id": "egitim-personeli-ve-ek-ders",
+      "ad": "Eğitim Personeli ve Ek Ders Hükümleri",
+      "tanim": "657 4/B çerçevesinde 1 yıllık sözleşme (3 aya kadar uzatma), ünvana göre asgari–ek ders saatleri (10+20 veya 15+15), gösterge rakamları (320/270/220/160), 5 saat bilimsel çalışma ve mesleki yasaklardır.",
+      "karisir": ["akademide-gorevlendirme-ve-gecici-maddeler"]
+    },
+    {
+      "id": "akademide-gorevlendirme-ve-gecici-maddeler",
+      "ad": "Akademide Görevlendirme, Geçici Maddeler ve Yürürlük",
+      "tanim": "2547 m. 38 geçici görevlendirme, dışarıdan yüksek öğrenimli uzmanlara haftada 30 saate kadar ek ders, Geçici m. 1–2–3 geçiş kuralları ve 1/1/2025 – 1/9/2025 yürürlük takvimidir.",
+      "karisir": ["egitim-personeli-ve-ek-ders"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Akademinin Kuruluşu ve Görevleri",
+      "metin": "Millî Eğitim Akademisi doğrudan **Bakanlığa bağlı** olarak kurulmuştur. Gerekli görülen yerlerde Akademi bünyesinde **eğitim ve uygulama merkezleri** açılabilir. Personel, denetim, bakım–onarım, güvenlik ve taşınır–taşınmaz ihtiyaçları Bakanlığın ilgili birimlerince karşılanır; gider ödenekleri **Bakanlık bütçesinde** yer alır.\n**Başlıca görevleri:** Öğretmenliğe hazırlık ve yönetici yetiştirme programlarını hazırlamak/uygulamak; kariyer basamakları ve görevde yükselme eğitimleri düzenlemek; yeterlikleri belirleyip güncellemek; dijital yeterlik kazandıracak faaliyetler planlamak; eğitim ihtiyaçlarını izleyip etkinliğini değerlendirmek; talep ve uygun görüş hâlinde giderleri kurumlarınca/kendilerince karşılanmak şartıyla **özel öğretim** ve **diğer kamu kurum** personeline eğitim vermek; yayın, Ar-Ge ve proje yürütmek; yurt içi/yurt dışı üniversitelerle iş birliği yapmak."
+    },
+    {
+      "baslik": "Akademi İzleme ve Yönlendirme Kurulu, Akademi Başkanlığı ve Akademik Kurul",
+      "metin": "**Akademi İzleme ve Yönlendirme Kurulu** politika ve stratejileri belirler, çalışmaları izler ve değerlendirir. **Yılda en az 2 kez** toplanır; gündeme göre ilgili Bakanlık hizmet birimi amirleri Başkanın davetiyle katılır. **Sekretarya hizmetleri Akademi Başkanlığı** tarafından yürütülür.\n**Akademi Başkanlığı**; Akademi Başkanı, Akademik Kurul ve sayısı **10'u geçmemek üzere** hizmet birimlerinden oluşur. Akademi Başkanı, Akademinin en üst amiri olup **doğrudan Bakana bağlı** görev yapar.\n**Akademik Kurul**; Akademi Başkanı başkanlığında **1 başkan ve 10 üyeden** (toplam 11 kişi) oluşur. Standartları, yeterlikleri, eğitim programlarını ve yıllık çalışma planını hazırlayıp Bakan onayına sunar; ayrıca **Akademiden çıkarma cezalarına yapılan itirazları** inceler ve karara bağlar.",
+      "tablo": {
+        "basliklar": ["Akademi İzleme ve Yönlendirme Kurulu Üyesi", "Sayı"],
+        "satirlar": [
+          ["Bakan veya görevlendireceği bir Bakan Yardımcısı (Başkan)", "1"],
+          ["Akademi Başkanı", "1"],
+          ["Özel Öğretim Kurumları Genel Müdürü", "1"],
+          ["Personel Genel Müdürü", "1"],
+          ["Bir Yükseköğretim Kurulu (YÖK) üyesi", "1"],
+          ["Bakan tarafından diğer kamu kurum–kuruluşları ile üniversitelerden belirlenecek birer temsilci", "2"],
+          ["**Toplam**", "**7 üye**"]
+        ]
+      },
+      "uyari": "Kitap s. 634 ve s. 644'teki tablo başlığında dizgi hatasıyla 'AKADEMİK İZLEME VE YÖNLENDİRME KURULU' ve ilk satırda 'Baknın' yazılmıştır; doğrusu **Akademi İzleme ve Yönlendirme Kurulu**dur."
+    },
+    {
+      "baslik": "Eğitim Personeli, Ders Yükü, Ek Ders Göstergeleri ve Yasaklar",
+      "metin": "Bakanlık, Akademi eğitim faaliyetlerini yürütmek üzere **657 sayılı Kanun 4/B** çerçevesinde eğitim personeli istihdam edebilir. **Hizmet sözleşmesi** Bakan veya yetkili kılması hâlinde Akademi Başkanı ile yazılı olarak **1 yıllık** yapılır; süre bitiminde yeni sözleşme yapılıncaya kadar **3 aya kadar** uzatılabilir.\nSözleşmeli eğitim personeli kazanç getirici başka iş yapamaz, resmi/özel başka yerde görev alamaz, siyasi partilere üye olamaz. İstihdam edildiği birimde **yönetici olarak görevlendirilebilir**, ancak bu yöneticilik görevi için ilave ücret ödenmez.\nAyrıca araştırma, proje, yayın ve benzeri bilimsel çalışmalarda görevlendirilenlere **haftada 5 saati geçmemek** kaydıyla ayrıca ek ders ücreti ödenir. 657 4/A veya 2914 kadrosundan geçenlerin sözleşmesi feshedildiğinde (yönetici kadroları hariç) önceki kadrosuna kendiliğinden dönmüş sayılırlar ve kendilerine iş sonu tazminatı ödenmez.",
+      "tablo": {
+        "basliklar": ["Ünvan", "Haftalık Asgari Ders", "En Çok Ek Ders", "Saat Başı Gösterge"],
+        "satirlar": [
+          ["Profesör", "10 saat", "20 saat", "**320**"],
+          ["Doçent", "10 saat", "20 saat", "**270**"],
+          ["Doktor Öğretim Üyesi", "10 saat", "20 saat", "**220**"],
+          ["Diğer eğitim personeli (a, b, c dışındakiler)", "15 saat", "15 saat", "**160**"]
+        ]
+      }
+    },
+    {
+      "baslik": "Akademide Görevlendirme, Geçici Maddeler ve Yürürlük",
+      "metin": "Akademide yükseköğretim kurumlarıyla iş birliği yapılarak **2547 sayılı Kanunun 38'inci maddesi** uyarınca geçici öğretim elemanı görevlendirilebilir; çalışma süreleri yükseköğretim kurumlarında geçmiş sayılır. **Eğitim personeli dışında**, yüksek öğrenimli olmak koşuluyla Akademide ders vermek üzere görevlendirilenlere **haftada 30 saate kadar** ek ders görevi verilebilir (ünvana göre 30'uncu maddenin 5'inci fıkrasındaki göstergelerden ödenir).\nBu Kanunda hüküm bulunmayan hâllerde hazırlık eğitimi alan öğretmen adayları hariç **657 sayılı Kanun** ve ilgili mevzuat uygulanır.",
+      "tablo": {
+        "basliklar": ["Düzenleme", "Tarih / Sayı / Hüküm"],
+        "satirlar": [
+          ["Geçici Madde 1", "**1/9/2025**'e kadar yürürlükten kaldırılan atama/yönetici hükümleri; **1/1/2025**'e kadar ÖYGGM görevleri sürdürür"],
+          ["Geçici Madde 2", "Aday Öğretmen Yetiştirme Programı: en az **240 ders saati** hizmet içi eğitim + danışman nezaretinde uygulama; adaylık **1 yıldan az, 2 yıldan çok olamaz**; 3 yılı tamamlayıp kadroya geçene adaylık uygulanmaz"],
+          ["Geçici Madde 3", "Yürürlükte görevde olanlar **20 yıllık** çalışma süresiyle (uzmanlıkta 10 yıl şartı hariç) başöğretmenliğe başvurabilir"],
+          ["Yürürlük (a) — 7–15 ve 21. maddeler", "**1/9/2025** tarihinde yürürlüğe girer"],
+          ["Yürürlük (b) — 26–32. maddeler", "**1/1/2025** tarihinde yürürlüğe girer"],
+          ["Yürürlük (c) — Diğer maddeler", "**Yayımı tarihinde** yürürlüğe girer"]
+        ]
+      },
+      "uyari": "Kitap s. 637'de Geçici Madde 3'ün hemen altında yer alan yürürlük fıkrasının ('Yürürlük') başlığı atlanmıştır; tarihlerin 7–15 ve 21 için **1/9/2025**, 26–32 için **1/1/2025** olduğunu unutma."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Akademide eğitim personeli olarak görev yapan bir doçent, haftada 25 saat ders verdiğinde kaç saat ek ders ücreti alabilir ve gösterge rakamı nedir?",
+      "adimlar": [
+        "Doçent ünvanındaki eğitim personeli haftada asgari **10 saat** ders vermekle yükümlüdür; en çok **20 saat** ek ders alabilir.",
+        "25 saat − 10 asgari saat = **15 saat** ek ders (20 saat üst sınırının içinde olduğu için tamamı ödenir).",
+        "Doçent için ders saati başına gösterge rakamı **270**'tir."
+      ],
+      "cevap": "15 saat ek ders; saat başı gösterge 270."
+    },
+    {
+      "soru": "Akademik Kurulda toplam kaç kişi görev alır ve Akademi İzleme ve Yönlendirme Kurulu üye sayısından farkı nedir?",
+      "adimlar": [
+        "**Akademik Kurul** 1 başkan (Akademi Başkanı) ve 10 üyeden oluşur; toplam **11 kişi**dir.",
+        "**Akademi İzleme ve Yönlendirme Kurulu** ise toplam **7 üye**den oluşur (yılda en az 2 kez toplanır).",
+        "Hizmet birimi üst sınırı olan **10** sayısı ise Akademik Kurul üye sayısıyla aynı, toplam kurul mevcudundan 1 eksiktir."
+      ],
+      "cevap": "Akademik Kurul 11 kişi (1+10), İzleme ve Yönlendirme Kurulu 7 üyedir."
+    }
+  ],
+  "ipuclari": [
+    "Akademi sayıları: İzleme Kurulu **7 üye** (yılda **≥2** toplantı); Hizmet birimi **≤10**; Akademik Kurul **1+10**; Sözleşme **1 yıl (+3 ay)**.",
+    "Ders yükü & gösterge: Prof/Doç/Dr. Öğr. Üyesi **10 asgari + 20 ek**, diğerleri **15 + 15**; göstergeler **320–270–220–160** (50'şer azalır, son adım 60!). Bilimsel çalışma **5 saat**, dışarıdan görevlendirme **30 saat**.",
+    "Yürürlük takvimi: Akademi maddeleri (26–32) **1/1/2025**'te, hazırlık eğitimi ve atama maddeleri (7–15 ve 21) **1/9/2025**'te yürürlüğe girer."
+  ],
+  "yanilgilar": [
+    {
+      "id": "akademi-gorev-butce-karisikligi",
+      "ad": "Akademinin bağlılığını veya bütçe kaynağını yanlış hatırlamak",
+      "neden": "Akademi özerk bir üniversite ya da döner sermayeli yapı sanılabiliyor.",
+      "hatirlatma": "Millî Eğitim Akademisi **Bakanlığa bağlı**dır ve gider ödenekleri **Bakanlık bütçesinde** yer alır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["akademi-kurulus-ve-gorevler"]
+    },
+    {
+      "id": "izleme-kurulu-uye-karisikligi",
+      "ad": "Akademi İzleme ve Yönlendirme Kurulu üyelerini veya toplantı sayısını karıştırmak",
+      "neden": "Teftiş Kurulu Başkanı, Talim ve Terbiye Kurulu Başkanı gibi Bakanlık birimleri doğal üye sanılıyor.",
+      "hatirlatma": "Kurul **7 üye**lidir (Bakan/Yrd., Akademi Bşk., Özel Öğretim GM, Personel GM, 1 YÖK üyesi, 2 temsilci) ve **yılda en az 2 kez** toplanır.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["izleme-ve-yonlendirme-kurulu"]
+    },
+    {
+      "id": "akademik-kurul-birim-karisikligi",
+      "ad": "Disiplin Kurulu, Akademik Kurul ve hizmet birimi sayılarını birbirine karıştırmak",
+      "neden": "5, 7, 10 ve 1+10 sayıları yakın olduğu için karıştırılıyor.",
+      "hatirlatma": "Disiplin Kurulu **5 asıl**, İzleme Kurulu **7**, hizmet birimleri **en fazla 10**, Akademik Kurul **1 başkan + 10 üye**dir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["akademi-baskanligi-ve-akademik-kurul"]
+    },
+    {
+      "id": "egitim-personeli-saat-gosterge-karisikligi",
+      "ad": "Eğitim personelinin asgari/ek ders saatlerini veya gösterge rakamlarını karıştırmak",
+      "neden": "10+20 ile 15+15 veya 320–270–220–160 basamakları yer değiştirebiliyor.",
+      "hatirlatma": "Prof/Doç/Dr. Öğr. Üyesi **10 asgari + 20 ek**, diğerleri **15 + 15**; göstergeler sırasıyla **320, 270, 220, 160**; bilimsel çalışma **5 saat**tir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["egitim-personeli-ve-ek-ders"]
+    },
+    {
+      "id": "gorevlendirme-saat-karisikligi",
+      "ad": "Dışarıdan görevlendirilenlerin 30 saat sınırını kadrolu eğitim personeliyle karıştırmak",
+      "neden": "Eğitim personelinin ek ders tavanı (15 veya 20) ile dışarıdan görevlendirme tavanı (30) birbirine karışıyor.",
+      "hatirlatma": "Eğitim personeli dışında yüksek öğrenimli olarak görevlendirilenlere haftada **30 saate kadar** ek ders görevi verilebilir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["akademide-gorevlendirme-ve-gecici-maddeler"]
+    },
+    {
+      "id": "gecici-madde-yururluk-karisikligi",
+      "ad": "1/1/2025 ve 1/9/2025 yürürlük tarihlerini veya 240 ders saatlik adaylık koşulunu ters hatırlamak",
+      "neden": "İki geçiş tarihi ve adaylık süresi sınırları birbiriyle karıştırılıyor.",
+      "hatirlatma": "26–32. maddeler (Akademi) **1/1/2025**, 7–15 ve 21. maddeler **1/9/2025**; Geçici m. 2 adaylık programı **en az 240 ders saati** ve **1–2 yıl**dır.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["akademide-gorevlendirme-ve-gecici-maddeler"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "k7528c-al-1",
+      "rol": "alistirma",
+      "altKavram": "izleme-ve-yonlendirme-kurulu",
+      "soru": "7528 sayılı Kanuna göre aşağıdakilerden hangisi 'Akademi İzleme ve Yönlendirme Kurulu' üyeleri arasında yer almaz?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 6, "basiliSayfa": 634, "pdfSayfa": 612 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 634 Örnek Soru çözümü (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bakan Yardımcısı", "yanilgi": "izleme-kurulu-uye-karisikligi" },
+        { "metin": "Personel Genel Müdürü", "yanilgi": "izleme-kurulu-uye-karisikligi" },
+        { "metin": "Özel Öğretim Kurumları Genel Müdürü", "yanilgi": "izleme-kurulu-uye-karisikligi" },
+        { "metin": "Teftiş Kurulu Başkanı" },
+        { "metin": "Akademi Başkanı", "yanilgi": "izleme-kurulu-uye-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kurul; Bakan/Bakan Yardımcısı, Akademi Başkanı, Özel Öğretim Kurumları Genel Müdürü, Personel Genel Müdürü, bir YÖK üyesi ile kamu ve üniversitelerden birer temsilciden oluşan **7 üyedir**.",
+        "**Teftiş Kurulu Başkanı** kurul üyeleri arasında değildir."
+      ]
+    },
+    {
+      "id": "k7528c-al-2",
+      "rol": "alistirma",
+      "altKavram": "akademide-gorevlendirme-ve-gecici-maddeler",
+      "soru": "Eğitim personeli dışında, yüksek öğrenimli olmak şartıyla Akademide ders vermek üzere görevlendirilenlere haftada en fazla kaç saate kadar ek ders görevi verilebilir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 7, "basiliSayfa": 636, "pdfSayfa": 614 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 636 Örnek Soru çözümü (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yedi", "yanilgi": "gorevlendirme-saat-karisikligi" },
+        { "metin": "On", "yanilgi": "gorevlendirme-saat-karisikligi" },
+        { "metin": "On beş", "yanilgi": "gorevlendirme-saat-karisikligi" },
+        { "metin": "Yirmi", "yanilgi": "gorevlendirme-saat-karisikligi" },
+        { "metin": "Otuz" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Akademide görevlendirme hükmüne göre eğitim personeli dışındaki yüksek öğrenimli kişilere haftada **30 saate kadar** ek ders görevi verilebilir."
+      ]
+    },
+    {
+      "id": "k7528c-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "izleme-ve-yonlendirme-kurulu",
+      "siralamaSabit": true,
+      "soru": "Akademi İzleme ve Yönlendirme Kurulu kaç üyeden oluşur ve yılda en az kaç kez toplanır?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 634, "pdfSayfa": 612 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 634 Akademi İzleme ve Yönlendirme Kurulu (1)-(3) fıkralarıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "5 üye / yılda en az 1 kez", "yanilgi": "izleme-kurulu-uye-karisikligi" },
+        { "metin": "7 üye / yılda en az 2 kez" },
+        { "metin": "7 üye / yılda en az 4 kez", "yanilgi": "izleme-kurulu-uye-karisikligi" },
+        { "metin": "10 üye / yılda en az 2 kez", "yanilgi": "akademik-kurul-birim-karisikligi" },
+        { "metin": "11 üye / yılda en az 3 kez", "yanilgi": "akademik-kurul-birim-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Akademi İzleme ve Yönlendirme Kurulu **7 üyeden** oluşur ve **yılda en az 2 kez** toplanır; sekretaryasını Akademi Başkanlığı yürütür."
+      ]
+    },
+    {
+      "id": "k7528c-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "akademi-baskanligi-ve-akademik-kurul",
+      "soru": "7528 sayılı Kanuna göre Akademi Başkanlığı ve Akademik Kurul yapısına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 634, "pdfSayfa": 612 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 634-635 Akademi Başkanlığı ve Akademik Kurul (1)-(6) fıkralarıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "Hizmet birimlerinin sayısı 15'i geçemez.", "yanilgi": "akademik-kurul-birim-karisikligi" },
+        { "metin": "Akademik Kurul 1 başkan ve 7 üyeden oluşur.", "yanilgi": "izleme-kurulu-uye-karisikligi" },
+        { "metin": "Akademi Başkanı doğrudan Bakana bağlıdır ve Akademik Kurul 1 başkan ile 10 üyeden oluşur." },
+        { "metin": "Akademiden çıkarma itirazları Akademi İzleme ve Yönlendirme Kurulunca karara bağlanır.", "yanilgi": "izleme-kurulu-uye-karisikligi" },
+        { "metin": "Akademinin giderleri kendi özerk döner sermayesinden karşılanır.", "yanilgi": "akademi-gorev-butce-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Hizmet birimleri **en fazla 10**, Akademik Kurul **1 başkan + 10 üye**dir; Akademi Başkanı **doğrudan Bakana bağlıdır**.",
+        "Akademiden çıkarma itirazlarını **Akademik Kurul** karara bağlar ve Akademinin giderleri Bakanlık bütçesindedir."
+      ]
+    },
+    {
+      "id": "k7528c-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "egitim-personeli-ve-ek-ders",
+      "siralamaSabit": true,
+      "soru": "Akademide sözleşmeli eğitim personeli olarak istihdam edilen profesör, doçent ve doktor öğretim üyelerinin haftalık asgari ders yükü ile alabilecekleri en çok ek ders saati sırasıyla aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 635, "pdfSayfa": 613 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 635 Eğitim Personeli (4)(a) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "10 saat asgari / 20 saat ek ders" },
+        { "metin": "15 saat asgari / 15 saat ek ders", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "10 saat asgari / 30 saat ek ders", "yanilgi": "gorevlendirme-saat-karisikligi" },
+        { "metin": "15 saat asgari / 20 saat ek ders", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "20 saat asgari / 10 saat ek ders", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Profesör, doçent ve doktor öğretim üyeleri haftada asgari **10 saat** ders verir; aşan görevler için en çok **20 saate kadar** ek ders ücreti alır.",
+        "Bu ünvanlar dışındaki eğitim personeli için sınır **15 asgari + 15 ek ders**tir."
+      ]
+    },
+    {
+      "id": "k7528c-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "egitim-personeli-ve-ek-ders",
+      "siralamaSabit": true,
+      "soru": "Akademi eğitim personeline fiilen yaptıkları ders görevi karşılığında ödenecek ek ders ücretinde esas alınan gösterge rakamları; profesör, doçent, doktor öğretim üyesi ve diğerleri için sırasıyla hangisidir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 636, "pdfSayfa": 614 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 636 Eğitim Personeli (5) fıkrası tablosuyla doğrulandı." },
+      "secenekler": [
+        { "metin": "300 / 250 / 200 / 150", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "320 / 270 / 220 / 160" },
+        { "metin": "320 / 270 / 210 / 160", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "320 / 260 / 220 / 170", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" },
+        { "metin": "350 / 270 / 220 / 160", "yanilgi": "egitim-personeli-saat-gosterge-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kanundaki ek ders göstergeleri sırasıyla Profesör **320**, Doçent **270**, Doktor Öğretim Üyesi **220** ve diğerleri **160** şeklindedir."
+      ]
+    },
+    {
+      "id": "k7528c-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "akademide-gorevlendirme-ve-gecici-maddeler",
+      "siralamaSabit": true,
+      "soru": "7528 sayılı Kanunun Geçici Madde 2 hükmüne göre Aday Öğretmen Yetiştirme Programı kapsamında planlanan hizmet içi eğitimin asgari ders saati ile adaylık sürecinin alt ve üst yıl sınırları sırasıyla aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 637, "pdfSayfa": 615 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 637 Geçici Madde 2 (1) fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "120 ders saati / 1–2 yıl", "yanilgi": "gecici-madde-yururluk-karisikligi" },
+        { "metin": "180 ders saati / 1–3 yıl", "yanilgi": "gecici-madde-yururluk-karisikligi" },
+        { "metin": "240 ders saati / 1–2 yıl" },
+        { "metin": "240 ders saati / 2–3 yıl", "yanilgi": "gecici-madde-yururluk-karisikligi" },
+        { "metin": "300 ders saati / 1–2 yıl", "yanilgi": "gecici-madde-yururluk-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Geçici Madde 2'ye göre hizmet içi eğitim **en az 240 ders saati** olarak planlanır ve adaylık süreci **1 yıldan az, 2 yıldan çok olamaz**."
+      ]
+    },
+    {
+      "id": "k7528c-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "akademide-gorevlendirme-ve-gecici-maddeler",
+      "siralamaSabit": true,
+      "soru": "7528 sayılı Kanunun 7–15 ve 21'inci maddeleri ile 26–32'nci maddeleri sırasıyla hangi tarihlerde yürürlüğe girer?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 637, "pdfSayfa": 615 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 637 Yürürlük fıkrasıyla doğrulandı." },
+      "secenekler": [
+        { "metin": "1/1/2025 / 1/9/2025", "yanilgi": "gecici-madde-yururluk-karisikligi" },
+        { "metin": "1/9/2025 / 1/1/2025" },
+        { "metin": "Yayımı tarihi / 1/9/2025", "yanilgi": "gecici-madde-yururluk-karisikligi" },
+        { "metin": "1/9/2025 / Yayımı tarihi", "yanilgi": "gecici-madde-yururluk-karisikligi" },
+        { "metin": "1/1/2025 / Yayımı tarihi", "yanilgi": "gecici-madde-yururluk-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "7–15 ve 21'inci maddeler **1/9/2025**, 26–32'nci maddeler **1/1/2025** tarihinde, diğer maddeler yayımı tarihinde yürürlüğe girer."
+      ]
+    }
+  ]
+}

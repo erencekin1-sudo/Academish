@@ -1,0 +1,322 @@
+{
+  "id": "any-yasama-tbmm",
+  "dersId": "tc-anayasasi",
+  "sira": 2,
+  "ad": "Yasama: Türkiye Büyük Millet Meclisi",
+  "onkosullar": ["any-genel-esaslar-ve-temel-haklar"],
+  "ozet": "Yasama yetkisi Türk Milleti adına TBMM'ye aittir ve devredilemez; TBMM genel oyla seçilen 600 milletvekilinden oluşur.\nMilletvekili seçilebilmek için 18 yaşını doldurmuş ve en az ilkokul mezunu olmak gerekir; TBMM ve Cumhurbaşkanlığı seçimleri 5 yılda bir aynı günde yapılır.\nAra seçim kuralı: her dönemde 1 defa, 30 ay geçmeden yok, boşalma %5'i bulursa 3 ay içinde karar, genel seçime 1 yıl kala yok, il/çevrede üye kalmazsa 90 günden sonraki ilk Pazar.\nTBMM kanun yapar, bütçe ve kesin hesabı kabul eder, para basma ve savaş ilanına karar verir, andlaşmaları uygun bulur, 3/5 çoğunlukla genel ve özel af çıkarır; yazılı soru, Meclis araştırması, genel görüşme ve Meclis soruşturmasıyla bilgi edinme ve denetim yapar.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "556-560", "pdfSayfa": "539-543" },
+    { "kod": "KITAP", "basiliSayfa": "570-575", "pdfSayfa": "553-558" }
+  ],
+  "kavramlar": [
+    {
+      "id": "tbmm-secim-yeterlilik",
+      "ad": "Milletvekili Seçilme Yeterliliği ve YSK",
+      "tanim": "600 üyeli TBMM için seçilme yaşı 18'dir; en az ilkokul mezuniyeti, Türk vatandaşlığı, kısıtlı/kamu hizmetinden yasaklı olmama, askerlikle ilişiği olmama ve belli mahkûmiyet engellerinin bulunmaması gerekir. Seçimlerin yönetim ve denetimini 7 asıl, 4 yedek üyeli YSK yürütür.",
+      "karisir": ["ara-secim"]
+    },
+    {
+      "id": "ara-secim",
+      "ad": "Ara Seçim ve Seçim Erteleme",
+      "tanim": "Savaş sebebiyle seçimler 1 yıl ertelenebilir. TBMM üyeliklerinde boşalma hâlinde her yasama döneminde 1 kez, genel seçimden 30 ay geçtikten sonra ara seçim yapılır; %5 boşalmada 3 ay içinde, il/çevrede üye kalmaması hâlinde 90 günden sonraki ilk Pazar yapılır; son 1 yılda ara seçim yapılmaz.",
+      "karisir": ["tbmm-secim-yeterlilik"]
+    },
+    {
+      "id": "uyelik-dusmesi",
+      "ad": "Milletvekilliğinin Düşmesi",
+      "tanim": "İstifada Başkanlık Divanı tespiti sonrası Genel Kurul kararıyla; kesin hüküm giyme veya kısıtlanmada kesin mahkeme kararının Genel Kurula bildirilmesiyle; izinsiz/özürsüz 1 ayda toplam 5 birleşim günü devamsızlıkta Genel Kurulun üye tamsayısı salt çoğunluğuyla gerçekleşir.",
+      "karisir": ["tbmm-gorev-yetki"]
+    },
+    {
+      "id": "tbmm-gorev-yetki",
+      "ad": "TBMM'nin Görev, Yetki ve Kanun Süreci",
+      "tanim": "Kanun koyma–değiştirme–kaldırma, bütçe ve kesin hesap tekliflerini kabul, para basılması, savaş ilanı, TSK'nın yurt dışına gönderilmesi/yabancı kuvvet izni, andlaşmaların onaylanmasını uygun bulma ve 3/5 çoğunlukla af ilanı TBMM'nin başlıca görevleridir.",
+      "karisir": ["denetim-yollari"]
+    },
+    {
+      "id": "baskanlik-divani",
+      "ad": "TBMM Başkanlık Divanı ve Toplantı",
+      "tanim": "Divan; Meclis Başkanı, Başkanvekilleri, Kâtip Üyeler ve İdare Amirlerinden oluşur (parti grup başkanları yer almaz). Bir dönemde iki seçim yapılır; ilk devre 2 yıldır. Meclis her yıl Ekim'in ilk günü kendiliğinden toplanır ve en çok 3 ay tatil yapabilir.",
+      "karisir": ["denetim-yollari"]
+    },
+    {
+      "id": "denetim-yollari",
+      "ad": "TBMM Bilgi Edinme ve Denetim Yolları",
+      "tanim": "Meclis araştırması (belli konuda inceleme), genel görüşme (Genel Kurulda görüşme), Meclis soruşturması (Cumhurbaşkanı yardımcıları ve bakanlar hakkında soruşturma) ve yazılı soru (en geç 15 günde cevaplanmak üzere CB yardımcıları ve bakanlara soru) araçlarından oluşur.",
+      "karisir": ["tbmm-gorev-yetki"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "TBMM Yapısı, Seçilme Yeterliliği ve YSK",
+      "metin": "1982 Anayasası'na göre yasama yetkisi TBMM'nindir ve devredilemez. TBMM genel oyla seçilen **600 milletvekilinden** oluşur. TBMM ve Cumhurbaşkanlığı seçimleri **5 yılda bir** aynı günde yapılır.\nMilletvekili seçilmek için **18 yaşını** doldurmuş, Türk vatandaşı ve en az **ilkokul mezunu** olmak; kısıtlı, askerlikle ilişkili veya kamu hizmetinden yasaklı olmamak gerekir. Taksirli suçlar hariç toplam **1 yıl** veya daha fazla hapis cezası ile ağır hapis cezası alanlar; ayrıca zimmet, irtikâp, rüşvet, hırsızlık, dolandırıcılık, sahtecilik, kaçakçılık, ihale fesadı, devlet sırrını açığa vurma ve terör eylemlerinden hüküm giyenler **affa uğramış olsalar bile** seçilemezler.\nSeçimlerin baştan sona düzen içinde yönetimini, dürüstlüğünü ve itirazları kesin karara bağlama görevini **Yüksek Seçim Kurulu (YSK)** yürütür: **7 asıl, 4 yedek** üyeden oluşur, kararları aleyhine başka mercie başvurulamaz.",
+      "uyari": "Kitabın Anahtar Notlar bölümünde (basılı s. 574) dizgi hatasıyla '6000 milletvekili' yazılmıştır; asıl anlatımda (s. 556) ve Anayasa'da doğru sayı **600**'dür."
+    },
+    {
+      "baslik": "Ara Seçim, Seçim Erteleme ve Üyeliğin Düşmesi",
+      "metin": "Savaş sebebiyle yeni seçim yapılamazsa TBMM seçimlerin **1 yıl** geriye bırakılmasına karar verebilir; sebep ortadan kalkmazsa bu işlem tekrarlanabilir.\nMilletvekilliğinin düşmesi üç farklı usulle gerçekleşir: **istifada** geçerliliğin Başkanlık Divanınca tespiti üzerine **Genel Kurul kararı**; **kesin hüküm giyme veya kısıtlanmada** mahkeme kararının **Genel Kurula bildirilmesi**; özürsüz/izinsiz **1 ay içinde toplam 5 birleşim günü** katılmamada Divan tespiti sonrası **Genel Kurulda üye tamsayısının salt çoğunluğu**.",
+      "tablo": {
+        "basliklar": ["Kural", "Süre / Sayı / Oran"],
+        "satirlar": [
+          ["Normal seçim dönemi", "5 yılda bir (CB seçimiyle aynı günde)"],
+          ["Savaş sebebiyle erteleme", "1 yıl (sebep sürerse tekrarlanabilir)"],
+          ["Ara seçim sıklığı ve alt sınır", "Her dönemde 1 defa; genel seçimden 30 ay geçmedikçe yok"],
+          ["Zorunlu ara seçim (%5 boşalma)", "3 ay içinde ara seçim kararı"],
+          ["İl/çevrede hiç üye kalmazsa", "Boşalmayı izleyen 90 günden sonraki ilk Pazar"],
+          ["Ara seçim yasağı (son dönem)", "Genel seçimlere 1 yıl kala yapılamaz"],
+          ["Devamsızlıktan üyelik düşmesi", "1 ayda toplam 5 birleşim günü + salt çoğunluk"]
+        ]
+      }
+    },
+    {
+      "baslik": "Görev ve Yetkiler, Kanun Süreci ve Andlaşmalar",
+      "metin": "Kanun teklif etmeye **milletvekilleri** yetkilidir. Cumhurbaşkanı kabul edilen kanunları **15 gün** içinde yayımlar veya tekrar görüşülmek üzere geri gönderir. **Bütçe kanunları** geri gönderilemez. TBMM geri gönderilen kanunu **üye tamsayısının salt çoğunluğuyla** aynen kabul ederse Cumhurbaşkanı yayımlar; değişiklik yapılırsa yeniden geri gönderilebilir.\n**Genel ve özel af** ilanı TBMM üye tamsayısının **3/5 çoğunluğuyla** yapılır. Ekonomik, ticari veya teknik olup süresi **1 yılı aşmayan** ve mali yük/kişi hâli/mülkiyet hakkına dokunmayan milletlerarası andlaşmalar yayımından itibaren **2 ay** içinde TBMM bilgisine sunulur. Usulüne göre yürürlüğe giren andlaşmalar **kanun hükmündedir**, Anayasa'ya aykırılık iddiasıyla **AYM'ye başvurulamaz**. Temel haklara ilişkin andlaşmalarla kanunlar farklı hüküm içerirse **andlaşma hükümleri** esas alınır.\nTSK'nın yabancı ülkelere gönderilmesine veya yabancı kuvvetlerin Türkiye'de bulunmasına izin verme yetkisi **TBMM**'nindir; tatil/ara vermede ani silahlı saldırı olursa **Cumhurbaşkanı** karar verebilir."
+    },
+    {
+      "baslik": "Toplantı, Başkanlık Divanı ve Denetim Yolları",
+      "metin": "TBMM her yıl **Ekim** ayının ilk günü kendiliğinden toplanır; bir yasama yılında en çok **3 ay** tatil yapabilir. Ara verme veya tatilde Cumhurbaşkanı ya da Meclis Başkanı (doğrudan veya üyelerin **1/5**'inin yazılı istemiyle) Meclisi toplantıya çağırır.\n**Başkanlık Divanı**; Meclis Başkanı, Başkanvekilleri, Kâtip Üyeler ve İdare Amirlerinden oluşur (**siyasi parti grup başkanları** Divanda yer almaz). Bir yasama döneminde **2 seçim** yapılır: ilk seçilenler **2 yıl**, ikinci devre yasama dönemi sonuna kadar görev yapar. Adaylık başvurusu Meclisin toplandığı günden itibaren **5 gün** içinde yapılır; seçim aday gösterme süresinin bitiminden itibaren **5 gün** içinde gizli oyla tamamlanır. Siyasi parti grupları Başkanlık için aday gösteremez.",
+      "tablo": {
+        "basliklar": ["TBMM Başkanlığı Oylama Turu", "Aranan Çoğunluk"],
+        "satirlar": [
+          ["1. Tur", "Üye tamsayısının 2/3'ü"],
+          ["2. Tur", "Üye tamsayısının 2/3'ü"],
+          ["3. Tur", "Üye tamsayısının salt çoğunluğu"],
+          ["4. Tur", "3. oylamada en çok oy alan 2 aday arasında en fazla oy alan"]
+        ]
+      },
+      "ornek": "**Bilgi edinme ve denetim yolları** dört araçtan oluşur: Meclis araştırması (inceleme), genel görüşme (Genel Kurulda görüşme), Meclis soruşturması (CB yardımcıları ve bakanlar hakkında) ve yazılı soru (CB yardımcıları ve bakanlara, en geç **15 gün** içinde cevaplanmak üzere)."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "TBMM Başkanlığı seçiminde 1 ve 2'nci turlarda sonuç alınamayıp 3'üncü tura geçilirse hangi çoğunluk aranır?",
+      "adimlar": [
+        "İlk iki turda üye tamsayısının **2/3'ü** aranır.",
+        "3'üncü turda üye tamsayısının **salt çoğunluğu** yeterlidir; yine sağlanamazsa 4'üncü turda 3'üncü turun ilk iki adayı arasında en çok oy alan seçilir."
+      ],
+      "cevap": "Üye tamsayısının salt çoğunluğu."
+    },
+    {
+      "soru": "Cumhurbaşkanı yardımcıları ve bakanlar hakkında görevleriyle ilgili olarak yürütülen TBMM denetim aracı hangisidir?",
+      "adimlar": [
+        "Belli bir konuda inceleme **Meclis araştırması**, Genel Kurulda görüşme **genel görüşme**, 15 günde cevaplanan soru **yazılı soru**dur.",
+        "CB yardımcıları ve bakanlar hakkında yapılan soruşturma ise **Meclis soruşturması**dır."
+      ],
+      "cevap": "Meclis soruşturması."
+    }
+  ],
+  "ipuclari": [
+    "Ara seçim dörtlü rakamı: **30 ay** (ilk eşik) – **%5** (3 ay içinde) – **90 gün + ilk Pazar** (üye kalmazsa) – **1 yıl kala** (yasak).",
+    "TBMM Başkanlığı ile Kamu Başdenetçisi seçim turları aynı kalıptadır: **2/3 → 2/3 → salt çoğunluk → ilk 2 aday arasında en çok oy**.",
+    "15 gün ikilisi: CB'nin kanunu yayımlama/geri gönderme süresi **15 gün**; yazılı soruyu cevaplama süresi en geç **15 gün**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "yasama-sure-karisikligi",
+      "ad": "Yasama Süreleri ve Yaşlarını Karıştırma",
+      "neden": "Ara seçim eşikleri (30 ay, 3 ay, 90 gün, 1 yıl), milletvekili seçilme yaşı (18), tatil (3 ay) ve 15 günlük süreler birbirine karıştırılıyor.",
+      "hatirlatma": "Seçilme yaşı 18; son 1 yılda ara seçim yok; 30 ay geçmeden yok; %5 boşalmada 3 ay; ilde üye kalmazsa 90 gün sonrası ilk Pazar; kanun yayım ve yazılı soru 15 gün.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["ara-secim", "tbmm-secim-yeterlilik"]
+    },
+    {
+      "id": "tbmm-cb-yetki-karisikligi",
+      "ad": "TBMM ve Cumhurbaşkanı Yetkilerini Karıştırma",
+      "neden": "Andlaşmayı uygun bulma ile onaylama, TSK izni ile atama, bütçe kabulü ile sunma yetkileri yer değiştiriliyor.",
+      "hatirlatma": "TBMM: kanun, bütçe–kesin hesap kabul, para basma, savaş ilanı, TSK yurt dışı izni, andlaşmayı uygun bulma, 3/5 af. CB: kanun yayımlama, andlaşmayı onay–yayım.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["tbmm-gorev-yetki"]
+    },
+    {
+      "id": "denetim-araci-karisikligi",
+      "ad": "Denetim Araçlarının Tanımlarını Karıştırma",
+      "neden": "Meclis araştırması, genel görüşme, Meclis soruşturması ve yazılı soru tanımları birbiri yerine seçiliyor.",
+      "hatirlatma": "Araştırma = inceleme; genel görüşme = Genel Kurulda görüşme; soruşturma = CB yard. ve bakanlar hakkında soruşturma; yazılı soru = 15 günde cevap.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["denetim-yollari"]
+    },
+    {
+      "id": "divan-ve-dusme-hatasi",
+      "ad": "Başkanlık Divanı ve Üyelik Düşme Usullerini Karıştırma",
+      "neden": "Siyasi parti grup başkanlarının Divan üyesi olduğu veya devamsızlıkta üyeliğin kendiliğinden düştüğü sanılıyor.",
+      "hatirlatma": "Divan: Başkan, Başkanvekilleri, Kâtip Üyeler, İdare Amirleri. İstifa ve devamsızlıkta Genel Kurul kararı; kesin hüküm/kısıtlanmada Genel Kurula bildirim gerekir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["baskanlik-divani", "uyelik-dusmesi"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "any2-al-1",
+      "rol": "alistirma",
+      "altKavram": "tbmm-secim-yeterlilik",
+      "soru": "1982 Anayasası'na göre Türkiye Büyük Millet Meclisi kaç milletvekilinden oluşur?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Anlatım", "basiliSayfa": 556, "pdfSayfa": 539 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP s. 556 ile doğrulandı; s. 574'teki '6000' dizgi hatasıdır." },
+      "secenekler": [
+        { "metin": "450", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "550", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "600" },
+        { "metin": "650", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "500", "yanilgi": "yasama-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "TBMM genel oyla seçilen **600 milletvekilinden** oluşur."
+      ]
+    },
+    {
+      "id": "any2-al-2",
+      "rol": "alistirma",
+      "altKavram": "tbmm-gorev-yetki",
+      "soru": "Cumhurbaşkanı, TBMM'ce kabul edilen kanunları kaç gün içinde yayımlar veya geri gönderir?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 559, "pdfSayfa": 542 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 559 örnek soru çözümü (15 gün) ile uyumlu." },
+      "secenekler": [
+        { "metin": "7", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "10", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "15" },
+        { "metin": "30", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "60", "yanilgi": "yasama-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Cumhurbaşkanı, TBMM tarafından kabul edilen kanunları **15 gün** içinde yayımlar ya da tekrar görüşülmek üzere Meclise geri gönderir."
+      ]
+    },
+    {
+      "id": "any2-al-3",
+      "rol": "alistirma",
+      "altKavram": "baskanlik-divani",
+      "soru": "Aşağıdakilerden hangisi TBMM Başkanlık Divanında yer almaz?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 560, "pdfSayfa": 543 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 560 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "İdare amirleri", "yanilgi": "divan-ve-dusme-hatasi" },
+        { "metin": "Meclis Başkanı", "yanilgi": "divan-ve-dusme-hatasi" },
+        { "metin": "Başkanvekilleri", "yanilgi": "divan-ve-dusme-hatasi" },
+        { "metin": "Siyasi parti grup başkanları" },
+        { "metin": "Kâtip üyeler", "yanilgi": "divan-ve-dusme-hatasi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Başkanlık Divanı Meclis Başkanı, Başkanvekilleri, Kâtip Üyeler ve İdare Amirlerinden oluşur; **siyasi parti grup başkanları** Divanda yer almaz."
+      ]
+    },
+    {
+      "id": "any2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "ara-secim",
+      "soru": "Genel seçimlere kaç yıl kala ara seçim yapılamaz?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 2, "basiliSayfa": 571, "pdfSayfa": 554 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 557 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "1" },
+        { "metin": "2", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "3", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "4", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "5", "yanilgi": "yasama-sure-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Genel seçimlere **1 yıl** kala ara seçim yapılamaz; ayrıca genel seçimden 30 ay geçmedikçe de ara seçime gidilemez."
+      ]
+    },
+    {
+      "id": "any2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "tbmm-secim-yeterlilik",
+      "soru": "TBMM seçimlerinin başlamasından bitimine kadar düzen içinde yürütülmesi ve bütün itirazların kesin karara bağlanması görevi hangi kurula aittir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 3, "basiliSayfa": 571, "pdfSayfa": 554 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 557 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "Yüksek Seçim Kurulu" },
+        { "metin": "Danıştay", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Yargıtay", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Anayasa Mahkemesi", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Sayıştay", "yanilgi": "tbmm-cb-yetki-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Seçimlerin yönetim, denetim, itiraz ve tutanak kabul görevleri **Yüksek Seçim Kurulu (YSK)** tarafından yürütülür; kurul 7 asıl ve 4 yedek üyeden oluşur."
+      ]
+    },
+    {
+      "id": "any2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "tbmm-secim-yeterlilik",
+      "soru": "Aşağıdakilerden hangisi milletvekili seçilme yeterliliklerinden biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 4, "basiliSayfa": 571, "pdfSayfa": 554 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 556 (18 yaş) anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "En az ilkokul mezunu olmak", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "Askerlikle ilişiği olmamak", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "Ağır hapis cezası almamış olmak", "yanilgi": "yasama-sure-karisikligi" },
+        { "metin": "En az 25 yaşında olmak" },
+        { "metin": "Türk vatandaşı olmak", "yanilgi": "yasama-sure-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Milletvekili seçilebilmek için **18 yaşını** doldurmuş olmak yeterlidir; 25 yaş şartı geçerli değildir."
+      ]
+    },
+    {
+      "id": "any2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "denetim-yollari",
+      "soru": "Aşağıdakilerden hangisi 'Meclis soruşturması' kavramını doğru tanımlar?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 8, "basiliSayfa": 572, "pdfSayfa": 555 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 560 tablosuyla uyumlu." },
+      "secenekler": [
+        { "metin": "En geç 15 günde cevaplanmak üzere CB yardımcıları ve bakanlara yazılı soru sorulmasıdır.", "yanilgi": "denetim-araci-karisikligi" },
+        { "metin": "Toplumu ve devleti ilgilendiren belli bir konunun TBMM Genel Kurulunda görüşülmesidir.", "yanilgi": "denetim-araci-karisikligi" },
+        { "metin": "Belli bir konuda bilgi edinmek için yapılan incelemeden ibarettir.", "yanilgi": "denetim-araci-karisikligi" },
+        { "metin": "Cumhurbaşkanı yardımcıları ve bakanlar hakkında yapılan soruşturmadır." },
+        { "metin": "Parti gruplarının bakanlara yönelttiği sözlü soru uygulamasıdır.", "yanilgi": "denetim-araci-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Meclis soruşturması, **Cumhurbaşkanı yardımcıları ve bakanlar** hakkında yapılan soruşturmayı ifade eder."
+      ]
+    },
+    {
+      "id": "any2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "tbmm-gorev-yetki",
+      "soru": "Türk Silahlı Kuvvetlerinin yabancı ülkelere gönderilmesine veya yabancı silahlı kuvvetlerin Türkiye'de bulunmasına izin verme yetkisi genel kural olarak kime aittir?",
+      "kaynak": { "kod": "KITAP", "test": "Anayasa KT", "soruNo": 10, "basiliSayfa": 572, "pdfSayfa": 555 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 573 anahtarı ve s. 559 anlatımıyla uyumlu." },
+      "secenekler": [
+        { "metin": "TBMM" },
+        { "metin": "Genelkurmay Başkanlığı", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Dışişleri Bakanlığı", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Millî Savunma Bakanlığı", "yanilgi": "tbmm-cb-yetki-karisikligi" },
+        { "metin": "Cumhurbaşkanı", "yanilgi": "tbmm-cb-yetki-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "TSK'nın yabancı ülkelere gönderilmesine ve yabancı kuvvetlerin Türkiye'de bulunmasına izin verme yetkisi **TBMM**'nindir; Cumhurbaşkanı yalnızca tatil/ara vermede ani silahlı saldırı hâlinde TSK kullanılmasına karar verebilir."
+      ]
+    },
+    {
+      "id": "any2-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "uyelik-dusmesi",
+      "soru": "Milletvekilliğinin düşmesi ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "kaynak": { "kod": "KITAP", "test": "Bölüm Örnek Soru", "basiliSayfa": 558, "pdfSayfa": 541 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 558 örnek soru çözümü ile uyumlu." },
+      "secenekler": [
+        { "metin": "İstifa eden milletvekilinin düşmesine Başkanlık Divanı karar verir.", "yanilgi": "divan-ve-dusme-hatasi" },
+        { "metin": "Bir ayda 5 birleşim günü katılmayan milletvekilinin üyeliği kendiliğinden sona erer.", "yanilgi": "divan-ve-dusme-hatasi" },
+        { "metin": "Kesin hüküm giyme veya kısıtlanmada üyelik, kesin mahkeme kararının Genel Kurula bildirilmesiyle düşer." },
+        { "metin": "Üyelikle bağdaşmayan görevde ısrar edenin üyeliği bilginin sunulmasıyla kendiliğinden düşer.", "yanilgi": "divan-ve-dusme-hatasi" },
+        { "metin": "Özürlü olsa dahi 5 oturum katılmayanın üyeliği düşer.", "yanilgi": "divan-ve-dusme-hatasi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kesin hüküm giyme veya kısıtlanma hâlinde milletvekilliği, bu husustaki kesin mahkeme kararının **TBMM Genel Kuruluna bildirilmesiyle** düşer.",
+        "İstifada ve özürsüz/izinsiz devamsızlıkta ise Başkanlık Divanı tespiti sonrası Genel Kurul kararı gerekir."
+      ]
+    }
+  ]
+}

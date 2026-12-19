@@ -1,0 +1,371 @@
+{
+  "id": "k1739-orgun-ve-yaygin-egitim-yapisi",
+  "dersId": "kanun-1739-metk",
+  "sira": 2,
+  "ad": "Türk Millî Eğitim Sisteminin Genel Yapısı: Örgün ve Yaygın Eğitim",
+  "onkosullar": ["k1739-amaclar-ve-temel-ilkeler"],
+  "ozet": "Türk millî eğitim sistemi örgün ve yaygın eğitim olmak üzere iki ana bölümden oluşur.\nÖrgün eğitim dört kademelidir: okul öncesi eğitimi, ilköğretim (6–14 yaş, 31 Aralık'ta 72 ay, 4+4 yıl), ortaöğretim (4 yıl zorunlu) ve yükseköğretim (en az 2 yıl, 7 kurum türü).\nYaygın eğitim örgün eğitim yanında veya dışında yürütülen tüm faaliyetleri kapsar; genel ve mesleki-teknik olmak üzere iki temel bölüme ayrılır. Mesleki-teknik yaygın eğitimde koordinasyon ve işbirliği esasları kanunla düzenlenir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "586-591", "pdfSayfa": "567-572" },
+    { "kod": "KITAP", "basiliSayfa": "596-601", "pdfSayfa": "577-582" },
+    { "kod": "MEVZUAT-CS", "basiliSayfa": "11", "pdfSayfa": "7" }
+  ],
+  "kavramlar": [
+    {
+      "id": "okul-oncesi",
+      "ad": "Okul Öncesi Eğitimi",
+      "tanim": "Çocukların beden, zihin, duygu gelişimi ve iyi alışkanlıklar kazanmasını, ilköğretime hazırlanmasını, elverişsiz çevre çocukları için ortak yetişme ortamı yaratılmasını ve Türkçeyi doğru-güzel konuşmalarını amaçlar. Bağımsız anaokulu, ilköğretime bağlı anasınıfı ve diğer öğretim kurumlarına bağlı uygulama sınıfları olarak açılır.",
+      "karisir": ["ilkogretim"]
+    },
+    {
+      "id": "ilkogretim",
+      "ad": "İlköğretim",
+      "tanim": "Mecburi ilköğretim çağı 6–14 yaş grubudur; 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar kaydedilir. 4 yıl zorunlu ilkokul ve 4 yıl zorunlu ortaokuldan oluşur; devlet okullarında parasızdır. 8. sınıfın ikinci yarısında rehberlik servislerince mesleki ve okul tanıtımı yapılır.",
+      "karisir": ["okul-oncesi", "ortaogretim"]
+    },
+    {
+      "id": "ortaogretim",
+      "ad": "Ortaöğretim",
+      "tanim": "İlköğretime dayalı 4 yıllık zorunlu örgün veya yaygın genel, mesleki ve teknik öğretim kurumlarını kapsar. Yöneltme ilköğretimde başlar, ortaöğretimde devam eder. Seyrek nüfusta çok programlı liseler kurulabilir. Yükseköğretime giriş şartları MEB ile işbirliğiyle Yükseköğretim Kurulu tarafından belirlenir.",
+      "karisir": ["ilkogretim", "yuksekogretim"]
+    },
+    {
+      "id": "yuksekogretim",
+      "ad": "Yükseköğretim",
+      "tanim": "Ortaöğretime dayalı en az 2 yıllık yükseköğrenim kurumlarını kapsar. 7 kurum türü vardır: üniversite, fakülte, enstitü, yüksekokul, konservatuvar, meslek yüksekokulu ve uygulama-araştırma merkezi. Bilimsel öğretim, araştırma, yayın ve toplumu aydınlatma görevlerini yürütür.",
+      "karisir": ["ortaogretim", "yaygin-egitim"]
+    },
+    {
+      "id": "yaygin-egitim",
+      "ad": "Yaygın Eğitim",
+      "tanim": "Örgün eğitim yanında veya dışında düzenlenen tüm eğitim faaliyetleridir. Genel ve mesleki-teknik olmak üzere iki temel bölümden oluşur. Okuma-yazma, çağdaş gelişmelere uyum, millî kültür, dayanışma/örgütlenme, sağlıklı yaşam/beslenme, boş zaman değerlendirme ve mesleki gelişim amaçlarını taşır.",
+      "karisir": ["yuksekogretim"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "İki Ana Bölüm ve Örgün Eğitim Kademeleri Özeti",
+      "metin": "1739 sayılı Kanun'a göre Türk millî eğitim sistemi **örgün eğitim** ve **yaygın eğitim** olmak üzere iki ana bölüme ayrılır. Örgün eğitim okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kademelerini; yaygın eğitim ise örgün eğitimin yanında veya dışında kalan tüm faaliyetleri kapsar.",
+      "tablo": {
+        "basliklar": ["Kademe / Bölüm", "Süre / Yaş Ölçütü", "Kurum Türleri / Öne Çıkan Yapı"],
+        "satirlar": [
+          ["Okul öncesi", "Kaynakta yaş sınırı yok", "Bağımsız anaokulu, anasınıfı (ilköğretime bağlı), uygulama sınıfı (diğer kurumlara bağlı)"],
+          ["İlköğretim", "6–14 yaş; 31 Aralık'ta 72 ay; 4+4 yıl", "İlkokul, ortaokul, imam-hatip ortaokulu; bölge okulu + pansiyon / yatılı bölge okulu"],
+          ["Ortaöğretim", "İlköğretime dayalı 4 yıl zorunlu", "Lise, teknik lise, tarım meslek lisesi, çok programlı lise, imam-hatip lisesi, güzel sanatlar okulu"],
+          ["Yükseköğretim", "Ortaöğretime dayalı en az 2 yıl", "Üniversite, fakülte, enstitü, yüksekokul, konservatuvar, MYO, uygulama ve araştırma merkezi"],
+          ["Yaygın eğitim", "Örgün yanında veya dışında", "Genel + Mesleki-teknik (2 temel bölüm)"]
+        ]
+      }
+    },
+    {
+      "baslik": "Okul Öncesi Eğitimi: Amaçlar ve Kuruluş",
+      "metin": "Okul öncesi eğitimin dört temel amacı vardır: (1) beden, zihin ve duygu gelişmesiyle iyi alışkanlıklar kazandırmak; (2) çocukları ilköğretime hazırlamak; (3) elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı yaratmak; (4) Türkçeyi doğru ve güzel konuşmalarını sağlamak.\nKuruluş biçiminde üç ayrım kritik sorudur: **bağımsız anaokulları**, **ilköğretim okuluna bağlı anasınıfları** ve **ilgili diğer öğretim kurumlarına bağlı uygulama sınıfları**. Açılma öncelikleri MEB yönetmeliğiyle belirlenir.",
+      "uyari": "Kaynak kitap İş Kanunu'na tabi işyerlerinde okul öncesi kurum şartları için **MEB ve Çalışma Bakanlığınca birlikte çıkarılacak tüzük** ifadesini korumuştur (eski norm; günümüzde tüzük kaldırılmıştır). Ayrıca *'her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlama'* okul öncesinin değil **ilköğretimin** amacıdır."
+    },
+    {
+      "baslik": "İlköğretim: Kapsam, Yaş/Ay Ölçütü ve Kuruluş",
+      "metin": "Mecburi ilköğretim çağı **6–14 yaş** grubudur. İlkokul birinci sınıflara o yılın **31 Aralık** tarihinde **72 ayını** dolduran çocukların kaydı yapılır; erken başlama ve erteleme yönetmelikle düzenlenir. İlköğretim kız ve erkek bütün vatandaşlar için zorunludur ve devlet okullarında parasızdır.\nİlköğretim kurumları **4 yıl süreli zorunlu ilkokul** ile **4 yıl süreli zorunlu ortaokuldan** (ortaokullar ve imam-hatip ortaokulları) oluşur. Bağımsız kurulmaları esastır; imkân ve şartlara göre ortaokullar ilkokul veya liselerle birlikte kurulabilir. Ortaokul ve liselerde Kur'an-ı Kerim ve Hz. Peygamberimizin hayatı isteğe bağlı seçmeli ders olarak okutulur. Son ders yılının (**8. sınıf**) ikinci yarısında rehberlik servisleri ortaöğretim ve meslek tanıtımı yapar. Nüfusu az ve dağınık yerlerde köyler gruplaştırılarak **ilköğretim bölge okulları ve pansiyonlar**, gruplaştırma yapılamazsa **yatılı ilköğretim bölge okulları** kurulur."
+    },
+    {
+      "baslik": "Ortaöğretim ve Yükseköğretim",
+      "metin": "**Ortaöğretim**, ilköğretime dayalı **4 yıllık zorunlu** örgün veya yaygın genel, mesleki ve teknik kurumların tümüdür; bitirenlere ortaöğretim diploması verilir. Öğrencilere asgari ortak genel kültür ve kalkınma bilinci kazandırır; yükseköğretime, hem mesleğe hem yükseköğretime veya hayata/iş alanlarına hazırlar. **Yöneltme ilköğretimde başlar; yanılmaları önlemek ve yeniden yöneltmek için ortaöğretimde de devam eder.** Yatay-dikey geçiş şartları MEB'ce; yükseköğretime giriş şartları MEB ile işbirliğiyle **Yükseköğretim Kurulu (YÖK)** tarafından saptanır. Güzel sanatlar alanında özel yetenekli çocuklar için ilköğretim ve ortaöğretim düzeyinde ayrı okullar açılabilir.\n**Yükseköğretim**, ortaöğretime dayalı **en az 2 yıllık** kurumları kapsar; **7 kurum türünden** oluşur (üniversite, fakülte, enstitü, yüksekokul, konservatuvar, meslek yüksekokulu, uygulama ve araştırma merkezi). Bilimsel öğretim, araştırma, yayın, hükümetle işbirliğiyle çözüm önerme ve halka bilim verilerini yayma görevleri vardır. Öğretim elemanları ve işleyiş özel kanunlarda; harç/ücret, burs ve kredi esasları kaynakta **Maliye Bakanlığı** ile birlikte hazırlanacak yönetmelikle belirlenir.",
+      "uyari": "Konu Testi Q19'da zorunlu ortaöğretimin başlangıç yılı olarak **2012–2013** anahtarlanmış olsa da bu yıl konu anlatımı ve Anahtar Notlar sayfalarında açıkça yer almamaktadır."
+    },
+    {
+      "baslik": "Yaygın Eğitim ve Mevzuat Ayrımı",
+      "metin": "Yaygın eğitim; örgün eğitim sistemine hiç girmemiş, bir kademesinde bulunan veya çıkmış vatandaşlara yönelik olarak **okuma-yazma öğretme**, **çağımızın bilimsel-teknolojik-iktisadi-sosyal-kültürel gelişmelerine uyum sağlama**, millî kültür değerlerini koruma, toplu yaşama/dayanışma/örgütlenme, beslenme ve sağlıklı yaşama, boş zaman değerlendirme, kısa süreli/kademeli meslek edindirme ve hizmet içi gelişim sağlar.\nÖrgün eğitimle birbirini tamamlayan bir bütünlük içinde **genel** ve **mesleki-teknik** olmak üzere iki temel bölüme ayrılır. Konu Testi Q14'e göre genel yaygın eğitim programlarının düzenleniş şekli **yönetmelikle** tespit edilir ve resmi-özel-gönüllü kuruluşlar arası koordinasyonu **MEB** sağlar; buna karşılık mesleki-teknik yaygın eğitim yürüten bakanlıklar, özerk kurumlar ve işletmeler arasında MEB'ce sağlanacak koordinasyon ve işbirliği esasları **kanunla** düzenlenir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "MEB'e bağlı diğer öğretim kurumları bünyesinde açılabilen okul öncesi eğitim kurumu hangisidir?",
+      "adimlar": [
+        "Okul öncesi kurumların üç açılış biçimi vardır: bağımsız anaokulu, ilköğretime bağlı anasınıfı ve ilgili diğer öğretim kurumlarına bağlı **uygulama sınıfları**.",
+        "Soru 'diğer öğretim kurumları bünyesinde' dediği için cevap **uygulama sınıfları**dır."
+      ],
+      "cevap": "Uygulama sınıfları"
+    },
+    {
+      "soru": "'Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uymalarını sağlayıcı eğitim imkânları hazırlamak' hangi bölümün görevidir?",
+      "adimlar": [
+        "Yükseköğretim bilimsel öğretim, araştırma, yayın ve kamuoyunu aydınlatmaya odaklanır.",
+        "Vatandaşların çağdaş gelişmelere uyumunu sağlayan eğitim imkânları hazırlamak doğrudan **Yaygın eğitim**in özel amaçları arasındadır."
+      ],
+      "cevap": "Yaygın eğitim"
+    },
+    {
+      "soru": "Mecburi ilköğretim çağı, ilkokul 1. sınıfa kayıt tarihi ve doldurulması gereken ay ölçütünü yazınız.",
+      "adimlar": [
+        "Mecburi ilköğretim çağı **6–14 yaş** grubudur.",
+        "İlkokul 1. sınıfa o yılın **31 Aralık** tarihinde **72 ay**ını dolduran çocuklar kaydedilir."
+      ],
+      "cevap": "6–14 yaş / 31 Aralık / 72 ay"
+    }
+  ],
+  "ipuclari": [
+    "Okul öncesi = **bağımsız anaokulu**, **ilköğretime bağlı anasınıfı**, **diğer kurumlara bağlı uygulama sınıfı** (üçlü eşleşmeyi ezberle).",
+    "Yöneltme **ilköğretimde başlar**, yanılmaları önlemek için **ortaöğretimde devam eder**. İlköğretimde mesleki tanıtım **8. sınıfın ikinci yarısında** yapılır.",
+    "Yükseköğretim = **en az 2 yıl** ve **7 kurum türü**. *'Çağdaş gelişmelere uyum'*, *'beslenme/sağlıklı yaşam'*, *'boş zaman'* ve *'dayanışma/örgütlenme'* görürsen **Yaygın eğitim** seç.",
+    "Mesleki-teknik yaygın eğitimde bakanlıklar, özerk kurumlar ve işletmeler arası koordinasyon ve işbirliği esasları yönetmelikle değil **kanunla** düzenlenir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "okul-oncesi-ilkogretim-karisikligi",
+      "ad": "Okul öncesi ile ilköğretim amaçlarını veya kurum türlerini karıştırma",
+      "neden": "İki kademe de çocuğun temel gelişimine yöneliktir; ayrıca anaokulu, anasınıfı ve uygulama sınıfı adları benzerdir.",
+      "hatirlatma": "İlgi-istidat yönünden hayata ve üst öğrenime hazırlama ilköğretimin amacıdır. Diğer kurumlara bağlı okul öncesi birim uygulama sınıfıdır.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["okul-oncesi", "ilkogretim"]
+    },
+    {
+      "id": "yas-tarih-karisikligi",
+      "ad": "İlköğretim yaş, ay veya tarih ölçütünü karıştırma",
+      "neden": "6–14 yaş, 31 Aralık ve 72 ay sayıları 30 Eylül / 68–69 ay gibi çeldiricilerle karıştırılır.",
+      "hatirlatma": "1739'daki ölçüt: 6–14 yaş grubu, o yılın 31 Aralık tarihinde 72 ayını doldurma.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["ilkogretim"]
+    },
+    {
+      "id": "yoneltme-kademe-karisikligi",
+      "ad": "Yöneltmenin başladığı ve sürdüğü kademeleri karıştırma",
+      "neden": "Rehberlik ve alan seçimi ortaöğretimle özdeşleştirildiği için başlangıç kademesi yanlış seçilir.",
+      "hatirlatma": "Yöneltme ilköğretimde başlar, ortaöğretimde devam eder.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["ilkogretim", "ortaogretim"]
+    },
+    {
+      "id": "yuksek-yaygin-karisikligi",
+      "ad": "Yükseköğretim ve yaygın eğitim görevleri ile mevzuat düzeyini karıştırma",
+      "neden": "İkisi de toplumsal aydınlanmaya ve mesleki gelişime değinir.",
+      "hatirlatma": "Bilimsel öğretim, araştırma ve yayın yükseköğretimdedir; çağdaş gelişmelere uyum, dayanışma, beslenme ve boş zaman yaygın eğitimdedir. Mesleki-teknik yaygın eğitim koordinasyonu kanunla düzenlenir.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["yuksekogretim", "yaygin-egitim"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "k1739b-al-1",
+      "rol": "alistirma",
+      "altKavram": "okul-oncesi",
+      "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi okul öncesi eğitimin amaç ve görevlerinden biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 587, "pdfSayfa": 568 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 587 Örnek Soru (D)." },
+      "secenekler": [
+        { "metin": "Çocukların Türkçeyi doğru ve güzel konuşmalarını sağlamak", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Çocukların beden, zihin ve duygu gelişmesini sağlamak", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı yaratmak", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlamak" },
+        { "metin": "Çocukların iyi alışkanlıklar kazanmasını sağlamak", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İlgi, istidat ve kabiliyetleri yönünden hayata ve üst öğrenime hazırlama okul öncesi eğitimin değil **ilköğretimin** amacıdır."
+      ]
+    },
+    {
+      "id": "k1739b-al-2",
+      "rol": "alistirma",
+      "altKavram": "okul-oncesi",
+      "soru": "1739 sayılı Kanun'a göre MEB'e bağlı diğer öğretim kurumları bünyesinde açılabilen okul öncesi eğitim kurumu hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 587, "pdfSayfa": 568 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 587 Örnek Soru (C)." },
+      "secenekler": [
+        { "metin": "Anaokulları", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Anasınıfları", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Uygulama sınıfları" },
+        { "metin": "İş okulları", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Kreşler", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Anaokulları bağımsız, anasınıfları ilköğretim okuluna bağlı, **uygulama sınıfları** ise ilgili diğer öğretim kurumlarına bağlı olarak açılır."
+      ]
+    },
+    {
+      "id": "k1739b-al-3",
+      "rol": "alistirma",
+      "altKavram": "ortaogretim",
+      "soru": "1739 sayılı Kanun'a göre 'Yöneltme ...... başlar; yanılmaları önlemek ve muhtemel gelişmelere göre yeniden yöneltmeyi sağlamak için ...... de devam eder.' boşluklarına sırasıyla neler gelmelidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 589, "pdfSayfa": 570 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 589 Örnek Soru (B)." },
+      "secenekler": [
+        { "metin": "okul öncesinde – ilköğretimde", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "ilköğretimde – ortaöğretimde" },
+        { "metin": "okul öncesinde – ortaöğretimde", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "ortaöğretimde – yükseköğretimde", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "ilköğretimde – yükseköğretimde", "yanilgi": "yoneltme-kademe-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kanun hükmüne göre yöneltme **ilköğretimde** başlar ve yanılmaları önlemek üzere **ortaöğretimde** de devam eder."
+      ]
+    },
+    {
+      "id": "k1739b-al-4",
+      "rol": "alistirma",
+      "altKavram": "yuksekogretim",
+      "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi yükseköğretimin amaç ve görevlerinden değildir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 590, "pdfSayfa": 571 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 590 Örnek Soru (B)." },
+      "secenekler": [
+        { "metin": "Çeşitli kademelerde bilimsel öğretim yapmak", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uyum sağlayıcı eğitim imkânları hazırlamak" },
+        { "metin": "Türk toplumunun genel seviyesini yükseltici bilim verilerini söz ve yazıyla halka yaymak", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Bilimsel, teknik ve kültürel sorunları çözmek için bilimleri derinleştirecek araştırmalar yapmak", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Araştırma sonuçlarını gösteren ve bilim-tekniğin ilerlemesini sağlayan yayınlar yapmak", "yanilgi": "yuksek-yaygin-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uyum sağlayıcı eğitim imkânları hazırlamak yükseköğretimin değil **yaygın eğitimin** amaç ve görevidir."
+      ]
+    },
+    {
+      "id": "k1739b-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "okul-oncesi",
+      "soru": "1739 sayılı Kanun'a göre aşağıdakilerden hangisi okul öncesi eğitimin amaç ve görevlerinden biridir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 9, "basiliSayfa": 596, "pdfSayfa": 577 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Her Türk çocuğuna iyi vatandaşlık için gerekli temel bilgi, beceri ve alışkanlıkları kazandırmak", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Her Türk çocuğunu millî ahlak anlayışına uygun yetiştirmek", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Elverişsiz çevre ve ailelerden gelen çocuklar için ortak bir yetişme ortamı yaratmak" },
+        { "metin": "Her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden hayata ve üst öğrenime hazırlamak", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Bütün öğrencilere yurdun sosyal ve kültürel kalkınmasına katkı bilinci kazandırmak", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Elverişsiz çevre ve ailelerden gelen çocuklar için ortak yetişme ortamı yaratmak **okul öncesi eğitimin** amaçlarındandır; diğerleri ilköğretim veya ortaöğretime aittir."
+      ]
+    },
+    {
+      "id": "k1739b-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "yaygin-egitim",
+      "siralamaSabit": true,
+      "soru": "I. Toplu yaşama, dayanışma, yardımlaşma, birlikte çalışma ve örgütlenme anlayışı kazandırmak\nII. Toplumun genel seviyesini yükseltici bilim verilerini söz ve yazıyla halka yaymak\nIII. Millî kültür değerlerini koruyucu, geliştirici ve benimsetici eğitim yapmak\nIV. Öğrencileri yükseköğretime veya hem mesleğe hem yükseköğretime hazırlamak\nYukarıdakilerden hangileri yaygın eğitimin amaç ve görevlerindendir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 11, "basiliSayfa": 596, "pdfSayfa": 577 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yalnız IV", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "I, III ve IV", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "II ve IV", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "I ve III" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "İkinci ifade yükseköğretimin, dördüncü ifade ortaöğretimin görevidir.",
+        "Birinci ve üçüncü ifadeler doğrudan **yaygın eğitimin** amaç ve görevlerindendir."
+      ]
+    },
+    {
+      "id": "k1739b-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "yuksekogretim",
+      "soru": "Aşağıdakilerden hangisi 1739 sayılı Kanun'da yükseköğretimin amaç ve görevleri arasında sayılmamıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 12, "basiliSayfa": 597, "pdfSayfa": 578 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Çeşitli kademelerde bilimsel öğretim yapmak", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Çağımızın bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelerine uyum sağlayan eğitim imkânları hazırlamak" },
+        { "metin": "Toplumun genel seviyesini yükseltici bilim verilerini söz ve yazıyla halka yaymak", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Bilimsel, teknik ve kültürel sorunları çözmek üzere araştırma-inceleme yapmak", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Öğrencileri bilim politikasına ve yüksek seviyeli insan gücü ihtiyacına göre yetiştirmek", "yanilgi": "yuksek-yaygin-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Vatandaşların çağdaş bilimsel, teknolojik, iktisadi, sosyal ve kültürel gelişmelere uyumunu sağlayıcı eğitim imkânları hazırlamak **yaygın eğitimin** görevidir."
+      ]
+    },
+    {
+      "id": "k1739b-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "okul-oncesi",
+      "siralamaSabit": true,
+      "soru": "I. Anaokulları\nII. Anasınıfları\nIII. Uygulama sınıfları\n1739 sayılı Kanun'a göre yukarıdakilerden hangileri MEB'e bağlı diğer öğretim kurumları bünyesinde açılabilen okul öncesi eğitim kurumudur?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 13, "basiliSayfa": 597, "pdfSayfa": 578 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yalnız III" },
+        { "metin": "I ve II", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "I, II ve III", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Anaokulları bağımsız kurulur, anasınıfları ilköğretim okullarına bağlıdır; yalnızca **uygulama sınıfları** ilgili diğer öğretim kurumlarına bağlı açılır."
+      ]
+    },
+    {
+      "id": "k1739b-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "yaygin-egitim",
+      "siralamaSabit": true,
+      "soru": "I. Genel yaygın eğitim programlarının düzenleniş şekli yönetmelikle tespit edilir.\nII. Genel, mesleki ve teknik yaygın eğitimdeki resmi, özel ve gönüllü kuruluşlar arası koordinasyon MEB'ce sağlanır.\nIII. Mesleki-teknik yaygın eğitim yürüten bakanlıklar, özerk kurumlar ve işletmeler arasındaki koordinasyon esasları yönetmelikle düzenlenir.\nBu üç ifade Doğru (D) – Yanlış (Y) olarak sıralandığında sonuç hangisi olur?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 14, "basiliSayfa": 597, "pdfSayfa": 578 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (B: D-D-Y) ile uyumlu." },
+      "secenekler": [
+        { "metin": "D – D – D", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "D – D – Y" },
+        { "metin": "Y – D – Y", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Y – Y – Y", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "D – Y – D", "yanilgi": "yuksek-yaygin-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İlk iki ifade doğrudur.",
+        "Üçüncü ifade yanlıştır; mesleki-teknik yaygın eğitimdeki bakanlıklar, özerk kurumlar ve işletmeler arası koordinasyon ve işbirliği esasları yönetmelikle değil **kanunla** düzenlenir."
+      ]
+    },
+    {
+      "id": "k1739b-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "yuksekogretim",
+      "siralamaSabit": true,
+      "soru": "I. Çeşitli kademelerde bilimsel öğretim yapmak\nII. Araştırma sonuçlarını gösteren, bilim ve tekniğin ilerlemesini sağlayan yayınlar yapmak\nBu iki görev 1739 sayılı Kanun'a göre hangi bölümün amaç ve görevlerindendir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 15, "basiliSayfa": 597, "pdfSayfa": 578 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İlköğretim", "yanilgi": "okul-oncesi-ilkogretim-karisikligi" },
+        { "metin": "Ortaöğretim", "yanilgi": "yoneltme-kademe-karisikligi" },
+        { "metin": "Yükseköğretim" },
+        { "metin": "Yaygın eğitim", "yanilgi": "yuksek-yaygin-karisikligi" },
+        { "metin": "Hayat boyu öğrenme", "yanilgi": "yuksek-yaygin-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bilimsel öğretim yapmak ve bilimsel araştırma sonuçlarını yayınlamak **yükseköğretimin** görevlerindendir."
+      ]
+    },
+    {
+      "id": "k1739b-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "ilkogretim",
+      "soru": "'Mecburi ilköğretim çağı, ----- yaş grubundaki çocukları kapsar. İlkokulların birinci sınıflarına o yılın ----- tarihinde ----- ayını dolduran çocukların kaydı yapılır.' boşluklarına sırasıyla neler getirilmelidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 20, "basiliSayfa": 598, "pdfSayfa": 579 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "6–14 / 31 Aralık / 72" },
+        { "metin": "6–13 / 30 Eylül / 69", "yanilgi": "yas-tarih-karisikligi" },
+        { "metin": "5–14 / 31 Ekim / 67", "yanilgi": "yas-tarih-karisikligi" },
+        { "metin": "6–14 / 30 Eylül / 68", "yanilgi": "yas-tarih-karisikligi" },
+        { "metin": "7–14 / 1 Haziran / 70", "yanilgi": "yas-tarih-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "1739 sayılı Kanun'a göre mecburi ilköğretim çağı **6–14 yaş** grubudur ve birinci sınıfa o yılın **31 Aralık** tarihinde **72 ay**ını dolduran çocuklar kaydedilir."
+      ]
+    },
+    {
+      "id": "k1739b-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "ortaogretim",
+      "soru": "1739 sayılı Kanun'a göre zorunlu ortaöğretim hangi eğitim-öğretim yılından itibaren uygulanmaya başlanmıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 19, "basiliSayfa": 598, "pdfSayfa": 579 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "KITAP Konu Testi cevap anahtarı 2012-2013 dese de bu başlangıç yılı konu anlatımı (basılı 581-594) ve Anahtar Notlar (basılı 599-601) sayfalarında yer almamaktadır."
+    }
+  ]
+}

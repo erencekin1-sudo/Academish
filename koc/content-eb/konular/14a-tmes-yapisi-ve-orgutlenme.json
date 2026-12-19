@@ -1,0 +1,416 @@
+{
+  "id": "tmes-yapisi-ve-orgutlenme",
+  "dersId": "turk-milli-egitim-sistemi",
+  "sira": 1,
+  "ad": "Türk Millî Eğitim Sisteminin Yapısı, İlkeleri, Öğretmenlik Mesleği ve TYMM",
+  "onkosullar": [],
+  "ozet": "Türk Millî Eğitim Sistemi, T.C. Anayasası ve 14/6/1973 tarihli ve 1739 sayılı Millî Eğitim Temel Kanunu'na dayanır; örgün ve yaygın eğitim olmak üzere iki ana yapıdan oluşur.\nÖrgün eğitim; okul öncesi (3–6 yaş, zorunlu değil), ilköğretim (1–4 ilkokul ve 5–8 ortaokul, zorunlu ve ücretsiz), ortaöğretim (zorunlu, genellikle 4 yıl) ve yükseköğretimden oluşur.\nSistemin temel ilkeleri arasında genellik ve eşitlik, fırsat ve imkân eşitliği, yöneltme, eğitim hakkı, süreklilik, bilimsellik, planlılık, laiklik, demokrasi eğitimi ve karma eğitim öne çıkar.\n7528 sayılı Öğretmenlik Mesleği Kanunu öğretmenliği özel bir ihtisas mesleği sayar; en az lisans mezuniyeti ve hazırlık eğitiminde başarı arar. Türkiye Yüzyılı Maarif Modeli ise 'yetkin ve erdemli insan' profilini dört bütünlük boyutu ve on bileşen üzerinden kurgular.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "529-531", "pdfSayfa": "513-515" },
+    { "kod": "KITAP", "basiliSayfa": "537-542", "pdfSayfa": "521-526" },
+    { "kod": "SB", "basiliSayfa": "46-51", "pdfSayfa": "44-49" }
+  ],
+  "kavramlar": [
+    {
+      "id": "orgun-yaygin-egitim",
+      "ad": "Örgün ve Yaygın Eğitim",
+      "tanim": "Örgün eğitim belirli yaş gruplarına yönelik düzenli ve kademeli okul eğitimidir; yaygın eğitim ise örgün eğitim dışında kalan bireylerin genel kültür, mesleki bilgi ve becerilerini geliştiren yaşam boyu eğitim faaliyetleridir.",
+      "karisir": ["genel-ve-kademe-amaclari"]
+    },
+    {
+      "id": "genel-ve-kademe-amaclari",
+      "ad": "Genel Amaçlar ve Kademe Amaçları",
+      "tanim": "1739 sayılı Kanun hem tüm sistem için geçerli genel amaçları hem de okul öncesi, ilköğretim, ortaöğretim, yükseköğretim ve yaygın eğitimin kendine özgü amaç ve görevlerini ayrı ayrı belirler.",
+      "karisir": ["orgun-yaygin-egitim", "temel-ilkeler"]
+    },
+    {
+      "id": "temel-ilkeler",
+      "ad": "Türk Millî Eğitiminin Temel İlkeleri",
+      "tanim": "Eğitim-öğretim hizmetlerinin yürütülmesinde esas alınan bağlayıcı ilkelerdir: genellik ve eşitlik, ferdin ve toplumun ihtiyaçları, fırsat ve imkân eşitliği, yöneltme, eğitim hakkı, süreklilik, bilimsellik, demokrasi eğitimi, laiklik, planlılık, karma eğitim, her yerde eğitim ve okul-aile iş birliği.",
+      "karisir": ["genel-ve-kademe-amaclari"]
+    },
+    {
+      "id": "ogretmenlik-meslegi",
+      "ad": "Öğretmenlik Mesleği (7528 Sayılı Kanun)",
+      "tanim": "Genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi hazırlığı gerektiren özel bir ihtisas mesleğidir; seçim için en az lisans düzeyinde mezuniyet ve hazırlık eğitiminde başarı şarttır.",
+      "karisir": ["temel-ilkeler"]
+    },
+    {
+      "id": "tymm-ogrenci-profili",
+      "ad": "TYMM Öğrenci Profili",
+      "tanim": "Türkiye Yüzyılı Maarif Modeli'nin merkezinde insan yer alır; bilme ile sorumluluğu bütünleştiren nihai öğrenci profili 'yetkin ve erdemli insan'dır ve on bileşenden oluşur.",
+      "karisir": ["dort-butunluk-boyutu"]
+    },
+    {
+      "id": "dort-butunluk-boyutu",
+      "ad": "Dört Bütünlük ve Olgunluk Boyutu",
+      "tanim": "TYMM öğrenci profilinin dayandığı dört felsefi eksendir: ontolojik bütünlük (ruh ve beden), epistemolojik bütünlük (bilgi ve bilgelik), zamansal bütünlük (geçmişten geleceğe eğitim) ve aksiyolojik olgunluk (ahlaki bilinç ve estetik bakış açısı).",
+      "karisir": ["tymm-ogrenci-profili"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "TMES Genel Yapısı, Amaçlar ve Eğitim Kademeleri",
+      "metin": "Türk Millî Eğitim Sistemi, devletin gözetim ve denetimi altında **T.C. Anayasası** ve **14/6/1973 tarihli, 1739 sayılı Millî Eğitim Temel Kanunu** çerçevesinde yürütülür. Sistem; Atatürk ilke ve inkılaplarına bağlı, laik, demokratik, millî ve evrensel değerleri dengeleyen, bilimsel düşünen ve üretken bireyler yetiştirmeyi amaçlar.\nGenel yapı **örgün** ve **yaygın** eğitim olarak ikiye ayrılır. Halk eğitim merkezleri, mesleki eğitim merkezleri ve Olgunlaşma Enstitüsü yaygın eğitim kapsamındaki başlıca kurumlardandır. Planlı ve programlı bir kurs veya seminer kapsamındaki öğrenmeler **formal (yaygın)**; aile içinde kendiliğinden gerçekleşen öğrenmeler ise **informal** eğitimdir.",
+      "tablo": {
+        "basliklar": ["Kademe / Yapı", "Zorunluluk ve Süre", "Temel Kapsam ve Ayırt Edici Hedef"],
+        "satirlar": [
+          ["Okul Öncesi", "Zorunlu değil · 3–6 yaş", "Bedensel, zihinsel, duygusal ve sosyal gelişimi destekler; Türkçeyi doğru konuşma ve ilköğretime hazırlık sağlar."],
+          ["İlköğretim", "Zorunlu ve ücretsiz · 1–4 (ilkokul) ve 5–8 (ortaokul)", "İyi bir vatandaş için temel bilgi, beceri, davranış ve alışkanlıkları kazandırır."],
+          ["Ortaöğretim (Lise)", "Zorunlu · genellikle 4 yıl", "Genel, mesleki ve Anadolu liseleri; asgari ortak genel kültür kazandırır, yükseköğretime veya iş hayatına hazırlar."],
+          ["Yükseköğretim", "Zorunlu değil · ön lisans, lisans, yüksek lisans, doktora", "Üniversite, fakülte, yüksekokul, MYO, enstitü, konservatuvar, uygulama ve araştırma merkezleri; bilimsel araştırma ve yayın yapar. (ÖSYM sınavlarıyla kabul.)"],
+          ["Yaygın Eğitim", "Zorunlu değil · yaşam boyu", "Okuma-yazma, meslek edindirme, hobi ve eksik eğitimi tamamlama; Halk Eğitim Merkezleri, Mesleki Eğitim Merkezleri, Olgunlaşma Enstitüsü."]
+        ]
+      },
+      "uyari": "Kademe amaçları sorularda sıkça birbiriyle yer değiştirilir: **iyi vatandaş için temel bilgi** ilköğretim; **asgari ortak genel kültür** ortaöğretim; **bilim verilerini sözle ve yazıyla halka yayma** yükseköğretim amaçları arasındadır. Ayrıca **Millî Eğitim Akademisi** yükseköğretim kurumları arasında sayılmaz."
+    },
+    {
+      "baslik": "Türk Millî Eğitiminin Temel İlkeleri",
+      "metin": "1739 sayılı Kanun'da sistemin işleyişine yön veren temel ilkeler tanımlanmıştır. Sorularda genellikle kısa bir örnek durum veya öncül verilip hangi ilkeye karşılık geldiği sorgulanır.",
+      "tablo": {
+        "basliklar": ["İlke", "Ayırt Edici Anahtar İfade"],
+        "satirlar": [
+          ["Genellik ve eşitlik", "Dil, din, ırk, cinsiyet ve engellilik ayrımı olmaksızın herkese açık olma."],
+          ["Ferdin ve toplumun ihtiyaçları", "Bireyin istek ve yeteneği ile toplumun gereksinimleri arasında denge."],
+          ["Fırsat ve imkân eşitliği", "Maddi imkândan yoksun başarılı öğrencilere burs, kredi, parasız yatılılık ve özel tedbirler."],
+          ["Yöneltme", "İlgi ve yeteneğe göre yönlendirme; hazırlık sınıfları, rehberlik ve objektif ölçme."],
+          ["Eğitim hakkı", "Her bireyin eğitim hakkının devlet güvencesinde olması; ilköğretimden sonra kabiliyet ölçüsünde yararlanma."],
+          ["Süreklilik", "Eğitimin okul sıralarıyla sınırlı olmayıp yaşam boyu devam etmesi."],
+          ["Bilimsellik", "Program, yöntem ve araçların bilimsel veriler ile teknolojik yeniliklere göre sürekli geliştirilmesi."],
+          ["Atatürk inkılap/ilkeleri ve milliyetçiliği", "Her kademe programında ve faaliyetinde Anayasadaki Atatürk milliyetçiliği ve inkılaplarının esas alınması."],
+          ["Demokrasi eğitimi", "Demokrasi bilinci, yurt yönetimi bilgisi, sorumluluk ve manevi değerlere saygı."],
+          ["Laiklik", "Din ve devlet işlerinin ayrılığı; dinî baskı ve ayrımcılık yasağı."],
+          ["Planlılık", "Eğitim–insangücü–istihdam ilişkisi, kalkınma hedefleri, sanayi ve tarımda modernleşme, mesleki-teknik eğitime ağırlık."],
+          ["Karma eğitim", "Kız ve erkek karma eğitim esas; tür, imkân ve zorunluluklara göre ayrılabilir."]
+        ]
+      },
+      "uyari": "Kitap s. 530'da 13 ilke sıralanırken **Atatürk ilke ve inkılaplarına bağlılık** maddesi iki kez tekrarlanmıştır (4. ve 9. maddeler). Buna karşılık 1739 sayılı Kanun'da yer alan **Her yerde eğitim** ve **Eğitim kampüsleri ve okul ile ailenin iş birliği** ilkeleri kitap listesinde eksiktir. Ayrıca s. 531'deki örnek soru çözümünde süreklilik ilkesi için sehven '2. madde' yazılmıştır; 2. madde genel amaçları düzenler."
+    },
+    {
+      "baslik": "7528 Sayılı Kanun, Öğretmenlik Etiği ve Atatürk'ün Eğitim Felsefesi",
+      "metin": "Öğretmenlik mesleğine ilişkin esaslar **7528 sayılı Öğretmenlik Mesleği Kanunu**nda düzenlenmiştir. Kanunda öğretmenlik; genel kültür, özel alan eğitimi ve meslek bilgisi hazırlığı gerektiren **özel bir ihtisas mesleği** olarak tanımlanır.\nÖğretmenlerin ödev ve sorumlulukları **9 bent (`a–ğ`)** altında sayılır. Ayrıca derse girme, nöbet tutma, merkezî/mahallî sınav görevleri, kurul-komisyon, tören-toplantı, kulüp etkinlikleri ve rehberlik görevleri bulunur. Öğretmenler, mevzuatta açıkça belirlenen durumlar ile **olağanüstü hâl, genel afet ve salgın hastalık** hâlleri dışında meslekleriyle ilgisiz işlerde rızaları olmadan görevlendirilemez. Hak, ödev ve sorumlulukların usul ve esasları Bakanlıkça çıkarılacak **yönetmelikle** düzenlenir.\n**Atatürk'ün eğitim felsefesinde** ise bilim ve fenin rehberliği, hurafelerden uzak millî ve vatansever eğitim, millî kültürün korunup geliştirilmesi, köylünün eğitimi, cehaletin giderilmesi ve işe yarar, üretken bireyler yetiştirme öne çıkar.",
+      "tablo": {
+        "basliklar": ["Başlık", "Temel Unsur / Şart"],
+        "satirlar": [
+          ["Öğretmen Seçimi", "En az lisans düzeyinde mezuniyet (veya YÖK denkliği) + hazırlık eğitiminde başarı."],
+          ["Zorunlu Görevlendirme İstisnaları", "Mevzuatta açıkça belirlenen hâller, olağanüstü hâl, genel afet, salgın hastalık."],
+          ["Etik İlkeler (4 madde)", "Saygı ve değer verme · Adalet · Gizlilik · Öğrencilere ilham verme."],
+          ["Öğretmen Liderliği", "Salt bilgi aktarımı yerine yenilikçi yaklaşım, okul kültürünü geliştirme ve meslektaşlara katkı."]
+        ]
+      }
+    },
+    {
+      "baslik": "Türkiye Yüzyılı Maarif Modeli (TYMM) ve Öğrenci Profili",
+      "metin": "Türkiye Yüzyılı Maarif Modeli; felsefemize dayanan öğretim programlarının temel yaklaşımı, öğrenci profili, **Erdem-Değer-Eylem Çerçevesi** ve beceriler çerçevesinden oluşan bütüncül bir modeldir. Modelin merkezinde zihinsel, duygusal, bedensel, sosyal ve manevi yönleriyle **insan** vardır; **bilme** ve **sorumluluk** birbirini tamamlayan iki ana kavramdır.\nNihai hedef **yetkin ve erdemli insan** yetiştirmektir. Öğrenci profilini oluşturan **10 bileşen** şunlardır: **ahlaklı, bilge, cesaretli, estetik, iradeli, merhametli, sağlıklı, sorgulayıcı, üretken ve vatansever**.",
+      "tablo": {
+        "basliklar": ["Bütünlük / Olgunluk Boyutu", "Alt Başlık", "Ayırt Edici Anlamı"],
+        "satirlar": [
+          ["Ontolojik bütünlük", "Ruh ve beden bütünlüğü", "Fizyolojik yapı ile entelektüel, ahlaki ve duygusal yetilerin dengesi; sağlık ve akıl-vicdan uyumu."],
+          ["Epistemolojik bütünlük", "Bilgi ve bilgelik", "Nasıl düşündüğü, bilgiye erişme ve öğrenme süreçleri; eleştirel/analitik düşünme ve bilginin yaşamda kullanımı."],
+          ["Zamansal bütünlük", "Geçmişten geleceğe eğitim", "Yaşam boyu süreç; bireysel geçmiş ile toplumun ortak tarihsel tecrübe, kültür ve değerlerinin bütünlüğü."],
+          ["Aksiyolojik olgunluk", "Ahlaki bilinç ve estetik bakış açısı", "Etik ve estetik değer yargılarının olgunlaşması ve eyleme yansıması; Erdem-Değer-Eylem Çerçevesi'nin temeli."]
+        ]
+      },
+      "uyari": "Kitap s. 541 Konu Testi 4. soruda anlatımda geçen **ontolojik bütünlük** terimi yerine **ontolojik büyüklük** ifadesi kullanılmıştır; kavramın özü varlık ve ruh-beden bütünlüğüyle ilgilidir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir soru kökünde 'Eğitim kurumları dil, din, ırk ve cinsiyet ayrımı yapılmaksızın herkese açıktır' ve 'Eğitim yalnızca okulla sınırlı olmayıp yaşam boyu sürer' yargıları sırasıyla hangi temel ilkeleri ifade eder?",
+      "adimlar": [
+        "İlk yargı ayrım gözetmeksizin herkesin eşit erişimini belirttiği için **genellik ve eşitlik** ilkesidir.",
+        "İkinci yargı öğrenmenin yaşam boyu devam etmesini vurguladığı için **süreklilik** ilkesidir."
+      ],
+      "cevap": "Genellik ve eşitlik – Süreklilik"
+    },
+    {
+      "soru": "Bir öğretmene rızası dışında mesleğiyle ilgisi olmayan bir görev verilebilecek istisnai durumlar 7528 sayılı Kanun'da nasıl sayılmıştır?",
+      "adimlar": [
+        "Ana kural, öğretmenlerin meslekleriyle ilgili olmayan iş ve faaliyetlerde rızaları dışında görevlendirilememesidir.",
+        "İstisnalar: mevzuatta açıkça belirlenen hususlar ile **olağanüstü hâl**, **genel afet** ve **salgın hastalık** durumlarıdır."
+      ],
+      "cevap": "Mevzuatta açıkça belirlenen hâller ile olağanüstü hâl, genel afet ve salgın hastalık"
+    },
+    {
+      "soru": "Türkiye Yüzyılı Maarif Modeli'nde bilgiye erişim, doğruluk ve eleştirel düşünme ile değerlerin eyleme dönüştürülmesi sırasıyla hangi boyutlara karşılık gelir?",
+      "adimlar": [
+        "Bilgiye nasıl erişildiği, nasıl öğrenildiği ve bilginin yaşamda kullanımı **epistemolojik bütünlük** boyutudur.",
+        "Ahlaki bilinç, etik/estetik değer yargıları ve Erdem-Değer-Eylem Çerçevesi **aksiyolojik olgunluk** boyutudur."
+      ],
+      "cevap": "Epistemolojik bütünlük – Aksiyolojik olgunluk"
+    }
+  ],
+  "ipuclari": [
+    "Yaş ve süreleri tek blokta tut: okul öncesi **3–6 yaş** (zorunlu değil), ilköğretim **1–4 + 5–8** (zorunlu ve ücretsiz), ortaöğretim genellikle **4 yıl** (zorunlu).",
+    "Yükseköğretim amacı sorusunda **bilim verilerini halka yayma** ifadesi yaygın eğitim değil **yükseköğretim** görevidir; buna dikkat et.",
+    "TYMM'de **4 boyut** için eşleşme kodlaması: ontolojik = varlık/ruh-beden, epistemolojik = bilgi/bilgelik, zamansal = geçmiş-gelecek, aksiyolojik = ahlak/estetik değer.",
+    "7528 sayılı Kanun'da görevlendirme istisnası üçlüsü: **OHAL – genel afet – salgın hastalık** (+ mevzuatta açıkça belirlenen hâller)."
+  ],
+  "yanilgilar": [
+    {
+      "id": "kademe-amaci-karisikligi",
+      "ad": "Kademe amaç ve kurumlarını karıştırma",
+      "neden": "İlköğretim, ortaöğretim, yükseköğretim ve yaygın eğitimin görev ifadeleri ile yükseköğretim kurumları listesi birbirine benzer görünür.",
+      "hatirlatma": "Temel vatandaşlık bilgisi ilköğretim, asgari ortak genel kültür ortaöğretim, bilimi halka yayma yükseköğretim görevidir. Millî Eğitim Akademisi yükseköğretim kurumu değildir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["genel-ve-kademe-amaclari", "orgun-yaygin-egitim"]
+    },
+    {
+      "id": "orgun-yaygin-siniri",
+      "ad": "Örgün, yaygın ve informal eğitimi karıştırma",
+      "neden": "Okul dışındaki her öğrenme informal sanılır; oysa kurs ve seminerler planlı olduğundan yaygın (formal) eğitimdir.",
+      "hatirlatma": "Halk eğitim kursu, banka semineri ve ehliyet kursu yaygın eğitimdir; aile içi kendiliğinden öğrenme informal eğitimdir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["orgun-yaygin-egitim"]
+    },
+    {
+      "id": "ilke-kavram-karisikligi",
+      "ad": "Temel ilkelerin anahtar ölçütlerini karıştırma",
+      "neden": "Süreklilik ile planlılık, genellik-eşitlik ile fırsat-imkân eşitliği ve bilimsellik kavramları benzer ifadeler içerir.",
+      "hatirlatma": "Ayrım yokluğu = genellik ve eşitlik; burs/yatılılık desteği = fırsat ve imkân eşitliği; insangücü-istihdam = planlılık; yaşam boyu eğitim = süreklilik.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["temel-ilkeler"]
+    },
+    {
+      "id": "ogretmen-yukumluluk-yanilgisi",
+      "ad": "7528 kapsamındaki görevlendirme ve nitelik şartlarını karıştırma",
+      "neden": "İstisnai görevlendirme hâlleri veya zorunlu hazırlık eğitimi şartı gözden kaçırılır.",
+      "hatirlatma": "Rıza dışı görevlendirme yalnızca mevzuat, OHAL, genel afet ve salgın hastalık hâllerinde mümkündür; en az lisans ve hazırlık eğitimi başarısı aranır.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["ogretmenlik-meslegi"]
+    },
+    {
+      "id": "tymm-boyut-karisikligi",
+      "ad": "TYMM öğrenci profili ve bütünlük boyutlarını karıştırma",
+      "neden": "Ontolojik, epistemolojik, zamansal ve aksiyolojik terimleri günlük dilde sık kullanılmadığından birbirine karıştırılır.",
+      "hatirlatma": "Ontoloji = varlık/ruh-beden, epistemoloji = bilgi-bilgelik, zamansal = tarihsel süreklilik, aksiyoloji = ahlak ve estetik değer. Profil = yetkin ve erdemli insan.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["tymm-ogrenci-profili", "dort-butunluk-boyutu"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "tmes1-al-1",
+      "rol": "alistirma",
+      "altKavram": "orgun-yaygin-egitim",
+      "soru": "Türk Millî Eğitim Sistemi'nde okul öncesi eğitimin yaş aralığı ve ortaöğretimin genel süresi aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 529, "pdfSayfa": 513 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false },
+      "secenekler": [
+        { "metin": "2–5 yaş · genellikle 3 yıl", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "3–6 yaş · genellikle 4 yıl" },
+        { "metin": "4–7 yaş · genellikle 4 yıl", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "3–6 yaş · genellikle 5 yıl", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "3–5 yaş · genellikle 3 yıl", "yanilgi": "kademe-amaci-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kitapta okul öncesi eğitim zorunlu olmayan ve **3–6 yaş** arasındaki çocuklara yönelik kademe olarak tanımlanır.",
+        "Ortaöğretim (lise) zorunludur ve genellikle **4 yıl** sürer."
+      ]
+    },
+    {
+      "id": "tmes1-al-2",
+      "rol": "alistirma",
+      "altKavram": "ogretmenlik-meslegi",
+      "soru": "7528 sayılı Öğretmenlik Mesleği Kanunu'na göre öğretmenlerin meslekleriyle ilgili olmayan iş ve faaliyetlerde rızaları dışında görevlendirilebilmeleri için aşağıdakilerden hangisi istisnai durumlar arasında **yer almaz**?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 537, "pdfSayfa": 521 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false },
+      "secenekler": [
+        { "metin": "Olağanüstü hâl", "yanilgi": "ogretmen-yukumluluk-yanilgisi" },
+        { "metin": "Genel afet", "yanilgi": "ogretmen-yukumluluk-yanilgisi" },
+        { "metin": "Salgın hastalık", "yanilgi": "ogretmen-yukumluluk-yanilgisi" },
+        { "metin": "Mevzuatta açıkça belirlenen hususlar", "yanilgi": "ogretmen-yukumluluk-yanilgisi" },
+        { "metin": "Okul idaresinin yıllık performans hedefi" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "7528 sayılı Kanun'da istisnalar mevzuatta açıkça belirlenen hususlar ile **olağanüstü hâl, genel afet ve salgın hastalık** olarak sayılmıştır.",
+        "Okul idaresinin yıllık performans hedefi bu istisnalar arasında yer almaz."
+      ]
+    },
+    {
+      "id": "tmes1-al-3",
+      "rol": "alistirma",
+      "altKavram": "temel-ilkeler",
+      "soru": "Bakanlık, hastane sınıflarında görev alacak öğretmenler için görev öncesinde uyum eğitimi düzenlemeyi planlamaktadır. Bu uygulama temel ilkelerden en çok hangisini destekler?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 531, "pdfSayfa": 515 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 531 cevabı (B) ile uyumlu. Not: Çözüm metninde sehven '1739 Md. 2' yazılmıştır; Md. 2 genel amaçları düzenler." },
+      "secenekler": [
+        { "metin": "Bilimsellik", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Süreklilik" },
+        { "metin": "Karma eğitim", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Yöneltme", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Okul aile iş birliği", "yanilgi": "ilke-kavram-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Eğitimin yaşamın ve meslek hayatının farklı aşamalarında devam etmesini vurgulayan temel ilke **süreklilik**tir."
+      ]
+    },
+    {
+      "id": "tmes1-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "genel-ve-kademe-amaclari",
+      "soru": "Öğrencilerin kendi yeteneklerini fark etmesi ve bu yetenekleri geliştirmesi, eğitimin hangi temel amacı kapsamındadır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 1, "basiliSayfa": 541, "pdfSayfa": 525 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (1-C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Psikolojik", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Tarihî", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Bireysel" },
+        { "metin": "Felsefi", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Toplumsal", "yanilgi": "kademe-amaci-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bireyin kendi gizil güçlerini keşfetmesi ve geliştirmesi doğrudan eğitimin **bireysel** amacına karşılık gelir."
+      ]
+    },
+    {
+      "id": "tmes1-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "dort-butunluk-boyutu",
+      "soru": "Kişinin ahlaki, etik ve değer temelli bir yaşam sürmeye yönelik farkındalık ve yetkinlik düzeyi Türkiye Yüzyılı Maarif Modeli'nde hangi kavramla karşılanır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 2, "basiliSayfa": 541, "pdfSayfa": 525 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (2-A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Aksiyolojik olgunluk" },
+        { "metin": "Ontolojik bütünlük", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Duygusal yeti", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Epistemolojik bütünlük", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Estetik olgunluk", "yanilgi": "tymm-boyut-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Etik ve değer yargılarının olgunlaşmasını, ahlaki bilincin eyleme yansımasını tanımlayan boyut **aksiyolojik olgunluk**tur."
+      ]
+    },
+    {
+      "id": "tmes1-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "dort-butunluk-boyutu",
+      "soru": "Bilgi edinme, anlama ve paylaşma süreçlerinde tutarlılık, doğruluk ve etik ilkelerle hareket etme aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 3, "basiliSayfa": 541, "pdfSayfa": 525 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (3-D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Aksiyolojik olgunluk", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Ontolojik bütünlük", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Duygusal yeti", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Epistemolojik bütünlük" },
+        { "metin": "Estetik olgunluk", "yanilgi": "tymm-boyut-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Bilgiye erişme, anlama, öğrenme ve kullanma süreçlerine odaklanan boyut **epistemolojik bütünlük**tür."
+      ]
+    },
+    {
+      "id": "tmes1-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "genel-ve-kademe-amaclari",
+      "soru": "1739 sayılı Millî Eğitim Temel Kanunu'na göre aşağıdakilerden hangisi yükseköğretimin amaç ve görevleri arasında **yer almaz**?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 5, "basiliSayfa": 541, "pdfSayfa": 525 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (5-B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Çeşitli kademelerde bilimsel öğretim yürütmek", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Bireylerin zihin gelişiminin yanında beden ve duygu yönünden de gelişimini amaçlamak" },
+        { "metin": "Bilim verilerini söz ve yazıyla halka yayarak yaygın eğitim hizmetinde bulunmak", "yanilgi": "orgun-yaygin-siniri" },
+        { "metin": "Bilimsel, teknik ve kültürel sorunları çözmeye yönelik derinlemesine araştırma yapmak", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Araştırma sonuçlarını ve bilim-tekniği ilerleten yayınlar hazırlamak", "yanilgi": "kademe-amaci-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bilimsel öğretim, araştırma, yayın ve bilim verilerini halka yayma yükseköğretimin amaç ve görevlerindendir.",
+        "Bireylerin zihin, beden ve duygu gelişimini amaçlayan genel ifade yükseköğretime özgü amaç/görevler arasında sayılmaz."
+      ]
+    },
+    {
+      "id": "tmes1-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "genel-ve-kademe-amaclari",
+      "soru": "\"Askerî maksatlarla açılacak okullar hariç, bu kanun hükümlerine aykırı hiçbir eğitim faaliyeti yürütülemez.\" hükmü, 1739 sayılı Kanun'da devletin hangi görev ve sorumluluk başlığıyla ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 542, "pdfSayfa": 526 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (6-D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yürütme", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Gözetim ve denetim", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Okul açma yetkisi", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Yasaklık" },
+        { "metin": "Yurt dışı eğitim", "yanilgi": "kademe-amaci-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kanuna aykırı eğitim faaliyetlerinin engellenmesini düzenleyen bu ifade **yasaklık** başlığı altındadır."
+      ]
+    },
+    {
+      "id": "tmes1-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "tymm-ogrenci-profili",
+      "soru": "Türkiye Yüzyılı Maarif Modeli'nde benimsenen öğrenci profili aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 542, "pdfSayfa": 526 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (10-E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Saygın ve saygılı insan", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Bilge ve cesur insan", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "İnanan ve inandıran insan", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Kendini gerçekleştiren ve onurlandıran insan", "yanilgi": "tymm-boyut-karisikligi" },
+        { "metin": "Yetkin ve erdemli insan" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Türkiye Yüzyılı Maarif Modeli'nin nihai öğrenci profili **yetkin ve erdemli insan** olarak tanımlanmıştır."
+      ]
+    },
+    {
+      "id": "tmes1-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "orgun-yaygin-egitim",
+      "soru": "Millî Eğitim Temel Kanunu'na göre mecburi ilköğretim çağı hangi yaş aralığını kapsar?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 1, "basiliSayfa": 46, "pdfSayfa": 44 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "SB PDF 107 cevap anahtarı (A: 6–14) olarak vermektedir; ancak KITAP anlatımında mecburi ilköğretim yaş aralığı verilmemiş olup 1739/222 değişiklikleriyle (6–13 / 6–14) çelişki şüphesi bulunmaktadır."
+    },
+    {
+      "id": "tmes1-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "temel-ilkeler",
+      "soru": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu'nda sayılan temel ilkelerden biri **değildir**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 8, "basiliSayfa": 47, "pdfSayfa": 45 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 8.E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Her yerde eğitim", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Eğitim kampüsleri ve okul ile ailenin iş birliği", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Karma eğitim", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Bilimsellik", "yanilgi": "ilke-kavram-karisikligi" },
+        { "metin": "Yeniliklere uyum sağlama" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Her yerde eğitim, eğitim kampüsleri ve okul-aile iş birliği, karma eğitim ve bilimsellik 1739 sayılı Kanun'daki temel ilkelerdendir.",
+        "**Yeniliklere uyum sağlama** adıyla ayrı bir temel ilke bulunmaz."
+      ]
+    },
+    {
+      "id": "tmes1-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "orgun-yaygin-egitim",
+      "soru": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu'nda belirtilen yükseköğretim kurumları arasında **yer almaz**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 11, "basiliSayfa": 48, "pdfSayfa": 46 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 11.C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Enstitüler", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Yüksekokullar", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Millî Eğitim Akademisi" },
+        { "metin": "Uygulama ve Araştırma Merkezleri", "yanilgi": "kademe-amaci-karisikligi" },
+        { "metin": "Konservatuvarlar", "yanilgi": "kademe-amaci-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Enstitüler, yüksekokullar, uygulama ve araştırma merkezleri ile konservatuvarlar yükseköğretim kurumları arasındadır.",
+        "**Millî Eğitim Akademisi** yükseköğretim kurumları arasında yer almaz."
+      ]
+    }
+  ]
+}

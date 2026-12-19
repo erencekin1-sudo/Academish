@@ -1,0 +1,371 @@
+{
+  "id": "tmes-merkez-tasra-yurtdisi-teskilat",
+  "dersId": "turk-milli-egitim-sistemi",
+  "sira": 2,
+  "ad": "MEB Merkez, Taşra ve Yurt Dışı Teşkilatı (1 Sayılı CBK)",
+  "onkosullar": ["tmes-yapisi-ve-orgutlenme"],
+  "ozet": "Millî Eğitim Bakanlığının teşkilat yapısı Cumhurbaşkanlığı Teşkilatı Hakkında 1 sayılı Cumhurbaşkanlığı Kararnamesi'nde düzenlenir.\nMEB; merkez, taşra ve yurt dışı teşkilatından oluşur. Merkezde 17 genel müdürlük, 2 kurul başkanlığı, 1 strateji geliştirme başkanlığı, 1 müşavirlik ve 1 özel kalem müdürlüğü olmak üzere toplam 22 hizmet birimi yer alır.\nTalim ve Terbiye Kurulu Başkanlığı Bakanlığın bilimsel danışma ve inceleme organıdır; Teftiş Kurulu Başkanlığı ise Bakanın emri veya onayı üzerine rehberlik, denetim, inceleme ve soruşturma yürütür. Millî Eğitim Şûrası tavsiye niteliğinde karar alan en büyük danışma kuruludur.\nTaşrada her il ve ilçede bir millî eğitim müdürlüğü kurulur; Bakan Cumhurbaşkanına, Bakan Yardımcıları Bakana karşı sorumludur ve bakanlıklarda en fazla 15 Bakan Müşaviri istihdam edilebilir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "531-536", "pdfSayfa": "515-520" },
+    { "kod": "KITAP", "basiliSayfa": "542", "pdfSayfa": "526" },
+    { "kod": "SB", "basiliSayfa": "46-50", "pdfSayfa": "44-48" }
+  ],
+  "kavramlar": [
+    {
+      "id": "meb-gorevleri",
+      "ad": "MEB Görevleri (1 Sayılı CBK)",
+      "tanim": "1 sayılı CBK'de 10 bent (a–h) hâlinde sayılan görevlerdir; en kritik ayrım MEB'in yalnızca yükseköğretim kurumları dışındaki eğitim-öğretim kurumlarını açma, izin verme ve denetleme yetkisine sahip olmasıdır.",
+      "karisir": ["hizmet-birimleri"]
+    },
+    {
+      "id": "hizmet-birimleri",
+      "ad": "22 Hizmet Birimi ve Ortak Görevler",
+      "tanim": "MEB merkez teşkilatındaki 22 birim (17 genel müdürlük, TTKB, Teftiş Kurulu, Strateji Geliştirme Bşk., Basın ve Halkla İlişkiler Müşavirliği, Özel Kalem Müdürlüğü) ile tüm birimlerin paylaştığı 9 bentlik ortak görevlerdir.",
+      "karisir": ["meb-gorevleri", "ttkb-ve-sura"]
+    },
+    {
+      "id": "ttkb-ve-sura",
+      "ad": "TTKB ve Millî Eğitim Şûrası",
+      "tanim": "Talim ve Terbiye Kurulu Başkanlığı, 1 sayılı CBK'ye göre Bakanlığın bilimsel danışma ve inceleme organıdır (4 bent görev); Millî Eğitim Şûrası ise 1939'dan beri toplanan, kararları tavsiye niteliğinde olan en büyük danışma kuruludur.",
+      "karisir": ["teftis-kurulu", "hizmet-birimleri"]
+    },
+    {
+      "id": "teftis-kurulu",
+      "ad": "Teftiş Kurulu Başkanlığı",
+      "tanim": "Bakanın emri veya onayıyla çalışan; Bakanlık Maarif Müfettişleri aracılığıyla rehberlik, denetim, inceleme ve soruşturma yapan ve Bakan Yardımcılarının emir yetkisi dışında kalan kurul başkanlığıdır.",
+      "karisir": ["ttkb-ve-sura", "tasra-yurtdisi-yonetim"]
+    },
+    {
+      "id": "tasra-yurtdisi-yonetim",
+      "ad": "Taşra, Yurt Dışı Teşkilatı ve Üst Yönetim",
+      "tanim": "Her il ve ilçede kurulan millî eğitim müdürlükleri, yurt dışında mahallînden sözleşmeli öğretmen alımı ve Bakan, Bakan Yardımcıları ile en fazla 15 Bakan Müşavirinden oluşan yönetim yapısıdır.",
+      "karisir": ["hizmet-birimleri", "teftis-kurulu"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "1 Sayılı CBK ve Millî Eğitim Bakanlığının Görevleri",
+      "metin": "MEB'in teşkilat yapısı **Cumhurbaşkanlığı Teşkilatı Hakkında 1 sayılı Cumhurbaşkanlığı Kararnamesi**nde düzenlenir. Bakanlığın görev ve yetkileri **10 bent (`a–h`)** olarak sıralanmıştır: program tasarlama ve denetleme, ulusal politika ve strateji belirleme, sistemi güncel tekniklerle yeniliklere açık geliştirme, fırsat eşitliğini güvence altına alma, kız öğrencilerin/engellilerin/özel ilgi bekleyenlerin katılımını yaygınlaştırma, özel yetenekliler için programlar oluşturma ve yurtdışındaki Türk vatandaşlarının eğitim ihtiyaçlarıyla ilgili iş birliği yürütme.\nBakanlığın görev tanımındaki en sık yoklanan sınır **yükseköğretim** ayrımıdır: MEB **yükseköğretim kurumları dışındaki** eğitim kurumlarını açar, izin verir ve denetler; yükseköğretim dışındaki kurumların denklik derecelerini belirler; yükseköğretimin ise yalnızca **millî eğitim politikası bütünlüğü içinde yürütülmesini** sağlar.",
+      "tablo": {
+        "basliklar": ["Bent", "Öne Çıkan Görev Alanı"],
+        "satirlar": [
+          ["a–c", "Program tasarlama/uygulama/denetleme · ulusal politika-strateji · sistemi yeniliklere açık, dinamik ve güncel modellerle geliştirme."],
+          ["ç–e", "Erişim ve fırsat eşitliği · kız öğrencilerin, engellilerin ve özel ilgi bekleyenlerin katılımı · özel yetenekliler için özel eğitim programları."],
+          ["f", "**Yükseköğretim dışındaki** eğitim-öğretim kurumlarını açmak, açılmasına izin vermek ve denetlemek."],
+          ["g–ğ", "Yurtdışındaki Türk vatandaşlarının eğitim ihtiyaçları · yükseköğretim dışı örgün/yaygın kurumların denklik dereceleri."],
+          ["h", "Yükseköğretimin millî eğitim politikası bütünlüğü içinde yürütülmesini sağlamak."]
+        ]
+      },
+      "uyari": "Sorularda en sık kurulan tuzak: 'Yükseköğretim kurumları **dâhil** eğitim kurumlarını açmak, izin vermek ve denetlemek' ifadesi **yanlıştır**; doğrusu 'dışındaki' şeklindedir."
+    },
+    {
+      "baslik": "Merkez Teşkilatı: 22 Hizmet Birimi ve Ortak Görevler",
+      "metin": "MEB merkez, taşra ve yurt dışı teşkilatından oluşur. 1 sayılı CBK'de merkez hizmet birimleri **`a`–`s`** bentleri arasında **toplam 22 birim** olarak sıralanır. Tüm bakanlık birimleri ayrıca kendi sorumluluk alanlarıyla ilgili **9 bentlik (`a–ğ`) ortak görevleri** (hedef-politika-standart, Ar-Ge, yöneltme, materyal araştırması, özel eğitim-PDR, ölçme-değerlendirme sonuçlarını değerlendirme, paydaş katılımı, bina/tesis planlaması, açılma-kapatılma esasları) yerine getirir.",
+      "tablo": {
+        "basliklar": ["Kategori", "Adet", "Birimler"],
+        "satirlar": [
+          ["Genel Müdürlükler (a–n)", "17", "Temel Eğitim · Ortaöğretim · Meslekî ve Teknik Eğitim · Din Öğretimi · Özel Eğitim ve Rehberlik · Hayat Boyu Öğrenme · Özel Öğretim Kurumları · Yenilik ve Eğitim Teknolojileri · Öğretmen Yetiştirme ve Geliştirme · Ölçme, Değerlendirme ve Sınav Hizmetleri · Yükseköğretim ve Yurt Dışı Eğitim · AB ve Dış İlişkiler · Personel · Hukuk Hizmetleri · Destek Hizmetleri · Bilgi İşlem · İnşaat ve Emlak"],
+          ["Kurul Başkanlıkları (o, ö)", "2", "Talim ve Terbiye Kurulu Başkanlığı · Teftiş Kurulu Başkanlığı"],
+          ["Diğer Birimler (p, r, s)", "3", "Strateji Geliştirme Başkanlığı · Basın ve Halkla İlişkiler Müşavirliği · Özel Kalem Müdürlüğü"]
+        ]
+      },
+      "ornek": "**Özel Öğretim Kurumları GM**: Dernek, vakıf veya gerçek/tüzel kişilerce açılan yurt ve pansiyonların açılış, devir, nakil ve kapatma esasları. **Hayat Boyu Öğrenme GM**: Zorunlu eğitim dışında eğitim-öğretimi yaşam boyu yaygınlaştırma politikaları."
+    },
+    {
+      "baslik": "Talim ve Terbiye Kurulu, Teftiş Kurulu ve Millî Eğitim Şûrası",
+      "metin": "**Talim ve Terbiye Kurulu Başkanlığı (TTKB):** 1 sayılı CBK'ye göre Bakanlığın **bilimsel danışma ve inceleme organı**dır. Oluşumu ve çalışma usul/esasları **Cumhurbaşkanı tarafından çıkarılan yönetmelikle** düzenlenir. **4 bentlik (`a–ç`)** görevi vardır: eğitim sistemi/program/ders kitaplarını hazırlatıp inceleme, bakanlık birimlerince hazırlanan program/kitap/kılavuzları inceleyip Bakana sunma, yurtdışı ilköğretim/ortaöğretim denklik ilke kararlarını Bakan onayına sunma ve diğer birimlerle iş birliği yapma.\n**Teftiş Kurulu Başkanlığı:** Bakanın **emri veya onayı** üzerine çalışır (**6 bent: `a–e`**). Rehberlik, kontrol ve denetim, raporlama ile önleyici-eğitici yaklaşımla inceleme ve soruşturma görevlerini **Bakanlık Maarif Müfettişleri** aracılığıyla yürütür; ayrıca eğitim müfettişlerinin koordinasyonunu sağlar.\n**Millî Eğitim Şûrası:** İlk kez **1939**'da toplanmıştır. Millî eğitimin en büyük **danışma kurulu**dur; Bakan tabii üyesi ve başkanıdır. Aldığı kararlar resmî/bağlayıcı olmayıp **tavsiye** niteliğindedir.",
+      "tablo": {
+        "basliklar": ["Organ", "Niteliği / Dayanak", "Kritik Ayrıntı"],
+        "satirlar": [
+          ["TTKB", "Bilimsel danışma ve inceleme organı (4 bent)", "Oluşum ve esaslar Cumhurbaşkanı yönetmeliğiyle düzenlenir."],
+          ["Teftiş Kurulu", "Denetim ve soruşturma kurulu (6 bent)", "Bakanın emri/onayıyla çalışır; Bakan Yardımcıları bu kurula emir veremez."],
+          ["Millî Eğitim Şûrası", "En büyük danışma kurulu", "İlk toplantı 1939; Bakan tabii üye ve başkan; kararlar tavsiye niteliğindedir."]
+        ]
+      },
+      "uyari": "Kaynaklarda eski mevzuat izleri görülebilir: KITAP s. 531 ve SB bazı sorularda TTKB için 'karar organı' ifadesini kullansa da 1 sayılı CBK metni (KITAP s. 533) 'bilimsel danışma ve inceleme organı' der. Ayrıca Teftiş Kurulu bendinde ç–d 'Bakanlık Maarif Müfettişleri', e bendi 'eğitim müfettişleri' unvanını kullanır."
+    },
+    {
+      "baslik": "Taşra, Yurt Dışı Teşkilatı ve Bakanlık Üst Yönetimi",
+      "metin": "Taşra teşkilatında **her ilde ve ilçede bir millî eğitim müdürlüğü** kurulur. İlçe MEM'ler görevlerini yürütürken **il millî eğitim müdürlüklerine karşı da sorumludur**. Sosyoekonomik gelişme, nüfus ve öğrenci sayısı gözetilerek farklı tip, statü ve yetkilerde kurulabilir; ayrı birimler açılabilir. İl MEM'lerde denetim ve soruşturma için **eğitim müfettişi** ve **eğitim müfettiş yardımcısı** istihdam edilebilir.\nYurt dışı teşkilatında; Türkiye'deki veya YÖK denkliği kabul edilen yurtdışındaki eğitim fakültelerinin ilgili bölümlerinden **lisans** düzeyinde mezun olup ilgili ülke vatandaşlığına veya **süresiz oturma ve çalışma iznine** sahip kişilerden **mahallînden sözleşmeli statüde** öğretmen olarak hizmet alınabilir.",
+      "tablo": {
+        "basliklar": ["Makam / Kademe", "Yetki ve Sorumluluk"],
+        "satirlar": [
+          ["Bakan", "Bakanlığın en üst amiri; merkez, taşra, yurt dışı ve bağlı/ilgili/ilişkili kuruluşları denetler; **Cumhurbaşkanına** karşı sorumludur."],
+          ["Bakan Yardımcıları", "Bakanın emrinde ve yardımcısı; **Bakanlık Teftiş Kurulu hariç** bakanlık kuruluşlarına emir verir; **Bakana** karşı sorumludur."],
+          ["Bakan Müşavirliği", "Bakanlıklarda sayısı **on beşi (15) geçmemek üzere** istihdam edilebilir."],
+          ["Taşra (İl / İlçe MEM)", "Doğrudan illerde ve ilçelerde eğitim hizmetlerini yürütür; ilçe MEM il MEM'e karşı da sorumludur."]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "1 sayılı CBK'ye göre bir derneğin öğrenciler için yurt açması ve kapatılmasıyla ilgili esasları belirleyip denetlemek hangi birimin görevidir; zorunlu eğitim dışındaki yaşam boyu öğrenme politikaları ise hangi birime aittir?",
+      "adimlar": [
+        "Öğrenci yurdu ve pansiyonlarının açılış, devir, nakil ve kapatılması **Özel Öğretim Kurumları Genel Müdürlüğü**nün görevidir.",
+        "Zorunlu eğitim dışında eğitim-öğretimi yaşam boyu yaygınlaştırma **Hayat Boyu Öğrenme Genel Müdürlüğü**ne aittir."
+      ],
+      "cevap": "Özel Öğretim Kurumları GM – Hayat Boyu Öğrenme GM"
+    },
+    {
+      "soru": "Bakanlık teşkilatında Bakan Yardımcılarının emir veremediği birim hangisidir ve bakanlıklarda en fazla kaç Bakan Müşaviri görevlendirilebilir?",
+      "adimlar": [
+        "1 sayılı CBK'ye göre Bakan Yardımcıları **Bakanlık Teftiş Kurulu hariç** bakanlık kuruluşlarına gereken emirleri verir.",
+        "Bakanlıklarda sayısı **on beşi (15) geçmemek üzere** Bakan Müşaviri istihdam edilebilir."
+      ],
+      "cevap": "Teftiş Kurulu Başkanlığı – En fazla 15"
+    }
+  ],
+  "ipuclari": [
+    "Sayı özeti: 1 sayılı CBK · MEB görevleri **10 bent** · hizmet birimleri **22** (17 GM + 2 kurul + 3 diğer) · TTKB **4 bent** · Teftiş Kurulu **6 bent** · ortak görevler **9 bent** · Bakan Müşaviri üst sınır **15**.",
+    "Hiyerarşi üçgeni: **Bakan → Cumhurbaşkanına**, **Bakan Yardımcısı → Bakana** (Teftiş Kurulu hariç emir yetkisi), **İlçe MEM → İl MEM'e de** karşı sorumlu.",
+    "İl/ilçe eğitim hizmetlerini **merkez değil taşra** yürütür; yurt dışındaki eğitim ataşelikleri ise **yurt dışı teşkilatı**dır."
+  ],
+  "yanilgilar": [
+    {
+      "id": "yuksekogretim-yetki-siniri",
+      "ad": "MEB'in yükseköğretim üzerindeki yetkisini abartma",
+      "neden": "'Millî Eğitim Bakanlığı' adından dolayı tüm üniversiteleri açma ve denetleme yetkisinin de MEB'e ait olduğu sanılır.",
+      "hatirlatma": "MEB yükseköğretim kurumları dışındaki kurumları açar, izin verir ve denetler; yükseköğretimin ise politika bütünlüğü içinde yürütülmesini sağlar.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["meb-gorevleri"]
+    },
+    {
+      "id": "birim-gorev-karisikligi",
+      "ad": "Genel müdürlük ve başkanlık görevlerini karıştırma",
+      "neden": "Özellikle Özel Öğretim Kurumları, Hayat Boyu Öğrenme, TTKB ve YEĞİTEK görev alanları birbirine yakın görünür.",
+      "hatirlatma": "Yurt/pansiyon esasları Özel Öğretim Kurumları GM; zorunlu eğitim dışı yaygınlaştırma Hayat Boyu Öğrenme GM; denklik ilke kararı TTKB görevidir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["hizmet-birimleri", "meb-gorevleri"]
+    },
+    {
+      "id": "kurul-sura-niteligi",
+      "ad": "TTKB, Şûra ve Teftiş Kurulu niteliklerini karıştırma",
+      "neden": "Üçü de danışma, inceleme veya üst kurul görünümünde olduğundan karar bağlayıcılığı karıştırılır.",
+      "hatirlatma": "Şûra kararları tavsiye niteliğindedir (resmî/bağlayıcı değildir). TTKB bilimsel danışma ve inceleme organıdır. Teftiş Kurulu Bakan emriyle denetim ve soruşturma yapar.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["ttkb-ve-sura", "teftis-kurulu"]
+    },
+    {
+      "id": "teskilat-kademe-hiyerarsi",
+      "ad": "Merkez, taşra, yurt dışı ve üst yönetim yetkilerini karıştırma",
+      "neden": "Bakan yardımcısının her birime emir verebileceği ya da merkezin il-ilçede doğrudan hizmet yürüttüğü sanılır.",
+      "hatirlatma": "Bakan yardımcıları Teftiş Kurulu hariç emir verir. Bakan Müşaviri en fazla 15'tir. İl ve ilçede hizmeti taşra teşkilatı yürütür; yurt dışı temsilcilikler yurt dışı teşkilatıdır.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["tasra-yurtdisi-yonetim", "teftis-kurulu"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "tmes2-al-1",
+      "rol": "alistirma",
+      "altKavram": "tasra-yurtdisi-yonetim",
+      "soru": "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre bakanlıklarda istihdam edilebilecek Bakan Müşaviri sayısı en fazla kaçtır?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 536, "pdfSayfa": 520 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false },
+      "secenekler": [
+        { "metin": "10", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "12", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "15" },
+        { "metin": "20", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "25", "yanilgi": "teskilat-kademe-hiyerarsi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "1 sayılı CBK'ye göre bakanlıklarda sayısı **on beşi (15) geçmemek üzere** Bakan Müşaviri istihdam edilebilir."
+      ]
+    },
+    {
+      "id": "tmes2-al-2",
+      "rol": "alistirma",
+      "altKavram": "tasra-yurtdisi-yonetim",
+      "soru": "1 sayılı CBK'ye göre MEB yurt dışı teşkilatında mahallînden sözleşmeli statüde öğretmen olarak hizmet alınacaklarda aşağıdakilerden hangisi aranan koşullardan biridir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 535, "pdfSayfa": 519 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false },
+      "secenekler": [
+        { "metin": "En az yüksek lisans mezunu olmak", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "İlgili ülke vatandaşlığına veya süresiz oturma ve çalışma iznine sahip olmak" },
+        { "metin": "Türkiye'de en az beş yıl öğretmenlik yapmış olmak", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Yabancı dil sınavından belirli bir taban puan almak", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Millî Eğitim Akademisinden mezun olmak", "yanilgi": "teskilat-kademe-hiyerarsi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "İlgili hükümde, eğitim fakültelerinin ilgili bölümlerinden **lisans** düzeyinde mezun olup **ilgili ülke vatandaşlığına veya süresiz oturma ve çalışma iznine** sahip olanlardan mahallînden sözleşmeli öğretmen olarak hizmet alınabileceği belirtilir."
+      ]
+    },
+    {
+      "id": "tmes2-al-3",
+      "rol": "alistirma",
+      "altKavram": "meb-gorevleri",
+      "soru": "Aşağıdakilerden hangisi 1 sayılı CBK'ye göre Millî Eğitim Bakanlığının görevleri arasında **yer almaz**?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 2, "basiliSayfa": 532, "pdfSayfa": 516 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 532 cevabı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Her kademe için ulusal politika ve strateji belirleme çalışmaları yapmak", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Kız öğrencilerin, engellilerin ve özel ilgi bekleyenlerin eğitime katılımını yaygınlaştırmak", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Yükseköğretim kurumları dâhil eğitim-öğretim kurumlarını açmak, izin vermek ve denetlemek" },
+        { "metin": "Özel yetenek sahibi bireylere yönelik özel eğitim ve öğretim programları tasarlamak", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Yurtdışındaki Türk vatandaşlarının eğitim ihtiyaçları için ilgili kurumlarla iş birliği yapmak", "yanilgi": "birim-gorev-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "MEB **yükseköğretim kurumları dışındaki** eğitim ve öğretim kurumlarını açar, açılmasına izin verir ve denetler.",
+        "Yükseköğretim kurumlarını açmak ve denetlemek MEB'in görevleri arasında sayılmaz."
+      ]
+    },
+    {
+      "id": "tmes2-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "hizmet-birimleri",
+      "soru": "1 sayılı CBK'ye göre her kademedeki öğrencilere yönelik dernek, vakıf ve gerçek/tüzel kişilerce açılan yurt, pansiyon ve benzeri kurumların açılış, devir, nakil ve kapatılmasına ilişkin esasları belirleyip denetlemek hangi birimin görevidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 3, "basiliSayfa": 534, "pdfSayfa": 518 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 534 cevabı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Özel Öğretim Kurumları Genel Müdürlüğü" },
+        { "metin": "Hayat Boyu Öğrenme Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Personel Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Teftiş Kurulu Başkanlığı", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Öğrenci yurtları, pansiyonlar ve benzeri kurumların açılma, devir, nakil ve kapatılma esasları **Özel Öğretim Kurumları Genel Müdürlüğü**nün görev alanındadır."
+      ]
+    },
+    {
+      "id": "tmes2-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "tasra-yurtdisi-yonetim",
+      "soru": "1 sayılı CBK'ye göre Bakanlık teşkilatı hakkında aşağıdakilerden hangisi **yanlıştır**?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 4, "basiliSayfa": 536, "pdfSayfa": 520 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 536 cevabı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Bakanlık merkez, taşra ve yurt dışı teşkilatından oluşur.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Bakan, icraattan ve emri altındakilerin işlemlerinden Cumhurbaşkanına karşı sorumludur.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Bakanlıkta sayısı on beşi geçmemek üzere Bakan Müşaviri istihdam edilebilir.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Bakan yardımcıları bakanın emrinde olup hizmetleri mevzuat ve hedeflere uygun yürütür.", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Bakan yardımcılarının bakanlık kuruluşlarının tamamına emir verme yetkisi vardır." }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "1 sayılı CBK'ye göre Bakan yardımcıları **Bakanlık Teftiş Kurulu hariç** bakanlık kuruluşlarına emir verme ve uygulanmasını gözetme yetkisine sahiptir."
+      ]
+    },
+    {
+      "id": "tmes2-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "hizmet-birimleri",
+      "soru": "1 sayılı CBK'ye göre zorunlu eğitim dışında eğitim ve öğretimi hayat boyu devam edecek şekilde yaygınlaştırmak için çalışmalar yapmak, uygulamak, izlemek ve değerlendirmek hangi birimin görevidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 7, "basiliSayfa": 542, "pdfSayfa": 526 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (7-A) ile uyumlu. Not: KITAP'ta B ve E seçenekleri mükerrer basılmış olduğundan çeldiriciler tekilleştirildi." },
+      "secenekler": [
+        { "metin": "Hayat Boyu Öğrenme Genel Müdürlüğü" },
+        { "metin": "Özel Öğretim Kurumları Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Strateji Geliştirme Başkanlığı", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Talim ve Terbiye Kurulu Başkanlığı", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Temel Eğitim Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Zorunlu eğitim dışında yaşam boyu öğrenmeyi yaygınlaştırma görevi **Hayat Boyu Öğrenme Genel Müdürlüğü**ne aittir."
+      ]
+    },
+    {
+      "id": "tmes2-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "ttkb-ve-sura",
+      "soru": "1 sayılı CBK'ye göre Millî Eğitim Bakanlığının \"bilimsel danışma ve inceleme organı\" aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 8, "basiliSayfa": 542, "pdfSayfa": 526 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (8-C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Strateji Geliştirme Başkanlığı", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Hukuk Hizmetleri Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Talim ve Terbiye Kurulu Başkanlığı" },
+        { "metin": "Destek Hizmetleri Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" },
+        { "metin": "Basın ve Halkla İlişkiler Müşavirliği", "yanilgi": "birim-gorev-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "1 sayılı CBK açıkça **Talim ve Terbiye Kurulu Başkanlığı**nı Bakanlığın bilimsel danışma ve inceleme organı olarak tanımlar."
+      ]
+    },
+    {
+      "id": "tmes2-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "meb-gorevleri",
+      "soru": "Eğitim sistemini yeniliklere açık, dinamik, ekonomik ve toplumsal gelişimin gerekleriyle uyumlu biçimde güncel teknik ve modeller ışığında tasarlamak ve geliştirmek görevi, 1 sayılı CBK'de aşağıdakilerden hangisine verilmiştir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 9, "basiliSayfa": 542, "pdfSayfa": 526 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 542 cevap anahtarı (9-B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitim ve Öğretim Politikaları Kurulu", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Millî Eğitim Bakanlığı" },
+        { "metin": "Bilim, Teknoloji ve Yenilik Politikaları Kurulu", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Talim ve Terbiye Kurulu Başkanlığı", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Yenilik ve Eğitim Teknolojileri Genel Müdürlüğü", "yanilgi": "birim-gorev-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bu ifade 1 sayılı CBK'de doğrudan **Millî Eğitim Bakanlığı**nın genel görevleri arasında yer alır."
+      ]
+    },
+    {
+      "id": "tmes2-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "ttkb-ve-sura",
+      "soru": "Aşağıdakilerden hangisi Talim ve Terbiye Kurulu Başkanlığının görevleri arasında **yer almaz**?",
+      "kaynak": { "kod": "SB", "test": "TMES T1", "soruNo": 4, "basiliSayfa": 46, "pdfSayfa": 44 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T1 4.E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Program ve kitapların hazırlanmasında üniversiteler, STK ve diğer kurumlarla iş birliği yapmak", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Yurt içi ve yurt dışı eğitim hareketlerini ulusal ve uluslararası gelişmelerle izlemek", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Özel ihtisas gerektiren alanlarda araştırma ve geliştirme için ihtisas komisyonları kurmak", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Öğretmenliğe atanacakların alanlarına göre kaynak yükseköğretim programları için çalışma yapmak", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Zorunlu eğitim dışında eğitim-öğretimi yaygınlaştıracak politikalar oluşturup uygulamak" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Zorunlu eğitim dışında eğitim-öğretimi yaşam boyu yaygınlaştırmak TTKB'nin değil **Hayat Boyu Öğrenme Genel Müdürlüğü**nün görevidir."
+      ]
+    },
+    {
+      "id": "tmes2-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "ttkb-ve-sura",
+      "soru": "Millî Eğitim Şûraları ile ilgili aşağıdakilerden hangisi **doğru değildir**?",
+      "kaynak": { "kod": "SB", "test": "TMES T2", "soruNo": 3, "basiliSayfa": 49, "pdfSayfa": 47 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T2 3.D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Millî Eğitim Bakanlığının danışma organı niteliğindedir.", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Bakan, Şûranın tabii üyesi ve başkanıdır.", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "İlk Millî Eğitim Şûrası 1939 yılında toplanmıştır.", "yanilgi": "kurul-sura-niteligi" },
+        { "metin": "Alınan kararlar resmî ve bağlayıcı nitelik taşır." },
+        { "metin": "Türk millî eğitim sistemini geliştirmek amacıyla toplanır.", "yanilgi": "kurul-sura-niteligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Millî Eğitim Şûrası bir danışma kuruludur; burada alınan kararlar resmî ve bağlayıcı değil **tavsiye** niteliğindedir."
+      ]
+    },
+    {
+      "id": "tmes2-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "tasra-yurtdisi-yonetim",
+      "soru": "Aşağıdakilerden hangisi Millî Eğitim Bakanlığının taşra teşkilatına örnek gösterilebilir?",
+      "kaynak": { "kod": "SB", "test": "TMES T2", "soruNo": 7, "basiliSayfa": 50, "pdfSayfa": 48 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "SB PDF 107 cevap anahtarı (T2 7.A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Denizli İl Millî Eğitim Müdürlüğü" },
+        { "metin": "Teftiş Kurulu Başkanlığı", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Din Öğretimi Genel Müdürlüğü", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Münih Eğitim Ataşeliği", "yanilgi": "teskilat-kademe-hiyerarsi" },
+        { "metin": "Talim ve Terbiye Kurulu Başkanlığı", "yanilgi": "teskilat-kademe-hiyerarsi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İl ve ilçe millî eğitim müdürlükleri **taşra teşkilatı**na girer.",
+        "Teftiş Kurulu, Din Öğretimi GM ve TTKB merkez; Münih Eğitim Ataşeliği ise yurt dışı teşkilatı birimidir."
+      ]
+    }
+  ]
+}

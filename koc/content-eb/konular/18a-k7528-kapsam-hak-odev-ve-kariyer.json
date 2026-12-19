@@ -1,0 +1,355 @@
+{
+  "id": "k7528-kapsam-hak-odev-ve-kariyer",
+  "dersId": "kanun-7528-omk",
+  "sira": 1,
+  "ad": "Kapsam, Tanımlar, Temel İlkeler, Hak–Ödev ve Kariyer Basamakları",
+  "onkosullar": [],
+  "ozet": "7528 sayılı Öğretmenlik Mesleği Kanunu; MEB'e bağlı resmi öğretmen ve yöneticileri, belirtilen maddeler bakımından özel öğretim kurumları ile diğer kamu kurumlarındaki öğretmenleri ve Millî Eğitim Akademisini kapsar.\nTanımlar bölümünde özellikle bir dönemin 10 haftadan az, 14 haftadan fazla olamayacağı ve hazırlık eğitiminin teorik–uygulamalı bütünlüğü öne çıkar.\nTemel ilkelerde liyakat ve kariyer, kararlara katılım ve mesleğe giriş öncesinde yetiştirilip meslek içinde sürekli gelişim esastır.\nÖğretmen ve yöneticiler 1739 sayılı Kanun doğrultusunda görev yapar; öğretmenler açık mevzuat hükmü, olağanüstü hâl, genel afet ve salgın hastalık dışında rızaları olmaksızın meslekleriyle ilgisiz işlerde görevlendirilemez.\nBireysel mesleki gelişim planları 5'er yıllık hazırlanır; kariyer basamakları Öğretmen, Uzman Öğretmen (10 yıl) ve Başöğretmen (uzmanlıkta 10 yıl; geçiş hükmüyle 20 yıl) olmak üzere 3 basamaktan oluşur ve her ünvan için 1 derece verilir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "621-623", "pdfSayfa": "599-601" },
+    { "kod": "KITAP", "basiliSayfa": "631-633", "pdfSayfa": "609-611" },
+    { "kod": "KITAP", "basiliSayfa": "637-639", "pdfSayfa": "615-617" },
+    { "kod": "KITAP", "basiliSayfa": "641-643", "pdfSayfa": "619-621" }
+  ],
+  "kavramlar": [
+    {
+      "id": "kapsam-ve-tanimlar",
+      "ad": "Kapsam ve Temel Tanımlar",
+      "tanim": "Kanunun uygulandığı personel ve kurum sınırları ile dönem (10–14 hafta), eğitim kurumu, eğitim personeli, eğitim ve uygulama merkezi, hazırlık eğitimi, kademe, öğretmen ve öğretmen adayı tanımlarıdır.",
+      "karisir": ["temel-ilkeler"]
+    },
+    {
+      "id": "temel-ilkeler",
+      "ad": "Temel İlkeler",
+      "tanim": "Öğretmen ve yöneticilerin nitelik/görevlerinin meslek gereklerine göre belirlenmesi, liyakat ve kariyer, kararlara katılımın teşviki ile mesleğe giriş öncesinde yetiştirilip meslek içinde sürekli gelişimlerinin sağlanması ilkeleridir.",
+      "karisir": ["kapsam-ve-tanimlar"]
+    },
+    {
+      "id": "ogretmen-yonetici-sorumluluklari",
+      "ad": "Öğretmen ve Yöneticilerin Hak, Ödev ve Sorumlulukları",
+      "tanim": "1739 sayılı Millî Eğitim Temel Kanunu çerçevesinde öğretim, rehberlik, nöbet, sınav, yönetim ve denetim görevleri ile öğretmenlerin rıza dışı görevlendirme yasağının istisnaları ve 657 m. 122 ödül hükümleridir.",
+      "karisir": ["mesleki-gelisim"]
+    },
+    {
+      "id": "mesleki-gelisim",
+      "ad": "Mesleki Gelişim",
+      "tanim": "Bakanlıkça merkezi veya mahalli düzenlenen, okul türü–kademesi ve atama alanına göre 5'er yıllık bireysel mesleki gelişim planlarıyla sürdürülen ve düzenli izlenen gelişim faaliyetleridir.",
+      "karisir": ["kariyer-basamaklari", "ogretmen-yonetici-sorumluluklari"]
+    },
+    {
+      "id": "kariyer-basamaklari",
+      "ad": "Öğretmenlik Mesleğinde Kariyer",
+      "tanim": "Öğretmen, uzman öğretmen ve başöğretmen olmak üzere 3 basamaktan oluşan; 10 yıl hizmet, kademe ilerlemesinin durdurulması cezası bulunmama ve Akademi eğitimini tamamlama koşullarına dayanan ilerleme sistemidir.",
+      "karisir": ["mesleki-gelisim"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Kapsam ve Temel Tanımlar",
+      "metin": "7528 sayılı Kanunun kapsamı dört grupta toplanır. Sınavlarda özellikle özel öğretim kurumları ile diğer kamu kurumlarına hangi maddelerin uygulandığı ayırt edici sorulur.\n**Tanımlar** arasında en sık sorulan sayı **Dönem** tanımıdır: Programı ve takvimi Bakanlıkça belirlenen öğretmenliğe hazırlık eğitiminin **10 haftadan az, 14 haftadan fazla** olmayacak şekilde planlanan her bölümü bir dönemi ifade eder.\nDiğer temel tanımlar: **Kademe** anaokulu, ilkokul, ortaokul ve lise düzeyleridir. **Eğitim personeli** 30'uncu madde kapsamında istihdam edilenlerdir. **Öğretmen adayı** Akademide hazırlık eğitimine alınan kişidir.",
+      "tablo": {
+        "basliklar": ["Kapsam Grubu", "Uygulama Sınırı / Madde Atıfları"],
+        "satirlar": [
+          ["MEB'e bağlı eğitim kurumları", "Görev yapan öğretmen ve yöneticilerin tümü"],
+          ["Özel öğretim kurumları (5580 sayılı Kanun)", "Özel kanun hükümleri saklı kalmak üzere yalnızca **5, 6, 20, 24, 25 ve 33'üncü maddeler** bakımından öğretmenler ile öğretmenliğe atanma şartını taşıyan yöneticiler"],
+          ["MEB dışındaki diğer kamu kurum ve kuruluşları", "Yalnızca **20 ve 33'üncü maddeler** bakımından görev yapan öğretmenler"],
+          ["Millî Eğitim Akademisi", "Kuruluşu, organları, hizmet birimleri, görevleri ve personeline ilişkin hususlar"]
+        ]
+      },
+      "ornek": "Bir öğretmen adayı için hazırlık eğitimi takvimi belirlenirken 11 ya da 13 haftalık bir bölüm planlanabilir; ancak 8 hafta veya 15 hafta dönem tanımına aykırıdır."
+    },
+    {
+      "baslik": "Temel İlkeler",
+      "metin": "Kanun, öğretmen ve yöneticilere ilişkin dört temel ilkeyi hükme bağlar:\n1. Nitelikler ile görev, yetki ve sorumlulukların öğretmenlik mesleğinin gereklerine göre belirlenmesi.\n2. Atama, görevlendirme ve meslek içinde ilerlemelerde **liyakat ve kariyer** esaslarına uyulması.\n3. Eğitim öğretim faaliyetleri ve meslekleriyle ilgili kararlara katılımlarının teşvik edilmesi ve uygun ortam sağlanması.\n4. Mesleğe giriş **öncesinde** yetiştirilmelerinin ve meslek içinde sürekli gelişimlerinin sağlanması.",
+      "uyari": "Soru seçeneklerinde sıkça 'mesleğe giriş **sonrasında** yetiştirilme' şeklinde ters çevrilen tuzak kullanılır; Kanundaki ifade 'mesleğe giriş **öncesinde** yetiştirilmelerinin ve meslek içinde sürekli gelişimlerinin sağlanması' biçimindedir."
+    },
+    {
+      "baslik": "Öğretmenlerin ve Yöneticilerin Hak, Ödev ve Sorumlulukları",
+      "metin": "Öğretmenler eğitim öğretim faaliyetlerini **1739 sayılı Millî Eğitim Temel Kanunu**ndaki genel amaç ve temel ilkeler ile Bakanlık öğretim programlarına uygun planlar ve yürütür. Derse girmek, nöbet tutmak, merkezi veya mahalli sınavlarda görev almak, kurul–komisyon, tören–toplantı ve kulüp etkinliklerine katılmak, rehberlik hizmetlerini yürütmek ve uygulamalı eğitimleri koordine etmek görevleri arasındadır.\nÖğretmenler **mevzuatta açıkça belirlenen hususlar** ile **olağanüstü hâl, genel afet ve salgın hastalık** durumları dışında meslekleriyle ilgili olmayan işlerde **rızaları olmadan** görevlendirilemez. Ayrıca öğretmen ve yöneticilere **657 sayılı Kanunun 122'nci maddesi** kapsamında başarı belgesi, üstün başarı belgesi ve ödül verilebilir.",
+      "tablo": {
+        "basliklar": ["Boyut", "Öğretmenler", "Yöneticiler"],
+        "satirlar": [
+          ["Temel Görev", "Öğretim, rehberlik, sınav, nöbet, kulüp ve kurul görevleri", "Anayasa, kanun ve mevzuat doğrultusunda yönetim ve denetim"],
+          ["Program / Gelişim", "1739 sayılı Kanun ve Bakanlık programlarına uygun planlama; okul içi ve dışı imkânları kullanma", "Programların amaçlarına uygun yürütülmesini sağlama ve gelişime liderlik etme"],
+          ["Kaynak / Ortam", "Öğrenme biçimleri ve kişilik haklarına saygı; olumsuz söz ve davranışlardan koruma", "Sağlıklı, güvenli, huzurlu ortam; tüm kaynakların etkin, etkili ve verimli kullanımı"],
+          ["Düzenleyici İşlem", "Okul tür ve kademelerine göre Bakanlık yönetmeliği", "Okul tür ve kademelerine göre Bakanlık yönetmeliği"]
+        ]
+      }
+    },
+    {
+      "baslik": "Mesleki Gelişim",
+      "metin": "Bakanlık; öğretmen ve yöneticilerin mesleki gelişimlerinde süreklilik sağlamak amacıyla planlı, sürdürülebilir, izlenebilir ve uygulamayla bütünleşik faaliyetler düzenler. Bu faaliyetler **merkezi** veya **mahalli** olarak gerçekleştirilebilir.\nİçerik belirlenirken talep ve ihtiyaçlar, eğitimdeki değişim–gelişmeler ile Bakanlık politikaları gözetilir. Her öğretmen ve yönetici için okul türü, kademe ve atama alanı dikkate alınarak **5'er yıllık** dönemleri içeren **bireysel mesleki gelişim planları** hazırlanır. Uygulamalar düzenli olarak izlenir ve değerlendirme sonuçları yeni planlamalarda dikkate alınır.",
+      "ornek": "Bir ortaokul matematik öğretmeninin bireysel mesleki gelişim planı 2 ya da 3 yıllık değil, **5 yıllık** dönem esas alınarak oluşturulur."
+    },
+    {
+      "baslik": "Öğretmenlik Mesleğinde Kariyer Basamakları",
+      "metin": "Öğretmenlik mesleği **Öğretmen**, **Uzman Öğretmen** ve **Başöğretmen** olmak üzere **3 kariyer basamağından** oluşur; *aday öğretmen* bu üç basamaktan biri değildir.\nKademe ilerlemesinin durdurulması cezası alanlar, cezaları özlük dosyasından **silindikten sonra** uzman öğretmen veya başöğretmen ünvanı için başvurabilir. Öğretmen ünvanından atamaya yetkili amirin onay tarihinden itibaren, uzman öğretmen/başöğretmen ünvanından ise **sertifikanın düzenlendiği tarihten** itibaren yararlanılır.\nHer iki ileri ünvan için de ayrı ayrı olmak üzere **bir derece** verilir. Ayrıca **Geçici Madde 3** uyarınca yürürlük tarihinde görevde olan öğretmen ve uzman öğretmenler, öğretmenlikte ve/veya uzman öğretmenlikte **20 yıllık** çalışma süresini tamamlamaları hâlinde uzman öğretmenlikte 10 yıl şartı aranmaksızın başöğretmen ünvanına başvurabilir.",
+      "tablo": {
+        "basliklar": ["Kariyer Basamağı", "Hizmet Süresi Şartı", "Diğer Temel Şartlar ve Hak"],
+        "satirlar": [
+          ["Öğretmen", "Hazırlık eğitimi ve istihdam sonrası", "Onay tarihinden itibaren yararlanma"],
+          ["Uzman Öğretmen", "Öğretmenlikte en az **10 yıl**", "Kademe ilerlemesinin durdurulması cezası bulunmama + Akademi eğitimi; **1 derece**"],
+          ["Başöğretmen", "Uzman öğretmenlikte en az **10 yıl** (Geçici m. 3 ile toplam **20 yıl**)", "Kademe ilerlemesinin durdurulması cezası bulunmama + Akademi eğitimi; **1 derece**"]
+        ]
+      },
+      "uyari": "Kitap s. 632'de 'Öğretmenler**d**en' yerine 'Öğretmenler**c**en' dizgi hatası yer alır; ayrıca kariyer tablosu ilk fıkranın başında verildiği için '(1) Öğretmenlik mesleği;' ibaresi kısmen düşmüştür. Doğru ifade üç basamaklı kariyer yapısıdır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "7528 sayılı Kanuna göre MEB dışındaki bir kamu kurumunda çalışan öğretmene hangi maddeler uygulanır ve özel öğretim kurumlarındaki kapsamdan farkı nedir?",
+      "adimlar": [
+        "Kapsam (c) bendine göre MEB dışındaki diğer kamu kurum ve kuruluşlarındaki öğretmenlere yalnızca **20 ve 33'üncü maddeler** uygulanır.",
+        "Kapsam (b) bendine göre özel öğretim kurumlarındaki öğretmenler ile öğretmenliğe atanma şartını taşıyan yöneticilere ise **5, 6, 20, 24, 25 ve 33'üncü maddeler** uygulanır.",
+        "Dolayısıyla 5, 6, 24 ve 25'inci maddeler özel öğretim kapsamına dâhilken diğer kamu kurumlarındaki öğretmenler için kapsam dışıdır."
+      ],
+      "cevap": "Diğer kamu kurumları: 20 ve 33; özel öğretim kurumları: 5, 6, 20, 24, 25 ve 33."
+    },
+    {
+      "soru": "Uzman öğretmenlikte 4 yılı dolmuş, ancak yürürlük tarihinde görevde bulunan ve öğretmenlikte toplam 20 yıllık hizmetini tamamlamış bir öğretmen başöğretmenlik için başvurabilir mi?",
+      "adimlar": [
+        "Genel kural (20'nci madde) uyarınca uzman öğretmenlikte en az **10 yıl** hizmet aranır.",
+        "Ancak **Geçici Madde 3** yürürlük tarihinde görevde bulunan öğretmen ve uzman öğretmenler için 20 yıllık çalışma süresi şartıyla **uzman öğretmenlikte 10 yıl şartını** istisna tutar.",
+        "Diğer şartları (kademe ilerlemesinin durdurulması cezası bulunmama ve ilgili Akademi eğitimi) sağlaması kaydıyla başvurabilir."
+      ],
+      "cevap": "Evet, Geçici Madde 3 kapsamında diğer şartları sağlamak kaydıyla başvurabilir."
+    }
+  ],
+  "ipuclari": [
+    "Dönem = **10–14 hafta**; bireysel mesleki gelişim planı = **5'er yıl**; kariyer = **3 basamak** (10 yıl uzman, 10 yıl başöğretmen, geçişte toplam 20 yıl, her ünvan +1 derece).",
+    "Öğretmenlerin dayanak kanunu **1739 sayılı** Millî Eğitim Temel Kanunudur; şıklarda geçen 222 sayılı İlköğretim ve Eğitim Kanunu klasik çeldiricidir.",
+    "Kapsam madde ezberi: Diğer kamu = **20, 33** (2 madde); Özel öğretim = **5, 6, 20, 24, 25, 33** (6 madde)."
+  ],
+  "yanilgilar": [
+    {
+      "id": "kapsam-madde-karisikligi",
+      "ad": "Kanunun kapsamına giren grupları veya madde numaralarını karıştırmak",
+      "neden": "Özel öğretim kurumları ve MEB dışındaki kamu kurumlarına uygulanan maddelerin farklı olduğu gözden kaçırılıyor.",
+      "hatirlatma": "Diğer kamu kurumları yalnızca 20 ve 33'üncü maddeler; özel öğretim kurumları 5, 6, 20, 24, 25 ve 33'üncü maddeler bakımından kapsamdadır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["kapsam-ve-tanimlar"]
+    },
+    {
+      "id": "tanim-sure-karisikligi",
+      "ad": "Dönem süresinin alt ve üst hafta sınırlarını karıştırmak",
+      "neden": "10–14 hafta aralığı yerine yaygın dönem süreleri olan 15 veya 20 hafta tahmin ediliyor.",
+      "hatirlatma": "Hazırlık eğitiminde bir dönem en az **10 hafta**, en fazla **14 hafta** olarak planlanır.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["kapsam-ve-tanimlar"]
+    },
+    {
+      "id": "temel-ilke-zaman-ters",
+      "ad": "Mesleğe giriş öncesi yetiştirme ilkesini sonrası gibi okumak",
+      "neden": "'Giriş sonrasında yetiştirme' ifadesi günlük kullanım nedeniyle makul görünüp gözden kaçabiliyor.",
+      "hatirlatma": "Temel ilke, mesleğe giriş **öncesinde** yetiştirilme ve meslek içinde sürekli gelişimin sağlanmasıdır.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["temel-ilkeler"]
+    },
+    {
+      "id": "kanun-no-gorev-karisikligi",
+      "ad": "Eğitim kanun numaralarını veya rıza dışı görevlendirme istisnalarını karıştırmak",
+      "neden": "1739 yerine 222 sayılı Kanun gibi yakın mevzuat numaraları çeldirici olarak kullanılıyor.",
+      "hatirlatma": "Öğretmenlik görevlerinin temel atfı **1739 sayılı** Millî Eğitim Temel Kanunudur; rıza dışı görevlendirme yalnızca mevzuat, olağanüstü hâl, genel afet ve salgın hastalık hâllerinde mümkündür.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["ogretmen-yonetici-sorumluluklari"]
+    },
+    {
+      "id": "mesleki-gelisim-periyot-karisikligi",
+      "ad": "Bireysel mesleki gelişim planı süresini yanlış hatırlamak",
+      "neden": "Yönetici görev süresi (4 yıl) veya sözleşmeli süresi (3 yıl) ile 5 yıllık plan süresi karıştırılıyor.",
+      "hatirlatma": "Bireysel mesleki gelişim planları **5'er yıllık** dönemler hâlinde hazırlanır.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["mesleki-gelisim"]
+    },
+    {
+      "id": "kariyer-basamak-yil-karisikligi",
+      "ad": "Aday öğretmenliği kariyer basamağı saymak veya lisans–özel ihtisas ifadelerini ters okumak",
+      "neden": "Eski dönemdeki adaylık alışkanlığı veya 'genel ihtisas / lisansüstü' gibi dikkat dağıtıcı değiştiriciler yanıltıyor.",
+      "hatirlatma": "Kariyer yalnızca **3 basamaktır** (Öğretmen, Uzman Öğretmen, Başöğretmen); öğretmenlik en az **lisans** gerektiren **özel** bir ihtisas mesleğidir.",
+      "ilgiliAdim": 4,
+      "karisanKavramlar": ["kariyer-basamaklari"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "k7528a-al-1",
+      "rol": "alistirma",
+      "altKavram": "kapsam-ve-tanimlar",
+      "soru": "7528 sayılı Kanuna göre öğretmenliğe hazırlık eğitiminde planlanan bir dönem en fazla kaç haftadan oluşabilir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 621, "pdfSayfa": 599 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 621 Örnek Soru çözümü (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Beş", "yanilgi": "tanim-sure-karisikligi" },
+        { "metin": "On", "yanilgi": "tanim-sure-karisikligi" },
+        { "metin": "On dört" },
+        { "metin": "On beş", "yanilgi": "tanim-sure-karisikligi" },
+        { "metin": "Yirmi", "yanilgi": "tanim-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kanunun tanımlar bölümüne göre bir dönem **10 haftadan az, 14 haftadan fazla** olmayacak şekilde planlanır.",
+        "Bu nedenle üst sınır **on dört** haftadır."
+      ]
+    },
+    {
+      "id": "k7528a-al-2",
+      "rol": "alistirma",
+      "altKavram": "mesleki-gelisim",
+      "soru": "Bakanlıkça öğretmen ve yöneticilerin mesleki gelişimi için okul türü, kademe ve atama alanı dikkate alınarak hazırlanan bireysel mesleki gelişim planları kaçar yıllık dönemleri kapsar?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 5, "basiliSayfa": 631, "pdfSayfa": 609 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 631 Örnek Soru çözümü (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "İkişer", "yanilgi": "mesleki-gelisim-periyot-karisikligi" },
+        { "metin": "Üçer", "yanilgi": "mesleki-gelisim-periyot-karisikligi" },
+        { "metin": "Beşer" },
+        { "metin": "Yedişer", "yanilgi": "mesleki-gelisim-periyot-karisikligi" },
+        { "metin": "Onar", "yanilgi": "mesleki-gelisim-periyot-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Mesleki gelişim düzenlemesine göre bireysel mesleki gelişim planları **5'er yıllık** dönemleri kapsar."
+      ]
+    },
+    {
+      "id": "k7528a-al-3",
+      "rol": "alistirma",
+      "altKavram": "ogretmen-yonetici-sorumluluklari",
+      "soru": "7528 sayılı Kanuna göre öğretmenlerin, rızaları dışında meslekleriyle ilgili olmayan iş ve faaliyetlerde görevlendirilebilmesine olanak tanıyan hâllerden biri aşağıdakilerden hangisi değildir?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 622, "pdfSayfa": 600 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 622 Öğretmenlerin Hak, Ödev ve Sorumlulukları (3). fıkra." },
+      "secenekler": [
+        { "metin": "Olağanüstü hâl", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "Genel afet", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "Salgın hastalık", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "Mevzuatta açıkça belirlenen hususlar", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "Kurum içi personel yetersizliğine dair sözlü talep" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Öğretmenler yalnızca **mevzuatta açıkça belirlenen hususlar**, **olağanüstü hâl**, **genel afet** ve **salgın hastalık** hâllerinde rızaları dışında meslekleriyle ilgisiz işlerde görevlendirilebilir.",
+        "Kurum içi sözlü personel talebi bu istisnalar arasında yer almaz."
+      ]
+    },
+    {
+      "id": "k7528a-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "kapsam-ve-tanimlar",
+      "siralamaSabit": true,
+      "soru": "I. Millî Eğitim Akademisinin kuruluş, organ, hizmet birimleri, görev ve personeli\nII. 20 ve 33'üncü maddeler yönünden MEB dışındaki kamu kurumlarında görevli öğretmenler\nIII. 5, 6, 20, 24, 25 ve 33'üncü maddeler yönünden özel öğretim kurumlarındaki öğretmenler ile atanma şartını taşıyan yöneticiler\nIV. MEB'e bağlı eğitim kurumlarındaki öğretmen ve yöneticiler\n7528 sayılı Kanun yukarıdakilerden hangilerini kapsar?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 1, "basiliSayfa": 638, "pdfSayfa": 616 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yalnız III", "yanilgi": "kapsam-madde-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "kapsam-madde-karisikligi" },
+        { "metin": "III ve IV", "yanilgi": "kapsam-madde-karisikligi" },
+        { "metin": "I, III ve IV", "yanilgi": "kapsam-madde-karisikligi" },
+        { "metin": "I, II, III ve IV" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kanunun kapsam maddesinde sayılan dört grubun tamamı (Akademi, diğer kamu kurumları, özel öğretim kurumları ve MEB kadroları) verilen madde sınırlarıyla doğrudur."
+      ]
+    },
+    {
+      "id": "k7528a-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "kapsam-ve-tanimlar",
+      "siralamaSabit": true,
+      "soru": "Öğretmenliğe hazırlık eğitiminde 'dönem', ... haftadan az ve ... haftadan fazla olmayacak şekilde planlanan her bölümü ifade eder. Boşluklara sırasıyla hangi sayılar gelmelidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 2, "basiliSayfa": 638, "pdfSayfa": 616 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Beş / On", "yanilgi": "tanim-sure-karisikligi" },
+        { "metin": "Yedi / On", "yanilgi": "tanim-sure-karisikligi" },
+        { "metin": "On / On dört" },
+        { "metin": "On / On beş", "yanilgi": "tanim-sure-karisikligi" },
+        { "metin": "On / Yirmi", "yanilgi": "tanim-sure-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Dönem tanımı **10 haftadan az, 14 haftadan fazla** olmayacak biçimde belirlenmiştir."
+      ]
+    },
+    {
+      "id": "k7528a-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "temel-ilkeler",
+      "soru": "7528 sayılı Kanunun 'Temel İlkeler' bölümüne ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 3, "basiliSayfa": 638, "pdfSayfa": 616 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğretmen ve yöneticilerin mesleğe giriş sonrasında yetiştirilmeleri ve sürekli gelişimleri esastır." },
+        { "metin": "Atama, görevlendirme ve meslek içi ilerlemede liyakat ve kariyer esasları gözetilir.", "yanilgi": "temel-ilke-zaman-ters" },
+        { "metin": "Nitelikler ile görev, yetki ve sorumluluklar mesleğin gereklerine göre saptanır.", "yanilgi": "temel-ilke-zaman-ters" },
+        { "metin": "Eğitim süreçleri ve meslekleriyle ilgili kararlara katılımları teşvik edilir.", "yanilgi": "temel-ilke-zaman-ters" },
+        { "metin": "Mesleğe giriş öncesinde yetiştirilmeleri ve meslek içinde sürekli gelişimleri esastır.", "yanilgi": "temel-ilke-zaman-ters" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Temel ilkede yetiştirme zamanı 'mesleğe giriş **sonrasında**' değil, 'mesleğe giriş **öncesinde**' olarak belirtilmiştir."
+      ]
+    },
+    {
+      "id": "k7528a-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "ogretmen-yonetici-sorumluluklari",
+      "soru": "7528 sayılı Kanuna göre 'Öğretmenlerin Hak, Ödev ve Sorumlulukları' ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 4, "basiliSayfa": 638, "pdfSayfa": 616 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Öğrencilerin öğrenme biçimleri, ilgi ve yetenekleri dikkate alınır; kişilik haklarına saygı gösterilir.", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "Görev yapılan kurumdaki sorumluluklar aksatılmadan mesleki gelişim sürdürülür.", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "Faaliyetler 222 sayılı Millî Eğitim Temel Kanunu ilkeleri ve öğretim programlarına göre planlanır." },
+        { "metin": "Etkili öğretim için okul içi ve okul dışı imkânlardan yararlanılır.", "yanilgi": "kanun-no-gorev-karisikligi" },
+        { "metin": "Öğrencilerin bedensel, zihinsel, duygusal, sosyal ve ahlaki gelişimi için aile ve meslektaşlarla iş birliği yapılır.", "yanilgi": "kanun-no-gorev-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Türk millî eğitiminin genel amaç ve temel ilkelerini düzenleyen kanun **1739 sayılı** Millî Eğitim Temel Kanunudur; 222 sayılı Kanun ifadesi yanlıştır."
+      ]
+    },
+    {
+      "id": "k7528a-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "kariyer-basamaklari",
+      "siralamaSabit": true,
+      "soru": "I. Başöğretmen\nII. Uzman Öğretmen\nIII. Öğretmen\nIV. Aday Öğretmen\n7528 sayılı Kanuna göre yukarıdakilerden hangileri öğretmenlik mesleğinin kariyer basamaklarındandır?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 18, "basiliSayfa": 641, "pdfSayfa": 619 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP s. 641 KT cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "III ve IV", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "I, II ve III" },
+        { "metin": "II, III ve IV", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "I, II, III ve IV", "yanilgi": "kariyer-basamak-yil-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kanuna göre kariyer **Öğretmen, Uzman Öğretmen ve Başöğretmen** olmak üzere **3 basamaktan** oluşur.",
+        "Aday öğretmenlik bu basamakların dışında yer alır."
+      ]
+    },
+    {
+      "id": "k7528a-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "kariyer-basamaklari",
+      "siralamaSabit": true,
+      "soru": "I. Öğretmenlik, genel kültür, özel alan eğitimi ve öğretmenlik meslek bilgisi hazırlığı gerektiren genel bir ihtisas mesleğidir.\nII. İstihdam edileceklerde aranacak nitelikler ile kaynak yükseköğretim programları Bakanlıkça belirlenir.\nIII. Öğretmen olarak istihdam edilecekler en az lisansüstü düzeyinde kaynak programlardan mezun olanlardan seçilir.\n7528 sayılı Kanuna göre yukarıdakilerden hangisi/hangileri doğrudur?",
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 623, "pdfSayfa": 601 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "konuAnlatimiylaDogrulandi", "not": "KITAP s. 623 Öğretmenlerin Nitelikleri ve Seçimi maddesiyle doğrulandı. (KITAP s. 639 KT S5'in s. 641 anahtarı hatalı biçimde 'Yalnız I' demiştir; doğru hüküm Yalnız II'dir.)" },
+      "secenekler": [
+        { "metin": "Yalnız I", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "Yalnız II" },
+        { "metin": "I ve III", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "kariyer-basamak-yil-karisikligi" },
+        { "metin": "I, II ve III", "yanilgi": "kariyer-basamak-yil-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Birinci öncül yanlıştır; öğretmenlik 'genel' değil, **özel bir ihtisas mesleğidir**.",
+        "Üçüncü öncül yanlıştır; kaynak yükseköğretim şartı en az lisansüstü değil, **en az lisans** düzeyidir.",
+        "Yalnızca ikinci öncül metinle örtüşür."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,403 @@
+{
+  "id": "k222-devam-cezalar-arsa-ve-gelirler",
+  "dersId": "kanun-222-ilkogretim",
+  "sira": 2,
+  "ad": "222 Sayılı Kanun: Okula Devam, Cezalar, Arsa-Arazi ve Gelirler",
+  "onkosullar": ["k222-kurumlar-gorevliler-ve-mecburi-cag"],
+  "ozet": "Özür bildirim ve tebliğ süreleri en geç 3 gün, zorlayıcı sebepler dışındaki aile/tarım izinleri yılda en çok 15 gündür.\nTebliğe rağmen göndermeyen veliye devam etmediği her gün için 15 TL, cezaya rağmen direnenlere 500 TL, cevap vermeyen/yanlış beyan verenlere 100 TL, çalıştırma ve izinsiz kurs yasağını delenlere 400–1000 TL idari para cezası mahalli mülki amirce verilir.\nUmuma açık/içkili yerler okula kapıdan kapıya en az 100 m uzak olmalıdır (turizm yörelerinde tatilde aranmaz); gelir arazisi en fazla 50 dekar, uygulama bahçesi 2–10 dekar, öğretmen bahçesi 500–1000 m²'dir.\nGelirlerde Devlet en az %3, il özel idaresi en az %20, köy bütçesi en az %10 pay ayırır; MEB özel faslı 1961–1971 için %3, sonrası için %2'dir; giderlerin %70'i m. 78(a) yapım işlerine ayrılır; belgeler damga resminden muaftır.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "608-612", "pdfSayfa": "587-591" },
+    { "kod": "KITAP", "basiliSayfa": "613-618", "pdfSayfa": "592-597" },
+    { "kod": "MEVZUAT-CS", "basiliSayfa": "123-124", "pdfSayfa": "117-118" }
+  ],
+  "kavramlar": [
+    {
+      "id": "devam-ve-izin-sureleri",
+      "ad": "Okula Devam, İzin ve Tebliğ Süreleri",
+      "tanim": "Özür nedeniyle gidemeyen çocuğun durumunu bildirme ve devamsızlık tebliği en geç 3 gündür; zorlayıcı sebepler dışında aile yanında kalma ve tarım işleri için yılda en çok 15 gün izin verilir.",
+      "karisir": ["idari-para-cezalari"]
+    },
+    {
+      "id": "idari-para-cezalari",
+      "ad": "İdari Para Cezaları ve Yetkili Makam",
+      "tanim": "222 sayılı Kanun'da öngörülen 15 TL/gün, 100 TL, 400–1000 TL ve 500 TL tutarındaki idari para cezalarının tamamı mahalli mülki amir tarafından verilir.",
+      "karisir": ["calistirma-ve-kurs-yasagi", "devam-ve-izin-sureleri"]
+    },
+    {
+      "id": "calistirma-ve-kurs-yasagi",
+      "ad": "Çalıştırma ve İzinsiz Kurs Yasağı",
+      "tanim": "Devam etmeyen çağ çocukları hiçbir iş yerinde çalıştırılamaz; devamını belgeleyenler yalnızca ders saatleri dışında çalıştırılabilir. MEB izni dışındaki özel kurs ve dershanelere kabul yasaktır.",
+      "karisir": ["idari-para-cezalari"]
+    },
+    {
+      "id": "arsa-ve-100m-kurali",
+      "ad": "Arsa Komisyonu, 100 m Kuralı ve Kamulaştırma",
+      "tanim": "Arsayı müfettiş/ilçe eğitim müdürü başkanlığında Tarım, Tapu, Maliye temsilcileri ve muhtar seçer. Umuma açık/içkili yerler okula kapıdan kapıya en az 100 m uzak olmalıdır. Satın alma/kamulaştırma köyde köy tüzel kişiliğine, şehir-kasabada özel idareye aittir.",
+      "karisir": ["gelir-arazi-ve-bahceler"]
+    },
+    {
+      "id": "gelir-arazi-ve-bahceler",
+      "ad": "Gelir Arazisi, Uygulama ve Öğretmen Bahçesi",
+      "tanim": "Okula gelir sağlayacak toprak en fazla 50 dekar, köy okulu uygulama bahçesi 2–10 dekar, köy öğretmen lojmanı bahçesi ev başına 500–1000 m²'dir (kiraya veya ortaklığa verilemez).",
+      "karisir": ["arsa-ve-100m-kurali"]
+    },
+    {
+      "id": "gelir-gider-planlama",
+      "ad": "Gelir Kaynakları, Gider Oranları ve Muafiyet",
+      "tanim": "Devlet %3, özel idare %20, köy %10 asgari pay ayırır. Ödeneklerin %70'i m. 78(a) yapım işlerine, %30'u m. 78(b) ihtiyaçlarına gider. Personel masrafı hariç gelir/giderler vergiden, ithal araçlar gümrük resminden, öğrenci belgeleri damga resminden muaftır.",
+      "karisir": ["gelir-arazi-ve-bahceler"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Okula Devam, Özür Bildirimi, İzinler ve Tebliğ",
+      "metin": "Veli, vasi veya aile başkanı, çocuğun devamını sağlamak ve özrü varsa durumunu **en geç 3 gün** içinde okul idaresine bildirmekle yükümlüdür. Devamsızlık nedenleri okul idaresi ve müfettişlerce giderilemezse köylerde **muhtara**, diğer yerlerde **mülki amirlere** bildirilir. Mülki amirler, müfettişler ve zabıta teşkilatı tedbir almakla görevlidir.\nHastalık, sel, kar, deprem ve yangın gibi zorlayıcı nedenlerle gelemeyenler **izinli sayılır**. Bunun dışındaki aile yanında kalmayı gerektiren hâllerde (ölüm, yaralanma, düğün, askere gitme, bağ-bahçe-tarla-sürüde tarım ve hastalık savaşı) okul idaresince bir yıl içinde **en çok 15 gün** izin verilebilir.",
+      "tablo": {
+        "basliklar": ["Aşama / Durum", "Süre", "Görevli / Merci"],
+        "satirlar": [
+          ["Özür durumunu bildirme", "En geç 3 gün", "Veli / vasi / aile başkanı → Okul idaresi"],
+          ["Zorlayıcı sebep dışı izin", "Yılda en çok 15 gün", "Okul idaresi"],
+          ["Devamsızlığı tebliğ etme", "En geç 3 gün", "Köyde muhtar, diğer yerlerde mülki amir"]
+        ]
+      }
+    },
+    {
+      "baslik": "İdari Para Cezaları, Çalıştırma ve İzinsiz Kurs Yasağı",
+      "metin": "Çocuğunu göndermeyen, izni aşan, geç nakil yaptıran, izini kaybettiren veya özürsüz bildirimde bulunmayanların veli/vasi/aile başkanlarına hemen bildirim yapılır. Tüm idari para cezaları **mahalli mülki amir** tarafından kesilir.\nDevam etmeyen çağ çocukları hiçbir resmî veya özel iş yerinde ücretli ya da ücretsiz çalıştırılamaz. Devam ettiğini belgeleyenler ise çocuk çalıştırma mevzuatına uyulmak kaydıyla yalnızca **ders zamanları dışında** çalıştırılabilir. Ayrıca MEB izni dışındaki özel kurs ve dershanelere kayıt yasaktır.",
+      "tablo": {
+        "basliklar": ["Aykırılık / Fiil", "Ceza Tutarı (KITAP)", "Uygulayan Makam"],
+        "satirlar": [
+          ["Tebliğe rağmen göndermeme", "Devam edilmeyen her gün için 15 TL", "Mahalli mülki amir"],
+          ["Bu cezaya rağmen göndermeme / sebep bildirmeme", "500 TL", "Mahalli mülki amir"],
+          ["Usulen sorulana cevap vermeme / yanlış beyan", "100 TL", "Mahalli mülki amir"],
+          ["Çalıştırma veya izinsiz kurs/dershane yasağı ihlali", "400 TL – 1000 TL", "Mahalli mülki amir"]
+        ]
+      }
+    },
+    {
+      "baslik": "Arsa-Arazi İşleri, 100 m Kuralı ve Yapım-Donatım",
+      "metin": "Okul arsası, uygulama bahçesi ve gelir sağlayacak arazi; **bölge ilköğretim müfettişleri (İl Eğitim Denetmenleri) veya ilçe eğitim müdürü** başkanlığında **Tarım, Tapu ve Maliye** dairelerinden birer eleman ile **mahalle/köy muhtarından** oluşan komisyonca seçilir. Kamu arazileri valilik kanalıyla Maliye Bakanlığı veya ilgili merci tasdikiyle parasız tahsis edilir; tahsis olmazsa rızayla satın alınır veya kamulaştırılır.\nYapım işlerinde taş, kum, kireç tedariki ve tuğla/kireç üretimi resme tabi değildir; orman gereçlerinde **6831 sayılı Orman Kanunu m. 18** uygulanır ve kereste temininde **%10 temeddü hissesi alınmaz**. Ferağ ve intikal işlemlerinden vergi, harç ve resim alınmaz.",
+      "tablo": {
+        "basliklar": ["Ölçüt / Kural", "Değer / Yetkili", "Önemli İstisna / Koşul"],
+        "satirlar": [
+          ["Umuma açık / açık alkollü yer mesafesi", "Kapıdan kapıya en az 100 m", "Turizm yoğun yörelerde okul tatilinde aranmaz (4 bakanlık yönetmeliği: İçişleri, MEB, Sağlık, Kültür ve Turizm)"],
+          ["Satın alma / kamulaştırma / tapu", "Köy: köy tüzel kişiliği · Şehir/kasaba: özel idare", "İl MEM veya belediye değildir"],
+          ["Gelir sağlayacak arazi", "En fazla 50 dekar", "Fazlası seçilemez"],
+          ["Köy okulu uygulama bahçesi", "2 dekar – 10 dekar", "Gelir okul ve öğrenci beslenmesine ayrılır"],
+          ["Öğretmen bahçesi (köy lojmanı)", "500 m² – 1000 m² (ev başına)", "Parasızdır; kira veya ortaklığa verilemez"]
+        ]
+      }
+    },
+    {
+      "baslik": "Gelir Kaynakları, Gider Oranları, Planlama ve Konutlar",
+      "metin": "222 sayılı Kanun ilköğretim için üç ana kamu payı ile para cezaları (mahkeme cezaları dâhil), vakıf gelirleri, bağış ve vasiyetler (vergi matrahından indirilir), faizler, hurda/enkaz/artan arsa satış bedelleri ve müteahhit gecikme tazminatı/teminat iratlarını gelir sayar. Ödenek koymayan idarelerin bütçesine onay makamınca doğrudan eklenir.\nİlköğretimin gelir ve giderleri (**personel masrafları hariç**) her türlü resim ve vergiden, ithal ders araç-gereçleri **Gümrük Resminden**, öğrenci/mezun belgeleri ve suretleri **Damga Resminden** muaftır. Köydeki öğretmen konutları **parasız** tahsis edilir ve başka işe kullanılamaz; şehir-kasabadaki konutlar yalnızca o okulun öğretmen ve müdürlerine verilebilir, kiralarını **il daimi komisyonu** belirler.",
+      "tablo": {
+        "basliklar": ["Kalem", "Oran / Süre", "Kapsam / Not"],
+        "satirlar": [
+          ["Devlet bütçesi yardımı", "En az %3", "Yıllık Devlet gelirlerinden"],
+          ["İl özel idaresi ödeneği", "En az %20", "1960 mali yılı tutarından az olmamak üzere"],
+          ["Köy bütçesi ödeneği", "En az %10", "Arazi ve uygulama bahçesi geliri hariç"],
+          ["MEB bütçesi özel fasıl", "1961–1971: %3 · sonrası: %2", "Gelecek yıllara geçici taahhüt ve masraflar"],
+          ["Gider dağılımı", "%70 m. 78(a) · %30 m. 78(b)", "m. 78(a): okul ve öğretmen lojmanı yapımı"],
+          ["Planlama", "10 yıllık plan / 3'er yıllık plan", "Valilik 3 yıllık planı il genel meclisinde onanır"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Köy okuluna gelir sağlamak için ayrılacak arazi ile uygulama bahçesi ve öğretmen bahçesinin en yüksek sınırlarını yan yana sıralayınız.",
+      "adimlar": [
+        "Gelir sağlayacak toprak 50 dekardan fazla olamaz.",
+        "Köy okulu uygulama bahçesi en az 2, en çok 10 dekardır.",
+        "Köy lojmanı öğretmen bahçesi her ev için 500–1000 m²'dir ve kiraya ya da ortaklığa verilemez."
+      ],
+      "cevap": "Gelir arazisi: en fazla 50 dekar · Uygulama bahçesi: en fazla 10 dekar · Öğretmen bahçesi: en fazla 1000 m²."
+    },
+    {
+      "soru": "İl özel idaresinin yıllık gelirleri 1.000.000 TL, bir köyün genel gelirleri (arazi ve uygulama bahçesi hariç) 100.000 TL ise 222 sayılı Kanun'a göre ayrılacak asgari ödenekler kaçar TL'dir?",
+      "adimlar": [
+        "İl özel idaresi yıllık gelirinin en az %20'sini ayırır (1960 baz tutarından az olmamak kaydıyla): 200.000 TL.",
+        "Köy bütçesi genel gelirlerin en az %10'unu ayırır: 10.000 TL."
+      ],
+      "cevap": "İl özel idaresi: en az 200.000 TL (%20); köy: en az 10.000 TL (%10)."
+    },
+    {
+      "soru": "Okul yakınına açılmak istenen bir kahvehane için 100 metre kuralı ne zaman aranmaz ve bu konudaki yönetmeliği hangi bakanlıklar birlikte hazırlar?",
+      "adimlar": [
+        "Kapıdan kapıya en az 100 m uzaklık şartı, yalnızca turizmin yoğun olduğu yörelerdeki okulların tatil olduğu dönemlerde aranmaz.",
+        "Esaslar İçişleri, Millî Eğitim, Sağlık ile Kültür ve Turizm bakanlıklarının müşterek yönetmeliğiyle belirlenir."
+      ],
+      "cevap": "Turizm yoğun yörelerde okul tatil dönemlerinde; 4 bakanlık (İçişleri, MEB, Sağlık, Kültür ve Turizm)."
+    }
+  ],
+  "ipuclari": [
+    "Süre ikilisi: **3 gün** (özür bildirimi ve tebliğ) vs **15 gün** (aile yanında kalma / tarım izni).",
+    "Ceza merdiveni: her gün **15 TL** → direnirse **500 TL**; cevap vermeme/yanlış beyan **100 TL**; çalıştırma ve izinsiz kurs **400–1000 TL**; veren makam hep **mahalli mülki amir**.",
+    "Üç arazi ölçüsü: gelir **≤ 50 dekar**, uygulama bahçesi **2–10 dekar**, öğretmen bahçesi **500–1000 m²**; umuma açık yer **≥ 100 m**.",
+    "Oran dizisi: Devlet **%3**, özel idare **%20**, köy **%10**, MEB özel fasıl **%3 / %2**, gider dağılımı **%70 m.78(a) / %30 m.78(b)**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "izin-teblig-sure-karisikligi",
+      "ad": "Özür bildirimi, tebliğ ve aile/tarım izni sürelerini karıştırmak",
+      "neden": "3 günlük bildirim/tebliğ süreleri ile yılda 15 günlük aile-tarım izni birbirine ya da 10/30 güne karıştırılıyor.",
+      "hatirlatma": "Özür bildirimi ve muhtar/mülki amir tebliği en geç 3 gündür; zorlayıcı sebep dışındaki aile/tarım izni yılda en çok 15 gündür.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["devam-ve-izin-sureleri"]
+    },
+    {
+      "id": "ceza-tutar-ve-merci-tuzagi",
+      "ad": "İdari para cezalarının tutarlarını veya yetkili makamını karıştırmak",
+      "neden": "Günlük 15 TL, 100 TL, 400–1000 TL ve 500 TL tutarları karıştırılıyor ya da cezayı okul müdürü, muhtar veya mahkemenin kestiği sanılıyor.",
+      "hatirlatma": "Tebliğe rağmen her gün 15 TL; direnirse 500 TL; yanlış beyan/cevap vermeme 100 TL; çalıştırma ve izinsiz kurs 400–1000 TL. Yetkili makam her zaman mahalli mülki amirdir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["idari-para-cezalari", "calistirma-ve-kurs-yasagi"]
+    },
+    {
+      "id": "arazi-olcu-karisikligi",
+      "ad": "Arazi, bahçe ölçüleri ile 100 m uzaklık kuralını karıştırmak",
+      "neden": "50 dekar gelir arazisi sınırı, 2–10 dekar uygulama bahçesi, 500–1000 m² öğretmen bahçesi ve 100 m mesafe birbirinin yerine seçiliyor.",
+      "hatirlatma": "Gelir arazisi: en fazla 50 dekar. Uygulama bahçesi: 2–10 dekar. Öğretmen bahçesi: 500–1000 m². İçkili/umuma açık yer: kapıdan kapıya en az 100 m.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["gelir-arazi-ve-bahceler", "arsa-ve-100m-kurali"]
+    },
+    {
+      "id": "kamulastirma-komisyon-istisna-tuzagi",
+      "ad": "Kamulaştırma yetkisini ve 100 m istisnasını karıştırmak",
+      "neden": "Şehir/kasaba okulu kamulaştırmasının İl MEM'e veya belediyeye ait olduğu sanılıyor; turizm tatil istisnası gözden kaçırılıyor.",
+      "hatirlatma": "Satın alma ve kamulaştırma köy okulu için köy tüzel kişiliğine, şehir/kasaba okulu için özel idareye aittir. 100 m şartı turizm yörelerinde tatilde aranmaz.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["arsa-ve-100m-kurali"]
+    },
+    {
+      "id": "oran-gider-muafiyet-tuzagi",
+      "ad": "Gelir-gider oranlarını, gelir türlerini ve damga muafiyetini karıştırmak",
+      "neden": "Özel idare %15 sanılıyor, Özel İletişim Vergisi gelir sanılıyor, %70 m.78(a) payı küçük onarım/sağlığa atfediliyor veya öğrenci belgelerinin damga resmine tabi olduğu düşünülüyor.",
+      "hatirlatma": "Devlet %3, özel idare %20, köy %10; %70 okul/lojman yapımına (m.78a). Özel İletişim Vergisi gelir değildir. Öğrenci ve mezun belgeleri damga resminden muaftır.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["gelir-gider-planlama"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "k222b-al-1",
+      "rol": "alistirma",
+      "altKavram": "devam-ve-izin-sureleri",
+      "soru": "222 sayılı Kanun'a göre aile yanında kalmayı gerektiren ölüm, düğün, askere gitme veya bağ-bahçe işleri gibi sebeplerle okul idaresince öğrencilere yılda en çok kaç gün izin verilebilir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 5, "basiliSayfa": 609, "pdfSayfa": 588 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 609 / PDF 588 örnek soru cevabı: B (15)." },
+      "secenekler": [
+        { "metin": "10", "yanilgi": "izin-teblig-sure-karisikligi" },
+        { "metin": "15" },
+        { "metin": "20", "yanilgi": "izin-teblig-sure-karisikligi" },
+        { "metin": "30", "yanilgi": "izin-teblig-sure-karisikligi" },
+        { "metin": "40", "yanilgi": "izin-teblig-sure-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Zorlayıcı sebepler dışındaki bu hâllerde okul idarelerince bir yıl içinde 15 günü geçmemek üzere izin verilir."
+      ]
+    },
+    {
+      "id": "k222b-al-2",
+      "rol": "alistirma",
+      "altKavram": "idari-para-cezalari",
+      "soru": "222 sayılı Kanun'da yer alan idari para cezalarını vermeye aşağıdakilerden hangisi yetkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 8, "basiliSayfa": 614, "pdfSayfa": 593 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: D (Mahalli mülki amir)." },
+      "secenekler": [
+        { "metin": "Okul müdürü", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "İdare mahkemesi", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "İl millî eğitim müdürü", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "Mahalli mülki amir" },
+        { "metin": "Muhtar", "yanilgi": "ceza-tutar-ve-merci-tuzagi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "222 sayılı Kanun'da yazılı idari para cezalarının tamamı mahalli mülki amir tarafından verilir."
+      ]
+    },
+    {
+      "id": "k222b-al-3",
+      "rol": "alistirma",
+      "altKavram": "arsa-ve-100m-kurali",
+      "soru": "222 sayılı Kanun'a göre meyhane, kahvehane, bar, elektronik oyun merkezleri ile açık alkollü içki satılan yerlerin okul binalarından kapıdan kapıya en az kaç metre uzaklıkta bulunması gerekir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 7, "basiliSayfa": 609, "pdfSayfa": 588 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 609 / PDF 588 örnek soru cevabı: B (100)." },
+      "secenekler": [
+        { "metin": "50", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "100" },
+        { "metin": "150", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "200", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "250", "yanilgi": "arazi-olcu-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bu iş yerleri okul binalarından kapıdan kapıya en az 100 m uzaklıkta olmalıdır; yalnızca turizm yoğun yörelerde okulların tatil dönemlerinde bu şart aranmaz."
+      ]
+    },
+    {
+      "id": "k222b-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "calistirma-ve-kurs-yasagi",
+      "soru": "MEB izni dışındaki özel kurs ve dershanelere öğrenci kabulü ile çalıştırma yasağına aykırı davrananlara 222 sayılı Kanun'a göre hangi aralıkta idari para cezası verilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 1, "basiliSayfa": 613, "pdfSayfa": 592 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: D (400-1000 TL)." },
+      "secenekler": [
+        { "metin": "100–500 TL", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "250–1000 TL", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "15–100 TL", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "400–1000 TL" },
+        { "metin": "500–1000 TL", "yanilgi": "ceza-tutar-ve-merci-tuzagi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Çalıştırma yasağı ile izinsiz özel kurs/dershaneye kabul yasağını ihlal edenlere 400 TL'den 1000 TL'ye kadar idari para cezası uygulanır."
+      ]
+    },
+    {
+      "id": "k222b-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "gelir-arazi-ve-bahceler",
+      "soru": "222 sayılı Kanun'a göre her köy okulunun bitişiğinde veya yakınında bulunması gereken uygulama bahçesinin büyüklük sınırı aşağıdakilerden hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 2, "basiliSayfa": 613, "pdfSayfa": 592 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: E (2–10 dekar)." },
+      "secenekler": [
+        { "metin": "En fazla 50 dekar", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "En az 10, en çok 50 dekar", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "En fazla 100 dekar", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "En az 5, en çok 10 dekar", "yanilgi": "arazi-olcu-karisikligi" },
+        { "metin": "En az 2, en çok 10 dekar" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Köy okulu uygulama bahçesi 2 dekardan az ve 10 dekardan çok olamaz; okula gelir sağlayacak toprak ise en fazla 50 dekardır."
+      ]
+    },
+    {
+      "id": "k222b-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "idari-para-cezalari",
+      "soru": "Okul idareleri ve mülki amirliklerce usulen sorulan sorulara cevap vermekten kaçınanlar ile gerçeğe aykırı beyanda bulunanlara kaç TL idari para cezası verilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 614, "pdfSayfa": 593 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: A (100)." },
+      "secenekler": [
+        { "metin": "100" },
+        { "metin": "50", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "200", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "250", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "500", "yanilgi": "ceza-tutar-ve-merci-tuzagi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Usulen sorulacak sorulara cevap vermeyenler ile gerçeğe uymayan beyanda bulunanlara 100 TL idari para cezası uygulanır."
+      ]
+    },
+    {
+      "id": "k222b-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "idari-para-cezalari",
+      "soru": "Muhtarlık veya mülki amir tebliğine rağmen çocuğunu okula göndermeyen veli ya da vasiye, çocuğun devam etmediği her gün için kaç TL idari para cezası verilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 15, "basiliSayfa": 615, "pdfSayfa": 594 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: C (15)." },
+      "secenekler": [
+        { "metin": "5", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "10", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "15" },
+        { "metin": "20", "yanilgi": "ceza-tutar-ve-merci-tuzagi" },
+        { "metin": "50", "yanilgi": "ceza-tutar-ve-merci-tuzagi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Tebliğe rağmen okula gönderilmeyen çocuğun devam etmediği her gün için 15 TL idari para cezası kesilir; bu cezaya rağmen gönderilmezse ayrıca 500 TL uygulanır."
+      ]
+    },
+    {
+      "id": "k222b-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "arsa-ve-100m-kurali",
+      "soru": "I. Köy okulları için muhtara\nII. Şehir ve kasaba okulları için özel idareye\nIII. Köy okulları için köy tüzel kişiliğine\nIV. Şehir ve kasaba okulları için belediye başkanına\n222 sayılı Kanun'a göre okul için gerekli toprakların satın alınması veya kamulaştırılması yetkisi yukarıdakilerden hangilerine aittir?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 9, "basiliSayfa": 614, "pdfSayfa": 593 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: B (II ve III)." },
+      "secenekler": [
+        { "metin": "II ve IV", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" },
+        { "metin": "II ve III" },
+        { "metin": "I ve III", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" },
+        { "metin": "I ve IV", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" },
+        { "metin": "I, II ve IV", "yanilgi": "kamulastirma-komisyon-istisna-tuzagi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Satın alma ve kamulaştırma yetkisi köy okulları için köy tüzel kişiliğine, şehir ve kasaba okulları için ise özel idareye aittir."
+      ]
+    },
+    {
+      "id": "k222b-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "gelir-gider-planlama",
+      "soru": "222 sayılı Kanun'a göre aşağıdakilerden hangisi ilköğretime ait gelir kaynakları arasında yer almaz?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 5, "basiliSayfa": 614, "pdfSayfa": 593 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: C." },
+      "secenekler": [
+        { "metin": "Yıllık Devlet gelirlerinin en az %3'ü oranında Devlet bütçesi yardımı", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Faizler", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Özel İletişim Vergileri" },
+        { "metin": "1960 mali yılından az olmamak üzere özel idare yıllık gelirlerinin en az %20'si", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Müteahhit gecikme tazminatı ile irat kaydedilen teminat akçeleri", "yanilgi": "oran-gider-muafiyet-tuzagi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kanun'da sayılan gelir kaynakları arasında Özel İletişim Vergileri bulunmaz; diğer seçeneklerin tamamı kanundaki gelir kalemlerindendir."
+      ]
+    },
+    {
+      "id": "k222b-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "gelir-gider-planlama",
+      "soru": "222 sayılı Kanun'a göre Devlet bütçesinden konulan ödenek ile diğer giderlerin %70'i münhasıran aşağıdaki ihtiyaçlardan hangisine harcanır?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Gelir-Gider ve Planlama", "soruNo": 3, "basiliSayfa": 123, "pdfSayfa": 117 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 123 / PDF 117 anahtar: D." },
+      "secenekler": [
+        { "metin": "Küçük onarımlara", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Öğrencilerin esaslı hastalıklarının tedavisine", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Öğrencilerin yiyecek ve giyecek eksiklerinin giderilmesine", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Köy, kasaba ve şehir ilköğretim kurumları ile öğretmen lojmanlarının yapımına" },
+        { "metin": "Pansiyonlu okullarla tamamlayıcı kurs ve sınıfların giderlerine", "yanilgi": "oran-gider-muafiyet-tuzagi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Bu ödenek ve giderlerin %70'i m. 78(a) kapsamındaki köy, kasaba ve şehir ilköğretim kurumları ile öğretmen lojmanlarının yapımına; %30'u ise m. 78(b) ihtiyaçlarına sarf edilir."
+      ]
+    },
+    {
+      "id": "k222b-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "gelir-gider-planlama",
+      "soru": "222 sayılı Kanun'a göre konutlar, yapı malzemeleri ve vergi muafiyetleriyle ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Türlü Hükümler", "soruNo": 1, "basiliSayfa": 124, "pdfSayfa": 118 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 124 / PDF 118 anahtar: B." },
+      "secenekler": [
+        { "metin": "Köylerdeki öğretmen konutları parasız tahsis edilir ve başka amaçla kullanılamaz.", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Mecburi ilköğretim kurumlarında öğrenci ve mezunlara verilecek belgeler ve suretleri Damga Resmine tabidir." },
+        { "metin": "Şehir ve kasaba okullarındaki öğretmen-müdür konutları yalnızca aynı okulda görevlilere verilebilir.", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Şehir ve kasabadaki konutların kira bedellerini il daimi komisyonu belirler.", "yanilgi": "oran-gider-muafiyet-tuzagi" },
+        { "metin": "Devlet İktisadi Teşekküllerinde üretilen yapı malzemeleri bedeli karşılığı tercihan verilir.", "yanilgi": "oran-gider-muafiyet-tuzagi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Mecburi ilköğretim kurumlarına kayıtlı, devam eden veya mezun olacak öğrencilere verilecek belgeler ve suretleri Damga Resmine tabi değil, muaftır."
+      ]
+    },
+    {
+      "id": "k222b-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "idari-para-cezalari",
+      "soru": "Aşağıdakilerden hangisi 222 sayılı Kanun'a göre çocuğunu okula göndermeyen veli veya vasilere uygulanan cezalardan biri değildir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 4, "basiliSayfa": 613, "pdfSayfa": 592 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "[KITAP HATASI?] KITAP basılı s. 615 / PDF 594 anahtarı 250 TL (kanunda hiç geçmediği için) demektedir; ancak 400–1000 TL cezası veli/vasiye değil çalıştırma/izinsiz kurs yasağını ihlal edenlere, 100 TL cezası da genel olarak cevap vermeyen/yanlış beyan verenlere uygulanır."
+    }
+  ]
+}

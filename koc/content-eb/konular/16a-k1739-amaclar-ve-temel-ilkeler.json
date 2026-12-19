@@ -1,0 +1,471 @@
+{
+  "id": "k1739-amaclar-ve-temel-ilkeler",
+  "dersId": "kanun-1739-metk",
+  "sira": 1,
+  "ad": "1739 Sayılı Kanun: Kapsam, Amaçlar ve 14 Temel İlke",
+  "onkosullar": [],
+  "ozet": "1739 sayılı Millî Eğitim Temel Kanunu; Türk millî eğitiminin amaç ve ilkelerini, sistemin genel yapısını, öğretmenlik mesleğini, okul bina-tesislerini, eğitim araç-gereçlerini ve devletin eğitim alanındaki görev ve sorumluluğunu bir bütün olarak düzenler.\nGenel amaçlar yurttaşlık/değerler, dengeli kişilik/bilimsel düşünce ve mesleğe hazırlama olmak üzere üç boyutta toplanır; özel amaçlar bunlara ve 14 temel ilkeye uygun belirlenir.\nTemel ilkeler a'dan m'ye (ç dâhil) 14 başlıkta sıralanır. Sınavlarda en sık Genellik ve eşitlik, Fırsat ve imkân eşitliği, Eğitim hakkı, Yöneltme, Süreklilik, Demokrasi eğitimi, Laiklik, Bilimsellik, Planlılık ve Okul-aile işbirliği birbirinden ayırt edilir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "581-586", "pdfSayfa": "562-567" },
+    { "kod": "KITAP", "basiliSayfa": "595-599", "pdfSayfa": "576-580" },
+    { "kod": "MEVZUAT-CS", "basiliSayfa": "7-20", "pdfSayfa": "3-16" }
+  ],
+  "kavramlar": [
+    {
+      "id": "kapsam-ve-amaclar",
+      "ad": "Kapsam, Genel Amaçlar ve Özel Amaçlar",
+      "tanim": "1739 sayılı Kanun eğitim sisteminin temel hükümlerini altı başlıkta birleştirir. Genel amaçlar bütün fertleri değerlerine bağlı yurttaş, dengeli/bilimsel düşünen birey ve meslek sahibi üretken kişi olarak yetiştirir; özel amaçlar her kurum türü için genel amaçlara ve temel ilkelere uygun saptanır.",
+      "karisir": ["esitlik-ve-firsat"]
+    },
+    {
+      "id": "esitlik-ve-firsat",
+      "ad": "Genellik ve Eşitlik – Fırsat ve İmkân Eşitliği",
+      "tanim": "Genellik ve eşitlik ayrımcılığı ve imtiyazı yasaklar (dil, ırk, cinsiyet, engellilik, din; kişi, aile, zümre, sınıf). Fırsat ve imkân eşitliği ise dezavantajları dengelemek için aktif destek sağlar: kadın-erkek eşitliği, parasız yatılılık/burs/kredi ve özel eğitime veya korunmaya muhtaç çocuklara özel tedbirler.",
+      "karisir": ["yoneltme-ve-egitim-hakki"]
+    },
+    {
+      "id": "yoneltme-ve-egitim-hakki",
+      "ad": "Yöneltme ve Eğitim Hakkı",
+      "tanim": "Eğitim hakkı, ilköğretimi her Türk vatandaşının hakkı sayar ve sonraki kademelerden ilgi, istidat ve kabiliyet ölçüsünde yararlanmayı düzenler. Yöneltme ise fertlerin ilgi-istidat-kabiliyetine göre program/okullara yönlendirilmesini, ortaöğretime hazırlık sınıfları konulabilmesini ve rehberlik ile objektif ölçmenin kullanılmasını kapsar.",
+      "karisir": ["esitlik-ve-firsat", "sureklilik-ve-her-yerde"]
+    },
+    {
+      "id": "sureklilik-ve-her-yerde",
+      "ad": "Süreklilik ve Her Yerde Eğitim",
+      "tanim": "Süreklilik genel ve mesleki eğitimin hayat boyunca devamını ve yetişkinlerin sürekli eğitimini vurgular. Her yerde eğitim ise eğitimin mekânını genişletir: evde, çevrede, işyerlerinde ve her fırsatta eğitim yapılır; resmi, özel ve gönüllü kuruluşların eğitim faaliyetleri MEB denetimindedir.",
+      "karisir": ["yoneltme-ve-egitim-hakki"]
+    },
+    {
+      "id": "ataturk-demokrasi-laiklik",
+      "ad": "Atatürk Milliyetçiliği, Demokrasi Eğitimi ve Laiklik",
+      "tanim": "Atatürk inkılap-ilkeleri ve milliyetçiliği tüm programların temelidir; Türk dilinin geliştirilmesinde Atatürk Kültür, Dil ve Tarih Yüksek Kurulu ile işbirliği yapılır. Demokrasi eğitimi demokrasi bilinci ve yurt yönetimi sorumluluğu kazandırır, siyasi-ideolojik telkini yasaklar. Laiklik gereği din kültürü ve ahlak öğretimi ilköğretim ile lise ve dengi okullarda zorunlu derslerdendir.",
+      "karisir": ["bilimsellik-planlilik-karma-kampus"]
+    },
+    {
+      "id": "bilimsellik-planlilik-karma-kampus",
+      "ad": "Bilimsellik, Planlılık, Karma Eğitim ve Kampüs–Okul-Aile İşbirliği",
+      "tanim": "Bilimsellik program, metot ve araçların bilimsel/teknolojik yeniliklerle geliştirilmesini sağlar. Planlılık eğitim-insangücü-istihdam dengesi, mesleki-teknik eğitim ağırlığı, kanunla meslek kademeleri ve optimal büyüklük standartlarını içerir. Karma eğitim esastır (zorunluluk hâlinde ayrı okul olabilir). Eğitim kampüsleri ve okul-aile birlikleri ortak işbirliği ve mali muafiyet esaslarını düzenler.",
+      "karisir": ["ataturk-demokrasi-laiklik"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Kanunun Kapsamı ve Amaçlar Çerçevesi",
+      "metin": "1739 sayılı Millî Eğitim Temel Kanunu; Türk millî eğitiminin amaç ve ilkelerini, sistemin genel yapısını, öğretmenlik mesleğini, okul bina ve tesislerini, eğitim araç-gereçlerini ve devletin eğitim-öğretim alanındaki görev ve sorumluluklarını bir sistem bütünlüğü içinde kapsar.\n**Genel amaçlar** bütün fertler için üç kademeli bir yetiştirme hedefi çizer: (1) Atatürk inkılap ve ilkeleri ile demokratik, laik ve sosyal hukuk devletine bağlı, millî-ahlaki-manevi değerleri koruyan yurttaş; (2) beden-zihin-ahlak-ruh-duygu dengesine, bilimsel düşünme gücüne ve geniş dünya görüşüne sahip birey; (3) ilgi, istidat ve kabiliyetleri doğrultusunda hayata ve bir mesleğe hazırlanmış üretken kişi. Nihai hedef toplumun refahı, kalkınma ve Türk Milletini çağdaş uygarlığın seçkin ortağı yapmaktır. **Özel amaçlar** ise her derece ve türdeki eğitim kurumunun amaçlarını bu genel çerçeveye ve 14 temel ilkeye uyumlu biçimde belirler.",
+      "uyari": "İncelenen kaynak kitapta ve çıkmış soru seçkisinde 1739 sayılı Kanun'un kendi madde numaraları verilmemektedir; sorularda da doğrudan ilke ve hüküm adları ölçülür."
+    },
+    {
+      "baslik": "Eşitlik, Fırsat, Eğitim Hakkı ve Yöneltme İlkeleri",
+      "metin": "Türk millî eğitiminin ilk 5 ilkesi en çok karşılaştırma ve ayırma sorusuna konu olan gruptur. Özellikle **Genellik ve eşitlik** ile **Fırsat ve imkân eşitliği**, **Eğitim hakkı** ile **Yöneltme** arasındaki anahtar sözcükleri ayırmak belirleyicidir.",
+      "tablo": {
+        "basliklar": ["İlke", "Ayırt Edici Anahtar", "Tipik Hüküm"],
+        "satirlar": [
+          ["a. Genellik ve eşitlik", "Ayrım yok, imtiyaz yok", "Dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmez; kişi, aile, zümre, sınıfa imtiyaz tanınamaz"],
+          ["b. Ferdin ve toplumun ihtiyaçları", "İstek/kabiliyet + toplum ihtiyacı", "Millî eğitim hizmeti vatandaşların istek-kabiliyetleri ve toplumun ihtiyaçlarına göre düzenlenir"],
+          ["c. Yöneltme", "Hazırlık sınıfı, rehberlik, objektif ölçme", "İlgi-istidat-kabiliyete göre program/okullara yönlendirme; ortaöğretime hazırlık sınıfı konulabilir"],
+          ["ç. Eğitim hakkı", "İlköğretim her vatandaşın hakkı", "İlköğretim hakkı; sonraki kademelerden ilgi, istidat ve kabiliyet ölçüsünde yararlanma"],
+          ["d. Fırsat ve imkân eşitliği", "Burs, kredi, parasız yatılılık, özel tedbir", "Kadın-erkek eşitliği; yoksul başarılılara en yüksek kademeye dek yardım; özel eğitime/korunmaya muhtaç çocuklara özel tedbir"]
+        ]
+      },
+      "ornek": "'İlköğretim sonrası okullardan ilgi, istidat ve kabiliyet ölçüsünde yararlanma' cümlesi **Eğitim hakkı**na; 'burs, kredi ve parasız yatılılık' veya 'özel eğitime muhtaç çocuklara özel tedbir' ifadesi **Fırsat ve imkân eşitliği**ne aittir."
+    },
+    {
+      "baslik": "Süreklilik, Atatürk Milliyetçiliği, Demokrasi Eğitimi ve Laiklik",
+      "metin": "Bu dört ilke eğitimin zaman boyutunu ve temel anayasal değer eksenini kurar. **Süreklilik** hayat boyu eğitim ve yetişkin eğitimiyle öne çıkar; **Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği** programların temelini ve Türk dilinin korunup geliştirilmesini (Atatürk Kültür, Dil ve Tarih Yüksek Kurulu + MEB işbirliği) düzenler.",
+      "tablo": {
+        "basliklar": ["İlke", "Öne Çıkan Hüküm"],
+        "satirlar": [
+          ["e. Süreklilik", "Genel ve mesleki eğitim hayat boyu sürer; yetişkinlerin sürekli eğitimi de eğitim görevidir"],
+          ["f. Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği", "Her kademe programında temel alınır; millî kültür evrensel kültür içinde korunur; Türk dilinin bilim dili olması için AKDTYK ile işbirliği"],
+          ["g. Demokrasi eğitimi", "Demokrasi bilinci, yurt yönetimi anlayışı, sorumluluk ve manevi değerlere saygı; Atatürk milliyetçiliğine aykırı siyasi-ideolojik telkin ve günlük siyasi tartışma yasağı"],
+          ["h. Laiklik", "Laiklik esastır; din kültürü ve ahlak öğretimi ilköğretim okulları ile lise ve dengi okullarda zorunlu dersler arasındadır"]
+        ]
+      },
+      "uyari": "**Din kültürü ve ahlak öğretiminin zorunlu olması** sınavlarda sıkça 'Demokrasi eğitimi' sanılır; kanunda doğrudan **Laiklik** ilkesi altında düzenlenir. **Manevi değerlere saygı** ise **Demokrasi eğitimi** başlığındadır."
+    },
+    {
+      "baslik": "Bilimsellik, Planlılık ve Karma Eğitim",
+      "metin": "Eğitimin yöntem, kalkınma ve cinsiyet düzeni boyutları üç ilkede toplanır. **Planlılık**, eğitim–insangücü–istihdam dengesi ile mesleki-teknik eğitimi ve bina/donatım standartlarını birleştirir.",
+      "tablo": {
+        "basliklar": ["İlke", "Ayırt Edici Hükümler"],
+        "satirlar": [
+          ["i. Bilimsellik", "Program, metot ve araçların bilimsel/teknolojik yeniliklerle geliştirilmesi; araştırma-değerlendirmeye dayalı verimlilik; bilgi-teknoloji üreten kurumların donatılıp teşvik edilmesi"],
+          ["j. Planlılık", "Kalkınma hedefleri, eğitim-insangücü-istihdam ilişkisi, sanayi/tarımda modernleşme, mesleki-teknik eğitime ağırlık; meslek kademelerinin kanunla tespiti; yer/personel/bina/optimal büyüklük standartları"],
+          ["k. Karma eğitim", "Kız ve erkek karma eğitim esastır; eğitimin türü, imkân ve zorunluluklara göre bazı okullar yalnız kız veya yalnız erkek öğrencilere ayrılabilir"]
+        ]
+      },
+      "uyari": "Kaynak kitabın `i. Bilimsellik` madde listesinde *'bilgi ve teknoloji üretmekle görevli kurumların donatılıp desteklenmesi'* cümlesi yer almasa da hemen altındaki Örnek Soru ve çıkmış soru seçkisindeki Şube Müdürlüğü sorusu bu cümleyi **Bilimsellik** olarak doğrulamaktadır."
+    },
+    {
+      "baslik": "Eğitim Kampüsleri, Okul-Aile İşbirliği ve Her Yerde Eğitim",
+      "metin": "Son iki ilke okulun çevresi, ailesi ve toplumla bütünleşmesini düzenler. **Eğitim kampüsleri** aynı alanda birden çok örgün/yaygın eğitim kurumunu ortak yönetimde buluşturur; ortak alan, kantin ve salon gelirleri kampüsün ortak giderlerinde harcanır.\n**Okul-aile birlikleri**, okul ve maddi imkândan yoksun öğrencilerin zorunlu ihtiyaçları için aynî-nakdî bağış kabul edebilir, sosyal-kültürel etkinlik/kampanya düzenleyebilir, kantin/açık alan/salon işletebilir veya işlettirebilir. **Veliler hiçbir surette bağışa zorlanamaz.** Birlik gelirleri her türlü **vergi, resim ve harçtan muaftır**. Çıkmış sorularda birliklerin *kamu tüzel kişiliğine sahip olduğu*, *yönetmelik çıkarabildiği* veya *velilerden düzenli aylık aidat toplayabildiği* iddiaları yanlıştır.\n**Her yerde eğitim** gereği amaçlar yalnız okulda değil evde, çevrede ve işyerlerinde de gerçekleştirilir; resmi, özel ve gönüllü her kuruluşun eğitim faaliyeti millî eğitim amaçlarına uygunluk yönünden **MEB denetimine** tabidir.",
+      "uyari": "Kaynak kitap (eski metin) kampüs ve okul-aile birliği yönetmeliğini **Maliye Bakanlığı ve MEB** müşterek yönetmeliği olarak yazar; 2018 çıkmış sorusunda (MEVZUAT-CS) güncel bakanlık adı **Hazine ve Maliye Bakanlığı ve MEB** olarak geçmektedir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Üç ayrı cümle veriliyor: (1) Hiçbir zümreye imtiyaz tanınamaz, (2) Yoksul başarılı öğrencilere burs ve kredi verilir, (3) Eğitim hayat boyu sürer. Bu hükümler sırasıyla hangi temel ilkelere aittir?",
+      "adimlar": [
+        "İmtiyaz yasağı doğrudan **Genellik ve eşitlik** ilkesinin özüdür.",
+        "Maddi yetersizliği dengeleyen burs, kredi ve parasız yatılılık **Fırsat ve imkân eşitliği**dir.",
+        "Hayat boyu süren genel ve mesleki eğitim ise **Süreklilik**tir."
+      ],
+      "cevap": "Genellik ve eşitlik – Fırsat ve imkân eşitliği – Süreklilik"
+    },
+    {
+      "soru": "Bir kurumda meslek kademeleri ve bunların unvan, yetki ve sorumluluklarının kanunla tespit edilmesi hangi ilke kapsamındadır?",
+      "adimlar": [
+        "Cümle mesleki ve teknik eğitim kurumlarının kuruluş ve programlarının meslek kademelerine göre düzenlenmesine işaret eder.",
+        "Eğitim–insangücü–istihdam ilişkisi, meslek kademeleri ve optimal büyüklük standartları **Planlılık** ilkesindedir."
+      ],
+      "cevap": "Planlılık"
+    },
+    {
+      "soru": "'Ortaöğretime hazırlık sınıfı konulabilir' ifadesi ile 'İlköğretim sonrası kurumlardan ilgi ve kabiliyet ölçüsünde yararlanılır' ifadesini ayırt edin.",
+      "adimlar": [
+        "Hazırlık sınıfları öğrencinin programa ve okula doğru yönlendirilmesi için açılır → **Yöneltme**.",
+        "Vatandaşın hangi kademeden ne ölçüde yararlanacağını belirleyen ifade → **Eğitim hakkı**."
+      ],
+      "cevap": "İlk ifade Yöneltme, ikinci ifade Eğitim hakkıdır."
+    }
+  ],
+  "ipuclari": [
+    "**'Kariyer'** veya **'liyakat'** 1739 sayılı Kanun'un 14 temel ilkesinden biri değildir; çıkmış sorularda güçlü çeldirici olarak kullanılır.",
+    "**Zaman = Süreklilik**, **Mekân = Her yerde eğitim**: 'hayat boyunca / yetişkin' görürsen Süreklilik, 'evde, çevrede, işyerlerinde / gönüllü kuruluş denetimi' görürsen Her yerde eğitim seç.",
+    "**Yasak = Genellik ve eşitlik**, **Destek = Fırsat ve imkân eşitliği**: 'ayrım/imtiyaz yok' Genellik ve eşitlik; 'burs, kredi, parasız yatılılık, özel eğitime muhtaç çocuklara özel tedbir' Fırsat ve imkân eşitliğidir.",
+    "Okul-aile birlikleri yönetmelik çıkaramaz ve kamu tüzel kişiliğine sahip değildir; esasları **Hazine ve Maliye Bakanlığı (kitapta Maliye Bakanlığı) ile MEB** müşterek yönetmeliğiyle belirlenir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "kapsam-karisikligi",
+      "ad": "1739 kapsamını başka eğitim kanunlarıyla karıştırma",
+      "neden": "İlköğretim ve Eğitim Kanunu, Özel Öğretim Kurumları Kanunu veya DMK ile sistemin genel çerçevesini koyan 1739'un kapsamı karıştırılır.",
+      "hatirlatma": "Amaç ve ilkeler, genel yapı, öğretmenlik, bina-tesis, araç-gereç ve devletin görev-sorumluluğunu bir bütün olarak 1739 sayılı Kanun kapsar.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["kapsam-ve-amaclar"]
+    },
+    {
+      "id": "esitlik-firsat-karisikligi",
+      "ad": "Genellik-eşitlik ile fırsat-imkân eşitliğini karıştırma",
+      "neden": "İki ilke de 'eşitlik' kelimesi içerdiğinden imtiyaz yasağı ile maddi/özel destek hükümleri yer değiştirir.",
+      "hatirlatma": "Ayrım/imtiyaz yasağı Genellik ve eşitlik; burs, kredi, parasız yatılılık ve özel eğitim/korunma tedbirleri Fırsat ve imkân eşitliğidir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["esitlik-ve-firsat"]
+    },
+    {
+      "id": "yoneltme-hak-karisikligi",
+      "ad": "Yöneltme, Eğitim hakkı ve Ferdin-toplumun ihtiyaçlarını karıştırma",
+      "neden": "Üç ilke de 'ilgi, istidat ve kabiliyet' ifadelerini barındırdığı için ayırt edici cümleler karışır.",
+      "hatirlatma": "Hazırlık sınıfı ve rehberlik = Yöneltme; ilköğretim hakkı ve sonrası kademelerden yararlanma = Eğitim hakkı; vatandaş istek-kabiliyeti ile toplum ihtiyacı dengesi = Ferdin ve toplumun ihtiyaçları.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["yoneltme-ve-egitim-hakki"]
+    },
+    {
+      "id": "sureklilik-heryerde-karisikligi",
+      "ad": "Süreklilik ile Her yerde eğitimi karıştırma",
+      "neden": "İkisi de okul dışı/hayat boyu öğrenmeyi çağrıştırır.",
+      "hatirlatma": "Süreklilik zamanı (hayat boyu, yetişkin eğitimi); Her yerde eğitim mekânı (ev, çevre, işyeri) ve MEB denetimini vurgular.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["sureklilik-ve-her-yerde"]
+    },
+    {
+      "id": "deger-ilke-karisikligi",
+      "ad": "Laiklik, Demokrasi eğitimi, Bilimsellik ve Planlılık sınırlarını karıştırma",
+      "neden": "Din kültürü dersi, manevi değerler, teknoloji desteği veya meslek kademeleri yanlış ilkeye atanır.",
+      "hatirlatma": "Din kültürü zorunlu ders = Laiklik; manevi değer ve siyasi telkin yasağı = Demokrasi; bilgi-teknoloji teşviki = Bilimsellik; meslek kademeleri ve optimal büyüklük = Planlılık.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["ataturk-demokrasi-laiklik", "bilimsellik-planlilik-karma-kampus"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "k1739a-al-1",
+      "rol": "alistirma",
+      "altKavram": "kapsam-ve-amaclar",
+      "soru": "Türk millî eğitim sisteminin genel yapısı, öğretmenlik mesleği, okul bina-tesisleri, araç-gereçleri ve devletin eğitim alanındaki görev ve sorumluluğunu bir bütün olarak düzenleyen kanun hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 581, "pdfSayfa": 562 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 581 Örnek Soru (A)." },
+      "secenekler": [
+        { "metin": "Millî Eğitim Temel Kanunu" },
+        { "metin": "İlköğretim ve Eğitim Kanunu", "yanilgi": "kapsam-karisikligi" },
+        { "metin": "MEB Teşkilat ve Görevleri Hakkında KHK", "yanilgi": "kapsam-karisikligi" },
+        { "metin": "İlk ve Orta Tedrisat Muallimlerinin Terfi ve Tecziyeleri Hakkında Kanun", "yanilgi": "kapsam-karisikligi" },
+        { "metin": "Devlet Memurları Kanunu", "yanilgi": "kapsam-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Amaç-ilkeler, genel yapı, öğretmenlik, bina-tesis, araç-gereç ve devletin görev-sorumluluğunu tek çatı altında toplayan yasa **1739 sayılı Millî Eğitim Temel Kanunu**dur."
+      ]
+    },
+    {
+      "id": "k1739a-al-2",
+      "rol": "alistirma",
+      "altKavram": "ataturk-demokrasi-laiklik",
+      "soru": "1739 sayılı Kanun'a göre din kültürü ve ahlak öğretiminin ilköğretim okulları ile lise ve dengi okullarda zorunlu dersler arasında sayılması hangi temel ilke altında yer alır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 584, "pdfSayfa": 565 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 584 Örnek Soru (A)." },
+      "secenekler": [
+        { "metin": "Laiklik" },
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Bilimsellik", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Demokrasi eğitimi", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Atatürk İnkılap ve İlkeleri ve Atatürk Milliyetçiliği", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Din kültürü ve ahlak öğretiminin ilköğretim ile lise ve dengi okullarda zorunlu ders olması doğrudan **Laiklik** ilkesi içinde hükme bağlanmıştır."
+      ]
+    },
+    {
+      "id": "k1739a-al-3",
+      "rol": "alistirma",
+      "altKavram": "bilimsellik-planlilik-karma-kampus",
+      "soru": "1739 sayılı Kanun'un temel ilkeleri arasında aşağıdakilerden hangisi 'Bilimsellik' ilkesiyle ilişkilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 584, "pdfSayfa": 565 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 584 Örnek Soru (D)." },
+      "secenekler": [
+        { "metin": "Eğitimde hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Eğitim kurumlarının amaçları için okul ile aile arasında işbirliği sağlanır.", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Eğitimin türü ve zorunluluklara göre bazı okullar yalnız kız veya erkeklere ayrılabilir.", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Bilgi ve teknoloji üreten, kültürü geliştiren kurumlar donatılıp maddi-manevi desteklenir." },
+        { "metin": "Millî ahlak ve kültür evrensel kültür içinde yozlaşmadan korunup geliştirilir.", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İmtiyaz yasağı Genellik ve eşitlik, okul-aile işbirliği Kampüs/İşbirliği, ayrı okullar Karma eğitim, millî kültür Atatürk milliyetçiliği ilkesine aittir.",
+        "Bilgi ve teknoloji üreten kurumların donatılıp desteklenmesi **Bilimsellik** ilkesiyle ilgilidir."
+      ]
+    },
+    {
+      "id": "k1739a-al-4",
+      "rol": "alistirma",
+      "altKavram": "bilimsellik-planlilik-karma-kampus",
+      "soru": "1739 sayılı Kanun'da, meslek kademeleri ile unvan, yetki ve sorumlulukların kanunla tespit edilmesi ve mesleki eğitim kurumlarının buna göre düzenlenmesi hangi ilkenin kapsamındadır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "basiliSayfa": 585, "pdfSayfa": 566 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı 585 Örnek Soru (A)." },
+      "secenekler": [
+        { "metin": "Planlılık" },
+        { "metin": "Süreklilik", "yanilgi": "sureklilik-heryerde-karisikligi" },
+        { "metin": "Yöneltme", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Bilimsellik", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Meslek kademeleri, yetki-sorumlulukların kanunla saptanması ve eğitim-insangücü-istihdam uyumu **Planlılık** ilkesinin gereğidir."
+      ]
+    },
+    {
+      "id": "k1739a-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "esitlik-ve-firsat",
+      "soru": "I. Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayrımı olmaksızın herkese açıktır.\nII. Eğitimde hiçbir kişiye, aileye, zümreye veya sınıfa imtiyaz tanınamaz.\nBu iki ifade hangi temel ilkeyi tanımlar?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 1, "basiliSayfa": 595, "pdfSayfa": 576 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Ferdin ve toplumun ihtiyaçları", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Genellik ve eşitlik" },
+        { "metin": "Fırsat ve imkân eşitliği", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Planlılık", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ayrım gözetmeksizin açıklık ve imtiyaz yasağı **Genellik ve eşitlik** ilkesidir."
+      ]
+    },
+    {
+      "id": "k1739a-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "yoneltme-ve-egitim-hakki",
+      "soru": "Millî eğitim hizmetinin Türk vatandaşlarının istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenlenmesi hangi temel ilkeyle ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 2, "basiliSayfa": 595, "pdfSayfa": 576 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Her yerde eğitim", "yanilgi": "sureklilik-heryerde-karisikligi" },
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Genellik ve eşitlik", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Ferdin ve toplumun ihtiyaçları" },
+        { "metin": "Süreklilik", "yanilgi": "sureklilik-heryerde-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Bireyin istek-kabiliyeti ile toplumun ihtiyaçlarını dengeleyen ilke **Ferdin ve toplumun ihtiyaçları**dır."
+      ]
+    },
+    {
+      "id": "k1739a-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "yoneltme-ve-egitim-hakki",
+      "soru": "Ortaöğretim kurumlarına, eğitim programlarının hedeflerine uygun hazırlık sınıflarının konulabilmesi hangi temel ilkenin doğrudan sonucudur?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 3, "basiliSayfa": 595, "pdfSayfa": 576 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Demokrasi eğitimi", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Ferdin ve toplumun ihtiyaçları", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Fırsat ve imkân eşitliği", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Planlılık", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Yöneltme" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Ortaöğretim kurumlarına program hedeflerine uygun hazırlık sınıfları konulabilmesi **Yöneltme** ilkesinde düzenlenir."
+      ]
+    },
+    {
+      "id": "k1739a-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "yoneltme-ve-egitim-hakki",
+      "soru": "I. İlköğretim görmek her Türk vatandaşının hakkıdır.\nII. İlköğretim sonrası eğitim kurumlarından vatandaşlar ilgi, istidat ve kabiliyetleri ölçüsünde yararlanır.\nBu açıklamalar hangi temel ilkeyle ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 4, "basiliSayfa": 595, "pdfSayfa": 576 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (D) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Genellik ve eşitlik", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Ferdin ve toplumun ihtiyaçları", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Fırsat ve imkân eşitliği", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Eğitim hakkı" },
+        { "metin": "Demokrasi eğitimi", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İlköğretimin hak olması ve sonraki kademelerden ilgi-istidat-kabiliyet ölçüsünde yararlanma **Eğitim hakkı** ilkesidir."
+      ]
+    },
+    {
+      "id": "k1739a-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "esitlik-ve-firsat",
+      "soru": "Özel eğitime ve korunmaya muhtaç çocukları yetiştirmek için özel tedbirler alınması 1739 sayılı Kanun'da hangi temel ilkenin gereğidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 5, "basiliSayfa": 595, "pdfSayfa": 576 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (C) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Genellik ve eşitlik", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Fırsat ve imkân eşitliği" },
+        { "metin": "Ferdin ve toplumun ihtiyaçları", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Laiklik", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Özel eğitime ve korunmaya muhtaç çocuklar için özel tedbir alınması **Fırsat ve imkân eşitliği** ilkesinde yer alır."
+      ]
+    },
+    {
+      "id": "k1739a-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "esitlik-ve-firsat",
+      "siralamaSabit": true,
+      "soru": "I. Parasız yatılılık\nII. Burs\nIII. Kredi\nYukarıdaki destek araçları 1739 sayılı Kanun'da hangi temel ilkeyle ilişkilendirilir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 6, "basiliSayfa": 595, "pdfSayfa": 576 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Fırsat ve imkân eşitliği" },
+        { "metin": "Genellik ve eşitlik", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Ferdin ve toplumun ihtiyaçları", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Her yerde eğitim", "yanilgi": "sureklilik-heryerde-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Maddi imkândan yoksun başarılı öğrencilerin en yüksek kademelere kadar öğrenim görmesini sağlayan parasız yatılılık, burs ve kredi **Fırsat ve imkân eşitliği** ilkesinin araçlarıdır."
+      ]
+    },
+    {
+      "id": "k1739a-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "sureklilik-ve-her-yerde",
+      "soru": "Gençlerin eğitimi yanında, hayata ve iş alanlarına olumlu uyumlarını desteklemek üzere yetişkinlerin sürekli eğitimi için gerekli tedbirleri almayı görev sayan ilke hangisidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 7, "basiliSayfa": 596, "pdfSayfa": 577 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (B) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Genellik ve eşitlik", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Süreklilik" },
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Fırsat ve imkân eşitliği", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Planlılık", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Eğitimin hayat boyunca devamı ve yetişkinlerin sürekli eğitimi **Süreklilik** ilkesinin gereğidir."
+      ]
+    },
+    {
+      "id": "k1739a-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "ataturk-demokrasi-laiklik",
+      "siralamaSabit": true,
+      "soru": "I. Yurttaşların sahip olması gereken demokrasi bilincinin geliştirilmesi\nII. Yurt yönetimine ait bilgi, sorumluluk duygusu ve manevi değerlere saygının kazandırılması\nIII. Atatürk milliyetçiliğine aykırı siyasi ve ideolojik telkinlere ve günlük siyasi tartışmalara meydan verilmemesi\n1739 sayılı Kanun'a göre yukarıdakilerden hangileri Demokrasi eğitimi ilkesiyle ilgilidir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 8, "basiliSayfa": 596, "pdfSayfa": 577 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (E) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Yalnız I", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "I ve II", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "I, II ve III" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Demokrasi bilinci, yurt yönetimi sorumluluğu ve manevi değerlere saygı ile siyasi-ideolojik telkin yasağının **üçü de** Demokrasi eğitimi ilkesinde yer alır."
+      ]
+    },
+    {
+      "id": "k1739a-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "bilimsellik-planlilik-karma-kampus",
+      "soru": "1739 sayılı Kanun metnine göre okul-aile birliklerinin kuruluşu, işleyişi, bağış kabulü, harcanması ve denetlenmesi hangi iki kurumun müştereken hazırlayacağı yönetmelikle düzenlenir?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 10, "basiliSayfa": 596, "pdfSayfa": 577 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (B) ile uyumlu; eski bakanlık adı 'Maliye Bakanlığı' korunmuştur (2018 MEVZUAT-CS sorusunda güncel ad 'Hazine ve Maliye Bakanlığı'dır)." },
+      "secenekler": [
+        { "metin": "Cumhurbaşkanlığı – Maliye Bakanlığı", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Maliye Bakanlığı – Millî Eğitim Bakanlığı" },
+        { "metin": "Millî Eğitim Bakanlığı – Çalışma ve Sosyal Güvenlik Bakanlığı", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Cumhurbaşkanlığı – Çalışma ve Sosyal Güvenlik Bakanlığı", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Millî Eğitim Bakanlığı – Kültür ve Turizm Bakanlığı", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Okul-aile birlikleri ve eğitim kampüsleriyle ilgili usul ve esaslar kaynak kitapta **Maliye Bakanlığı ve Millî Eğitim Bakanlığı** müşterek yönetmeliğiyle (güncel adıyla Hazine ve Maliye Bakanlığı – MEB) düzenlenir."
+      ]
+    },
+    {
+      "id": "k1739a-kt-10",
+      "rol": "konuTesti",
+      "altKavram": "esitlik-ve-firsat",
+      "soru": "Maddi imkânlardan yoksun başarılı öğrencilerin en yüksek eğitim kademelerine dek öğrenim görebilmeleri için parasız yatılılık, burs, kredi ve benzeri yardımların yapılması hangi ilkenin açıklamasıdır?",
+      "kaynak": { "kod": "KITAP", "test": "Konu Testi", "soruNo": 16, "basiliSayfa": 598, "pdfSayfa": 579 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 579 cevap anahtarı (A) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Fırsat ve imkân eşitliği" },
+        { "metin": "Genellik ve eşitlik", "yanilgi": "esitlik-firsat-karisikligi" },
+        { "metin": "Eğitim hakkı", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Ferdin ve toplumun ihtiyaçları", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Demokrasi eğitimi", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Yoksul başarılı öğrencilere yüksek kademelere kadar maddi yardım sağlanması doğrudan **Fırsat ve imkân eşitliği** ilkesidir."
+      ]
+    },
+    {
+      "id": "k1739a-kt-11",
+      "rol": "konuTesti",
+      "altKavram": "bilimsellik-planlilik-karma-kampus",
+      "soru": "Aşağıdakilerden hangisi 1739 sayılı Millî Eğitim Temel Kanunu'nda sayılan 14 temel ilkeden biri değildir?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Temel İlkeler Özeti", "basiliSayfa": 16, "pdfSayfa": 12 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı 582-586 14 temel ilke listesiyle doğrulandı (MEVZUAT-CS bu bölümün anahtar sayfası set içinde yok)." },
+      "secenekler": [
+        { "metin": "Planlılık", "yanilgi": "deger-ilke-karisikligi" },
+        { "metin": "Kariyer" },
+        { "metin": "Yöneltme", "yanilgi": "yoneltme-hak-karisikligi" },
+        { "metin": "Süreklilik", "yanilgi": "sureklilik-heryerde-karisikligi" },
+        { "metin": "Bilimsellik", "yanilgi": "deger-ilke-karisikligi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Planlılık, Yöneltme, Süreklilik ve Bilimsellik 1739 sayılı Kanun'un 14 temel ilkesi arasındadır.",
+        "**Kariyer** ise bu 14 temel ilkeden biri değildir."
+      ]
+    }
+  ]
+}

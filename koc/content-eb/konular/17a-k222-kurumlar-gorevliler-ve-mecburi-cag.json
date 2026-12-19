@@ -1,0 +1,444 @@
+{
+  "id": "k222-kurumlar-gorevliler-ve-mecburi-cag",
+  "dersId": "kanun-222-ilkogretim",
+  "sira": 1,
+  "ad": "222 Sayılı Kanun: Kurumlar, Görevliler, Takvim ve Mecburi Çağ",
+  "onkosullar": [],
+  "ozet": "222 sayılı Kanun kapsamında ilköğretim; 6–14 yaş grubundaki çocuklar için mecburi, Devlet okullarında parasız temel eğitimdir ve 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduranlar kaydedilir.\nİlköğretim 4+4 yıllık zorunlu ilkokul ve ortaokuldan oluşur; kurumlar mecburi (ilköğretim okulları, yetiştirici-tamamlayıcı sınıf/kurslar, özel eğitim) ve isteğe bağlı (okul öncesi, tamamlayıcı sınıf/kurslar) olarak ayrılır.\nİlde görevli personelin nitelik, görev ve atanma esasları ile açılma-kapanma ve ara verme zamanları yönetmelikle belirlenir; öğretmenler yaz tatilinde aralıksız 2 ay izinlidir.\nBir öğretim yılı derslerin başlamasından 1 hafta öncesinden son sınıf sınavları bitimine dek sürer; künye çizelgesi en az 15 gün önce 3 nüsha hazırlanır, bitiremeyenlere en çok 2 yıl ek süre verilir ve birleştirilmiş sınıflar dâhil öğretmen başına en fazla 40 öğrenci düşebilir.",
+  "kaynaklar": [
+    { "kod": "KITAP", "basiliSayfa": "605-608", "pdfSayfa": "584-587" },
+    { "kod": "KITAP", "basiliSayfa": "613-616", "pdfSayfa": "592-595" },
+    { "kod": "MEVZUAT-CS", "basiliSayfa": "83-96", "pdfSayfa": "77-90" }
+  ],
+  "kavramlar": [
+    {
+      "id": "mecburi-ilkogretim-cagi",
+      "ad": "Mecburi İlköğretim Çağı",
+      "tanim": "6–14 yaş aralığındaki çocukları kapsayan zorunlu öğrenim dönemidir. İlkokul 1. sınıfa ilgili yılın 31 Aralık tarihinde 72 ayını dolduranlar alınır; erken başlama veya erteleme yönetmelikle düzenlenir.",
+      "karisir": ["ogretim-yili-takvim"]
+    },
+    {
+      "id": "mecburi-kurumlar",
+      "ad": "Mecburi İlköğretim Kurumları",
+      "tanim": "Gündüzlü, pansiyonlu, yatılı ve gezici ilköğretim okulları; yetiştirici ve tamamlayıcı sınıflar ve kurslar ile özel eğitime muhtaç çocuklar için açılan okul ve sınıflardır.",
+      "karisir": ["istege-bagli-kurumlar"]
+    },
+    {
+      "id": "istege-bagli-kurumlar",
+      "ad": "İsteğe Bağlı İlköğretim Kurumları",
+      "tanim": "Mecburi öğrenim çağına gelmemiş çocuklara yönelik okul öncesi eğitim kurumları ile çağ dışına çıkmış yurttaşlara yönelik tamamlayıcı sınıflar ve kurslardır.",
+      "karisir": ["mecburi-kurumlar"]
+    },
+    {
+      "id": "aile-baskani",
+      "ad": "Aile Başkanı",
+      "tanim": "Veli veya vasi statüsünde olmadığı hâlde ilköğretime devam zorunluluğu bulunan çocukları sürekli olarak yanında bulunduran, barındıran veya çalıştıran kişidir.",
+      "karisir": ["gorevliler-ve-yetki"]
+    },
+    {
+      "id": "ogretim-yili-takvim",
+      "ad": "Öğretim Yılı ve Takvim",
+      "tanim": "Derslerin başlamasından 1 hafta önceki tarihten son sınıf sınavlarının bittiği güne kadar geçen süredir. İlköğretim Haftası her yıl Eylül ayının 3. haftasıdır; künye çizelgesi en az 15 gün önce 3 nüsha hazırlanır.",
+      "karisir": ["mecburi-ilkogretim-cagi"]
+    },
+    {
+      "id": "gorevliler-ve-yetki",
+      "ad": "İlde İlköğretim Görevlileri",
+      "tanim": "Müdür ve yardımcıları, öğretmenler (sınıf, branş, okul öncesi, özel eğitim, gezici ve usta öğreticiler), rehberlik uzmanları ile sağlık, teknik, genel idare ve yardımcı hizmet personelidir; esasları yönetmelikle belirlenir.",
+      "karisir": ["aile-baskani"]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Temel İlkeler, Mecburi Çağ ve 72 Ay Ölçütü",
+      "metin": "222 sayılı Kanun ilköğretimi, tüm yurttaşların millî amaçlar doğrultusunda bedensel, zihinsel ve ahlaki gelişimini sağlayan temel eğitim olarak tanımlar. İlköğretim çağındaki kız ve erkek çocuklar için **zorunludur** ve Devlet okullarında **parasızdır**. Türk vatandaşı çocuklar ilköğrenimlerini resmî veya özel Türk ilköğretim okullarında tamamlamakla yükümlüdür.\nYurt dışında bulunma, ikamet yerinde okul olmaması ya da sağlık sorunu nedeniyle devam edemeyip özel olarak eğitim görenler, sınavla ve yaşlarına uygun sınıflara veya mezuniyet sınavlarına kabul edilir.",
+      "tablo": {
+        "basliklar": ["Ölçüt", "Kanundaki Hüküm"],
+        "satirlar": [
+          ["Mecburi çağ aralığı", "6–14 yaş grubu"],
+          ["1. sınıf kayıt koşulu", "İlgili yılın 31 Aralık tarihinde 72 ayını doldurma"],
+          ["Erken başlama / erteleme", "Çocuğun gelişim durumuna göre yönetmelikle düzenlenir"],
+          ["Öğrenim yapısı", "4 yıl zorunlu ilkokul + 4 yıl zorunlu ortaokul"],
+          ["İlköğretim Haftası", "Her yıl Eylül ayının üçüncü haftası"]
+        ]
+      }
+    },
+    {
+      "baslik": "İlköğretim Kurumları: Mecburi ve İsteğe Bağlı Ayrımı",
+      "metin": "İlkokul ve ortaokulun **bağımsız okullar** şeklinde kurulması esastır; ancak imkân ve koşullara göre **ortaokullar**, ilkokullarla ya da liselerle birlikte kurulabilir (ilkokullar liselerle birlikte kurulmaz). Şehir ve kasabalarda ihtiyaca göre yatılı veya pansiyonlu okullar açılabilir.\nNüfusun az veya dağınık olduğu yerlerde köyler **gruplaştırılarak** merkezi köylerde ilköğretim bölge okulları ve bunlara bağlı pansiyonlar kurulur; gruplaştırmanın **mümkün olmadığı** yerlerde ise yatılı ilköğretim bölge okulları veya gezici öğretmenli gezici okullar açılır. Köy halkı yayla, otlak veya bağa taşındığında köy okulu da onlarla birlikte göçüp günlük çalışmasını sürdürür.",
+      "tablo": {
+        "basliklar": ["Sınıf", "Kapsanan Kurumlar", "Kimler Açabilir / Hedef Kitle"],
+        "satirlar": [
+          ["Mecburi", "İlköğretim okulları (gündüzlü, pansiyonlu, yatılı, gezici); yetiştirici ve tamamlayıcı sınıf-kurslar; özel eğitim okul ve sınıfları", "Yetiştirici ve tamamlayıcı: gerçek/tüzel kişiler, belediyeler, özel idareler, Devlet (köyler sayılmamıştır)"],
+          ["İsteğe bağlı", "Okul öncesi eğitim kurumları; tamamlayıcı sınıf ve kurslar", "Okul öncesi: çağ öncesi çocuklar. Tamamlayıcı: çağ dışına çıkmış yurttaşlar. Aynı 4 aktör açabilir."]
+        ]
+      },
+      "uyari": "Sınavda en sık yapılan tuzak: 'Yetiştirici ve tamamlayıcı' ile 'özel eğitim' kurumları **mecburidir**; 'tamamlayıcı' (yalın adıyla) ve 'okul öncesi' kurumları **isteğe bağlıdır**."
+    },
+    {
+      "baslik": "İlde Görevliler, Yaz Tatili ve Meslek Dışı Görev Yasağı",
+      "metin": "İlköğretim kurumlarındaki görevlilerin nitelikleri, görev-yetkileri ile atanma usul ve esasları **yönetmelikle** tespit edilir. Kurumun türü, büyüklüğü, anasınıfı ve özel eğitim sınıfı varlığına göre müdür/müdür yardımcıları, öğretmenler, rehberlik uzmanları ve sağlık-teknik-genel idare-yardımcı hizmetler personeli görev yapar.\nAçılma, kapanma ve öğretime ara verme zamanları **Millî Eğitim Bakanlığınca çıkarılacak yönetmelikle** belirlenir. Yaz tatili **sınavların bitiminden yeni öğretim yılının başına kadar** sürer. Öğretmenler kanunlarla veya Cumhurbaşkanlığı kararnameleriyle verilen işler dışında meslek dışı bir görevle yükümlü tutulamaz.",
+      "tablo": {
+        "basliklar": ["Konu", "Doğru Hüküm", "Sık Yapılan Yanlış"],
+        "satirlar": [
+          ["Görevli listesi", "Sınıf, branş, okul öncesi, özel eğitim, gezici öğr., usta öğretici, rehberlik uzmanı, sağlık/teknik/GİH/yardımcı hizmetler", "Emniyet personelini bu listede saymak"],
+          ["Yaz tatili süresi", "Sınav bitiminden yeni öğretim yılı başına kadar", "Sabit 1 Temmuz–1 Eylül sanmak"],
+          ["Öğretmen yaz izni", "Yaz tatilinde aralıksız 2 ay; izin içinde mesleki çalışma zorunluluğu yoktur", "Aralıksız 3 ay sanmak"],
+          ["Tek öğretmenli okul izni", "Bölge ilköğretim müfettişleri ile ilçe eğitim müdürünce ayarlanır", "Kaymakamca ayarlandığını sanmak"]
+        ]
+      }
+    },
+    {
+      "baslik": "Kayıt ve Kabul: Öğretim Yılı, Çizelge, Uzatma ve Mevcut",
+      "metin": "Çocuğun zamanında kaydından veli, vasi veya **aile başkanı** sorumludur. Aile başkanı, veli/vasi olmadığı hâlde çocuğu sürekli yanında bulunduran, barındıran veya çalıştıran kişidir. Kaydı yapılmayan çocukları okul müdürü **re'sen** kaydeder ve bildirir; yine gelmezse devamsız öğrenci işlemi uygulanır.\nNüfus cüzdanı olmayan veya nüfus kaydı bulunmayan çocukların yaşları, çocuklar görülerek **ihtiyar kurullarınca** saptanıp çizelgeye eklenir.",
+      "tablo": {
+        "basliklar": ["Kural", "Sayı / Süre", "Uygulama Notu"],
+        "satirlar": [
+          ["Bir öğretim yılı", "Derslerden 1 hafta önce → son sınıf sınavları bitimi", "Karne günü ya da 2 hafta önce değildir"],
+          ["Künye çizelgesi", "Derslerden en az 15 gün önce, 3 nüsha", "Muhtar + okul müdürü hazırlar (okul, ilçe MEM, muhtar)"],
+          ["Ek devam süresi", "En çok 2 öğretim yılı daha", "Bitiremeyene tasdikname verilip kaydı silinir"],
+          ["Öğretmen başına öğrenci", "En fazla 40 öğrenci", "Birleştirilmiş sınıflar dâhildir"]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Aşağıdaki kurumlardan hangisi 222 sayılı Kanun'a göre isteğe bağlı ilköğretim kurumudur: (1) Gezici okullar, (2) Özel eğitim okul ve sınıfları, (3) Tamamlayıcı sınıflar ve kurslar?",
+      "adimlar": [
+        "Gezici okullar gündüzlü/yatılı/pansiyonlu okullarla birlikte mecburi ilköğretim okulları arasındadır.",
+        "Özel eğitime muhtaç çocuklar için açılan okul ve sınıflar da mecburi gruptadır.",
+        "Yalın 'tamamlayıcı sınıflar ve kurslar' çağ dışına çıkmış yurttaşlar içindir ve okul öncesi kurumlarla birlikte isteğe bağlı gruptadır."
+      ],
+      "cevap": "Tamamlayıcı sınıflar ve kurslar"
+    },
+    {
+      "soru": "Bir ilköğretim okulunda dersler 9 Eylül'de başlayıp son sınıf sınavları 20 Haziran'da bitiyor. Kanun'a göre öğretim yılının başlangıcı ve muhtar künye çizelgesinin en geç hazırlanma tarihi nedir?",
+      "adimlar": [
+        "Bir öğretim yılı derslerin başlamasından 1 hafta önce başladığı için başlangıç 2 Eylül'dür; bitiş son sınıf sınavlarının bittiği 20 Haziran'dır.",
+        "Muhtarlar künye çizelgesini derslere başlamadan en az 15 gün önce 3 nüsha hâlinde hazırlar; 9 Eylül'den 15 gün önce 25 Ağustos'tur."
+      ],
+      "cevap": "Öğretim yılı: 2 Eylül–20 Haziran; çizelge en geç 25 Ağustos (3 nüsha)."
+    },
+    {
+      "soru": "Tek öğretmenli bir köy okulunda görevli öğretmenin yaz tatili iznini kim ayarlar ve öğretmen yaz tatili içinde aralıksız kaç ay izinlidir?",
+      "adimlar": [
+        "Tek öğretmenli okullarda yaz tatili izni, okulun korunması gözetilerek bölge ilköğretim müfettişleriyle ilçe eğitim müdürü tarafından düzenlenir (kaymakam değildir).",
+        "Öğretmenler yaz tatilinde aralıksız 2 ay izinlidir ve bu izin süresi içinde mesleki çalışmalara katılmakla yükümlü değildir."
+      ],
+      "cevap": "Bölge ilköğretim müfettişleri + ilçe eğitim müdürü; aralıksız 2 ay."
+    }
+  ],
+  "ipuclari": [
+    "'Yetiştirici ve tamamlayıcı' = **mecburi** (çağ içi); yalın 'tamamlayıcı' = **isteğe bağlı** (çağ dışı) ayrımını kelime kelime kontrol et.",
+    "Bağımsız kurulma esastır; ortaokul ilkokul veya liseyle kurulabilir, ancak ilkokul liseyle birlikte kurulmaz.",
+    "Takvim sayıları üçlüsü: öğretim yılı **1 hafta önce**, muhtar çizelgesi **15 gün önce / 3 nüsha**, İlköğretim Haftası **Eylül'ün 3. haftası**.",
+    "Öğretmen başı üst sınır **40**, ek devam **en çok 2 yıl**, 1. sınıf kayıt **31 Aralık'ta 72 ay**, yaz tatili öğretmen izni **aralıksız 2 ay**."
+  ],
+  "yanilgilar": [
+    {
+      "id": "mecburi-istege-bagli-karisikligi",
+      "ad": "Mecburi ve isteğe bağlı ilköğretim kurumlarını karıştırmak",
+      "neden": "Özel eğitim sınıfları veya 'yetiştirici ve tamamlayıcı' kursların isteğe bağlı; 'tamamlayıcı' kursların veya okul öncesinin mecburi olduğu sanılıyor.",
+      "hatirlatma": "Mecburi = ilköğretim okulları (gündüzlü/yatılı/pansiyonlu/gezici) + yetiştirici ve tamamlayıcı sınıf/kurslar + özel eğitim. İsteğe bağlı = okul öncesi + tamamlayıcı sınıf/kurslar.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["mecburi-kurumlar", "istege-bagli-kurumlar"]
+    },
+    {
+      "id": "cag-ve-ay-tuzagi",
+      "ad": "Mecburi çağ ve 72 ay kayıt ölçütünü karıştırmak",
+      "neden": "1. sınıf kayıt sınırı olan 72 ay yerine 60, 66, 68 veya 70 ay seçiliyor ya da erken başlama/ertelemenin kanun/tüzükle düzenlendiği sanılıyor.",
+      "hatirlatma": "Mecburi çağ 6–14 yaş; 1. sınıf kaydı ilgili yılın 31 Aralık tarihinde 72 ayını dolduranlar içindir. Erken başlama ve erteleme yönetmelikle belirlenir.",
+      "ilgiliAdim": 0,
+      "karisanKavramlar": ["mecburi-ilkogretim-cagi"]
+    },
+    {
+      "id": "kurum-birliktelik-ve-acma-yetkisi",
+      "ad": "Okulların birlikte kurulma, gruplaştırma ve kurs açma yetkilerini karıştırmak",
+      "neden": "İlkokulun liseyle kurulabileceği, köylerin yetiştirici/tamamlayıcı kurs açabileceği ya da gruplaştırmanın olmadığı yerde pansiyonlu bölge okulu açılacağı sanılıyor.",
+      "hatirlatma": "Bağımsız kurulma esastır; ortaokul ilkokul veya liseyle kurulabilir. Gruplaştırma mümkünse bölge okulu+pansiyon, değilse YİBO veya gezici okul. Kurs açma yetkisi listesinde 'köyler' yoktur.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": ["mecburi-kurumlar", "istege-bagli-kurumlar"]
+    },
+    {
+      "id": "takvim-izin-ve-gorev-tuzagi",
+      "ad": "Yaz tatili, izin süresi, görevli listesi ve düzenleyici mercii karıştırmak",
+      "neden": "Yaz tatili 1 Temmuz–1 Eylül, öğretmen izni aralıksız 3 ay, tek öğretmenli okul izin mercii kaymakam sanılıyor ya da emniyet personeli görevli sayılıyor.",
+      "hatirlatma": "Yaz tatili sınav bitiminden yeni öğretim yılı başına kadardır; öğretmenler aralıksız 2 ay izinlidir (izin içinde mesleki çalışma zorunlu değil). Tek öğretmenli okul iznini müfettiş + ilçe eğitim müdürü ayarlar; görevli nitelik ve ataması yönetmelikle düzenlenir.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": ["gorevliler-ve-yetki", "ogretim-yili-takvim"]
+    },
+    {
+      "id": "kayit-uzatma-ve-mevcut-tuzagi",
+      "ad": "Öğretim yılı tanımı, çizelge, ek süre, mevcut ve aile başkanını karıştırmak",
+      "neden": "Öğretim yılı 2 hafta önceden/karne gününe dek sanılıyor; çizelge 10 gün/2 nüsha, mevcut 30/45, ek süre 1/3 yıl olarak karıştırılıyor.",
+      "hatirlatma": "Öğretim yılı: 1 hafta önce → son sınıf sınav bitimi. Çizelge: 15 gün önce / 3 nüsha. Ek süre: en çok 2 yıl (sonra tasdikname). Mevcut: en fazla 40 (birleştirilmiş dâhil). Veli/vasi dışında çocuğu barındıran/çalıştıran = aile başkanı.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": ["ogretim-yili-takvim", "aile-baskani"]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "k222a-al-1",
+      "rol": "alistirma",
+      "altKavram": "mecburi-ilkogretim-cagi",
+      "soru": "222 sayılı Kanun'a göre ilkokulların 1. sınıfına ilgili yılın 31 Aralık tarihinde kaç ayını dolduran çocukların kaydı yapılır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 605, "pdfSayfa": 584 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 605 / PDF 584 örnek soru cevabı: E (72)." },
+      "secenekler": [
+        { "metin": "60", "yanilgi": "cag-ve-ay-tuzagi" },
+        { "metin": "66", "yanilgi": "cag-ve-ay-tuzagi" },
+        { "metin": "68", "yanilgi": "cag-ve-ay-tuzagi" },
+        { "metin": "70", "yanilgi": "cag-ve-ay-tuzagi" },
+        { "metin": "72" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Mecburi ilköğretim çağı 6–14 yaş grubunu kapsar ve ilkokul 1. sınıfa o yılın 31 Aralık tarihinde 72 ayını dolduran çocuklar kaydedilir."
+      ]
+    },
+    {
+      "id": "k222a-al-2",
+      "rol": "alistirma",
+      "altKavram": "mecburi-kurumlar",
+      "soru": "222 sayılı Kanun'a göre yetiştirici ve tamamlayıcı sınıflar ile kurslar aşağıdakilerden hangisi tarafından açılamaz?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Teşkilat", "soruNo": 3, "basiliSayfa": 84, "pdfSayfa": 78 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: C (Köyler)." },
+      "secenekler": [
+        { "metin": "Özel idareler", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" },
+        { "metin": "Belediyeler", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" },
+        { "metin": "Köyler" },
+        { "metin": "Gerçek kişiler", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" },
+        { "metin": "Tüzel kişiler", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bu sınıf ve kurslar gerçek ve tüzel kişiler, belediyeler, özel idareler ile Devlet tarafından açılabilir; köyler sayılmamıştır."
+      ]
+    },
+    {
+      "id": "k222a-al-3",
+      "rol": "alistirma",
+      "altKavram": "ogretim-yili-takvim",
+      "soru": "222 sayılı Kanun'a göre birleştirilmiş sınıflar da dâhil olmak üzere bir öğretmene düşen öğrenci sayısı en fazla kaç olabilir?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 4, "basiliSayfa": 608, "pdfSayfa": 587 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 608 / PDF 587 örnek soru cevabı: D (40)." },
+      "secenekler": [
+        { "metin": "25", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "30", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "35", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "40" },
+        { "metin": "45", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Kanun gereği birleştirilmiş sınıflar da dâhil bir öğretmene düşen öğrenci sayısı 40'tan fazla olamaz."
+      ]
+    },
+    {
+      "id": "k222a-al-4",
+      "rol": "alistirma",
+      "altKavram": "gorevliler-ve-yetki",
+      "soru": "222 sayılı Kanun'a göre ilköğretim kurumlarındaki görevlilerin nitelikleri, görev-yetkileri ve atanma esasları aşağıdakilerden hangisi ile tespit edilir?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "İlde İlköğretim Görevlileri", "soruNo": 1, "basiliSayfa": 89, "pdfSayfa": 83 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 90 / PDF 84 anahtar: D (Yönetmelik)." },
+      "secenekler": [
+        { "metin": "Yönerge", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Tebliğ", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Genelge", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Yönetmelik" },
+        { "metin": "Cumhurbaşkanlığı kararnamesi", "yanilgi": "takvim-izin-ve-gorev-tuzagi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İlköğretim kurumlarındaki görevlilerin nitelikleri, görev ve yetkileri ile atanma usul ve esasları yönetmelikle belirlenir."
+      ]
+    },
+    {
+      "id": "k222a-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "istege-bagli-kurumlar",
+      "soru": "I. Okul öncesi eğitim kurumları\nII. Yetiştirici ve tamamlayıcı sınıf ve kurslar\nIII. Özel eğitime muhtaç çocuklar için kurulacak okul ve sınıflar\n222 sayılı Kanun'a göre yukarıdaki kurumlardan hangileri mecburi olmayıp isteğe bağlıdır?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Teşkilat", "soruNo": 4, "basiliSayfa": 84, "pdfSayfa": 78 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: A (Yalnız I)." },
+      "secenekler": [
+        { "metin": "Yalnız I" },
+        { "metin": "Yalnız II", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "I ve III", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "II ve III", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "I, II ve III", "yanilgi": "mecburi-istege-bagli-karisikligi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Okul öncesi eğitim kurumları ile yalın tamamlayıcı sınıflar ve kurslar isteğe bağlıdır.",
+        "Yetiştirici-tamamlayıcı sınıf/kurslar ile özel eğitime muhtaç çocuklar için açılan okul ve sınıflar ise mecburi kurumlar arasındadır."
+      ]
+    },
+    {
+      "id": "k222a-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "mecburi-kurumlar",
+      "soru": "222 sayılı Kanun'a göre ilköğretim teşkilatıyla ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Teşkilat", "soruNo": 6, "basiliSayfa": 85, "pdfSayfa": 79 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 88 / PDF 82 anahtar: C." },
+      "secenekler": [
+        { "metin": "İlköğretim, 4 yıl zorunlu ilkokul ile 4 yıl zorunlu ortaokuldan oluşur.", "yanilgi": "cag-ve-ay-tuzagi" },
+        { "metin": "Şehir ve kasabalarda ihtiyaca göre yatılı veya pansiyonlu okullar açılabilir.", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" },
+        { "metin": "İlkokul ve ortaokulun bağımsız okullar olarak kurulması yalnızca istisnai durumlarda mümkündür." },
+        { "metin": "Özel eğitim okul ve sınıfları mecburi ilköğretim kurumlarındandır.", "yanilgi": "mecburi-istege-bagli-karisikligi" },
+        { "metin": "Okul öncesi eğitim kurumları isteğe bağlı grupta yer alır.", "yanilgi": "mecburi-istege-bagli-karisikligi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İlkokul ve ortaokulun bağımsız okullar hâlinde kurulması istisnai değil **esastır**; yalnızca imkân ve şartlara göre ortaokullar ilkokul veya liselerle birlikte kurulabilir."
+      ]
+    },
+    {
+      "id": "k222a-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "mecburi-kurumlar",
+      "soru": "222 sayılı Kanun'a göre nüfusun az veya dağınık olduğu yerlere ilişkin aşağıdaki hükümlerden hangisi yanlıştır?",
+      "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 2, "basiliSayfa": 606, "pdfSayfa": 585 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 606 / PDF 585 örnek soru cevabı: C." },
+      "secenekler": [
+        { "metin": "İlköğretim, 4 yıl süreli zorunlu ilkokul ve 4 yıl süreli zorunlu ortaokuldan oluşur.", "yanilgi": "cag-ve-ay-tuzagi" },
+        { "metin": "İmkân ve şartlara göre ortaokullar ilkokul veya liselerle birlikte kurulabilir.", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" },
+        { "metin": "Köylerin gruplaştırılmasının mümkün olmadığı yerlerde ilköğretim bölge okulları ve bunlara bağlı pansiyonlar açılır." },
+        { "metin": "Şehir ve kasabalarda ihtiyaca göre yatılı veya pansiyonlu okullar kurulabilir.", "yanilgi": "kurum-birliktelik-ve-acma-yetkisi" },
+        { "metin": "Mecburi ilköğretim çağı 6–14 yaş aralığındaki çocukları kapsar.", "yanilgi": "cag-ve-ay-tuzagi" }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İlköğretim bölge okulları ve bunlara bağlı pansiyonlar köyler **gruplaştırılarak** merkezi köylerde açılır.",
+        "Gruplaştırmanın mümkün olmadığı yerlerde ise **yatılı ilköğretim bölge okulları** veya **gezici okullar** açılır."
+      ]
+    },
+    {
+      "id": "k222a-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "gorevliler-ve-yetki",
+      "soru": "222 sayılı Kanun'a göre okul açılma, kapanma ve öğretmen izinlerine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Açılma-Kapanma", "soruNo": 3, "basiliSayfa": 92, "pdfSayfa": 86 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 93 / PDF 87 anahtar: A." },
+      "secenekler": [
+        { "metin": "Tek öğretmenli okullarda yaz tatili izinleri, okulun korunması gözetilerek kaymakam tarafından ayarlanır." },
+        { "metin": "Müdür ve müdür yardımcıları tatilde okul işlerini düzenlemek koşuluyla sırayla izin kullanır.", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Açılma, kapanma ve ara verme zamanları MEB yönetmeliğiyle belirlenir.", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Yaz tatili sınavların bitiminden yeni öğretim yılının başına kadar sürer.", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "Öğretmenlere kanun veya Cumhurbaşkanlığı kararnamesi dışında meslek dışı görev verilemez.", "yanilgi": "takvim-izin-ve-gorev-tuzagi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Tek öğretmenli okullardaki öğretmenlerin yaz tatili izinleri kaymakamca değil, **bölge ilköğretim müfettişleri ile ilçe eğitim müdürü** tarafından ayarlanır."
+      ]
+    },
+    {
+      "id": "k222a-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "gorevliler-ve-yetki",
+      "soru": "I. Öğretmenler yaz tatilinde aralıksız 3 ay izinlidir.\nII. Yaz tatili sınavların bitiminden yeni öğretim yılı başına dek sürer.\nIII. Tek öğretmenli okullarda öğretmen izinleri müfettişler ve ilçe millî eğitim müdürünce ayarlanır.\n222 sayılı Kanun'a göre yukarıdaki yargılardan hangileri doğrudur?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Açılma-Kapanma", "soruNo": 4, "basiliSayfa": 92, "pdfSayfa": 86 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "MEVZUAT-CS basılı s. 93 / PDF 87 anahtar: D (II ve III)." },
+      "secenekler": [
+        { "metin": "Yalnız I", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "I ve II", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "I ve III", "yanilgi": "takvim-izin-ve-gorev-tuzagi" },
+        { "metin": "II ve III" },
+        { "metin": "I, II ve III", "yanilgi": "takvim-izin-ve-gorev-tuzagi" }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Öğretmenler yaz tatili içinde aralıksız 3 ay değil **2 ay** izinlidir ve bu izin süresi içinde meslekle ilgili çalışmalara katılmakla yükümlü değildir.",
+        "Diğer iki yargı kanun metniyle birebir uyumludur."
+      ]
+    },
+    {
+      "id": "k222a-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "ogretim-yili-takvim",
+      "soru": "Mecburi öğrenim çağını tamamladığı öğretim yılı sonuna dek ilköğretim okulunu bitiremeyen çocuklara 222 sayılı Kanun'a göre ne kadar ek devam süresi verilir?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 614, "pdfSayfa": 593 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: B (en çok 2 öğretim yılı)." },
+      "secenekler": [
+        { "metin": "En çok 1 öğretim yılı daha", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "En çok 2 öğretim yılı daha" },
+        { "metin": "En az 2 öğretim yılı daha", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "En çok bir dönem daha", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "En çok 18 yaşına kadar", "yanilgi": "cag-ve-ay-tuzagi" }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Bu durumdaki çocuklara **en çok 2 öğretim yılı daha** devam izni verilir; bu süre sonunda da bitiremeyenlere tasdikname verilip kayıtları silinir."
+      ]
+    },
+    {
+      "id": "k222a-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "ogretim-yili-takvim",
+      "soru": "222 sayılı Kanun'a göre 'bir öğretim yılı' aşağıdaki sürelerden hangisini ifade eder?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 11, "basiliSayfa": 615, "pdfSayfa": 594 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: A." },
+      "secenekler": [
+        { "metin": "Derslerin başlamasından 1 hafta öncesinden son sınıf sınavlarının bittiği güne kadar" },
+        { "metin": "Derslerin başlamasından 2 hafta öncesinden son sınıf sınavlarının bittiği güne kadar", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "Derslerin başlamasından 2 hafta öncesinden karnelerin verildiği güne kadar", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "Derslerin başlamasından 1 hafta öncesinden karnelerin verildiği güne kadar", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "1 Eylül ile 1 Temmuz tarihleri arasındaki dönem", "yanilgi": "takvim-izin-ve-gorev-tuzagi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kanun'a göre bir öğretim yılı, okulda derslerin başlamasından **1 hafta önceki tarihten**, **son sınıf sınavlarının bittiği güne** kadar geçen süredir."
+      ]
+    },
+    {
+      "id": "k222a-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "ogretim-yili-takvim",
+      "soru": "222 sayılı Kanun'a göre muhtarlar, okul müdürüyle iş birliği içinde mecburi öğrenim çağındaki çocukların künye çizelgelerini dersler başlamadan en az kaç gün önce hazırlar?",
+      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 12, "basiliSayfa": 615, "pdfSayfa": 594 },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP basılı s. 615 / PDF 594 anahtar: E (15)." },
+      "secenekler": [
+        { "metin": "3", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "5", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "7", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "10", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "15" }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Muhtarlar her yıl derslere başlamadan **en az 15 gün önce** 3 nüsha künye çizelgesi hazırlayarak birer nüshasını okul idaresi ile ilçe eğitim müdürlüğüne verir."
+      ]
+    },
+    {
+      "id": "k222a-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "aile-baskani",
+      "soru": "222 sayılı Kanun'da veli veya vasi durumunda olmadığı hâlde ilköğretime devama mecbur çocukları sürekli yanında bulunduran, barındıran yahut çalıştıran kişi hangi deyimle adlandırılır?",
+      "kaynak": { "kod": "KITAP", "test": "Kayıt ve Kabul Özet", "basiliSayfa": 607, "pdfSayfa": 586 },
+      "dogrulama": { "durum": "konuAnlatimiylaDogrulandi", "kaynakSorusu": false, "not": "KITAP basılı s. 607 / PDF 586 metni ve MEVZUAT-CS s. 94 Q2 (anahtar tarama dışı) ile uyumlu." },
+      "secenekler": [
+        { "metin": "Aile başkanı" },
+        { "metin": "Kanuni temsilci", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "Vekil", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "Vesayet makamı", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" },
+        { "metin": "Mümessil", "yanilgi": "kayit-uzatma-ve-mevcut-tuzagi" }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Kanun metni bu konumdaki kişiyi açıkça **aile başkanı** olarak tanımlar."
+      ]
+    },
+    {
+      "id": "k222a-kt-10",
+      "rol": "konuTesti",
+      "altKavram": "istege-bagli-kurumlar",
+      "soru": "I. Tamamlayıcı sınıflar ve kurslar\nII. Yetiştirici ve tamamlayıcı sınıflar ve kurslar\nIII. Özel eğitime muhtaç çocuklar için kurulacak okullar ve sınıflar\n222 sayılı Kanun'a göre yukarıdakilerden hangileri isteğe bağlı ilköğretim kurumudur?",
+      "siralamaSabit": true,
+      "kaynak": { "kod": "MEVZUAT-CS", "test": "Teşkilat", "soruNo": 9, "basiliSayfa": 87, "pdfSayfa": 81 },
+      "dogrulanmadi": true,
+      "dogrulanmamaNedeni": "[KITAP HATASI?] MEVZUAT-CS basılı s. 88 / PDF 82 anahtarı 'I ve III' demektedir; ancak KITAP s. 605 ve aynı MEVZUAT-CS bölümündeki diğer sorulara göre özel eğitime muhtaç çocuklar için kurulacak okullar ve sınıflar MECBURİDİR, doğru cevap 'Yalnız I' olmalıdır."
+    }
+  ]
+}
