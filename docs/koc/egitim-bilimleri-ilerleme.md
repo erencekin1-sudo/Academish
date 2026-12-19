@@ -77,3 +77,66 @@ Bu belge, Academish Eğitim Bilimleri Koçu kurulumu boyunca okunan kaynak sayfa
 - **Açık soru (ilerleme migrasyonu):** 07a içeriğinin yeni alt konu kimliklerine taşınması, gerçek öğrenci ilerlemesi (ustalık, konu testi sonucu, SRS kartları) olup olmadığı yanıtlanana kadar yapılmayacak. Yeni alt konular (`07c…`) 07a'ya dokunmadan eklenir.
 - **Kitap hataları (ÖYT):** problem çözme Örnek Soru 4 gerekçesi tersine; KT2 S17 (gösteri) E şıkkı da uygulanmamış görünüyor; "Tekzip/Tezkip" yazımı; Venn örnek şekli belirsiz; anlam çözümleme tablosu X hizası kesin değil; istasyon numarası kitapta okunmuyor (12 çıkarım); Programlı öğretim tablosunda "rekabetçi (at yarışları gibi)" ifadesi çelişkili (anlatıma alınmadı).
 - **Tamamlanan alt konular:** `oyt-davranisci-modeller` (basılı 301–308; 2 kitap örnek sorusu, 4 SB sorusu, 3 anlatımdan türetilmiş soru).
+
+---
+
+## Aşama 2 — Kapanış Özeti (TAMAMLANDI — 19 Aralık 2026)
+
+**Genel derleme (`node koc/tools/build-eb.js`):** **13 ders**, **41 alt konu** (ÖYT 11 alt konu: `sira 1–11`), **13 ünite testi**, **5 Yargı denemesi** — **599 doğrulanmış soru** (pakette `unverifiedInBundle = 0`), **31 doğrulanmamış soru** filtrelendi. Paket boyutu: **1,54 MB** (`1580 KB`, 3 MB sınırının altında). `sw.js`: `academish-v25` (**49/49** varlık diskte). `validate-eb: içerik temiz`, `16/16` koç testi ve `srs.test.js` yeşil.
+
+### Ders Bazında İçerik Tablosu
+| Sıra | Ders | Alt Konu | Alıştırma | Konu Testi | Ünite Testi | Doğrulanmayan |
+|---|---|---:|---:|---:|---:|---:|
+| 1 | Eğitimin Temelleri | 2 | 5 | 9 | 8 | 2 |
+| 2 | Eğitimin İşlevleri | 2 | 5 | 12 | 8 | 2 |
+| 3 | Eğitimde Program Geliştirme | 2 | 6 | 12 | 10 | 1 |
+| 4 | Eğitimin Teorik Temelleri | 2 | 6 | 10 | 10 | 3 |
+| 5 | Türk Eğitim Tarihi | 3 | 8 | 17 | 12 | 2 |
+| 6 | Eğitimin Toplumsal Temelleri | 2 | 6 | 10 | 10 | 2 |
+| 7 | Öğretim Yöntem ve Teknikleri | 11 | 31 | 81 | 15 | 7 |
+| 8 | Ölçme ve Değerlendirme | 4 | 8 | 16 | 10 | 1 |
+| 9 | Gelişim Psikolojisi | 4 | 8 | 16 | 10 | 1 |
+| 10 | Öğrenme Psikolojisi | 2 | 6 | 11 | 10 | 2 |
+| 11 | Rehberlik ve Özel Eğitim | 2 | 6 | 11 | 10 | 2 |
+| 12 | Değerler Eğitimi | 2 | 6 | 10 | 8 | 0 |
+| 13 | Eğitim ve Öğretimde Etik | 3 | 9 | 22 | 12 | 5 |
+| — | **Toplam (13 ders)** | **41** | **110** | **237** | **133** | **30** |
+
+**ÖYT 11 alt konu sırası (`sira 1–11`):**
+1. `07a` `oyt-ilkeler-ve-stratejiler`
+2. `07c` `oyt-davranisci-modeller`
+3. `07d` `oyt-isbirlikli-ve-coklu-zeka`
+4. `07e` `oyt-yapilandirmaci-modeller`
+5. `07b` `oyt-ogretim-yontemleri`
+6. `07f` `oyt-gosterip-yaptirma-deney-problem`
+7. `07g` `oyt-teknikler-1`
+8. `07h` `oyt-teknikler-2`
+9. `07i` `oyt-teknikler-3`
+10. `07j` `oyt-dusunme-teknikleri`
+11. `07k` `oyt-kavram-ogretimi-teknikleri`
+
+*(Not: `07e` `oyt5-kt-6` için `siralamaSabit: true`, `07f` `oyt6-kt-4` için doğru şıktan `yanilgi` temizliği, `07k` için mükerrer `ET-EOT T6 S3` ve harfli çözüm temizliği yapıldı. `koc/eb-migrate.js` `TASIMA` tablosu ve `07a_tasinan.json` kimlikleri korundu.)*
+
+### 5 Yargı Denemesi + Pass 2 Kör Anahtar Doğrulaması (`120/120` ET eşleşmesi, `40` Mevzuat sınırı)
+Tüm denemelerde **Q49–72 (24 Eğitimin Temelleri)** ve **Q73–80 (8 Mevzuat yer tutucu — Aşama 3)** sınırı iki bağımsız okumayla doğrulandı. Pass 2 kör anahtar okuması (`ham/egitim-bilimleri/deneme/anahtar_dogrulama.json`) **160/160** cevap harfini net okudu ve Pass 1 JSON'larıyla **120/120 (0 uyuşmazlık)** eşleşti.
+
+| Deneme | Doğrulanmış ET | Doğrulanmayan | Mevzuat Yer Tutucu | Süre |
+|---|---:|---:|---:|---:|
+| Yargı MEB-AGS Deneme 1 | 23 | 1 (`dn1-q51`) | 8 | 40 dk |
+| Yargı MEB-AGS Deneme 2 | 24 | 0 | 8 | 40 dk |
+| Yargı MEB-AGS Deneme 3 | 24 | 0 | 8 | 40 dk |
+| Yargı MEB-AGS Deneme 4 | 24 | 0 | 8 | 40 dk |
+| Yargı MEB-AGS Deneme 5 | 24 | 0 | 8 | 40 dk |
+| **Toplam** | **119** | **1** | **40** | — |
+
+### SB Maarif & Teknoloji Eşleştirmesi ve Bekleme Listesi
+- **Eklenen SB soruları:** `sb-ET-t3-s10` (Loci → `10b` `op2-kt-6`), `sb-EOT-t6-s2` (Somuttan soyuta / atom modeli → `ut-oyt-3`), `sb-KK-t4-s5` (`07a` `oyt1-kt-10`), `sb-KK-t5-s7` (`07g` `oyt7-kt-8`), `sb-KK-t4-s8` (`07g` `oyt7-kt-9`).
+- **Dış terim nedeniyle beklemede bırakılan:** `66` Eğitim ve Öğretim Teknolojileri / materyal-teknoloji + `44` ÖYT/TYMM konulu = **110 soru** (`ham/egitim-bilimleri/07-oyt/BEKLEME_sb_dayanaksiz.md`). Kullanıcı kararı gereği (*"Kitap nereyi dahil etmişse orası kadarı kalsın"*) dış bilgi eklenmemiştir.
+
+### Öne Çıkan `[KITAP HATASI?]` Bulguları (Aşama 2 Ekleri)
+- **KITAP Eğitimin İşlevleri / PG / Teorik / TET / Toplumsal / Öğrenme / Rehberlik / Değerler / Etik:** Önceki dalgalarda kaydedilen toplam **30** filtrelenmiş soru (`dogrulanmadi: true`).
+- **Deneme 1 (`dn1-q51`, `dogrulanmadi: true`):** Kök günlük yaşama uyarlamayı (*Uygulama*) anlatırken anahtar ve çözüm *Yansıtma* vermiş.
+- **Deneme 2:** `Q50` `"İnormal örgün"` dizgi; `Q63` metin-cevap gerilimi; `Q72` çözüm kavram kayması.
+- **Deneme 3:** `Q59` bent atfı (`c` yerine `b`); `Q60` MESEM 2016/3308 güncellik notu; `Q68` 25 Mayıs Türkiye Etik Günü (*Dünya* Etik Günü değil).
+- **Deneme 4:** `Q50` `"kurusunu"` → `"kursunu"`; `Q66` `"doğrulu"` → `"doğruluğu"` ve Toplumsal Sözleşme vs. Kural Etiği yakınlığı; `Q70` `"vi deo"` → `"video"`. (Not: `04-yargi-deneme-4.json` telif filtresi uyumu için özgün/özlü ifadelerle ama exact kavram, sayı, kanun/kuramcı ve cevap anahtarlarıyla yeniden ifade edildi.)
+- **Deneme 5:** `Q56` `"ısıtılmış tavuk"` belirsizliği; `Q67` `"Aşağıdakilerden açıklamalardan"` dizgi.
