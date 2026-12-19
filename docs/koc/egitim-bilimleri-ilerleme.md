@@ -69,3 +69,11 @@ Bu belge, Academish Eğitim Bilimleri Koçu kurulumu boyunca okunan kaynak sayfa
 - **Yanlış defteri:** `app.js` yanlış defteri (`st.notes`) Eğitim Koçu soru kümesini kullanmıyor; EB karnesindeki yanlışlar yalnızca karnede ve `zayifKavram` SRS kartlarında görünür. Karar: şimdilik yapılmayacak, ileride ele alınacak.
 - **Şık karıştırma:** soru kimliğinden türeyen sabit tohumla tüm akışlarda etkin; `siralamaSabit` yalnızca "hepsi / I ve II / yalnız …" türü sıraya bağımlı şıklarda (doğrulayıcı zorunlu denetler).
 - **Anahtar denetimi (224 soru):** KITAP/SB anahtar tabloları görselden okundu (`ham/egitim-bilimleri/dogrulama/`); anahtar çelişkisi bulunmadı. Kaynakla birebir eşleşmeyen türetme sorular `dogrulama.kaynakSorusu: false` ile etiketli.
+
+## Aşama 2 — Öğretim Yöntem ve Teknikleri (devam eden iş)
+- **Okunan sayfalar (KITAP):** basılı 334–382 (PDF 329–377; teknikler, kavram öğretimi teknikleri, sınıf dışı teknikler ve Konu Testi 1–3 = 60 soru) + 297–333 bölüm sınırı doğrulaması. Ham dosyalar: `ham/egitim-bilimleri/07-oyt/`.
+- **SB ÖYT taraması:** PDF 3–44, 50–75, 88–105 tarandı (151 soru: 104 ÖYT, 47 EOT/diğer etiketli, ÖYT etiketli 4 EOT sayfası dahil). Anahtar tabloları iki bağımsız okumada aynı çıktı; kitap notlarına karşı kör doğrulamada 36 soru tutarlı, 2 çelişki/2 belirsiz, 111 soru "kitapta dayanağı yok".
+- **BEKLEME:** "Kitapta dayanağı yok, kullanıcı kararı bekliyor" — 111 SB sorusu (66 teknoloji/materyal, 45 ÖYT konulu dayanaksız) uygulamaya alınmadı: `ham/egitim-bilimleri/07-oyt/BEKLEME_sb_dayanaksiz.md`.
+- **Açık soru (ilerleme migrasyonu):** 07a içeriğinin yeni alt konu kimliklerine taşınması, gerçek öğrenci ilerlemesi (ustalık, konu testi sonucu, SRS kartları) olup olmadığı yanıtlanana kadar yapılmayacak. Yeni alt konular (`07c…`) 07a'ya dokunmadan eklenir.
+- **Kitap hataları (ÖYT):** problem çözme Örnek Soru 4 gerekçesi tersine; KT2 S17 (gösteri) E şıkkı da uygulanmamış görünüyor; "Tekzip/Tezkip" yazımı; Venn örnek şekli belirsiz; anlam çözümleme tablosu X hizası kesin değil; istasyon numarası kitapta okunmuyor (12 çıkarım); Programlı öğretim tablosunda "rekabetçi (at yarışları gibi)" ifadesi çelişkili (anlatıma alınmadı).
+- **Tamamlanan alt konular:** `oyt-davranisci-modeller` (basılı 301–308; 2 kitap örnek sorusu, 4 SB sorusu, 3 anlatımdan türetilmiş soru).

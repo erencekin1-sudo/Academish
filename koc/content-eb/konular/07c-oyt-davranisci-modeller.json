@@ -1,0 +1,631 @@
+{
+  "id": "oyt-davranisci-modeller",
+  "dersId": "ogretim-yontem-ve-teknikleri",
+  "sira": 3,
+  "ad": "Kuram–Model Şeması ve Davranışçı Modeller (Carroll, Skinner, Keller, Glasser, Bloom, Gagne)",
+  "onkosullar": [
+    "oyt-ilkeler-ve-stratejiler"
+  ],
+  "ozet": "Öğretmen önce öğrenmeyi açıklayan kuramı (davranışçılık, bilişselcilik, yapılandırmacılık), sonra o kurama dayalı modeli, ardından yöntemi ve en son tekniği seçer; yöntem teknikten geniştir.\nDavranışçı modeller: Carroll'da öğrenme derecesi harcanan sürenin gereken süreye oranıdır (3 öğrenci + 2 öğretim ögesi); Skinner'ın programlı öğretimi küçük adım, pekiştireç ve anında dönüt ile bireysel hızda ilerler; Keller bireyselleştirilmiş öğretimi, Glasser dört ögeli temel öğretimi savunur.\nBloom'un tam öğrenmesinde yeterli zaman ve nitelikli öğretimle sınıfın büyük çoğunluğu en az %70 ölçütüne ulaştırılır; eksikler ilave (tamamlayıcı), ileri düzeydekiler zenginleştirilmiş öğretimle desteklenir.\nGagne'nin öğretim durumları davranışçı ve bilişsel görüşün sentezidir; beş öğrenme ürünü sözel bilgi, zihinsel beceri, bilişsel strateji, tutum ve psiko-motor beceridir.",
+  "kaynaklar": [
+    {
+      "kod": "KITAP",
+      "basiliSayfa": "301-308",
+      "pdfSayfa": "296-303"
+    }
+  ],
+  "kavramlar": [
+    {
+      "id": "kuram-model-yontem-teknik",
+      "ad": "Kuram → Model → Yöntem → Teknik hiyerarşisi",
+      "tanim": "Öğretmen önce öğrenme kuramına/yaklaşımına, sonra bu kurama dayanan modele veya stratejiye, ardından yönteme, en son yöntemin uygulama biçimi olan tekniğe karar verir. Yöntem teknikten daha geneldir.",
+      "karisir": [
+        "okulda-ogrenme"
+      ]
+    },
+    {
+      "id": "okulda-ogrenme",
+      "ad": "Okulda Öğrenme Modeli (Carroll)",
+      "tanim": "Öğrenme derecesi = öğrenme için harcanan süre / öğrenme için gerekli süre. Beş öge içerir: öğrenci nitelikleri (yetenek, öğretimden yararlanma, sebat) ve öğretim süreci (fırsat, öğretimin niteliği). Yeterli süre ve nitelikli öğretimle çoğunun öğrenebileceğini savunur.",
+      "karisir": [
+        "tam-ogrenme"
+      ]
+    },
+    {
+      "id": "programli-ogretim",
+      "ad": "Programlı Öğretim (Skinner)",
+      "tanim": "Davranışçı, bireyselleştirilmiş bir öğretimdir; konu küçük birimlere bölünür, öğrenci kendi hızında ilerler, her adımda pekiştireç ve anında dönüt alır; özel materyal (yazılım, özel kitap, ders notu) kullanılır.",
+      "karisir": [
+        "tam-ogrenme",
+        "bireysellestirilmis-ogretim"
+      ]
+    },
+    {
+      "id": "bireysellestirilmis-ogretim",
+      "ad": "Bireyselleştirilmiş Öğretim (Keller)",
+      "tanim": "Öğrencinin kendi başına öğrenmesini esas alan, kalabalık sınıflarda bireysel farklılıklara göre 3–5 kişilik küçük gruplar ya da bireysel hıza uygun etkinlikler düzenleyen davranışçı modeldir.",
+      "karisir": [
+        "programli-ogretim"
+      ]
+    },
+    {
+      "id": "tam-ogrenme",
+      "ad": "Tam Öğrenme Modeli (Bloom)",
+      "tanim": "Yeterli zaman ve nitelikli öğretim hizmeti verilirse sınıfın büyük çoğunluğunun öğrenebileceğini savunan modeldir. İki temel öğrenci özelliği: hazırbulunuşluk ve öğrenme hızı. Başarı ölçütü en az %70; ilave (tamamlayıcı) ve zenginleştirilmiş öğretim uygulanır.",
+      "karisir": [
+        "okulda-ogrenme",
+        "programli-ogretim"
+      ]
+    },
+    {
+      "id": "temel-ogretim",
+      "ad": "Temel Öğretim Modeli (Glasser)",
+      "tanim": "Dört ögeye dayanır: hedeflerin saptanması, giriş davranışlarının belirlenmesi, öğrenme-öğretme ortamının seçimi ve değerlendirme.",
+      "karisir": [
+        "tam-ogrenme"
+      ]
+    },
+    {
+      "id": "gagne-ogrenme-urunleri",
+      "ad": "Gagne: Öğretim Durumları ve Öğrenme Ürünleri",
+      "tanim": "Gagne davranışçı ve bilişsel görüşü birleştirir. Beş öğrenme ürünü: sözel bilgi, bilişsel (zihinsel) beceri, bilişsel strateji, tutum, psiko-motor beceri. Zihinsel becerilerin hiyerarşisinde en basit öğrenme işaretle öğrenme, en karmaşığı problem çözmedir.",
+      "karisir": [
+        "tam-ogrenme"
+      ]
+    }
+  ],
+  "anlatim": [
+    {
+      "baslik": "Kuram, model, yöntem, teknik: karar sırası",
+      "metin": "Öğretmen karar verirken yukarıdan aşağıya iner: önce öğrenmeyi nasıl açıkladığı (kuram ya da yaklaşım), sonra bu açıklamaya dayanan **model veya strateji**, ardından modeli taşıyan **yöntem** ve en sonda yöntemin sınıftaki uygulama biçimi olan **teknik** gelir. Yöntem teknikten geniştir; tekniği yöntemin içinde bir uygulama yolu olarak düşünebilirsin.\nKitap üç kuram ailesi sayar. Davranışçı kolda programlı öğretim, okulda öğrenme, bireyselleştirilmiş öğretim, tam öğrenme, temel öğretim ve Gagne bulunur; bilişsel kolda Gagne, Ausubel'in sunuş yolu ve Bruner'in buluş yolu yer alır; yapılandırmacı kolda ise iş birlikli öğrenme, çoklu zekâ, proje, Kolb gibi modeller bulunur. Bu alt konuda yalnızca davranışçı kol ile Gagne işlenir.",
+      "tablo": {
+        "basliklar": [
+          "Kuram",
+          "Örnek modeller (kuramcı)",
+          "Başlıca yöntemler"
+        ],
+        "satirlar": [
+          [
+            "Davranışçılık",
+            "Programlı öğretim (Skinner), Okulda öğrenme (Carroll), Bireyselleştirilmiş öğretim (Keller), Tam öğrenme (Bloom), Temel öğretim (Glasser), Öğretim durumları (Gagne)",
+            "Anlatım, gösterip yaptırma, deney, araştırma"
+          ],
+          [
+            "Bilişselcilik",
+            "Öğretim durumları (Gagne), Bilgiyi işleme (Gagne, Miller), Sunuş yolu (Ausubel), Buluş yolu (Bruner)",
+            "Tartışma, örnek olay, deney, araştırma"
+          ],
+          [
+            "Yapılandırmacılık",
+            "İş birlikli öğrenme, yapılandırmacılık, proje temelli, çoklu zekâ (Gardner), aktif öğrenme (Good), yaşantısal öğrenme (Kolb), basamaklı öğretim (Nunley) vb.",
+            "Tartışma, problem çözme, bireysel çalışma, deney, araştırma-inceleme"
+          ]
+        ]
+      },
+      "uyari": "Gagne şemada hem davranışçı hem bilişsel kolda görünür; bunun nedeni modelin iki görüşün sentezi olmasıdır, iki ayrı model olduğu anlamına gelmez."
+    },
+    {
+      "baslik": "Davranışçı modeller: Carroll, Skinner, Keller, Glasser",
+      "metin": "**Carroll** öğrenmeyi bir orana bağlar: `Öğrenme derecesi = Öğrenme için harcanan süre / Öğrenme için gerekli süre`. Modelin varsayımları şöyledir: hızlı ve yavaş öğrenenler vardır; uygun koşullarda çoğu öğrenci yetenek, hız ve istek bakımından birbirine yakındır; yeterli süre ve nitelikli öğretim verilirse hemen herkes öğrenir. Beş öge vardır: öğrenciye ait **yetenek, öğretimden yararlanma, sebat** ve öğretim sürecine ait **fırsat (zaman) ile öğretimin niteliği**.\n**Skinner'ın programlı öğretimi** konuyu küçük birimlere böler; öğrenci kendi hızında ilerler, her adımda pekiştireç ve anında dönüt alır, işlem okul içinde ya da dışında özel materyalle (yazılım, özel ders notu/kitap) yürür; kademeli yaklaştırma kullanılır. **Keller** öğrencinin kendi başına öğrenmesini önemser; kalabalık sınıfta bireysel farklılıklar gözetilerek 3–5 kişilik küçük gruplar ya da bireysel hıza uygun etkinlikler düzenlenir. **Glasser'ın temel öğretim modeli** dört ögedir: hedeflerin saptanması, giriş davranışlarının belirlenmesi, öğrenme-öğretme ortamının seçimi, değerlendirme.",
+      "tablo": {
+        "basliklar": [
+          "Model (kuramcı)",
+          "Ayırt edici ifade"
+        ],
+        "satirlar": [
+          [
+            "Okulda öğrenme (Carroll)",
+            "Süre oranı formülü; yetenek + öğretimden yararlanma + sebat + fırsat + öğretimin niteliği"
+          ],
+          [
+            "Programlı öğretim (Skinner)",
+            "Küçük adımlar, bireysel hız, pekiştireç ve anında dönüt, özel materyal"
+          ],
+          [
+            "Bireyselleştirilmiş öğretim (Keller)",
+            "Öğrencinin kendi başına öğrenmesi; 3–5 kişilik küçük gruplar veya bireysel etkinlik"
+          ],
+          [
+            "Temel öğretim (Glasser)",
+            "Dört öge: hedef, giriş davranışı, ortam seçimi, değerlendirme"
+          ]
+        ]
+      }
+    },
+    {
+      "baslik": "Bloom'un tam öğrenme modeli ve uygulama basamakları",
+      "metin": "**Tam öğrenme**, başarının yetenekten çok öğretimin niteliğine ve öğrencinin ihtiyaç duyduğu zamana bağlı olduğunu söyler. Kitap, beklenen başarıyı yaklaşık %20 düzeyinden %75–90'a çıkarmayı amaçladığını belirtir. Modelin değişkenleri öğrenci nitelikleri (bilişsel ve duyuşsal giriş özellikleri), öğretim hizmetinin niteliği (ipucu, pekiştireç, katılım, dönüt-düzeltme) ve öğrenme ürünleridir; iki kritik öğrenci özelliği **hazırbulunuşluk** ve **öğrenme hızıdır**.\nUygulama şu sırayı izler: üniteleri ve hedef davranışları belirleme; başarı ölçütünü en az **%70** koyma; diagnostik değerlendirmeyle giriş eksiklerini bulup giderme; öğretimi yapma; izleme (formatif) testi uygulama; ölçütü geçemeyenlere **ilave (tamamlayıcı) öğretim**, ileri düzeydekilere **zenginleştirilmiş öğretim** verme; yeniden izleme; tüm sınıf ölçütü geçince sonraki üniteye geçme; birkaç ünite sonunda düzey belirleyici (summatif) sınav yapma.\nTamamlayıcı öğretimde birebir öğretim, tekrar, farklı yöntem ve bol örnek, küçük **homojen** gruplar, yardımcı kaynak, programlı öğretim, eğitsel oyun, ek ders ve ödev kullanılabilir.",
+      "uyari": "Tam öğrenmede tamamlayıcı öğretim **homojen** küçük gruplarla yapılır; iş birlikli (heterojen grup) çalışma yaptırılmaz. Rekabet ve yarışma da yoktur, tüm sınıf birlikte ilerler."
+    },
+    {
+      "baslik": "Tam öğrenme – programlı öğretim farkı ve Gagne'nin öğrenme ürünleri",
+      "metin": "İkisi de davranışçıdır; fark uygulama biçimindedir. **Programlı öğretim** bireyseldir: öğrenci kendi hızında küçük adımlarla ilerler ve her adımda anında dönüt alır. **Tam öğrenme** sınıf (grup) ile bireyselleştirilmiş öğretimi birleştirir: tüm sınıf belirlenen ölçütü (%70) geçince yeni üniteye geçilir; eksikler ilave öğretimle kapatılır.\n**Gagne'nin öğretim durumları** davranışçı ve bilişsel yaklaşımı birleştirir; öğrenmeyi etkileyen iç ve dış koşulları inceler ve beş öğrenme ürünü tanımlar. Zihinsel (entelektüel) beceriler ayrıca sekiz basamaklı bir hiyerarşi oluşturur: en basit öğrenme **işaretle öğrenme**, en karmaşık öğrenme **problem çözme**dir.",
+      "tablo": {
+        "basliklar": [
+          "Gagne öğrenme ürünü",
+          "İçeriği"
+        ],
+        "satirlar": [
+          [
+            "Sözel bilgi",
+            "Terim, isim, olgu, sembol (Bloom'daki bilgi düzeyine denk)"
+          ],
+          [
+            "Zihinsel (bilişsel) beceri",
+            "Sembol ve kavramlarla çevreyle etkileşim; işaretle öğrenmeden problem çözmeye sekiz basamak"
+          ],
+          [
+            "Bilişsel strateji",
+            "Dikkat, algılama, depolama, geri çağırma, yeniden örgütleme, transfer"
+          ],
+          [
+            "Tutum",
+            "Bir uyarıcıya, olaya veya nesneye karşı olumlu ya da olumsuz eğilim"
+          ],
+          [
+            "Psiko-motor beceri",
+            "Kas sisteminin doğru, hızlı ve düzgün hareketleri (yazı, resim, spor)"
+          ]
+        ]
+      }
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "Bir sınıfta öğrencilerin çoğunun ön bilgileri eksiktir ve öğretmen herkesin öğrenmesini istemektedir. Hangi model uygundur?",
+      "adimlar": [
+        "Ön bilgi (giriş davranışı) eksik mi? Evet; önce diagnostik değerlendirme ve eksikleri giderme gerekir.",
+        "Hedef tüm sınıfın belirli bir ölçütü (%70) geçmesi ve eksiklerin ilave öğretimle kapatılması mı? Evet; bu, Bloom'un tam öğrenme modelidir."
+      ],
+      "cevap": "Tam öğrenme"
+    },
+    {
+      "soru": "Bir öğretmen öğrenmenin yetenek, öğretimden yararlanma, sebat, fırsat ve öğretimin niteliğine bağlı olduğunu söylüyor. Hangi modelden söz edilir?",
+      "adimlar": [
+        "Beş öge sayılıyor: üçü öğrenciye, ikisi öğretim sürecine ait.",
+        "Öğrenme derecesi harcanan sürenin gerekli süreye oranı ise ve ögeler bunlarsa model Carroll'un modelidir."
+      ],
+      "cevap": "Carroll'un okulda öğrenme modeli"
+    }
+  ],
+  "ipuclari": [
+    "Soru kökünde '%70 ölçüt', 'ilave/tamamlayıcı öğretim', 'homojen küçük grup' geçiyorsa **tam öğrenme**; 'yetenek + öğretimden yararlanma + sebat + fırsat + öğretimin niteliği' geçiyorsa **Carroll**.",
+    "'Küçük adımlar, anında dönüt, kendi hızında ilerleme, özel yazılım' = **programlı öğretim**; 'tüm sınıf ölçütü geçince yeni ünite' = **tam öğrenme**.",
+    "Gagne'de iki ayrı liste var: **5 öğrenme ürünü** (sözel bilgi, zihinsel beceri, bilişsel strateji, tutum, psiko-motor) ve zihinsel becerilerin **8 basamaklı hiyerarşisi** (işaretle öğrenmeden problem çözmeye)."
+  ],
+  "yanilgilar": [
+    {
+      "id": "programli-tam-karisikligi",
+      "ad": "Programlı öğretim, Carroll ve tam öğrenmeyi birbirine karıştırmak",
+      "neden": "Üçü de davranışçıdır ve süre, dönüt, bireysel hız gibi ortak ifadeler içerir.",
+      "hatirlatma": "Küçük adım + anında dönüt + kendi hızı = programlı öğretim; %70 ölçüt + ilave öğretim + tüm sınıfla ilerleme = tam öğrenme; yetenek-sebat-fırsat ögeleri ve süre oranı = Carroll.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "programli-ogretim",
+        "tam-ogrenme",
+        "okulda-ogrenme"
+      ]
+    },
+    {
+      "id": "tam-ogrenme-isbirlikli-tuzagi",
+      "ad": "Tam öğrenmenin tamamlayıcı öğretiminde iş birlikli çalışma sanmak",
+      "neden": "Tamamlayıcı öğretimde grup çalışması geçtiği için iş birlikli öğrenmeyle karıştırılıyor.",
+      "hatirlatma": "Tam öğrenmede ilave öğretim homojen küçük gruplarla yapılır; iş birlikli (heterojen grup) çalışma yaptırılmaz.",
+      "ilgiliAdim": 2,
+      "karisanKavramlar": [
+        "tam-ogrenme"
+      ]
+    },
+    {
+      "id": "gagne-urun-karisikligi",
+      "ad": "Gagne'nin öğrenme ürünlerini ve kuram konumunu karıştırmak",
+      "neden": "Zihinsel beceri, bilişsel strateji ve sözel bilgi benzer sözcüklerle anılıyor; Gagne hem davranışçı hem bilişsel kolda göründüğü için kuramı da karışıyor.",
+      "hatirlatma": "Terim/olgu = sözel bilgi; sembol ve kavramlarla işlem = zihinsel beceri; öğrenmeyi yönetme yolları (dikkat, depolama, geri çağırma) = bilişsel strateji; eğilim = tutum; kas hareketi = psiko-motor.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "gagne-ogrenme-urunleri"
+      ]
+    },
+    {
+      "id": "model-kuramci-eslesmesi",
+      "ad": "Model ile kuramcıyı yanlış eşleştirmek",
+      "neden": "Carroll, Skinner, Keller, Bloom, Glasser, Gagne adları ve modelleri benzer sunuluyor; Bandura, Slavin, Nunley, Kolb gibi başka modellerin kuramcıları araya karışıyor.",
+      "hatirlatma": "Carroll = okulda öğrenme; Skinner = programlı öğretim; Keller = bireyselleştirilmiş öğretim; Bloom = tam öğrenme; Glasser = temel öğretim; Gagne = öğretim durumları. Slavin iş birlikli, Nunley basamaklı, Kolb yaşantısal öğrenme ile eşleşir.",
+      "ilgiliAdim": 1,
+      "karisanKavramlar": [
+        "kuram-model-yontem-teknik",
+        "okulda-ogrenme"
+      ]
+    },
+    {
+      "id": "model-adi-karisikligi",
+      "ad": "Benzer çağrışımlı model adlarını karıştırmak",
+      "neden": "Tam öğrenme, basamaklı, farklılaştırılmış, otantik gibi adlar benzer öğretim kaygılarına (bireysel farklılık, öğrenme) gönderme yapıyor.",
+      "hatirlatma": "Adı değil ayırt edici ifadeyi ara: ön bilgi eksikliği + herkesin öğrenmesi + ilave zaman = tam öğrenme; küçük adım + anında dönüt = programlı öğretim; buluş/sunuş/araştırma-inceleme birer stratejidir, model değildir.",
+      "ilgiliAdim": 3,
+      "karisanKavramlar": [
+        "tam-ogrenme",
+        "programli-ogretim"
+      ]
+    }
+  ],
+  "sorular": [
+    {
+      "id": "oyt3-al-1",
+      "rol": "alistirma",
+      "altKavram": "tam-ogrenme",
+      "soru": "Mehmet Öğretmen, yeni tayin olduğu okulda 8. sınıfların matematik dersinde bütün çabalarına rağmen öğrencilerden çok küçük bir grupla dersi işleyebilmektedir. Sınıfın büyük bir bölümü konuyu anlayamamakta ve soruları çözememektedir. Kendince öğrencilerin ön bilgilerinin eksik olduğunu düşünmekte, bunları tamamlamaya çalıştığında ise programı yetiştiremeyeceği endişesini taşımaktadır.\n\nBu durumda Mehmet Öğretmen'e önerilebilecek öğretim modeli aşağıdakilerden hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Ö1",
+        "soruNo": 1,
+        "basiliSayfa": 305,
+        "pdfSayfa": 300
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitabın örnek soru çözümüyle (basılı 305) uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "İş birliğine dayalı öğretim",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Tam öğrenme"
+        },
+        {
+          "metin": "Çoklu zekâ",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Beyin temelli öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "İşbirlikli öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Öğrencilerin hazırbulunuşluk düzeyleri farklıdır ve öğretmen herkesin öğrenmesini ister; bu, ön bilgi eksiklerinin giderilip ek zaman ve nitelikli öğretim verildiği **tam öğrenme** modelinin ele aldığı durumdur."
+      ]
+    },
+    {
+      "id": "oyt3-al-2",
+      "rol": "alistirma",
+      "altKavram": "tam-ogrenme",
+      "soru": "Bir sınıftaki öğrencilerin başarılı olmaları, onların hazırbulunuşluk düzeylerine uygun olan öğretim hizmeti sağlanmasına ve onlara ihtiyaçları kadar zaman tanınırsa sınıftaki tüm öğrencilerin öğretimin hedeflerindeki öğrenme düzeyleri birbirine yakınlaşır ve böylelikle sınıftaki tüm öğrenciler başarılı olabilir.\n\nBu görüş, aşağıdaki öğretme öğrenme yaklaşımlarından hangisinin temelini oluşturur?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Ö2",
+        "soruNo": 2,
+        "basiliSayfa": 305,
+        "pdfSayfa": 300
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "Kitabın örnek soru çözümüyle (basılı 305) uyumlu."
+      },
+      "secenekler": [
+        {
+          "metin": "Buluş yoluyla öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Sunuş yoluyla öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Araştırma yoluyla öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Tam öğrenme"
+        },
+        {
+          "metin": "Proje temelli",
+          "yanilgi": "model-adi-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Başarının yetenekten çok öğretimin niteliğine ve öğrencinin ihtiyaç duyduğu zamana bağlı olduğunu söyleyen görüş **tam öğrenme** yaklaşımının temelidir."
+      ]
+    },
+    {
+      "id": "oyt3-kt-1",
+      "rol": "konuTesti",
+      "altKavram": "tam-ogrenme",
+      "soru": "Bloom'un tam öğrenme modelini dikkate alarak ders işleyen bir öğretmenin aşağıdaki uygulamalardan hangisini yapması beklenmez?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 3,
+        "basiliSayfa": 13,
+        "pdfSayfa": 11
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB cevap anahtarı tablosu iki bağımsız okumada aynı; kitap notlarına karşı kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Derse başlamadan önce öğrencilerin giriş davranışlarını tamamlanır.",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Uygun şartlar sağlanırsa her öğrencinin öğrenebileceğini düşünür.",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "İstenilen ölçüte ulaşamayan öğrencilere ek etkinlikler yapar.",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Öğrencinin kendi hızına göre ilerlemesini sağlayacak öğrenme ortamı oluşturur."
+        },
+        {
+          "metin": "Öğretim hizmetinin niteliklerinden pekiştireç, ipucu, dönüt ve etkin katılımı kullanır.",
+          "yanilgi": "programli-tam-karisikligi"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Tam öğrenmede öğrenci kendi hızında ilerlemez; tüm sınıf belirlenen ölçütü (en az %70) geçince yeni üniteye geçilir. Kendi hızında ilerleme **programlı öğretimin** özelliğidir.",
+        "Giriş davranışlarının tamamlanması, ek etkinlikler, her öğrencinin öğrenebileceği varsayımı ve öğretim hizmetinin nitelikleri tam öğrenmenin ögeleridir."
+      ]
+    },
+    {
+      "id": "oyt3-kt-2",
+      "rol": "konuTesti",
+      "altKavram": "programli-ogretim",
+      "soru": "Mevlüt Hoca Akademiye Giriş Sınavına hazırlanan öğrencilerine telegram isimli iletişim kurma uygulamasından sürekli soru atmaktadır. Bir süre sonra soru atarken kullanılabilecek özel bir yazılım hazırlatmıştır. Bu yazılım, öğrencilerin soruyu yanlış yaptıklarında diğer soruya geçmelerine izin vermemekte ve öğrencilere \"Konuyla ilgili kitaptan 32. sayfayı okumalısınız.\" gibi anında dönüt vermektedir. Soruları doğru cevaplayan öğrenciler ise diğer sorulara geçebilmektedir. Buna göre Mevlüt Hoca'nın bu uygulamaları aşağıdaki öğrenme-öğretme yaklaşımı veya modellerinden hangisi ile ilgilidir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 4,
+        "basiliSayfa": 13,
+        "pdfSayfa": 11
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB cevap anahtarı tablosu iki bağımsız okumada aynı; kitap notlarına karşı kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Tam öğrenme",
+          "yanilgi": "programli-tam-karisikligi"
+        },
+        {
+          "metin": "Programlı öğretim"
+        },
+        {
+          "metin": "Basamaklı öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Farklılaştırılmış öğretim",
+          "yanilgi": "model-adi-karisikligi"
+        },
+        {
+          "metin": "Otantik öğrenme",
+          "yanilgi": "model-adi-karisikligi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Soruyu yanlış yapan öğrencinin diğer soruya geçmesine izin vermeyen ve anında dönüt veren özel yazılım, küçük adımlar, bireysel hız ve anında dönüt ögeleriyle **programlı öğretim** (Skinner) örneğidir."
+      ]
+    },
+    {
+      "id": "oyt3-kt-3",
+      "rol": "konuTesti",
+      "altKavram": "gagne-ogrenme-urunleri",
+      "soru": "Kemal isimli öğrencinin matematik dersinde soru çözerken kendine uygun bir çözüm yolu bulması Gagne'nin Öğretim Durumları Modeli'ne göre aşağıdaki öğrenme türlerinden hangisidir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T5",
+        "soruNo": 3,
+        "basiliSayfa": 16,
+        "pdfSayfa": 14
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB cevap anahtarı tablosu iki bağımsız okumada aynı; kitap notlarına karşı kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Zihinsel beceri",
+          "yanilgi": "gagne-urun-karisikligi"
+        },
+        {
+          "metin": "Sözel bilgi",
+          "yanilgi": "gagne-urun-karisikligi"
+        },
+        {
+          "metin": "Tutum",
+          "yanilgi": "gagne-urun-karisikligi"
+        },
+        {
+          "metin": "Psikomotor beceri",
+          "yanilgi": "gagne-urun-karisikligi"
+        },
+        {
+          "metin": "Bilişsel strateji"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Kendine uygun bir çözüm yolu bulma, öğrenmeyi yönetmeye ilişkin bir yoldur; Gagne'nin öğrenme ürünlerinden **bilişsel strateji** (dikkat, depolama, geri çağırma, yeniden örgütleme, transfer gibi öğrenmeyi yönetme yolları) kapsamındadır."
+      ]
+    },
+    {
+      "id": "oyt3-kt-4",
+      "rol": "konuTesti",
+      "altKavram": "okulda-ogrenme",
+      "soru": "Zerrin Öğretmen sınıfında bireysel farklılıkları çok fazla olduğunu görmektedir. Bu yüzden öğrencilerin öğrenmeye ayıracağı zamanın çok önemli olduğunu düşünen Zerrin Öğretmen aynı zamanda sebat ve yeteneğin öğrenme sürecinde çok belirleyici olduğunu düşünmektedir. Buna göre Zerrin Öğretmen aşağıdaki öğrenme-öğretme kuramlarından hangisini seçerse düşüncelerine uygun bir kuram seçmiş olur?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T6",
+        "soruNo": 5,
+        "basiliSayfa": 18,
+        "pdfSayfa": 16
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB cevap anahtarı tablosu iki bağımsız okumada aynı; kitap notlarına karşı kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Carroll'un okulda öğrenme modeli"
+        },
+        {
+          "metin": "Glaser'in temel öğrenme modeli",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Slavin'in etkili öğrenme modeli",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Nunley'in basamaklı öğretim modeli",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Kolb'un yaşantı temelli öğrenme modeli",
+          "yanilgi": "model-kuramci-eslesmesi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Süre, yetenek ve sebat öğrenmenin belirleyicisi olarak vurgulanıyorsa model **Carroll'un okulda öğrenme modelidir**; yetenek, öğretimden yararlanma, sebat, fırsat ve öğretimin niteliği ögeleri bu modele aittir."
+      ]
+    },
+    {
+      "id": "oyt3-kt-5",
+      "rol": "konuTesti",
+      "altKavram": "temel-ogretim",
+      "soru": "Glasser'ın temel öğretim modelinin ögeleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 303,
+        "pdfSayfa": 298
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "Hedeflerin saptanması",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Giriş davranışlarının belirlenmesi",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Öğrenme-öğretme ortamının seçimi",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Değerlendirme",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Zenginleştirilmiş öğretim"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Glasser'ın modeli dört ögeden oluşur: hedeflerin saptanması, giriş davranışlarının belirlenmesi, öğrenme-öğretme ortamının seçimi ve değerlendirme.",
+        "Zenginleştirilmiş öğretim, ileri düzeydeki öğrenciler için uygulanan ve **tam öğrenmeye** ait bir basamaktır."
+      ]
+    },
+    {
+      "id": "oyt3-kt-6",
+      "rol": "konuTesti",
+      "altKavram": "bireysellestirilmis-ogretim",
+      "soru": "Kalabalık sınıflarda bireysel farklılıklar gözetilerek öğrencilerin kendi başlarına öğrenmeleri hedeflenir; 3–5 kişilik küçük gruplar ya da bireysel hıza uygun etkinlikler düzenlenir. Bu durum hangi modelin özelliğidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 303,
+        "pdfSayfa": 298
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "Okulda öğrenme (Carroll)",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Temel öğretim (Glasser)",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Bireyselleştirilmiş öğretim (Keller)"
+        },
+        {
+          "metin": "Tam öğrenme (Bloom)",
+          "yanilgi": "model-kuramci-eslesmesi"
+        },
+        {
+          "metin": "Öğretim durumları (Gagne)",
+          "yanilgi": "model-kuramci-eslesmesi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Öğrencinin kendi başına öğrenmesini önemseyen, 3–5 kişilik küçük gruplar veya bireysel etkinlik öngören davranışçı model **Keller'in bireyselleştirilmiş öğretimidir**."
+      ]
+    },
+    {
+      "id": "oyt3-kt-7",
+      "rol": "konuTesti",
+      "altKavram": "gagne-ogrenme-urunleri",
+      "soru": "Gagne'ye göre zihinsel (entelektüel) becerilerin hiyerarşisinde en basit ve en karmaşık öğrenme sırasıyla hangisidir?",
+      "kaynak": {
+        "kod": "KITAP",
+        "test": "Bölüm Özet",
+        "basiliSayfa": 308,
+        "pdfSayfa": 303
+      },
+      "dogrulama": {
+        "kaynakSorusu": false,
+        "durum": "konuAnlatimiylaDogrulandi"
+      },
+      "secenekler": [
+        {
+          "metin": "İşaretle öğrenme – Problem çözme"
+        },
+        {
+          "metin": "Problem çözme – İşaretle öğrenme",
+          "yanilgi": "gagne-urun-karisikligi"
+        },
+        {
+          "metin": "Kavram öğrenme – İlke öğrenme",
+          "yanilgi": "gagne-urun-karisikligi"
+        },
+        {
+          "metin": "Zincirleme – Ayırt etme",
+          "yanilgi": "gagne-urun-karisikligi"
+        },
+        {
+          "metin": "Sözel bilgi – Psiko-motor beceri",
+          "yanilgi": "gagne-urun-karisikligi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Zihinsel beceriler sekiz basamaklı bir hiyerarşi oluşturur; en basit öğrenme işaretle öğrenme, en karmaşık öğrenme ise problem çözmedir."
+      ]
+    }
+  ]
+}
