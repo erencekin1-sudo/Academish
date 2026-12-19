@@ -444,6 +444,48 @@
         "Sunuş stratejisi genelden özele giden tümdengelimli bir yoldur: kavram öğretmen tarafından tanımlanır, ön örgütleyicilerle derse başlanır, dersin planlanmasına öğrenciler katılmaz.",
         "Öğrencilerin kendi kavram haritalarını hazırlaması öğrenci etkinliğine dayalı olduğu için sunuş stratejisinin tipik uygulaması sayılmaz."
       ]
+    },
+    {
+      "id": "oyt1-kt-10",
+      "rol": "konuTesti",
+      "altKavram": "ogretim-ilkeleri",
+      "soru": "Eğitim-öğretim sürecinde açıklık (ayanilik) ilkesiyle ders işlemeye çalışan bir öğretmen aşağıdaki uygulamalardan hangisine derste daha çok yer verir?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 5,
+        "basiliSayfa": 13,
+        "pdfSayfa": 11
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı (C); kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Öğrencilerin hazırbulunuşluk düzeyini belirler.",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Ön koşul öğrenmelerini dikkate alır.",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Anlaşılır bir dil kullanmaya özen gösterir."
+        },
+        {
+          "metin": "Çocukların yaşadıkları çevreden örnekler verir.",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        },
+        {
+          "metin": "Konuyu işlerken zamanı etkili kullanmaya özen gösterir.",
+          "yanilgi": "ilke-ciftleri-karisikligi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Açıklık (ayanilik) ilkesi, konuların sade, net ve anlaşılır bir dille açıklanmasını ve mümkün olduğunca çok duyuya hitap etmesini gerektirir."
+      ]
     }
   ]
 }

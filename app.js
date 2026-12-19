@@ -873,5 +873,18 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   // Gün değişince (uygulama açık kalmışsa) bugünkü tekrarlar güncellensin
   document.addEventListener('visibilitychange', () => { if (!document.hidden && !session) render(); });
 
+  // Eğitim Koçu deneme geri sayım sayacı (yalnızca #eb-timer metnini günceller, render() çağırmaz)
+  setInterval(() => {
+    const el = document.getElementById('eb-timer');
+    if (!el) return;
+    const bas = Number(el.dataset.baslangic || 0);
+    const dk = Number(el.dataset.sureDk || 0);
+    if (!bas || !dk) return;
+    const kalan = Math.max(0, Math.floor((bas + dk * 60000 - Date.now()) / 1000));
+    const mm = String(Math.floor(kalan / 60)).padStart(2, '0');
+    const ss = String(kalan % 60).padStart(2, '0');
+    el.textContent = kalan > 0 ? mm + ':' + ss : '00:00 (Süre doldu)';
+  }, 1000);
+
   render();
 })();

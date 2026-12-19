@@ -462,6 +462,7 @@ function validateEb(paket) {
     else gorulenDeneme.add(dn.id);
     if (!dolu(dn.ad)) e('"ad" boş veya eksik.');
     if (!tamSayi(dn.sureDk, 1)) e('"sureDk" en az 1 olan tam sayı olmalı.');
+    if (dn.mevzuatSayisi !== undefined && !tamSayi(dn.mevzuatSayisi, 0)) e('"mevzuatSayisi" en az 0 olan tam sayı olmalı.');
     if (!nesne(dn.kaynak) || dn.kaynak.kod !== 'DENEME' || !Array.isArray(dn.kaynak.pdfSayfaAraligi) || dn.kaynak.pdfSayfaAraligi.length !== 2 || !tamSayi(dn.kaynak.pdfSayfaAraligi[0], 1) || !tamSayi(dn.kaynak.pdfSayfaAraligi[1], 1) || dn.kaynak.pdfSayfaAraligi[0] > dn.kaynak.pdfSayfaAraligi[1]) {
       e('"kaynak" { kod: "DENEME", pdfSayfaAraligi: [min, max] } biçiminde olmalı.');
     }

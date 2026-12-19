@@ -182,4 +182,20 @@ try {
   fs.rmSync(tmp, { recursive: true, force: true });
 }
 
+// deneme mevzuatSayisi doğrulaması
+{
+  const pkt = gecerliPaket();
+  pkt.denemeler.push({
+    id: 'dn-1',
+    ad: 'Deneme 1',
+    sureDk: 40,
+    mevzuatSayisi: 8,
+    kaynak: { kod: 'DENEME', pdfSayfaAraligi: [15, 34] },
+    sorular: []
+  });
+  assert.deepStrictEqual(validateEb(pkt), []);
+  pkt.denemeler[0].mevzuatSayisi = -1;
+  assert(validateEb(pkt).some((m) => m.includes('mevzuatSayisi')));
+}
+
 console.log('validate-eb.test.js geçti');

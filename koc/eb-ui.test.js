@@ -197,3 +197,45 @@ console.log('eb-ui.test.js geçti');
   assert(sayi >= 372, 'beklenen soru sayısı');
   if (process.env.EB_DAGILIM) console.log('doğru şık harf dağılımı', JSON.stringify(dagilim), 'soru', sayi);
 }
+
+// 8) Deneme: 24 ET + 8 Mevzuat yer tutucu, #eb-timer, yedek ders etiketi, geçen süre ve yanilgiNotu SRS kartı
+{
+  const Ddn = JSON.parse(JSON.stringify(D));
+  Ddn.denemeler = [{
+    id: 'yargi-deneme-1',
+    ad: 'Yargı MEB-AGS Deneme 1',
+    sureDk: 40,
+    mevzuatSayisi: 8,
+    kaynak: { kod: 'DENEME', pdfSayfaAraligi: [15, 34] },
+    sorular: Array.from({ length: 24 }, (_, i) => ({
+      id: 'dn-t-' + i,
+      dersId: i < 20 ? 'd1' : 'turk-milli-egitim-sistemi',
+      soru: 'Deneme sorusu ' + (i + 1) + '?',
+      kaynak: { kod: 'DENEME', test: 'Deneme 1', soruNo: 49 + i, basiliSayfa: 10, pdfSayfa: 15 },
+      dogrulama: { durum: 'kaynakCozumlu' },
+      secenekler: [
+        { metin: 'Doğru şık' },
+        { metin: 'Yanlış A', yanilgiNotu: 'Yanılgı açıklaması ' + i },
+        { metin: 'Yanlış B', yanilgiNotu: 'Yanılgı B' },
+        { metin: 'Yanlış C', yanilgiNotu: 'Yanılgı C' },
+        { metin: 'Yanlış D', yanilgiNotu: 'Yanılgı D' }
+      ],
+      dogru: 0,
+      cozum: ['Çözüm açıklaması.']
+    }))
+  }];
+  let t = EB.act(EB.normalize(null, Ddn), 'sekme', { sekme: 'deneme' }, Ddn).state;
+  const listeHtml = EB.view(t, esc, Ddn);
+  assert(listeHtml.includes('24 Eğitimin Temelleri sorusu + 8 Mevzuat yer tutucu · 40 dk'));
+  t = EB.act(t, 'testBasla', { tur: 'deneme', hedef: 'yargi-deneme-1', nowMs: 1000 }, Ddn).state;
+  const aktifHtml = EB.view(t, esc, Ddn);
+  assert(aktifHtml.includes('id="eb-timer"') && aktifHtml.includes('data-sure-dk="40"') && aktifHtml.includes('73–80. sorular (8 Mevzuat sorusu)'));
+  t = EB.act(t, 'testSec', { opt: 0 }, Ddn).state;
+  t = EB.act(t, 'testGit', { idx: 20 }, Ddn).state;
+  t = EB.act(t, 'testSec', { opt: 1 }, Ddn).state; // yanilgiNotu-only yanlış
+  const bitis = EB.act(t, 'testBitir', { nowMs: 126000, tarih: '2026-12-19' }, Ddn);
+  assert.strictEqual(bitis.state.denemeSonuc['yargi-deneme-1'].sureSn, 125);
+  assert(bitis.srsEvents.some((ev) => ev.tur === 'zayifKavram' && ev.card.id === 'eb-dn|dn-t-20'));
+  const karneHtml = EB.view(bitis.state, esc, Ddn);
+  assert(karneHtml.includes('2 dk 5 sn') && karneHtml.includes('Türk Millî Eğitim Sistemi') && karneHtml.includes('8 Mevzuat sorusu'));
+}

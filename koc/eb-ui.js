@@ -12,7 +12,9 @@
   const SEKMELER = ['dersler', 'unite', 'deneme'];
   const EVRELER = ['giris', 'anlatim', 'alistirma'];
   const TEST_TURLERI = ['konuTesti', 'unite', 'deneme'];
+  const DERS_ETIKET = { mevzuat: 'Mevzuat', 'turk-milli-egitim-sistemi': 'Türk Millî Eğitim Sistemi', diger: 'Diğer' };
   const ebKey = (konuId) => 'eb:' + konuId;
+  const sureMetni = (sn) => Math.floor(sn / 60) + ' dk ' + (sn % 60) + ' sn';
 
   const duz = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
   const tamSayi = (x, min) => typeof x === 'number' && Number.isInteger(x) && x >= min && Number.isSafeInteger(x);
@@ -65,7 +67,7 @@
     if (tur === 'deneme') {
       const dn = denemeBul(d, hedefId);
       if (!dn || !Array.isArray(dn.sorular) || !dn.sorular.length) return null;
-      return { tur, id: dn.id, ad: dn.ad, dersId: null, konu: null, sorular: dn.sorular, sureDk: dn.sureDk || 45 };
+      return { tur, id: dn.id, ad: dn.ad, dersId: null, konu: null, sorular: dn.sorular, sureDk: dn.sureDk || 40, mevzuatSayisi: tamSayi(dn.mevzuatSayisi, 0) ? dn.mevzuatSayisi : 0 };
     }
     return null;
   }
@@ -332,7 +334,7 @@
     hedef.sorular.forEach((q, idx) => {
       const gKey = hedef.tur === 'deneme' ? (q.dersId || 'diger') : (q.konuId || hedef.konu.id);
       const gAd = hedef.tur === 'deneme'
-        ? ((dersBul(d, q.dersId) && dersBul(d, q.dersId).ad) || q.dersId || 'Diğer')
+        ? ((dersBul(d, q.dersId) && dersBul(d, q.dersId).ad) || DERS_ETIKET[q.dersId] || q.dersId || 'Diğer')
         : ((konuBul(d, gKey) && konuBul(d, gKey).ad) || gKey);
       if (!gruplar[gKey]) gruplar[gKey] = { id: gKey, ad: gAd, dogru: 0, yanlis: 0, bos: 0, toplam: 0 };
       gruplar[gKey].toplam++;
@@ -368,6 +370,21 @@
         if (!seenCard.has(card.id)) {
           seenCard.add(card.id);
           srsEvents.push({ tur: 'zayifKavram', card });
+        }
+      } else if (hedef.tur === 'deneme' && opt.yanilgiNotu) {
+        const cid = 'eb-dn|' + q.id;
+        if (!seenCard.has(cid)) {
+          seenCard.add(cid);
+          const dogruMetin = (q.secenekler[q.dogru] && q.secenekler[q.dogru].metin) || '';
+          srsEvents.push({
+            tur: 'zayifKavram',
+            card: {
+              id: cid,
+              on: '[' + gAd + ' · ' + hedef.ad + '] ' + q.soru,
+              arka: 'Doğru cevap: ' + dogruMetin + ' — Yanılgı notu: ' + opt.yanilgiNotu,
+              etiket: 'Eğitim Koçu · ' + gAd + ' · ' + hedef.ad
+            }
+          });
         }
       }
     });
@@ -797,11 +814,15 @@
   function denemeSekmesiGorunumu(st, d, esc) {
     if (!d.denemeler.length) {
       return '<section class="koc"><h3>Deneme Sınavları (32 Soru)</h3>' +
-        '<p class="muted">Deneme motoru 32 soruluk tam yapıya (24 Eğitimin Temelleri + 8 Mevzuat) hazır. Yargı 5 Deneme verisi Aşama 2\'de eklenecek.</p></section>';
+        '<p class="muted">Deneme motoru 32 soruluk tam yapıya (24 Eğitimin Temelleri + 8 Mevzuat) hazır. Henüz deneme verisi yüklenmedi.</p></section>';
     }
     return '<section class="koc"><h3>Deneme Sınavları</h3>' + d.denemeler.map((dn) => {
       const ds = st.denemeSonuc[dn.id];
-      const not = ds ? ds.dogru + 'D ' + ds.yanlis + 'Y ' + ds.bos + 'B · ' + ds.net + ' net' : dn.sorular.length + ' soru · ' + dn.sureDk + ' dk';
+      const mev = tamSayi(dn.mevzuatSayisi, 0) ? dn.mevzuatSayisi : 0;
+      const soruBilgi = mev > 0
+        ? dn.sorular.length + ' Eğitimin Temelleri sorusu + ' + mev + ' Mevzuat yer tutucu · ' + dn.sureDk + ' dk'
+        : dn.sorular.length + ' soru · ' + dn.sureDk + ' dk';
+      const not = ds ? ds.dogru + 'D ' + ds.yanlis + 'Y ' + ds.bos + 'B · ' + ds.net + ' net' : soruBilgi;
       return '<div class="row"><div><b>' + esc(dn.ad) + '</b><br><small class="muted">' + esc(not) + '</small></div>' +
         '<button data-eb="testBasla" data-tur="deneme" data-hedef="' + esc(dn.id) + '">' + (ds ? 'Tekrar Çöz' : 'Başla') + '</button></div>';
     }).join('') + '</section>';
@@ -915,9 +936,14 @@
     if (at.bitti) {
       const r = testDegerlendir(hedef, at.cevaplar, d);
       const tabloBaslik = hedef.tur === 'deneme' ? 'Ders' : 'Alt Konu';
+      const ds = hedef.tur === 'deneme' ? st.denemeSonuc[at.hedefId] : null;
+      const sureBilgi = ds && ds.sureSn > 0 ? ' · Süre: ' + sureMetni(ds.sureSn) : '';
       let html = '<section class="koc"><div class="q-bar"><h3>' + esc(hedef.ad) + ' — Karne</h3>' +
         '<button class="ghost" data-eb="testKapat">Listeye dön</button></div>' +
-        '<p><b>' + r.dogru + ' Doğru · ' + r.yanlis + ' Yanlış · ' + r.bos + ' Boş · ' + r.net + ' Net</b> (başarı: %' + r.yuzde + ')</p>';
+        '<p><b>' + r.dogru + ' Doğru · ' + r.yanlis + ' Yanlış · ' + r.bos + ' Boş · ' + r.net + ' Net</b> (başarı: %' + r.yuzde + sureBilgi + ')</p>';
+      if (hedef.tur === 'deneme' && hedef.mevzuatSayisi > 0) {
+        html += '<p class="muted"><small>Not: ' + hedef.mevzuatSayisi + ' Mevzuat sorusu (73–80) Aşama 3\'te eklenecektir; puanlama ' + r.toplam + ' Eğitimin Temelleri sorusu üzerinden hesaplanmıştır.</small></p>';
+      }
 
       if (hedef.tur !== 'konuTesti' && r.gruplar.length) {
         html += '<div class="koc-tablo-wrap"><table><thead><tr><th>' + tabloBaslik + '</th><th>D</th><th>Y</th><th>B</th></tr></thead><tbody>' +
@@ -960,18 +986,23 @@
     const q = hedef.sorular[at.idx];
     const secilen = Object.prototype.hasOwnProperty.call(at.cevaplar, at.idx) ? at.cevaplar[at.idx] : -1;
     const yanitSay = Object.keys(at.cevaplar).length;
-    const sureNot = hedef.sureDk ? ' · Süre: ' + hedef.sureDk + ' dk' : '';
+    const sureNot = hedef.sureDk
+      ? ' · <span id="eb-timer" data-baslangic="' + (at.baslangicMs || 0) + '" data-sure-dk="' + hedef.sureDk + '">' + String(hedef.sureDk).padStart(2, '0') + ':00</span>'
+      : '';
 
     const nav = '<div class="q-nav">' + hedef.sorular.map((_, i) => {
       let cls = i === at.idx ? 'cur' : '';
       if (Object.prototype.hasOwnProperty.call(at.cevaplar, i)) cls += ' ans';
       return '<button class="' + cls.trim() + '" data-eb="testGit" data-idx="' + i + '">' + (i + 1) + '</button>';
     }).join('') + '</div>';
+    const mevNot = hedef.tur === 'deneme' && hedef.mevzuatSayisi > 0
+      ? '<p class="muted" style="margin:6px 0 0"><small>Not: 73–80. sorular (' + hedef.mevzuatSayisi + ' Mevzuat sorusu) Aşama 3\'te eklenecektir; bu denemede ' + total + ' Eğitimin Temelleri sorusu değerlendirilir.</small></p>'
+      : '';
 
     const kaynakNot = kaynakEtiketi(q);
 
     let html = '<section class="koc"><div class="q-bar"><h3>' + esc(hedef.ad) + ' <small>(' + (at.idx + 1) + '/' + total + sureNot + ')</small></h3>' +
-      '<button class="ghost" data-eb="testKapat">Çık</button></div>' + nav +
+      '<button class="ghost" data-eb="testKapat">Çık</button></div>' + nav + mevNot +
       (kaynakNot ? '<p class="muted" style="margin:6px 0 0"><small>' + esc(kaynakNot) + '</small></p>' : '') +
       '<div class="koc-soru-metin">' + satirlar(q.soru, esc) + '</div><div class="mc-opts">';
 

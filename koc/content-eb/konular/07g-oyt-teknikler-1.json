@@ -721,6 +721,90 @@
       "cozum": [
         "Kitabın KT3 S11 anahtarına göre \"Bol yağış alan Karadeniz Bölgesi'nde gür ormanların görülmesinin nedeni nedir?\" sorusu cevabı kendi kökünde saklı kapalı uçlu bir soru olduğundan düşünmeye sevk etme bakımından beklenmez."
       ]
+    },
+    {
+      "id": "oyt7-kt-8",
+      "rol": "konuTesti",
+      "altKavram": "konusma-halkasi",
+      "soru": "Konuşma halkası tekniğini derste kullanan bir öğretmen aşağıdakilerden hangisini yaptırırsa bu teknikle uyuşmaz?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T5",
+        "soruNo": 7,
+        "basiliSayfa": 17,
+        "pdfSayfa": 15
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı (E); kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Sekiz veya on gönüllü öğrenci seçmesi",
+          "yanilgi": "gorus-konusma-karisikligi"
+        },
+        {
+          "metin": "Öğrencilerin birbirini görecek şekilde çember hâlinde oturması",
+          "yanilgi": "gorus-konusma-karisikligi"
+        },
+        {
+          "metin": "Hangi öğrencinin konuşacağını belirten bir nesnenin elden ele dolaştırılması",
+          "yanilgi": "gorus-konusma-karisikligi"
+        },
+        {
+          "metin": "Empati kazandırmak için \"Siz olsaydınız ne yapardınız?\" gibi sorular yöneltmesi",
+          "yanilgi": "gorus-konusma-karisikligi"
+        },
+        {
+          "metin": "İki zıt fikir arasında kartonlardaki görüşlerden birini seçtirip gerekçesiyle açıklatması"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Zıt fikir kartonları önünde toplanıp görüşünü gerekçelendirme uygulaması konuşma halkasına değil görüş geliştirme tekniğine aittir."
+      ]
+    },
+    {
+      "id": "oyt7-kt-9",
+      "rol": "konuTesti",
+      "altKavram": "bilissel-ciraklik",
+      "soru": "Öğrencilerine yöntem veya teknikleri kullanarak belirli beceriler kazandırmak isteyen bir öğretmen aşağıdaki eşleştirmelerden hangisini yaparsa amaca uygun olmaz?",
+      "kaynak": {
+        "kod": "SB",
+        "test": "ET-KK T4",
+        "soruNo": 8,
+        "basiliSayfa": 14,
+        "pdfSayfa": 12
+      },
+      "dogrulama": {
+        "durum": "kaynakCozumlu",
+        "not": "SB anahtarı iki bağımsız okumada aynı (E); kitap notlarıyla kör doğrulama tutarlı."
+      },
+      "secenekler": [
+        {
+          "metin": "Toplumsal konulara duyarlılık kazandırmak isterse – Örnek olay",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Ayrıntılı neden-sonuç ilişkisi kurdurmaya çalışırsa – Balık kılçığı",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Kısa sürede çok sayıda ilginç fikir ürettirmek isterse – Beyin fırtınası",
+          "yanilgi": "bf-degerlendirme-zamani"
+        },
+        {
+          "metin": "Yarım kalmış işe katkı sağlatıp tamamlatmak isterse – İstasyon",
+          "yanilgi": "oyun-teknik-karisikligi"
+        },
+        {
+          "metin": "Desteğin giderek azalmasıyla bir beceri kazandırmak isterse – Gösterip yaptırma"
+        }
+      ],
+      "dogru": 4,
+      "cozum": [
+        "Uzman desteğinin giderek azaltılmasıyla öğrencinin beceriyi bağımsız kazanmasını sağlayan teknik gösterip yaptırma değil bilişsel çıraklıktır."
+      ]
     }
   ]
 }

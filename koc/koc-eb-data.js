@@ -12673,6 +12673,48 @@ window.AGS_KOC_EB_DATA = {
           "cozum": [
             "Yeni bilginin var olan eski bilgilerle ilişkilendirilerek onları değiştirmesi ve yeniden yapılandırılmış yeni bir bütün oluşturması **uzun süreli bellek – eklemleme**dir."
           ]
+        },
+        {
+          "id": "op2-kt-6",
+          "rol": "konuTesti",
+          "altKavram": "bellek-destekleyiciler",
+          "soru": "Gelişim psikolojisi dersinde Freud'un dönemlerini öğrenmekte zorlanan Betül, dönem adlarını kartonlara yazarak evinin girişinden odasına kadar duvarlara asmıştır. Tekrar ederken bu duvarları gözünün önüne getirip kavramları kolayca hatırlamaktadır. Betül'ün kullandığı bellek destekleme yöntemi hangisidir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "Eğitimin Temelleri T3",
+            "soruNo": 10,
+            "basiliSayfa": 26,
+            "pdfSayfa": 24
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı (E: Loci) ve KITAP Öğrenme Psikolojisi basılı s. 481 (PDF 471) Loci/Yerleşim tanımıyla doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Akrostiş",
+              "yanilgi": "destekleyici-karisikligi"
+            },
+            {
+              "metin": "Askı sözcük",
+              "yanilgi": "destekleyici-karisikligi"
+            },
+            {
+              "metin": "Zincirleme",
+              "yanilgi": "destekleyici-karisikligi"
+            },
+            {
+              "metin": "Anahtar sözcük",
+              "yanilgi": "destekleyici-karisikligi"
+            },
+            {
+              "metin": "Loci"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Öğrenilen kavramları iyi bilinen bir mekân, güzergâh veya oda köşeleriyle eşleştirip zihinde canlandırarak hatırlama tekniği Loci (yerleşim/çivileme) yöntemidir."
+          ]
         }
       ]
     },
@@ -13121,6 +13163,48 @@ window.AGS_KOC_EB_DATA = {
           "cozum": [
             "Sunuş stratejisi genelden özele giden tümdengelimli bir yoldur: kavram öğretmen tarafından tanımlanır, ön örgütleyicilerle derse başlanır, dersin planlanmasına öğrenciler katılmaz.",
             "Öğrencilerin kendi kavram haritalarını hazırlaması öğrenci etkinliğine dayalı olduğu için sunuş stratejisinin tipik uygulaması sayılmaz."
+          ]
+        },
+        {
+          "id": "oyt1-kt-10",
+          "rol": "konuTesti",
+          "altKavram": "ogretim-ilkeleri",
+          "soru": "Eğitim-öğretim sürecinde açıklık (ayanilik) ilkesiyle ders işlemeye çalışan bir öğretmen aşağıdaki uygulamalardan hangisine derste daha çok yer verir?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T4",
+            "soruNo": 5,
+            "basiliSayfa": 13,
+            "pdfSayfa": 11
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı (C); kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencilerin hazırbulunuşluk düzeyini belirler.",
+              "yanilgi": "ilke-ciftleri-karisikligi"
+            },
+            {
+              "metin": "Ön koşul öğrenmelerini dikkate alır.",
+              "yanilgi": "ilke-ciftleri-karisikligi"
+            },
+            {
+              "metin": "Anlaşılır bir dil kullanmaya özen gösterir."
+            },
+            {
+              "metin": "Çocukların yaşadıkları çevreden örnekler verir.",
+              "yanilgi": "ilke-ciftleri-karisikligi"
+            },
+            {
+              "metin": "Konuyu işlerken zamanı etkili kullanmaya özen gösterir.",
+              "yanilgi": "ilke-ciftleri-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Açıklık (ayanilik) ilkesi, konuların sade, net ve anlaşılır bir dille açıklanmasını ve mümkün olduğunca çok duyuya hitap etmesini gerektirir."
           ]
         }
       ]
@@ -17502,6 +17586,90 @@ window.AGS_KOC_EB_DATA = {
           "dogru": 1,
           "cozum": [
             "Kitabın KT3 S11 anahtarına göre \"Bol yağış alan Karadeniz Bölgesi'nde gür ormanların görülmesinin nedeni nedir?\" sorusu cevabı kendi kökünde saklı kapalı uçlu bir soru olduğundan düşünmeye sevk etme bakımından beklenmez."
+          ]
+        },
+        {
+          "id": "oyt7-kt-8",
+          "rol": "konuTesti",
+          "altKavram": "konusma-halkasi",
+          "soru": "Konuşma halkası tekniğini derste kullanan bir öğretmen aşağıdakilerden hangisini yaptırırsa bu teknikle uyuşmaz?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T5",
+            "soruNo": 7,
+            "basiliSayfa": 17,
+            "pdfSayfa": 15
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı (E); kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Sekiz veya on gönüllü öğrenci seçmesi",
+              "yanilgi": "gorus-konusma-karisikligi"
+            },
+            {
+              "metin": "Öğrencilerin birbirini görecek şekilde çember hâlinde oturması",
+              "yanilgi": "gorus-konusma-karisikligi"
+            },
+            {
+              "metin": "Hangi öğrencinin konuşacağını belirten bir nesnenin elden ele dolaştırılması",
+              "yanilgi": "gorus-konusma-karisikligi"
+            },
+            {
+              "metin": "Empati kazandırmak için \"Siz olsaydınız ne yapardınız?\" gibi sorular yöneltmesi",
+              "yanilgi": "gorus-konusma-karisikligi"
+            },
+            {
+              "metin": "İki zıt fikir arasında kartonlardaki görüşlerden birini seçtirip gerekçesiyle açıklatması"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Zıt fikir kartonları önünde toplanıp görüşünü gerekçelendirme uygulaması konuşma halkasına değil görüş geliştirme tekniğine aittir."
+          ]
+        },
+        {
+          "id": "oyt7-kt-9",
+          "rol": "konuTesti",
+          "altKavram": "bilissel-ciraklik",
+          "soru": "Öğrencilerine yöntem veya teknikleri kullanarak belirli beceriler kazandırmak isteyen bir öğretmen aşağıdaki eşleştirmelerden hangisini yaparsa amaca uygun olmaz?",
+          "kaynak": {
+            "kod": "SB",
+            "test": "ET-KK T4",
+            "soruNo": 8,
+            "basiliSayfa": 14,
+            "pdfSayfa": 12
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "SB anahtarı iki bağımsız okumada aynı (E); kitap notlarıyla kör doğrulama tutarlı."
+          },
+          "secenekler": [
+            {
+              "metin": "Toplumsal konulara duyarlılık kazandırmak isterse – Örnek olay",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Ayrıntılı neden-sonuç ilişkisi kurdurmaya çalışırsa – Balık kılçığı",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Kısa sürede çok sayıda ilginç fikir ürettirmek isterse – Beyin fırtınası",
+              "yanilgi": "bf-degerlendirme-zamani"
+            },
+            {
+              "metin": "Yarım kalmış işe katkı sağlatıp tamamlatmak isterse – İstasyon",
+              "yanilgi": "oyun-teknik-karisikligi"
+            },
+            {
+              "metin": "Desteğin giderek azalmasıyla bir beceri kazandırmak isterse – Gösterip yaptırma"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Uzman desteğinin giderek azaltılmasıyla öğrencinin beceriyi bağımsız kazanmasını sağlayan teknik gösterip yaptırma değil bilişsel çıraklıktır."
           ]
         }
       ]
