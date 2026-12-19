@@ -30577,5 +30577,5144 @@ window.AGS_KOC_EB_DATA = {
       ]
     }
   ],
-  "denemeler": []
+  "denemeler": [
+    {
+      "id": "yargi-deneme-1",
+      "ad": "Yargı MEB-AGS Deneme 1",
+      "sureDk": 40,
+      "mevzuatSayisi": 8,
+      "kaynak": {
+        "kod": "DENEME",
+        "pdfSayfaAraligi": [
+          15,
+          34
+        ]
+      },
+      "sorular": [
+        {
+          "id": "dn1-q49",
+          "dersId": "egitimin-temelleri",
+          "soru": "Birinci boşluktaki bilim alanı insanda davranış değişikliğini sağlamak için kuram ve ilkeler geliştirirken, ikinci boşluktaki bilim alanı insan davranışlarını açıklamaya odaklanır. Bu cümledeki boşluklara sırasıyla hangi iki bilim dalı getirilmelidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 49,
+            "basiliSayfa": 10,
+            "pdfSayfa": 15
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 30) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim – Psikoloji"
+            },
+            {
+              "metin": "Psikoloji – Sosyoloji",
+              "yanilgiNotu": "İlk boşluk davranış değişikliği için kuram ve ilke üreten disiplini ister; bu alan psikoloji değil eğitim bilimidir."
+            },
+            {
+              "metin": "Sosyoloji – Psikoloji",
+              "yanilgiNotu": "Sosyoloji toplumu ve toplumsal ilişkileri inceler; davranış değişikliği için kuram ve ilke koyan eğitim biliminin yerine yazılamaz."
+            },
+            {
+              "metin": "Eğitim – Sosyoloji",
+              "yanilgiNotu": "İkinci boşluk toplum yapısını değil bireysel insan davranışlarını açıklayan psikoloji bilimini ifade eder."
+            },
+            {
+              "metin": "Sosyoloji – Eğitim",
+              "yanilgiNotu": "Her iki kavram da tanım sırasına ters ve yanlış bilim dalıyla eşleştirilmiştir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İnsanda istendik davranış değişikliğini gerçekleştirmek üzere kuram ve ilkeler ortaya koyan alan eğitim bilimidir. İnsan davranışlarını bilimsel olarak inceleyip açıklamaya çalışan disiplin ise psikolojidir.",
+            "Bu nedenle boşluklara sırasıyla eğitim ve psikoloji gelmelidir."
+          ]
+        },
+        {
+          "id": "dn1-q50",
+          "dersId": "gelisim-psikolojisi",
+          "konuId": "gp-ahlak-gelisimi",
+          "altKavram": "gelenek-oncesi",
+          "soru": "Kohlberg'in ahlak gelişimi kuramına göre bireylerin kuralların mutlak ve değişmez olmadığını fark etmeye, olayların birden çok yönü olabileceğini kavrayıp göreceli düşünmeye başladıkları ve büyüklerin koyduğu kurallara yalnızca kendi çıkarlarına ya da ihtiyaçlarına uygun düştüğünde uydukları aşama hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 50,
+            "basiliSayfa": 10,
+            "pdfSayfa": 15
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 30) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bağımlı ahlak anlayışı",
+              "yanilgi": "niyet-sonuc-karisikligi"
+            },
+            {
+              "metin": "Araçsal amaç aşaması"
+            },
+            {
+              "metin": "Kişilerarası uyum",
+              "yanilgi": "davranis-gerekce-hatasi"
+            },
+            {
+              "metin": "Toplumsal sistem aşaması",
+              "yanilgi": "davranis-gerekce-hatasi"
+            },
+            {
+              "metin": "Demokratik olarak kuralları kabul etme",
+              "yanilgi": "bes-alti-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kuralların mutlak olmadığını kavrama, göreceli düşünme ve otoritenin kurallarına yalnızca kendi çıkarına ve ihtiyacına uygun olduğunda uyma özellikleri Kohlberg'in gelenek öncesi düzeyindeki ikinci evreye, yani araçsal amaç aşamasına aittir."
+          ]
+        },
+        {
+          "id": "dn1-q52",
+          "dersId": "gelisim-psikolojisi",
+          "soru": "Bir konunun öğretilebilmesi için bireyin o konuyu öğrenmesine yetecek ön özelliklere sahip olması gerektiğini belirten ifade, öğrenme sürecine ilişkin hangi kavramı tanımlar?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 52,
+            "basiliSayfa": 11,
+            "pdfSayfa": 16
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 30) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hazırbulunuşluk"
+            },
+            {
+              "metin": "Güdüleme",
+              "yanilgiNotu": "Güdüleme öğrenmeye yönelik istek ve enerji oluşturmayı ifade eder; öğrenmek için gereken ön özelliklerin bütününü tanımlamaz."
+            },
+            {
+              "metin": "Gözlem",
+              "yanilgiNotu": "Gözlem çevredeki davranış ve durumları izleme yoludur; bireyin öğrenmeye elverişli ön yeterlik düzeyini karşılamaz."
+            },
+            {
+              "metin": "Algılama",
+              "yanilgiNotu": "Algılama duyusal verilerin anlamlandırılması sürecidir."
+            },
+            {
+              "metin": "Transfer",
+              "yanilgiNotu": "Transfer önceki öğrenmenin yeni bir öğrenmeyi etkilemesidir; tek başına ön özellik yeterliğini karşılamaz."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bireyin yeni bir konuyu öğrenebilmesi için olgunlaşma, ön bilgi, beceri ve istek bakımından gerekli özelliklere sahip olması hazırbulunuşluk kavramıyla açıklanır."
+          ]
+        },
+        {
+          "id": "dn1-q53",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-felsefi-akimlar-ve-egitim",
+          "altKavram": "idealizm",
+          "soru": "Mutlak gerçekliğin fiziksel değil ruhsal olduğunu, doğanın bu gerçeğin bir görüntüsünden ibaret bulunduğunu savunan; eğitimin amacını doğuştan gelen yeteneklerin farkındalığını geliştirip doğruyu aramaya yöneltmek olarak gören ve okulda geçmişin değerlerine yer verilmesini isteyen felsefi akım hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 53,
+            "basiliSayfa": 11,
+            "pdfSayfa": 16
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 30) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "İdealizm"
+            },
+            {
+              "metin": "Realizm",
+              "yanilgi": "idealizm-realizm-karisikligi"
+            },
+            {
+              "metin": "Naturalizm",
+              "yanilgi": "naturalizm-idealizm-karisikligi"
+            },
+            {
+              "metin": "Pragmatizm",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            },
+            {
+              "metin": "Varoluşçuluk",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Gerçekliğin özünü madde yerine ruh ve fikir dünyasında temellendiren, evrensel ve kalıcı değerlerin aktarılmasını önemseyen felsefi yaklaşım idealizmdir."
+          ]
+        },
+        {
+          "id": "dn1-q54",
+          "dersId": "egitimin-islevleri",
+          "konuId": "ei-toplumsal-ekonomik-siyasi",
+          "altKavram": "toplumsal-islev",
+          "siralamaSabit": true,
+          "soru": "I. Toplumsallaştırma\nII. Toplumun kültürel mirasını aktarma\nIII. Mevcut siyasal düzeni koruma\nIV. Toplumu kalkındırma\nV. Bireyi geliştirme\n\nVerilenlerden hangileri eğitim kurumlarının işlevleri arasındadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 54,
+            "basiliSayfa": 11,
+            "pdfSayfa": 16
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 30) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "bireysel-ekonomik-karisikligi"
+            },
+            {
+              "metin": "I, II ve IV",
+              "yanilgi": "toplumsal-siyasal-karisikligi"
+            },
+            {
+              "metin": "II, IV ve V",
+              "yanilgi": "toplumsal-siyasal-karisikligi"
+            },
+            {
+              "metin": "I, II, IV ve V",
+              "yanilgi": "toplumsal-siyasal-karisikligi"
+            },
+            {
+              "metin": "I, II, III, IV ve V"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Eğitim kurumları; bireyi toplumsallaştırma, kültürel mirası sonraki kuşaklara aktarma, mevcut siyasal düzeni koruma, toplumsal ve ekonomik kalkınmayı destekleme ile bireyin potansiyelini geliştirme işlevlerinin tamamını üstlenir."
+          ]
+        },
+        {
+          "id": "dn1-q55",
+          "dersId": "egitimin-islevleri",
+          "siralamaSabit": true,
+          "soru": "Sürdürülebilir kalkınma; ekonomik gelişme, çevrenin korunması ve sosyal eşitlik arasındaki dengeyi gözeterek bugünün gereksinimlerini gelecek kuşakların olanaklarını riske atmadan karşılamayı amaçlar. Bu anlayışa göre ekonomik büyüme sürerken doğal kaynaklar tükenmemeli, çevre zarar görmemeli ve sosyal adalet sağlanmalıdır.\n\nI. Ekonomik büyümenin sağlıklı biçimde sürdürülmesi ve kaynakların etkin kullanılması gerekir.\nII. Doğal kaynakların korunması, kirliliğin azaltılması ve biyolojik çeşitliliğin sürdürülmesi gerekir.\nIII. Henüz kullanılmayan yer altı fosil kaynaklarının tüketimine öncelik verilmelidir.\n\nBu açıklamaya göre verilen yargılardan hangileri doğrudur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 55,
+            "basiliSayfa": 11,
+            "pdfSayfa": 16
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 30) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I ve II"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgiNotu": "Fosil kaynak kullanımına öncelik verilmesi doğal kaynakların korunması ilkesiyle çelişir; ayrıca birinci öncül doğrudur."
+            },
+            {
+              "metin": "I ve III",
+              "yanilgiNotu": "Fosil kaynakların öncelikli tüketilmesi sürdürülebilirlikle bağdaşmaz; ikinci öncül ise metinle doğrudan uyumludur."
+            },
+            {
+              "metin": "Yalnız III",
+              "yanilgiNotu": "Üçüncü öncül yanlış, birinci ve ikinci öncüller doğrudur."
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgiNotu": "Üçüncü öncüldeki fosil kaynak vurgusu çevre koruma ve kaynakları tüketmeme ilkesine aykırıdır."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Metinde dengeli ekonomik büyüme ile kaynakların etkin kullanımı ve doğal kaynakların korunması birlikte vurgulanır; dolayısıyla birinci ve ikinci yargılar doğrudur.",
+            "Henüz kullanılmayan fosil kaynaklara öncelik verilmesi ise yenilenebilir kaynak ve çevre koruma yaklaşımına ters düştüğünden sürdürülebilir kalkınma anlayışıyla bağdaşmaz."
+          ]
+        },
+        {
+          "id": "dn1-q56",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+          "altKavram": "turk-egitim-tarihi-figurleri",
+          "soru": "Türk toplumuna uygun bir eğitim sisteminin kurulamamasından ve ezberci yöntemlerden yakınarak her dönemdeki maarif uygulamalarının eleştirilmesini buna bağlamıştır. Fransız eğitim sistemini örnek alıp merkeziyetçi bir yaklaşımla teşebbüs gücü yüksek, dinamik insan yetiştirmeyi savunmuş; yöneticilik döneminde idâdîleri sultânîlere dönüştürerek bu okullarda felsefe ve iktisat derslerini başlatmıştır. Tanıtılan Türk eğitimci kimdir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 56,
+            "basiliSayfa": 12,
+            "pdfSayfa": 17
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 30) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Prens Sabahattin",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "Emrullah Efendi"
+            },
+            {
+              "metin": "Ziya Gökalp",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "İsmail Hakkı Baltacıoğlu",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "Mustafa Necati",
+              "yanilgi": "turk-egitimci-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Fransız eğitim modelinden esinlenen merkeziyetçi reform anlayışı ve idâdîlerin sultânîlere çevrilip müfredata felsefe ile iktisat derslerinin eklenmesi Emrullah Efendi'nin görüş ve uygulamalarını yansıtır."
+          ]
+        },
+        {
+          "id": "dn1-q57",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Ekonomik olanakları yetersiz başarılı öğrencilerin en üst kademelere dek öğrenim görebilmeleri için parasız yatılılık, burs, kredi ve benzeri desteklerin sağlanması ile özel eğitime ve korunmaya muhtaç çocukların yetiştirilmesi amacıyla özel önlemler alınması, 1739 sayılı Millî Eğitim Temel Kanunu'ndaki hangi temel ilkeyle ilgilidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 57,
+            "basiliSayfa": 12,
+            "pdfSayfa": 17
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 31) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Genellik ve Eşitlik",
+              "yanilgiNotu": "Genellik ve eşitlik dil, din, cinsiyet gibi ayrım gözetmeden kurumların herkese açık olmasını ifade eder; burs ve özel önlemlerle destek sağlama ilkesi değildir."
+            },
+            {
+              "metin": "Eğitim Hakkı",
+              "yanilgiNotu": "Eğitim hakkı ilköğretimin her vatandaşın hakkı olduğunu ve sonraki kademelerden yetenek ölçüsünde yararlanılacağını belirtir."
+            },
+            {
+              "metin": "Fırsat ve İmkân Eşitliği"
+            },
+            {
+              "metin": "Ferdin ve Toplumun İhtiyaçları",
+              "yanilgiNotu": "Bu ilke eğitimin bireyin ve toplumun gereksinimlerine göre düzenlenmesini konu alır."
+            },
+            {
+              "metin": "Planlılık",
+              "yanilgiNotu": "Planlılık eğitim hizmetlerinin ekonomik ve toplumsal kalkınma hedefleriyle uyumlu biçimde planlanmasını anlatır."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu'nun 8. maddesi gereği maddi olanakları sınırlı başarılı öğrencilere burs, kredi ve parasız yatılılık verilmesi ile özel eğitime ve korunmaya muhtaç çocuklar için özel tedbirler alınması fırsat ve imkân eşitliği ilkesinin kapsamındadır."
+          ]
+        },
+        {
+          "id": "dn1-q58",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'ne göre Türk Millî Eğitim Sisteminin bakanlık teşkilatı hakkında verilen bilgilerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 58,
+            "basiliSayfa": 12,
+            "pdfSayfa": 17
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 31) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bakan ve her kademedeki yöneticiler, sınırlarını açıkça göstermek ve yazılı olmak koşuluyla yetkilerinin bir bölümünü alt kademelere devredebilir.",
+              "yanilgiNotu": "Bu hüküm 1 sayılı CBK madde 506/1'e uygun doğru bir bilgidir."
+            },
+            {
+              "metin": "Bakanlıklarda sayısı on beşi geçmemek üzere Bakan Müşaviri görevlendirilebilir.",
+              "yanilgiNotu": "Bu hüküm 1 sayılı CBK madde 505/1'e uygun doğru bir bilgidir."
+            },
+            {
+              "metin": "Bakan, bakanlık teşkilatının en üst amiri olup icraatından ve emri altındakilerin iş ve işlemlerinden sorumludur.",
+              "yanilgiNotu": "Bu hüküm 1 sayılı CBK madde 503/1'e uygun doğru bir bilgidir."
+            },
+            {
+              "metin": "Bakan yardımcıları bakan adına hizmetleri mevzuata, kalkınma planlarına, yıllık programlara, stratejik plan ve performans hedeflerine uygun biçimde düzenleyip yürütür.",
+              "yanilgiNotu": "Bu hüküm 1 sayılı CBK madde 504/1'e uygun doğru bir bilgidir."
+            },
+            {
+              "metin": "Bakan yardımcıları bakanlık kuruluşlarının tamamına gereken emirleri verme ve bunların uygulanmasını gözetme yetkisine sahiptir."
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "1 sayılı Cumhurbaşkanlığı Kararnamesi'ne göre bakan yardımcıları bakanlık kuruluşlarına emir verme ve uygulamayı gözetme yetkisini Teftiş Kurulu hariç kullanabilir; bu nedenle bakanlık kuruluşlarının tamamına emir verebilecekleri yönündeki ifade yanlıştır."
+          ]
+        },
+        {
+          "id": "dn1-q59",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Türk Millî Eğitim Sistemi kapsamında bakanlıklarda istihdam edilebilecek Bakan Müşaviri sayısı en fazla kaç olabilir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 59,
+            "basiliSayfa": 12,
+            "pdfSayfa": 17
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 31) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Beş",
+              "yanilgiNotu": "1 sayılı CBK madde 505/1'de belirlenen üst sınır beş değildir."
+            },
+            {
+              "metin": "Yedi",
+              "yanilgiNotu": "Mevzuatta öngörülen en fazla Bakan Müşaviri sayısı yedi değildir."
+            },
+            {
+              "metin": "On",
+              "yanilgiNotu": "Bakan Müşaviri kontenjanı on ile sınırlanmamıştır."
+            },
+            {
+              "metin": "On beş"
+            },
+            {
+              "metin": "Yirmi",
+              "yanilgiNotu": "Yirmi sayısı mevzuattaki yasal üst sınırın üzerindedir."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'nin 505. maddesine göre bakanlıklarda sayısı on beşi geçmemek üzere Bakan Müşaviri istihdam edilebilir."
+          ]
+        },
+        {
+          "id": "dn1-q60",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Türk Millî Eğitim Sistemi kaç temel bölümden (yapıdan) oluşur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 60,
+            "basiliSayfa": 12,
+            "pdfSayfa": 17
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 31) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "5",
+              "yanilgiNotu": "Örgün eğitim kademeleriyle sistemin ana bölüm sayısı karıştırılmamalıdır."
+            },
+            {
+              "metin": "4",
+              "yanilgiNotu": "1739 sayılı Kanun'da sistem dört ana bölüm olarak tanımlanmamıştır."
+            },
+            {
+              "metin": "3",
+              "yanilgiNotu": "Sistem üç değil örgün ve yaygın olmak üzere iki ana bölümden meydana gelir."
+            },
+            {
+              "metin": "2"
+            },
+            {
+              "metin": "1",
+              "yanilgiNotu": "Yaygın eğitim de ayrı bir ana bölüm olarak yer aldığından tek bölüm değildir."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu'nun 18. maddesine göre Türk Millî Eğitim Sistemi, örgün eğitim ve yaygın eğitim olmak üzere iki ana bölümden oluşur."
+          ]
+        },
+        {
+          "id": "dn1-q61",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Türkiye Yüzyılı Maarif Modeli'nde hedeflenen öğrenci profili nasıl adlandırılmaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 61,
+            "basiliSayfa": 13,
+            "pdfSayfa": 18
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 31) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yetkin ve erdemli insan"
+            },
+            {
+              "metin": "İnanan ve inandıran insan",
+              "yanilgiNotu": "Modelde öğrenci profili bu ifade ile tanımlanmamaktadır."
+            },
+            {
+              "metin": "Bilge ve cesur insan",
+              "yanilgiNotu": "Modelin resmî öğrenci profili tanımı bu kalıp değildir."
+            },
+            {
+              "metin": "Kendini gerçekleştiren ve onurlandıran insan",
+              "yanilgiNotu": "Modelin temel öğrenci profili ifadesi bundan farklıdır."
+            },
+            {
+              "metin": "Saygın ve saygılı insan",
+              "yanilgiNotu": "Saygı bir değer olmakla birlikte modeldeki profil başlığı bu değildir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli'nde temel öğrenci profili yetkin ve erdemli insan olarak ifade edilir."
+          ]
+        },
+        {
+          "id": "dn1-q62",
+          "dersId": "turk-milli-egitim-sistemi",
+          "siralamaSabit": true,
+          "soru": "I. Teolojik Bütünlük\nII. Ontolojik Bütünlük\nIII. Zamansal Bütünlük\nIV. Aksiyolojik Olgunluk\n\nVerilenlerden hangileri Türkiye Yüzyılı Maarif Modeli'nin 'Modelin Temel Yaklaşımı' başlığı altında yer alır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 62,
+            "basiliSayfa": 13,
+            "pdfSayfa": 18
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 31) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "III ve IV",
+              "yanilgiNotu": "Ontolojik bütünlük de modelin temel yaklaşımı içindedir."
+            },
+            {
+              "metin": "I ve III",
+              "yanilgiNotu": "Teolojik bütünlük başlığı modelde sayılmamıştır; ontolojik bütünlük ve aksiyolojik olgunluk eksiktir."
+            },
+            {
+              "metin": "I, II ve IV",
+              "yanilgiNotu": "Teolojik bütünlük modelin temel yaklaşım unsurlarından biri değildir."
+            },
+            {
+              "metin": "II, III ve IV"
+            },
+            {
+              "metin": "I, II, III ve IV",
+              "yanilgiNotu": "Modelde teolojik bütünlük yerine epistemolojik bütünlük yer alır."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli'nin temel yaklaşımında zamansal bütünlük, ontolojik bütünlük, epistemolojik bütünlük ve aksiyolojik olgunluk sayılmıştır; teolojik bütünlük bu kapsamda yer almaz."
+          ]
+        },
+        {
+          "id": "dn1-q63",
+          "dersId": "turk-milli-egitim-sistemi",
+          "siralamaSabit": true,
+          "soru": "I. Karar Verme Becerisi\nII. Anlama Becerisi\nIII. Problem Çözme Becerisi\nIV. Eleştirel Düşünme Becerisi\n\nVerilenlerden hangileri Türkiye Yüzyılı Maarif Modeli'nde 'Üst Düzey Düşünme Becerileri' arasında sayılmıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 63,
+            "basiliSayfa": 13,
+            "pdfSayfa": 18
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 31) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I ve II",
+              "yanilgiNotu": "Anlama becerisi üst düzey düşünme becerileri listesinde yer almaz; problem çözme ve eleştirel düşünme ise eksiktir."
+            },
+            {
+              "metin": "I ve III",
+              "yanilgiNotu": "Eleştirel düşünme becerisi de üst düzey düşünme becerileri arasındadır."
+            },
+            {
+              "metin": "I, III ve IV"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgiNotu": "Anlama becerisi bu grupta sayılmamıştır; eleştirel düşünme becerisi dışarıda bırakılmıştır."
+            },
+            {
+              "metin": "I, II, III ve IV",
+              "yanilgiNotu": "Anlama becerisi modelde üst düzey düşünme becerisi olarak sınıflandırılmamıştır."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli'nde karar verme, problem çözme ve eleştirel düşünme becerileri üst düzey düşünme becerileri içinde yer alırken anlama becerisi bu grupta sayılmamıştır."
+          ]
+        },
+        {
+          "id": "dn1-q64",
+          "dersId": "turk-milli-egitim-sistemi",
+          "siralamaSabit": true,
+          "soru": "I. Benlik Eğilimleri\nII. Sosyal Eğilimler\nIII. Entelektüel Eğilimler\nIV. Sanatsal/Sportif Eğilimler\n\nVerilenlerden hangileri Türkiye Yüzyılı Maarif Modeli'nde ele alınan 'Eğilimler' arasındadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 64,
+            "basiliSayfa": 13,
+            "pdfSayfa": 18
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 31) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I ve II",
+              "yanilgiNotu": "Entelektüel eğilimler de modelin eğilim başlıkları arasındadır."
+            },
+            {
+              "metin": "I ve III",
+              "yanilgiNotu": "Sosyal eğilimler de modelde yer alan üç temel eğilimden biridir."
+            },
+            {
+              "metin": "I, III ve IV",
+              "yanilgiNotu": "Sanatsal/sportif eğilimler ayrı bir kategori değildir; sosyal eğilimler eksiktir."
+            },
+            {
+              "metin": "I, II ve III"
+            },
+            {
+              "metin": "I, II, III ve IV",
+              "yanilgiNotu": "Modelde sanatsal/sportif eğilimler şeklinde dördüncü bir başlık yer almamaktadır."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli'nde eğilimler üç başlıkta toplanır: benlik eğilimleri, sosyal eğilimler ve entelektüel eğilimler. Sanatsal/sportif eğilimler bu sınıflamada bulunmaz."
+          ]
+        },
+        {
+          "id": "dn1-q65",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+          "altKavram": "ogretmenlik-meslek-etigi",
+          "soru": "Bir öğretmen kaynaştırma uygulamasına alınan öğrencilerine ait kişisel bilgileri özel bir kurumla paylaşmıştır. Bu öğretmen hangi etik ilkeyi ihlal etmiştir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 65,
+            "basiliSayfa": 13,
+            "pdfSayfa": 18
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 32) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Dürüstlük",
+              "yanilgi": "ogretmen-etik-karisikligi"
+            },
+            {
+              "metin": "Gizlilik"
+            },
+            {
+              "metin": "Sorumluluk",
+              "yanilgi": "ogretmen-etik-karisikligi"
+            },
+            {
+              "metin": "Profesyonellik",
+              "yanilgi": "meslek-ilke-karisikligi"
+            },
+            {
+              "metin": "Uzmanlık",
+              "yanilgi": "meslek-ilke-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Öğrencilere ait kişisel ve hassas bilgilerin yetkisiz kişi veya özel kurumlarla paylaşılmaması gizlilik ilkesinin gereğidir; bu durum hem öğretmenlik meslek etiği hem de kişisel verilerin korunması bakımından gizlilik ihlali oluşturur."
+          ]
+        },
+        {
+          "id": "dn1-q66",
+          "dersId": "egitimin-temelleri",
+          "soru": "Sunulan beş öğretmen ifadesinden hangisi kullandığı iletişim dili bakımından diğer dördünden ayrılır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 66,
+            "basiliSayfa": 14,
+            "pdfSayfa": 19
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 32) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bazen şaka yaparken ben üzülüyorum; benim için daha dikkatli olman önemli.",
+              "yanilgiNotu": "Bu cümle kişisel duygu ve ihtiyacı suçlamadan aktaran bir ben dili örneğidir."
+            },
+            {
+              "metin": "Okuldaki gürültü beni gerçekten yoruyor; bazen öğretmenler odasında dinlenmeye gereksinim duyuyorum.",
+              "yanilgiNotu": "Bu cümle konuşanın kendi duygu ve ihtiyacını ifade eden ben dili örneğidir."
+            },
+            {
+              "metin": "Grup çalışmasında daha fazla destek olursan herkesin katkı vermesinin daha iyi olacağını düşünüyorum.",
+              "yanilgiNotu": "Bu cümle suçlama yerine kişisel düşünceyi paylaşan yapıcı bir ben dili ifadesidir."
+            },
+            {
+              "metin": "Sınavın olduğunu bildiğin hâlde nasıl çalışmadan gelebildin, oysa seni defalarca uyardım."
+            },
+            {
+              "metin": "Ödevini unuttuğunu fark ettim; hep birlikte çalışmak istediğim için bu beni endişelendirdi.",
+              "yanilgiNotu": "Bu cümle gözlem ve kişisel duyguyu paylaşan bir ben dili örneğidir."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Dört ifadede öğretmen kendi duygu, düşünce veya ihtiyacını suçlayıcı olmadan ben diliyle aktarmaktadır. Sınavın olduğunu bile bile çalışmadan gelmeyi sorgulayan ve sürekli uyardığını vurgulayan ifade ise karşı tarafı suçlayıp savunmaya iten sen dili örneği olduğu için diğerlerinden ayrılır."
+          ]
+        },
+        {
+          "id": "dn1-q67",
+          "dersId": "egitimin-temelleri",
+          "soru": "Öğrenciler birbirine benzese de bireysel farklılıklara sahiptir ve öğretmen eğitim ortamında bu çeşitliliği gözetmelidir. Verilen öğretmen davranışlarından hangisi bu anlayışa uygun değildir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 67,
+            "basiliSayfa": 14,
+            "pdfSayfa": 19
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 32) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Sınıf düzenini öğrencilerin dezavantaj durumuna göre oluşturmak"
+            },
+            {
+              "metin": "Okul kulüplerini öğrencilerin ilgi ve yeteneklerine göre yapılandırmak",
+              "yanilgiNotu": "İlgi ve yetenekleri dikkate almak bireysel farklılıklara duyarlı, kapsayıcı bir davranıştır."
+            },
+            {
+              "metin": "Problem çözerken her öğrenciye bireysel öğrenme hızı ve becerisine uygun süre vermek",
+              "yanilgiNotu": "Bireysel öğrenme becerisine göre süre tanımak farklılıklara uygun bir yaklaşımdır."
+            },
+            {
+              "metin": "Öğrencilerin kendilerine dair olumlu algı geliştirmelerini desteklemek",
+              "yanilgiNotu": "Olumlu benlik algısını desteklemek kapsayıcı sınıf ortamının bir gereğidir."
+            },
+            {
+              "metin": "Derslerde öğrencilerin bireysel öğrenme biçimlerine uygun yöntemler seçmek",
+              "yanilgiNotu": "Yöntem çeşitliliği sağlamak bireysel farklılıkları gözetmeye yöneliktir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Öğrenme özellikleri, ilgi ve yetenekler yerine öğrencilerin dezavantaj durumuna göre sınıf düzeni oluşturmak etiketlemeye ve ayrımcılığa yol açabileceğinden bireysel farklılıkları gözeten kapsayıcı eğitim anlayışıyla örtüşmez."
+          ]
+        },
+        {
+          "id": "dn1-q68",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+          "altKavram": "mesleki-etik-ilkeler",
+          "soru": "Öğretmenin not, ilgi, görev ve ödevleri hangi ölçüt ve mekanizmalara göre dağıttığını şeffaf biçimde açıklayabilmesi hangi etik ilke ile doğrudan ilişkilidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 68,
+            "basiliSayfa": 14,
+            "pdfSayfa": 19
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 32) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Dağıtımcı adalet",
+              "yanilgi": "meslek-ilke-karisikligi"
+            },
+            {
+              "metin": "Eşitlik",
+              "yanilgi": "esitlik-tarafsizlik-karisikligi"
+            },
+            {
+              "metin": "Etkileşimsel adalet",
+              "yanilgi": "meslek-ilke-karisikligi"
+            },
+            {
+              "metin": "Mesleğe yaraşırlık",
+              "yanilgi": "ogretmen-etik-karisikligi"
+            },
+            {
+              "metin": "Süreç adaleti"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Dağıtım kararlarının hangi kurallar ve mekanizmalar üzerinden alındığının açıklanabilmesi ve bu karar alma süreçlerinin öğrencilerce adil algılanması süreç adaleti ilkesini ifade eder."
+          ]
+        },
+        {
+          "id": "dn1-q69",
+          "dersId": "egitimin-temelleri",
+          "soru": "Okula yeni atanan bir müdür, öğrenciler ile öğretmenler arasındaki iletişimi ve iş birliğini güçlendirmeyi; ayrıca öğrencilerin okul dışında da birbirleriyle ve öğretmenleriyle kolayca iletişim kurup projeler üzerinde birlikte çalışabilmelerini istemektedir. Bu amaçla öncelikli olarak hangi teknolojiden yararlanmalıdır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 69,
+            "basiliSayfa": 14,
+            "pdfSayfa": 19
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 32) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Sosyal ağlar"
+            },
+            {
+              "metin": "Veri ağları",
+              "yanilgiNotu": "Veri ağları teknik iletim altyapısıdır; doğrudan etkileşimli iş birliği ve iletişim ortamı sunma odağını karşılamaz."
+            },
+            {
+              "metin": "Nesnelerin imalatı",
+              "yanilgiNotu": "İletişim ve iş birliği platformlarıyla ilgisiz bir çeldiricidir."
+            },
+            {
+              "metin": "Yapay zekâ",
+              "yanilgiNotu": "Yapay zekâ kişiselleştirme ve analizde kullanılır; okul dışı çok yönlü iletişim ve iş birliğinin öncelikli aracı değildir."
+            },
+            {
+              "metin": "İleri teknoloji",
+              "yanilgiNotu": "İleri teknoloji genel bir şemsiye kavram olup belirtilen iletişim ihtiyacını spesifik olarak karşılamaz."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Öğretmen ve öğrencilerin okul içinde ve dışında iletişim kurmasını, içerik paylaşmasını ve proje çalışmalarında iş birliği yapmasını doğrudan destekleyen araçlar sosyal ağlardır."
+          ]
+        },
+        {
+          "id": "dn1-q70",
+          "dersId": "egitimin-temelleri",
+          "soru": "Eğitimi daha etkileşimli, iş birlikçi ve erişilebilir kılan; öğrenciler için öğrenmeyi dinamik ve ilgi çekici hâle getirirken öğretmenlerin de daha yakın etkileşim kurup dersi verimli yürütmesine ve öğrenme sürecini kişiselleştirmesine imkân tanıyan araçlar hangileridir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 70,
+            "basiliSayfa": 15,
+            "pdfSayfa": 20
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 32) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Web 1.0 uygulamaları",
+              "yanilgiNotu": "Web 1.0 tek yönlü ve statik içerik sunar; etkileşim ve iş birliğini desteklemez."
+            },
+            {
+              "metin": "Web 2.0 uygulamaları"
+            },
+            {
+              "metin": "Web 3.0 uygulamaları",
+              "yanilgiNotu": "Web 3.0 anlamsal web ve yapay zekâ tabanlı kişiselleştirmeyle öne çıkar; kitap çözümünde etkileşimli iş birliği dönemi olarak Web 2.0 esas alınmıştır."
+            },
+            {
+              "metin": "Web 4.0 uygulamaları",
+              "yanilgiNotu": "Web 4.0 nesnelerin birbirine bağlandığı akıllı ve otonom etkileşim evresi olarak anılır."
+            },
+            {
+              "metin": "Web 5.0 uygulamaları",
+              "yanilgiNotu": "Web 5.0 duygusal etkileşim ve merkeziyetsiz gelecek öngörülerini kapsar."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kullanıcıların içerik üretip paylaşabildiği, aktif katılım sağladığı dinamik, etkileşimli ve iş birlikçi platformlar internetin ikinci evresi olan Web 2.0 uygulamalarını tanımlar."
+          ]
+        },
+        {
+          "id": "dn1-q71",
+          "dersId": "egitimin-temelleri",
+          "soru": "İletişimde mesajı gönderen kişi kaynak, alan kişi ise hedeftir. Verilen durumlardan hangisi mesajın doğru iletilmesine katkı sağlar?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 71,
+            "basiliSayfa": 15,
+            "pdfSayfa": 20
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 32) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hedefin dikkat süresi ve gereksinimlerinin gözetilmesi"
+            },
+            {
+              "metin": "Kaynağın sık sık yabancı sözcük ya da sözlüklere başvurması",
+              "yanilgiNotu": "Yabancı ve anlaşılmayan ifadeler mesajın çözülmesini zorlaştırarak iletişim engeli yaratır."
+            },
+            {
+              "metin": "Kaynağın çok hızlı konuşması ve ifadeleri hızla sıralaması",
+              "yanilgiNotu": "Aşırı konuşma hızı hedefin mesajı algılamasını ve anlamlandırmasını güçleştirir."
+            },
+            {
+              "metin": "İlgisiz ve önemsiz konuların gündeme getirilmesi",
+              "yanilgiNotu": "Konu dışı unsurlar dikkati dağıtır ve ana mesajın iletimini bozar."
+            },
+            {
+              "metin": "Hedefin iletişimde sözcük sayısını artırmaya odaklanması",
+              "yanilgiNotu": "Gereksiz sözcük artışı mesajı sadeleştirmek yerine anlam karmaşasına yol açar."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Etkili bir iletişimde mesajın hedefe doğru ulaşabilmesi için hedefin dikkat süresi, hazırbulunuşluk düzeyi ve gereksinimleri dikkate alınmalıdır."
+          ]
+        },
+        {
+          "id": "dn1-q72",
+          "dersId": "egitimin-temelleri",
+          "soru": "Verilenlerden hangisi çevrim içi eğitimin yararlarından biri değildir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 1",
+            "soruNo": 72,
+            "basiliSayfa": 15,
+            "pdfSayfa": 20
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 1 çözüm sayfası (PDF 33) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Örgün eğitime katılamayanlara alternatif sunması",
+              "yanilgiNotu": "Erişim esnekliği sağlaması çevrim içi eğitimin başlıca yararlarındandır."
+            },
+            {
+              "metin": "Daha geniş bilgi kaynaklarına ulaşım olanağı vermesi",
+              "yanilgiNotu": "Bilgiye erişim çeşitliliğini artırması çevrim içi eğitimin avantajlarındandır."
+            },
+            {
+              "metin": "Birden çok duyu organına hitap eden içerik seçenekleri sunması",
+              "yanilgiNotu": "Çoklu ortam desteğiyle farklı duyulara hitap etmesi bir yarar olarak kabul edilir."
+            },
+            {
+              "metin": "Bilgiye daha hızlı erişim imkânı sağlaması",
+              "yanilgiNotu": "Zaman ve hız açısından kolaylık sağlaması çevrim içi eğitimin avantajları arasındadır."
+            },
+            {
+              "metin": "Pedagojik sorunların çevrim içi ortama yansıması"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Örgün eğitime erişemeyenlere alternatif olması, geniş ve hızlı bilgi erişimi sunması ile birden fazla duyu organına hitap eden materyaller barındırması çevrim içi eğitimin yararlarındandır; pedagojik sorunların çevrim içi ortama taşınması ise bir yarar değil sınırlılıktır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yargi-deneme-2",
+      "ad": "Yargı MEB-AGS Deneme 2",
+      "sureDk": 40,
+      "mevzuatSayisi": 8,
+      "kaynak": {
+        "kod": "DENEME",
+        "pdfSayfaAraligi": [
+          45,
+          64
+        ]
+      },
+      "sorular": [
+        {
+          "id": "dn2-q49",
+          "dersId": "ogrenme-psikolojisi",
+          "soru": "Bazı organizmalar kimi davranışları daha kolay bir şekilde öğrenip ortaya koyabilirken bazı organizmalar için bu davranışları öğrenmek imkânsız olabilir.\nBu açıklama öğrenmeyi etkileyen aşağıdaki etkenlerden hangisiyle ilgilidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 49,
+            "basiliSayfa": 40,
+            "pdfSayfa": 45
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 59) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hazırbulunuşluk",
+              "yanilgiNotu": "Bireyin fiziksel, zihinsel ve duygusal olarak öğrenmeye hazır olma durumunu türler arası biyolojik sınırlılıkla karıştırma."
+            },
+            {
+              "metin": "Zekâ",
+              "yanilgiNotu": "Bireysel öğrenme kapasitesini etkileyen zekâyı türün genetik öğrenme sınırlarıyla karıştırma."
+            },
+            {
+              "metin": "Olgunlaşma",
+              "yanilgiNotu": "Tür içi biyolojik gelişim sürecini organizmanın türüne özgü öğrenme yatkınlığıyla karıştırma."
+            },
+            {
+              "metin": "Dikkat",
+              "yanilgiNotu": "Öğrenme sırasındaki odaklanmayı biyolojik ve genetik öğrenme sınırlarıyla karıştırma."
+            },
+            {
+              "metin": "Türe özgü hazır oluş"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Türe özgü hazır oluş, organizmaların biyolojik yapılarının ve genetik özelliklerinin belirli davranışları öğrenme yeteneğini kolaylaştırdığı veya sınırlandırdığı faktördür.",
+            "Bu nedenle bir tür için kolaylıkla öğrenilen davranışların başka bir tür için imkânsız olması türe özgü hazır oluş ile açıklanır."
+          ]
+        },
+        {
+          "id": "dn2-q50",
+          "dersId": "egitimin-temelleri",
+          "konuId": "et-temel-kavramlar-ve-turler",
+          "altKavram": "formal-egitim",
+          "soru": "(I) Özel gereksinimli Metin, Özel Eğitim Uygulama Okuluna kayıtlıdır. (II) Metin hafta sonu Halk Eğitim Merkezinde okuma yazma kursuna katılmaktadır. (III) Akşamları Metin babası ile puzzle etkinliği yaparak bilişsel gelişimini desteklemektedir.\nMetin’in almış olduğu eğitim türleri aşağıdakilerin hangisinde doğru verilmiştir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 50,
+            "basiliSayfa": 40,
+            "pdfSayfa": 45
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 59) ile doğrulandı. Kaynakta beşinci seçenekte 'İnormal' dizgi hatası vardır."
+          },
+          "secenekler": [
+            {
+              "metin": "Formal örgün - formal örgün - formal örgün",
+              "yanilgi": "orgun-yaygin-karisikligi"
+            },
+            {
+              "metin": "Formal örgün - formal örgün - informal örgün",
+              "yanilgi": "orgun-yaygin-karisikligi"
+            },
+            {
+              "metin": "İnformal örgün - formal yaygın - formal yaygın",
+              "yanilgi": "mekan-tuzagi"
+            },
+            {
+              "metin": "Formal örgün - formal yaygın - informal"
+            },
+            {
+              "metin": "İnormal örgün - formal örgün - formal örgün",
+              "yanilgi": "mekan-tuzagi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Özel Eğitim Uygulama Okulu kademeli, planlı ve düzenli okul sistemi içinde yer aldığı için formal örgün eğitimdir.",
+            "Halk Eğitim Merkezindeki okuma yazma kursu okul dışındaki planlı ve ihtiyaca yönelik eğitim olduğu için formal yaygın eğitimdir; akşam evde babayla yapılan puzzle etkinliği ise günlük yaşam içinde kendiliğinden gerçekleştiğinden informal eğitimdir.",
+            "Doğru sıralama formal örgün - formal yaygın - informal şeklindedir."
+          ]
+        },
+        {
+          "id": "dn2-q51",
+          "dersId": "gelisim-psikolojisi",
+          "konuId": "gp-ahlak-gelisimi",
+          "altKavram": "gelenek-oncesi",
+          "soru": "Ali arkadaşıyla kavgaya tutuşur ve ona yumruk atar. Akşam babası, “Aferin oğluma, dayak yememiş, dayak atmış” der. Verilen örnek Kohlberg’in ahlak kuramına göre hangi dönem ile açıklanabilir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 51,
+            "basiliSayfa": 40,
+            "pdfSayfa": 45
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 59) ile doğrulandı. Örnekte çocuğun kendi gerekçesi yerine babanın tepkisi verilmiş olması kurgusal açıdan tartışmalıdır."
+          },
+          "secenekler": [
+            {
+              "metin": "Ceza ve itaat eğilimi"
+            },
+            {
+              "metin": "Araçsal ilişkiler eğilimi",
+              "yanilgi": "davranis-gerekce-hatasi"
+            },
+            {
+              "metin": "Kişilerarası uyum eğilimi",
+              "yanilgi": "davranis-gerekce-hatasi"
+            },
+            {
+              "metin": "Sosyal sözleşme eğilimi",
+              "yanilgi": "bes-alti-karisikligi"
+            },
+            {
+              "metin": "Evrensel ahlak eğilimi",
+              "yanilgi": "bes-alti-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Kohlberg’in ahlak kuramındaki ceza ve itaat eğiliminde kurallar başkaları tarafından konur; birey otoriteye uyar, cezalandırılmaktan kaçınır ve olayları dış görünüşü ile ortaya çıkan zararın büyüklüğüne göre değerlendirir.",
+            "Kaynak çözüme göre verilen örnek ceza ve itaat eğilimi ile açıklanır."
+          ]
+        },
+        {
+          "id": "dn2-q52",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-yapilandirmaci-modeller",
+          "altKavram": "yapilandirmacilik-ilkeleri",
+          "soru": "I. Öğrenme duygusaldır, zihin ve duygu birbiriyle ilişkilidir.\nII. Öğrencilerin ne öğrendiği değil nasıl öğrendiği önemlidir.\nIII. Program tümdengelim yoluyla ana kavramlar etrafında gelişir.\nIV. Öğrencinin önceki yaşantıları öğrenmede temel oluşturur.\nV. Öğrenme deneysel, subjektif ve bireyseldir.\nYukarıda özellikleri verilen kuram ya da model aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 52,
+            "basiliSayfa": 41,
+            "pdfSayfa": 46
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 60) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Buluş",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "Yapılandırmacılık"
+            },
+            {
+              "metin": "Aktif öğrenme",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            },
+            {
+              "metin": "5E Model",
+              "yanilgi": "yapilandirmaci-5e-karisikligi"
+            },
+            {
+              "metin": "Çoklu zeka",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Yapılandırmacılık, öğrencilerin hazır bilgiyi olduğu gibi almak yerine kendi bilgilerini kendilerinin yapılandırması gerektiği görüşünü temel alır.",
+            "Öğrencinin önceki yaşantılarının temel oluşturması, programın tümdengelim yoluyla ana kavramlar etrafında gelişmesi ve öğrenmenin deneysel, subjektif ve bireysel olması yapılandırmacılığın özellikleridir; aktif öğrenmedeki öz denetim, öz yeterlilik ve öğrenme sorumluluğu vurgusuna öncüllerde yer verilmemiştir."
+          ]
+        },
+        {
+          "id": "dn2-q53",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-felsefi-akimlar-ve-egitim",
+          "altKavram": "naturalizm",
+          "soru": "İbn-i Tufeyl’in yazmış olduğu “Hay bin Yakzan” isimli felsefik romanda doğada tek başına tüm insanî bilgilerden yoksun olan bir çocuğun kendi başına nasıl öğrenebileceği anlatılmaktadır. Doğada tek başına bulunan bu çocuk doğayı gözlemleyerek bilgiler edindiği ve hatta en üst bilinç seviyesine ulaştığından bahsedilir. İbn-i Tufeyl’e göre insan, doğada hiçbir eğitici olmadan doğayı inceleyerek gözlem ve deneyler yoluyla mükemmel bir insan seviyesine ulaşabilir.\nParçada bahsedilen öğrenme felsefesi aşağıdakilerden hangisine en yakındır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 53,
+            "basiliSayfa": 41,
+            "pdfSayfa": 46
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 60) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Naturalist eğitim felsefesi"
+            },
+            {
+              "metin": "Varoluşçu eğitim felsefesi",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            },
+            {
+              "metin": "Pragmatist eğitim felsefesi",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            },
+            {
+              "metin": "Analitik eğitim felsefesi",
+              "yanilgi": "felsefe-alan-karisikligi"
+            },
+            {
+              "metin": "Eleştirel eğitim felsefesi",
+              "yanilgi": "felsefe-alan-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Natüralist eğitim felsefesinde eğitimin merkezinde çocuk vardır; ihtiyaç duyulan bilgiler doğada mevcuttur ve çocuk kendi ilgi ve yeteneğine göre doğayı gözlemleyerek ve deneyimleyerek öğrenir.",
+            "İbn-i Tufeyl’in doğada tek başına gözlem ve deneylerle gelişen çocuk anlatısı naturalist eğitim felsefesine en yakındır."
+          ]
+        },
+        {
+          "id": "dn2-q54",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "Bir öğretmen, ilk defa ders vereceği öğrenci grubunun hangi öğrenme-öğretme yaklaşımıyla daha kolay ve kalıcı öğrenebileceğini belirlemek amacıyla, kaynak taraması yapmış, akademisyenlerin ve meslektaşlarının görüşlerini almış ve öğrencileriyle tartışmalar yürütmüştür.\nÖğretmenin bu çalışmaları, programın aşağıdaki kuramsal temellerinden hangisiyle daha fazla ilgilidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 54,
+            "basiliSayfa": 41,
+            "pdfSayfa": 46
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 60) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Sosyal",
+              "yanilgiNotu": "Programın toplumsal yapıyla ilişkisini öğrenme süreçlerinin etkililiğiyle karıştırma."
+            },
+            {
+              "metin": "Tarihî",
+              "yanilgiNotu": "Geçmiş programların deneyimlerinden yararlanmayı öğrenme yaklaşımı seçimiyle karıştırma."
+            },
+            {
+              "metin": "Ekonomik",
+              "yanilgiNotu": "Maliyet-etkinlik ve uygulanabilirlik incelemesini öğrencinin nasıl öğrendiği sorusuyla karıştırma."
+            },
+            {
+              "metin": "Psikolojik"
+            },
+            {
+              "metin": "Felsefi",
+              "yanilgiNotu": "Hedef ve kazanımların değer/amaç temelini öğrenme süreçlerinin belirlenmesiyle karıştırma."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Psikolojik temel; hedeflerin öğrencilerin gelişim dönemlerine uygunluğu, öğrenme süreçleri ve öğretim yöntem-tekniklerinin belirlenmesiyle ilgilidir.",
+            "Öğretmenin öğrencilerin hangi yaklaşımla daha kolay ve kalıcı öğrenebileceğini araştırması doğrudan psikolojik temel kapsamındadır."
+          ]
+        },
+        {
+          "id": "dn2-q55",
+          "dersId": "ogrenme-psikolojisi",
+          "soru": "Öğrenmeyi etkileyen aşağıdaki faktörlerden hangisi “öğrenen” in özelliklerinden değildir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 55,
+            "basiliSayfa": 41,
+            "pdfSayfa": 46
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 60) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Türe özgü hazır oluş",
+              "yanilgiNotu": "Öğrenen ile ilgili biyolojik faktörü öğrenme yöntemi faktörüyle karıştırma."
+            },
+            {
+              "metin": "Genel uyarılmışlık hâli",
+              "yanilgiNotu": "Bireyin uyarılmışlık düzeyini yöntemle ilgili bir etken sanma."
+            },
+            {
+              "metin": "Öğrenmeye ayrılan zaman"
+            },
+            {
+              "metin": "Öğrenmelerin aktarılması",
+              "yanilgiNotu": "Transfer (aktarım) öğrenenle ilgili bir faktördür; yöntem faktörüyle karıştırma."
+            },
+            {
+              "metin": "Olgunlaşma",
+              "yanilgiNotu": "Öğrenenle ilgili biyolojik hazır oluş sürecini yöntem faktörüyle karıştırma."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Türe özgü hazır oluş, genel uyarılmışlık hâli, öğrenmelerin aktarılması (transfer) ve olgunlaşma öğrenen ile ilgili faktörlerdir.",
+            "Öğrenmeye ayrılan zaman (aralıklı veya toplu öğrenme) ise öğrenenle değil, öğrenme yöntemiyle ilgili bir faktördür."
+          ]
+        },
+        {
+          "id": "dn2-q56",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+          "altKavram": "hars-medeniyet",
+          "soru": "Bir toplumun kıymet hükümlerini “hars” şeniyet hükümlerini ise “teknoloji” oluşturur. Millî terbiye kıymet hükümlerini vererek toplumun vicdanını yani harsını oluşturacaktır. İçtimai ruhiyat ön planda gelir. İçtimai vicdan onun eseridir.\nYukarıda görüşlerine yer verilen yazar aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 56,
+            "basiliSayfa": 41,
+            "pdfSayfa": 46
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 60) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Prens Sabahattin",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "Emrullah Efendi",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "Ziya Gökalp"
+            },
+            {
+              "metin": "İsmail Hakkı Baltacıoğlu",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "Mustafa Necati",
+              "yanilgi": "turk-egitimci-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Ziya Gökalp, kıymet hükümlerini “hars” (millî kültür), şeniyet hükümlerini ise “teknoloji/medeniyet” olarak ayırır ve millî terbiyenin toplumun vicdanını yani harsını oluşturacağını savunur.",
+            "Bu görüşlerin sahibi Ziya Gökalp’tir."
+          ]
+        },
+        {
+          "id": "dn2-q57",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Aşağıda verilenlerden hangisi Türk Millî Eğitim Sisteminin temel ilkelerinden biri değildir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 57,
+            "basiliSayfa": 42,
+            "pdfSayfa": 47
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 61) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Süreklilik",
+              "yanilgiNotu": "Süreklilik 1739 sayılı Kanun'un 9. maddesinde yer alan bir temel ilkedir."
+            },
+            {
+              "metin": "Eğitim Hakkı",
+              "yanilgiNotu": "Eğitim hakkı 1739 sayılı Kanun'un 7. maddesinde yer alan bir temel ilkedir."
+            },
+            {
+              "metin": "Demokrasi Eğitimi",
+              "yanilgiNotu": "Demokrasi eğitimi 1739 sayılı Kanun'un 11. maddesinde yer alan bir temel ilkedir."
+            },
+            {
+              "metin": "Güdüleme"
+            },
+            {
+              "metin": "Planlılık",
+              "yanilgiNotu": "Planlılık 1739 sayılı Kanun'un 14. maddesinde yer alan bir temel ilkedir."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu’nda süreklilik, eğitim hakkı, demokrasi eğitimi ve planlılık Türk millî eğitiminin temel ilkeleri arasında yer alır.",
+            "Güdüleme ise temel ilkeler arasında bulunmayan bir kavramdır."
+          ]
+        },
+        {
+          "id": "dn2-q58",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "“Yabancı hükümet ve kuruluşlardan sağlanan veya ülkemiz tarafından yabancılara verilen burslarla, kendi hesabına öğrenim yapmak üzere ülkemize gelen yabancı uyruklu öğrencilere ilişkin görev ve hizmetleri yerine getirmek”\nTürk Millî Eğitim Sistemine göre öncülde verilen görev aşağıdakilerden hangisinin görevleri arasındadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 58,
+            "basiliSayfa": 42,
+            "pdfSayfa": 47
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 61) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yükseköğretim ve Yurt Dışı Eğitim Genel Müdürlüğü",
+              "yanilgiNotu": "Yurt dışına giden öğrencilerle ilgili birimi ülkeye gelen yabancı uyruklu öğrenci hizmetleriyle karıştırma."
+            },
+            {
+              "metin": "Temel Eğitim Genel Müdürlüğü",
+              "yanilgiNotu": "Okul öncesi ve ilköğretim kurumlarından sorumlu birimi uluslararası burs/öğrenci hizmetleriyle karıştırma."
+            },
+            {
+              "metin": "Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğü"
+            },
+            {
+              "metin": "Strateji Geliştirme Başkanlığı",
+              "yanilgiNotu": "Bütçe, mali ve stratejik planlama birimini dış ilişkiler birimiyle karıştırma."
+            },
+            {
+              "metin": "Personel Genel Müdürlüğü",
+              "yanilgiNotu": "İnsan kaynakları ve atama işlerinden sorumlu birimi yabancı uyruklu öğrenci hizmetleriyle karıştırma."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1 Sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi’nin 315/1-ç maddesine göre, yabancı hükümet ve kuruluşlardan sağlanan ya da ülkemizce yabancılara verilen burslarla ve kendi hesabına ülkemize gelen yabancı uyruklu öğrencilere ilişkin görev ve hizmetleri yürütmek Avrupa Birliği ve Dış İlişkiler Genel Müdürlüğünün görevidir."
+          ]
+        },
+        {
+          "id": "dn2-q59",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "“Türk millî eğitiminde ---- esastır. Din kültürü ve ahlak öğretimi ilköğretim okulları ile lise ve dengi okullarda okutulan zorunlu dersler arasında yer alır.”\nYukarıda verilen metinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 59,
+            "basiliSayfa": 42,
+            "pdfSayfa": 47
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 61) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Laiklik"
+            },
+            {
+              "metin": "Demokrasi Eğitimi",
+              "yanilgiNotu": "Demokrasi bilincini geliştiren ilkeyi 1739 sayılı Kanun'un 12. maddesindeki laiklik hükmüyle karıştırma."
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgiNotu": "Eğitim programlarının bilimsel yöntemlere dayanması ilkesini din kültürü ve ahlak öğretimi düzenlemesiyle karıştırma."
+            },
+            {
+              "metin": "Eğitim Hakkı",
+              "yanilgiNotu": "İlköğretim görmenin her vatandaşın hakkı olması ilkesini laiklik maddesiyle karıştırma."
+            },
+            {
+              "metin": "Genellik ve Eşitlik",
+              "yanilgiNotu": "Eğitim kurumlarının herkese ayrım gözetmeksizin açık olması ilkesini laiklik maddesiyle karıştırma."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu’nun 12. maddesinde “Türk millî eğitiminde laiklik esastır. Din kültürü ve ahlak öğretimi ilköğretim okulları ile lise ve dengi okullarda okutulan zorunlu dersler arasında yer alır.” hükmü yer alır."
+          ]
+        },
+        {
+          "id": "dn2-q60",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Aşağıdakilerden hangisi “Okul Öncesi Eğitiminin Amaç ve Görevleri” arasında değildir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 60,
+            "basiliSayfa": 42,
+            "pdfSayfa": 47
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 61) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Onları ilköğretime hazırlamak.",
+              "yanilgiNotu": "1739 sayılı Kanun'un 20. maddesine göre okul öncesi eğitimin temel görevlerindendir."
+            },
+            {
+              "metin": "Şartları elverişsiz çevrelerden ve ailelerden gelen çocuklar için ortak bir yetişme ortamı yaratmak.",
+              "yanilgiNotu": "1739 sayılı Kanun'un 20. maddesinde sayılan okul öncesi amaçlarındandır."
+            },
+            {
+              "metin": "Her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlamak."
+            },
+            {
+              "metin": "Çocukların Türkçeyi doğru ve güzel konuşmalarını sağlamak.",
+              "yanilgiNotu": "1739 sayılı Kanun'un 20. maddesinde sayılan okul öncesi amaçlarındandır."
+            },
+            {
+              "metin": "Çocukların beden, zihin ve duygu gelişmesini ve iyi alışkanlıklar kazanmasını sağlamak.",
+              "yanilgiNotu": "1739 sayılı Kanun'un 20. maddesinde sayılan okul öncesi amaçlarındandır."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu’nun 20. maddesine göre okul öncesi eğitimin amaç ve görevleri; çocukların beden, zihin ve duygu gelişmesini ve iyi alışkanlıklar kazanmasını sağlamak, onları ilköğretime hazırlamak, şartları elverişsiz çevre ve ailelerden gelen çocuklar için ortak bir yetişme ortamı yaratmak ve Türkçeyi doğru ve güzel konuşmalarını sağlamaktır.",
+            "Her Türk çocuğunu ilgi, istidat ve kabiliyetleri yönünden yetiştirerek hayata ve üst öğrenime hazırlamak ise ilköğretimin amaç ve görevleri arasındadır."
+          ]
+        },
+        {
+          "id": "dn2-q61",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "soru": "Türkiye Yüzyılı Maarif Modeli’nde birbirinden farklı özellikte becerilerin öğretilmesi amaçlanmaktadır. Model ile okullar, yaşam merkezlerine dönüşecektir. Böylece okul binası; öğrencilerin yıl boyunca faydalanabilecekleri, çeşitli kurslara katılabilecekleri, atölyelerden ve kütüphanelerden yararlanabilecekleri merkezler hâline getirilecektir. Öğrenciler derslerde öğrendiklerini adeta yaşam merkezlerindeki ortamlarda uygulama fırsatı bulabileceklerdir. Böylece daha kalıcı ve etkili öğrenmeler sağlanmış olacaktır.\nBu parçaya göre modelin hangi yönü vurgulanmıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 61,
+            "basiliSayfa": 42,
+            "pdfSayfa": 47
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 62) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Güncel konular",
+              "yanilgiNotu": "Parçada güncel olaylardan yararlanma değil uygulama ve etkinlik vurgusu vardır."
+            },
+            {
+              "metin": "Yaparak yaşayarak öğrenme"
+            },
+            {
+              "metin": "Hayatilik",
+              "yanilgiNotu": "Bilginin günlük yaşamda işe yaraması vurgusunu atölyede bizzat uygulayarak öğrenmeyle karıştırma."
+            },
+            {
+              "metin": "Somutlaştırma",
+              "yanilgiNotu": "Soyut kavramların materyalle görünür kılınmasını aktif uygulama süreciyle karıştırma."
+            },
+            {
+              "metin": "Ekonomiklik",
+              "yanilgiNotu": "Emek, zaman ve maliyet tasarrufunu uygulama yoluyla kalıcı öğrenmeyle karıştırma."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Öğrencilerin derslerde öğrendiklerini atölye ve yaşam merkezlerinde bizzat uygulamaları, daha fazla duyu organının sürece katılmasını ve öğrenmenin kalıcı olmasını sağlar.",
+            "Bu durum öğrencinin merkezde ve aktif olduğu yaparak yaşayarak öğrenme yönünü vurgulamaktadır."
+          ]
+        },
+        {
+          "id": "dn2-q62",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "Türkiye Yüzyılı Maarif Modeli’nde kaç bütünleşik beceri tanımlanmıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 62,
+            "basiliSayfa": 43,
+            "pdfSayfa": 48
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 62) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "On",
+              "yanilgiNotu": "Bütünleşik beceri sayısını eksik hatırlama."
+            },
+            {
+              "metin": "On beş",
+              "yanilgiNotu": "Bütünleşik beceri sayısını farklı bir sayısal eşikle karıştırma."
+            },
+            {
+              "metin": "Yirmi"
+            },
+            {
+              "metin": "Yirmi beş",
+              "yanilgiNotu": "Bütünleşik beceri sayısını olduğundan fazla tahmin etme."
+            },
+            {
+              "metin": "Otuz",
+              "yanilgiNotu": "Bütünleşik beceri sayısını başka beceri toplamlarıyla karıştırma."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Süreç modellemesi yapılabilen eylemleri ifade eden bütünleşik beceriler, Türkiye Yüzyılı Maarif Modeli’nde yirmi adet olarak tanımlanmıştır."
+          ]
+        },
+        {
+          "id": "dn2-q63",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+          "altKavram": "esasicilik",
+          "soru": "Türkiye Yüzyılı Maarif Modelinde; programlarda bilgi, beceri, eğilim ve değerler; yetenek, ilgi, ihtiyaç ve bireysel farklılıklarla güçlendirilerek ele almış ve programlarda bilgi ve beceri güçlendirilerek ele alınmıştır.\nBu bağlamda modelin esinlendiği felsefi eğitim akımı aşağıdakilerden hangisi olacaktır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 63,
+            "basiliSayfa": 43,
+            "pdfSayfa": 48
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 62) ile doğrulandı. Kaynak metinde ilgi-ihtiyaç ve bireysel farklılıklar vurgusu bulunsa da kaynak çözüm 'bilgi ve beceri' güçlendirmesine dayanarak Esasicilik cevabını vermiştir."
+          },
+          "secenekler": [
+            {
+              "metin": "Daimicilik",
+              "yanilgi": "daimicilik-esasicilik-karisikligi"
+            },
+            {
+              "metin": "Esasicilik"
+            },
+            {
+              "metin": "İlerlemecilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            },
+            {
+              "metin": "Yeniden kurmacılık",
+              "yanilgi": "geleneksel-cagdas-ters"
+            },
+            {
+              "metin": "Deneyimcilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kaynak çözümde Türkiye Yüzyılı Maarif Modeli’nin bütüncül ve birden fazla görüşü barındıran bir yaklaşım sunmakla birlikte, programlarda temel bilgi ve becerilerin güçlendirilerek kazandırılması yönüyle esasicilik (temelcilik) akımından esinlendiği belirtilmiştir.",
+            "Not: Metindeki yetenek, ilgi, ihtiyaç ve bireysel farklılıklar vurgusu nedeniyle ilerlemecilik güçlü bir çeldirici oluşturmaktadır."
+          ]
+        },
+        {
+          "id": "dn2-q64",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "I. Ontolojik bütünlük\nII. Epistemolojik bütünlük\nIII. Zamansal bütünlük\nIV. Aksiyolojik olgunluk\nTürkiye Yüzyılı Maarif Modelinde, öğrenci profili oluştururken yukarıda yer alan kavramlardan hangisi/hangilerinden yararlanılmıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 64,
+            "basiliSayfa": 43,
+            "pdfSayfa": 48
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 62) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I-II",
+              "yanilgiNotu": "Zamansal bütünlük ve aksiyolojik olgunluk boyutlarını eksik bırakma."
+            },
+            {
+              "metin": "I, II, IV",
+              "yanilgiNotu": "Zamansal bütünlük boyutunu öğrenci profili dışında sanma."
+            },
+            {
+              "metin": "I-II-III",
+              "yanilgiNotu": "Aksiyolojik olgunluk boyutunu öğrenci profili dışında sanma."
+            },
+            {
+              "metin": "II-III-IV",
+              "yanilgiNotu": "Ontolojik bütünlük boyutunu öğrenci profili dışında sanma."
+            },
+            {
+              "metin": "I-II-III-IV"
+            }
+          ],
+          "dogru": 4,
+          "siralamaSabit": true,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli’nde öğrenci profili oluşturulurken ontolojik bütünlük, epistemolojik bütünlük, zamansal bütünlük ve aksiyolojik olgunluk kavramlarının tamamından yararlanılmıştır."
+          ]
+        },
+        {
+          "id": "dn2-q65",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-okul-yonetimi-ve-etik-disi",
+          "altKavram": "etik-disi-davranislar",
+          "soru": "Etik sapma; etik olmayan eylemlerin sergilenmesi veya kararların alınmasıdır.\nAşağıdakilerden hangisi etik sapma olarak değerlendirilemez?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 65,
+            "basiliSayfa": 43,
+            "pdfSayfa": 48
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 62) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Akif Müdür’ün akrabası olan öğrencinin kaydını istediği öğretmene yapması",
+              "yanilgi": "rusvet-zimmet-kayirma"
+            },
+            {
+              "metin": "Fatih Öğretmen’in Arda Öğretmen’in arkasından atıp tutması",
+              "yanilgi": "mobbing-ihmal-diger"
+            },
+            {
+              "metin": "Cengiz Müdür’ün ihtiyaç olmadığı halde okul bahçesine havuz yaptırması",
+              "yanilgi": "rusvet-zimmet-kayirma"
+            },
+            {
+              "metin": "Öğrencilerin karanlıkta eğitim görmemeleri için eğitim-öğretim saatlerinin düzenlenmesi"
+            },
+            {
+              "metin": "Müdür yardımcısı Abdürrahim Bey’in ek ders girişlerini yapmaması",
+              "yanilgi": "mobbing-ihmal-diger"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Akrabaya öncelik tanımak (kayırma), meslektaş hakkında olumsuz konuşmak, ihtiyaç dışı kaynak harcamak ve ek ders girişlerini yapmamak (görev ihmali) etik sapma örneğidir.",
+            "Öğrencilerin karanlıkta eğitim görmemeleri için eğitim-öğretim saatlerinin düzenlenmesi ise öğrenci yararını gözeten olumlu ve etik bir uygulamadır."
+          ]
+        },
+        {
+          "id": "dn2-q66",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-etik-ahlak-ve-kuramlar",
+          "altKavram": "etik-ahlak",
+          "soru": "İnsanların kurduğu bireysel ve toplumsal ilişkilerin temelini oluşturan değerleri, normları, kuralları, doğru-yanlış ya da iyi-kötü gibi ahlaksal açıdan araştıran felsefe disiplinine ne ad verilir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 66,
+            "basiliSayfa": 43,
+            "pdfSayfa": 48
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 62) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Değer",
+              "yanilgi": "etik-ilke-karisikligi"
+            },
+            {
+              "metin": "Etik"
+            },
+            {
+              "metin": "Ahlak",
+              "yanilgi": "etik-ahlak-ters"
+            },
+            {
+              "metin": "Felsefe",
+              "yanilgi": "normatif-metaetik-karisikligi"
+            },
+            {
+              "metin": "Etik İkilem",
+              "yanilgi": "etik-ilke-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İnsanların bireysel ve toplumsal ilişkilerinin temelini oluşturan değerleri, normları ve kuralları iyi-kötü ya da doğru-yanlış açısından inceleyen felsefe disiplinine etik denir."
+          ]
+        },
+        {
+          "id": "dn2-q67",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "soru": "– Genellikle değerlerin yansımasıdır.\n– Grup yaşamının önemli bir bölümünü kapsar.\n– Grup üyelerinin duygu ve düşüncelerinden çok ortak davranışları üzerinde odaklaşır.\n– Yavaş gelişir ve yavaş değişir.\nYukarıda sayılan özellikler etik davranışın hangi toplumsal etkenine aittir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 67,
+            "basiliSayfa": 44,
+            "pdfSayfa": 49
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 62) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Kültür",
+              "yanilgiNotu": "Toplumun tüm maddi ve manevi birikimini grup içi ortak davranış kurallarıyla karıştırma."
+            },
+            {
+              "metin": "Değerler",
+              "yanilgiNotu": "İnanç ve öncelikleri değerlerin yansıması olan davranış kurallarıyla (normlarla) karıştırma."
+            },
+            {
+              "metin": "Ahlak",
+              "yanilgiNotu": "İyi-kötüye ilişkin genel davranış sistemini grup içi normların özellikleriyle karıştırma."
+            },
+            {
+              "metin": "Normlar"
+            },
+            {
+              "metin": "Etik Kod",
+              "yanilgiNotu": "Yazılı mesleki ilke ve standartları yavaş gelişen toplumsal normlarla karıştırma."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Genellikle değerlerin yansıması olan, grup yaşamının önemli bir bölümünü kapsayan, üyelerin duygu ve düşüncelerinden çok ortak davranışlarına odaklanan ve yavaş gelişip yavaş değişen toplumsal etken normlardır."
+          ]
+        },
+        {
+          "id": "dn2-q68",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+          "altKavram": "is-hayati-ilkeler",
+          "soru": "Etik ilkelerden eşitlik ilkesi; yararların, sıkıntıların ve hizmetlerin dağıtımında uygulanacak sınırların belirlenmesini içerir. Eşitlik kavramı 3 türlü şekilde ele alınır.\nI. Okuldaki tüm öğrencilerin ve velilerin birbirleriyle eşit tutulması - Temel Bireysel Eşitlik\nII. İşadamı olan bir veliden 500 lira, asgari ücret kazanan bir veliden 100 lira bağış istenmesi - Kısmi eşitlik\nIII. Okuldaki kız-erkek öğrenci, genç-yaşlı öğretmen bloklarının eşitlenmesi - Blokların eşitliği\nYukarıdaki örnek-eşitlik türleri eşleştirmelerinden hangileri doğrudur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 68,
+            "basiliSayfa": 44,
+            "pdfSayfa": 49
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgi": "esitlik-tarafsizlik-karisikligi"
+            },
+            {
+              "metin": "Yalnız III",
+              "yanilgi": "esitlik-tarafsizlik-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "esitlik-tarafsizlik-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "esitlik-tarafsizlik-karisikligi"
+            },
+            {
+              "metin": "I, II ve III"
+            }
+          ],
+          "dogru": 4,
+          "siralamaSabit": true,
+          "cozum": [
+            "Verilen öncüllerde tüm öğrenci ve velilerin eşit tutulması temel bireysel eşitliği, gelir durumuna göre farklı katkı istenmesi kısmi eşitliği, kız-erkek öğrenci ve genç-yaşlı öğretmen gruplarının dengelenmesi ise blokların eşitliğini doğru biçimde örneklemektedir.",
+            "Dolayısıyla I, II ve III eşleştirmelerinin tamamı doğrudur."
+          ]
+        },
+        {
+          "id": "dn2-q69",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-dusunme-teknikleri",
+          "altKavram": "kavram-haritasi",
+          "soru": "Bilgiyi organize edip görsel bir şekilde sunar. Ausubel’in ortaya atmış olduğu anlamlı öğrenmeye yardımcı olur. Bu manada kavramlar ve kavramlar arası ilişkileri gösteren grafiksel bir görsel araçtır.\nYukarıda açıklaması yapılan tanımlama aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 69,
+            "basiliSayfa": 44,
+            "pdfSayfa": 49
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Kavram yanılgıları",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Kavram haritaları"
+            },
+            {
+              "metin": "Zihin haritaları",
+              "yanilgi": "harita-turu-karisikligi"
+            },
+            {
+              "metin": "Metaforlar",
+              "yanilgi": "teknik-adi-karisikligi"
+            },
+            {
+              "metin": "Bağlam",
+              "yanilgi": "teknik-adi-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Bilgiyi görsel olarak organize eden, Ausubel’in anlamlı öğrenme kuramına yardımcı olan ve kavramlar ile aralarındaki ilişkileri gösteren grafiksel araç kavram haritasıdır.",
+            "Kavram haritalarında özel isimler kavram olarak yazılmaz, her kavram bir kez kullanılır ve tek bir akış diyagramı biçiminde hazırlanmamalıdır."
+          ]
+        },
+        {
+          "id": "dn2-q70",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "soru": "Birebir uygulama, alıştırma-tekrar, benzetim, problem çözme, eğitsel oyunlar, eğitici eğlence amaçlı kullanılan öğretim modeli aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 70,
+            "basiliSayfa": 44,
+            "pdfSayfa": 49
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Programlı öğretim",
+              "yanilgiNotu": "Küçük adımlar ve anında dönüt temelli modeli bilgisayar destekli yazılım türleriyle karıştırma."
+            },
+            {
+              "metin": "Uzaktan eğitim",
+              "yanilgiNotu": "Farklı mekânlardaki öğrenenlere yönelik eğitim biçimini bilgisayar destekli öğretim yazılım türleriyle karıştırma."
+            },
+            {
+              "metin": "Kubaşık öğrenme",
+              "yanilgiNotu": "İş birlikli grup öğrenmesini bireysel etkileşimli yazılım türleriyle karıştırma."
+            },
+            {
+              "metin": "Bilgisayar destekli öğrenme"
+            },
+            {
+              "metin": "Kuantum öğrenme",
+              "yanilgiNotu": "Bütünsel öğrenme ve hızlı okuma yaklaşımını bilgisayar destekli öğretim türleriyle karıştırma."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Birebir uygulama, alıştırma-tekrar, benzetim, problem çözme, eğitsel oyunlar ve eğitici eğlence programları bilgisayar destekli öğretimin (bilgisayar destekli öğrenmenin) yazılım türleridir."
+          ]
+        },
+        {
+          "id": "dn2-q71",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "soru": "Öğrencilerin zarın yapısını daha iyi kavrayabilmeleri için zar modeli kullanmayı düşünen bir öğretmenin öncelikli amacı aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 71,
+            "basiliSayfa": 44,
+            "pdfSayfa": 49
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğrencilerin ilgisini çekme",
+              "yanilgiNotu": "Yardımcı bir etkiyi materyal kullanımının öncelikli amacı olan somutlaştırmanın önüne koyma."
+            },
+            {
+              "metin": "Öğrencilerin bireysel ihtiyaçlarını giderme",
+              "yanilgiNotu": "Bireyselleştirme işlevini zar modeli kullanımının temel amacı olan somutlaştırmayla karıştırma."
+            },
+            {
+              "metin": "Dersi çekici hâle getirme",
+              "yanilgiNotu": "İkincil bir yararı materyalin temel işleviyle karıştırma."
+            },
+            {
+              "metin": "Soyut kavramları somutlaştırma"
+            },
+            {
+              "metin": "Zamandan tasarruf etme",
+              "yanilgiNotu": "Ekonomiklik yararını model kullanımının öncelikli amacıyla karıştırma."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Öğretim materyallerinin ve modellerin birinci işlevi soyut kavramları somutlaştırmaktır.",
+            "Öğretmenin zar modeli kullanmasının öncelikli amacı öğrenciler için soyut kalan zar yapısını somutlaştırarak daha iyi kavranmasını sağlamaktır."
+          ]
+        },
+        {
+          "id": "dn2-q72",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "soru": "Vahide Öğretmen, öğrencilerine illerimizi tanıyalım konusu kapsamında Burdur ilini tanıtan bir video izletir. Sonra Betül’e videodaki görüntülerde verilen ilin coğrafi özelliklerinden hangisini daha çok beğendiğini sorar. Betül, seslendirme ile aynı olan alt yazıyı okumaya çalıştığı için video görüntülerini dikkatli bir şekilde izleyemediğini söyler.\nBu durum aşağıdaki çoklu ortam tasarım ilkelerinden hangisiyle açıklanır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 2",
+            "soruNo": 72,
+            "basiliSayfa": 45,
+            "pdfSayfa": 50
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 2 çözüm sayfası (PDF 63) ile doğrulandı. Cevap anahtarı (Gereksizlik) doğrudur; çözüm metninde vurgu kavramıyla açıklama kayması vardır."
+          },
+          "secenekler": [
+            {
+              "metin": "Çoklu",
+              "yanilgiNotu": "Sözcük ve görsellerin birlikte sunulmasını aynı bilginin hem ses hem alt yazıyla yinelenmesiyle karıştırma."
+            },
+            {
+              "metin": "Tutarlılık",
+              "yanilgiNotu": "Konu dışı ögelerin çıkarılmasını seslendirme ile birebir aynı alt yazının eklenmesiyle karıştırma."
+            },
+            {
+              "metin": "Gereksizlik"
+            },
+            {
+              "metin": "Bireysel farklılıklar",
+              "yanilgiNotu": "Ön bilgi veya öğrenen özelliklerine göre değişen etkiyi aynı metnin çift sunumuyla karıştırma."
+            },
+            {
+              "metin": "Uzamsal yakınlık",
+              "yanilgiNotu": "İlgili yazı ve görselin yan yana yerleştirilmesini gereksiz alt yazı tekrarıyla karıştırma."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Gereksizlik ilkesine göre görsel ve seslendirmenin birlikte verildiği çoklu ortam materyalinde, seslendirmeyle birebir aynı olan alt yazının eklenmesi gereksiz bilişsel yük oluşturur ve öğrencinin dikkati dağılarak görseli izlemesini zorlaştırır."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yargi-deneme-3",
+      "ad": "Yargı MEB-AGS Deneme 3",
+      "sureDk": 40,
+      "mevzuatSayisi": 8,
+      "kaynak": {
+        "kod": "DENEME",
+        "pdfSayfaAraligi": [
+          75,
+          94
+        ]
+      },
+      "sorular": [
+        {
+          "id": "dn3-q49",
+          "dersId": "egitimin-temelleri",
+          "konuId": "et-program-ve-planlama",
+          "altKavram": "program-turleri",
+          "soru": "I. Çocuk ve gençlerin yetişkin yaşamında yapılması gereken şeyleri iyice yapabilme becerisi geliştirmek ve her açıdan yetişkinlerin olması gerektiği gibi olmak için yapmaları ve deneyimlemeleri gereken şeylerin toplamı.\nII. Bir eğitim kurumunun, çocuklar, gençler ve yetişkinler için sağladığı millî eğitimin ve kurumun amaçlarının gerçekleşmesine dönük tüm faaliyetleri kapsar.\nIII. Belli öğrencileri belli bir zaman süresi içinde yetiştirmeye yönelik düzenli eğitim durumlarının tümü\n\nYukarıda yer alan tanımlamalar aşağıdakilerden hangisine aittir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 49,
+            "basiliSayfa": 70,
+            "pdfSayfa": 75
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 89) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim Programı"
+            },
+            {
+              "metin": "Eğitim Yöntemi",
+              "yanilgi": "ogrenme-ogretme-ogretim"
+            },
+            {
+              "metin": "Öğretim",
+              "yanilgi": "ogrenme-ogretme-ogretim"
+            },
+            {
+              "metin": "Eğitim",
+              "yanilgi": "program-kapsam-ters"
+            },
+            {
+              "metin": "Öğretimi Planlama",
+              "yanilgi": "program-kapsam-ters"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Verilen üç tanım sırasıyla Bobbitt, Varış ve Ertürk (yetişek kavramı) tarafından yapılan Eğitim Programı tanımlarıdır.",
+            "Dolayısıyla doğru cevap Eğitim Programı kavramıdır."
+          ]
+        },
+        {
+          "id": "dn3-q50",
+          "dersId": "egitimin-temelleri",
+          "soru": "Öğrenmeye ilişkin birçok tanım yapılsa da öğrenme kavramı farklı bileşenler çerçevesinde ele alınsa da öğrenme kavramının temel özellikleri yer almaktadır.\n\nAşağıdakilerden hangisi “öğrenmenin” temel özelliklerinden biri değildir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 50,
+            "basiliSayfa": 70,
+            "pdfSayfa": 75
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 89) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bireyde öğrenme gerçekleştiğinde öğrenilen bilgilerin başka durumlara aktarılması ya da başka durumlarda transfer edilerek kullanılması mümkündür.",
+              "yanilgiNotu": "Transfer edilebilirlik öğrenmenin temel özelliklerinden biridir."
+            },
+            {
+              "metin": "Öğrenme ile bireyin davranışında meydana gelen değişme kalıcı ve uzun sürelidir.",
+              "yanilgiNotu": "Kalıcı izli değişim öğrenmenin temel ölçütüdür."
+            },
+            {
+              "metin": "Bireyin öğrenme ile ortaya koyduğu davranış değişikliklerinin geçici olarak meydana gelmiş yorgunluk, hastalık, ilaç kullanma gibi etkenlere bağlı olmaması gerekir.",
+              "yanilgiNotu": "Geçici etkenlerden bağımsızlık öğrenmenin doğru bir özelliğidir."
+            },
+            {
+              "metin": "Öğrenme, bireyin öğrenme sürecinde yaşantı, deneyim kazanması sonucunda oluşur.",
+              "yanilgiNotu": "Yaşantı sonucu oluşma öğrenmenin zorunlu koşuludur."
+            },
+            {
+              "metin": "Öğrenme ile ortaya konan davranış bazı bireylerde sadece büyüme sonucunda oluşmasıdır."
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Öğrenme, bireyin davranışında ya da davranışı gösterme yeterliliğinde yaşantısı yoluyla meydana gelen kalıcı izli değişimdir.",
+            "Bu nedenle öğrenmenin bazı bireylerde sadece büyüme sonucunda oluşması mümkün değildir."
+          ]
+        },
+        {
+          "id": "dn3-q51",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "Öğretmenlerin, öğrenci çeşitliliğine yanıt vermek için öğretim stratejilerinde değişiklik yapma konusunda nasıl kararlar aldıklarını tanımlamaya yardımcı olan çeşitli kuramlar bulunmaktadır.\n\nPiaget'in bilişsel gelişim kuramına, Vygotsky'nin yakınsal gelişim alanına ve Gardner'ın çoklu zekâ kuramına, beyin temelli öğretim araştırmalarına ve öğrenme stillerine dayanan öğretim yaklaşımı aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 51,
+            "basiliSayfa": 70,
+            "pdfSayfa": 75
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 89) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Farklılaştırılmış öğretim"
+            },
+            {
+              "metin": "Anlamlı öğrenme",
+              "yanilgiNotu": "Ausubel'in ön bilgilerle yeni bilgileri ilişkilendirme yaklaşımıdır; sayılan tüm kuramların bileşimi değildir."
+            },
+            {
+              "metin": "Çoklu zeka",
+              "yanilgiNotu": "Gardner'ın kuramıdır; burada sorulan yaklaşımın dayandığı kuramlardan yalnızca biridir."
+            },
+            {
+              "metin": "Aktif öğrenme",
+              "yanilgiNotu": "Öğrencinin öğrenme sürecinde etkin katılımını vurgulayan yaklaşımdır; sayılan kuram bütünlüğünü tanımlamaz."
+            },
+            {
+              "metin": "Beyin temelli öğrenme",
+              "yanilgiNotu": "Soruda sayılan dayanak araştırmalarından yalnızca biridir; şemsiye yaklaşım değildir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Öğrenci çeşitliliğine yanıt vermek için Piaget'in bilişsel gelişim kuramı, Vygotsky'nin yakınsal gelişim alanı, Gardner'ın çoklu zekâ kuramı, beyin temelli öğretim araştırmaları ve öğrenme stillerine dayanan yaklaşım farklılaştırılmış öğretimdir."
+          ]
+        },
+        {
+          "id": "dn3-q52",
+          "dersId": "gelisim-psikolojisi",
+          "soru": "I. Duyusal motor dönemi\nII. İşlem öncesi dönem\nIII. Somut işlemler dönemi\nIV. Soyut işlemler dönemi\n\nYukarıda yer alan bilişsel gelişim kuramı aşamaları kim tarafından oluşturulmuştur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 52,
+            "basiliSayfa": 70,
+            "pdfSayfa": 75
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 89) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Erikson",
+              "yanilgiNotu": "Psikososyal gelişim kuramcısıdır; bilişsel dönemleri oluşturmamıştır."
+            },
+            {
+              "metin": "Skinner",
+              "yanilgiNotu": "Edimsel koşullanmayı geliştiren davranışçı kuramcıdır."
+            },
+            {
+              "metin": "Freud",
+              "yanilgiNotu": "Psikoseksüel gelişim kuramını oluşturan psikanalitik kuramcıdır."
+            },
+            {
+              "metin": "Piaget"
+            },
+            {
+              "metin": "Thorndike",
+              "yanilgiNotu": "Bağlaşımcılık kuramını ve etki yasasını geliştiren davranışçı kuramcıdır."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Duyusal motor, işlem öncesi, somut işlemler ve soyut işlemler dönemlerinden oluşan bilişsel gelişim aşamaları Piaget'e aittir."
+          ]
+        },
+        {
+          "id": "dn3-q53",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-felsefi-akimlar-ve-egitim",
+          "altKavram": "realizm",
+          "soru": "İstendik davranışlar, doğaya, topluma ve insana uygun olanlar; onun bilgi ve becerilerini geliştirenler, deney, gözlem ve araştırmalarla kanıtlanmış olanlardır. İnsanı gelişmiş bir beyin olarak görürler. Eğitimin, insanı en iyi ve en mükemmel yeteneklerle donatarak mutluluğunu sağlaması gerekir. İnsanın edindiği bilgi, insanın aklını kullanma potansiyelini anlamak için temel bir unsur olduğu gibi kişisel sosyal, ekonomik, siyasal, ahlak gibi yaşamdaki tüm unsurlarıyla yüz yüze gelmeyi sağlayan bir yol göstericidir.\n\nYukarıda açıklaması yapılan felsefi akım aşağıdakilerden hangisi gelmelidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 53,
+            "basiliSayfa": 71,
+            "pdfSayfa": 76
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 89) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "İdealizm",
+              "yanilgi": "idealizm-realizm-karisikligi"
+            },
+            {
+              "metin": "Realizm"
+            },
+            {
+              "metin": "Naturalizm",
+              "yanilgi": "naturalizm-idealizm-karisikligi"
+            },
+            {
+              "metin": "Pragmatizm",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            },
+            {
+              "metin": "Varoluşçuluk",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Realizm (gerçekçilik), insan zihninden bağımsız bir gerçekliğin var olduğunu savunan ve bilginin deney, gözlem ve araştırmayla kanıtlanmasına dayanan felsefi öğretidir."
+          ]
+        },
+        {
+          "id": "dn3-q54",
+          "dersId": "egitimin-teorik-temelleri",
+          "soru": "Tarihte ilk resimli kitap olarak kabul edilen eser, genellikle “Orbis Pictus” (Dünya Resimli Kitabı) olarak bilinir. Bu kitap, eğitimde görsel unsurların kullanılması açısından önemli bir kilometre taşıdır. Bu kitapla birlikte eğitimin çocuklar için daha anlaşılır ve ilgi çekici olmasını hedeflenmiş, resimler ve metinler aracılığıyla çocukların dünyayı öğrenmelerini kolaylaştırmıştır.\n\nYukarıda sözü edilen bilgi aşağıdaki hangi düşünür tarafından kaleme alınmıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 54,
+            "basiliSayfa": 71,
+            "pdfSayfa": 76
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 90) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "J. A. Comenius"
+            },
+            {
+              "metin": "J. Locke",
+              "yanilgiNotu": "Tabula rasa anlayışı ve Eğitim Üzerine Düşünceler adlı eseriyle tanınır."
+            },
+            {
+              "metin": "J. J. Rousseau",
+              "yanilgiNotu": "Doğalcı eğitimi savunan Emile adlı eserin yazarıdır."
+            },
+            {
+              "metin": "J. H. Pestalozzi",
+              "yanilgiNotu": "Somut ve sevgi temelli eğitimi savunan İsviçreli eğitimcidir; Orbis Pictus'un yazarı değildir."
+            },
+            {
+              "metin": "J. F. Herbart",
+              "yanilgiNotu": "Pedagojinin bilimsel temellerini atan ve beş basamaklı öğretim modelini geliştiren düşünürdür."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İlk resimli çocuk ders kitabı kabul edilen Orbis Pictus, J. A. Comenius tarafından kaleme alınmıştır.",
+            "Eser, görseller ve metinlerle öğrenmeyi daha anlaşılır ve ilgi çekici hâle getirerek eğitimi pekiştirmeyi amaçlamıştır."
+          ]
+        },
+        {
+          "id": "dn3-q55",
+          "dersId": "egitimin-temelleri",
+          "soru": "Eğitimciler; öğretim programları, ortam, yöntem ve bunlara ilişkin kullanacakları araç gereçleri geliştirirken öncelikli olarak aşağıda yer alan hangi disiplinden yararlanırlar?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 55,
+            "basiliSayfa": 71,
+            "pdfSayfa": 76
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 90) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Ergenlik psikolojisi",
+              "yanilgiNotu": "Yalnızca ergenlik dönemine odaklanan dar bir alt alandır."
+            },
+            {
+              "metin": "Gelişim ve öğrenme psikolojisi"
+            },
+            {
+              "metin": "Çocuk psikolojisi",
+              "yanilgiNotu": "Yalnızca çocukluk dönemine odaklanır; tüm öğretim süreçlerini kapsamaz."
+            },
+            {
+              "metin": "Ergoterapi",
+              "yanilgiNotu": "Günlük yaşam becerilerini geliştirmeye yönelik sağlık ve rehabilitasyon alanıdır."
+            },
+            {
+              "metin": "Psikometri",
+              "yanilgiNotu": "Psikolojik özelliklerin ölçülmesine ve test geliştirmeye odaklanır."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Eğitimciler; öğretim programları, öğrenme ortamları, yöntemler ve araç gereçleri geliştirirken öncelikli olarak gelişim ve öğrenme psikolojisinden yararlanırlar."
+          ]
+        },
+        {
+          "id": "dn3-q56",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Eğitim amaçlarına ulaşılması için kaynakların kullanılması eğitim finansmanını oluşturmaktadır.\n\nAşağıdakilerden hangisi devlet okullarının finansmanları arasında yer almaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 56,
+            "basiliSayfa": 71,
+            "pdfSayfa": 76
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 90) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "genel bütçeden ayrılan pay",
+              "yanilgiNotu": "Devlet okullarının temel kamu finansman kaynağıdır."
+            },
+            {
+              "metin": "il özel idaresinden ayrılan pay",
+              "yanilgiNotu": "Devlet okullarının yerel kamu finansman kaynakları arasında yer alır."
+            },
+            {
+              "metin": "yerel yönetimler tarafından ayrılan pay",
+              "yanilgiNotu": "Devlet okullarının destekleyici finansman kaynaklarındandır."
+            },
+            {
+              "metin": "AB desteği"
+            },
+            {
+              "metin": "hayırsever kişi ve kurumların yardımları",
+              "yanilgiNotu": "Bağış ve hayırsever yardımları devlet okullarının finansman kaynakları arasında sayılır."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Devlet okullarının finansmanı; genel bütçeden ayrılan pay, il özel idaresinden ayrılan pay, yerel yönetimler tarafından ayrılan pay, hayırsever kişi ve kurum yardımları ile okulun fiziki kaynak gelirlerinden karşılanır.",
+            "Bu kapsamda AB desteği, devlet okullarının olağan finansman kaynakları arasında yer almaz."
+          ]
+        },
+        {
+          "id": "dn3-q57",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "“Zorunlu eğitim dışında, eğitim ve öğretimi hayat boyu devam edecek şekilde yaygınlaştırmak amacıyla çalışmalar yapmak, bunları uygulamak, izlemek ve değerlendirmek,”\n\nYukarıdaki metinde hangi birimin görev ve yetkileri verilmiştir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 57,
+            "basiliSayfa": 71,
+            "pdfSayfa": 76
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 90) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Temel Eğitim Genel Müdürlüğü",
+              "yanilgiNotu": "Okul öncesi ve ilköğretim kurumlarına ilişkin görevleri yürütür."
+            },
+            {
+              "metin": "Hayat Boyu Öğrenme Genel Müdürlüğü"
+            },
+            {
+              "metin": "Ortaöğretim Genel Müdürlüğü",
+              "yanilgiNotu": "Lise düzeyindeki örgün ortaöğretim kurumlarıyla ilgilenir."
+            },
+            {
+              "metin": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü",
+              "yanilgiNotu": "Özel eğitim ve rehberlik hizmetlerinin yürütülmesinden sorumludur."
+            },
+            {
+              "metin": "Özel Öğretim Kurumları Genel Müdürlüğü",
+              "yanilgiNotu": "5580 sayılı Kanun kapsamındaki özel öğretim kurumları ve barınma hizmetleriyle ilgilenir."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Zorunlu eğitim dışında eğitim ve öğretimi hayat boyu devam edecek şekilde yaygınlaştırmak, uygulamak, izlemek ve değerlendirmek Hayat Boyu Öğrenme Genel Müdürlüğünün görev ve yetkileri arasındadır."
+          ]
+        },
+        {
+          "id": "dn3-q58",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "“Okullarda kız ve erkek karma eğitim yapılması esastır. Ancak eğitimin türüne, imkân ve zorunluluklara göre bazı okullar yalnızca kız veya yalnızca erkek öğrencilere ayrılabilir.”\n\nYukarıda bahsedilen Türk Millî Eğitim Sisteminin temel ilkesi aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 58,
+            "basiliSayfa": 72,
+            "pdfSayfa": 77
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 90) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Her Yerde Eğitim",
+              "yanilgiNotu": "Eğitimin okul dışındaki ortamlarda da sürdürülmesini ifade eder."
+            },
+            {
+              "metin": "Laiklik",
+              "yanilgiNotu": "Eğitimde laiklik ilkesini ve din kültürü öğretiminin anayasal çerçevesini düzenler."
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgiNotu": "Eğitimin bilimsel ve teknolojik esaslara göre yürütülmesini vurgular."
+            },
+            {
+              "metin": "Karma Eğitim"
+            },
+            {
+              "metin": "Planlılık",
+              "yanilgiNotu": "Eğitimin iktisadi, sosyal ve kültürel kalkınma hedeflerine göre planlanmasını ifade eder."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu'nun 15. maddesine göre okullarda kız ve erkek karma eğitim yapılması esastır; ancak eğitimin türüne, imkân ve zorunluluklara göre bazı okullar yalnızca kız veya erkek öğrencilere ayrılabilir.",
+            "Bu hüküm Karma Eğitim ilkesini tanımlar."
+          ]
+        },
+        {
+          "id": "dn3-q59",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "“Özel Barınma Hizmeti Veren Kurumlar ve Bazı Düzenlemeler Hakkında Kanun Hükmünde Kararnamenin 13’üncü maddesinde belirtilen görevleri yapmak.”\n\nYukarıda görev ve yetkisinden bahsedilen birim aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 59,
+            "basiliSayfa": 72,
+            "pdfSayfa": 77
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 90) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Teftiş Kurulu Başkanlığı",
+              "yanilgiNotu": "Bakanlık birimlerinin ve kurumların denetim, inceleme ve soruşturma görevlerini yürütür."
+            },
+            {
+              "metin": "Temel Eğitim Genel Müdürlüğü",
+              "yanilgiNotu": "Okul öncesi ve ilköğretim kademelerine ilişkin görevleri yürütür."
+            },
+            {
+              "metin": "Özel Eğitim ve Rehberlik Hizmetleri Genel Müdürlüğü",
+              "yanilgiNotu": "Özel eğitim ihtiyacı olan bireyler ve rehberlik hizmetlerinden sorumludur."
+            },
+            {
+              "metin": "Hukuk Hizmetleri Genel Müdürlüğü",
+              "yanilgiNotu": "Bakanlığın hukuk danışmanlığı ve dava takip görevlerini yürütür."
+            },
+            {
+              "metin": "Özel Öğretim Kurumları Genel Müdürlüğü"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "1 Sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'nin 310. maddesi uyarınca, özel barınma hizmeti veren kurumlara ilişkin belirtilen görevleri yapmak Özel Öğretim Kurumları Genel Müdürlüğünün görev ve yetkileri arasındadır."
+          ]
+        },
+        {
+          "id": "dn3-q60",
+          "dersId": "egitimin-temelleri",
+          "konuId": "et-temel-kavramlar-ve-turler",
+          "altKavram": "orgun-egitim",
+          "soru": "Türk Millî Eğitim Sisteminde, aşağıdakilerden hangisi örgün eğitim kademeleri arasında yer almaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 60,
+            "basiliSayfa": 72,
+            "pdfSayfa": 77
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 90) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Okul Öncesi Eğitim",
+              "yanilgi": "orgun-yaygin-karisikligi"
+            },
+            {
+              "metin": "İlköğretim",
+              "yanilgi": "orgun-yaygin-karisikligi"
+            },
+            {
+              "metin": "Yükseköğretim",
+              "yanilgi": "orgun-yaygin-karisikligi"
+            },
+            {
+              "metin": "Ortaöğretim",
+              "yanilgi": "orgun-yaygin-karisikligi"
+            },
+            {
+              "metin": "Mesleki Eğitim Merkezleri"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu'nun 18. maddesine göre örgün eğitim; okul öncesi eğitimi, ilköğretim, ortaöğretim ve yükseköğretim kurumlarını kapsar.",
+            "Bu madde metninde ayrı bir kademe olarak Mesleki Eğitim Merkezleri sayılmamıştır."
+          ]
+        },
+        {
+          "id": "dn3-q61",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+          "altKavram": "daimicilik",
+          "soru": "Türkiye Yüzyılı Maarif Modelinde; becerilerin gelişimi hedeflenmiş, yetkin insan ile öğrenilecek bilgilerin evrensel, kalıcı ve insanlık için anlamlı olması hedeflenmiştir. Öğrencilerin sadece bilgi edinmesini değil, aynı zamanda etik ve ahlaki değerler geliştirmelerini de hedefler.\n\nBu bağlamda model hangi felsefi akımın izlerini taşımaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 61,
+            "basiliSayfa": 72,
+            "pdfSayfa": 77
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 91) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Daimicilik"
+            },
+            {
+              "metin": "Esasicilik",
+              "yanilgi": "daimicilik-esasicilik-karisikligi"
+            },
+            {
+              "metin": "İlerlemecilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            },
+            {
+              "metin": "Yeniden kurmacılık",
+              "yanilgi": "geleneksel-cagdas-ters"
+            },
+            {
+              "metin": "Deneyimcilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Daimicilik akımına göre insan doğası ve ahlaki ilkeler değişmez; eğitimin görevi sağlam ve doğru karakterli birey yetiştirmek, değişmeyen evrensel ve kültürel değerleri aktarmaktır.",
+            "Dolayısıyla bilgilerin evrensel, kalıcı ve insanlık için anlamlı olmasını ve etik-ahlaki değer gelişimini vurgulayan ifade daimicilik akımının izlerini taşır."
+          ]
+        },
+        {
+          "id": "dn3-q62",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "Türkiye Yüzyılı Maarif Modelinde; karmaşık bir süreç gerektirmeden edinilen ve gözlenebilen temel beceriler ile soyut fikirleri ve karmaşık süreçleri eyleme dönüştürürken zihinsel faaliyetlerin bir ürünü olarak kullanılan bütünleşik ve üst düzey düşünme beceriler aşağıdakilerden hangisinde doğru ifade edilmiştir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 62,
+            "basiliSayfa": 72,
+            "pdfSayfa": 77
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 91) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Benlik becerileri",
+              "yanilgiNotu": "Bireyin kendini tanıması ve düzenlemesiyle ilgili sosyal-duygusal öğrenme boyutudur."
+            },
+            {
+              "metin": "Alan beceriler",
+              "yanilgiNotu": "Belirli bir ders ya da disipline özgü becerileri ifade eder."
+            },
+            {
+              "metin": "Sosyal duygusal beceriler",
+              "yanilgiNotu": "Duygu düzenleme, iletişim ve sosyal ilişki becerilerini kapsar."
+            },
+            {
+              "metin": "Fiziksel beceriler",
+              "yanilgiNotu": "Bedensel koordinasyon ve psikomotor hareket becerilerini ifade eder."
+            },
+            {
+              "metin": "Kavramsal beceriler"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modelinde temel, bütünleşik ve üst düzey düşünme becerilerini iç içe geçmiş üç boyut olarak kapsayan beceri kümesi kavramsal becerilerdir."
+          ]
+        },
+        {
+          "id": "dn3-q63",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "Türkiye Yüzyılı Maarif Modeli öğrencilerin toplumsal sorunlar karşısında çözüm üretmesine katkı sağlayan, birçok proje ve faaliyeti destekleyen bir yapıdır. Bu proje ve faaliyetler; eğitim, kültür, spor, sağlık, sosyal hizmetler, çevre koruma, afet ve acil durum yönetimi gibi farklı alanlarda gerçekleştirilebilir ve öğrencilerin toplumsal sorumluluk bilincini geliştirir. Bu tür çalışmaların mesleki, akademik ve kişisel hayat üzerindeki etkisi büyüktür.\n\nSözü edilen kavram aşağıdakilerden hangisinde doğru verilmiştir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 63,
+            "basiliSayfa": 73,
+            "pdfSayfa": 78
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 91) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hayat yansıtmaları",
+              "yanilgiNotu": "Modelde sözü edilen toplumsal sorun çözme ve proje destek yapısının adı değildir."
+            },
+            {
+              "metin": "Hayat boyu öğrenme",
+              "yanilgiNotu": "Öğrenmenin yaşam boyunca sürmesini ifade eden genel eğitim kavramıdır."
+            },
+            {
+              "metin": "Sosyal kulüp",
+              "yanilgiNotu": "Okul içi öğrenci topluluğu etkinliğidir; belirtilen kapsamlı program yapısını karşılamaz."
+            },
+            {
+              "metin": "Sorumluluk projesi",
+              "yanilgiNotu": "Modeldeki resmî kavramsal yapı yalnızca proje değil, sosyal sorumluluk programı olarak adlandırılır."
+            },
+            {
+              "metin": "Sosyal sorumluluk programı"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Eğitim, kültür, spor, sağlık, sosyal hizmetler, çevre koruma, afet ve acil durum yönetimi gibi alanlarda öğrencilerin toplumsal sorunlara çözüm üretmesini ve toplumsal sorumluluk bilinci geliştirmesini destekleyen yapı Sosyal Sorumluluk Programıdır."
+          ]
+        },
+        {
+          "id": "dn3-q64",
+          "dersId": "degerler-egitimi",
+          "soru": "Türkiye Yüzyılı Maarif Modelinin öğrenci profili arasında yer alan “inisiyatif alan; Kendi başına hareket etme yeteneğine sahiptir, fikir üretebilir. İşlerin başlatılması ve yönlendirilmesi konusunda liderlik yapar.” hangi başlık altında gruplandırılmıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 64,
+            "basiliSayfa": 73,
+            "pdfSayfa": 78
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 91) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Ahlaklı",
+              "yanilgiNotu": "Doğruluk, dürüstlük ve etik duyarlılık niteliklerini kapsar."
+            },
+            {
+              "metin": "Bilge",
+              "yanilgiNotu": "Bilgiyi derinlemesine anlama, sorgulama ve bilgelikle kullanma özelliklerini ifade eder."
+            },
+            {
+              "metin": "Cesaretli"
+            },
+            {
+              "metin": "Estetik",
+              "yanilgiNotu": "Sanatsal duyarlılık ve güzelliği takdir etme özelliklerini kapsar."
+            },
+            {
+              "metin": "İradeli",
+              "yanilgiNotu": "Öz denetim, kararlılık ve sorumlulukla sebat etme özelliklerini öne çıkarır."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli öğrenci profilinde Cesaretli başlığı altında; yiğit ve mert, risk alan, inisiyatif alan, öfkesini kontrol eden, destekleyici ve girişimci alt özellikleri yer alır."
+          ]
+        },
+        {
+          "id": "dn3-q65",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "soru": "Eğitimde etik kavramına ilişkin aşağıdaki yargılardan hangisine varılamaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 65,
+            "basiliSayfa": 73,
+            "pdfSayfa": 78
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 91) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim ve öğretim sürecinin ne tür değerler ve ilkeler ekseninde işlev görmesi gerektiğini tartışması",
+              "yanilgiNotu": "Eğitim etiğinin temel inceleme alanı değerler ve ilkelerdir."
+            },
+            {
+              "metin": "Öğrenci, veli, öğretmen, okul yöneticisi, müfettiş ve rehberlik uzmanı gibi meslek elemanlarının etik ilkelerinin ortaya konulmasında işlevlerin saptaması",
+              "yanilgiNotu": "Eğitim paydaşlarının etik ilkelerini belirlemek eğitim etiğinin görevidir."
+            },
+            {
+              "metin": "Yaşamının belli bir döneminde öğrencilik yapmış olan herkesin öğrenme, öğretmen, okul müdürü, müfettiş, konularında anlatabileceği pek çok deneyimi içermesi",
+              "yanilgiNotu": "Eğitim ortamları toplumsal yaşamda pek çok kişinin deneyim alanına girer."
+            },
+            {
+              "metin": "Topluma uyan, yaşadığı toplumla uyum içerisinde olan bireyler yetiştirmeyi amaçlaması"
+            },
+            {
+              "metin": "Çağdaş, evrensel etik değerler ve insan haklarını esas alması",
+              "yanilgiNotu": "Eğitimde etik evrensel değerleri ve insan haklarını temel alır."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Eğitim sürecinde etik kavramı, yalnızca topluma uyan ve yaşadığı toplumla uyum içinde olan bireyler yetiştirmeyi değil; etik değer yargılarına uygun bireyler yetiştirmeyi amaçlar."
+          ]
+        },
+        {
+          "id": "dn3-q66",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "soru": "Aşağıdakilerden hangisi öğretmenin mesleki haklarından birisi değildir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 66,
+            "basiliSayfa": 73,
+            "pdfSayfa": 78
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 92) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Öğretmenler makul bir iş güvencesi hakkına sahiptir",
+              "yanilgiNotu": "Öğretmenin temel mesleki hakları arasında yer alır."
+            },
+            {
+              "metin": "Öğretmenler haklarında verilen kararlarla ilgili kanıt isteme hakkına sahiptirler"
+            },
+            {
+              "metin": "Öğretmenler, iş performanslarını ortaya koyarken, işleri üzerinde makul bir düzeyde takdir hakkına sahiptir",
+              "yanilgiNotu": "Öğretmenin mesleki özerklik ve takdir hakkı kapsamındadır."
+            },
+            {
+              "metin": "Öğretmenler mesleki konularda belli bir düzeyde karara katılma hakkına sahiptirler",
+              "yanilgiNotu": "Mesleki karar süreçlerine katılım öğretmenin haklarındandır."
+            },
+            {
+              "metin": "Öğretmenler istihdama ilişkin konularda belli bir düzeyde karara katılma hakkına sahiptirler",
+              "yanilgiNotu": "İstihdamla ilgili kararlara katılım öğretmenin mesleki hakları arasındadır."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kaynak değerlendirmesine göre, haklarında verilen kararlarla ilgili kanıt isteme hakkı sayılan mesleki haklar listesinde yer almamaktadır."
+          ]
+        },
+        {
+          "id": "dn3-q67",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+          "altKavram": "ogretmenlik-meslek-etigi",
+          "soru": "Öğretmenlik meslek etiği ilkeleri arasında aşağıdakilerden hangisi sayılamaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 67,
+            "basiliSayfa": 74,
+            "pdfSayfa": 79
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 92) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Saygı",
+              "yanilgi": "ogretmen-etik-karisikligi"
+            },
+            {
+              "metin": "Eşitlik",
+              "yanilgi": "esitlik-tarafsizlik-karisikligi"
+            },
+            {
+              "metin": "Başarı"
+            },
+            {
+              "metin": "Tarafsızlık",
+              "yanilgi": "esitlik-tarafsizlik-karisikligi"
+            },
+            {
+              "metin": "Hizmette sorumluluk",
+              "yanilgi": "ogretmen-etik-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Saygı, eşitlik, tarafsızlık ve hizmette sorumluluk öğretmenlik meslek etiği ilkeleri arasındadır; başarı bu ilkeler arasında sayılmaz."
+          ]
+        },
+        {
+          "id": "dn3-q68",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "soru": "Ülkemizde ve dünyada “Etik Günü” aşağıda belirtilen tarihlerin hangisinde kutlanmaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 68,
+            "basiliSayfa": 74,
+            "pdfSayfa": 79
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 92) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "25 Mayıs"
+            },
+            {
+              "metin": "25 Nisan",
+              "yanilgiNotu": "Etik Günü olarak belirlenen tarih Nisan ayı değildir."
+            },
+            {
+              "metin": "15 Mart",
+              "yanilgiNotu": "15 Mart Dünya Tüketici Hakları Günüdür; Etik Günü değildir."
+            },
+            {
+              "metin": "15 Ocak",
+              "yanilgiNotu": "Etik Günü olarak belirlenen tarih Ocak ayı değildir."
+            },
+            {
+              "metin": "25 Şubat",
+              "yanilgiNotu": "Etik Günü olarak belirlenen tarih Şubat ayı değildir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Kamu Görevlileri Etik Kurulu kararıyla belirlenen ve kaynakta da vurgulanan Etik Günü tarihi 25 Mayıs'tır."
+          ]
+        },
+        {
+          "id": "dn3-q69",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "soru": "Günlük yaşamda bir sorunu çözmek için bilgi teknolojisi becerisini kullanma ve uygulama yeteneği olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 69,
+            "basiliSayfa": 74,
+            "pdfSayfa": 79
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 92) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Dijital Vatandaşlık",
+              "yanilgiNotu": "Teknoloji kullanımına ilişkin davranış normlarını ifade eder."
+            },
+            {
+              "metin": "Dijital Okuryazarlık",
+              "yanilgiNotu": "Bilişim teknolojilerini iletişim ve etkileşim için etkili, verimli ve güvenli kullanabilme becerileridir."
+            },
+            {
+              "metin": "Dijital Dönüşüm",
+              "yanilgiNotu": "Bilgi, bilişim ve ağ teknolojilerinin kullanımıyla bir varlıkta iyileştirme/geliştirme amaçlayan süreçtir."
+            },
+            {
+              "metin": "Dijital Beceri"
+            },
+            {
+              "metin": "Dijital Yeterlik",
+              "yanilgiNotu": "Görevleri yerine getirmek için bilgi, beceri ve tutumları kapsayan daha geniş yeterlik bütünüdür."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Günlük yaşamda bir sorunu çözmek için bilgi teknolojisi becerisini kullanma ve uygulama yeteneği Dijital Beceri olarak tanımlanır."
+          ]
+        },
+        {
+          "id": "dn3-q70",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "siralamaSabit": true,
+          "soru": "Betül öğretmen, çiçekli bitkilerin özellikleriyle ilgili bir PowerPoint sunumu yapmak istemektedir.\n\nBetül öğretmenin,\nI. sunumun başında öğrencileri konu hakkında bilgilendirmesi,\nII. sunumda destekleyici görsellere yer vermesi,\nIII. sunumun konuyla ilgili tüm bilgileri içermesine özen göstermesi\n\nuygulamalarından hangilerini yapması doğru olur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 70,
+            "basiliSayfa": 74,
+            "pdfSayfa": 79
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 92) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgiNotu": "Destekleyici görsellere yer vermek de doğru bir sunum uygulamasıdır."
+            },
+            {
+              "metin": "Yalnız II",
+              "yanilgiNotu": "Sunumun başında öğrencileri konu hakkında bilgilendirmek de gereklidir."
+            },
+            {
+              "metin": "I ve II"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgiNotu": "Sunumda tüm ayrıntı bilgilerine yer vermek bilgi karmaşası yaratır; görsel kullanımı ise doğrudur."
+            },
+            {
+              "metin": "II ve III",
+              "yanilgiNotu": "Sunumda yalnızca genel hatlar yer almalı, ayrıntılar sözlü olarak anlatılmalıdır."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Sunumun başında öğrencileri konu hakkında bilgilendirme ve sunumda destekleyici görsellere yer verme doğru davranışlardır.",
+            "Buna karşılık sunumun konuyla ilgili tüm bilgileri içermesi bilgi karmaşasına yol açar; sunumlarda yalnızca genel hatlara yer verilmeli ve diğer ayrıntılar sözlü anlatılmalıdır. Dolayısıyla doğru cevap I ve II'dir."
+          ]
+        },
+        {
+          "id": "dn3-q71",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-yapilandirmaci-modeller",
+          "altKavram": "proje-temelli-ogrenme",
+          "soru": "Fen bilimleri dersinde “basit makineler” konusunu işleyen Sinan Öğretmen, “Basit makinelerden yararlanarak günlük yaşamda iş kolaylığı sağlayacak bir düzenek tasarlar.” kazanımıyla ilgili öncelikle tasarımlarını çizimle ifade etmelerini, şartlar uygunsa da üç boyutlu modele dönüştürmelerini ister.\n\nSinan Öğretmen aşağıdaki model/yaklaşımlardan hangisine uygun hareket etmiştir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 71,
+            "basiliSayfa": 74,
+            "pdfSayfa": 79
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 92) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Proje yoluyla öğretim"
+            },
+            {
+              "metin": "Probleme dayalı öğrenme",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Öğretim durumları",
+              "yanilgi": "proje-yontem-karisikligi"
+            },
+            {
+              "metin": "Basamaklı öğretim",
+              "yanilgi": "basamakli-ogretim-tuzagi"
+            },
+            {
+              "metin": "Kuantum öğrenme",
+              "yanilgi": "yapilandirmaci-ilke-tuzagi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Sentez düzeyinde somut bir ürün (tasarım çizimi ve üç boyutlu model) ortaya koymayı ve öğrencinin aktif katılımını hedefleyen yaklaşım proje yoluyla öğretimdir.",
+            "Probleme dayalı öğrenmede ise süreç çözüm aramayla başlar ve elle tutulur bir ürün ortaya çıkması şart değildir."
+          ]
+        },
+        {
+          "id": "dn3-q72",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-dusunme-teknikleri",
+          "altKavram": "kavram-haritasi",
+          "soru": "Öğretim amaçlı kullanılmak üzere hazırlanan bir kavram haritasında aşağıdakilerden hangisi yer almaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 3",
+            "soruNo": 72,
+            "basiliSayfa": 75,
+            "pdfSayfa": 80
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 3 çözüm sayfası (PDF 92) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Ele alınan konuyla ilgili somut ve soyut kavramlar",
+              "yanilgi": "harita-kullanim-dar-sanma"
+            },
+            {
+              "metin": "İlgili kavramı en iyi temsil eden örnekler",
+              "yanilgi": "harita-kullanim-dar-sanma"
+            },
+            {
+              "metin": "İlgili kavramla ilişkili alt kavramlar",
+              "yanilgi": "harita-kullanim-dar-sanma"
+            },
+            {
+              "metin": "İlgili kavramı diğer kavramlardan ayıran örnekler"
+            },
+            {
+              "metin": "Kavramlar arasındaki ilişkiyi gösteren oklar",
+              "yanilgi": "harita-turu-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Kavram haritaları; konuyla ilgili somut ve soyut kavramları, alt kavramları, kavramı en iyi temsil eden örnekleri ve kavramlar arasındaki ilişkiyi gösteren okları içerir.",
+            "İlgili kavramı diğer kavramlardan ayıran örneklere ise kavram haritasında yer verilmez."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yargi-deneme-4",
+      "ad": "Yargı MEB-AGS Deneme 4",
+      "sureDk": 40,
+      "mevzuatSayisi": 8,
+      "kaynak": {
+        "kod": "DENEME",
+        "pdfSayfaAraligi": [
+          105,
+          123
+        ]
+      },
+      "sorular": [
+        {
+          "id": "dn4-q49",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "soru": "Öğrenme-öğretme ortamında öğretmen tarafından sunulan öğretim desteğinin yanı sıra öğrencinin öğrenmeye yönelik kendi çabası da belirleyicidir.\n\nBir öğrencinin yeni bilgi edinirken başvurduğu bu yol aşağıdakilerden hangisiyle adlandırılır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 49,
+            "basiliSayfa": 101,
+            "pdfSayfa": 106
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 118) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Güdü",
+              "yanilgiNotu": "Öğrenmeye yönelten içsel ya da dışsal itici güçtür; bilgi edinmede izlenen yöntemsel yolu tanımlamaz."
+            },
+            {
+              "metin": "Strateji"
+            },
+            {
+              "metin": "Amaç",
+              "yanilgiNotu": "Ulaşılmak istenen genel yönü belirtir; öğrencinin uyguladığı yol değildir."
+            },
+            {
+              "metin": "Hedef",
+              "yanilgiNotu": "Öğrenciye kazandırılması beklenen davranışsal çıktıdır; izlenen yöntem değildir."
+            },
+            {
+              "metin": "Davranış",
+              "yanilgiNotu": "Gözlenebilen tepki ya da performansın kendisidir; öğrenme sırasında seçilen yol değildir."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Öğrencinin yeni bir bilgiyi edinmek, anlamlandırmak ve kalıcı kılmak amacıyla seçip uyguladığı bilinçli yol öğrenme stratejisi olarak tanımlanır."
+          ]
+        },
+        {
+          "id": "dn4-q50",
+          "dersId": "egitimin-temelleri",
+          "soru": "Açık öğretim yoluyla lise diplomasını alan Ayşe Hanım, ardından sürücü kursuna katılarak ehliyetini edinmiştir. Sıradaki planı ise pastacılık çıraklık kursunu tamamlayıp kendi ürettiği pastaları pastaneye ulaştırmaktır.\n\nBu örnekte anlatılan süreç, öğrenmenin aşağıdaki hangi özelliğini vurgulamaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 50,
+            "basiliSayfa": 101,
+            "pdfSayfa": 106
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 118) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hayat boyu öğrenme"
+            },
+            {
+              "metin": "Ekiple öğrenme",
+              "yanilgiNotu": "Ortak bir hedef doğrultusunda grup hâlinde etkileşimli çalışmayı ifade eder; burada bireyin farklı dönemlerdeki sürekli gelişimi öne çıkmaktadır."
+            },
+            {
+              "metin": "Probleme dayalı öğrenme",
+              "yanilgiNotu": "Gerçek yaşam sorununu araştırıp çözmeye dayalı bir öğretim yaklaşımıdır."
+            },
+            {
+              "metin": "Bağımsız öğrenme",
+              "yanilgiNotu": "Bireyin dışarıdan destek almadan kendi hızında öğrenmesini anlatır; verilen örnekte açık öğretim ve kurslar gibi çeşitli ortamlarda süren devamlılık vurgulanmaktadır."
+            },
+            {
+              "metin": "Mikro öğrenme",
+              "yanilgiNotu": "Öğretimin kısa süreli ve küçük bilgi birimlerine bölünerek sunulmasıdır."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Örnekte bireyin okul döneminin ötesinde farklı yaş ve aşamalarda yeni bilgi ve mesleki yeterlikler kazanmayı sürdürmesi anlatılmaktadır.",
+            "Eğitim ve öğrenmenin yaşam boyunca kesintisiz devam etmesini ifade eden bu özellik hayat boyu öğrenmedir."
+          ]
+        },
+        {
+          "id": "dn4-q51",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-davranisci-modeller",
+          "altKavram": "tam-ogrenme",
+          "soru": "Bloom’un tam öğrenme modelinde, özellikle öğrencilerin bilişsel giriş davranışlarına dönük olarak öğretim sürecinin başında öncelikle gerçekleştirilmesi gereken etkinlik aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 51,
+            "basiliSayfa": 101,
+            "pdfSayfa": 106
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 118) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Derse ilgi çekici bir etkinlikle başlama",
+              "yanilgi": "model-adi-karisikligi"
+            },
+            {
+              "metin": "İşlenecek konunun önemini öğrencilere açıklama",
+              "yanilgi": "model-adi-karisikligi"
+            },
+            {
+              "metin": "Eksik ön öğrenmeleri giderip tamamlama"
+            },
+            {
+              "metin": "Öğrencileri dersin hedeflerinden haberdar etme",
+              "yanilgi": "gagne-urun-karisikligi"
+            },
+            {
+              "metin": "Süreç boyunca sık aralıklarla dönüt sağlama",
+              "yanilgi": "programli-tam-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Tam öğrenme modelinde öğrenme birimleri ve başarı ölçütü (genellikle en az %70) belirlendikten sonra öğrencilerin bilişsel ve duyuşsal giriş davranışları tanılayıcı biçimde yoklanır.",
+            "Bilişsel giriş davranışları yeni konunun ön koşul öğrenmelerini kapsadığı için, yeni üniteye geçmeden önce ön öğrenmelerin tamamlanması önceliklidir.",
+            "İlgi çekme, hedeften haberdar etme ve konunun önemini vurgulama derse giriş ve güdüleme adımlarıyla; sık dönüt sağlama ise öğretim hizmetinin niteliğiyle ilgilidir."
+          ]
+        },
+        {
+          "id": "dn4-q52",
+          "dersId": "gelisim-psikolojisi",
+          "konuId": "gp-bilissel-ve-dil-gelisimi",
+          "altKavram": "ozumseme-uyumsama",
+          "soru": "Bilişsel yaklaşımlar içinde öğrenmeyi şemalar aracılığıyla açıklayan ----; özümseme, uyumsama ve dengesizlik süreçlerini tanımlamıştır. Bu anlayışa göre yeni bilgiler ya var olan zihinsel yapıya dahil edilir ya da mevcut şema yeni bilgiler doğrultusunda değişikliğe uğrar; bilişsel çatışma yaratan dengesizlik durumu belirli bir süre devam ettikten sonra sona erer.\n\nBu parçada boş bırakılan yere aşağıdaki isimlerden hangisi getirilmelidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 52,
+            "basiliSayfa": 101,
+            "pdfSayfa": 106
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 119) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Piaget"
+            },
+            {
+              "metin": "Gardner",
+              "yanilgi": "piaget-donem-karisikligi"
+            },
+            {
+              "metin": "Vygotsky",
+              "yanilgi": "piaget-vygotsky-yon"
+            },
+            {
+              "metin": "Bloom",
+              "yanilgi": "piaget-donem-karisikligi"
+            },
+            {
+              "metin": "Carroll",
+              "yanilgi": "piaget-donem-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Öğrenme ve bilişsel gelişimi şema, özümseme, uyumsama, dengesizlik ve yeniden dengeleme süreçleriyle açıklayan kuramcı Jean Piaget'dir.",
+            "Gardner çoklu zekâ kuramıyla, Vygotsky sosyokültürel öğrenme ve yakınsal gelişim alanıyla, Bloom tam öğrenmeyle, Carroll ise okulda öğrenme modeliyle öne çıkar."
+          ]
+        },
+        {
+          "id": "dn4-q53",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-felsefi-akimlar-ve-egitim",
+          "altKavram": "varolusculuk",
+          "siralamaSabit": true,
+          "soru": "I. Okullar öğrencilere meslek edindirmeye yönelik eğitim vermelidir.\nII. Öğretim süreci öğrencilerin grup hâlinde eğitilmesi esasına dayanmalıdır.\nIII. Kazandırılacak istendik davranışlarda temel ölçüt; bireyin biricikliği, özgürlüğü, kişisel sorumluluğu, toplumsal kalıplardan sıyrılması ve kendini gerçekleştirmesidir.\n\nVaroluşçuluk felsefesi açısından bu ifadelerden hangileri doğrudur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 53,
+            "basiliSayfa": 101,
+            "pdfSayfa": 106
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 119) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I ve II",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            },
+            {
+              "metin": "Sadece III"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgi": "pragmatizm-varolusculuk-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Varoluşçuluk felsefesinde eğitim; bireyin biricikliği, özgürlük, kişisel sorumluluk, toplumsal baskıdan bağımsızlaşma ve kendini gerçekleştirme ölçütlerine dayanır.",
+            "İnsanı tek tipleştirip standartlaştırdığı gerekçesiyle her türlü meslek eğitimine ve grup temelli eğitime karşı çıkılır.",
+            "Bu nedenle yalnızca üçüncü ifade varoluşçuluk anlayışıyla uyumludur."
+          ]
+        },
+        {
+          "id": "dn4-q54",
+          "dersId": "ogrenme-psikolojisi",
+          "soru": "Öğrenme, birbirini izleyen belirli zihinsel aşamalar hâlinde ilerler ve bu geçişler öylesine hızlı yaşanır ki kişi çoğu zaman sürecin farkına bile varmaz.\n\nÖğrenme sürecinin ilk basamağı aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 54,
+            "basiliSayfa": 101,
+            "pdfSayfa": 106
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 119) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Gözlem ve algılama"
+            },
+            {
+              "metin": "Anlama ve yorumlama",
+              "yanilgiNotu": "Uyarıcıların algılanmasından sonra gerçekleşen anlamlandırma aşamasıdır."
+            },
+            {
+              "metin": "Uygulama ve sınama",
+              "yanilgiNotu": "Öğrenilen bilginin denenerek pekiştirildiği sonraki aşamalardan biridir."
+            },
+            {
+              "metin": "Kavrama ve yordama",
+              "yanilgiNotu": "Bilginin zihinde bütünleştirilip çıkarım yapılmasını içeren ileri bir adımdır."
+            },
+            {
+              "metin": "Algılama ve yansıtma",
+              "yanilgiNotu": "Yansıtma, bilginin işlenmesi ve dışa vurulması boyutunu kapsadığı için ilk basamak değildir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Öğrenmenin başlayabilmesi için bireyin önce çevresindeki uyarıcıları fark etmesi gerekir; bu nedenle sürecin ilk aşaması gözlem ve algılamadır."
+          ]
+        },
+        {
+          "id": "dn4-q55",
+          "dersId": "egitimin-teorik-temelleri",
+          "soru": "Antik Yunan’da temel eğitimini tamamlamış gençlere ücret karşılığında ders veren ve tarihteki ilk profesyonel eğitimciler sayılan düşünce akımı aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 55,
+            "basiliSayfa": 102,
+            "pdfSayfa": 107
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 119) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Sofistler"
+            },
+            {
+              "metin": "Epikürcüler",
+              "yanilgiNotu": "Mutluluğu ölçülü haz ve ruh dinginliğinde arayan felsefe okuludur; ilk ücretli öğretmenler olarak anılmaz."
+            },
+            {
+              "metin": "Stoacılar",
+              "yanilgiNotu": "Doğa yasalarına uyum ve öz denetimi merkeze alan Helenistik dönem okuludur."
+            },
+            {
+              "metin": "Kinikler",
+              "yanilgiNotu": "Toplumsal gelenekleri ve maddi değerleri reddeden sade yaşam anlayışını savunurlar."
+            },
+            {
+              "metin": "Pisagorcular",
+              "yanilgiNotu": "Matematik ve sayı mistisizmini temel alan kapalı bir düşünce topluluğudur."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "MÖ 5. yüzyılda Antik Yunan'da ortaya çıkan Sofistler (Protagoras, Gorgias, Hippias, Prodikos vb.), gençlere hitabet, dil, mantık ve tartışma sanatlarını ücret karşılığında öğrettikleri için ilk profesyonel eğitimciler olarak kabul edilirler.",
+            "Ücret karşılığı ders vermeleri nedeniyle özellikle Sokrates ve Platon tarafından eleştirilmişlerdir."
+          ]
+        },
+        {
+          "id": "dn4-q56",
+          "dersId": "egitimin-islevleri",
+          "konuId": "ei-toplumsal-ekonomik-siyasi",
+          "altKavram": "ekonomik-islev",
+          "siralamaSabit": true,
+          "soru": "I. Bireye üretim yeterliği kazandırma\nII. Bireyde tutumluluk alışkanlığı geliştirme\nIII. Bireye mevcut düzene uyum sağlama becerisi kazandırma\nIV. Eğitimdeki kaynakları akılcı biçimde kullanma\n\nBu maddelerden hangileri eğitimin ekonomik işlevleri arasında yer alır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 56,
+            "basiliSayfa": 102,
+            "pdfSayfa": 107
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 119) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I ve II",
+              "yanilgi": "bireysel-ekonomik-karisikligi"
+            },
+            {
+              "metin": "II ve III",
+              "yanilgi": "toplumsal-siyasal-karisikligi"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgi": "toplumsal-siyasal-karisikligi"
+            },
+            {
+              "metin": "I, II ve IV"
+            },
+            {
+              "metin": "I, II, III ve IV",
+              "yanilgi": "toplumsal-siyasal-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Eğitimin ekonomik işlevi; ekonominin ihtiyaç duyduğu nitelikli insan gücünü yetiştirme, üretim yeterliği kazandırma, tutumluluk bilinci geliştirme, verimliliği artırma ve eğitim kaynaklarını akılcı kullanma boyutlarını kapsar.",
+            "Bireye mevcut düzene uyum becerisi kazandırma ise ekonomik değil, daha çok toplumsal ve siyasal işlev alanına girer.",
+            "Bu nedenle birinci, ikinci ve dördüncü maddeler eğitimin ekonomik işlevlerindendir."
+          ]
+        },
+        {
+          "id": "dn4-q57",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Türk Millî Eğitim Sisteminde, 1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi’ne göre Bakanlığın hizmet birimleri arasında yer almayan birim aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 57,
+            "basiliSayfa": 102,
+            "pdfSayfa": 107
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 119–120) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hukuk Hizmetleri Genel Müdürlüğü",
+              "yanilgiNotu": "1 sayılı CBK'nın 303. maddesinde sayılan Bakanlık hizmet birimlerinden biridir."
+            },
+            {
+              "metin": "Talim ve Terbiye Kurulu Başkanlığı",
+              "yanilgiNotu": "1 sayılı CBK'nın 303. maddesinde sayılan Bakanlık hizmet birimlerinden biridir."
+            },
+            {
+              "metin": "Özel Kalem Müdürlüğü",
+              "yanilgiNotu": "1 sayılı CBK'nın 303. maddesinde sayılan Bakanlık hizmet birimlerinden biridir."
+            },
+            {
+              "metin": "Teftiş Kurulu Başkanlığı",
+              "yanilgiNotu": "1 sayılı CBK'nın 303. maddesinde sayılan Bakanlık hizmet birimlerinden biridir."
+            },
+            {
+              "metin": "İç Denetim Birimi Başkanlığı"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "1 sayılı Cumhurbaşkanlığı Teşkilatı Hakkında Cumhurbaşkanlığı Kararnamesi'nin 303. maddesinde Millî Eğitim Bakanlığının hizmet birimleri arasında Hukuk Hizmetleri Genel Müdürlüğü, Talim ve Terbiye Kurulu Başkanlığı, Teftiş Kurulu Başkanlığı ve Özel Kalem Müdürlüğü sayılmaktadır.",
+            "İç Denetim Birimi Başkanlığı bu maddede sayılan hizmet birimleri arasında yer almaz."
+          ]
+        },
+        {
+          "id": "dn4-q58",
+          "dersId": "degerler-egitimi",
+          "soru": "Türk eğitim sisteminin değer sınıflandırmasında öğrencilere kazandırılması hedeflenen kök değerler arasında aşağıdakilerden hangisi bulunmaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 58,
+            "basiliSayfa": 102,
+            "pdfSayfa": 107
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 120) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Vatanseverlik",
+              "yanilgiNotu": "Öğretim programlarında belirlenen on kök değerden biridir."
+            },
+            {
+              "metin": "Dürüstlük",
+              "yanilgiNotu": "Öğretim programlarında belirlenen on kök değerden biridir."
+            },
+            {
+              "metin": "Dostluk",
+              "yanilgiNotu": "Öğretim programlarında belirlenen on kök değerden biridir."
+            },
+            {
+              "metin": "Centilmenlik"
+            },
+            {
+              "metin": "Saygı",
+              "yanilgiNotu": "Öğretim programlarında belirlenen on kök değerden biridir."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Öğretim programlarında tanımlanan on kök değer; adalet, dostluk, dürüstlük, öz denetim, sabır, saygı, sevgi, sorumluluk, vatanseverlik ve yardımseverliktir.",
+            "Centilmenlik bu kök değerler listesinde yer almaz."
+          ]
+        },
+        {
+          "id": "dn4-q59",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Türk Millî Eğitim Sisteminin genel amaçlarını ve temel ilkelerini düzenleyen kanun aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 59,
+            "basiliSayfa": 102,
+            "pdfSayfa": 107
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 120) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Millî Eğitim Temel Kanunu"
+            },
+            {
+              "metin": "Millî Eğitim Bakanlığının Teşkilat ve Görevleri Hakkında Kanun",
+              "yanilgiNotu": "Bakanlığın kurumsal yapısını ve görev dağılımını konu alır; sistemin genel amaç ve ilkelerini belirleyen temel yasa değildir."
+            },
+            {
+              "metin": "İlköğretim ve Eğitim Kanunu",
+              "yanilgiNotu": "222 sayılı bu kanun ilköğretim kurumları ve zorunlu eğitime ilişkin esasları düzenler."
+            },
+            {
+              "metin": "Anayasa",
+              "yanilgiNotu": "Eğitim hakkının anayasal güvencesini oluşturur; sistemin genel amaç ve ilkelerini ayrıntılı olarak düzenleyen özel kanun değildir."
+            },
+            {
+              "metin": "Devlet Memurları Kanunu",
+              "yanilgiNotu": "657 sayılı bu kanun kamu görevlilerinin özlük hakları ve çalışma koşullarını düzenler."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "1739 sayılı Millî Eğitim Temel Kanunu; Türk millî eğitiminin genel amaç ve ilkelerini, eğitim sisteminin genel yapısını, öğretmenlik mesleğini, okul bina ve tesislerini, eğitim araç-gereçlerini ve devletin eğitim alanındaki görev ile sorumluluklarını bir bütün olarak düzenler."
+          ]
+        },
+        {
+          "id": "dn4-q60",
+          "dersId": "egitimin-temelleri",
+          "konuId": "et-temel-kavramlar-ve-turler",
+          "altKavram": "yaygin-egitim",
+          "soru": "Türk Millî Eğitim Sisteminde; örgün eğitime hiç başlamamış, herhangi bir kademesinde öğrenim gören ya da bu kademelerden ayrılmış kişilere, ilgi ve ihtiyaç duydukları alanlarda örgün eğitimle birlikte veya onun dışında sunulan eğitim etkinliklerinin tümünü kapsayan bölüm aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 60,
+            "basiliSayfa": 102,
+            "pdfSayfa": 107
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 120) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Çıraklık ve mesleki eğitim",
+              "yanilgi": "orgun-yaygin-karisikligi"
+            },
+            {
+              "metin": "Yaygın eğitim"
+            },
+            {
+              "metin": "Hizmet içi eğitim",
+              "yanilgi": "orgun-yaygin-karisikligi"
+            },
+            {
+              "metin": "Yaşam boyu eğitim",
+              "yanilgi": "amac-boyut-karisikligi"
+            },
+            {
+              "metin": "Uzaktan eğitim",
+              "yanilgi": "mekan-tuzagi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Türk millî eğitim sistemi örgün ve yaygın eğitim olmak üzere iki ana bölümden oluşur. Örgün eğitim okul öncesi, ilköğretim, ortaöğretim ve yükseköğretim kurumlarını kapsar.",
+            "Örgün eğitime hiç girmemiş, bir kademesinde bulunan ya da ayrılmış bireylere örgün eğitim yanında veya dışında düzenlenen tüm eğitim etkinlikleri yaygın eğitim kapsamındadır.",
+            "Çıraklık ve hizmet içi eğitim yaygın eğitimin alt uygulamalarıdır; yaşam boyu eğitim genel bir ilkeyi, uzaktan eğitim ise bir sunum biçimini anlatır."
+          ]
+        },
+        {
+          "id": "dn4-q61",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "I. Öğretim programlarının temel dayanağını 1739 sayılı Millî Eğitim Temel Kanunu'nun ilkeleri oluşturur.\nII. Okul öncesi, ilköğretim ve ortaöğretim kademelerinde programlar aracılığıyla yürütülen eğitim faaliyetleri birbirini tamamlayan bir bütünlük taşır.\nIII. Programların tümü, “Türkiye Yeterlilikler Çerçevesi”ndeki yetkinliklere ulaşmış; ilgi ve yetenekleri doğrultusunda mesleğe, yükseköğretime ve yaşama hazır bireyler yetiştirmeyi hedefler.\n\nTürkiye Yüzyılı Maarif Modeli'nin amaçlarına dair yukarıdaki yargılardan hangileri doğrudur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 61,
+            "basiliSayfa": 103,
+            "pdfSayfa": 108
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 120) ile doğrulandı."
+          },
+          "siralamaSabit": true,
+          "secenekler": [
+            {
+              "metin": "I ve II",
+              "yanilgiNotu": "Türkiye Yeterlilikler Çerçevesi yetkinlikleri ve öğrencileri hayata, mesleğe ve yükseköğretime hazırlama amacı da modele dâhildir."
+            },
+            {
+              "metin": "II ve III",
+              "yanilgiNotu": "Öğretim programları 1739 sayılı Millî Eğitim Temel Kanunu'nun ilke ve genel amaçları temel alınarak hazırlanmıştır."
+            },
+            {
+              "metin": "Yalnız III",
+              "yanilgiNotu": "Yasal dayanak ve kademeler arası tamamlayıcılık ilkeleri de modelin temel amaçları arasındadır."
+            },
+            {
+              "metin": "I ve III",
+              "yanilgiNotu": "Okul öncesi, ilköğretim ve ortaöğretim kademelerinin birbirinin tamamlayıcısı olması da doğru bir yargıdır."
+            },
+            {
+              "metin": "I, II ve III"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli'nde öğretim programları, 1739 sayılı Millî Eğitim Temel Kanunu'nun 2. maddesindeki Türk Millî Eğitiminin Genel Amaçları ile Temel İlkeleri birlikte esas alınarak oluşturulmuştur.",
+            "Okul öncesi, ilköğretim ve ortaöğretim kademelerindeki program çalışmaları birbirinin tamamlayıcısı olacak şekilde yapılandırılır; tüm programlar “Türkiye Yeterlilikler Çerçevesi”nde yer alan yetkinlikleri kazandırmayı ve öğrencileri ilgi ile yetenekleri doğrultusunda mesleğe, yükseköğretime ve yaşama hazırlamayı amaçlar. Bu nedenle üç yargı da doğrudur."
+          ]
+        },
+        {
+          "id": "dn4-q62",
+          "dersId": "degerler-egitimi",
+          "soru": "I. Adil: Herkesin eşit haklara sahip olduğuna inanır ve adaleti ilke edinir.\nII. Başkalarının haklarına saygı duyan: Dürüstlük, adalet ve empati gibi ahlaki değerleri yaşamına yansıtarak diğer insanların haklarını ve mahremiyetini gözetir.\nIII. Belagat sahibi: Dilin inceliklerini, söz sanatlarını ve iletişim becerilerini ustalıkla kullanır.\n\nYukarıdaki özelliklerden hangisi ya da hangileri Türkiye Yüzyılı Maarif Modeli öğrenci profilindeki “ahlaklı insan” bileşenleri arasında yer almaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 62,
+            "basiliSayfa": 103,
+            "pdfSayfa": 108
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 120) ile doğrulandı."
+          },
+          "siralamaSabit": true,
+          "secenekler": [
+            {
+              "metin": "I ve II",
+              "yanilgiNotu": "Adil olma ve başkalarının haklarına saygı duyma, “ahlaklı insan” profilinin temel bileşenleridir."
+            },
+            {
+              "metin": "II ve III",
+              "yanilgiNotu": "Başkalarının haklarına ve mahremiyetine saygı gösterme “ahlaklı insan” kapsamında yer alır."
+            },
+            {
+              "metin": "Yalnız III"
+            },
+            {
+              "metin": "I ve III",
+              "yanilgiNotu": "Adil olma özelliği doğrudan “ahlaklı insan” profilinin bir parçasıdır."
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgiNotu": "Adalet ve haklara saygı “ahlaklı insan” bileşenleridir; yalnızca belagat sahibi olma bu başlık dışındadır."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli'nde “ahlaklı insan” profili; adil olma, başkalarının haklarına saygı duyma, tabiata ve toplumsal sorunlara duyarlı olma, güvenilir, saygılı, doğru ve dürüst olma bileşenlerini kapsar.",
+            "Dilin inceliklerini, söz sanatlarını ve etkili iletişim becerilerini kullanmayı ifade eden “belagat sahibi” tanımı ise ahlaklı insan bileşenleri arasında yer almaz."
+          ]
+        },
+        {
+          "id": "dn4-q63",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "Türkiye Yüzyılı Maarif Modeli'nde yaşıtlarına kıyasla daha ileri düzeyde bulunan öğrenciler için geliştirilen; genişletilmiş ve derinlemesine öğrenme olanakları sunarak bu öğrencilerin bilgi ve becerilerini en üst seviyeye taşımayı hedefleyen farklılaştırma yaklaşımı aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 63,
+            "basiliSayfa": 103,
+            "pdfSayfa": 108
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 121) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bireyselleştirme",
+              "yanilgiNotu": "Öğretimin genel olarak bireysel farklılıklara göre planlanmasını anlatır; ileri düzey öğrencilere yönelik genişletme ve derinleştirme stratejisinin özel adı değildir."
+            },
+            {
+              "metin": "Destekleme",
+              "yanilgiNotu": "Destekleme, öğrenme sürecinde ek yardıma ihtiyaç duyan öğrenciler için yapılan uyarlama ve pekiştirme çalışmalarıdır."
+            },
+            {
+              "metin": "Zenginleştirme"
+            },
+            {
+              "metin": "İçerik düzenleme",
+              "yanilgiNotu": "İçerik düzenleme, konuların sırasını ve yapısını belirleme işlemidir; ileri düzey öğrencilere sunulan derinlemesine öğrenme stratejisi değildir."
+            },
+            {
+              "metin": "Evrensel tasarım",
+              "yanilgiNotu": "Evrensel öğrenme tasarımı, öğrenme ortamlarının tüm bireylere erişilebilir biçimde kurgulanması yaklaşımıdır."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Zenginleştirme, akranlarına göre daha ileri düzeyde olan öğrenciler için öğretim programının ötesine geçen, genişletilmiş ve derinlemesine öğrenme fırsatları sunan farklılaştırma stratejisidir.",
+            "Amaç, öğrencilerin karmaşık düşünme yapılarını ve ileri düzey kavramları keşfederek bilgi ve becerilerini mümkün olan en üst seviyeye çıkarmalarıdır."
+          ]
+        },
+        {
+          "id": "dn4-q64",
+          "dersId": "egitimde-program-gelistirme",
+          "soru": "Türkiye Yüzyılı Maarif Modeli'nde zümre öğretmenler kurulunun ders kapsamında yürütülmesine karar verdiği araştırma-gözlem, sosyal etkinlik, proje, yerel çalışmalar ve okuma etkinlikleri gibi uygulamalara ayrılan süreyi ifade eden ve öğretmenlere programı uyarlama esnekliği kazandıran kavram aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 64,
+            "basiliSayfa": 103,
+            "pdfSayfa": 108
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 121) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Ünite planı",
+              "yanilgiNotu": "Ünite planı tek bir ünitenin işlenişini düzenler; zümre kurulunun yerel/sosyal etkinlikler ve program uyarlama esnekliği için ayırdığı süreyi tanımlamaz."
+            },
+            {
+              "metin": "Yıllık plan",
+              "yanilgiNotu": "Yıllık plan tüm eğitim yılını kapsayan üst plandır; okul temelli planlama süresi bu planın içinde gösterilir."
+            },
+            {
+              "metin": "Okul gelişim planı",
+              "yanilgiNotu": "Okulun kurumsal iyileştirme hedeflerini içeren stratejik plandır; ders içi esnek etkinlik süresini ifade etmez."
+            },
+            {
+              "metin": "Okul temelli planlama"
+            },
+            {
+              "metin": "Öğrenme çıktısı planı",
+              "yanilgiNotu": "Öğretim programındaki hedeflere odaklanan dar bir kavramdır; araştırma, proje ve yerel çalışmalar için tanınan esneklik alanını karşılamaz."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Okul temelli planlama, zümre öğretmenler kurulu kararıyla araştırma-gözlem, sosyal etkinlik, proje, yerel çalışmalar ve okuma etkinliklerine ayrılan zaman dilimini tanımlar.",
+            "Programların tamamlayıcı ve destekleyici bir alanı olarak öğretmenlere özerklik ve uyarlama esnekliği sunar; ünite/tema süre tablolarında belirtilip yıllık planlara işlenir ve 1739 sayılı Kanun'un Genel Amaçları ile Temel İlkeleri gözetilerek uygulanır."
+          ]
+        },
+        {
+          "id": "dn4-q65",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-etik-ahlak-ve-kuramlar",
+          "altKavram": "etik-sistemleri",
+          "soru": "– Davranışın ahlaki doğruluğuna kişinin kendi vicdanı karar verir.\n– Değerlendirmede “Bu eylem bireyin vicdanını rahatlatıyor mu?” sorusu esas alınır.\n– Önde gelen temsilcisi Martin Buber'dir.\n\nTemel özellikleri sıralanan etik sistem aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 65,
+            "basiliSayfa": 104,
+            "pdfSayfa": 109
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 121) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Sosyal Yaşam Etiği",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Amaçlanan Sonuç Etiği",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Kural Etiği",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Kişisel Etik"
+            },
+            {
+              "metin": "Toplumsal Sözleşme Etiği",
+              "yanilgi": "sistem-olcut-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Kişisel Etik sisteminde bir eylemin ahlaki doğruluğu kişinin kendi vicdanına dayanır ve temel ölçüt, davranışın bireyin vicdanına huzur verip vermediğidir.",
+            "Martin Buber bu yaklaşımın en bilinen temsilcisidir."
+          ]
+        },
+        {
+          "id": "dn4-q66",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-etik-ahlak-ve-kuramlar",
+          "altKavram": "etik-sistemleri",
+          "soru": "Toplumsal Sözleşme Etiği yaklaşımında bir eylemin ahlaki doğruluğu değerlendirilirken hangi soruya yanıt aranır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 66,
+            "basiliSayfa": 104,
+            "pdfSayfa": 109
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 121) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Birey, sosyal ilke ve standartları içselleştirip benimsemiş mi?"
+            },
+            {
+              "metin": "Kişi, insanlarla ve öteki canlılarla etkileşimlerinde kurallara uyuyor mu?",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Davranış; toplumsal kurallara, standartlara ve yasalara uygun mu?",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Davranış, kişinin vicdanında huzur oluşturuyor mu?",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Davranış bir fayda ortaya çıkarıyor mu?",
+              "yanilgi": "sistem-olcut-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Toplumsal Sözleşme Etiği, bireyin toplumda geçerli olan sosyal ilke ve standartları benimseyip benimsemediğini sorgular.",
+            "Ayırt edici nokta: vicdan huzuru Kişisel Etik, fayda sağlama Amaçlanan Sonuç Etiği, insan ve canlılarla ilişkilerde kurallara uyma Sosyal Yaşam Etiği, dışsal kural/standart ve yasalara uygunluk ise Kural Etiği ölçütüdür."
+          ]
+        },
+        {
+          "id": "dn4-q67",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-etik-ahlak-ve-kuramlar",
+          "altKavram": "etik-sistemleri",
+          "soru": "Bir davranışın ahlaki açıdan doğru kabul edilmesinde ölçütün standartlar ve yasalar olduğunu savunan etik sistem aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 67,
+            "basiliSayfa": 104,
+            "pdfSayfa": 109
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 121) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Kişisel Etik",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Sosyal Yaşam Etiği",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Toplumsal Sözleşme Etiği",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Amaçlanan Sonuç Etiği",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Kural Etiği"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Eylemin ahlaki doğruluğunu doğrudan konulan standartlar, kurallar ve yasalarla ölçen sistem Kural Etiği'dir.",
+            "Buna karşılık bireyin vicdanını esas alan yaklaşım Kişisel Etik, eylemin sonucundaki faydaya bakan yaklaşım Amaçlanan Sonuç Etiği, sosyal ilke ve standartların benimsenmesini vurgulayan yaklaşım ise Toplumsal Sözleşme Etiği olarak ayrılır."
+          ]
+        },
+        {
+          "id": "dn4-q68",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-etik-ahlak-ve-kuramlar",
+          "altKavram": "etik-ahlak",
+          "soru": "“Bir toplumda bireylerin benimsediği ve uymakla yükümlü olduğu davranış kalıpları ile kurallar bütünüdür.”\n\nVerilen tanım aşağıdaki kavramlardan hangisine aittir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 68,
+            "basiliSayfa": 104,
+            "pdfSayfa": 109
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 121) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Etik Kodlar",
+              "yanilgi": "etik-ahlak-ters"
+            },
+            {
+              "metin": "Etik",
+              "yanilgi": "etik-ahlak-ters"
+            },
+            {
+              "metin": "Değerler",
+              "yanilgi": "etik-ahlak-ters"
+            },
+            {
+              "metin": "Etik İkilem",
+              "yanilgi": "etik-ahlak-ters"
+            },
+            {
+              "metin": "Ahlak"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Belirli bir toplumda yaşayan insanların benimsediği, uymak zorunda kaldığı davranış biçimleri ve kurallar bütünü “ahlak” kavramıyla tanımlanır.",
+            "Etik ise bu ahlaki ilkeleri ve doğru-yanlış ölçütlerini felsefi açıdan sorgulayan ve sistemleştiren üst disiplindir."
+          ]
+        },
+        {
+          "id": "dn4-q69",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "soru": "İlker Öğretmen, “Canlıları örneklerle benzerlik ve farklılıklarına göre sınıflandırır.” kazanımı için bir öğretim materyali hazırlayacaktır. Bitkiler, hayvanlar, mantarlar ve mikroskobik canlılar gibi çok sayıda grubu kapsadığı için öğrencilerin konuyu kavramakta zorlanacağını düşünen öğretmen, sözel ve görsel bilgiyi birleştirerek içeriği daha sade sunmayı amaçlamaktadır. Bu durumda İlker Öğretmen'in hangi materyali tercih etmesi en uygun olur?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 69,
+            "basiliSayfa": 104,
+            "pdfSayfa": 109
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 121) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "İnfografik"
+            },
+            {
+              "metin": "Akış şeması",
+              "yanilgiNotu": "Akış şeması bir sürecin ardışık işlem adımlarını göstermek için kullanılır; canlı sınıflaması gibi sözel-görsel özet sunumlara yönelik değildir."
+            },
+            {
+              "metin": "Harita ve Atlas",
+              "yanilgiNotu": "Harita ve atlaslar mekânsal ve coğrafi dağılımı göstermek amacıyla kullanılır."
+            },
+            {
+              "metin": "Karikatür",
+              "yanilgiNotu": "Mizahi ve eleştirel görselleştirme sunar; geniş bir sınıflandırma içeriğini düzenli ve sade bir bilgi bütünlüğüyle aktarmada yetersiz kalır."
+            },
+            {
+              "metin": "Balık kılçığı",
+              "yanilgiNotu": "Balık kılçığı (Ishikawa) diyagramı bir problemin neden-sonuç ilişkilerini çözümlemek için kullanılır."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İnfografik, görsel ve sözel bilgiyi bir araya getirerek yoğun ve çok başlık içeren konuları sade, düzenli ve anlaşılır biçimde sunan görsel materyaldir.",
+            "Canlılar âleminin çok sayıda grubunu benzerlik ve farklılıklarıyla tek bakışta kavratmak için en etkili araç infografiktir."
+          ]
+        },
+        {
+          "id": "dn4-q70",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "soru": "Hayal gücü güçlü ve okumayı seven Mehmet Akif, yazı yazmaktan hiç hoşlanmamaktadır. Öğretmeninin okunan öyküleri deftere yazarak özetlemesini ısrarla istemesi, öğrencinin kitaplardan giderek uzaklaşmasına yol açmaktadır. Ailesi alternatif bir yol talep ederken öğretmen de özetleme becerisinden vazgeçmemekte kararlıdır. Mehmet Akif'in öğrenme özellikleri dikkate alındığında bu sorunu çözebilecek en uygun dijital platform aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 70,
+            "basiliSayfa": 105,
+            "pdfSayfa": 110
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Dijital öykü"
+            },
+            {
+              "metin": "Bloglar",
+              "yanilgiNotu": "Bloglar ağırlıklı olarak yazılı gönderi ve günlük paylaşımına dayandığından yazmayı sevmeyen öğrenci için uygun değildir."
+            },
+            {
+              "metin": "Forumlar",
+              "yanilgiNotu": "Forumlar metin tabanlı tartışma ve yorum ortamlarıdır; yazma isteksizliği olan öğrencinin özetleme motivasyonunu artırmaz."
+            },
+            {
+              "metin": "Artırılmış gerçeklik",
+              "yanilgiNotu": "Fiziksel çevreye sanal nesneler ekleyen bir teknolojidir; okunan bir öyküyü kişisel kurgu ve özetleme biçiminde yeniden sunmaya odaklı değildir."
+            },
+            {
+              "metin": "Sanal sınıf",
+              "yanilgiNotu": "Çevrim içi ders işleme ortamıdır; öğrenciye öyküyü yaratıcı ve çoklu ortamlı şekilde özetleme biçimi sunan özel bir araç değildir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Dijital öykü (dijital hikâyeleme); geleneksel öykü anlatımını metin, görsel, ses, video, animasyon ve müzik gibi çoklu ortam ögeleriyle yazılımlar üzerinden birleştiren yaratıcı bir anlatım aracıdır.",
+            "Deftere özet yazmaktan kaçınan fakat okumayı seven ve hayal gücü geniş Mehmet Akif, okuduğu öyküleri dijital öykü yoluyla özetleyerek hem öğretmenin beklentisini karşılar hem de okuma ilgisini korur."
+          ]
+        },
+        {
+          "id": "dn4-q71",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-teknikler-2",
+          "altKavram": "workshop",
+          "soru": "– Katılımcılar bir araya gelerek toplantının temel ve alt amaçlarını belirler, ardından çalışma grupları kurulur.\n– Her grup kendi atölyesinde konuyu tartışır, yeni fikirler geliştirir ve bu fikirleri uygulamalı olarak sınar.\n– Sürecin bitiminde tüm katılımcılar yeniden buluşur; atölye önerileri ortaklaşa değerlendirilip karara bağlanır ve sonuç raporu oluşturulur.\n\nSoyut bilgilerin uygulamalı biçimde irdelenmesine imkân veren bu öğretim tekniği hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 71,
+            "basiliSayfa": 105,
+            "pdfSayfa": 110
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Argümantasyon",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Bireysel çalışma",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Workshop"
+            },
+            {
+              "metin": "Sempozyum",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            },
+            {
+              "metin": "Ayrılıp-Birleşme",
+              "yanilgi": "teknik-ozellik-eslesmesi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Workshop (çalıştay), genellikle belirli bir alanda uzman kişilerin kısa bir zaman diliminde (örneğin 3–4 gün) toplanarak belirlenen amaçlar doğrultusunda atölye gruplarına ayrıldığı, fikir üretip uygulama yaptığı ve sonunda bir araya gelerek ortak karar ile sonuç raporu hazırladığı tekniktir.",
+            "Özellikle güncel sorunlara pratik ve soyut kavramlara uygulamalı çözümler geliştirmek amacıyla kullanılır."
+          ]
+        },
+        {
+          "id": "dn4-q72",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-teknikler-3",
+          "altKavram": "gosteri",
+          "soru": "Bir sosyal bilgiler öğretmeni, bilgileri yalnızca sözel yolla aktarmanın yeterli olmayacağını düşünmektedir. Sınıfa Türkiye haritası getirir ve Marmara Bölgesi'nin fiziki özelliklerini harita üzerinde gerçekleştirdiği işlemlerle öğrencilere izleterek aktarır. Bu öğretmenin başvurduğu öğretim yöntem veya tekniği aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 4",
+            "soruNo": 72,
+            "basiliSayfa": 105,
+            "pdfSayfa": 110
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 4 çözüm sayfası (PDF 122) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Gösterim"
+            },
+            {
+              "metin": "Tartışma",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Metafor",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Soru cevap",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            },
+            {
+              "metin": "Anlatım",
+              "yanilgi": "benzetim-gosteri-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Öğretmen merkezli olarak yürütülen gösterim (gösteri/demonstrasyon), anlatımın görsel ve işitsel araçlarla somutlaştırılmış hâlidir ve “göster-izlet” esasına dayanır.",
+            "Öğretmenin harita üzerinde uygulamalar yaparak Marmara Bölgesi'nin fiziki özelliklerini görme ve işitme duyularına hitap edecek şekilde aktarması doğrudan gösterim tekniğine örnektir."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yargi-deneme-5",
+      "ad": "Yargı MEB-AGS Deneme 5",
+      "sureDk": 40,
+      "mevzuatSayisi": 8,
+      "kaynak": {
+        "kod": "DENEME",
+        "pdfSayfaAraligi": [
+          133,
+          151
+        ]
+      },
+      "sorular": [
+        {
+          "id": "dn5-q49",
+          "dersId": "egitimde-program-gelistirme",
+          "konuId": "pg-program-turleri-ve-ogeleri",
+          "altKavram": "programin-ogeleri",
+          "soru": "Program; belli bir amaca ulaşabilmek için yapılacak aktiviteler, bu aktivitelerin sıralanması, zamanı, nasıl yapılacağı ve yapılan işlerin nasıl değerlendirileceğinin belirlenmesidir. Yunanca kökenli olan program kelimesi; yapılacak işin bölümlerini, sırasını, zamanını, nasıl yapılacağını gösteren tasarı anlamına gelmektedir. Program; gelecekte yapılması/kazanılması istenenlere ulaşmak için, elde bulunan imkânları düzenlemektir.\n\nAşağıdakilerden hangisi programda “ne öğreteceğiz” sorusuna yanıt verir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 49,
+            "basiliSayfa": 128,
+            "pdfSayfa": 133
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 146) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "İçerik"
+            },
+            {
+              "metin": "Kazanım",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            },
+            {
+              "metin": "Yöntem",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            },
+            {
+              "metin": "Araç gereç",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            },
+            {
+              "metin": "Amaç",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Bir programın temel ögeleri kazanım/amaç/hedefler, içerik, öğrenme-öğretme süreci ve ölçme ve değerlendirmedir.",
+            "Bu soruların karşılıkları şu şekildedir: “niçin öğreteceğiz” sorusu kazanım/amaç, “ne öğreteceğiz” sorusu içerik, “ne zaman öğreteceğiz” sorusu süre ve tarih, “kime öğreteceğiz” sorusu sınıf/hedef öğrenci kitlesi, “nasıl öğreteceğiz” sorusu strateji/yöntem/teknik, “ne ile öğreteceğiz” sorusu araç-gereç/materyal ve “ne kadar öğrendiler” sorusu ölçme ve değerlendirme ögesine yanıt verir.",
+            "Dolayısıyla “ne öğreteceğiz” sorusuna yanıt veren öge içeriktir."
+          ]
+        },
+        {
+          "id": "dn5-q50",
+          "dersId": "egitimin-temelleri",
+          "soru": "Öğrenme, bireyin davranışında ya da bireyin bir davranışı gösterme yeterliliğinde yaşantısı yoluyla meydana gelen kalıcı izli değişimdir. Bu tanımı incelediğimizde bireyin davranışında ya da bireyin bir davranışı gösterme yeterliliğinde ifadeleri ile bireyin ---- değiştirmesi gerekiyor sorusuna, yaşantısı yoluyla ifadesi ile ---- sorusuna cevap alırken kalıcı izli ifadesi ile bu değişimin ---- hakkında vurgu karşımıza çıkmaktadır.\n\nYukarıda yer alan boşluklara sırasıyla aşağıdakilerden hangisi gelmelidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 50,
+            "basiliSayfa": 128,
+            "pdfSayfa": 133
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 147) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Nasıl - Neyi - Ölçütü",
+              "yanilgiNotu": "İlk boşluk davranıştaki değişimin neyi ifade ettiğini sorduğu için 'Nasıl' ile başlamaz."
+            },
+            {
+              "metin": "Neyi - Nasıl - Ölçütü"
+            },
+            {
+              "metin": "Ölçütü - Neyi - Nasıl",
+              "yanilgiNotu": "Davranış veya yeterlilik değişimi ölçüt değil, değişen şeyin ('Neyi') karşılığıdır."
+            },
+            {
+              "metin": "Nasıl - Ölçütü - Neyi",
+              "yanilgiNotu": "'Yaşantısı yoluyla' ifadesi ölçütü değil süreci ('Nasıl'); 'kalıcı izli' ise ölçütü belirtir."
+            },
+            {
+              "metin": "Neyi - Ölçütü - Nasıl",
+              "yanilgiNotu": "İkinci ve üçüncü boşlukların sırası terstir: 'yaşantısı yoluyla' nasıl, 'kalıcı izli' ise ölçüttür."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Öğrenme tanımında “bireyin davranışında ya da bireyin bir davranışı gösterme yeterliliğinde” ifadesi bireyin neyi değiştirmesi gerektiğini belirtir.",
+            "“Yaşantısı yoluyla” ifadesi değişimin nasıl gerçekleştiğine, “kalıcı izli” ifadesi ise bu değişimin ölçütüne vurgu yapar.",
+            "Bu nedenle boşluklara sırasıyla Neyi - Nasıl - Ölçütü gelmelidir."
+          ]
+        },
+        {
+          "id": "dn5-q51",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-isbirlikli-ve-coklu-zeka",
+          "altKavram": "zeka-alanlari",
+          "soru": "Nezir Öğretmen’in, “ben ve ailem” konusunda öğrencilerine; kendini tanıtmanın neden önemli, ev adresinin ve telefon numarasının bilinmesinin neden gerekli olduğunu sorması, çoklu zekâ kuramına göre aşağıdaki zekâ alanlarından hangisine hitap eder?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 51,
+            "basiliSayfa": 129,
+            "pdfSayfa": 134
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 147) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Uzamsal",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Dilsel",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Öze dönük",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Sosyal",
+              "yanilgi": "zeka-alani-eslestirme-karisikligi"
+            },
+            {
+              "metin": "Mantıksal"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Öğretmenin öğrencilerden kendilerini tanıtmanın, ev adresini ve telefon numarasını bilmenin niçin gerekli olduğunu sorgulamalarını istemesi akıl yürütme ve neden-sonuç ilişkisi kurma gerektirir.",
+            "Mantıksal-matematiksel zekâ; mantıksal düşünme, tümevarım ve tümdengelim, sonuç çıkarma, ilişki bulma, soyut yapıları tanıma ve bilimsel sorgulama becerilerini kapsar.",
+            "Dolayısıyla bu etkinlik mantıksal zekâ alanına hitap eder."
+          ]
+        },
+        {
+          "id": "dn5-q52",
+          "dersId": "ogretim-yontem-ve-teknikleri",
+          "konuId": "oyt-davranisci-modeller",
+          "altKavram": "programli-ogretim",
+          "soru": "Ayşe Öğretmen, 50’ye kadar olan sayılarla toplama işlemini öğrenemeyen öğrencisi için yazılı bir materyal hazırlar. Bu materyalde içerik, “50’ye kadar ritmik saymalar” ön koşuluna göre belirlenmiştir. Her içerikle ilgili öğrencinin yerine getirmesi gereken ödevler vardır. Öğrenci kendi cevabını bir sonraki adıma geçmeden önce doğru cevapla karşılaştırabilmektedir. Bir adımdaki görevler başarılmadan diğerine geçilememektedir.\n\nAyşe Öğretmen’in hazırladığı materyal aşağıdaki öğretim model veya yaklaşımlarından hangisinin ilkelerini yansıtmaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 52,
+            "basiliSayfa": 129,
+            "pdfSayfa": 134
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 147) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Beyin temelli öğrenme",
+              "yanilgi": "model-adi-karisikligi"
+            },
+            {
+              "metin": "Çoklu zekâ",
+              "yanilgi": "model-adi-karisikligi"
+            },
+            {
+              "metin": "Kuantum öğrenme",
+              "yanilgi": "model-adi-karisikligi"
+            },
+            {
+              "metin": "Programlı öğretim"
+            },
+            {
+              "metin": "Tam öğrenme",
+              "yanilgi": "programli-tam-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Materyalde öğrencinin bireysel hızıyla çalışması, içeriğin ön koşullara göre küçük adımlara bölünmesi, öğrencinin aktif katılımı ve bir sonraki adıma geçmeden anında dönüt-düzeltme alması programlı öğretim ilkeleridir.",
+            "Tam öğrenme modelinde de ön koşul ve dönüt bulunsa da ilerleme grup hızına göre yapılır; bireysel yazılı materyalle kendi hızında ilerleme programlı öğretime özgüdür."
+          ]
+        },
+        {
+          "id": "dn5-q53",
+          "dersId": "egitimde-program-gelistirme",
+          "konuId": "pg-program-turleri-ve-ogeleri",
+          "altKavram": "programin-ogeleri",
+          "soru": "Aşağıda felsefenin eğitim programına etkisiyle ilgili bazı sorular yer almaktadır.\n\nI. Bilginin kaynağı, alanı ve kapsamı ne olmalıdır?\nII. Nasıl öğretilmeli ve ne tür yaşantılar tasarlanmalıdır?\nIII. Bireyler ve toplum için ortak ölçütler var mıdır?\n\nBu sorulara verilen cevapların karşılığı olan eğitim programı ögeleri aşağıdakilerden hangisinde sırasıyla verilmiştir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 53,
+            "basiliSayfa": 129,
+            "pdfSayfa": 134
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 147) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Eğitim durumları – Hedef – İçerik",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            },
+            {
+              "metin": "Eğitim durumları – İçerik – Hedef",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            },
+            {
+              "metin": "Hedef – İçerik – Eğitim durumları",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            },
+            {
+              "metin": "İçerik – Eğitim durumları – Hedef"
+            },
+            {
+              "metin": "İçerik – Hedef – Eğitim durumları",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Bilginin kaynağı, alanı ve kapsamını soran birinci öncül doğrudan bilgiyi ve öğretilecek konuları ele aldığı için içerik ögesine karşılık gelir.",
+            "Nasıl öğretileceğini ve ne tür yaşantılar tasarlanacağını soran ikinci öncül dersin işlenişini ifade ettiği için eğitim durumları ögesiyle bağlantılıdır.",
+            "Bireyler ve toplum için ortak ölçütler olup olmadığını soran üçüncü öncül ise bireyde geliştirilmesi amaçlanan istendik özelliklere dayandığı için hedef ögesine yöneliktir. Doğru sıra İçerik – Eğitim durumları – Hedef şeklindedir."
+          ]
+        },
+        {
+          "id": "dn5-q54",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+          "altKavram": "baltacioglu-ilkeleri",
+          "soru": "Eğitim bir öğretim işi değil bir yaşama biçimidir ve okulun görevi çocukları hayata hazırlamaktır. Bilgiyi sadece sunmanın yetmediğini ve onu çocuklara hayatın içinde kullanmayı öğretmenin önemli olduğunu belirterek İnsanı yetiştirmede değişmez 5 temel ilkeyi savunmuştur. Bunlar; kişilik, ortam, çalışma, verim ve başlatma ilkesi.\n\nYukarıda görüşlerine yer verilen eğitimci-yazar aşağıdakilerden hangisidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 54,
+            "basiliSayfa": 129,
+            "pdfSayfa": 134
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 147) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Prens Sabahattin",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "Emrullah Efendi",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "Ziya Gökalp",
+              "yanilgi": "turk-egitimci-karisikligi"
+            },
+            {
+              "metin": "İsmail Hakkı Baltacıoğlu"
+            },
+            {
+              "metin": "Mustafa Necati",
+              "yanilgi": "turk-egitimci-karisikligi"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Eğitimi bir öğretim işi değil yaşama biçimi olarak gören, bilgiyi hayatın içinde kullanmayı savunan ve kişilik, ortam, çalışma, verim ile başlatma ilkelerini ileri süren eğitimci İsmail Hakkı Baltacıoğlu’dur."
+          ]
+        },
+        {
+          "id": "dn5-q55",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+          "altKavram": "ilerlemecilik",
+          "soru": "Atatürk Lisesi öğrencisi Selin, matematik dersinde öğretmenine konuların çok yoğun olduğunu ve bu konuları öğrenmekte zorlandığını belirtmiştir. Öğretmeni ise Selin’e matematik dersinin öneminden bahsederek bu dersi öğrenmesi gerektiğini ifade etmiştir. Bunun üzerine Selin, matematik dersinin günlük hayatla ilişkilendirilmesi, öğrencinin ilgi ve ihtiyaçlarına göre düzenlenmesi durumunda daha yararlı olacağını düşündüğünü dile getirmiştir.\n\nSelin’in bu düşüncesi, aşağıdaki felsefelerden hangisinin kapsamında yer almaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 55,
+            "basiliSayfa": 130,
+            "pdfSayfa": 135
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 147) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "İlerlemecilik"
+            },
+            {
+              "metin": "Daimîcilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            },
+            {
+              "metin": "Yeniden kurmacılık",
+              "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi"
+            },
+            {
+              "metin": "Varoluşçuluk",
+              "yanilgi": "geleneksel-cagdas-ters"
+            },
+            {
+              "metin": "Esasicilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İlerlemecilik, bireyi merkeze alarak bilginin aktif yaşantılar yoluyla anlamlandırılmasını ve eğitimin yaşamın hazırlığı değil bizzat kendisi olmasını savunur.",
+            "Selin’in dersin günlük hayatla ilişkilendirilmesi ve öğrencinin ilgi ve ihtiyaçlarına göre düzenlenmesi yönündeki düşüncesi ilerlemecilik eğitim felsefesine uygundur."
+          ]
+        },
+        {
+          "id": "dn5-q56",
+          "dersId": "ogrenme-psikolojisi",
+          "soru": "Ali’nin ısıtılmış tavuğu yediğinde midesinin bulanması ile Mehmet’in sınavı olduğu günler midesinin bulanması örnekleri aşağıdakilerden hangileri ile açıklanabilir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 56,
+            "basiliSayfa": 130,
+            "pdfSayfa": 135
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 148) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Fizyolojik tepki — Öğrenilmiş refleks"
+            },
+            {
+              "metin": "Fizyolojik tepki — Refleks",
+              "yanilgiNotu": "Sınav günü mide bulanması doğuştan gelen refleks değil, koşullanmayla öğrenilmiş tepkidir."
+            },
+            {
+              "metin": "Refleks — Öğrenilmiş çaresizlik",
+              "yanilgiNotu": "Sınavda mide bulanması çaresizlik inancını değil koşullu tepkiyi ifade eder."
+            },
+            {
+              "metin": "Öğrenilmiş davranış — Fizyolojik tepki",
+              "yanilgiNotu": "Örneklerin sırası ve nitelikleri terstir; ilk örnek biyolojik tepki, ikinci örnek öğrenilmiş tepkidir."
+            },
+            {
+              "metin": "Öğrenilmiş davranış — Duygusal tepki",
+              "yanilgiNotu": "Uygunsuz/ısıtılmış tavuk sonrası mide bulantısı öğrenilmiş davranış değil biyolojik bir tepkidir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Fizyolojik tepki, organizmanın içsel uyarıcılara ya da çevresel değişikliklere karşı öğrenilmeden, doğrudan biyolojik olarak verdiği bedensel yanıttır; Ali’nin tavuk yedikten sonra midesinin bulanması buna örnektir.",
+            "Öğrenilmiş refleks ise klasik koşullanma yoluyla edinilen tepkiyi ifade eder; Mehmet’in sınav günlerinde midesinin bulanması bu şekilde öğrenilmiş bir tepkidir.",
+            "Dolayısıyla örnekler sırasıyla fizyolojik tepki ve öğrenilmiş refleks ile açıklanır."
+          ]
+        },
+        {
+          "id": "dn5-q57",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Aşağıdakilerden hangisi, yükseköğretimin amaç ve görevlerinden değildir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 57,
+            "basiliSayfa": 130,
+            "pdfSayfa": 135
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 148) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Çeşitli kademelerde bilimsel öğretim yapmak",
+              "yanilgiNotu": "Bu ifade yükseköğretimin amaç ve görevleri arasındadır."
+            },
+            {
+              "metin": "Çağımızın bilimsel, teknolojik, iktisadî, sosyal ve kültürel gelişmelerine uymalarını sağlayıcı eğitim imkânları hazırlamak"
+            },
+            {
+              "metin": "Türk toplumunun genel seviyesini yükseltici ve kamuoyunu aydınlatıcı bilim verilerini sözle, yazı ile halka yaymak ve yaygın eğitim hizmetlerinde bulunmak",
+              "yanilgiNotu": "Bilim verilerini halka yaymak ve yaygın eğitim hizmeti sunmak yükseköğretimin görevlerindendir."
+            },
+            {
+              "metin": "Yurdumuzu ilgilendirenler başta olmak üzere, bütün bilimsel, teknik ve kültürel sorunları çözmek için bilimleri genişletip derinleştirecek inceleme ve araştırmalarda bulunmak",
+              "yanilgiNotu": "Bilimsel inceleme ve araştırma yapmak yükseköğretimin temel görevlerindendir."
+            },
+            {
+              "metin": "Araştırma ve incelemelerinin sonuçlarını gösteren, bilim ve tekniğin ilerlemesini sağlayan her türlü yayınları yapmak",
+              "yanilgiNotu": "Araştırma sonuçlarını yayımlamak yükseköğretimin görevleri arasındadır."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çeşitli kademelerde bilimsel öğretim yapmak, bilim verilerini halka yaymak, bilimsel ve teknik sorunları çözmek için araştırma yapmak ve bu sonuçları yayımlamak yükseköğretimin amaç ve görevlerindendir.",
+            "Çağımızın bilimsel, teknolojik, iktisadî, sosyal ve kültürel gelişmelerine uymalarını sağlayıcı eğitim imkânları hazırlamak ise yaygın eğitimin özel amaçları arasında yer alır."
+          ]
+        },
+        {
+          "id": "dn5-q58",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Aşağıdakilerden hangisi Hayat Boyu Öğrenme Genel Müdürlüğünün görevleri arasında yer almaz?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 58,
+            "basiliSayfa": 130,
+            "pdfSayfa": 135
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 148) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yaygın eğitim ve öğretim ile açık öğretim hizmetlerini yürütmek",
+              "yanilgiNotu": "Yaygın ve açık öğretim hizmetlerini yürütmek Hayat Boyu Öğrenme Genel Müdürlüğünün görevidir."
+            },
+            {
+              "metin": "Zorunlu eğitim dışında, eğitim ve öğretimi hayat boyu devam edecek şekilde yaygınlaştırmak amacıyla çalışmalar yapmak",
+              "yanilgiNotu": "Eğitimi hayat boyu yaygınlaştırmak Hayat Boyu Öğrenme Genel Müdürlüğünün görevidir."
+            },
+            {
+              "metin": "Eğitim-istihdam ilişkisini güçlendirecek, meslekî eğitimi yaygınlaştıracak politika ve stratejiler geliştirmek, uygulamak ve uygulanmasını koordine etmek"
+            },
+            {
+              "metin": "Örgün eğitim sistemine girmemiş, herhangi bir eğitim kademesinden ayrılmış veya bitirmiş vatandaşlara yaygın eğitim yoluyla genel veya meslekî ve teknik öğretim alanlarında eğitim ve öğretim vermek",
+              "yanilgiNotu": "Yaygın eğitim yoluyla genel veya mesleki öğretim sunmak Hayat Boyu Öğrenme Genel Müdürlüğünün görevidir."
+            },
+            {
+              "metin": "Yaygın eğitim ve öğretim okul ve kurumlarının eğitim ve öğretim programlarını, ders kitaplarını, eğitim araç-gereçlerini hazırlamak veya hazırlatmak ve Talim ve Terbiye Kuruluna sunmak",
+              "yanilgiNotu": "Yaygın eğitim kurumlarının program ve araç-gereçlerini hazırlayıp Talim ve Terbiye Kuruluna sunmak bu genel müdürlüğün görevidir."
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Eğitim-istihdam ilişkisini güçlendirecek, meslekî eğitimi yaygınlaştıracak politika ve stratejiler geliştirmek, uygulamak ve uygulanmasını koordine etmek Mesleki ve Teknik Eğitim Genel Müdürlüğünün görevleri arasındadır.",
+            "Diğer ifadeler ise Hayat Boyu Öğrenme Genel Müdürlüğünün görev kapsamında yer alır."
+          ]
+        },
+        {
+          "id": "dn5-q59",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "Mesleklerin kademeleri ve her kademenin unvan, yetki ve sorumlulukları kanunla tespit edilir ve her derece ve türdeki örgün ve yaygın mesleki eğitim kurumlarının kuruluş ve programları bu kademelere uygun olarak düzenlenir.\n\nYukarıda yer alan ifade aşağıdaki Millî Eğitim İlkelerinden hangisinin kapsamında yer almaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 59,
+            "basiliSayfa": 131,
+            "pdfSayfa": 136
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 148) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Planlılık"
+            },
+            {
+              "metin": "Süreklilik",
+              "yanilgiNotu": "Süreklilik eğitimin yaşam boyu devam etmesini vurgular; meslek kademeleri ve kurum düzeni değildir."
+            },
+            {
+              "metin": "Yöneltme",
+              "yanilgiNotu": "Yöneltme bireylerin ilgi ve yeteneklerine göre okul ve mesleklere yönlendirilmesini ifade eder."
+            },
+            {
+              "metin": "Eğitim hakkı",
+              "yanilgiNotu": "Eğitim hakkı ilköğretimin hak olması ve sonraki kademelerden yetenek ölçüsünde yararlanmayı düzenler."
+            },
+            {
+              "metin": "Bilimsellik",
+              "yanilgiNotu": "Bilimsellik program ve yöntemlerin bilimsel esaslara göre geliştirilmesini ifade eder."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Mesleklerin kademelerinin, unvan, yetki ve sorumluluklarının kanunla tespit edilmesi ve örgün-yaygın mesleki eğitim kurumlarının kuruluş ve programlarının bu kademelere uygun düzenlenmesi Millî Eğitimin Temel İlkelerinden planlılık ilkesi kapsamında yer alır."
+          ]
+        },
+        {
+          "id": "dn5-q60",
+          "dersId": "turk-milli-egitim-sistemi",
+          "soru": "I. Eğitim kurumları dil, ırk, cinsiyet, engellilik ve din ayırımı gözetilmeksizin herkese açıktır. (Genellik ve eşitlik)\nII. Milli eğitim hizmeti, Türk vatandaşlarının istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenlenir. (Ferdin ve toplumun ihtiyaçları)\nIII. İlköğretim görmek her Türk vatandaşının hakkıdır. (Eğitim hakkı)\n\nTürk Milli Eğitiminin Temel İlkeleri ile ilgili verilen bilgiler doğru-yanlış olarak değerlendirildiğinde sıralamanın nasıl olması gerekir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 60,
+            "basiliSayfa": 131,
+            "pdfSayfa": 136
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 148) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I. Doğru – II. Yanlış – III. Yanlış",
+              "yanilgiNotu": "İkinci ve üçüncü eşleştirmeler de 1739 sayılı Kanun'a göre doğrudur."
+            },
+            {
+              "metin": "I. Doğru – II. Yanlış – III. Doğru",
+              "yanilgiNotu": "İkinci ifade ferdin ve toplumun ihtiyaçları ilkesinin tam karşılığıdır ve doğrudur."
+            },
+            {
+              "metin": "I. Yanlış – II. Yanlış – III. Doğru",
+              "yanilgiNotu": "Birinci ve ikinci ifadeler de Türk Millî Eğitiminin Temel İlkeleriyle birebir uyumludur."
+            },
+            {
+              "metin": "I. Yanlış – II. Doğru – III. Doğru",
+              "yanilgiNotu": "Birinci ifade genellik ve eşitlik ilkesinin doğru tanımıdır."
+            },
+            {
+              "metin": "I. Doğru – II. Doğru – III. Doğru"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Genellik ve eşitlik ilkesi, eğitim kurumlarının dil, ırk, cinsiyet, engellilik ve din ayrımı gözetilmeksizin herkese açık olduğunu ifade eder; birinci bilgi doğrudur.",
+            "Ferdin ve toplumun ihtiyaçları ilkesi, millî eğitim hizmetinin vatandaşların istek ve kabiliyetleri ile Türk toplumunun ihtiyaçlarına göre düzenleneceğini belirtir; ikinci bilgi doğrudur.",
+            "Eğitim hakkı ilkesi, ilköğretim görmenin her Türk vatandaşının hakkı olduğunu ve sonraki kurumlardan ilgi, istidat ve kabiliyet ölçüsünde yararlanılacağını hükme bağlar; üçüncü bilgi de doğrudur. Dolayısıyla doğru sıralama üçünün de doğru olmasıdır."
+          ]
+        },
+        {
+          "id": "dn5-q61",
+          "dersId": "egitimin-teorik-temelleri",
+          "konuId": "tt-egitim-felsefeleri-ve-kuramlar",
+          "altKavram": "ilerlemecilik",
+          "soru": "Türkiye Yüzyılı Maarif Modelinde; öğrenci profili meraklı, eleştirel düşünen, araştırmacı, esnek, iş birliği yapabilen problem çözen olarak ifade edilmiştir.\n\nBu bağlamda model hangi felsefi akımın izlerini taşımaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 61,
+            "basiliSayfa": 131,
+            "pdfSayfa": 136
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfaları (PDF 148–149) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Daimicilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            },
+            {
+              "metin": "Esasicilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            },
+            {
+              "metin": "İlerlemecilik"
+            },
+            {
+              "metin": "Yeniden kurmacılık",
+              "yanilgi": "ilerlemecilik-yeniden-kurmacilik-karisikligi"
+            },
+            {
+              "metin": "Deneyimcilik",
+              "yanilgi": "geleneksel-cagdas-ters"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İlerlemeciliğin kökenleri John Dewey’in eğitim felsefesine dayanır; öğrenci merkezli, deneyimsel, çevreyle etkileşim içinde problem çözmeyi esas alan yaklaşımı savunur.",
+            "Türkiye Yüzyılı Maarif Modelindeki Sorgulayıcı İnsan profilinin meraklı, eleştirel düşünen, araştırmacı, esnek, iş birliği yapabilen ve problem çözen özellikleri doğrudan ilerlemecilik akımının izlerini taşır."
+          ]
+        },
+        {
+          "id": "dn5-q62",
+          "dersId": "egitimin-temelleri",
+          "soru": "I. Kararlı ve iddialı\nII. Tutarlı\nIII. İlkeli\nIV. Kendine güvenen\nV. Ölçülü\n\nYukarıda yer alan tanımlamalardan hangisi/hangileri Türkiye Yüzyılı Maarif Modelinin öğrenci profilinden olan “iradeli insan” bileşenleri arasında yer alır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 62,
+            "basiliSayfa": 131,
+            "pdfSayfa": 136
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 149) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "I, II, III",
+              "yanilgiNotu": "Kendine güvenen özelliği de iradeli insan bileşenleri arasında yer aldığı için eksiktir."
+            },
+            {
+              "metin": "I, II ve IV",
+              "yanilgiNotu": "İlkeli özelliği de iradeli insan bileşenleri arasındadır."
+            },
+            {
+              "metin": "II, IV, V",
+              "yanilgiNotu": "Ölçülü özelliği iradeli insan bileşenleri arasında değildir; kararlı-iddialı ve ilkeli de eksiktir."
+            },
+            {
+              "metin": "I, II, III, IV"
+            },
+            {
+              "metin": "I, II, III, IV, V",
+              "yanilgiNotu": "Ölçülü özelliği iradeli insan bileşenleri arasında yer almaz."
+            }
+          ],
+          "dogru": 3,
+          "siralamaSabit": true,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modelinde “iradeli” öğrenci profilinin bileşenleri; kararlı ve iddialı, tutarlı, ilkeli, kendine güvenen, öfkesini kontrol eden ve sorumluluk alan olarak belirlenmiştir.",
+            "Ölçülü olmak bu bileşenler arasında sayılmadığından doğru olanlar ilk dört öncüldür."
+          ]
+        },
+        {
+          "id": "dn5-q63",
+          "dersId": "egitimin-temelleri",
+          "soru": "Türkiye Yüzyılı Maarif Modeli’nde karmaşık ve soyut fikirleri eyleme dönüştürme sürecinde ortaya çıkan ---- ile bu becerilerin derslere özgü yapılarını temsil eden ----; ilgili derse ait bilgi kümelerini temsil eden içerik çerçevesi ile bütünleşerek ---- oluşturmaktadır.\n\nTürkiye Yüzyılı Maarif Modeline ilişkin yukarıdaki ifadede boşluk bırakılan yerlere aşağıdakilerden hangisi gelmelidir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 63,
+            "basiliSayfa": 132,
+            "pdfSayfa": 137
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 149) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "kavramsal beceriler - alan becerileri - öğrenme çıktıları"
+            },
+            {
+              "metin": "kavramsal beceriler - erdem becerileri - değer çerçevesi",
+              "yanilgiNotu": "Derslere özgü yapılar erdem becerileri değil alan becerileridir; çıktı da öğrenme çıktılarıdır."
+            },
+            {
+              "metin": "öğrenme beceriler - erdem becerileri - öğrenme çıktıları",
+              "yanilgiNotu": "İlk iki boşluk kavramsal beceriler ve alan becerileridir."
+            },
+            {
+              "metin": "öğrenme beceriler - alan becerileri - değer çerçevesi",
+              "yanilgiNotu": "İlk boşluk kavramsal beceriler, son boşluk ise öğrenme çıktılarıdır."
+            },
+            {
+              "metin": "öğrenme yaşantıları - erdem becerileri - öğrenme çıktıları",
+              "yanilgiNotu": "Soyut fikirleri eyleme dönüştürme sürecinde ortaya çıkan yapılar öğrenme yaşantıları değil kavramsal becerilerdir."
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Türkiye Yüzyılı Maarif Modeli’nde karmaşık ve soyut fikirleri eyleme dönüştürme sürecinde ortaya çıkan kavramsal beceriler ile bu becerilerin derslere özgü yapılarını temsil eden alan becerileri, ilgili derse ait içerik çerçevesi ile bütünleşerek öğrenme çıktıları yapısını oluşturmaktadır."
+          ]
+        },
+        {
+          "id": "dn5-q64",
+          "dersId": "egitimde-program-gelistirme",
+          "konuId": "pg-program-turleri-ve-ogeleri",
+          "altKavram": "farklilastirilmis-ogretim",
+          "soru": "Türkiye Yüzyılı Maarif Modelinde bir çatı kavram olarak öğrencilerin öğrenme ihtiyaçlarını karşılamaya yönelik, bireyselleştirilmiş ve esnek bir yaklaşım benimsenmiştir. Bu yaklaşım; tüm öğrencilerin ilgi, yetenek ve ihtiyaçlarını göz önünde bulundurarak kapsayıcı bir eğitim ortamı oluşturur. Böylece öğrencilerin her birinin benzersiz öğrenme ihtiyaçlarını karşılanacaktır.\n\nModelde hangi kavramdan söz edilmektedir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 64,
+            "basiliSayfa": 132,
+            "pdfSayfa": 137
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 149) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bireyselleştirme",
+              "yanilgi": "surec-urun-ve-boyut-karisikligi"
+            },
+            {
+              "metin": "Farklılaştırma"
+            },
+            {
+              "metin": "Kapsayıcılık",
+              "yanilgi": "nitelik-karisikligi"
+            },
+            {
+              "metin": "Farkındalık",
+              "yanilgi": "nitelik-karisikligi"
+            },
+            {
+              "metin": "Sarmallık",
+              "yanilgi": "nitelik-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Farklılaştırma (farklılaştırılmış öğretim), çatı bir kavram olarak tüm öğrencilerin ilgi, yetenek ve öğrenme profillerine göre içerik, süreç ve ürün boyutlarının esnek ve bireyselleştirilmiş biçimde düzenlenmesini ifade eder.",
+            "Dolayısıyla metinde sözü edilen kavram farklılaştırmadır."
+          ]
+        },
+        {
+          "id": "dn5-q65",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-okul-yonetimi-ve-etik-disi",
+          "altKavram": "rusvet-zimmet-yolsuzluk",
+          "soru": "Politik yozlaşma; toplumla ters düşmek pahasına, bireylerin kişisel çıkar elde etmek uğruna her türlü yasal/yasal olmayan kuralları ihlal etmesidir. Politik yozlaşmanın topluma yansıması çeşitli çerçevelerde görülür. Bunlardan bazıları: rüşvet, zimmet, patronaj, hizmet kayırmacılığı, lobicilik, rant kollama, kamu sırlarını sızdırma ve vurgunculuk, gönül yapma vs.\n\nBuna göre, aşağıdaki eşleştirmelerden hangisi yanlıştır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 65,
+            "basiliSayfa": 132,
+            "pdfSayfa": 137
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 149) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hizmet Kayırmacılığı / Seçim bölgesine yatırım yapma",
+              "yanilgi": "rusvet-zimmet-kayirma"
+            },
+            {
+              "metin": "Zimmet / Okul bahçesinden toplanan portakalların satışından elde edilen geliri ele geçirme",
+              "yanilgi": "rusvet-zimmet-kayirma"
+            },
+            {
+              "metin": "Patronaj / Kendi sözünden çıkmayacak kişileri okul müdürü yapmak",
+              "yanilgi": "rusvet-zimmet-kayirma"
+            },
+            {
+              "metin": "Rant Kollama / Okulun yanına hastane yapılacağını duyunca o çevreden arazi almak",
+              "yanilgi": "rusvet-zimmet-kayirma"
+            },
+            {
+              "metin": "Kronizm / Akrabalık görevlerine dayanarak göreve atama"
+            }
+          ],
+          "dogru": 4,
+          "cozum": [
+            "Kronizm, daha çok tanıdık ve eş-dost kayırmacılığı için kullanılan bir terimdir; akraba kayırmacılığı ise nepotizm olarak adlandırılır.",
+            "Hizmet kayırmacılığı, zimmet, patronaj ve rant kollama eşleştirmeleri doğrudur; yanlış olan eşleştirme kronizm ile akrabalık temelli atamanın eşleştirilmesidir."
+          ]
+        },
+        {
+          "id": "dn5-q66",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-meslek-ve-ogretmenlik-etigi",
+          "altKavram": "mesleki-etik-ilkeler",
+          "soru": "“Evrensel etik ilkelerin özel olarak bir mesleğin uygulama alanındaki hizmetlerle sınırlı olarak düzenlendiği yazılı dizgelerdir.” tanımı aşağıdakilerden hangisini ifade etmektedir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 66,
+            "basiliSayfa": 132,
+            "pdfSayfa": 137
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 149) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Meslekî etik",
+              "yanilgi": "meslek-ilke-karisikligi"
+            },
+            {
+              "metin": "Normlar",
+              "yanilgi": "etik-yasa-ozdeslik"
+            },
+            {
+              "metin": "Mesleki Etik Kod"
+            },
+            {
+              "metin": "Kural etiği",
+              "yanilgi": "meslek-ilke-karisikligi"
+            },
+            {
+              "metin": "Kültür",
+              "yanilgi": "meslek-ilke-karisikligi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Evrensel etik ilkelerin belirli bir mesleğin uygulama alanındaki hizmetlerle sınırlı biçimde düzenlendiği yazılı dizgeler mesleki etik kod olarak tanımlanır."
+          ]
+        },
+        {
+          "id": "dn5-q67",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-etik-ahlak-ve-kuramlar",
+          "altKavram": "etik-sistemleri",
+          "soru": "Aşağıdaki açıklamalardan hangisinde bir eylemin ahlaki doğruluğunun belirlenmesi “sosyal yaşam etiği” açısından ifade edilmektedir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 67,
+            "basiliSayfa": 133,
+            "pdfSayfa": 138
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Bir eylemin ahlaki doğruluğu kişinin, diğer insan ve canlılarla olan ilişkilerinde kurallara uymasıyla belirlenir."
+            },
+            {
+              "metin": "Bir eylemin ahlaki doğruluğu kişinin vicdanı tarafından belirlenir.",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Bir eylemin ahlaki doğruluğu, belli bir toplumun normları ve gelenekleri tarafından belirlenir.",
+              "yanilgi": "etik-ahlak-ters"
+            },
+            {
+              "metin": "Bir eylemin ahlaki doğruluğu, standartlar ve yasalar tarafından belirlenir.",
+              "yanilgi": "sistem-olcut-karisikligi"
+            },
+            {
+              "metin": "Bir eylemin ahlaki doğruluğu, amaçlanan sonuçlar tarafından belirlenir.",
+              "yanilgi": "teleo-deonto-karisikligi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Sosyal yaşam etiği açısından bir eylemin ahlaki doğruluğu, kişinin diğer insan ve canlılarla olan ilişkilerinde kurallara uymasıyla belirlenir."
+          ]
+        },
+        {
+          "id": "dn5-q68",
+          "dersId": "egitim-ve-ogretimde-etik",
+          "konuId": "etk-etik-ahlak-ve-kuramlar",
+          "altKavram": "etik-ilkeler",
+          "soru": "Etik sorunların tartışmalı ve belirsiz durumlarda ortaya çıkması bu ilkelerin hangi esaslara dayalı olması gerektiği sorununu ortaya çıkarmıştır.\n\nBu konuda temel alınan aşağıdaki ilkelerden hangisi “Herkes için en iyi olacağı tahmin edilen kararın verilmesi beklenir.” yaklaşımına vurgu yapmaktadır?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 68,
+            "basiliSayfa": 133,
+            "pdfSayfa": 138
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Hakkaniyet İlkesi",
+              "yanilgi": "etik-ilke-karisikligi"
+            },
+            {
+              "metin": "Faydacılık İlkesi"
+            },
+            {
+              "metin": "Bireysellik İlkesi",
+              "yanilgi": "etik-ilke-karisikligi"
+            },
+            {
+              "metin": "İnsan Hakları İlkesi",
+              "yanilgi": "etik-ilke-karisikligi"
+            },
+            {
+              "metin": "Eşitlik İlkesi",
+              "yanilgi": "etik-ilke-karisikligi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "“Herkes için en iyi olacağı tahmin edilen kararın verilmesi beklenir.” ifadesi sonuçta en fazla yararı hedefleyen faydacılık ilkesine vurgu yapar."
+          ]
+        },
+        {
+          "id": "dn5-q69",
+          "dersId": "egitimin-temelleri",
+          "soru": "Halk Eğitim Merkezinde görev yapan Burak Öğretmen, kursiyer öğrencileri için bilgisayar ortamında hazırlamış olduğu sertifikayı Halk Eğitim Merkezi Müdürüne sunmuştur. Halk Eğitim Merkezi Müdürü, bu belgeyi materyal tasarım ilkelerine uygun olmadığı için eleştirmiştir.\n\nBuna göre\n\nI. Belgenin genelinde az renk kullanmışsın.\nII. Tüm metni kalın yazı karakteriyle yazmışsın.\nIII. Harfler ile zemin için zıt renkler seçmişsin.\n\nifadelerinden hangileri bu eleştirilere örnek olabilir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 69,
+            "basiliSayfa": 133,
+            "pdfSayfa": 138
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Yalnız I",
+              "yanilgiNotu": "Belgenin genelinde az renk kullanmak materyal tasarım ilkelerine uygundur, eleştiri konusu olmaz."
+            },
+            {
+              "metin": "Yalnız II"
+            },
+            {
+              "metin": "I ve II",
+              "yanilgiNotu": "Az renk kullanmak doğru bir tasarım tercihidir, yalnızca tüm metni kalın yazmak hatalıdır."
+            },
+            {
+              "metin": "II ve III",
+              "yanilgiNotu": "Harflerle zemin arasında zıt renk seçmek okunabilirliği artırır ve tasarım ilkelerine uygundur."
+            },
+            {
+              "metin": "I, II ve III",
+              "yanilgiNotu": "Az renk ve zıt renk kullanımı doğru tasarım ilkeleridir; yalnızca tüm metni kalın yazmak eleştirilir."
+            }
+          ],
+          "dogru": 1,
+          "siralamaSabit": true,
+          "cozum": [
+            "Materyal tasarım ilkelerine göre kalın ve italik yazı tipleri metnin tümünde değil yalnızca vurgulama amacıyla kullanılmalıdır; bu nedenle tüm metni kalın yazmak eleştiriye örnektir.",
+            "Materyalde az renk kullanmak ve yazı ile zemin arasında zıt renkler seçmek (örneğin sarı zemin üzerine siyah yazı) tasarım ilkelerine uygundur."
+          ]
+        },
+        {
+          "id": "dn5-q70",
+          "dersId": "egitimin-temelleri",
+          "soru": "Aşağıdaki öğretim materyallerinden hangisi ilkokul öğrencilerinin psikomotor becerilerini daha fazla geliştirir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 70,
+            "basiliSayfa": 133,
+            "pdfSayfa": 138
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Kavram haritası",
+              "yanilgiNotu": "Kavram haritası görme duyusuna ve bilişsel ilişkilendirmeye yöneliktir, psikomotor beceri geliştirmez."
+            },
+            {
+              "metin": "Yap-boz"
+            },
+            {
+              "metin": "Ses dosyası",
+              "yanilgiNotu": "Ses dosyası yalnızca işitme duyusuna yöneliktir."
+            },
+            {
+              "metin": "Video film",
+              "yanilgiNotu": "Video film görme ve işitme duyularına yöneliktir, el-göz koordinasyonunu çalıştırmaz."
+            },
+            {
+              "metin": "Sanal alan gezisi",
+              "yanilgiNotu": "Sanal alan gezisi görme ve işitme duyularına dayalıdır; doğrudan motor beceri etkinliği değildir."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kavram haritası, ses dosyası, video film ve sanal alan gezisi ağırlıklı olarak görme ve işitme duyularına hitap eder.",
+            "Yap-boz ise parçaları birleştirme sürecinde el-göz koordinasyonunu devreye sokarak ince ve kaba motor (psikomotor) becerilerin gelişimine daha fazla katkı sağlar."
+          ]
+        },
+        {
+          "id": "dn5-q71",
+          "dersId": "egitimin-temelleri",
+          "soru": "Genel olarak yüz yüze ve çevrim içi öğrenme ortamlarının ve yöntemlerinin bir arada kullanılması biçiminde tanımlanabilir. Sözü edilen ortamların ve yöntemlerin farklı biçimlerde ve oranlarda bir arada kullanılmasıyla gerçekleştirilebilmektedir. Alanyazında farklı isimler altında karşımıza çıkmaktadır; örneğin web destekli öğrenme, katışık öğrenme, tersyüz edilmiş öğrenme sıkça karşımıza çıkan isimlerdir. İçerik ve ders etkinliklerinin sırası ve oranına bağlı olarak farklı adlarla ifade edilen bu yöntemler karma öğrenme şemsiye terimi altında birleşmektedir.\n\nMetinde aşağıdakilerden hangisinden bahsedilmektedir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 71,
+            "basiliSayfa": 133,
+            "pdfSayfa": 138
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Mobil Öğrenme",
+              "yanilgiNotu": "Mobil öğrenme taşınabilir cihazlarla her yerde öğrenmeyi ifade eder; yüz yüze bileşeni şart değildir."
+            },
+            {
+              "metin": "Uzaktan Eğitim",
+              "yanilgiNotu": "Uzaktan eğitim öğrenen ve öğretenin fiziksel olarak ayrı olmasını esas alır."
+            },
+            {
+              "metin": "Teknoloji Destekli Öğrenme",
+              "yanilgiNotu": "Teknoloji destekli öğrenme genel bir şemsiyedir; yüz yüze ve çevrim içi karma yapı özellikle hibrit öğrenmeyi tanımlar."
+            },
+            {
+              "metin": "Hibrit Öğrenme"
+            },
+            {
+              "metin": "Formal Öğrenme",
+              "yanilgiNotu": "Formal öğrenme planlı, programlı kurumsal eğitimi ifade eder."
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Yüz yüze ve çevrim içi öğrenme ortamlarının ve yöntemlerinin farklı oranlarda bir arada kullanılması karma (hibrit) öğrenme olarak tanımlanır.",
+            "Web destekli öğrenme, katışık öğrenme ve tersyüz edilmiş öğrenme de bu yaklaşımın farklı adlandırmalarıdır."
+          ]
+        },
+        {
+          "id": "dn5-q72",
+          "dersId": "egitimin-temelleri",
+          "soru": "Aşağıdakilerden hangisi internet tabanlı öğretme-öğrenme yaklaşımının özelliklerini doğru biçimde göstermektedir?",
+          "kaynak": {
+            "kod": "DENEME",
+            "test": "Deneme 5",
+            "soruNo": 72,
+            "basiliSayfa": 134,
+            "pdfSayfa": 139
+          },
+          "dogrulama": {
+            "durum": "kaynakCozumlu",
+            "not": "Yargı Deneme 5 çözüm sayfası (PDF 150) ile doğrulandı."
+          },
+          "secenekler": [
+            {
+              "metin": "Teknoloji destekli – bireysel öğrenme ilkelerine göre – sosyallikten uzak",
+              "yanilgiNotu": "İnternet tabanlı öğrenme iletişim araçlarıyla etkileşim kurma olanağı sağlar; sosyallikten uzak olmak ayırt edici özelliği değildir."
+            },
+            {
+              "metin": "Teknoloji destekli – bireysel öğrenme ilkelerine göre – web ortamı"
+            },
+            {
+              "metin": "Teknoloji destekli – bireysel öğrenme ilkelerine göre – öğretmen kontrol ve denetimi",
+              "yanilgiNotu": "Öğretmen kontrol ve denetimi internet tabanlı yaklaşımın ayırt edici özelliği değildir."
+            },
+            {
+              "metin": "Teknoloji destekli – bireysel öğrenme ilkelerine göre – özel hazırlanmış programlar",
+              "yanilgiNotu": "Özel hazırlanmış bilgisayar programları internet tabanlı değil bilgisayar destekli öğrenme yaklaşımına özgüdür."
+            },
+            {
+              "metin": "Teknoloji destekli – bireysel öğrenme ilkelerine göre – programın izin verdiği ölçüde erişim",
+              "yanilgiNotu": "Programın izin verdiği ölçüde erişim özel yazılım kullanan bilgisayar destekli ortamı yansıtır."
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "İnternet tabanlı öğretme-öğrenme yaklaşımını bilgisayar destekli yaklaşımdan ayıran en önemli özellik özel hazırlanmış web ortamlarını kullanmasıdır.",
+            "Bilgisayar destekli öğretimde ise özel hazırlanmış bilgisayar programları kullanılır. Bu nedenle doğru özellikler teknoloji destekli – bireysel öğrenme ilkelerine göre – web ortamı şeklindedir."
+          ]
+        }
+      ]
+    }
+  ]
 };
