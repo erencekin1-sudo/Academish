@@ -131,6 +131,7 @@ for (const x of [null, undefined, [], 'a', 42, {}]) {
   pkt.konular[0].sorular[0].dogrulama = { durum: 'konuAnlatimiylaDogrulandi' };
   assert(validateEb(pkt).some((m) => m.includes('kaynakSorusu')));
   pkt.konular[0].sorular[0].dogrulama.kaynakSorusu = false;
+  delete pkt.konular[0].sorular[0].kaynak.soruNo;
   assert(!validateEb(pkt).some((m) => m.includes('kaynakSorusu')));
 }
 
@@ -141,6 +142,15 @@ for (const x of [null, undefined, [], 'a', 42, {}]) {
   assert(validateEb(pkt).some((m) => m.includes('siralamaSabit')));
   pkt.konular[0].sorular[0].siralamaSabit = true;
   assert(!validateEb(pkt).some((m) => m.includes('siralamaSabit')));
+}
+
+// kaynakSorusu:false + soruNo çelişkisi
+{
+  const pkt = gecerliPaket();
+  pkt.konular[0].sorular[0].dogrulama.kaynakSorusu = false;
+  assert(validateEb(pkt).some((m) => m.includes('soruNo')));
+  delete pkt.konular[0].sorular[0].kaynak.soruNo;
+  assert(!validateEb(pkt).some((m) => m.includes('soruNo')));
 }
 
 // buildEb dogrulanmadi: true soruları filtreler

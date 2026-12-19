@@ -75,7 +75,7 @@
           ["Psikolojik", "Bireysel farklılıklara verilen önemin artması, psikometrideki değişmeler"]
         ]
       },
-      "uyari": "Rehberliğin amacı ve ilkeleri değişmez; içerik ve konuları bölgenin ve okulun ihtiyaçlarına göre değişebilir. Not: s. 488'deki gizlilik örnek sorusu (cevap anahtarı A) hayati tehlike (E) ve izin (D) istisnalarıyla çelişki içerdiği için doğrulanmamış olarak işaretlenmiştir."
+      "uyari": "Rehberliğin amacı ve ilkeleri değişmez; içerik ve konuları bölgenin ve okulun ihtiyaçlarına göre değişebilir. Not: kitaptaki (s. 488) gizlilik örnek sorusunda kitabın işaretlediği cevap, hayati tehlike ve öğrenci izni istisnalarıyla çelişki içerdiği için doğrulanmamış olarak işaretlenmiştir."
     },
     {
       "baslik": "Rehberlik Modelleri ve Psikolojik Danışma Kuramları",
@@ -375,7 +375,7 @@
       "soru": "KITAP s. 488 Örnek Soru — Rehberliğin gizlilik ilkesine ilişkin doğru ifade sorusu.",
       "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 488, "pdfSayfa": 476 },
       "dogrulanmadi": true,
-      "dogrulanmamaNedeni": "Kitap cevap anahtarı A şıkkını doğru kabul etmesine karşın hayati tehlike/öz kıyım (E) ve öğrencinin izni (D) gizliliğin standart istisnalarıdır. Ayrıca B'de 'Öğrerci' dizgi hatası ve C'de istismar bildirim yükümlülüğüne aykırı ifade bulunduğundan çelişkilidir."
+      "dogrulanmamaNedeni": "Kitap cevap anahtarı ilk şıkkı doğru kabul etmesine karşın hayati tehlike/öz kıyım ve öğrencinin izni gizliliğin standart istisnalarıdır. Ayrıca bir şıkta 'Öğrerci' dizgi hatası, bir başka şıkta istismar bildirim yükümlülüğüne aykırı ifade bulunduğundan çelişkilidir."
     },
     {
       "id": "re1-unv-2",

@@ -343,7 +343,7 @@
       "id": "tet2-unv-1",
       "rol": "konuTesti",
       "altKavram": "tanzimat-ogretmen-ve-nizamname",
-      "soru": "KITAP KT5 Soru 9 — Osmanlı'da eğitimde yenileşmeyi zorunlu kılan nedenler (D: Merkezî yapının bozuk olması).",
+      "soru": "KITAP KT5 Soru 9 — Osmanlı'da eğitimde yenileşmeyi zorunlu kılan nedenler (kitaptaki doğru şık: Merkezî yapının bozuk olması).",
       "kaynak": { "kod": "KITAP", "test": "KT5", "soruNo": 9, "basiliSayfa": 279, "pdfSayfa": 276 },
       "dogrulanmadi": true,
       "dogrulanmamaNedeni": "Cevap anahtarı D ('Merkezî yapının bozuk olması') vermektedir ancak ifade tarihsel açıdan belirsizdir ve merkezî otorite sorunları genel olarak yenileşme bağlamıyla tartışmalı biçimde örtüşmektedir."

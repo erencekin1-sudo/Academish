@@ -297,7 +297,6 @@
     },
     {
       "id": "tet1-kt-4",
-      "siralamaSabit": true,
       "rol": "konuTesti",
       "altKavram": "ibni-sina-ogretim-turleri",
       "soru": "İbn-i Sina'nın **Tedibi Öğretim** olarak adlandırdığı eğitim türü aşağıdakilerden hangisidir?",
@@ -313,7 +312,7 @@
       "dogru": 2,
       "cozum": [
         "**Tedibi öğretim**, öğüt ve nasihat yoluyla gerçekleştirilen öğretimdir.",
-        "Diğer seçenekler sırasıyla Zihni (A), Sınai (B), Taklidi (D) ve Tenbihi (E) öğretimi tanımlar."
+        "Diğer seçenekler şu öğretim türlerini tanımlar: nedenleriyle örnekleyerek anlatma Zihni, araç-gereç kullanımını öğretme Sınai, söylenenin aynen benimsenmesi Taklidi, çevredeki olayların neden ve etkilerini öğretme Tenbihi öğretimdir."
       ]
     },
     {

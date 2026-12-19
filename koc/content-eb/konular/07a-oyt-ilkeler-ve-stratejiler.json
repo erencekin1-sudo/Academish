@@ -506,7 +506,7 @@
       "id": "oyt1-unv-1",
       "rol": "konuTesti",
       "altKavram": "coklu-zeka",
-      "soru": "KITAP s. 313 Örnek Soru 1'deki 'Bedensel' (D) ve 'Kinestetik' (E) şık çakışması.",
+      "soru": "KITAP s. 313 Örnek Soru 1'deki 'Bedensel' ve 'Kinestetik' şıklarının çakışması.",
       "kaynak": { "kod": "KITAP", "test": "Örnek Soru", "soruNo": 1, "basiliSayfa": 313, "pdfSayfa": 308 },
       "dogrulanmadi": true,
       "dogrulanmamaNedeni": "Doğru cevap C (Sosyal) olsa da s. 312'deki tabloda tek bir zekâ alanı ('Bedensel / Kinestetik Zekâ') olarak verilen ifade soruda iki ayrı seçenek (D ve E) biçiminde yazıldığı için denetim kaydı olarak ayrıldı."

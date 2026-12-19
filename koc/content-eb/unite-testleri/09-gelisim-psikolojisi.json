@@ -81,8 +81,8 @@
       "konuId": "gp-bilissel-ve-dil-gelisimi",
       "altKavram": "icsel-konusma",
       "soru": "Çocuğun 'çok yüksek sesli konuştuğu için yağmur yağdı' gibi neden-sonuç bağı kopuk iki cümleyi bağlaçla yan yana getirmesi hangi kavramdır?",
-      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 10, "basiliSayfa": 467, "pdfSayfa": 459 },
-      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "KITAP PDF 461 cevap anahtarı (D) ile uyumlu." },
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 467, "pdfSayfa": 459 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı" },
       "secenekler": [
         { "metin": "Bitiştirme (juxtaposition)" },
         { "metin": "Sözel senkretizm", "yanilgi": "dil-kavram-karisikligi" },

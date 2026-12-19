@@ -90,6 +90,9 @@ function soruDogrula(s, konum, baglam, tumSoruIdleri, derslerMap, konularMap, e)
   if (nesne(s.dogrulama)) {
     const ks = s.dogrulama.kaynakSorusu;
     if (ks !== undefined && typeof ks !== 'boolean') e(konum + '.dogrulama.kaynakSorusu boolean olmalı.');
+    if (ks === false && nesne(s.kaynak) && s.kaynak.soruNo !== undefined) {
+      e(konum + ': kaynakSorusu: false ise kaynak.soruNo bulunmamalı (kaynak sorusu iddiası).');
+    }
     if (s.dogrulama.durum === 'konuAnlatimiylaDogrulandi' && ks !== false) {
       e(konum + ': konuAnlatimiylaDogrulandi soruları kaynakSorusu: false ile etiketlenmeli.');
     }

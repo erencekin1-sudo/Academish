@@ -173,8 +173,8 @@
       "konuId": "op-bilissel-ve-sosyal-ogrenme",
       "altKavram": "sosyal-ortuk-ogrenme",
       "soru": "Sosyal öğrenme ile örtük öğrenme arasındaki ortak yön aşağıdakilerden hangisidir?",
-      "kaynak": { "kod": "KITAP", "test": "KT", "soruNo": 6, "basiliSayfa": 483, "pdfSayfa": 473 },
-      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "KITAP PDF 473 KT Soru 6 ile uyumlu." },
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 483, "pdfSayfa": 473 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı" },
       "secenekler": [
         { "metin": "Öğrenilenin doğrudan performansa dönüşmeyip ihtiyaç olduğunda ortaya çıkması" },
         { "metin": "Yalnızca fiziksel illüzyonlarla gerçekleşmesi", "yanilgi": "algi-yanilmasi-karisikligi" },

@@ -64,7 +64,7 @@
       "altKavram": "formal-egitim",
       "soru": "Eğitim, bireyin davranışlarında kendi yaşantıları yoluyla ve kasıtlı olarak istendik değişim oluşturma sürecidir. Bu tanımda geçen 'istendik' vurgusu en çok neyi ifade eder?",
       "kaynak": { "kod": "KITAP", "test": "KT1", "soruNo": 4, "basiliSayfa": 229, "pdfSayfa": 226 },
-      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "KITAP PDF 227 cevap anahtarı (D) ile uyumlu." },
+      "dogrulama": { "durum": "kaynakCozumlu", "not": "KITAP PDF 227 cevap anahtarı (D) ile uyumlu." },
       "secenekler": [
         { "metin": "Önceden belirlenmiş amaç ve hedeflerin varlığını" },
         { "metin": "Davranışın rastgele kendiliğinden oluşmasını", "yanilgi": "yaygin-informal-karisikligi" },
@@ -135,8 +135,8 @@
       "konuId": "et-program-ve-planlama",
       "altKavram": "ogretim",
       "soru": "Eğitim ve öğretim kavramları arasındaki farkla ilgili aşağıdakilerden hangisi doğrudur?",
-      "kaynak": { "kod": "KITAP", "test": "Ö7", "soruNo": 7, "basiliSayfa": 227, "pdfSayfa": 224 },
-      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "KITAP PDF 224 örnek soru (A) ile uyumlu." },
+      "kaynak": { "kod": "KITAP", "basiliSayfa": 227, "pdfSayfa": 224 },
+      "dogrulama": { "kaynakSorusu": false, "durum": "kaynakCozumlu", "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı" },
       "secenekler": [
         { "metin": "Öğretim yalnızca informal ortamlarda gerçekleşir.", "yanilgi": "ogrenme-ogretme-ogretim" },
         { "metin": "Öğretim, eğitimin daha dar, planlı ve kurum bağlantılı alt boyutudur." },

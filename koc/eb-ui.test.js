@@ -162,6 +162,17 @@ assert.strictEqual(st.uniteTestSonuc['u-1'].bos, 2);
 assert.doesNotThrow(() => JSON.stringify(st));
 console.log('eb-ui.test.js geçti');
 
+// 6b) Türetme soru kaynak/soru no iddia etmez
+{
+  const Dx = JSON.parse(JSON.stringify(D));
+  const q = Dx.konular[0].sorular.find((x) => x.rol === 'konuTesti');
+  q.dogrulama = { durum: 'kaynakCozumlu', kaynakSorusu: false };
+  q.kaynak = { kod: 'KITAP', test: 'KT9', soruNo: 77, basiliSayfa: 229, pdfSayfa: 226 };
+  const t = EB.act(EB.normalize(null, Dx), 'testBasla', { tur: 'konuTesti', hedef: 'k-1', nowMs: 1 }, Dx).state;
+  const h = EB.view(t, esc, Dx);
+  assert(h.includes('kaynak sorusu değil') && !h.includes('KT9') && !h.includes('S77'));
+}
+
 // 7) Tüm gerçek soru havuzunda karıştırma tutarlılığı + dağılım raporu
 {
   global.window = {};

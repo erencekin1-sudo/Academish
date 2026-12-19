@@ -979,8 +979,8 @@ window.AGS_KOC_EB_DATA = {
           ],
           "dogru": 2,
           "cozum": [
-            "Kant'ın Ödev Ahlakı tezi: 'Bir insan bir şeyi evrensel bir kural olarak diğerleri de yapacaksa yapmalıdır.' Dolayısıyla **C** doğrudur.",
-            "Diğer şıklar sırasıyla: A = Faydacılık, B = Realizm, D = İdealizm, E = Sosyal Adalet (Rawls)."
+            "Kant'ın Ödev Ahlakı tezi: 'Bir insan bir şeyi evrensel bir kural olarak diğerleri de yapacaksa yapmalıdır.' Dolayısıyla \"başkalarının istediği gibi yalan söylemesine hazır değilsen sen de yalan söylememelisin\" ifadesi doğrudur.",
+            "Diğer seçenekler şu akımlara dayanır: \"en fazla mutluluk\" ifadesi Faydacılığa, \"erdemler alıştırmayla kazanılır\" ifadesi Realizme, \"iyiyi bilmeli ve sevmeli\" ifadesi İdealizme, \"toplumsal konumun dışında adil olanı seçmeli\" ifadesi Sosyal Adalete (Rawls) aittir."
           ]
         },
         {
@@ -10665,15 +10665,13 @@ window.AGS_KOC_EB_DATA = {
           "soru": "Kişisel ilişkilerden bağımsız olarak kanunlara herkesin eksiksiz uyması gerektiğini, aksi hâlde toplumsal düzenin bozulacağını savunan yaklaşım hangisidir?",
           "kaynak": {
             "kod": "SB",
-            "test": "ET T01",
-            "soruNo": 6,
             "basiliSayfa": 21,
             "pdfSayfa": 19
           },
           "dogrulama": {
             "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
-            "not": "SB PDF 106 (E) ve KITAP s. 452 ile uyumlu."
+            "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı"
           },
           "secenekler": [
             {
@@ -11090,15 +11088,13 @@ window.AGS_KOC_EB_DATA = {
           "soru": "Freud'un yapısal kişilik modelinde doğuştan gelen, haz ilkesiyle hareket eden ve yalnızca dürtülerini doyurmaya yönelen yapı hangisidir?",
           "kaynak": {
             "kod": "SB",
-            "test": "ET T01",
-            "soruNo": 5,
             "basiliSayfa": 20,
             "pdfSayfa": 18
           },
           "dogrulama": {
             "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
-            "not": "SB PDF 106 (C) ve KITAP s. 459 ile uyumlu."
+            "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı"
           },
           "secenekler": [
             {
@@ -14723,15 +14719,13 @@ window.AGS_KOC_EB_DATA = {
           "siralamaSabit": true,
           "kaynak": {
             "kod": "KITAP",
-            "test": "KT1",
-            "soruNo": 19,
             "basiliSayfa": 427,
             "pdfSayfa": 421
           },
           "dogrulama": {
             "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
-            "not": "KITAP PDF 421 cevap anahtarı (C) ile uyumlu."
+            "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı"
           },
           "secenekler": [
             {
@@ -15476,15 +15470,13 @@ window.AGS_KOC_EB_DATA = {
           "soru": "Bir ölçme aracının ölçtüğünü iddia ettiği özelliği ilk bakışta ölçüyor gibi görünüp görünmediğinin incelenmesi hangi geçerlik türüdür?",
           "kaynak": {
             "kod": "KITAP",
-            "test": "KT2",
-            "soruNo": 20,
             "basiliSayfa": 431,
             "pdfSayfa": 425
           },
           "dogrulama": {
             "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
-            "not": "KITAP PDF 425 cevap anahtarı (C) ile uyumlu."
+            "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı"
           },
           "secenekler": [
             {
@@ -16201,7 +16193,7 @@ window.AGS_KOC_EB_DATA = {
               ]
             ]
           },
-          "uyari": "Rehberliğin amacı ve ilkeleri değişmez; içerik ve konuları bölgenin ve okulun ihtiyaçlarına göre değişebilir. Not: s. 488'deki gizlilik örnek sorusu (cevap anahtarı A) hayati tehlike (E) ve izin (D) istisnalarıyla çelişki içerdiği için doğrulanmamış olarak işaretlenmiştir."
+          "uyari": "Rehberliğin amacı ve ilkeleri değişmez; içerik ve konuları bölgenin ve okulun ihtiyaçlarına göre değişebilir. Not: kitaptaki (s. 488) gizlilik örnek sorusunda kitabın işaretlediği cevap, hayati tehlike ve öğrenci izni istisnalarıyla çelişki içerdiği için doğrulanmamış olarak işaretlenmiştir."
         },
         {
           "baslik": "Rehberlik Modelleri ve Psikolojik Danışma Kuramları",
@@ -17890,7 +17882,6 @@ window.AGS_KOC_EB_DATA = {
         },
         {
           "id": "tet1-kt-4",
-          "siralamaSabit": true,
           "rol": "konuTesti",
           "altKavram": "ibni-sina-ogretim-turleri",
           "soru": "İbn-i Sina'nın **Tedibi Öğretim** olarak adlandırdığı eğitim türü aşağıdakilerden hangisidir?",
@@ -17929,7 +17920,7 @@ window.AGS_KOC_EB_DATA = {
           "dogru": 2,
           "cozum": [
             "**Tedibi öğretim**, öğüt ve nasihat yoluyla gerçekleştirilen öğretimdir.",
-            "Diğer seçenekler sırasıyla Zihni (A), Sınai (B), Taklidi (D) ve Tenbihi (E) öğretimi tanımlar."
+            "Diğer seçenekler şu öğretim türlerini tanımlar: nedenleriyle örnekleyerek anlatma Zihni, araç-gereç kullanımını öğretme Sınai, söylenenin aynen benimsenmesi Taklidi, çevredeki olayların neden ve etkilerini öğretme Tenbihi öğretimdir."
           ]
         },
         {
@@ -19461,7 +19452,6 @@ window.AGS_KOC_EB_DATA = {
             "pdfSayfa": 226
           },
           "dogrulama": {
-            "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
             "not": "KITAP PDF 227 cevap anahtarı (D) ile uyumlu."
           },
@@ -19607,15 +19597,13 @@ window.AGS_KOC_EB_DATA = {
           "soru": "Eğitim ve öğretim kavramları arasındaki farkla ilgili aşağıdakilerden hangisi doğrudur?",
           "kaynak": {
             "kod": "KITAP",
-            "test": "Ö7",
-            "soruNo": 7,
             "basiliSayfa": 227,
             "pdfSayfa": 224
           },
           "dogrulama": {
             "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
-            "not": "KITAP PDF 224 örnek soru (A) ile uyumlu."
+            "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı"
           },
           "secenekler": [
             {
@@ -22171,15 +22159,13 @@ window.AGS_KOC_EB_DATA = {
           "soru": "Çocuğun 'çok yüksek sesli konuştuğu için yağmur yağdı' gibi neden-sonuç bağı kopuk iki cümleyi bağlaçla yan yana getirmesi hangi kavramdır?",
           "kaynak": {
             "kod": "KITAP",
-            "test": "KT",
-            "soruNo": 10,
             "basiliSayfa": 467,
             "pdfSayfa": 459
           },
           "dogrulama": {
             "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
-            "not": "KITAP PDF 461 cevap anahtarı (D) ile uyumlu."
+            "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı"
           },
           "secenekler": [
             {
@@ -22738,15 +22724,13 @@ window.AGS_KOC_EB_DATA = {
           "soru": "Sosyal öğrenme ile örtük öğrenme arasındaki ortak yön aşağıdakilerden hangisidir?",
           "kaynak": {
             "kod": "KITAP",
-            "test": "KT",
-            "soruNo": 6,
             "basiliSayfa": 483,
             "pdfSayfa": 473
           },
           "dogrulama": {
             "kaynakSorusu": false,
             "durum": "kaynakCozumlu",
-            "not": "KITAP PDF 473 KT Soru 6 ile uyumlu."
+            "not": "kaynak soruyla eşleşmeyen türetme soru; anahtar anlatımla doğrulandı"
           },
           "secenekler": [
             {
