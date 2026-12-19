@@ -1,0 +1,146 @@
+'use strict';
+const assert = require('assert');
+const EB = require('./eb-ui.js');
+
+const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+function ornekData() {
+  const soruYap = (id, rol, konuId, sabit) => ({
+    id, rol, konuId, altKavram: 'k1', siralamaSabit: !!sabit,
+    soru: 'Soru ' + id + ' <script>alert(1)</script>',
+    kaynak: { kod: 'KITAP', test: 'KT1', soruNo: 1, basiliSayfa: 229, pdfSayfa: 226 },
+    dogrulama: { durum: 'kaynakCozumlu' },
+    secenekler: [
+      { metin: 'Doğru şık' },
+      { metin: 'Yanlış 1', yanilgi: 'y1' },
+      { metin: 'Yanlış 2', yanilgi: 'y2' },
+      { metin: 'Yanlış 3', yanilgi: 'y1' }
+    ],
+    dogru: 0,
+    cozum: ['Doğru çünkü...']
+  });
+  return {
+    dersler: [{ id: 'd1', ad: 'Eğitimin Temelleri', sira: 1 }],
+    konular: [{
+      id: 'k-1', dersId: 'd1', sira: 1, ad: 'Temel Kavramlar', onkosullar: [],
+      ozet: 'Özet metni.',
+      kaynaklar: [{ kod: 'KITAP', basiliSayfa: '219-225', pdfSayfa: '216-222' }],
+      kavramlar: [
+        { id: 'k1', ad: 'Örgün', tanim: 'Kademeli ve diplomalı.', karisir: ['k2'] },
+        { id: 'k2', ad: 'Yaygın', tanim: 'Esnek ve gönüllü.', karisir: ['k1'] }
+      ],
+      anlatim: [
+        { baslik: 'Türler', metin: 'Metin **kalın** ve `kod` ve <script>x</script>.', tablo: { basliklar: ['A', 'B'], satirlar: [['1', '2']] } },
+        { baslik: 'Programlar', metin: 'Metin 2.' }
+      ],
+      calisilmisOrnekler: [
+        { soru: 'Ö1?', adimlar: ['A1'], cevap: 'C1' },
+        { soru: 'Ö2?', adimlar: ['A2'], cevap: 'C2' }
+      ],
+      ipuclari: ['İpucu 1', 'İpucu 2'],
+      yanilgilar: [
+        { id: 'y1', ad: 'Örgün-Yaygın', neden: 'N1', hatirlatma: 'Örgün kademelidir.', ilgiliAdim: 0 },
+        { id: 'y2', ad: 'Formal-İnformal', neden: 'N2', hatirlatma: 'Formal planlıdır.', ilgiliAdim: 1 }
+      ],
+      sorular: [
+        soruYap('a1', 'alistirma', undefined, true),
+        soruYap('a2', 'alistirma', undefined, false),
+        soruYap('t1', 'konuTesti', undefined, false),
+        soruYap('t2', 'konuTesti', undefined, false),
+        soruYap('t3', 'konuTesti', undefined, false),
+        soruYap('t4', 'konuTesti', undefined, false)
+      ]
+    }],
+    uniteTestleri: [{
+      id: 'u-1', dersId: 'd1', ad: 'Ünite Testi 1',
+      sorular: Array.from({ length: 8 }, (_, i) => soruYap('ut-' + i, undefined, 'k-1', false))
+    }],
+    denemeler: []
+  };
+}
+
+const D = ornekData();
+
+// 1) normalize sağlamlığı
+for (const bad of [null, undefined, [], 'x', 5, { aktifKonu: { id: 'yok' }, aktifTest: { tur: 'x' }, ustalik: { bad: {} } }]) {
+  const n = EB.normalize(bad, D);
+  assert.strictEqual(n.aktifKonu, null);
+  assert.strictEqual(n.aktifTest, null);
+  assert.doesNotThrow(() => JSON.stringify(n));
+}
+
+// 2) Anlatım gezintisi, tablo ve karıştırılan kavramlar
+let st = EB.normalize(null, D);
+st = EB.act(st, 'konuBasla', { id: 'k-1' }, D).state;
+assert.strictEqual(st.aktifKonu.evre, 'anlatim');
+let html = EB.view(st, esc, D);
+assert(html.includes('<table>') && html.includes('<th>A</th>'));
+assert(html.includes('<strong>kalın</strong>') && html.includes('<code>kod</code>') && !html.includes('<script>'));
+st = EB.act(st, 'kavramToggle', {}, D).state;
+html = EB.view(st, esc, D);
+assert(html.includes('Karıştırılan Kavramlar') && html.includes('Örgün'));
+st = EB.act(st, 'anlatimGit', { yon: 1 }, D).state;
+assert.strictEqual(st.aktifKonu.adim, 1);
+st = EB.act(st, 'anlatimGit', { yon: 1 }, D).state;
+assert.strictEqual(st.aktifKonu.adim, 1); // üst sınır
+
+// 3) Alıştırma: siralamaSabit, XSS kaçışı, yanılgı + adimaDon + zayifKavram SRS olayı
+st = EB.act(st, 'alistirma', {}, D).state;
+assert.deepStrictEqual(st.aktifKonu.soru.siralama, [0, 1, 2, 3]); // sayac=0 -> a1 (siralamaSabit:true)
+html = EB.view(st, esc, D);
+assert(!html.includes('<script>'));
+assert(html.includes('&lt;script&gt;'));
+
+// Yanlış şık index 1 -> yanilgi y1 (ilgiliAdim: 0)
+let res = EB.act(st, 'sec', { index: 1 }, D);
+st = res.state;
+assert.strictEqual(st.aktifKonu.mesaj.yanilgiAd, 'Örgün-Yaygın');
+assert.strictEqual(st.aktifKonu.mesaj.hedefAdim, 0);
+assert.strictEqual(res.srsEvents.length, 0);
+
+// 2. kez aynı yanılgı (index 3 -> yanilgi y1) -> zayifKavram SRS olayı
+res = EB.act(st, 'sec', { index: 3 }, D);
+st = res.state;
+assert.strictEqual(st.aktifKonu.mesaj.tur, 'yanilgiHatirlatma');
+assert(res.srsEvents.some((e) => e.tur === 'zayifKavram'));
+
+// adimaDon -> ilgili anlatım adımına döner
+st = EB.act(st, 'adimaDon', { konu: 'k-1', adim: 0 }, D).state;
+assert.strictEqual(st.aktifKonu.evre, 'anlatim');
+assert.strictEqual(st.aktifKonu.adim, 0);
+
+// 4) Konu Testi: >= %75 konuTamam, yanlışta zayifKavram
+res = EB.act(st, 'testBasla', { tur: 'konuTesti', hedef: 'k-1', nowMs: 1000 }, D);
+st = res.state;
+st = EB.act(st, 'testSec', { opt: 0 }, D).state; // doğru
+st = EB.act(st, 'testAdim', { yon: 1 }, D).state;
+st = EB.act(st, 'testSec', { opt: 0 }, D).state; // doğru
+st = EB.act(st, 'testAdim', { yon: 1 }, D).state;
+st = EB.act(st, 'testSec', { opt: 0 }, D).state; // doğru
+st = EB.act(st, 'testAdim', { yon: 1 }, D).state;
+st = EB.act(st, 'testSec', { opt: 1 }, D).state; // yanlış (y1)
+res = EB.act(st, 'testBitir', { nowMs: 61000, tarih: '2026-12-19' }, D);
+st = res.state;
+assert.strictEqual(st.konuTestSonuc['k-1'].dogru, 3);
+assert.strictEqual(st.konuTestSonuc['k-1'].yanlis, 1);
+assert.strictEqual(st.konuTestSonuc['k-1'].yuzde, 75);
+assert.strictEqual(st.konuTestSonuc['k-1'].tamam, true);
+assert(res.srsEvents.some((e) => e.tur === 'konuTamam'));
+assert(res.srsEvents.some((e) => e.tur === 'zayifKavram'));
+html = EB.view(st, esc, D);
+assert(html.includes('2.75 Net') && html.includes('İlgili Anlatıma Dön'));
+
+// 5) Ünite Testi net hesabı
+res = EB.act(st, 'testBasla', { tur: 'unite', hedef: 'u-1', nowMs: 1000 }, D);
+st = res.state;
+for (let i = 0; i < 6; i++) {
+  st = EB.act(st, 'testGit', { idx: i }, D).state;
+  st = EB.act(st, 'testSec', { opt: i < 5 ? 0 : 2 }, D).state; // 5D 1Y 2B
+}
+res = EB.act(st, 'testBitir', { nowMs: 5000, tarih: '2026-12-19' }, D);
+st = res.state;
+assert.strictEqual(st.uniteTestSonuc['u-1'].net, 4.75);
+assert.strictEqual(st.uniteTestSonuc['u-1'].bos, 2);
+
+assert.doesNotThrow(() => JSON.stringify(st));
+console.log('eb-ui.test.js geçti');

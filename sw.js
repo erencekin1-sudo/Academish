@@ -1,4 +1,4 @@
-const CACHE = 'academish-v15';
+const CACHE = 'academish-v18';
 const ASSETS = [
   '/',
   '/index.html',
@@ -16,6 +16,8 @@ const ASSETS = [
   '/koc/topic.js',
   '/koc/topic-view.js',
   '/koc/ui.js',
+  '/koc/eb-ui.js',
+  '/koc/koc-eb-data.js',
   '/koc/engine/rational.js',
   '/koc/engine/rng.js',
   '/koc/engine/check.js',

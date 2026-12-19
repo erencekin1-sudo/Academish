@@ -498,6 +498,7 @@ nav button[data-view="defter"]    { --tab-color: var(--tab-deneme); }
 nav button[data-view="denemeler"] { --tab-color: var(--tab-mevzuat); }
 nav button[data-view="plan"]      { --tab-color: var(--tab-cografya); }
 nav button[data-view="koc"]       { --tab-color: var(--tab-egitim); }
+nav button[data-view="koc-eb"]    { --tab-color: var(--tab-mevzuat); }
 
 #badge {
   display: inline-block;
@@ -582,7 +583,8 @@ main {
 
 /* Denemeler & Matematik Koçu: Kareli Defter (Grid) */
 #main[data-view="denemeler"],
-#main[data-view="koc"] {
+#main[data-view="koc"],
+#main[data-view="koc-eb"] {
   background-color: var(--paper);
   background-image:
     linear-gradient(to right, var(--paper-line) 1px, transparent 1px),
@@ -1000,6 +1002,7 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
 .koc-secenek:disabled { cursor: default; opacity: 0.8; }
 .koc-secenek.elenen { background: var(--hl-coral); border-color: var(--bad); text-decoration: line-through; }
 .koc-secenek.dogru { background: var(--hl-mint); border-color: var(--accent); font-weight: 600; opacity: 1; }
+.koc-tablo-wrap { overflow-x: auto; margin: 10px 0; }
 
 /* =========================================================
    ALT BİLGİ (YEDEKLEME)

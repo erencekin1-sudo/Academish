@@ -5,10 +5,13 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   const S = window.AGS_SRS, D = window.AGS_DATA, Q = window.AGS_QUIZZES || { bankalar: [] }, P = window.AGS_PLAN;
   const KEY = 'ags_v1';
   const KOC = window.AGS_KOC_UI; // koc/*.js yüklenemezse null kalır; uygulamanın geri kalanı çalışmaya devam eder
-  const blank = () => ({ topics: {}, cards: {}, notes: [], exams: [], plan: {}, quizzes: {}, customTopics: [], koc: KOC ? KOC.normalize(null) : {}, settings: { startDate: P ? P.DEFAULT_START : '2026-12-09' } });
+  const KOC_EB = window.AGS_KOC_EB;
+  const blank = () => ({ topics: {}, cards: {}, notes: [], exams: [], plan: {}, quizzes: {}, customTopics: [], ebTopics: [], ebCards: {}, koc: KOC ? KOC.normalize(null) : {}, kocEb: KOC_EB ? KOC_EB.normalize(null) : {}, settings: { startDate: P ? P.DEFAULT_START : '2026-12-09' } });
 
   let st = load();
   let view = 'bugun';
+  let ebLoading = false;
+  let ebError = false;
   let activeDay = null; // null = bugün; kullanıcı yarını/geçmişi inceleyebilir
   let session = null; // { queue: [kart], shown: bool }
   let quiz = null; // { bankId, testId, idx, startedAt, mode: 'solve' | 'review', filterWrong: false }
@@ -20,8 +23,11 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     try {
       const parsed = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {});
       if (!Array.isArray(parsed.customTopics)) parsed.customTopics = [];
+      if (!Array.isArray(parsed.ebTopics)) parsed.ebTopics = [];
+      if (!parsed.ebCards || typeof parsed.ebCards !== 'object' || Array.isArray(parsed.ebCards)) parsed.ebCards = {};
       parsed.settings = Object.assign({ startDate: P ? P.DEFAULT_START : '2026-12-09' }, parsed.settings || {});
       if (KOC) parsed.koc = KOC.normalize(parsed.koc);
+      if (KOC_EB) parsed.kocEb = KOC_EB.normalize(parsed.kocEb, window.AGS_KOC_EB_DATA);
       return parsed;
     }
     catch (e) { console.warn('[AGS] kayıt okunamadı, boş başlıyor', e); return blank(); }
@@ -35,12 +41,52 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   const fmt = day => day ? new Date(day + 'T00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
 
-  // ---- içerik dizini (data.js + kullanıcının günlük plandan işlediği konular) ----
+  function ensureEbData() {
+    if (window.AGS_KOC_EB_DATA || ebLoading) return;
+    ebLoading = true;
+    ebError = false;
+    const sc = document.createElement('script');
+    sc.src = 'koc/koc-eb-data.js';
+    sc.onload = () => {
+      ebLoading = false;
+      if (KOC_EB) st.kocEb = KOC_EB.normalize(st.kocEb, window.AGS_KOC_EB_DATA);
+      render();
+    };
+    sc.onerror = () => {
+      ebLoading = false;
+      ebError = true;
+      render();
+    };
+    document.head.appendChild(sc);
+  }
+  function applyEbSrsEvents(events) {
+    if (!Array.isArray(events) || !events.length) return;
+    if (!Array.isArray(st.ebTopics)) st.ebTopics = [];
+    if (!st.ebCards || typeof st.ebCards !== 'object' || Array.isArray(st.ebCards)) st.ebCards = {};
+    const day = today();
+    events.forEach(ev => {
+      if (!ev) return;
+      if (ev.tur === 'konuTamam' && ev.konuId) {
+        if (!st.ebTopics.some(t => t && t.id === ev.konuId)) {
+          st.ebTopics.push({ id: ev.konuId, dersId: ev.dersId || 'egitim-bilimleri', ad: ev.ad || ev.konuId, notlar: '', kartlar: [] });
+        }
+        if (!st.topics[ev.konuId]) st.topics[ev.konuId] = S.startTopic(day);
+      } else if (ev.tur === 'zayifKavram' && ev.card && ev.card.id) {
+        st.ebCards[ev.card.id] = ev.card;
+        if (!st.cards[ev.card.id]) st.cards[ev.card.id] = S.rateCard(null, 1, day);
+      }
+    });
+  }
+  // ---- içerik dizini (data.js + kullanıcının günlük plandan işlediği konular + Eğitim Koçu konuları) ----
   function dersListWithCustom() {
-    return D.dersler.map(d => ({
-      ...d,
-      konular: d.konular.concat((st.customTopics || []).filter(ct => ct.dersId === d.id))
-    }));
+    return D.dersler.map(d => {
+      const base = d.konular.concat((st.customTopics || []).filter(ct => ct.dersId === d.id));
+      if (d.id === 'egitim-bilimleri' && Array.isArray(st.ebTopics)) {
+        const ids = new Set(base.map(x => x.id));
+        st.ebTopics.forEach(et => { if (et && et.id && !ids.has(et.id)) { base.push(et); ids.add(et.id); } });
+      }
+      return { ...d, konular: base };
+    });
   }
   function allTopics() {
     const out = [];
@@ -70,6 +116,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, dogru: k.dogru, distractors: k.distractors, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: k.startSec != null ? k.startSec : konu.startSec }));
     });
     st.notes.forEach(n => out.push({ id: 'not|' + n.id, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
+    Object.values(st.ebCards || {}).forEach(c => { if (c && c.id && c.on) out.push({ id: c.id, on: c.on, arka: c.arka || '', etiket: c.etiket || 'Eğitim Koçu' }); });
     return out;
   }
   const dueCards = (day = today()) => allCards().filter(c => !st.cards[c.id] || S.isDue(st.cards[c.id], day));
@@ -111,6 +158,16 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   // ---- ekranlar ----
   const views = {
     koc() { return KOC ? KOC.view(st.koc, esc) : '<section><p class="muted">Matematik Koçu yüklenemedi, sayfayı yenile.</p></section>'; },
+    'koc-eb'() {
+      if (!KOC_EB) return '<section><p class="muted">Eğitim Koçu yüklenemedi, sayfayı yenile.</p></section>';
+      if (!window.AGS_KOC_EB_DATA) {
+        if (!ebError) ensureEbData();
+        return ebError
+          ? '<section class="koc"><p class="muted">Eğitim Bilimleri verisi yüklenemedi. Çevrimiçi olup sayfayı yenilemeyi dene.</p></section>'
+          : '<section class="koc"><p class="muted">Eğitim Bilimleri Koçu yükleniyor…</p></section>';
+      }
+      return KOC_EB.view(st.kocEb, esc, window.AGS_KOC_EB_DATA);
+    },
     bugun() {
       if (session) return cardSession();
       const realToday = today();
@@ -712,6 +769,27 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       if (yeni) yeni.focus();
       return;
     }
+    const ebEl = e.target.closest('[data-eb]');
+    if (ebEl) {
+      if (!KOC_EB || !window.AGS_KOC_EB_DATA) return;
+      const veri = {
+        sekme: ebEl.dataset.sekme,
+        id: ebEl.dataset.konu,
+        konu: ebEl.dataset.konu,
+        tur: ebEl.dataset.tur,
+        hedef: ebEl.dataset.hedef,
+        yon: ebEl.dataset.yon != null ? Number(ebEl.dataset.yon) : undefined,
+        adim: ebEl.dataset.adim != null ? Number(ebEl.dataset.adim) : undefined,
+        index: ebEl.dataset.index != null ? Number(ebEl.dataset.index) : undefined,
+        idx: ebEl.dataset.idx != null ? Number(ebEl.dataset.idx) : undefined,
+        opt: ebEl.dataset.opt != null ? Number(ebEl.dataset.opt) : undefined
+      };
+      const res = KOC_EB.act(st.kocEb, ebEl.dataset.eb, veri, window.AGS_KOC_EB_DATA);
+      st.kocEb = res.state;
+      applyEbSrsEvents(res.srsEvents);
+      save(); render();
+      return;
+    }
     const el = e.target.closest('[data-act]');
     if (!el || el.type === 'checkbox') return;
     const act = actions[el.dataset.act];
@@ -754,7 +832,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const data = JSON.parse(await file.text());
       if (!data || typeof data !== 'object' || !data.topics || !data.cards) throw new Error('AGS yedeği değil');
       if (!confirm('Mevcut ilerlemenin yerine bu yedek yüklensin mi?')) return;
-      st = Object.assign(blank(), data); if (KOC) st.koc = KOC.normalize(st.koc); session = null; save(); render();
+      st = Object.assign(blank(), data); if (!Array.isArray(st.ebTopics)) st.ebTopics = []; if (!st.ebCards || typeof st.ebCards !== 'object' || Array.isArray(st.ebCards)) st.ebCards = {}; if (KOC) st.koc = KOC.normalize(st.koc); if (KOC_EB) st.kocEb = KOC_EB.normalize(st.kocEb, window.AGS_KOC_EB_DATA); session = null; save(); render();
     } catch (err) { alert('Yedek okunamadı: ' + err.message); }
   };
 
