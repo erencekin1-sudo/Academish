@@ -1,4 +1,4 @@
-const CACHE = 'academish-v26';
+const CACHE = 'academish-v34';
 const ASSETS = [
   '/',
   '/index.html',
@@ -10,6 +10,7 @@ const ASSETS = [
   '/srs.js',
   '/quiz-data.js',
   '/quiz-dilbilgisi.js',
+  '/quiz-ags.js',
   '/quiz-mat.js',
   '/koc/koc-data.js',
   '/koc/math.js',

@@ -31,6 +31,7 @@ Soru görselleri `quiz/<banka>/<test>/` altında PNG (az sayıda WebP) olarak du
 | Pegem Ezberbozan Matematik | 114 | 1872 |
 | Pegem Ezberbozan Dil Bilgisi | 21 | 412 |
 | Türkçenin Kara Kutusu Dil Bilgisi (Çıkmış) | 43 | 447 |
+| ÖSYM 2025 AGS GY-GK (`quiz-ags.js`; 4. soru anahtarda "?" → puanlanmaz) | 1 | 80 |
 
 ## Matematik Koçu
 

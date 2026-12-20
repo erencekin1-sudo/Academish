@@ -202,16 +202,20 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           </div>
         </div>
         ${startBanner}
-        <section>
-          <div class="m-head">
-            <h3 style="margin:0">Günlük Plan <small>· ${esc(phase.ay)} (${mDone}/${missions.length} kulvar tamam)</small></h3>
-            <small class="muted">${st.exams.length}/${P.EXAM_TARGET} genel deneme</small>
+        <section class="plan-sec">
+          <div class="plan-hero">
+            <div class="big" aria-hidden="true">${mDone}<span>/${missions.length}</span></div>
+            <div class="m-head">
+              <h3>Günlük Plan <small>· ${esc(phase.ay)} · ${mDone}/${missions.length} kulvar tamam</small></h3>
+              <small class="muted">${st.exams.length}/${P.EXAM_TARGET} genel deneme</small>
+            </div>
+            <p class="muted m-sub">${esc(phase.ozet)}</p>
           </div>
-          <p class="muted" style="margin:4px 0 8px">${esc(phase.ozet)}</p>
-          <progress value="${mDone}" max="${missions.length}" aria-label="Günlük plan ilerlemesi"></progress>
+          <div class="lanes" role="img" aria-label="Günlük plan ilerlemesi: ${mDone}/${missions.length} kulvar tamam">${missions.map(m => `<i class="k-${esc(m.renk)}" style="--fill:${Math.min(1, m.done / Math.max(1, m.target))}"></i>`).join('')}</div>
           ${missions.map(m => renderMissionCard(m, viewDay, isFuture && viewDay !== startDate)).join('')}
         </section>
-        <section><h3>Stratejik Konu Tekrarları · 1-3-7 (${dt.length})</h3>
+        <div class="due-grid">
+        <section class="due"><div class="due-head"><b class="due-n">${dt.length}</b><h3>Stratejik konu tekrarı <small>1-3-7</small></h3></div>
           ${dt.length ? dt.map(({ ders, konu }) => {
             const r = st.topics[konu.id];
             const late = r.nextReview < viewDay ? ` <span class="late">(${fmt(r.nextReview)} idi)</span>` : '';
@@ -220,14 +224,15 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
               <button data-act="topic-done" data-id="${esc(konu.id)}">Tekrarı yaptım</button></div>`;
           }).join('') : '<p class="muted">Bugün vadesi gelen 1-3-7 konu tekrarı yok. Yeni konu işlediğinde +1, +3, +7. günlerde burada belirir.</p>'}
         </section>
-        <section><h3>Kart & Yanlış Defteri Tekrarı</h3>
-          ${dc.length ? `<p>${dc.length} kart bekliyor.</p><button data-act="session-start">Tekrara başla</button>` : '<p class="muted">Bugünlük kart kalmadı.</p>'}
+        <section class="due"><div class="due-head"><b class="due-n">${dc.length}</b><h3>Kart ve yanlış defteri tekrarı</h3></div>
+          ${dc.length ? `<p class="muted">${dc.length} kart bekliyor.</p><button data-act="session-start">Tekrara başla</button>` : '<p class="muted">Bugünlük kart kalmadı.</p>'}
         </section>
-        <section><h3>Yaklaşan (7 gün)</h3>${upcoming(viewDay)}</section>`;
+        </div>
+        <section><h3>Önümüzdeki 7 gün</h3>${upcoming(viewDay)}</section>`;
     },
 
     dersler() {
-      return `<h2>Dersler</h2>` + dersListWithCustom().map(ders => `<details class="ders" data-ders="${esc(ders.id)}" open><summary>${esc(ders.ad)} <small>(${ders.konular.length} konu)</small></summary>
+      return `<h2>Dersler</h2>` + dersListWithCustom().map(ders => `<details class="ders" data-ders="${esc(ders.id)}" open><summary>${esc(ders.ad)} <small>(${ders.konular.length} konu${ders.konular.some(k => st.topics[k.id]) ? ' · ' + ders.konular.filter(k => st.topics[k.id]).length + ' başladı' : ''})</small></summary>
         ${ders.konular.length ? ders.konular.map(konu => {
           const r = st.topics[konu.id];
           const durum = !r ? 'Başlanmadı' : r.done ? '✓ 1-3-7 tekrarlar tamam' : `${stepLabel(r.step)} → ${fmt(r.nextReview)}`;
@@ -308,8 +313,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           <textarea name="bilgi" required placeholder="Eksik bilgi (tek cümle)"></textarea>
           <button>Deftere ekle</button>
         </form>
-        ${st.notes.slice().reverse().map(n => `<div class="row sticky-note defter-not"><div><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br>
-          ${n.soru ? `<b>${esc(n.soru)}</b><br>` : ''}${esc(n.bilgi)}</div>
+        ${st.notes.length ? '' : '<p class="muted defter-bos">Henüz not yok. İlk yanlışını yukarıya tek cümleyle yaz; kart olarak tekrar takvimine girer.</p>'}
+        ${st.notes.slice().reverse().map(n => `<div class="row defter-not"><div><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br>
+          ${n.soru ? `<b>${esc(n.soru)}</b><br>` : ''}<span class="hl-mark hl-yellow">${esc(n.bilgi)}</span></div>
           <button class="ghost" data-act="note-del" data-id="${esc(n.id)}">Sil</button></div>`).join('')}`;
     },
 
@@ -324,7 +330,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         s.yanlis += i.yanlis; s.bos += i.bos;
       }));
       const rows = Object.entries(sum).sort((a, b) => (b[1].yanlis + b[1].bos) - (a[1].yanlis + a[1].bos));
-      return `<h2>Denemeler <small>· ${st.exams.length}/${P.EXAM_TARGET} hedef</small></h2>
+      return `<h2>Denemeler</h2>
+        <div class="exam-hero"><div class="big" aria-hidden="true">${st.exams.length}<span>/${P.EXAM_TARGET}</span></div>
+          <div><b>genel deneme tamam</b><progress value="${st.exams.length}" max="${P.EXAM_TARGET}" aria-label="Deneme hedefi: ${st.exams.length}/${P.EXAM_TARGET}"></progress></div></div>
         <form data-form="exam" class="card">
           <input name="ad" required placeholder="Deneme adı">
           <input name="tarih" type="date" value="${today()}">
@@ -393,20 +401,26 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         <p class="muted" style="margin:10px 0 0">Analiz kuralı: Yanlış/boş konuları <b>Denemeler → Konu Tablosu</b>'na işle, eksik bilgiyi kesip yapıştırmadan tek cümleyle <b>Yanlış Defteri</b>'ne yaz.</p>
       </details>`;
 
-      return `<h2>6 Aylık Yol Haritası</h2>${boundaries}${phasesHtml}${cycleHtml}`;
+      const curIdx = P.PHASES.findIndex(p => p.id === curPhase.id);
+      const timeline = `<ol class="timeline" aria-label="6 aylık faz çizelgesi">${P.PHASES.map((p, i) =>
+        `<li class="${i < curIdx ? 'past' : i === curIdx ? 'cur' : ''}" style="flex:${Math.max(1, p.gunSayisi)}"><b>${esc(p.ay)}</b><small>${p.gunSayisi} gün</small></li>`).join('')}</ol>`;
+
+      return `<h2>6 Aylık Yol Haritası</h2>${timeline}${boundaries}${phasesHtml}${cycleHtml}`;
     }
   };
 
   function upcoming(baseDay = today()) {
-    const days = [];
     const tList = allTopics();
+    const cells = [];
     for (let i = 1; i <= 7; i++) {
       const d = S.addDays(baseDay, i);
       const nt = tList.filter(t => st.topics[t.konu.id] && st.topics[t.konu.id].nextReview === d).length;
       const nc = Object.values(st.cards).filter(r => r.nextReview === d).length;
-      if (nt || nc) days.push(`<li>${fmt(d)}: ${nt ? nt + ' konu' : ''}${nt && nc ? ', ' : ''}${nc ? nc + ' kart' : ''}</li>`);
+      const dt = new Date(d + 'T00:00:00');
+      const parts = [nt ? nt + ' konu' : '', nc ? nc + ' kart' : ''].filter(Boolean).join(', ');
+      cells.push(`<li class="${nt || nc ? 'has' : ''}"><small>${dt.toLocaleDateString('tr-TR', { weekday: 'short' })}</small><b>${dt.getDate()}</b><span>${parts || '—'}</span></li>`);
     }
-    return days.length ? `<ul>${days.join('')}</ul>` : '<p class="muted">Planlı tekrar yok.</p>';
+    return `<ol class="week">${cells.join('')}</ol>`;
   }
 
   function firstSentence(text) {
@@ -522,12 +536,12 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       return `<button class="${cls.trim()}" data-act="quiz-jump" data-idx="${i}">${i + 1}</button>`;
     }).join('')}</div>`;
 
-    let bodyCtrl = '';
+    let solHtml = '', optsHtml = '';
     if (isSelf) {
       const solOpen = isRev || (quiz.shownSol && quiz.shownSol[quiz.idx]);
-      bodyCtrl = `${!isRev && q.cozum ? `<p><button class="ghost" data-act="quiz-showsol">${solOpen ? 'Çözümü gizle' : 'Çözümü gör & kontrol et'}</button></p>` : ''}
-        ${solOpen && q.cozum ? `<img class="q-img" src="${esc(q.cozum)}" alt="Çözüm ${quiz.idx + 1}">` : ''}
-        ${!isRev ? `<div class="opts">
+      solHtml = `${!isRev && q.cozum ? `<p><button class="ghost" data-act="quiz-showsol">${solOpen ? 'Çözümü gizle' : 'Çözümü gör & kontrol et'}</button></p>` : ''}
+        ${solOpen && q.cozum ? `<img class="q-img" src="${esc(q.cozum)}" alt="Çözüm ${quiz.idx + 1}">` : ''}`;
+      optsHtml = `${!isRev ? `<div class="opts" role="group" aria-label="Cevap">
           <button class="${chosen === 'D' ? 'ok' : ''}" data-act="quiz-ans" data-opt="D">✓ Doğru</button>
           <button class="${chosen === 'Y' ? 'no' : ''}" data-act="quiz-ans" data-opt="Y">✗ Yanlış</button>
           <button class="${!chosen ? 'sel' : ''}" data-act="quiz-clear">Boş</button>
@@ -539,9 +553,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           if (lettr === q.cevap) cls = 'ok';
           else if (lettr === chosen) cls = 'no';
         } else if (lettr === chosen) cls = 'sel';
-        return `<button class="${cls}" ${isRev ? 'disabled' : `data-act="quiz-ans" data-opt="${lettr}"`}>${lettr}</button>`;
+        return `<button class="bub ${cls}" aria-label="Şık ${lettr}" ${isRev ? 'disabled' : `data-act="quiz-ans" data-opt="${lettr}"`}>${lettr}</button>`;
       }).join('');
-      bodyCtrl = `<div class="opts">${opts}</div>`;
+      optsHtml = `<div class="opts" role="group" aria-label="Cevap">${opts}</div>`;
     }
 
     const header = isRev
@@ -561,21 +575,27 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       : '';
 
     return `<div class="q-bar">
-        <h2>${esc(test.ad)} <small>(Soru ${quiz.idx + 1}/${total})</small></h2>
+        <h2>${esc(test.ad)}</h2>
         <button class="ghost" data-act="quiz-close">Listeye dön</button>
       </div>
       ${header}
-      ${nav}
-      <div class="card">
-        ${q.parca ? `<img class="q-img" src="${esc(q.parca)}" alt="Ortak parça">` : ''}
-        <img class="q-img" src="${esc(q.img)}" alt="Soru ${quiz.idx + 1}">
-        ${bodyCtrl}
-        ${revInfo}
-        <div class="q-bar">
-          <button class="ghost" data-act="quiz-step" data-d="-1" ${pos <= 0 ? 'disabled' : ''}>← Önceki</button>
-          ${!isRev ? `<button class="easy" data-act="quiz-finish">Testi bitir (${Object.keys(rec.answers).length}/${total})</button>` : ''}
-          <button data-act="quiz-step" data-d="1" ${pos >= indices.length - 1 ? 'disabled' : ''}>Sonraki →</button>
+      <div class="q-layout">
+        <div class="card q-main">
+          ${q.parca ? `<img class="q-img" src="${esc(q.parca)}" alt="Ortak parça">` : ''}
+          <img class="q-img" src="${esc(q.img)}" alt="Soru ${quiz.idx + 1}">
+          ${solHtml}
+          ${revInfo}
         </div>
+        <aside class="q-side" aria-label="Cevap formu">
+          <div class="q-no"><b>${quiz.idx + 1}</b><span>/ ${total}</span></div>
+          ${optsHtml}
+          <div class="q-steps">
+            <button class="ghost" data-act="quiz-step" data-d="-1" ${pos <= 0 ? 'disabled' : ''}>← Önceki</button>
+            <button data-act="quiz-step" data-d="1" ${pos >= indices.length - 1 ? 'disabled' : ''}>Sonraki →</button>
+          </div>
+          ${nav}
+          ${!isRev ? `<button class="easy q-finish" data-act="quiz-finish">Testi bitir (${Object.keys(rec.answers).length}/${total})</button>` : ''}
+        </aside>
       </div>`;
   }
 
@@ -685,7 +705,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         const a = rec.answers[i];
         if (!a) return;
         if (isSelf) { if (a === 'D') dogru++; else if (a === 'Y') yanlis++; }
-        else { if (a === s.cevap) dogru++; else yanlis++; }
+        else { if (!s.cevap) return; if (a === s.cevap) dogru++; else yanlis++; }
       });
       rec.done = true;
       rec.dogru = dogru;
