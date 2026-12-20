@@ -353,6 +353,16 @@
       yanlis++;
       gruplar[gKey].yanlis++;
       const opt = q.secenekler[secilen] || {};
+      {
+        const dm = (q.secenekler[q.dogru] && q.secenekler[q.dogru].metin) || '';
+        srsEvents.push({
+          tur: 'yanlisSoru',
+          key: 'eb|' + (q.id || hedef.id + '|' + idx),
+          ders: 'Eğitim Bilimleri',
+          soru: '[' + (String(hedef.ad).indexOf(gAd) === 0 ? hedef.ad : gAd + ' · ' + hedef.ad) + '] ' + q.soru,
+          bilgi: 'Doğru cevap: ' + dm + (opt.yanilgiNotu ? ' — ' + opt.yanilgiNotu : '')
+        });
+      }
       const kObj = konuBul(d, q.konuId || (hedef.konu ? hedef.konu.id : null));
       const yObj = kObj && opt.yanilgi ? yanilgiBul(kObj, opt.yanilgi) : null;
       yanlisDetay.push({

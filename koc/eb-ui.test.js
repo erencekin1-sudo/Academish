@@ -127,6 +127,10 @@ assert.strictEqual(st.konuTestSonuc['k-1'].yuzde, 75);
 assert.strictEqual(st.konuTestSonuc['k-1'].tamam, true);
 assert(res.srsEvents.some((e) => e.tur === 'konuTamam'));
 assert(res.srsEvents.some((e) => e.tur === 'zayifKavram'));
+// yanlış soru deftere de düşer (tek olay, doğru cevap metniyle)
+const ys = res.srsEvents.filter((e) => e.tur === 'yanlisSoru');
+assert.strictEqual(ys.length, 1);
+assert(/^Doğru cevap: /.test(ys[0].bilgi) && ys[0].key.startsWith('eb|'));
 html = EB.view(st, esc, D);
 assert(html.includes('2.75 Net') && html.includes('İlgili Anlatıma Dön'));
 

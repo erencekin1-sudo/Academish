@@ -1558,3 +1558,10 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
 /* Gece: açık renkli logo karanlıkta göz almasın */
 :root[data-theme="dark"] .nb-brand::before, .dark .nb-brand::before { filter: brightness(.78) saturate(.9); }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .nb-brand::before { filter: brightness(.78) saturate(.9); } }
+
+/* ---------- Yanlış defteri: otomatik düşen yanlışlar ---------- */
+.defter-bekleyen { margin: 14px 0 20px; }
+.defter-bek { padding: 12px 0; border-top: 1px solid var(--rule, rgba(70,110,170,.18)); }
+.defter-bek .inline { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
+.defter-bek .inline input { flex: 1 1 240px; }
+.note-img { display: block; max-width: min(100%, 560px); height: auto; margin: 8px 0; border-radius: 6px; }

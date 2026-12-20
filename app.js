@@ -64,6 +64,12 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     };
     document.head.appendChild(sc);
   }
+  // Yanlış yapılan soruyu deftere ekler (aynı soru bir kez); metin yoksa tek cümlelik not sonra yazılır
+  function addWrongNote(key, n) {
+    if (!key || st.notes.some(x => x.key === key)) return;
+    st.notes.push({ id: uid(), key, otomatik: true, created: today(), bilgi: '', ...n });
+  }
+
   function applyEbSrsEvents(events) {
     if (!Array.isArray(events) || !events.length) return;
     if (!Array.isArray(st.ebTopics)) st.ebTopics = [];
@@ -76,6 +82,8 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           st.ebTopics.push({ id: ev.konuId, dersId: ev.dersId || 'egitim-bilimleri', ad: ev.ad || ev.konuId, notlar: '', kartlar: [] });
         }
         if (!st.topics[ev.konuId]) st.topics[ev.konuId] = S.startTopic(day);
+      } else if (ev.tur === 'yanlisSoru' && ev.key) {
+        addWrongNote(ev.key, { ders: ev.ders || 'Eğitim Bilimleri', soru: ev.soru, bilgi: ev.bilgi || '' });
       } else if (ev.tur === 'zayifKavram' && ev.card && ev.card.id) {
         st.ebCards[ev.card.id] = ev.card;
         if (!st.cards[ev.card.id]) st.cards[ev.card.id] = S.rateCard(null, 1, day);
@@ -120,7 +128,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       if (!st.topics[konu.id]) return;
       (konu.kartlar || []).forEach(k => out.push({ id: konu.id + '|' + k.on, on: k.on, arka: k.arka, dogru: k.dogru, distractors: k.distractors, etiket: ders.ad + ' · ' + konu.ad, youtubeId: konu.youtubeId, startSec: k.startSec != null ? k.startSec : konu.startSec }));
     });
-    st.notes.forEach(n => out.push({ id: 'not|' + n.id, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
+    st.notes.filter(n => !(n.otomatik && !n.bilgi)).forEach(n => out.push({ id: 'not|' + n.id, img: n.img, on: n.soru || n.bilgi, arka: n.soru ? n.bilgi : '', etiket: 'Yanlış defteri · ' + n.ders }));
     Object.values(st.ebCards || {}).forEach(c => { if (c && c.id && c.on) out.push({ id: c.id, on: c.on, arka: c.arka || '', etiket: c.etiket || 'Eğitim Koçu' }); });
     return out;
   }
@@ -310,6 +318,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     },
 
     defter() {
+      const pending = st.notes.filter(n => n.otomatik && !n.bilgi), written = st.notes.filter(n => !(n.otomatik && !n.bilgi));
       return `<h2>Yanlış Defteri</h2>
         <p class="muted">Soruyu kesip yapıştırma — eksik bilgiyi tek cümleyle yaz. Her not karta dönüşür ve tekrar takvimine girer.</p>
         <form data-form="note" class="card">
@@ -319,8 +328,15 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           <button>Deftere ekle</button>
         </form>
         ${st.notes.length ? '' : '<p class="muted defter-bos">Henüz not yok. İlk yanlışını yukarıya tek cümleyle yaz; kart olarak tekrar takvimine girer.</p>'}
-        ${st.notes.slice().reverse().map(n => `<div class="row defter-not"><div><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br>
-          ${n.soru ? `<b>${esc(n.soru)}</b><br>` : ''}<span class="hl-mark hl-yellow">${esc(n.bilgi)}</span></div>
+        ${pending.length ? `<section class="defter-bekleyen"><h3>Cümlesi yazılmamış yanlışlar <small>(${pending.length})</small></h3>
+          <p class="muted">Test bitince yanlış yaptığın sorular buraya otomatik düştü. Eksik bilgiyi tek cümleyle yazınca kart olup tekrar takvimine girer.</p>
+          ${pending.map(n => `<div class="defter-not defter-bek"><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br><b>${esc(n.soru)}</b>${n.dogru ? ` <small class="muted">(sen: ${esc(n.secilen)} · doğru: ${esc(n.dogru)})</small>` : ''}
+            ${n.img ? `<img class="q-img note-img" loading="lazy" src="${esc(n.img)}" alt="${esc(n.soru)}">` : ''}
+            ${n.cozum ? `<details><summary>Çözümü göster</summary><img class="q-img note-img" loading="lazy" src="${esc(n.cozum)}" alt="Çözüm"></details>` : ''}
+            <form data-form="note-fill" data-id="${esc(n.id)}" class="inline"><input name="bilgi" required placeholder="Eksik bilgi (tek cümle)"><button>Kaydet</button>
+            <button type="button" class="ghost" data-act="note-del" data-id="${esc(n.id)}">Sil</button></form></div>`).join('')}</section>` : ''}
+        ${written.slice().reverse().map(n => `<div class="row defter-not"><div><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br>
+          ${n.soru ? `<b>${esc(n.soru)}</b><br>` : ''}${n.img ? `<img class="q-img note-img" loading="lazy" src="${esc(n.img)}" alt="${esc(n.soru)}"><br>` : ''}<span class="hl-mark hl-yellow">${esc(n.bilgi)}</span></div>
           <button class="ghost" data-act="note-del" data-id="${esc(n.id)}">Sil</button></div>`).join('')}`;
     },
 
@@ -498,7 +514,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 
     const showRating = !choices || chosen !== null;
     return `<h2>Kart tekrarı <small>(${session.queue.length} kaldı)</small></h2>
-      <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${esc(c.on)}</p></div>
+      <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${esc(c.on)}</p>${c.img ? `<img class="q-img" src="${esc(c.img)}" alt="Soru görseli">` : ''}</div>
       ${choicesHTML}
       ${showRating ? `<div class="rates">
           <button class="easy" data-act="rate" data-q="5">Kolay</button>
@@ -717,6 +733,11 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         if (isSelf) { if (a === 'D') dogru++; else if (a === 'Y') yanlis++; }
         else { if (!s.cevap) return; if (a === s.cevap) dogru++; else yanlis++; }
       });
+      found.test.sorular.forEach((s, i) => {
+        const a = rec.answers[i];
+        const yanlisMi = isSelf ? a === 'Y' : (a && s.cevap && a !== s.cevap);
+        if (yanlisMi) addWrongNote('q|' + quiz.testId + '|' + i, { ders: found.bank.dersAd, soru: `${found.test.ad} · Soru ${i + 1}`, img: s.img, cozum: s.cozum, secilen: isSelf ? '' : a, dogru: isSelf ? '' : s.cevap });
+      });
       rec.done = true;
       rec.dogru = dogru;
       rec.yanlis = yanlis;
@@ -731,6 +752,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   };
 
   const forms = {
+    'note-fill': (f, id) => { const n = st.notes.find(x => x.id === id), b = (f.bilgi || '').trim(); if (n && b) n.bilgi = b; },
     note: f => { st.notes.push({ id: uid(), ders: f.ders, soru: f.soru.trim(), bilgi: f.bilgi.trim(), created: today() }); },
     exam: f => { st.exams.push({ id: uid(), ad: f.ad.trim(), tarih: f.tarih || today(), net: f.net, items: [] }); },
     'exam-item': (f, id) => {
