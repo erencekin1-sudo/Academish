@@ -1503,6 +1503,17 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
 .q-nav button { font-family: var(--font-hand); font-size: 1.05rem; font-weight: 600; min-block-size: 28px; box-shadow: none; }
 .q-main { border-radius: 6px 12px 8px 12px; }
 
+/* ---------- Eğitim Koçu test ekranı: cevap kâğıdı + el yazısı şıklar ---------- */
+.koc .q-layout { margin-top: 6px; }
+.koc .q-main { gap: 14px; }
+.koc .q-main .koc-soru-metin { margin: 0; }
+.koc .q-no span { display: inline-flex; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+.koc .q-no #eb-timer { font-family: var(--font-sans); font-size: 0.95rem; color: var(--ink); background: var(--hl-yellow); padding: 1px 8px; border-radius: 3px 6px 4px 7px; font-variant-numeric: tabular-nums; }
+.mc-letter { font-family: var(--font-hand); font-size: 1.5rem; font-weight: 700; line-height: 1; border-radius: 50% 46% 52% 48%; color: var(--ink); }
+.mc-btn { border-radius: 6px 12px 8px 12px; box-shadow: none; }
+.koc-secenek.mc-ok:not(.dogru) { background: color-mix(in srgb, var(--ribbon) 14%, var(--paper-elevated)); border-color: var(--ribbon); }
+.koc-secenek.mc-ok:not(.dogru) .mc-letter { background: var(--ribbon); border-color: var(--ribbon); color: var(--on-ribbon); transform: rotate(-4deg); }
+
 /* ---------- İnce ayar: sayaçlar hep el yazısı, biten kulvara kalem tiki ---------- */
 .exam-hero .big, .due-n { font-family: var(--font-hand); font-weight: 700; letter-spacing: 0; color: var(--ink); }
 .exam-hero .big { font-size: clamp(3.4rem, 2.6rem + 3vw, 5rem); line-height: 0.8; }
@@ -1541,3 +1552,9 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
   .lanes i::after { animation: none; }
   * { scroll-behavior: auto !important; }
 }
+
+/* ---------- Logo: kenar çizgili A ---------- */
+.nb-brand::before { width: 1.35em; height: 1.35em; border-radius: 22%; background: url("icons/logo.svg") center / contain no-repeat; transform: none; }
+/* Gece: açık renkli logo karanlıkta göz almasın */
+:root[data-theme="dark"] .nb-brand::before, .dark .nb-brand::before { filter: brightness(.78) saturate(.9); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .nb-brand::before { filter: brightness(.78) saturate(.9); } }

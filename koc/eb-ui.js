@@ -1001,9 +1001,10 @@
 
     const kaynakNot = kaynakEtiketi(q);
 
-    let html = '<section class="koc"><div class="q-bar"><h3>' + esc(hedef.ad) + ' <small>(' + (at.idx + 1) + '/' + total + sureNot + ')</small></h3>' +
-      '<button class="ghost" data-eb="testKapat">Çık</button></div>' + nav + mevNot +
-      (kaynakNot ? '<p class="muted" style="margin:6px 0 0"><small>' + esc(kaynakNot) + '</small></p>' : '') +
+    let html = '<section class="koc"><div class="q-bar"><h3>' + esc(hedef.ad) + '</h3>' +
+      '<button class="ghost" data-eb="testKapat">Çık</button></div>' +
+      '<div class="q-layout"><div class="card q-main">' + mevNot +
+      (kaynakNot ? '<p class="muted" style="margin:0"><small>' + esc(kaynakNot) + '</small></p>' : '') +
       '<div class="koc-soru-metin">' + satirlar(q.soru, esc) + '</div><div class="mc-opts">';
 
     siralamaUret(q).forEach((j, pos) => {
@@ -1013,11 +1014,12 @@
         '<span class="mc-letter">' + esc(HARFLER[pos] || String(pos + 1)) + '</span>' +
         '<span class="mc-text">' + richMetin(opt.metin, esc) + '</span></button>';
     });
-    html += '</div><div class="q-bar">' +
+    html += '</div></div><aside class="q-side"><div class="q-no"><b>' + (at.idx + 1) + '</b><span>/ ' + total + sureNot + '</span></div>' +
+      '<div class="q-steps">' +
       '<button class="ghost" data-eb="testAdim" data-yon="-1"' + (at.idx <= 0 ? ' disabled' : '') + '>← Önceki</button>' +
-      '<button class="easy" data-eb="testBitir">Testi Bitir (' + yanitSay + '/' + total + ')</button>' +
-      '<button data-eb="testAdim" data-yon="1"' + (at.idx >= total - 1 ? ' disabled' : '') + '>Sonraki →</button>' +
-      '</div></section>';
+      '<button data-eb="testAdim" data-yon="1"' + (at.idx >= total - 1 ? ' disabled' : '') + '>Sonraki →</button></div>' +
+      nav +
+      '<button class="easy q-finish" data-eb="testBitir">Testi bitir (' + yanitSay + '/' + total + ')</button></aside></div></section>';
     return html;
   }
 
