@@ -23,6 +23,10 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     try {
       const parsed = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {});
       if (!Array.isArray(parsed.customTopics)) parsed.customTopics = [];
+      // Tarih dersi plandan kaldırıldı: eski ilerleme, kart ve özel konular silinir (idempotent)
+      Object.keys(parsed.topics || {}).forEach(k => { if (k.startsWith('tar-')) delete parsed.topics[k]; });
+      Object.keys(parsed.cards || {}).forEach(k => { if (k.startsWith('tar-')) delete parsed.cards[k]; });
+      parsed.customTopics = parsed.customTopics.filter(t => t.dersId !== 'tarih');
       if (!Array.isArray(parsed.ebTopics)) parsed.ebTopics = [];
       if (!parsed.ebCards || typeof parsed.ebCards !== 'object' || Array.isArray(parsed.ebCards)) parsed.ebCards = {};
       parsed.settings = Object.assign({ startDate: P ? P.DEFAULT_START : '2026-12-09' }, parsed.settings || {});
@@ -144,7 +148,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         <input type="hidden" name="day" value="${esc(viewDay)}">
         <input name="ad" required placeholder="${esc(m.placeholder || 'Bugün işlediğin konu adı')}">
         <button>${m.completed ? '+ Ek konu ekle' : 'Konuyu işledim (+1-3-7)'}</button>
-      </form>`;
+      </form>${(m.siradaki || []).length ? `<div class="m-acts"><small class="muted">Sıradaki konu:</small>${m.siradaki.map(n => `<button class="ghost" data-act="mission-topic-quick" data-id="${esc(m.dersId)}" data-name="${esc(n)}" data-day="${esc(viewDay)}">${esc(n)} → işledim</button>`).join('')}</div>` : ''}`;
     } else if (m.tip === 'exam') {
       actHtml = `<div class="m-acts"><button data-act="go-view" data-id="denemeler">Deneme kaydet & analiz et →</button></div>`;
     }
@@ -181,6 +185,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const topicsNow = allTopics();
       const missions = P.dailyMissions(viewDay, st, Q, topicsNow);
       const mDone = missions.filter(m => m.completed).length;
+      const exam = P.examInfo(viewDay);
       const dt = dueTopics(viewDay), dc = dueCards(viewDay);
 
       const dayLabel = isBeforeStart
@@ -207,7 +212,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
             <div class="big" aria-hidden="true">${mDone}<span>/${missions.length}</span></div>
             <div class="m-head">
               <h3>Günlük Plan <small>· ${esc(phase.ay)} · ${mDone}/${missions.length} kulvar tamam</small></h3>
-              <small class="muted">${st.exams.length}/${P.EXAM_TARGET} genel deneme</small>
+              <small class="muted">${st.exams.length}/${P.EXAM_TARGET} genel deneme · ${exam.gecti ? 'Sınav geçti' : exam.sinavGunu ? 'Bugün sınav günü' : `Sınava ${exam.kalanGun} gün (${exam.kalanHafta} hf)`}</small>
             </div>
             <p class="muted m-sub">${esc(phase.ozet)}</p>
           </div>
@@ -365,9 +370,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const examDone = st.exams.length;
 
       const boundaries = `<section>
-        <h3>Program Sınırları <small>· 6 Aylık Çerçeve (${fmt(startDate)} → 31 Mayıs)</small></h3>
+        <h3>Program Sınırları <small>· Sınav takvimine göre (${fmt(startDate)} → ${fmt(P.DEFAULT_EXAM_DATE)} MEB-AGS)</small></h3>
         <ul style="margin:6px 0 10px;padding-left:18px">
-          <li><b>4 Paralel Kulvar:</b> Sarı (Paragraf/Dil Bilgisi Rutini → Deneme), Kırmızı (Matematik 3 kaynak), Yeşil (Tarih → Coğrafya → Mevzuat), Mor (Eğitim Bilimleri).</li>
+          <li><b>4 Paralel Kulvar:</b> Sarı (Paragraf/Dil Bilgisi Rutini → Deneme), Kırmızı (Matematik 3 kaynak), Yeşil (Coğrafya → Mevzuat), Mor (Eğitim Bilimleri).</li>
           <li><b>Gerçek Tamamlama:</b> Tik atıp geçme yok — testler <i>Testler</i>'de bitirildikçe, video konuları ise <i>Konuyu işledim</i> ile kaydedilip <b>1-3-7</b> takvimine girince görev tamamlanır.</li>
           <li><b>Deneme Hedefi:</b> Sınav öncesi <b>${P.EXAM_TARGET}+ genel deneme</b> (optik + tek oturuşta süre + Konu Tablosu + tek cümlelik Yanlış Defteri).</li>
         </ul>
@@ -611,18 +616,23 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         (t.konu.kartlar || []).forEach(k => delete st.cards[id + '|' + k.on]);
       }
     },
-    'topic-study': id => {
+    'topic-study': (id, _el, silent) => {
       const t = topicById(id);
       if (!t) return;
       if (!st.topics[id]) st.topics[id] = S.startTopic(today());
       save();
       const cards = (t.konu.kartlar || []).map(k => ({ id: id + '|' + k.on, on: k.on, arka: k.arka, dogru: k.dogru, distractors: k.distractors, etiket: t.ders.ad + ' · ' + t.konu.ad, youtubeId: t.konu.youtubeId, startSec: k.startSec != null ? k.startSec : t.konu.startSec }));
-      if (!cards.length) { alert('Bu konuda çalışılacak kart yok.'); return; }
+      if (!cards.length) { if (!silent) alert('Bu konuda çalışılacak kart yok.'); return; }
       const firstCard = cards[0];
       session = { queue: cards, shown: false, choices: firstCard && firstCard.arka ? makeChoices(firstCard) : null, chosen: null };
       view = 'bugun';
     },
-    'topic-done': id => { st.topics[id] = S.reviewTopic(st.topics[id], today()); },
+    'topic-done': id => {
+      st.topics[id] = S.reviewTopic(st.topics[id], today());
+      save();
+      actions['topic-study'](id, null, true); // tekrardan hemen sonra konunun kartlarından soru sor (kart varsa)
+    },
+    'mission-topic-quick': (id, el) => forms['mission-topic']({ ad: el.dataset.name, day: el.dataset.day }, id),
     'session-start': () => {
       const q = dueCards();
       const first = q[0];

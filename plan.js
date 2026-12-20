@@ -8,13 +8,15 @@
   'use strict';
 
   const DEFAULT_START = '2026-12-09'; // Yarın (9 Aralık)
+  // MEB-AGS 2027: 8 Mayıs 2027 Cumartesi (ÖSYM 2027 sınav takvimi, haber kaynaklarına göre; Plan ekranından değiştirilebilir)
+  const DEFAULT_EXAM_DATE = '2027-05-08';
   const EXAM_TARGET = 50; // Sınav öncesi 50+ AGS genel denemesi hedefi
 
   // 6 Aylık Fazlar — her fazda 4 kulvar (sari: Rutin/Deneme, kirmizi: Matematik, yesil: GK, mor: Eğitim)
   const PHASES = [
     {
-      id: 'aralik', ay: 'Aralık', ayNo: 12, gunSayisi: 23,
-      ozet: 'Temel kurulum: Paragraf & Dil Bilgisi rutini, Matematik Başlangıç bitirme, Tarih + Eğitim 1-3-7.',
+      id: 'aralik', ay: 'Aralık', ayNo: 12, baslangic: '2026-12-09', bitis: '2026-12-31',
+      ozet: 'Temel kurulum: Paragraf & Dil Bilgisi rutini, Matematik Başlangıç bitirme, Coğrafya + Eğitim 1-3-7.',
       kulvarlar: [
         {
           id: 'rutin-tr', renk: 'sari', baslik: 'Paragraf & Dil Bilgisi Rutini',
@@ -31,10 +33,10 @@
           tip: 'quiz', bankId: 'mat-benim-hocam', gunluk: 5
         },
         {
-          id: 'gk', renk: 'yesil', baslik: 'Tarih · Video + Stratejik Tekrar',
-          aylikHedef: 'Tarih videolarının tamamını Aralık ayı içinde 1-3-7 stratejik tekrar metoduyla bitir.',
-          tip: 'topic', dersId: 'tarih', gunluk: 1,
-          placeholder: 'Örn: İslamiyet Öncesi Türk Tarihi'
+          id: 'gk', renk: 'yesil', baslik: 'Coğrafya · Video + Stratejik Tekrar (1. yarı)',
+          aylikHedef: 'Coğrafya müfredatının ilk yarısını Aralık ayı içinde 1-3-7 stratejik tekrar metoduyla bitir.',
+          tip: 'topic', dersId: 'cografya', gunluk: 1, dilim: [0, 0.5],
+          placeholder: 'Örn: Türkiye\'nin Coğrafi Konumu'
         },
         {
           id: 'egitim', renk: 'mor', baslik: 'Eğitim · Öğrenme, Gelişim, Rehberlik',
@@ -45,7 +47,7 @@
       ]
     },
     {
-      id: 'ocak', ay: 'Ocak', ayNo: 1, gunSayisi: 31,
+      id: 'ocak', ay: 'Ocak', ayNo: 1, baslangic: '2027-01-01', bitis: '2027-01-31',
       ozet: 'Orta seviye geçiş: Paragraf/Dil Bilgisi rutini, Matematik Orta-1, Coğrafya + Eğitim 2. faz.',
       kulvarlar: [
         {
@@ -63,9 +65,9 @@
           tip: 'quiz', bankId: 'mat-yediiklim', gunluk: 4
         },
         {
-          id: 'gk', renk: 'yesil', baslik: 'Coğrafya · Video + Stratejik Tekrar',
-          aylikHedef: 'Coğrafya videolarının tamamını Ocak ayı içinde 1-3-7 stratejik tekrar metoduyla bitir.',
-          tip: 'topic', dersId: 'cografya', gunluk: 1,
+          id: 'gk', renk: 'yesil', baslik: 'Coğrafya · Video + Stratejik Tekrar (2. yarı)',
+          aylikHedef: 'Coğrafya müfredatının ikinci yarısını Ocak ayı içinde 1-3-7 stratejik tekrar metoduyla bitir.',
+          tip: 'topic', dersId: 'cografya', gunluk: 1, dilim: [0.5, 1],
           placeholder: 'Örn: Türkiye\'nin Coğrafi Konumu'
         },
         {
@@ -77,7 +79,7 @@
       ]
     },
     {
-      id: 'subat', ay: 'Şubat', ayNo: 2, gunSayisi: 28,
+      id: 'subat', ay: 'Şubat', ayNo: 2, baslangic: '2027-02-01', bitis: '2027-02-28',
       ozet: 'Hızlanma & branş geçişi: Süreli Türkçe denemesi, Matematik Zor günde 4 test, Mevzuat + kalan Eğitim.',
       kulvarlar: [
         {
@@ -93,7 +95,7 @@
         {
           id: 'gk', renk: 'yesil', baslik: 'Mevzuat · Video + Stratejik Tekrar',
           aylikHedef: 'Mevzuat videolarının tamamını Şubat ayı içinde 1-3-7 stratejik tekrar metoduyla bitir.',
-          tip: 'topic', dersId: 'mevzuat', gunluk: 1,
+          tip: 'topic', dersId: 'mevzuat', gunluk: 1, dilim: [0, 1],
           placeholder: 'Örn: 1739 Sayılı Milli Eğitim Temel Kanunu'
         },
         {
@@ -105,7 +107,7 @@
       ]
     },
     {
-      id: 'mart', ay: 'Mart', ayNo: 3, gunSayisi: 31,
+      id: 'mart', ay: 'Mart', ayNo: 3, baslangic: '2027-03-01', bitis: '2027-03-31',
       ozet: 'Branş denemesi & çıkmış analiz ayı: Tüm derslerde branş denemesi + Eyüp Hoca + 2016 sonrası analiz.',
       kulvarlar: [
         {
@@ -114,9 +116,9 @@
           tip: 'exam', gunluk: 1, etiket: 'Branş denemesi'
         },
         {
-          id: 'gk', renk: 'yesil', baslik: 'Tarih · Coğrafya · Mevzuat Branş',
-          aylikHedef: 'Tarih, Coğrafya ve Mevzuat için her gün mutlaka analiz ederek 1 branş denemesi çöz.',
-          tip: 'topic', dersId: 'tarih', gunluk: 1,
+          id: 'gk', renk: 'yesil', baslik: 'Coğrafya · Mevzuat Branş',
+          aylikHedef: 'Coğrafya ve Mevzuat için her gün mutlaka analiz ederek 1 branş denemesi çöz.',
+          tip: 'topic', dersId: 'cografya', gunluk: 1,
           placeholder: 'Örn: GK Branş Deneme Analizi #1'
         },
         {
@@ -134,7 +136,7 @@
       ]
     },
     {
-      id: 'nisan', ay: 'Nisan', ayNo: 4, gunSayisi: 30,
+      id: 'nisan', ay: 'Nisan', ayNo: 4, baslangic: '2027-04-01', bitis: '2027-04-30',
       ozet: 'Genel deneme maratonu: Her gün 1 AGS genel denemesi + analiz + Matematik çıkmışlar + Eğitim tekrar.',
       kulvarlar: [
         {
@@ -143,8 +145,8 @@
           tip: 'exam', gunluk: 1, etiket: 'Genel deneme'
         },
         {
-          id: 'gk', renk: 'yesil', baslik: 'Tarih · Coğrafya · Mevzuat Branş',
-          aylikHedef: 'Her gün analiz ederek 1 Tarih/Coğrafya/Mevzuat branş denemesi çöz.',
+          id: 'gk', renk: 'yesil', baslik: 'Coğrafya · Mevzuat Branş',
+          aylikHedef: 'Her gün analiz ederek 1 Coğrafya/Mevzuat branş denemesi çöz.',
           tip: 'topic', dersId: 'cografya', gunluk: 1,
           placeholder: 'Örn: GK Branş Analizi'
         },
@@ -163,8 +165,8 @@
       ]
     },
     {
-      id: 'mayis', ay: 'Mayıs', ayNo: 5, gunSayisi: 31,
-      ozet: 'Final düzlüğü: Her gün 1 genel deneme + tüm derslerde genel tekrar videoları ve son hafta pekiştirme.',
+      id: 'mayis', ay: 'Mayıs', ayNo: 5, baslangic: '2027-05-01', bitis: '2027-05-08',
+      ozet: 'Final haftası (1–8 Mayıs): Her gün 1 genel deneme + tüm derslerde genel tekrar. 8 Mayıs sınav günü.',
       kulvarlar: [
         {
           id: 'rutin-tr', renk: 'sari', baslik: 'Günlük AGS Genel Denemesi',
@@ -173,7 +175,7 @@
         },
         {
           id: 'gk', renk: 'yesil', baslik: 'GK · Genel Tekrar + 2 Test',
-          aylikHedef: 'Tarih, Coğrafya ve Mevzuat genel tekrar videolarını izleyip her konu için 2 test çöz.',
+          aylikHedef: 'Coğrafya ve Mevzuat genel tekrar videolarını izleyip her konu için 2 test çöz.',
           tip: 'topic', dersId: 'mevzuat', gunluk: 1,
           placeholder: 'Örn: GK Genel Tekrar + 2 Test'
         },
@@ -213,12 +215,54 @@
     return Math.round((utcB - utcA) / 86400000);
   }
 
+  PHASES.forEach(p => { p.gunSayisi = dayDiff(p.baslangic, p.bitis) + 1; });
+
+  // Tarihe göre faz: program öncesi ilk faz, sınav sonrası son faz
   function phaseForDay(day) {
-    const month = Number((day || DEFAULT_START).split('-')[1]);
-    const found = PHASES.find(p => p.ayNo === month);
-    if (found) return found;
-    // Aylar 6-9 (Haz-Eyl): program bitti → son faz; 10-11 (Eki-Kas): henüz başlamadı → ilk faz
-    return month >= 6 && month <= 9 ? PHASES[PHASES.length - 1] : PHASES[0];
+    const d = day || DEFAULT_START;
+    return PHASES.find(p => d >= p.baslangic && d <= p.bitis) || (d < PHASES[0].baslangic ? PHASES[0] : PHASES[PHASES.length - 1]);
+  }
+
+  // Sınava kalan süre (sınav günü kalanGun = 0)
+  function examInfo(day, examDate) {
+    const ex = examDate || DEFAULT_EXAM_DATE;
+    const kalanGun = dayDiff(day, ex);
+    return { examDate: ex, kalanGun, kalanHafta: Math.floor(Math.max(0, kalanGun) / 7), sinavGunu: kalanGun === 0, gecti: kalanGun < 0 };
+  }
+
+  // Konu müfredatı (sıralı). Sınav takvimine göre günlere bölünür; konular data.js'te olmayan dersler için.
+  // Not: ÖSYM AGS Genel Kültür konularının genel sıralamasıdır; kendi kaynağına göre düzenleyebilirsin.
+  const MUFREDAT = {
+    cografya: [
+      'Dünya\'nın Şekli ve Hareketleri', 'Harita Bilgisi', 'Türkiye\'nin Coğrafi Konumu',
+      'Türkiye\'nin Yer Şekilleri ve Jeolojisi', 'Türkiye\'nin İklimi', 'Türkiye\'nin Bitki Örtüsü ve Toprakları',
+      'Türkiye\'nin Su Varlığı', 'Doğal Afetler', 'Türkiye\'de Nüfus ve Yerleşme',
+      'Türkiye\'de Tarım ve Hayvancılık', 'Madenler ve Enerji Kaynakları', 'Sanayi, Ticaret, Ulaşım ve Turizm',
+      'Türkiye\'nin Coğrafi Bölgeleri', 'Çevre Sorunları ve Doğal Kaynaklar'
+    ],
+    mevzuat: [
+      'Anayasa · Genel Esaslar', 'Anayasa · Temel Hak ve Ödevler', 'Anayasa · Yasama', 'Anayasa · Yürütme',
+      'Anayasa · Yargı ve Anayasa Değişikliği', '1739 Milli Eğitim Temel Kanunu', '222 İlköğretim ve Eğitim Kanunu',
+      '7528 Öğretmenlik Meslek Kanunu', '657 Devlet Memurları Kanunu', '3797 MEB Teşkilat ve Görevleri'
+    ]
+  };
+
+  const norm = x => String(x || '').toLocaleLowerCase('tr').replace(/\s+/g, ' ').trim();
+
+  // Bir kulvarın konu tempo planı: kalan konular kalan günlere bölünür (faz bitişine göre)
+  function topicPlan(k, day, st, allTopics, phase) {
+    const list = MUFREDAT[k.dersId];
+    if (!list) return null;
+    const n = list.length, d = k.dilim || [0, 1];
+    const pool = list.slice(Math.round(d[0] * n), Math.round(d[1] * n));
+    const tState = (st && st.topics) || {};
+    const own = allTopics.filter(t => t.ders.id === k.dersId && tState[t.konu.id]);
+    const names = new Set(own.map(t => norm(t.konu.ad)));
+    const kalan = pool.filter(x => !names.has(norm(x)));
+    const bugunDone = own.filter(t => tState[t.konu.id].studiedOn === day).length;
+    const kalanGun = Math.max(1, dayDiff(day < phase.baslangic ? phase.baslangic : day, phase.bitis) + 1);
+    const hedef = kalan.length + bugunDone === 0 ? 0 : Math.max(1, Math.ceil((kalan.length + bugunDone) / kalanGun));
+    return { toplam: pool.length, kalan, kalanGun, hedef, siradaki: kalan.slice(0, Math.max(0, hedef - bugunDone)) };
   }
 
   function findBank(quizzes, bankId) {
@@ -299,14 +343,19 @@
       }
       if (k.tip === 'topic') {
         const list = studiedTopicsOnDay(st, allTopics, k.dersId, day);
-        const done = Math.min(list.length, k.gunluk);
+        const tp = topicPlan(k, day, st, allTopics, phase);
+        const hedef = tp ? tp.hedef : k.gunluk;
+        const done = Math.min(list.length, hedef);
+        const completed = tp && tp.hedef === 0 ? true : list.length >= hedef;
+        const tempo = tp ? ` · Kalan ${tp.kalan.length}/${tp.toplam} konu, ${tp.kalanGun} gün` : '';
         return {
           ...k,
-          target: k.gunluk, done, completed: list.length >= k.gunluk,
+          target: hedef, done, completed,
+          siradaki: tp ? tp.siradaki : [],
           studiedList: list.map(x => x.konu.ad),
-          durumMetni: list.length
+          durumMetni: (list.length
             ? `Bugün işlendi: ${list.map(x => x.konu.ad).join(', ')} (1-3-7 takvimine eklendi)`
-            : `Bugün 0/${k.gunluk} konu · Konuyu kaydedince 1., 3., 7. gün tekrarı otomatik açılır`
+            : `Bugün 0/${hedef} konu · Konuyu kaydedince 1., 3., 7. gün tekrarı otomatik açılır`) + tempo
         };
       }
       if (k.tip === 'exam') {
@@ -358,8 +407,8 @@
   }
 
   const api = {
-    DEFAULT_START, EXAM_TARGET, PHASES, CYCLE_STEPS,
-    dayDiff, phaseForDay, bankStats, dailyMissions, monthlyProgress
+    DEFAULT_START, DEFAULT_EXAM_DATE, MUFREDAT, EXAM_TARGET, PHASES, CYCLE_STEPS,
+    dayDiff, phaseForDay, examInfo, topicPlan, bankStats, dailyMissions, monthlyProgress
   };
   root.AGS_PLAN = api;
   if (typeof module !== 'undefined') module.exports = api;
