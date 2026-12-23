@@ -209,6 +209,9 @@
   function normalize(state, data) {
     const d = veriAl(data);
     if (!duz(state)) return bos();
+    // Soru verisi sonradan yüklenir; o ana dek yarım iş doğrulanamaz, silinmeden olduğu gibi taşınır
+    const veriYok = !duz(data) && !duz(root.AGS_KOC_EB_DATA);
+    const ham = (x) => (duz(x) ? x : null);
     const ustalik = {};
     if (duz(state.ustalik)) {
       Object.keys(state.ustalik).forEach((k) => {
@@ -245,8 +248,8 @@
       uniteTestSonuc,
       denemeSonuc,
       sayac: tamSayi(state.sayac, 0) ? state.sayac : 0,
-      aktifKonu: normalizeAktifKonu(state.aktifKonu, d),
-      aktifTest: normalizeAktifTest(state.aktifTest, d)
+      aktifKonu: veriYok ? ham(state.aktifKonu) : normalizeAktifKonu(state.aktifKonu, d),
+      aktifTest: veriYok ? ham(state.aktifTest) : normalizeAktifTest(state.aktifTest, d)
     };
   }
 

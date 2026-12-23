@@ -69,6 +69,22 @@ for (const bad of [null, undefined, [], 'x', 5, { aktifKonu: { id: 'yok' }, akti
   assert.doesNotThrow(() => JSON.stringify(n));
 }
 
+// 1b) Soru verisi tembel yüklenir: veri gelmeden yapılan normalize yarım test ve konuyu silmez, veri gelince doğrular
+{
+  let yarim = EB.act(EB.normalize(null, D), 'testBasla', { tur: 'konuTesti', hedef: 'k-1', nowMs: 1 }, D).state;
+  yarim = EB.act(yarim, 'testSec', { opt: 0 }, D).state;
+  assert.strictEqual(Object.keys(yarim.aktifTest.cevaplar).length, 1);
+  const konulu = EB.act(EB.normalize(null, D), 'konuBasla', { id: 'k-1' }, D).state;
+  for (const once of [yarim, konulu]) {
+    const acilis = EB.normalize(JSON.parse(JSON.stringify(once)));
+    assert.deepStrictEqual(EB.normalize(acilis, D), once, 'yenileme yarım işi korur');
+  }
+  const gecersiz = EB.normalize({ aktifKonu: { id: 'yok' }, aktifTest: { tur: 'x' } });
+  assert.strictEqual(EB.normalize(gecersiz, D).aktifTest, null);
+  assert.strictEqual(EB.normalize(gecersiz, D).aktifKonu, null);
+  assert.strictEqual(EB.normalize({ aktifTest: 'x', aktifKonu: [] }).aktifTest, null);
+}
+
 // 2) Anlatım gezintisi, tablo ve karıştırılan kavramlar
 let st = EB.normalize(null, D);
 st = EB.act(st, 'konuBasla', { id: 'k-1' }, D).state;
