@@ -10,14 +10,11 @@
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
   <meta name="color-scheme" content="light dark">
   <script>try{var s=localStorage.getItem('color-scheme');if(s==='light'||s==='dark'){document.querySelector('meta[name="color-scheme"]').content=s;document.documentElement.dataset.theme=s;}}catch(e){}</script>
-  <meta name="theme-color" content="#E1E5E0" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0A0E17" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#EFE8D2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12172A" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Academish">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=JetBrains+Mono:wght@400;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="koc/vendor/katex/katex.min.css">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -48,6 +45,14 @@
       <label>Yedek yükle <input type="file" id="import" accept="application/json" hidden></label>
     </footer>
   </div>
+  <p id="durum" role="status"></p>
+  <dialog id="onay" aria-labelledby="onay-metin">
+    <h1 id="onay-metin"></h1>
+    <form method="dialog">
+      <button class="ghost" value="" autofocus>Vazgeç</button>
+      <button id="onay-evet" value="evet"></button>
+    </form>
+  </dialog>
   <script src="srs.js"></script>
   <script src="data.js"></script>
   <script src="quiz-data.js"></script>
@@ -64,6 +69,15 @@
   <script src="koc/engine/coach.js"></script>
   <script src="koc/templates/kesir-toplama.js"></script>
   <script src="koc/templates/tam-sayi-toplama.js"></script>
+  <script src="koc/templates/ebob-ekok.js"></script>
+  <script src="koc/templates/rasyonel-islem.js"></script>
+  <script src="koc/templates/birinci-derece-denklem.js"></script>
+  <script src="koc/templates/esitsizlik-tam-sayi.js"></script>
+  <script src="koc/templates/mutlak-deger.js"></script>
+  <script src="koc/templates/uslu-islem.js"></script>
+  <script src="koc/templates/koklu-islem.js"></script>
+  <script src="koc/templates/ozdeslik.js"></script>
+  <script src="koc/templates/oran-oranti.js"></script>
   <script src="koc/koc-data.js"></script>
   <script src="koc/math.js"></script>
   <script src="koc/topic.js"></script>

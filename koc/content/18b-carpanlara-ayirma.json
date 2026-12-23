@@ -1,0 +1,302 @@
+{
+  "id": "carpanlara-ayirma",
+  "ad": "Çarpanlara ayırma ve sadeleştirme",
+  "onkosullar": [
+    "ozdeslikler",
+    "ortak-paranteze-alma"
+  ],
+  "ozet": "Önce ortak çarpan paranteze alınır; sonra iki kare farkı, tam kare ya da $x^2+bx+c$ biçimi aranır.\n$x^2+bx+c=(x+m)(x+n)$ için $m+n=b$ ve $m\\cdot n=c$ olan iki sayı bulunur.\nKesirlerde sadeleştirme ancak çarpanlara ayrıldıktan sonra yapılır; toplanan terimler birbirini götürmez.",
+  "anlatim": [
+    {
+      "baslik": "Ortak çarpan ve gruplandırma",
+      "metin": "Her terimde ortak olanı paranteze alırız. Dört terimliyse ikişerli gruplayıp aynı parantezi ortak çarpan yaparız.",
+      "ornek": "$ax+ay+bx+by=a(x+y)+b(x+y)=(a+b)(x+y)$."
+    },
+    {
+      "baslik": "Üç terimliyi ayırma",
+      "metin": "Çarpımı sabit terimi, toplamı $x$'in katsayısını veren iki sayı ararız. Sabit terim negatifse sayılar ters işaretlidir.",
+      "ornek": "$x^2-2x-15$: çarpım $-15$, toplam $-2$ olan sayılar $-5$ ve $3$; $(x-5)(x+3)$."
+    },
+    {
+      "baslik": "Önce ortak çarpan",
+      "metin": "Ortak çarpan varken doğrudan özdeşlik aramak hataya yol açar.",
+      "ornek": "$3x^2-12=3(x^2-4)=3(x-2)(x+2)$."
+    },
+    {
+      "baslik": "Kesirleri sadeleştirme",
+      "metin": "Pay ve payda çarpanlara ayrılır; ortak çarpan sadeleşir. $x^2$'yi $x^2$ ile götürmek yanlıştır.",
+      "ornek": "$\\frac{x^2-9}{x+3}=\\frac{(x-3)(x+3)}{x+3}=x-3$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$x^2+7x+10$ ifadesini çarpanlarına ayıralım.",
+      "adimlar": [
+        "Çarpımı $10$, toplamı $7$: $2$ ve $5$.",
+        "$(x+2)(x+5)$."
+      ],
+      "cevap": "$(x+2)(x+5)$"
+    },
+    {
+      "soru": "$2x^2-18$ ifadesini çarpanlarına ayıralım.",
+      "adimlar": [
+        "$2(x^2-9)$.",
+        "$2(x-3)(x+3)$."
+      ],
+      "cevap": "$2(x-3)(x+3)$"
+    },
+    {
+      "soru": "$\\dfrac{x^2+2x}{x^2-4}$ ifadesini sadeleştirelim.",
+      "adimlar": [
+        "$\\frac{x(x+2)}{(x-2)(x+2)}$.",
+        "$\\frac{x}{x-2}$."
+      ],
+      "cevap": "$\\dfrac{x}{x-2}$"
+    }
+  ],
+  "ipuclari": [
+    "İlk iş ortak çarpan var mı diye bakmaktır.",
+    "$x^2+bx+c$ için çarpımı $c$, toplamı $b$ olan iki sayı ara; sonucu dağıtarak kontrol et."
+  ],
+  "yanilgilar": [
+    {
+      "id": "isaret-secimi",
+      "ad": "Çarpanların işaretini yanlış seçmek",
+      "neden": "Çarpım tutmuş ama toplamın işareti kontrol edilmemiş.",
+      "hatirlatma": "Bulduğun iki sayının toplamı, $x$'in katsayısını işaretiyle vermeli."
+    },
+    {
+      "id": "sayi-secimi",
+      "ad": "Yanlış sayı çiftini seçmek",
+      "neden": "Yalnız çarpım ya da yalnız toplam koşuluna bakılmış.",
+      "hatirlatma": "İki koşul birlikte sağlanmalı: çarpım $c$, toplam $b$."
+    },
+    {
+      "id": "eksik-ortak",
+      "ad": "Ortak çarpanı ayırırken hata yapmak",
+      "neden": "Ortak çarpan eksik alınmış ya da içerideki terim yanlış bölünmüş.",
+      "hatirlatma": "Ortak çarpanı dağıtınca ilk ifadeyi elde etmelisin."
+    },
+    {
+      "id": "terim-sadelestirme",
+      "ad": "Toplanan terimleri sadeleştirmek",
+      "neden": "Çarpan olmayan terimler pay ve paydadan götürülmüş.",
+      "hatirlatma": "Yalnız çarpanlar sadeleşir; önce çarpanlara ayır."
+    },
+    {
+      "id": "fark-kare",
+      "ad": "İki kare farkını yanlış ayırmak",
+      "neden": "İki çarpan aynı işaretle yazılmış.",
+      "hatirlatma": "$a^2-b^2=(a-b)(a+b)$: biri eksi, biri artı."
+    },
+    {
+      "id": "tam-kare",
+      "ad": "Tam kare koşulunu yanlış kurmak",
+      "neden": "Ortadaki katsayının yarısının karesi alınmamış.",
+      "hatirlatma": "$x^2+bx+c$ tam kare ise $c=\\left(\\frac{b}{2}\\right)^2$'dir."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$x^2+5x+6$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$(x+1)(x+6)$",
+          "yanilgi": "sayi-secimi"
+        },
+        {
+          "metin": "$(x+2)(x+3)$"
+        },
+        {
+          "metin": "$(x-2)(x-3)$",
+          "yanilgi": "isaret-secimi"
+        },
+        {
+          "metin": "$(x+1)(x+5)$",
+          "yanilgi": "sayi-secimi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çarpımı $6$, toplamı $5$ olan sayılar $2$ ve $3$'tür.",
+        "$(x+2)(x+3)$."
+      ]
+    },
+    {
+      "soru": "$x^2-2x-15$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$(x-5)(x+3)$"
+        },
+        {
+          "metin": "$(x+5)(x-3)$",
+          "yanilgi": "isaret-secimi"
+        },
+        {
+          "metin": "$(x-5)(x-3)$",
+          "yanilgi": "isaret-secimi"
+        },
+        {
+          "metin": "$(x-15)(x+1)$",
+          "yanilgi": "sayi-secimi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Çarpımı $-15$, toplamı $-2$ olan sayılar $-5$ ve $3$'tür.",
+        "$(x-5)(x+3)$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{x^2-9}{x+3}$ ifadesinin sadeleşmiş biçimi hangisidir? ($x\\neq-3$)",
+      "secenekler": [
+        {
+          "metin": "$x+3$",
+          "yanilgi": "fark-kare"
+        },
+        {
+          "metin": "$x-9$",
+          "yanilgi": "terim-sadelestirme"
+        },
+        {
+          "metin": "$x^2-3$",
+          "yanilgi": "terim-sadelestirme"
+        },
+        {
+          "metin": "$x-3$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Pay: $x^2-9=(x-3)(x+3)$.",
+        "$x+3$ çarpanı sadeleşir: $x-3$."
+      ]
+    },
+    {
+      "soru": "$3x^2-12$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$3(x-4)(x+4)$",
+          "yanilgi": "eksik-ortak"
+        },
+        {
+          "metin": "$3(x-2)(x-2)$",
+          "yanilgi": "fark-kare"
+        },
+        {
+          "metin": "$3(x-2)(x+2)$"
+        },
+        {
+          "metin": "$(3x-2)(x+6)$",
+          "yanilgi": "eksik-ortak"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ortak çarpan: $3(x^2-4)$.",
+        "$x^2-4=(x-2)(x+2)$; sonuç $3(x-2)(x+2)$."
+      ]
+    },
+    {
+      "soru": "$ax+ay+bx+by$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$(a+x)(b+y)$",
+          "yanilgi": "eksik-ortak"
+        },
+        {
+          "metin": "$(a+b)(x+y)$"
+        },
+        {
+          "metin": "$(a+y)(b+x)$",
+          "yanilgi": "eksik-ortak"
+        },
+        {
+          "metin": "$(a-b)(x-y)$",
+          "yanilgi": "isaret-secimi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Gruplarız: $a(x+y)+b(x+y)$.",
+        "$(x+y)$ ortak çarpandır: $(a+b)(x+y)$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{x^2-x-6}{x^2-9}$ ifadesinin sadeleşmiş biçimi hangisidir? ($x\\neq3$, $x\\neq-3$)",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{x+2}{x+3}$"
+        },
+        {
+          "metin": "$\\dfrac{x+6}{9}$",
+          "yanilgi": "terim-sadelestirme"
+        },
+        {
+          "metin": "$\\dfrac{x-2}{x-3}$",
+          "yanilgi": "isaret-secimi"
+        },
+        {
+          "metin": "$\\dfrac{x+2}{x-3}$",
+          "yanilgi": "fark-kare"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Pay: $(x-3)(x+2)$. Payda: $(x-3)(x+3)$.",
+        "$x-3$ sadeleşir: $\\frac{x+2}{x+3}$."
+      ]
+    },
+    {
+      "soru": "$x^2-6x+k$ ifadesi bir tam kare ise $k$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$36$",
+          "yanilgi": "tam-kare"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "tam-kare"
+        },
+        {
+          "metin": "$-9$",
+          "yanilgi": "isaret-secimi"
+        },
+        {
+          "metin": "$9$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Ortadaki katsayının yarısı $-3$'tür.",
+        "$k=(-3)^2=9$ ve $x^2-6x+9=(x-3)^2$."
+      ]
+    },
+    {
+      "soru": "$2x^2+7x+3$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$(2x+3)(x+1)$",
+          "yanilgi": "sayi-secimi"
+        },
+        {
+          "metin": "$(2x-1)(x-3)$",
+          "yanilgi": "isaret-secimi"
+        },
+        {
+          "metin": "$(2x+1)(x+3)$"
+        },
+        {
+          "metin": "$(2x+1)(x+2)$",
+          "yanilgi": "sayi-secimi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$2x^2$ için $2x$ ve $x$; $3$ için $1$ ve $3$ denenir.",
+        "$(2x+1)(x+3)=2x^2+6x+x+3=2x^2+7x+3$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

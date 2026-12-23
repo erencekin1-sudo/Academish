@@ -8684,6 +8684,5593 @@ window.AGS_KOC_DATA = {
         }
       ],
       "soruTipleri": []
+    },
+    {
+      "id": "asal-carpanlara-ayirma",
+      "ad": "Asal çarpanlara ayırma ve bölen sayısı",
+      "onkosullar": [
+        "us-alma",
+        "tek-cift-asal",
+        "bolunebilme-11-ve-bilesik"
+      ],
+      "ozet": "Her doğal sayı ($1$'den büyük) asal çarpanların kuvvetlerinin çarpımı olarak tek biçimde yazılır: $360=2^3\\cdot3^2\\cdot5$.\n$A=a^m\\cdot b^n$ biçimindeyse ($a$, $b$ farklı asallar) pozitif bölen sayısı $(m+1)(n+1)$, tam sayı bölen sayısı bunun $2$ katıdır.\nBir sayının tam kare olması için bütün asal çarpanlarının üsleri çift olmalıdır.",
+      "anlatim": [
+        {
+          "baslik": "Asal çarpanlara ayırma",
+          "metin": "Sayıyı en küçük asaldan başlayarak bölünebildiği sürece böleriz: önce $2$, sonra $3$, $5$, $7$… Bölüm $1$ olunca dururuz ve aynı asalları üslü biçimde toplarız.",
+          "ornek": "$360:2=180$, $180:2=90$, $90:2=45$, $45:3=15$, $15:3=5$, $5:5=1$. Demek ki $360=2^3\\cdot3^2\\cdot5$."
+        },
+        {
+          "baslik": "Pozitif bölen sayısı",
+          "metin": "Bir bölen kurarken her asalın üssünü $0$'dan kendi üssüne kadar seçebiliriz. Üs $m$ ise $m+1$ seçenek vardır; bu yüzden üslere $1$ ekleyip çarparız.",
+          "ornek": "$72=2^3\\cdot3^2$ için $(3+1)\\cdot(2+1)=12$ pozitif bölen vardır."
+        },
+        {
+          "baslik": "Negatif bölenler ve asal bölenler",
+          "metin": "Her pozitif bölenin negatifi de tam sayı bölendir, bu yüzden tam sayı bölen sayısı iki katıdır. Asal bölen sayısı ise yalnızca tabandaki farklı asalların sayısıdır.",
+          "ornek": "$72$'nin $24$ tam sayı böleni, ama yalnız $2$ asal böleni ($2$ ve $3$) vardır."
+        },
+        {
+          "baslik": "Tam kareye tamamlama",
+          "metin": "Tam karede bütün üsler çifttir. Üssü tek olan asalları birer kez daha çarparsak en küçük tam kareyi elde ederiz.",
+          "ornek": "$60=2^2\\cdot3\\cdot5$ sayısında $3$ ve $5$'in üssü tektir; $60\\cdot15=900=30^2$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$72$ sayısının kaç tane pozitif tam sayı böleni vardır?",
+          "adimlar": [
+            "$72=2^3\\cdot3^2$.",
+            "Üslere $1$ ekleyip çarparız: $4\\cdot3=12$."
+          ],
+          "cevap": "$12$"
+        },
+        {
+          "soru": "$50$ sayısının kaç tane tam sayı böleni vardır?",
+          "adimlar": [
+            "$50=2\\cdot5^2$, pozitif bölen sayısı $2\\cdot3=6$.",
+            "Negatiflerle birlikte $2\\cdot6=12$."
+          ],
+          "cevap": "$12$"
+        },
+        {
+          "soru": "$18\\cdot n$ çarpımı tam kare ise $n$ pozitif tam sayısı en az kaçtır?",
+          "adimlar": [
+            "$18=2\\cdot3^2$; yalnız $2$'nin üssü tektir.",
+            "$n=2$ olursa $36=6^2$ elde edilir."
+          ],
+          "cevap": "$2$"
+        }
+      ],
+      "ipuclari": [
+        "Önce sayıyı asal çarpanlarının kuvvetleri biçiminde yaz.",
+        "Bölen sayısında üslere $1$ ekleyip çarp; tam sayı böleni soruluyorsa negatifleri de say. Tam karede bütün üsler çift olmalı."
+      ],
+      "yanilgilar": [
+        {
+          "id": "us-artirmama",
+          "ad": "Üslere $1$ eklemeden çarpmak",
+          "neden": "Üssün $0$ seçilebileceği (o asalın hiç alınmayabileceği) unutulmuş.",
+          "hatirlatma": "Üs $m$ ise $m+1$ seçenek vardır: $0,1,\\dots,m$. Önce $1$ ekle, sonra çarp."
+        },
+        {
+          "id": "negatif-bolen",
+          "ad": "Pozitif bölen ile tam sayı böleni karıştırmak",
+          "neden": "Negatif bölenler unutulmuş ya da istenmediği hâlde sayılmış.",
+          "hatirlatma": "Pozitif bölen sayısı $(m+1)(n+1)$; tam sayı bölen sayısı bunun $2$ katıdır."
+        },
+        {
+          "id": "us-toplama",
+          "ad": "Çarpmak yerine toplamak",
+          "neden": "Her asal için seçenek sayıları çarpılacağına toplanmış.",
+          "hatirlatma": "Seçimler birlikte yapılır, bu yüzden seçenek sayıları çarpılır."
+        },
+        {
+          "id": "asal-bolen-karisti",
+          "ad": "Asal bölen sayısı ile bölen sayısını karıştırmak",
+          "neden": "Farklı asallar yerine bütün bölenler ya da tekrar eden asallar sayılmış.",
+          "hatirlatma": "Asal bölenler tabandaki farklı asallardır; üssü ne olursa olsun her biri bir kez sayılır."
+        },
+        {
+          "id": "asal-tanimi",
+          "ad": "Asal sayıları yanlış belirlemek",
+          "neden": "$1$ asal sayılmış ya da $2$ asal sayılmamış.",
+          "hatirlatma": "En küçük asal $2$'dir ve tek çift asaldır; $1$ asal değildir."
+        },
+        {
+          "id": "tam-kare-us",
+          "ad": "Tam kare için üsleri çift yapmamak",
+          "neden": "Üssü tek kalan bir asal gözden kaçmış ya da gereksiz çarpan eklenmiş.",
+          "hatirlatma": "Yalnızca üssü tek olan asalları birer kez daha çarp."
+        },
+        {
+          "id": "tek-cift-ayirmama",
+          "ad": "Tek bölen istenirken $2$ çarpanını da saymak",
+          "neden": "$2$'nin kuvvetleri de seçeneklere katılmış.",
+          "hatirlatma": "Tek bölende $2$ bulunmaz; yalnız tek asalların üsleriyle sayılır."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$360$ sayısının asal çarpanlarına ayrılmış biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$4\\cdot9\\cdot10$",
+              "yanilgi": "asal-tanimi"
+            },
+            {
+              "metin": "$2^3\\cdot3^2\\cdot5$"
+            },
+            {
+              "metin": "$2^2\\cdot3^2\\cdot5$",
+              "yanilgi": "tam-kare-us"
+            },
+            {
+              "metin": "$1\\cdot2^3\\cdot5\\cdot9$",
+              "yanilgi": "asal-tanimi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$360$'ı sırayla böleriz: üç kez $2$, iki kez $3$, bir kez $5$.",
+            "$2^3\\cdot3^2\\cdot5=8\\cdot9\\cdot5=360$; bütün çarpanlar asaldır."
+          ]
+        },
+        {
+          "soru": "$72$ sayısının kaç tane pozitif tam sayı böleni vardır?",
+          "secenekler": [
+            {
+              "metin": "$12$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "us-artirmama"
+            },
+            {
+              "metin": "$24$",
+              "yanilgi": "negatif-bolen"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "us-toplama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$72=2^3\\cdot3^2$.",
+            "$(3+1)\\cdot(2+1)=12$."
+          ]
+        },
+        {
+          "soru": "$90$ sayısının kaç tane tam sayı böleni vardır?",
+          "secenekler": [
+            {
+              "metin": "$12$",
+              "yanilgi": "negatif-bolen"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "us-artirmama"
+            },
+            {
+              "metin": "$14$",
+              "yanilgi": "us-toplama"
+            },
+            {
+              "metin": "$24$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$90=2\\cdot3^2\\cdot5$, pozitif bölen sayısı $2\\cdot3\\cdot2=12$.",
+            "Negatif bölenlerle birlikte $2\\cdot12=24$."
+          ]
+        },
+        {
+          "soru": "$84$ sayısının kaç farklı asal böleni vardır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "asal-bolen-karisti"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "asal-bolen-karisti"
+            },
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "asal-tanimi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$84=2^2\\cdot3\\cdot7$.",
+            "Farklı asallar $2$, $3$ ve $7$'dir; toplam $3$ tane."
+          ]
+        },
+        {
+          "soru": "$2^3\\cdot3^a$ sayısının $20$ tane pozitif tam sayı böleni varsa $a$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "us-artirmama"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$15$",
+              "yanilgi": "us-toplama"
+            },
+            {
+              "metin": "$17$",
+              "yanilgi": "us-toplama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Pozitif bölen sayısı $(3+1)(a+1)=20$.",
+            "$a+1=5$, yani $a=4$."
+          ]
+        },
+        {
+          "soru": "$60\\cdot n$ çarpımı bir tam kare ise $n$ pozitif tam sayısı en az kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$15$"
+            },
+            {
+              "metin": "$60$",
+              "yanilgi": "tam-kare-us"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "tam-kare-us"
+            },
+            {
+              "metin": "$30$",
+              "yanilgi": "tam-kare-us"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$60=2^2\\cdot3\\cdot5$; $3$ ve $5$'in üsleri tektir.",
+            "Her birini bir kez daha çarparız: $n=3\\cdot5=15$ ve $60\\cdot15=900=30^2$."
+          ]
+        },
+        {
+          "soru": "$120$ sayısının farklı asal bölenlerinin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$14$",
+              "yanilgi": "asal-bolen-karisti"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "asal-tanimi"
+            },
+            {
+              "metin": "$11$",
+              "yanilgi": "asal-tanimi"
+            },
+            {
+              "metin": "$10$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$120=2^3\\cdot3\\cdot5$; farklı asal bölenler $2$, $3$, $5$.",
+            "$2+3+5=10$."
+          ]
+        },
+        {
+          "soru": "$48$ sayısının kaç tane pozitif tek tam sayı böleni vardır?",
+          "secenekler": [
+            {
+              "metin": "$10$",
+              "yanilgi": "tek-cift-ayirmama"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "tek-cift-ayirmama"
+            },
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "us-artirmama"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$48=2^4\\cdot3$. Tek bölende $2$ çarpanı bulunmaz.",
+            "Yalnız $3^1$ ile sayarız: $1+1=2$ (bölenler $1$ ve $3$)."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "ebob-ekok",
+      "ad": "EBOB ve EKOK",
+      "onkosullar": [
+        "asal-carpanlara-ayirma"
+      ],
+      "ozet": "EBOB, sayıları ortak bölen en büyük sayıdır: ortak asalların küçük üslüleri çarpılır. EKOK, sayıların ortak katlarının en küçüğüdür: bütün asalların büyük üslüleri çarpılır.\nİki pozitif tam sayı için $\\text{EBOB}\\cdot\\text{EKOK}=a\\cdot b$ olur. Sayılar aralarında asalsa EBOB $1$, EKOK $a\\cdot b$'dir.\nBir bütünü eş parçalara bölmek EBOB, aynı anda yeniden buluşmak ya da küçük parçaları birleştirmek EKOK sorusudur.",
+      "anlatim": [
+        {
+          "baslik": "EBOB nasıl bulunur?",
+          "metin": "Sayıları asal çarpanlarına ayırırız. Yalnızca ikisinde de bulunan asalları, küçük üsleriyle alıp çarparız.",
+          "ornek": "$48=2^4\\cdot3$ ve $72=2^3\\cdot3^2$ için EBOB $=2^3\\cdot3=24$."
+        },
+        {
+          "baslik": "EKOK nasıl bulunur?",
+          "metin": "Sayılarda geçen bütün asalları, büyük üsleriyle alıp çarparız.",
+          "ornek": "$12=2^2\\cdot3$ ve $18=2\\cdot3^2$ için EKOK $=2^2\\cdot3^2=36$."
+        },
+        {
+          "baslik": "Çarpım bağıntısı",
+          "metin": "İki sayının EBOB'u ile EKOK'unun çarpımı, sayıların çarpımına eşittir. Bu bağıntı yalnız iki sayı için geçerlidir.",
+          "ornek": "$12\\cdot18=216$ ve $6\\cdot36=216$."
+        },
+        {
+          "baslik": "Hangi soruda hangisi?",
+          "metin": "Elimizdeki miktarı eş ve en büyük parçalara ayırıyorsak sonuç miktarlardan küçüktür: EBOB. Olayların yeniden aynı ana denk gelmesini arıyorsak sonuç sürelerden büyüktür: EKOK.",
+          "ornek": "$36$ L ile $60$ L yağı karıştırmadan eş şişelere koymak EBOB; $6$ ve $8$ dakikada bir çalan zillerin birlikte çalması EKOK sorusudur."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$24$ ile $36$ sayılarının EBOB ve EKOK'unu bulalım.",
+          "adimlar": [
+            "$24=2^3\\cdot3$ ve $36=2^2\\cdot3^2$.",
+            "EBOB: $2^2\\cdot3=12$; EKOK: $2^3\\cdot3^2=72$."
+          ],
+          "cevap": "$12$ ve $72$"
+        },
+        {
+          "soru": "İki zil $8$ ve $10$ dakikada bir çalıyor. Birlikte çaldıktan kaç dakika sonra yeniden birlikte çalarlar?",
+          "adimlar": [
+            "Ortak kat arıyoruz: EKOK.",
+            "$8=2^3$, $10=2\\cdot5$, EKOK $=2^3\\cdot5=40$."
+          ],
+          "cevap": "$40$"
+        },
+        {
+          "soru": "$4$ ve $6$ ile bölündüğünde $1$ kalanını veren, $1$'den büyük en küçük sayı kaçtır?",
+          "adimlar": [
+            "Sayının $1$ eksiği hem $4$ hem $6$ ile bölünür: EKOK $=12$.",
+            "$12+1=13$."
+          ],
+          "cevap": "$13$"
+        }
+      ],
+      "ipuclari": [
+        "Soru büyük bir bütünü eş parçalara mı bölüyor (EBOB), yoksa ortak bir buluşma mı arıyor (EKOK)?",
+        "EBOB: ortak asalların küçük üslüleri. EKOK: bütün asalların büyük üslüleri. Bulduğun sayı istenen şey mi, yoksa parça sayısı mı isteniyor, kontrol et."
+      ],
+      "yanilgilar": [
+        {
+          "id": "ebob-ekok-karisti",
+          "ad": "EBOB ile EKOK'u karıştırmak",
+          "neden": "Bölme sorusunda kat, buluşma sorusunda bölen aranmış.",
+          "hatirlatma": "EBOB küçük sayıdan büyük olamaz; EKOK büyük sayıdan küçük olamaz."
+        },
+        {
+          "id": "carpim-alindi",
+          "ad": "EKOK yerine çarpımı almak",
+          "neden": "Ortak bölenler iki kez sayılmış.",
+          "hatirlatma": "Çarpım her zaman ortak kattır, ama sayılar aralarında asal değilse en küçüğü değildir."
+        },
+        {
+          "id": "kenar-verildi",
+          "ad": "Parça boyunu parça sayısı sanmak",
+          "neden": "Bulunan EBOB sonuç olarak bırakılmış.",
+          "hatirlatma": "EBOB bir parçanın büyüklüğüdür. Parça sayısı için toplam miktarı buna böl."
+        },
+        {
+          "id": "us-secimi",
+          "ad": "Üsleri yanlış seçmek",
+          "neden": "EBOB'da büyük, EKOK'ta küçük üs alınmış ya da bir çarpan eksik/fazla yazılmış.",
+          "hatirlatma": "EBOB'da küçük üs, EKOK'ta büyük üs alınır."
+        },
+        {
+          "id": "carpim-bagintisi",
+          "ad": "Çarpım bağıntısını eksik kullanmak",
+          "neden": "$a\\cdot b=\\text{EBOB}\\cdot\\text{EKOK}$ eşitliğindeki çarpanlardan biri atlanmış.",
+          "hatirlatma": "Bilinmeyen sayı $=\\text{EBOB}\\cdot\\text{EKOK}:$ bilinen sayı."
+        },
+        {
+          "id": "kalan-unutma",
+          "ad": "Kalanı eklemeyi unutmak",
+          "neden": "EKOK bulunmuş ama istenen kalan eklenmemiş ya da çıkarılmış.",
+          "hatirlatma": "Sayı eksi kalan, bölenlerin ortak katıdır; en sonda kalanı ekle."
+        },
+        {
+          "id": "cevre-alan",
+          "ad": "Çevre ile alanı ya da yarım çevreyi karıştırmak",
+          "neden": "Aralık sayısı bulunurken yanlış uzunluk kullanılmış.",
+          "hatirlatma": "Çevreye dikilen ağaç sayısı, bütün çevrenin aralığa bölümüdür."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$48$ ve $72$ sayılarının EBOB'u kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$144$",
+              "yanilgi": "ebob-ekok-karisti"
+            },
+            {
+              "metin": "$24$"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "us-secimi"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "us-secimi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$48=2^4\\cdot3$ ve $72=2^3\\cdot3^2$.",
+            "Ortak asalların küçük üslüleri: $2^3\\cdot3=24$."
+          ]
+        },
+        {
+          "soru": "$12$ ve $18$ sayılarının EKOK'u kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$36$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "ebob-ekok-karisti"
+            },
+            {
+              "metin": "$216$",
+              "yanilgi": "carpim-alindi"
+            },
+            {
+              "metin": "$72$",
+              "yanilgi": "us-secimi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$12=2^2\\cdot3$ ve $18=2\\cdot3^2$.",
+            "Bütün asalların büyük üslüleri: $2^2\\cdot3^2=36$."
+          ]
+        },
+        {
+          "soru": "EBOB'u $6$, EKOK'u $90$ olan iki sayıdan biri $18$ ise diğeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "carpim-bagintisi"
+            },
+            {
+              "metin": "$15$",
+              "yanilgi": "carpim-bagintisi"
+            },
+            {
+              "metin": "$84$",
+              "yanilgi": "carpim-bagintisi"
+            },
+            {
+              "metin": "$30$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$18\\cdot b=6\\cdot90=540$.",
+            "$b=540:18=30$."
+          ]
+        },
+        {
+          "soru": "Üç zil sırasıyla $6$, $8$ ve $12$ dakikada bir çalıyor. Birlikte çaldıktan en az kaç dakika sonra yeniden birlikte çalarlar?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "ebob-ekok-karisti"
+            },
+            {
+              "metin": "$576$",
+              "yanilgi": "carpim-alindi"
+            },
+            {
+              "metin": "$24$"
+            },
+            {
+              "metin": "$48$",
+              "yanilgi": "us-secimi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Ortak kat arıyoruz: $6=2\\cdot3$, $8=2^3$, $12=2^2\\cdot3$.",
+            "EKOK $=2^3\\cdot3=24$ dakika."
+          ]
+        },
+        {
+          "soru": "$36$ litre zeytinyağı ile $60$ litre ayçiçek yağı, birbirine karıştırılmadan ve hiç artmadan eşit hacimli şişelere doldurulacaktır. En az kaç şişe gerekir?",
+          "secenekler": [
+            {
+              "metin": "$12$",
+              "yanilgi": "kenar-verildi"
+            },
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$15$",
+              "yanilgi": "cevre-alan"
+            },
+            {
+              "metin": "$180$",
+              "yanilgi": "ebob-ekok-karisti"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Şişe sayısı en az olsun diye şişe en büyük seçilir: EBOB$(36,60)=12$ litre.",
+            "$36:12+60:12=3+5=8$ şişe."
+          ]
+        },
+        {
+          "soru": "$5$, $6$ ve $8$ ile bölündüğünde $3$ kalanını veren, $3$'ten büyük en küçük doğal sayı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$123$"
+            },
+            {
+              "metin": "$120$",
+              "yanilgi": "kalan-unutma"
+            },
+            {
+              "metin": "$117$",
+              "yanilgi": "kalan-unutma"
+            },
+            {
+              "metin": "$243$",
+              "yanilgi": "carpim-alindi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Sayının $3$ eksiği $5$, $6$ ve $8$'in ortak katıdır: EKOK $=120$.",
+            "$120+3=123$."
+          ]
+        },
+        {
+          "soru": "Aralarında asal iki sayının çarpımı $84$ ise EKOK'ları kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$1$",
+              "yanilgi": "ebob-ekok-karisti"
+            },
+            {
+              "metin": "$42$",
+              "yanilgi": "carpim-bagintisi"
+            },
+            {
+              "metin": "$168$",
+              "yanilgi": "carpim-bagintisi"
+            },
+            {
+              "metin": "$84$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Aralarında asal sayıların EBOB'u $1$'dir.",
+            "$1\\cdot\\text{EKOK}=84$, yani EKOK $84$ olur."
+          ]
+        },
+        {
+          "soru": "Kenarları $24$ m ve $36$ m olan dikdörtgen bir bahçenin çevresine, köşelere de gelecek şekilde eşit aralıklarla ağaç dikilecektir. En az kaç ağaç gerekir?",
+          "secenekler": [
+            {
+              "metin": "$12$",
+              "yanilgi": "kenar-verildi"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "cevre-alan"
+            },
+            {
+              "metin": "$10$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "cevre-alan"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Aralık en büyük seçilir: EBOB$(24,36)=12$ m.",
+            "Çevre $2\\cdot(24+36)=120$ m; $120:12=10$ ağaç."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "ebob-ekok",
+          "zorluk": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rasyonel-siralama-ve-ondalik",
+      "ad": "Rasyonel sayılarda sıralama ve ondalık gösterim",
+      "onkosullar": [
+        "kesirlerde-toplama-cikarma",
+        "kesirlerde-carpma-bolme",
+        "ebob-ekok"
+      ],
+      "ozet": "Paydalar eşitse payı büyük olan, paylar eşitse paydası küçük olan pozitif kesir büyüktür. Negatif kesirlerde sıra tersine döner.\nOndalık gösterimde virgülden sonraki basamak sayısı kadar sıfır paydaya yazılır: $0{,}35=\\frac{35}{100}$.\nDevirli ondalıkta pay \"sayının tamamı eksi devretmeyen kısım\", payda ise devreden basamak kadar $9$, devretmeyen ondalık basamak kadar $0$'dır.",
+      "anlatim": [
+        {
+          "baslik": "Kesirleri sıralama",
+          "metin": "Paydaları (ya da payları) eşitleriz. Paydalar eşitken payı büyük olan büyüktür; paylar eşitken paydası küçük olan büyüktür, çünkü bütün daha az parçaya bölünmüştür.",
+          "ornek": "$\\frac{2}{3}=\\frac{16}{24}$, $\\frac{3}{4}=\\frac{18}{24}$, $\\frac{5}{8}=\\frac{15}{24}$; öyleyse $\\frac{5}{8}<\\frac{2}{3}<\\frac{3}{4}$."
+        },
+        {
+          "baslik": "Negatif kesirler",
+          "metin": "Önce işaretsiz sıralarız, sonra sırayı ters çeviririz. Sıfıra yakın olan negatif sayı daha büyüktür.",
+          "ornek": "$\\frac{1}{2}<\\frac{2}{3}$ olduğundan $-\\frac{1}{2}>-\\frac{2}{3}$."
+        },
+        {
+          "baslik": "Ondalık sayıyı kesre çevirme",
+          "metin": "Virgülü yok sayıp paya yazarız; paydaya $1$ ve virgülden sonraki basamak kadar $0$ yazıp sadeleştiririz.",
+          "ornek": "$0{,}35=\\frac{35}{100}=\\frac{7}{20}$."
+        },
+        {
+          "baslik": "Devirli ondalık sayılar",
+          "metin": "Paya sayının tamamı (virgülsüz) eksi devretmeyen kısım yazılır. Paydaya devreden her basamak için $9$, virgülden sonra devretmeyen her basamak için $0$ yazılır.",
+          "ornek": "$1{,}2\\overline{3}=\\frac{123-12}{90}=\\frac{111}{90}=\\frac{37}{30}$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$0{,}\\overline{45}$ sayısını kesir olarak yazalım.",
+          "adimlar": [
+            "Devreden iki basamak var: payda $99$.",
+            "$\\frac{45}{99}=\\frac{5}{11}$."
+          ],
+          "cevap": "$\\dfrac{5}{11}$"
+        },
+        {
+          "soru": "$\\dfrac{3}{5}$ ile $\\dfrac{5}{8}$ kesirlerinden hangisi büyüktür?",
+          "adimlar": [
+            "Ortak payda $40$: $\\frac{24}{40}$ ve $\\frac{25}{40}$.",
+            "$25>24$ olduğundan $\\frac{5}{8}$ büyüktür."
+          ],
+          "cevap": "$\\dfrac{5}{8}$"
+        },
+        {
+          "soru": "$1{,}5:0{,}05$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "İki sayıyı da $100$ ile genişletiriz: $150:5$.",
+            "$150:5=30$."
+          ],
+          "cevap": "$30$"
+        }
+      ],
+      "ipuclari": [
+        "Kesirleri aynı paydada yaz ya da hepsini ondalığa çevir; negatifse sırayı ters çevir.",
+        "Ondalıkta virgülden sonraki basamakları say. Devirli sayıda paydaya $9$, devretmeyen basamak için $0$ yaz; paydan devretmeyen kısmı çıkar."
+      ],
+      "yanilgilar": [
+        {
+          "id": "payda-buyukse-buyuk",
+          "ad": "Paydası büyük kesri büyük sanmak",
+          "neden": "Paylar ve paydalar tek tek karşılaştırılmış.",
+          "hatirlatma": "Payda büyüdükçe parçalar küçülür: $\\frac{1}{8}<\\frac{1}{4}$."
+        },
+        {
+          "id": "negatif-sira",
+          "ad": "Negatif sayılarda sırayı çevirmemek",
+          "neden": "Mutlak değerce büyük olan, büyük sayılmış.",
+          "hatirlatma": "Negatif sayılarda sıfıra yakın olan büyüktür: $-\\frac{1}{2}>-\\frac{3}{4}$."
+        },
+        {
+          "id": "basamak-hatasi",
+          "ad": "Virgülün yerini yanlış almak",
+          "neden": "Virgülden sonraki basamak sayısı eksik ya da fazla sayılmış.",
+          "hatirlatma": "Çarpmada ondalık basamaklar toplanır; bölmede iki sayı da aynı $10$ kuvvetiyle genişletilir."
+        },
+        {
+          "id": "devirli-payda",
+          "ad": "Devirli sayıyı sıradan ondalık gibi yazmak",
+          "neden": "Paydaya $9$ yerine $10$'un kuvveti yazılmış ya da devretmeyen kısım paydan çıkarılmamış.",
+          "hatirlatma": "Devreden basamak için $9$, virgülden sonra devretmeyen basamak için $0$; paydan devretmeyen kısmı çıkar."
+        },
+        {
+          "id": "sinir-sayma",
+          "ad": "Aradaki tam sayıları yanlış saymak",
+          "neden": "Sınırlar da sayılmış ya da sınıra komşu bir değer atlanmış.",
+          "hatirlatma": "$<$ işaretinde uçlar sayılmaz. Değerleri tek tek yazarak say."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$a=\\dfrac{2}{3}$, $b=\\dfrac{3}{4}$ ve $c=\\dfrac{5}{8}$ ise doğru sıralama hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$a<b<c$",
+              "yanilgi": "payda-buyukse-buyuk"
+            },
+            {
+              "metin": "$c<a<b$"
+            },
+            {
+              "metin": "$b<a<c$",
+              "yanilgi": "payda-buyukse-buyuk"
+            },
+            {
+              "metin": "$a<c<b$",
+              "yanilgi": "payda-buyukse-buyuk"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Ortak payda $24$: $a=\\frac{16}{24}$, $b=\\frac{18}{24}$, $c=\\frac{15}{24}$.",
+            "Paylara bakarız: $15<16<18$, yani $c<a<b$."
+          ]
+        },
+        {
+          "soru": "Aşağıdaki sayılardan hangisi en büyüktür?",
+          "secenekler": [
+            {
+              "metin": "$-\\dfrac{1}{2}$"
+            },
+            {
+              "metin": "$-\\dfrac{3}{4}$",
+              "yanilgi": "negatif-sira"
+            },
+            {
+              "metin": "$-\\dfrac{2}{3}$",
+              "yanilgi": "negatif-sira"
+            },
+            {
+              "metin": "$-\\dfrac{5}{8}$",
+              "yanilgi": "negatif-sira"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İşaretsiz sıralama: $\\frac{1}{2}<\\frac{5}{8}<\\frac{2}{3}<\\frac{3}{4}$.",
+            "Negatiflerde sıra ters döner; en büyük olan $-\\frac{1}{2}$'dir."
+          ]
+        },
+        {
+          "soru": "$0{,}35$ sayısının kesir olarak en sade biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{7}{2}$",
+              "yanilgi": "basamak-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{7}{200}$",
+              "yanilgi": "basamak-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{35}{99}$",
+              "yanilgi": "devirli-payda"
+            },
+            {
+              "metin": "$\\dfrac{7}{20}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Virgülden sonra iki basamak var: $\\frac{35}{100}$.",
+            "$5$ ile sadeleştiririz: $\\frac{7}{20}$."
+          ]
+        },
+        {
+          "soru": "$0{,}\\overline{6}$ sayısı hangi kesre eşittir?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{3}{5}$",
+              "yanilgi": "devirli-payda"
+            },
+            {
+              "metin": "$\\dfrac{2}{33}$",
+              "yanilgi": "devirli-payda"
+            },
+            {
+              "metin": "$\\dfrac{2}{3}$"
+            },
+            {
+              "metin": "$\\dfrac{3}{50}$",
+              "yanilgi": "basamak-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Bir basamak devrediyor: payda $9$.",
+            "$\\frac{6}{9}=\\frac{2}{3}$."
+          ]
+        },
+        {
+          "soru": "$1{,}2\\overline{3}$ sayısı hangi kesre eşittir?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{41}{30}$",
+              "yanilgi": "devirli-payda"
+            },
+            {
+              "metin": "$\\dfrac{37}{30}$"
+            },
+            {
+              "metin": "$\\dfrac{41}{33}$",
+              "yanilgi": "devirli-payda"
+            },
+            {
+              "metin": "$\\dfrac{123}{100}$",
+              "yanilgi": "devirli-payda"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Pay: $123-12=111$. Payda: bir devreden için $9$, bir devretmeyen için $0$, yani $90$.",
+            "$\\frac{111}{90}=\\frac{37}{30}$."
+          ]
+        },
+        {
+          "soru": "$0{,}4\\cdot0{,}05$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$0{,}02$"
+            },
+            {
+              "metin": "$0{,}2$",
+              "yanilgi": "basamak-hatasi"
+            },
+            {
+              "metin": "$0{,}002$",
+              "yanilgi": "basamak-hatasi"
+            },
+            {
+              "metin": "$0{,}45$",
+              "yanilgi": "basamak-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Virgülsüz çarparız: $4\\cdot5=20$.",
+            "Toplam $1+2=3$ ondalık basamak var: $0{,}020=0{,}02$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{1}{3}<\\dfrac{x}{12}<\\dfrac{3}{4}$ eşitsizliğini sağlayan kaç tane $x$ tam sayısı vardır?",
+          "secenekler": [
+            {
+              "metin": "$6$",
+              "yanilgi": "sinir-sayma"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "sinir-sayma"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "sinir-sayma"
+            },
+            {
+              "metin": "$4$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Paydaları $12$ yaparız: $\\frac{4}{12}<\\frac{x}{12}<\\frac{9}{12}$.",
+            "$4<x<9$ için $x$: $5,6,7,8$; toplam $4$ tane."
+          ]
+        },
+        {
+          "soru": "$0{,}12:0{,}3$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "basamak-hatasi"
+            },
+            {
+              "metin": "$0{,}04$",
+              "yanilgi": "basamak-hatasi"
+            },
+            {
+              "metin": "$0{,}4$"
+            },
+            {
+              "metin": "$0{,}036$",
+              "yanilgi": "basamak-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İki sayıyı da $100$ ile genişletiriz: $12:30$.",
+            "$\\frac{12}{30}=\\frac{4}{10}=0{,}4$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "rasyonel-islem-onceligi",
+      "ad": "Rasyonel sayılarda işlem önceliği ve merdiven kesirler",
+      "onkosullar": [
+        "rasyonel-siralama-ve-ondalik",
+        "islem-sirasi"
+      ],
+      "ozet": "Rasyonel sayılarda da sıra aynıdır: parantez, çarpma-bölme (soldan sağa), toplama-çıkarma.\nKesre bölmek tersiyle çarpmaktır; yalnızca bölen ters çevrilir. Ana kesir çizgisi bölme demektir ve hangi çizginin uzun olduğuna dikkat edilir.\nMerdiven kesirlerde en alttaki işlemden başlanıp yukarı çıkılır.",
+      "anlatim": [
+        {
+          "baslik": "İşlem önceliği",
+          "metin": "Parantez yoksa önce çarpma ve bölmeleri soldan sağa yaparız, sonra toplama ve çıkarmaları. Toplama yanındaki kesirle hemen birleştirilmez.",
+          "ornek": "$\\frac{1}{2}+\\frac{1}{3}\\cdot\\frac{3}{4}=\\frac{1}{2}+\\frac{1}{4}=\\frac{3}{4}$."
+        },
+        {
+          "baslik": "Ana kesir çizgisi",
+          "metin": "Kesir içinde kesir varsa uzun çizgi ana bölmedir. Üstteki ifadeyi alttakine böleriz.",
+          "ornek": "$\\frac{3}{\\frac{1}{4}}=3\\cdot4=12$, ama $\\frac{\\frac{3}{4}}{3}=\\frac{3}{4}\\cdot\\frac{1}{3}=\\frac{1}{4}$."
+        },
+        {
+          "baslik": "Merdiven kesir",
+          "metin": "En alttaki toplamdan başlarız, her basamakta sonucu ters çevirip bir üst satıra taşırız.",
+          "ornek": "$1+\\frac{1}{1+\\frac{1}{2}}=1+\\frac{1}{\\frac{3}{2}}=1+\\frac{2}{3}=\\frac{5}{3}$."
+        },
+        {
+          "baslik": "Teleskopik çarpım",
+          "metin": "$(1-\\frac{1}{n})$ biçimindeki çarpanları tek kesir yapınca ardışık pay ve paydalar sadeleşir.",
+          "ornek": "$\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{1}{4}$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\dfrac{3}{4}-\\dfrac{1}{2}:\\dfrac{4}{3}$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Önce bölme: $\\frac{1}{2}\\cdot\\frac{3}{4}=\\frac{3}{8}$.",
+            "$\\frac{6}{8}-\\frac{3}{8}=\\frac{3}{8}$."
+          ],
+          "cevap": "$\\dfrac{3}{8}$"
+        },
+        {
+          "soru": "$2-\\dfrac{1}{1-\\frac{1}{3}}$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Payda: $1-\\frac{1}{3}=\\frac{2}{3}$.",
+            "$2-\\frac{3}{2}=\\frac{1}{2}$."
+          ],
+          "cevap": "$\\dfrac{1}{2}$"
+        },
+        {
+          "soru": "Bir sayının $\\dfrac{3}{4}$'ünün $\\dfrac{2}{3}$'ü $20$ ise bu sayı kaçtır?",
+          "adimlar": [
+            "$\\frac{3}{4}\\cdot\\frac{2}{3}=\\frac{1}{2}$, yani sayının yarısı $20$'dir.",
+            "Sayı $40$'tır."
+          ],
+          "cevap": "$40$"
+        }
+      ],
+      "ipuclari": [
+        "Önce parantezi, sonra çarpma-bölmeyi, en son toplama-çıkarmayı yap.",
+        "Bölmede yalnız ikinci kesri ters çevir. Merdiven kesirde en alttan başla."
+      ],
+      "yanilgilar": [
+        {
+          "id": "islem-sirasi",
+          "ad": "Toplamayı çarpma ya da bölmeden önce yapmak",
+          "neden": "İşlemler soldan sağa körlemesine yapılmış.",
+          "hatirlatma": "Parantez yoksa çarpma ve bölme önce gelir."
+        },
+        {
+          "id": "ters-cevirmeme",
+          "ad": "Bölmede yanlış kesri ters çevirmek",
+          "neden": "Bölen ters çevrilmeden çarpılmış ya da iki kesir de ters çevrilmiş.",
+          "hatirlatma": "Yalnızca ikinci kesir (bölen) ters çevrilir."
+        },
+        {
+          "id": "capraz-carpildi",
+          "ad": "Çarpmada içler dışlar çarpımı yapmak",
+          "neden": "Eşitlik çözme yöntemi çarpmaya uygulanmış.",
+          "hatirlatma": "Kesir çarpmada pay ile pay, payda ile payda çarpılır."
+        },
+        {
+          "id": "payda-toplama",
+          "ad": "Paydaları da toplamak ya da çıkarmak",
+          "neden": "Payda eşitlemeden pay ve paydalar ayrı ayrı işleme girmiş.",
+          "hatirlatma": "Toplama ve çıkarmada önce payda eşitlenir; payda toplanmaz."
+        },
+        {
+          "id": "carpimda-sadelestirme",
+          "ad": "Zincir çarpımda sadeleştirmeyi yanlış yapmak",
+          "neden": "Ardışık çarpanlardaki eş pay ve paydalar götürülmemiş ya da fazladan götürülmüş.",
+          "hatirlatma": "Her çarpanı tek kesir yap; ilk pay ve son payda kalır."
+        },
+        {
+          "id": "merdiven-kesir",
+          "ad": "Merdiven kesirde ters çevirmeyi unutmak",
+          "neden": "Alttaki sonuç ters çevrilmeden üste taşınmış ya da baştaki terim atlanmış.",
+          "hatirlatma": "$\\frac{1}{\\frac{3}{2}}=\\frac{2}{3}$: alttaki kesir ters döner, baştaki sayıyı da eklemeyi unutma."
+        },
+        {
+          "id": "kesir-cizgisi",
+          "ad": "Ana kesir çizgisini yanlış okumak",
+          "neden": "Hangi sayının bölünen, hangisinin bölen olduğu karışmış.",
+          "hatirlatma": "Uzun çizginin üstündeki, altındakine bölünür."
+        },
+        {
+          "id": "ters-islem",
+          "ad": "Sayıyı bulurken ters işlem yapmamak",
+          "neden": "Parçadan bütüne giderken bölmek yerine çarpılmış ya da adımlardan biri atlanmış.",
+          "hatirlatma": "Parça biliniyorsa bütün, parçanın kesre bölümüdür."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\dfrac{1}{2}+\\dfrac{1}{3}\\cdot\\dfrac{3}{4}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{5}{8}$",
+              "yanilgi": "islem-sirasi"
+            },
+            {
+              "metin": "$\\dfrac{3}{4}$"
+            },
+            {
+              "metin": "$\\dfrac{17}{18}$",
+              "yanilgi": "capraz-carpildi"
+            },
+            {
+              "metin": "$\\dfrac{1}{3}$",
+              "yanilgi": "payda-toplama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Önce çarpma: $\\frac{1}{3}\\cdot\\frac{3}{4}=\\frac{1}{4}$.",
+            "$\\frac{1}{2}+\\frac{1}{4}=\\frac{3}{4}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{2}{3}:\\dfrac{4}{9}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{3}{2}$"
+            },
+            {
+              "metin": "$\\dfrac{8}{27}$",
+              "yanilgi": "ters-cevirmeme"
+            },
+            {
+              "metin": "$\\dfrac{2}{3}$",
+              "yanilgi": "ters-cevirmeme"
+            },
+            {
+              "metin": "$\\dfrac{27}{8}$",
+              "yanilgi": "ters-cevirmeme"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "İkinci kesri ters çevirip çarparız: $\\frac{2}{3}\\cdot\\frac{9}{4}=\\frac{18}{12}$.",
+            "Sadeleştirince $\\frac{3}{2}$ bulunur."
+          ]
+        },
+        {
+          "soru": "$\\left(1-\\dfrac{1}{2}\\right)\\cdot\\left(1-\\dfrac{1}{3}\\right)\\cdot\\left(1-\\dfrac{1}{4}\\right)\\cdot\\left(1-\\dfrac{1}{5}\\right)$ çarpımının sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{1}{120}$",
+              "yanilgi": "carpimda-sadelestirme"
+            },
+            {
+              "metin": "$\\dfrac{4}{5}$",
+              "yanilgi": "carpimda-sadelestirme"
+            },
+            {
+              "metin": "$\\dfrac{2}{5}$",
+              "yanilgi": "carpimda-sadelestirme"
+            },
+            {
+              "metin": "$\\dfrac{1}{5}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Çarpanlar: $\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{3}{4}\\cdot\\frac{4}{5}$.",
+            "Ardışık sayılar sadeleşir; ilk pay ve son payda kalır: $\\frac{1}{5}$."
+          ]
+        },
+        {
+          "soru": "$1+\\dfrac{1}{1+\\dfrac{1}{2}}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{5}{2}$",
+              "yanilgi": "merdiven-kesir"
+            },
+            {
+              "metin": "$\\dfrac{2}{3}$",
+              "yanilgi": "merdiven-kesir"
+            },
+            {
+              "metin": "$\\dfrac{5}{3}$"
+            },
+            {
+              "metin": "$\\dfrac{4}{3}$",
+              "yanilgi": "payda-toplama"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Alttan başlarız: $1+\\frac{1}{2}=\\frac{3}{2}$.",
+            "$\\frac{1}{\\frac{3}{2}}=\\frac{2}{3}$ ve $1+\\frac{2}{3}=\\frac{5}{3}$."
+          ]
+        },
+        {
+          "soru": "$\\left(\\dfrac{1}{2}-\\dfrac{1}{3}\\right):\\dfrac{1}{6}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{1}{36}$",
+              "yanilgi": "ters-cevirmeme"
+            },
+            {
+              "metin": "$1$"
+            },
+            {
+              "metin": "$-\\dfrac{3}{2}$",
+              "yanilgi": "islem-sirasi"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "payda-toplama"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Parantez: $\\frac{3}{6}-\\frac{2}{6}=\\frac{1}{6}$.",
+            "$\\frac{1}{6}:\\frac{1}{6}=1$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{3}{\\frac{1}{4}}+\\dfrac{\\frac{3}{4}}{3}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{49}{4}$"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "kesir-cizgisi"
+            },
+            {
+              "metin": "$\\dfrac{57}{4}$",
+              "yanilgi": "kesir-cizgisi"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "kesir-cizgisi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Birinci kesir: $3:\\frac{1}{4}=3\\cdot4=12$. İkinci kesir: $\\frac{3}{4}:3=\\frac{3}{4}\\cdot\\frac{1}{3}=\\frac{1}{4}$.",
+            "$12+\\frac{1}{4}=\\frac{49}{4}$."
+          ]
+        },
+        {
+          "soru": "$2-\\dfrac{1}{2}:\\dfrac{1}{4}+1$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "islem-sirasi"
+            },
+            {
+              "metin": "$-1$",
+              "yanilgi": "islem-sirasi"
+            },
+            {
+              "metin": "$\\dfrac{23}{8}$",
+              "yanilgi": "ters-cevirmeme"
+            },
+            {
+              "metin": "$1$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Önce bölme: $\\frac{1}{2}\\cdot4=2$.",
+            "Soldan sağa: $2-2+1=1$."
+          ]
+        },
+        {
+          "soru": "Bir sayının $\\dfrac{2}{3}$'sinin $\\dfrac{3}{5}$'i $24$ ise bu sayı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{48}{5}$",
+              "yanilgi": "ters-islem"
+            },
+            {
+              "metin": "$36$",
+              "yanilgi": "ters-islem"
+            },
+            {
+              "metin": "$60$"
+            },
+            {
+              "metin": "$40$",
+              "yanilgi": "ters-islem"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$\\frac{2}{3}\\cdot\\frac{3}{5}=\\frac{2}{5}$; sayının $\\frac{2}{5}$'i $24$'tür.",
+            "Sayı $=24:\\frac{2}{5}=24\\cdot\\frac{5}{2}=60$."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "rasyonel-islem",
+          "zorluk": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "birinci-dereceden-denklemler",
+      "ad": "Birinci dereceden bir bilinmeyenli denklemler",
+      "onkosullar": [
+        "terim-ve-karsiya-gecirme",
+        "paranteze-dagilim",
+        "icler-disler-carpimi",
+        "rasyonel-islem-onceligi"
+      ],
+      "ozet": "Önce parantez açılır ve paydalar yok edilir; sonra bilinmeyenler bir tarafta, sayılar diğer tarafta toplanır; en son katsayıya bölünür.\n$ax=b$ denkleminde $a\\neq0$ ise tek çözüm $x=\\frac{b}{a}$'dır. $a=0$, $b\\neq0$ ise çözüm yoktur; $a=0$, $b=0$ ise her sayı çözümdür.\nBulunan değeri denklemde yerine yazmak en güvenli kontroldür.",
+      "anlatim": [
+        {
+          "baslik": "Temel çözüm sırası",
+          "metin": "Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa geçiririz; karşıya geçen terimin işareti değişir. Sonunda $x$'in katsayısına böleriz.",
+          "ornek": "$3x-5=7$ ise $3x=12$ ve $x=4$."
+        },
+        {
+          "baslik": "Parantezli denklemler",
+          "metin": "Parantezin önündeki çarpan içerideki her terime dağıtılır. Önünde eksi varsa içerideki bütün işaretler değişir.",
+          "ornek": "$5-(2x-3)=4$ ise $5-2x+3=4$, yani $x=2$."
+        },
+        {
+          "baslik": "Kesirli denklemler",
+          "metin": "Her terimi paydaların EKOK'uyla çarparsak paydalar kalkar. Kesir olmayan terimleri de çarpmayı unutmayız.",
+          "ornek": "$\\frac{x}{2}+\\frac{x}{3}=10$ denkleminin iki yanını $6$ ile çarparız: $3x+2x=60$, $x=12$."
+        },
+        {
+          "baslik": "Çözüm sayısı",
+          "metin": "Düzenlenince $ax=b$ kalır. $a=0$ iken $b$ de $0$ ise eşitlik her $x$ için doğrudur; $b\\neq0$ ise hiçbir $x$ için doğru olmaz.",
+          "ornek": "$0\\cdot x=5$ çözümsüz, $0\\cdot x=0$ sonsuz çözümlüdür."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$4x+3=2x-9$ denklemini çözelim.",
+          "adimlar": [
+            "$4x-2x=-9-3$.",
+            "$2x=-12$, $x=-6$."
+          ],
+          "cevap": "$-6$"
+        },
+        {
+          "soru": "$\\dfrac{x+1}{2}=\\dfrac{x-2}{3}$ denklemini çözelim.",
+          "adimlar": [
+            "İçler dışlar: $3(x+1)=2(x-2)$.",
+            "$3x+3=2x-4$, $x=-7$."
+          ],
+          "cevap": "$-7$"
+        },
+        {
+          "soru": "$(m-1)x=4$ denkleminin çözümü yoksa $m$ kaçtır?",
+          "adimlar": [
+            "Çözüm olmaması için $x$'in katsayısı $0$ olmalı, sağ taraf $0$ olmamalı.",
+            "$m-1=0$, $m=1$."
+          ],
+          "cevap": "$1$"
+        }
+      ],
+      "ipuclari": [
+        "Önce parantezleri aç, paydaları yok et; sonra $x$'leri bir tarafta topla.",
+        "Karşıya geçen terimin işareti değişir. Paydaları yok ederken eşitliğin her terimini aynı sayıyla çarp."
+      ],
+      "yanilgilar": [
+        {
+          "id": "isaret-degistirmeme",
+          "ad": "Karşıya geçen terimin işaretini değiştirmemek",
+          "neden": "Terim eşitliğin öbür tarafına aynı işaretle yazılmış.",
+          "hatirlatma": "Karşıya geçen her terim işaret değiştirir: $3x-5=7$ ise $3x=7+5$."
+        },
+        {
+          "id": "x-isaret",
+          "ad": "$x$'li terimin işaretini değiştirmemek",
+          "neden": "$x$'li terim karşıya aynı işaretle geçirilmiş.",
+          "hatirlatma": "$x$'li terimler de sayılar gibi işaret değiştirir."
+        },
+        {
+          "id": "eksik-dagitma",
+          "ad": "Çarpanı ya da eksiyi parantezin tamamına dağıtmamak",
+          "neden": "Yalnız ilk terim çarpılmış ya da ikinci terimin işareti değişmemiş.",
+          "hatirlatma": "Parantezin önündeki sayı ve işaret, içerideki her terime uygulanır."
+        },
+        {
+          "id": "katsayi-bolmeme",
+          "ad": "Katsayıya bölmeyi yanlış yapmak",
+          "neden": "$3x=12$ eşitliğinde $x$ için $12$ alınmış ya da bölmek yerine çıkarılmış.",
+          "hatirlatma": "$3x$, $3$ ile $x$'in çarpımıdır; yalnız bırakmak için $3$'e bölünür."
+        },
+        {
+          "id": "payda-esitleme",
+          "ad": "Paydaları yok ederken terim atlamak",
+          "neden": "Terimler farklı sayılarla çarpılmış ya da kesir olmayan terim çarpılmamış.",
+          "hatirlatma": "Eşitliğin iki yanındaki her terim, paydaların EKOK'uyla çarpılır."
+        },
+        {
+          "id": "cozum-durumu",
+          "ad": "Çözüm sayısı koşullarını karıştırmak",
+          "neden": "$x$'in katsayısının sıfır olması gerektiği gözden kaçmış.",
+          "hatirlatma": "Çözümsüzlük: $0\\cdot x=b$, $b\\neq0$. Sonsuz çözüm: $0\\cdot x=0$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$3x-5=7$ denkleminde $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{2}{3}$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "katsayi-bolmeme"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "katsayi-bolmeme"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$-5$ karşıya $+5$ olarak geçer: $3x=12$.",
+            "$x=12:3=4$."
+          ]
+        },
+        {
+          "soru": "$2(x-3)=x+4$ denkleminde $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$10$"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "eksik-dagitma"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$\\dfrac{10}{3}$",
+              "yanilgi": "x-isaret"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Dağıtırız: $2x-6=x+4$.",
+            "$2x-x=4+6$, $x=10$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x}{2}+\\dfrac{x}{3}=10$ denkleminde $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$25$",
+              "yanilgi": "payda-esitleme"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "payda-esitleme"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "payda-esitleme"
+            },
+            {
+              "metin": "$12$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Her terimi $6$ ile çarparız: $3x+2x=60$.",
+            "$5x=60$, $x=12$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x-1}{2}-\\dfrac{x+1}{3}=1$ denkleminde $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "eksik-dagitma"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "payda-esitleme"
+            },
+            {
+              "metin": "$11$"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "eksik-dagitma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Her terimi $6$ ile çarparız: $3(x-1)-2(x+1)=6$.",
+            "$3x-3-2x-2=6$, yani $x-5=6$ ve $x=11$."
+          ]
+        },
+        {
+          "soru": "$(a-2)x=5$ denkleminin çözümü yoksa $a$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$0$",
+              "yanilgi": "cozum-durumu"
+            },
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "cozum-durumu"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "cozum-durumu"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çözüm olmaması için $x$'in katsayısı $0$ olmalıdır: $a-2=0$.",
+            "$a=2$ için $0\\cdot x=5$ kalır; bunu sağlayan $x$ yoktur."
+          ]
+        },
+        {
+          "soru": "$ax+6=3x+b$ eşitliği her $x$ gerçek sayısı için doğru ise $a+b$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "cozum-durumu"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "cozum-durumu"
+            },
+            {
+              "metin": "$-3$",
+              "yanilgi": "cozum-durumu"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$(a-3)x=b-6$ eşitliği her $x$ için doğruysa iki taraf da $0$'dır.",
+            "$a=3$ ve $b=6$; $a+b=9$."
+          ]
+        },
+        {
+          "soru": "$3x-m=2m$ denkleminin çözümü $x=2$ ise $m$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$6$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$-6$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "katsayi-bolmeme"
+            },
+            {
+              "metin": "$2$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$x=2$ yazarız: $6-m=2m$.",
+            "$6=3m$, $m=2$."
+          ]
+        },
+        {
+          "soru": "$5-(2x-3)=4$ denkleminde $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-1$",
+              "yanilgi": "eksik-dagitma"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "katsayi-bolmeme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Eksi, parantezdeki bütün işaretleri değiştirir: $5-2x+3=4$.",
+            "$8-2x=4$, $2x=4$, $x=2$."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "birinci-derece-denklem",
+          "zorluk": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iki-bilinmeyenli-denklemler",
+      "ad": "İki bilinmeyenli denklem sistemleri",
+      "onkosullar": [
+        "birinci-dereceden-denklemler"
+      ],
+      "ozet": "Yok etme: bir bilinmeyenin katsayıları zıt işaretli eşit yapılır, denklemler taraf tarafa toplanır.\nYerine koyma: bir bilinmeyen diğeri cinsinden yazılıp öteki denklemde yerine konur; ifade parantezle yazılır.\n$a_1x+b_1y=c_1$ ve $a_2x+b_2y=c_2$ sisteminde bütün oranlar eşitse sonsuz çözüm vardır.",
+      "anlatim": [
+        {
+          "baslik": "Yok etme yöntemi",
+          "metin": "Bir bilinmeyenin katsayıları birbirinin ters işaretlisi olacak biçimde denklemleri çarparız, sonra taraf tarafa toplarız. O bilinmeyen yok olur.",
+          "ornek": "$x+y=10$ ve $x-y=4$ toplanınca $2x=14$, $x=7$ ve $y=3$."
+        },
+        {
+          "baslik": "Yerine koyma yöntemi",
+          "metin": "Bilinmeyenlerden biri zaten yalnızsa ya da kolayca yalnız kalıyorsa onu öteki denklemde yerine yazarız. Yazdığımız ifadeyi paranteze alırız.",
+          "ornek": "$y=2x-1$ ve $3x+y=14$ ise $3x+(2x-1)=14$, $x=3$."
+        },
+        {
+          "baslik": "İstenen ifadeye doğrudan ulaşma",
+          "metin": "Bazen bilinmeyenleri tek tek bulmak gerekmez; denklemleri toplamak istenen ifadeyi verir.",
+          "ornek": "$x+y=5$, $y+z=7$, $x+z=8$ toplanınca $2(x+y+z)=20$, yani $x+y+z=10$."
+        },
+        {
+          "baslik": "Çözüm sayısı",
+          "metin": "Denklemlerden biri ötekinin katıysa sistemin sonsuz çözümü vardır. Yalnız sol taraflar katsa sağ taraf uymadığı için çözüm yoktur.",
+          "ornek": "$2x+3y=12$ ile $4x+6y=24$ aynı denklemin iki yazılışıdır."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$2x+y=7$ ve $x+y=4$ ise $x$ ve $y$ kaçtır?",
+          "adimlar": [
+            "İkinciyi birinciden çıkarırız: $x=3$.",
+            "$3+y=4$, $y=1$."
+          ],
+          "cevap": "$x=3$, $y=1$"
+        },
+        {
+          "soru": "$x=3y$ ve $x+2y=20$ ise $x$ kaçtır?",
+          "adimlar": [
+            "$3y+2y=20$, $y=4$.",
+            "$x=3\\cdot4=12$."
+          ],
+          "cevap": "$12$"
+        },
+        {
+          "soru": "$2$ defter ile $1$ kalem $40$ TL, $1$ defter ile $1$ kalem $25$ TL ise bir defter kaç TL'dir?",
+          "adimlar": [
+            "$2d+k=40$ ve $d+k=25$.",
+            "Çıkarınca $d=15$."
+          ],
+          "cevap": "$15$"
+        }
+      ],
+      "ipuclari": [
+        "Bir bilinmeyenin katsayıları zıt işaretli eşitse denklemleri topla, aynı işaretli eşitse çıkar.",
+        "Bulduğun bilinmeyen, sorulan bilinmeyen mi? Son adımda soruya geri dön."
+      ],
+      "yanilgilar": [
+        {
+          "id": "yok-etme-isaret",
+          "ad": "Toplama yerine çıkarma (ya da tersi) yapmak",
+          "neden": "Yok edilmek istenen bilinmeyen kalmış, sağ taraf yanlış hesaplanmış.",
+          "hatirlatma": "Zıt işaretli eşit katsayılarda topla, aynı işaretlilerde çıkar; sağ tarafa da aynı işlemi yap."
+        },
+        {
+          "id": "yerine-koyma-hatasi",
+          "ad": "Yerine yazılan ifadeyi parantezsiz kullanmak",
+          "neden": "İfadenin bir teriminin işareti ya da çarpanı bozulmuş.",
+          "hatirlatma": "Yerine koyduğun ifadeyi önce paranteze al, sonra aç."
+        },
+        {
+          "id": "istenen-karisti",
+          "ad": "Başka bilinmeyeni cevap vermek",
+          "neden": "Ara sonuç, istenen değer sanılmış.",
+          "hatirlatma": "Bitirmeden önce sorunun ne istediğini yeniden oku."
+        },
+        {
+          "id": "katsayi-bolmeme",
+          "ad": "Son adımda katsayıya bölmemek",
+          "neden": "$2x=14$ bulunup $x=14$ yazılmış.",
+          "hatirlatma": "Bilinmeyeni yalnız bırakmak için katsayısına böl."
+        },
+        {
+          "id": "taraf-tarafa",
+          "ad": "Taraf tarafa toplamayı eksik yorumlamak",
+          "neden": "Toplamda her bilinmeyenin iki kez geçtiği görülmemiş.",
+          "hatirlatma": "Toplam $2(x+y+z)$ ise sonucu $2$'ye böl."
+        },
+        {
+          "id": "cozum-durumu",
+          "ad": "Sonsuz çözüm koşulunu karıştırmak",
+          "neden": "Katsayı oranları eşitlenmemiş.",
+          "hatirlatma": "Denklemlerden biri ötekinin katı olmalı; aynı kat bütün terimlere uygulanır."
+        },
+        {
+          "id": "ters-unutma",
+          "ad": "$\\frac{1}{x}$ bulunup $x$ sanılması",
+          "neden": "Yardımcı bilinmeyenden asıl bilinmeyene dönülmemiş.",
+          "hatirlatma": "$\\frac{1}{x}=3$ ise $x=\\frac{1}{3}$'tür."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$x+y=10$ ve $x-y=4$ ise $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$3$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$14$",
+              "yanilgi": "katsayi-bolmeme"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "yok-etme-isaret"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Taraf tarafa toplarız: $2x=14$.",
+            "$x=7$ (ve $y=3$)."
+          ]
+        },
+        {
+          "soru": "$2x+y=11$ ve $x-y=1$ ise $x\\cdot y$ çarpımı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$12$"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "istenen-karisti"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Toplarız: $3x=12$, $x=4$ ve $y=3$.",
+            "$x\\cdot y=12$."
+          ]
+        },
+        {
+          "soru": "$3x+2y=16$ ve $x+2y=8$ ise $y$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "yok-etme-isaret"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "yok-etme-isaret"
+            },
+            {
+              "metin": "$2$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Taraf tarafa çıkarırız: $2x=8$, $x=4$.",
+            "$4+2y=8$, $y=2$."
+          ]
+        },
+        {
+          "soru": "$y=2x-1$ ve $3x+y=14$ ise $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{13}{5}$",
+              "yanilgi": "yerine-koyma-hatasi"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$15$",
+              "yanilgi": "katsayi-bolmeme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Yerine yazarız: $3x+(2x-1)=14$.",
+            "$5x=15$, $x=3$."
+          ]
+        },
+        {
+          "soru": "$x+y=5$, $y+z=7$ ve $x+z=8$ ise $x+y+z$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$20$",
+              "yanilgi": "taraf-tarafa"
+            },
+            {
+              "metin": "$10$"
+            },
+            {
+              "metin": "$40$",
+              "yanilgi": "taraf-tarafa"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "taraf-tarafa"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Üç denklemi toplarız: $2x+2y+2z=20$.",
+            "$x+y+z=10$."
+          ]
+        },
+        {
+          "soru": "$3$ kalem ile $2$ silgi $34$ TL, $1$ kalem ile $2$ silgi $18$ TL ise bir silgi kaç TL'dir?",
+          "secenekler": [
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "katsayi-bolmeme"
+            },
+            {
+              "metin": "$13$",
+              "yanilgi": "istenen-karisti"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$3k+2s=34$ ve $k+2s=18$ denklemlerini çıkarırız: $2k=16$, $k=8$.",
+            "$8+2s=18$, $s=5$."
+          ]
+        },
+        {
+          "soru": "$2x+3y=12$ ve $4x+ay=24$ sisteminin sonsuz çözümü varsa $a$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$3$",
+              "yanilgi": "cozum-durumu"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "cozum-durumu"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "cozum-durumu"
+            },
+            {
+              "metin": "$6$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İkinci denklem birincinin $2$ katı olmalıdır: $2\\cdot(2x+3y)=2\\cdot12$.",
+            "$4x+6y=24$, yani $a=6$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{1}{x}+\\dfrac{1}{y}=5$ ve $\\dfrac{1}{x}-\\dfrac{1}{y}=1$ ise $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$3$",
+              "yanilgi": "ters-unutma"
+            },
+            {
+              "metin": "$\\dfrac{1}{2}$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$\\dfrac{1}{3}$"
+            },
+            {
+              "metin": "$\\dfrac{1}{6}$",
+              "yanilgi": "katsayi-bolmeme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Toplarız: $\\frac{2}{x}=6$, $\\frac{1}{x}=3$.",
+            "$x=\\frac{1}{3}$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "basit-esitsizlikler",
+      "ad": "Basit eşitsizlikler",
+      "onkosullar": [
+        "birinci-dereceden-denklemler"
+      ],
+      "ozet": "Eşitsizlik denklem gibi çözülür: karşıya geçen terimin işareti değişir, eşitsizliğin yönü değişmez.\nİki taraf negatif bir sayıyla çarpılır ya da bölünürse eşitsizliğin yönü değişir.\n$<$ ve $>$ işaretlerinde sınır çözüme girmez, $\\le$ ve $\\ge$ işaretlerinde girer.",
+      "anlatim": [
+        {
+          "baslik": "Eşitsizliğin anlamı",
+          "metin": "$x<4$, \"$4$'ten küçük bütün sayılar\" demektir; tek bir sayı değil, bir aralıktır. $\\le$ işareti sınırdaki sayıyı da içine alır.",
+          "ornek": "$x\\le4$ için $4$ çözümdür, $x<4$ için değildir."
+        },
+        {
+          "baslik": "Çözme adımları",
+          "metin": "Sayıları bir tarafa, $x$'leri diğer tarafa geçiririz. Geçen terimin işareti değişir ama eşitsizliğin yönü değişmez. Pozitif sayıya bölmek de yönü değiştirmez.",
+          "ornek": "$2x+3<11$ ise $2x<8$ ve $x<4$."
+        },
+        {
+          "baslik": "Negatif sayıya bölme",
+          "metin": "İki tarafı negatif bir sayıyla çarpar ya da bölersek yön ters döner. Bunun nedeni negatiflerde sıralamanın ters olmasıdır: $2<5$ ama $-2>-5$.",
+          "ornek": "$-3x\\le12$ ise $x\\ge-4$."
+        },
+        {
+          "baslik": "Çift taraflı eşitsizlik",
+          "metin": "Üç bölüme de aynı işlemi uygularız: aynı sayıyı çıkarır, aynı sayıya böleriz.",
+          "ornek": "$-1<2x+3\\le9$ ise $-4<2x\\le6$ ve $-2<x\\le3$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$4x-1\\ge7$ eşitsizliğini çözelim.",
+          "adimlar": [
+            "$4x\\ge8$.",
+            "Pozitif sayıya böleriz, yön değişmez: $x\\ge2$."
+          ],
+          "cevap": "$x\\ge2$"
+        },
+        {
+          "soru": "$1-2x>9$ eşitsizliğini çözelim.",
+          "adimlar": [
+            "$-2x>8$.",
+            "$-2$'ye böleriz, yön değişir: $x<-4$."
+          ],
+          "cevap": "$x<-4$"
+        },
+        {
+          "soru": "$-3\\le x<2$ aralığında kaç tam sayı vardır?",
+          "adimlar": [
+            "$-3$ dâhil, $2$ hariç: $-3,-2,-1,0,1$.",
+            "$5$ tane."
+          ],
+          "cevap": "$5$"
+        }
+      ],
+      "ipuclari": [
+        "Önce $x$'i yalnız bırak; negatif sayıya böldüysen yönü çevirdiğinden emin ol.",
+        "Tam sayı sorularında sınırın çözüme girip girmediğine bak, değerleri tek tek yaz."
+      ],
+      "yanilgilar": [
+        {
+          "id": "yon-cevirmeme",
+          "ad": "Negatif sayıya bölünce yönü çevirmemek",
+          "neden": "İşlem doğru yapılmış ama eşitsizlik işareti aynı bırakılmış (ya da gereksiz çevrilmiş).",
+          "hatirlatma": "Yön yalnızca negatif sayıyla çarpma ya da bölmede değişir."
+        },
+        {
+          "id": "sinir-hatasi",
+          "ad": "Sınır değeri yanlış almak",
+          "neden": "$<$ ile $\\le$ ayrımı gözden kaçmış.",
+          "hatirlatma": "$<$ sınırı dışarıda bırakır, $\\le$ içeri alır."
+        },
+        {
+          "id": "isaret-degistirmeme",
+          "ad": "Karşıya geçen terimin işaretini değiştirmemek",
+          "neden": "Sayı öbür tarafa aynı işaretle yazılmış.",
+          "hatirlatma": "Karşıya geçen terim eşitsizlikte de işaret değiştirir."
+        },
+        {
+          "id": "cift-tarafli",
+          "ad": "Çift taraflı eşitsizlikte bir bölümü atlamak",
+          "neden": "İşlem üç bölümün hepsine uygulanmamış.",
+          "hatirlatma": "Çıkarma ve bölme, soldaki, ortadaki ve sağdaki ifadeye birlikte yapılır."
+        },
+        {
+          "id": "eksik-dagitma",
+          "ad": "Çarpanı parantezin tamamına dağıtmamak",
+          "neden": "Yalnız ilk terim çarpılmış.",
+          "hatirlatma": "Parantezin önündeki sayı içerideki her terimle çarpılır."
+        },
+        {
+          "id": "dogal-sifir",
+          "ad": "Sıfırı doğal sayılardan saymamak",
+          "neden": "Sayım $1$'den başlatılmış.",
+          "hatirlatma": "Doğal sayılar $0,1,2,\\dots$ diye başlar; $0$ da bir doğal sayıdır."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$2x+3<11$ eşitsizliğinin çözümü hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$x>4$",
+              "yanilgi": "yon-cevirmeme"
+            },
+            {
+              "metin": "$x<4$"
+            },
+            {
+              "metin": "$x<7$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$x\\le4$",
+              "yanilgi": "sinir-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$3$ karşıya geçer: $2x<8$.",
+            "$2$ pozitif olduğundan yön değişmez: $x<4$."
+          ]
+        },
+        {
+          "soru": "$-3x\\le12$ eşitsizliğinin çözümü hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$x\\ge-4$"
+            },
+            {
+              "metin": "$x\\le-4$",
+              "yanilgi": "yon-cevirmeme"
+            },
+            {
+              "metin": "$x\\ge4$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$x>-4$",
+              "yanilgi": "sinir-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$-3$'e böleriz, yön değişir.",
+            "$x\\ge-4$."
+          ]
+        },
+        {
+          "soru": "$5-2x>-3$ eşitsizliğini sağlayan en büyük $x$ tam sayısı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "yon-cevirmeme"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$3$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$-2x>-8$; $-2$'ye bölünce yön değişir: $x<4$.",
+            "$4$ dâhil değildir; en büyük tam sayı $3$'tür."
+          ]
+        },
+        {
+          "soru": "$-1<2x+3\\le9$ eşitsizliğini sağlayan kaç tane $x$ tam sayısı vardır?",
+          "secenekler": [
+            {
+              "metin": "$6$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "cift-tarafli"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Üç bölümden $3$ çıkarırız: $-4<2x\\le6$. $2$'ye böleriz: $-2<x\\le3$.",
+            "Tam sayılar: $-1,0,1,2,3$; $5$ tane."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x-1}{3}<\\dfrac{x+2}{4}$ eşitsizliğini sağlayan en büyük $x$ tam sayısı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$10$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$9$"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "eksik-dagitma"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "isaret-degistirmeme"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$12$ ile çarparız (pozitif, yön değişmez): $4(x-1)<3(x+2)$.",
+            "$4x-4<3x+6$, $x<10$; en büyük tam sayı $9$'dur."
+          ]
+        },
+        {
+          "soru": "$3(x-2)\\ge5x+4$ eşitsizliğinin çözümü hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$x\\le-5$"
+            },
+            {
+              "metin": "$x\\ge-5$",
+              "yanilgi": "yon-cevirmeme"
+            },
+            {
+              "metin": "$x\\le5$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$x\\le-3$",
+              "yanilgi": "eksik-dagitma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$3x-6\\ge5x+4$, $-2x\\ge10$.",
+            "$-2$'ye bölünce yön değişir: $x\\le-5$."
+          ]
+        },
+        {
+          "soru": "$4x-7<13$ eşitsizliğini sağlayan kaç tane doğal sayı vardır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "dogal-sifir"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$5$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$4x<20$, $x<5$.",
+            "Doğal sayılar: $0,1,2,3,4$; $5$ tane."
+          ]
+        },
+        {
+          "soru": "Üç katının $4$ eksiği $20$'den küçük olan en büyük tam sayı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$8$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "isaret-degistirmeme"
+            },
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "yon-cevirmeme"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$3x-4<20$, $3x<24$, $x<8$.",
+            "$8$ dâhil değildir; en büyük tam sayı $7$'dir."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "esitsizlik-tam-sayi",
+          "zorluk": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esitsizliklerde-aralik",
+      "ad": "Eşitsizliklerde aralık işlemleri",
+      "onkosullar": [
+        "basit-esitsizlikler"
+      ],
+      "ozet": "Aynı yönlü iki eşitsizlik taraf tarafa toplanır ama taraf tarafa çıkarılmaz; çıkarma için ikinci eşitsizlik $-1$ ile çarpılıp toplanır.\nAralık $0$'ı içeriyorsa $x^2$'nin en küçük değeri $0$'dır; en büyük değer mutlak değerce büyük uçtan gelir.\nÇarpımın en büyük ve en küçük değeri uçların dört çarpımı arasından seçilir.",
+      "anlatim": [
+        {
+          "baslik": "Aralığı dönüştürme",
+          "metin": "$x$'in aralığından $ax+b$'nin aralığını bulmak için üç bölümü de önce $a$ ile çarpar, sonra $b$ ekleriz. $a$ negatifse uçlar yer değiştirir.",
+          "ornek": "$-3<x<4$ ise $-2x$ için $-8<-2x<6$."
+        },
+        {
+          "baslik": "Toplama ve çıkarma",
+          "metin": "Aynı yönlü eşitsizlikler taraf tarafa toplanır. Çıkarmak yerine ikincisini $-1$ ile çarpıp toplarız: en küçük fark, küçük uçtan büyük uç çıkarılarak bulunur.",
+          "ornek": "$1<x<4$ ve $2<y<7$ ise $-7<-y<-2$ ve $-6<x-y<2$."
+        },
+        {
+          "baslik": "Kare alma",
+          "metin": "Uçların karesini alıp aralarına yazmak yanlıştır. Aralık $0$'ı içeriyorsa en küçük kare $0$'dır.",
+          "ornek": "$-3<x<2$ ise $0\\le x^2<9$."
+        },
+        {
+          "baslik": "Çarpımın sınırları",
+          "metin": "$x\\cdot y$ için uçların dört çarpımını hesaplar, en küçüğünü ve en büyüğünü seçeriz.",
+          "ornek": "$-2\\le x\\le3$ ve $1\\le y\\le4$ için uç çarpımları $-2,-8,3,12$'dir; $-8\\le x\\cdot y\\le12$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$1\\le x\\le5$ ise $3-x$ hangi aralıktadır?",
+          "adimlar": [
+            "$-5\\le-x\\le-1$.",
+            "$3$ ekleriz: $-2\\le3-x\\le2$."
+          ],
+          "cevap": "$-2\\le3-x\\le2$"
+        },
+        {
+          "soru": "$2<a<6$ ve $1<b<3$ ise $a-b$ hangi aralıktadır?",
+          "adimlar": [
+            "$-3<-b<-1$.",
+            "Toplarız: $-1<a-b<5$."
+          ],
+          "cevap": "$-1<a-b<5$"
+        },
+        {
+          "soru": "$-1\\le x\\le4$ ise $x^2$ en az ve en çok kaçtır?",
+          "adimlar": [
+            "Aralık $0$'ı içerir: en az $0$.",
+            "$(-1)^2=1$, $4^2=16$: en çok $16$."
+          ],
+          "cevap": "$0$ ve $16$"
+        }
+      ],
+      "ipuclari": [
+        "Negatif sayıyla çarpınca uçların yer değiştirdiğini unutma.",
+        "Çıkarma yerine \"eksiyle çarp, sonra topla\" yolunu kullan. Karede aralığın $0$'ı içerip içermediğine bak."
+      ],
+      "yanilgilar": [
+        {
+          "id": "negatif-carpma",
+          "ad": "Negatifle çarpınca uçları değiştirmemek",
+          "neden": "Uçlar çarpılmış ama eşitsizlik yönü korunmuş.",
+          "hatirlatma": "Negatif sayıyla çarpınca küçük uç büyür: $2<5$ ama $-2>-5$."
+        },
+        {
+          "id": "taraf-cikarma",
+          "ad": "Eşitsizlikleri taraf tarafa çıkarmak",
+          "neden": "Küçük uçtan küçük uç, büyük uçtan büyük uç çıkarılmış.",
+          "hatirlatma": "Taraf tarafa çıkarma yapılmaz; ikinciyi $-1$ ile çarpıp topla."
+        },
+        {
+          "id": "kare-alma",
+          "ad": "Uçların karesini doğrudan aralık yapmak",
+          "neden": "Aralığın $0$'ı içerdiği görülmemiş.",
+          "hatirlatma": "Aralık $0$'dan geçiyorsa karenin en küçük değeri $0$'dır."
+        },
+        {
+          "id": "uc-secimi",
+          "ad": "Yanlış uçları kullanmak",
+          "neden": "Uçlardan yalnız biri dönüştürülmüş ya da en büyük değer yanlış uçtan alınmış.",
+          "hatirlatma": "Bütün uçlara aynı işlemi uygula; çarpımda dört uç çarpımını da hesapla."
+        },
+        {
+          "id": "sinir-hatasi",
+          "ad": "Uçların dâhil olup olmadığını karıştırmak",
+          "neden": "Dâhil olmayan bir uç alınmış ya da alınabilen bir değer dışarıda bırakılmış.",
+          "hatirlatma": "Tam sayılarda $x<4$ ise en büyük değer $3$'tür. Bir değere gerçekten ulaşılıyorsa $\\le$ yazılır."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$-2<x<5$ ise $2x-1$ ifadesi hangi aralıktadır?",
+          "secenekler": [
+            {
+              "metin": "$-5<2x-1<10$",
+              "yanilgi": "uc-secimi"
+            },
+            {
+              "metin": "$-5<2x-1<9$"
+            },
+            {
+              "metin": "$-4<2x-1<10$",
+              "yanilgi": "uc-secimi"
+            },
+            {
+              "metin": "$-3<2x-1<4$",
+              "yanilgi": "uc-secimi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$2$ ile çarparız: $-4<2x<10$.",
+            "$1$ çıkarırız: $-5<2x-1<9$."
+          ]
+        },
+        {
+          "soru": "$-3<x<4$ ise $-2x$ ifadesi hangi aralıktadır?",
+          "secenekler": [
+            {
+              "metin": "$-8<-2x<6$"
+            },
+            {
+              "metin": "$-6<-2x<8$",
+              "yanilgi": "negatif-carpma"
+            },
+            {
+              "metin": "$6<-2x<-8$",
+              "yanilgi": "negatif-carpma"
+            },
+            {
+              "metin": "$-4<-2x<3$",
+              "yanilgi": "uc-secimi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$-2$ ile çarpınca yön değişir: $6>-2x>-8$.",
+            "Küçükten büyüğe yazarız: $-8<-2x<6$."
+          ]
+        },
+        {
+          "soru": "$1<x<4$ ve $2<y<7$ ise $x-y$ ifadesinin en geniş aralığı hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$-1<x-y<-3$",
+              "yanilgi": "taraf-cikarma"
+            },
+            {
+              "metin": "$-3<x-y<-1$",
+              "yanilgi": "taraf-cikarma"
+            },
+            {
+              "metin": "$3<x-y<11$",
+              "yanilgi": "uc-secimi"
+            },
+            {
+              "metin": "$-6<x-y<2$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$y$'yi $-1$ ile çarparız: $-7<-y<-2$.",
+            "Taraf tarafa toplarız: $1-7<x-y<4-2$, yani $-6<x-y<2$."
+          ]
+        },
+        {
+          "soru": "$-3<x<2$ ise $x^2$ hangi aralıktadır?",
+          "secenekler": [
+            {
+              "metin": "$4<x^2<9$",
+              "yanilgi": "kare-alma"
+            },
+            {
+              "metin": "$0<x^2<9$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$0\\le x^2<9$"
+            },
+            {
+              "metin": "$0\\le x^2<4$",
+              "yanilgi": "uc-secimi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Aralık $0$'ı içerir, bu yüzden $x^2$ en az $0$ olur ve $x=0$ için buna ulaşır.",
+            "Mutlak değerce büyük uç $-3$'tür: $x^2<9$."
+          ]
+        },
+        {
+          "soru": "$-2\\le x\\le3$ ve $1\\le y\\le4$ ise $x\\cdot y$ en çok kaç olur?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "uc-secimi"
+            },
+            {
+              "metin": "$12$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "uc-secimi"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "negatif-carpma"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Uç çarpımları: $-2\\cdot1=-2$, $-2\\cdot4=-8$, $3\\cdot1=3$, $3\\cdot4=12$.",
+            "En büyüğü $12$'dir."
+          ]
+        },
+        {
+          "soru": "$x$ ve $y$ tam sayı, $-3<x<4$ ve $-2<y<5$ ise $x+y$ en çok kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "sinir-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$x$ en çok $3$, $y$ en çok $4$ olabilir.",
+            "$3+4=7$."
+          ]
+        },
+        {
+          "soru": "$x$ bir gerçek sayı ve $-4\\le x<3$ ise $x^2$ kaç farklı tam sayı değeri alabilir?",
+          "secenekler": [
+            {
+              "metin": "$16$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "kare-alma"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "uc-secimi"
+            },
+            {
+              "metin": "$17$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Aralık $0$'ı içerir ve $-4$ dâhildir: $0\\le x^2\\le16$.",
+            "$0$'dan $16$'ya kadar $17$ tam sayı vardır."
+          ]
+        },
+        {
+          "soru": "$a<b<0$ ise aşağıdakilerden hangisi her zaman doğrudur?",
+          "secenekler": [
+            {
+              "metin": "$-a<-b$",
+              "yanilgi": "negatif-carpma"
+            },
+            {
+              "metin": "$\\dfrac{1}{a}<\\dfrac{1}{b}$",
+              "yanilgi": "negatif-carpma"
+            },
+            {
+              "metin": "$a^2>b^2$"
+            },
+            {
+              "metin": "$a\\cdot b<0$",
+              "yanilgi": "negatif-carpma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$a$, $0$'a daha uzaktır; karesi daha büyüktür: örneğin $-3<-2$ ve $9>4$.",
+            "$-1$ ile çarpınca yön değişir ($-a>-b$); iki negatifin çarpımı pozitiftir; $\\frac{1}{-3}>\\frac{1}{-2}$ olduğundan üçüncü de yanlıştır."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "mutlak-deger-tanimi",
+      "ad": "Mutlak değerin anlamı ve özellikleri",
+      "onkosullar": [
+        "tam-sayilar-toplama-cikarma",
+        "basit-esitsizlikler"
+      ],
+      "ozet": "$|x|$, $x$'in sayı doğrusunda sıfıra uzaklığıdır; hiçbir zaman negatif olmaz.\n$x\\ge0$ ise $|x|=x$, $x<0$ ise $|x|=-x$ (yani pozitif olan hâli) yazılır.\n$|a-b|$, $a$ ile $b$ arasındaki uzaklıktır ve $|a-b|=|b-a|$ olur.",
+      "anlatim": [
+        {
+          "baslik": "Uzaklık olarak mutlak değer",
+          "metin": "Mutlak değer bir sayının sıfıra uzaklığıdır. Uzaklık negatif olamayacağı için sonuç $0$ ya da pozitiftir.",
+          "ornek": "$|-7|=7$, $|3|=3$, $|0|=0$."
+        },
+        {
+          "baslik": "Mutlak değerin içi bir işlemse",
+          "metin": "Önce içerideki işlemi bitiririz, sonra mutlak değeri alırız. Terimlerin mutlak değerini ayrı ayrı alıp toplamak genellikle yanlış sonuç verir.",
+          "ornek": "$|3-8|=|-5|=5$; oysa $|3|+|8|=11$."
+        },
+        {
+          "baslik": "Harfli ifadeyi dışarı çıkarma",
+          "metin": "İçerisi pozitifse aynen, negatifse $-1$ ile çarpılarak çıkar. $-x$ ifadesi negatif demek değildir: $x<0$ ise $-x$ pozitiftir.",
+          "ornek": "$2<x<5$ ise $|x-5|=-(x-5)=5-x$."
+        },
+        {
+          "baslik": "En küçük değer ve sıfır toplam",
+          "metin": "Mutlak değer en az $0$ olabilir. İki mutlak değerin toplamı $0$ ise ikisi de $0$'dır.",
+          "ornek": "$|x-4|+6$ en az $6$ olur; $|x-3|+|y+2|=0$ ise $x=3$ ve $y=-2$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$|2-9|-|-3|$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "$|2-9|=|-7|=7$ ve $|-3|=3$.",
+            "$7-3=4$."
+          ],
+          "cevap": "$4$"
+        },
+        {
+          "soru": "$x<-1$ ise $|x+1|$ ifadesinin eşiti nedir?",
+          "adimlar": [
+            "$x+1$ negatiftir.",
+            "$|x+1|=-(x+1)=-x-1$."
+          ],
+          "cevap": "$-x-1$"
+        },
+        {
+          "soru": "$10-|x+2|$ ifadesinin en büyük değeri kaçtır?",
+          "adimlar": [
+            "$|x+2|$ en az $0$ olur.",
+            "$10-0=10$."
+          ],
+          "cevap": "$10$"
+        }
+      ],
+      "ipuclari": [
+        "Mutlak değerin içi pozitif mi negatif mi? Önce buna karar ver.",
+        "İçerisi negatifse ifadeyi $-1$ ile çarparak çıkar. Mutlak değerin kendisi en az $0$'dır."
+      ],
+      "yanilgilar": [
+        {
+          "id": "isaret-kaldi",
+          "ad": "Mutlak değerden negatif sonuç çıkarmak",
+          "neden": "İçerideki eksi işareti aynen dışarı taşınmış.",
+          "hatirlatma": "$|-5|=5$: mutlak değerin sonucu negatif olamaz."
+        },
+        {
+          "id": "icini-ayri-alma",
+          "ad": "İçerideki terimleri ayrı ayrı mutlak değere almak",
+          "neden": "İşlem bitirilmeden mutlak değer uygulanmış ya da uzaklıkta işaret hatası yapılmış.",
+          "hatirlatma": "Önce içerideki işlemi bitir; $a$ ile $b$ arasındaki uzaklık $|a-b|$'dir."
+        },
+        {
+          "id": "islem-isareti",
+          "ad": "Mutlak değerin önündeki işareti atlamak",
+          "neden": "Çıkarılması gereken terim toplanmış.",
+          "hatirlatma": "$-|-2|=-2$: önündeki eksi, mutlak değer alındıktan sonra da durur."
+        },
+        {
+          "id": "degisken-isareti",
+          "ad": "Harfli ifadeyi yanlış işaretle çıkarmak",
+          "neden": "İçerinin işareti incelenmeden ifade aynen yazılmış.",
+          "hatirlatma": "İçerisi negatifse $|A|=-A$ yazılır; örnek bir sayı deneyerek kontrol et."
+        },
+        {
+          "id": "sifir-toplam",
+          "ad": "Sıfır toplam koşulunu yanlış kullanmak",
+          "neden": "İçerideki ifadeyi sıfır yapan değerin işareti karışmış.",
+          "hatirlatma": "$|x-3|=0$ ise $x=3$, $|y+2|=0$ ise $y=-2$."
+        },
+        {
+          "id": "en-kucuk",
+          "ad": "En küçük değeri yanlış yerde aramak",
+          "neden": "Mutlak değerin en az $0$ olabileceği kullanılmamış.",
+          "hatirlatma": "İfadeyi en küçük yapmak için mutlak değeri $0$ al."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$|-7|+|3|-|-2|$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-2$",
+              "yanilgi": "isaret-kaldi"
+            },
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "islem-isareti"
+            },
+            {
+              "metin": "$-6$",
+              "yanilgi": "isaret-kaldi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$|-7|=7$, $|3|=3$, $|-2|=2$.",
+            "$7+3-2=8$."
+          ]
+        },
+        {
+          "soru": "$|3-8|$ ifadesinin değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$-5$",
+              "yanilgi": "isaret-kaldi"
+            },
+            {
+              "metin": "$11$",
+              "yanilgi": "icini-ayri-alma"
+            },
+            {
+              "metin": "$-11$",
+              "yanilgi": "icini-ayri-alma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Önce içerisi: $3-8=-5$.",
+            "$|-5|=5$."
+          ]
+        },
+        {
+          "soru": "$x<0$ ise $|x|+|-x|+x$ ifadesinin eşiti hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$x$",
+              "yanilgi": "degisken-isareti"
+            },
+            {
+              "metin": "$3x$",
+              "yanilgi": "degisken-isareti"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "degisken-isareti"
+            },
+            {
+              "metin": "$-x$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$x<0$ iken $|x|=-x$ ve $|-x|=-x$ olur.",
+            "$-x-x+x=-x$ (örneğin $x=-2$ için $2+2-2=2$)."
+          ]
+        },
+        {
+          "soru": "$2<x<5$ ise $|x-2|+|x-5|$ ifadesinin eşiti hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$2x-7$",
+              "yanilgi": "degisken-isareti"
+            },
+            {
+              "metin": "$-3$",
+              "yanilgi": "isaret-kaldi"
+            },
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$7-2x$",
+              "yanilgi": "degisken-isareti"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$x-2>0$ olduğundan $|x-2|=x-2$; $x-5<0$ olduğundan $|x-5|=5-x$.",
+            "$x-2+5-x=3$."
+          ]
+        },
+        {
+          "soru": "$a<b<0$ ise $|a-b|+|a|$ ifadesinin eşiti hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$2a-b$",
+              "yanilgi": "degisken-isareti"
+            },
+            {
+              "metin": "$b-2a$"
+            },
+            {
+              "metin": "$-b$",
+              "yanilgi": "degisken-isareti"
+            },
+            {
+              "metin": "$b$",
+              "yanilgi": "degisken-isareti"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$a-b<0$ olduğundan $|a-b|=b-a$; $a<0$ olduğundan $|a|=-a$.",
+            "$b-a-a=b-2a$."
+          ]
+        },
+        {
+          "soru": "$|x-3|+|y+2|=0$ ise $x+y$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$1$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "sifir-toplam"
+            },
+            {
+              "metin": "$-1$",
+              "yanilgi": "sifir-toplam"
+            },
+            {
+              "metin": "$-5$",
+              "yanilgi": "sifir-toplam"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Toplamın $0$ olması için iki mutlak değer de $0$ olmalıdır: $x=3$, $y=-2$.",
+            "$3+(-2)=1$."
+          ]
+        },
+        {
+          "soru": "Sayı doğrusunda $-3$ ile $5$ arasındaki uzaklık kaç birimdir?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "icini-ayri-alma"
+            },
+            {
+              "metin": "$-8$",
+              "yanilgi": "isaret-kaldi"
+            },
+            {
+              "metin": "$-2$",
+              "yanilgi": "icini-ayri-alma"
+            },
+            {
+              "metin": "$8$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Uzaklık $|-3-5|$ ile bulunur.",
+            "$|-8|=8$."
+          ]
+        },
+        {
+          "soru": "$|x-4|+6$ ifadesinin alabileceği en küçük değer kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "en-kucuk"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "en-kucuk"
+            },
+            {
+              "metin": "$6$"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "en-kucuk"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$|x-4|$ en az $0$ olur ($x=4$ için).",
+            "$0+6=6$."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "mutlak-deger",
+          "zorluk": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mutlak-degerli-denklemler",
+      "ad": "Mutlak değerli denklem ve eşitsizlikler",
+      "onkosullar": [
+        "mutlak-deger-tanimi",
+        "birinci-dereceden-denklemler"
+      ],
+      "ozet": "$|A|=c$ denkleminde $c>0$ ise $A=c$ ve $A=-c$ çözülür; $c=0$ ise tek denklem kalır; $c<0$ ise çözüm yoktur.\n$|A|<c$ ise $-c<A<c$ (tek aralık); $|A|>c$ ise $A<-c$ veya $A>c$ (iki ayrı bölge) olur.\n$|A|=|B|$ ise $A=B$ veya $A=-B$ olur.",
+      "anlatim": [
+        {
+          "baslik": "Mutlak değerli denklem",
+          "metin": "Sıfıra uzaklığı $c$ olan iki sayı vardır: $c$ ve $-c$. Bu yüzden iki ayrı denklem yazarız.",
+          "ornek": "$|x-3|=5$ ise $x-3=5$ veya $x-3=-5$; $x=8$ veya $x=-2$."
+        },
+        {
+          "baslik": "Sağ tarafın işareti",
+          "metin": "Mutlak değer negatif olamaz. Sağ taraf negatifse çözüm yoktur, $0$ ise tek çözüm vardır.",
+          "ornek": "$|x+2|=-3$ çözümsüzdür; $|x+2|=0$ için $x=-2$."
+        },
+        {
+          "baslik": "Küçüktür eşitsizliği",
+          "metin": "Sıfıra uzaklığı $c$'den küçük olan sayılar $-c$ ile $c$ arasındadır: tek aralık.",
+          "ornek": "$|x-1|<4$ ise $-4<x-1<4$, yani $-3<x<5$."
+        },
+        {
+          "baslik": "Büyüktür eşitsizliği",
+          "metin": "Sıfıra uzaklığı $c$'den büyük olanlar iki yandadır; \"veya\" ile yazılır.",
+          "ornek": "$|x+3|\\ge2$ ise $x+3\\le-2$ veya $x+3\\ge2$, yani $x\\le-5$ veya $x\\ge-1$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$|2x-3|=9$ denklemini çözelim.",
+          "adimlar": [
+            "$2x-3=9$ ise $x=6$.",
+            "$2x-3=-9$ ise $x=-3$."
+          ],
+          "cevap": "$6$ ve $-3$"
+        },
+        {
+          "soru": "$|x-5|\\le2$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+          "adimlar": [
+            "$-2\\le x-5\\le2$, $3\\le x\\le7$.",
+            "$3,4,5,6,7$: $5$ tane."
+          ],
+          "cevap": "$5$"
+        },
+        {
+          "soru": "$|x|=|x-6|$ denklemini çözelim.",
+          "adimlar": [
+            "$x=x-6$ olamaz.",
+            "$x=-(x-6)$ ise $2x=6$, $x=3$."
+          ],
+          "cevap": "$3$"
+        }
+      ],
+      "ipuclari": [
+        "$|A|=c$ için iki denklem yaz; önce $c$'nin negatif olmadığına bak.",
+        "Küçüktür işareti tek aralık, büyüktür işareti iki ayrı bölge verir."
+      ],
+      "yanilgilar": [
+        {
+          "id": "tek-cozum",
+          "ad": "Yalnız pozitif durumu çözmek",
+          "neden": "$A=-c$ denklemi yazılmamış ya da negatif çözümler sayılmamış.",
+          "hatirlatma": "Sıfıra uzaklığı $c$ olan iki sayı vardır; ikisini de çöz."
+        },
+        {
+          "id": "isaret-hatasi",
+          "ad": "İkinci denklemde işareti yanlış almak",
+          "neden": "Eksi yalnız bir terime uygulanmış ya da çözümün işareti ters yazılmış.",
+          "hatirlatma": "$A=-c$ yazarken $A$'yı aynen bırak, yalnız sağ tarafın işaretini değiştir."
+        },
+        {
+          "id": "negatif-sonuc",
+          "ad": "Mutlak değeri negatif bir sayıya eşit saymak",
+          "neden": "Sağ tarafın negatif olduğu görülmemiş.",
+          "hatirlatma": "$|A|$ negatif olamaz; sağ taraf negatifse çözüm yoktur."
+        },
+        {
+          "id": "aralik-karisti",
+          "ad": "Küçüktür ile büyüktür biçimlerini karıştırmak",
+          "neden": "İki bölge yerine tek aralık (ya da tersi) yazılmış.",
+          "hatirlatma": "$|A|<c$ tek aralık; $|A|>c$ iki ayrı bölgedir."
+        },
+        {
+          "id": "sinir-hatasi",
+          "ad": "Uçları yanlış saymak",
+          "neden": "Dâhil olmayan uçlar sayılmış ya da dâhil olanlar atılmış.",
+          "hatirlatma": "$<$ uçları dışarıda bırakır, $\\le$ içeri alır."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$|x-3|=5$ denkleminin çözüm kümesi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$\\{8\\}$",
+              "yanilgi": "tek-cozum"
+            },
+            {
+              "metin": "$\\{-2,\\ 8\\}$"
+            },
+            {
+              "metin": "$\\{2,\\ 8\\}$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$\\{-8,\\ 2\\}$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$x-3=5$ ise $x=8$.",
+            "$x-3=-5$ ise $x=-2$."
+          ]
+        },
+        {
+          "soru": "$|2x+1|=7$ denklemini sağlayan $x$ değerlerinin toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-1$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "tek-cozum"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$2x+1=7$ ise $x=3$; $2x+1=-7$ ise $x=-4$.",
+            "$3+(-4)=-1$."
+          ]
+        },
+        {
+          "soru": "$|x+2|=-3$ denkleminin kaç çözümü vardır?",
+          "secenekler": [
+            {
+              "metin": "$1$",
+              "yanilgi": "negatif-sonuc"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "negatif-sonuc"
+            },
+            {
+              "metin": "Sonsuz çoklukta",
+              "yanilgi": "negatif-sonuc"
+            },
+            {
+              "metin": "$0$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Mutlak değer en az $0$'dır, $-3$'e eşit olamaz.",
+            "Çözüm yoktur; çözüm sayısı $0$'dır."
+          ]
+        },
+        {
+          "soru": "$|x-1|<4$ eşitsizliğini sağlayan kaç tane $x$ tam sayısı vardır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "tek-cozum"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$7$"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "sinir-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$-4<x-1<4$, yani $-3<x<5$.",
+            "Tam sayılar $-2,-1,0,1,2,3,4$; $7$ tane."
+          ]
+        },
+        {
+          "soru": "$|x+3|\\ge2$ eşitsizliğinin çözümü hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$-5\\le x\\le-1$",
+              "yanilgi": "aralik-karisti"
+            },
+            {
+              "metin": "$x\\le-5$ veya $x\\ge-1$"
+            },
+            {
+              "metin": "$x\\ge-1$",
+              "yanilgi": "tek-cozum"
+            },
+            {
+              "metin": "$x\\le1$ veya $x\\ge5$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$x+3\\le-2$ veya $x+3\\ge2$.",
+            "$x\\le-5$ veya $x\\ge-1$."
+          ]
+        },
+        {
+          "soru": "$|x-2|=|x+4|$ denklemini sağlayan $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-1$"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$-3$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$x-2=x+4$ olamaz. Öteki durum: $x-2=-(x+4)$.",
+            "$2x=-2$, $x=-1$ ($|-3|=|3|$ sağlanır)."
+          ]
+        },
+        {
+          "soru": "$|3-x|\\le1$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "tek-cozum"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "sinir-hatasi"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "tek-cozum"
+            },
+            {
+              "metin": "$9$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$-1\\le3-x\\le1$, yani $2\\le x\\le4$.",
+            "$2+3+4=9$."
+          ]
+        },
+        {
+          "soru": "$\\big||x|-2\\big|=3$ denkleminin kaç farklı gerçek kökü vardır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "negatif-sonuc"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "negatif-sonuc"
+            },
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "tek-cozum"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$|x|-2=3$ ise $|x|=5$, $x=\\pm5$.",
+            "$|x|-2=-3$ ise $|x|=-1$ olur; bu olamaz. Toplam $2$ kök."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "mutlak-deger",
+          "zorluk": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uslu-sayilarda-islemler",
+      "ad": "Üslü sayılarda işlemler",
+      "onkosullar": [
+        "us-alma",
+        "kesirlerde-carpma-bolme"
+      ],
+      "ozet": "Tabanlar aynıysa: $a^m\\cdot a^n=a^{m+n}$, $a^m:a^n=a^{m-n}$, $(a^m)^n=a^{m\\cdot n}$.\n$a\\neq0$ için $a^0=1$ ve $a^{-n}=\\frac{1}{a^n}$; kesirde $\\left(\\frac{a}{b}\\right)^{-n}=\\left(\\frac{b}{a}\\right)^n$.\nToplamada üsler toplanmaz: $3^5+3^5+3^5=3\\cdot3^5=3^6$.",
+      "anlatim": [
+        {
+          "baslik": "Çarpma ve bölme",
+          "metin": "Aynı tabanlı sayılar çarpılırken üsler toplanır, bölünürken çıkarılır; taban değişmez. Tabanlar farklıysa önce aynı tabana çeviririz.",
+          "ornek": "$4^3\\cdot8^2=(2^2)^3\\cdot(2^3)^2=2^6\\cdot2^6=2^{12}$."
+        },
+        {
+          "baslik": "Üssün üssü",
+          "metin": "Üslü bir sayının kuvveti alınırken üsler çarpılır.",
+          "ornek": "$(3^2)^3=3^2\\cdot3^2\\cdot3^2=3^6$."
+        },
+        {
+          "baslik": "Sıfır ve negatif üs",
+          "metin": "Sıfırdan farklı her sayının sıfırıncı kuvveti $1$'dir. Negatif üs sayıyı negatif yapmaz, ters çevirir.",
+          "ornek": "$2^{-3}=\\frac{1}{2^3}=\\frac{1}{8}$ ve $\\left(\\frac{2}{3}\\right)^{-2}=\\left(\\frac{3}{2}\\right)^2=\\frac{9}{4}$."
+        },
+        {
+          "baslik": "Toplama ve çıkarma",
+          "metin": "Üs kuralları yalnız çarpma ve bölme içindir. Toplamada ortak çarpan paranteze alınır.",
+          "ornek": "$2^{10}-2^9=2^9\\cdot(2-1)=2^9$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\dfrac{5^7\\cdot5^{-2}}{5^3}$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "Pay: $5^{7-2}=5^5$.",
+            "$5^{5-3}=5^2=25$."
+          ],
+          "cevap": "$25$"
+        },
+        {
+          "soru": "$9^4\\cdot3^{-5}$ işlemini $3$'ün kuvveti olarak yazalım.",
+          "adimlar": [
+            "$9^4=(3^2)^4=3^8$.",
+            "$3^{8-5}=3^3$."
+          ],
+          "cevap": "$3^3$"
+        },
+        {
+          "soru": "$2^6+2^6$ toplamını $2$'nin kuvveti olarak yazalım.",
+          "adimlar": [
+            "$2\\cdot2^6$.",
+            "$2^{1+6}=2^7$."
+          ],
+          "cevap": "$2^7$"
+        }
+      ],
+      "ipuclari": [
+        "Bütün sayıları aynı tabanda yaz; sonra çarpma mı, bölme mi, üssün üssü mü olduğuna bak.",
+        "Çarpmada üsler toplanır, bölmede çıkarılır, üssün üssünde çarpılır. Toplamada ise ortak paranteze al."
+      ],
+      "yanilgilar": [
+        {
+          "id": "usler-carpildi",
+          "ad": "Çarpmada üsleri çarpmak",
+          "neden": "$a^m\\cdot a^n$ ile $(a^m)^n$ karıştırılmış.",
+          "hatirlatma": "Aynı tabanlı çarpmada üsler toplanır."
+        },
+        {
+          "id": "us-ussu-toplandi",
+          "ad": "Üssün üssünde üsleri toplamak",
+          "neden": "$(a^m)^n$ ile $a^m\\cdot a^n$ karıştırılmış.",
+          "hatirlatma": "$(a^m)^n=a^{m\\cdot n}$."
+        },
+        {
+          "id": "bolmede-toplandi",
+          "ad": "Bölmede üsleri toplamak",
+          "neden": "Paydadaki üs çıkarılacağına eklenmiş.",
+          "hatirlatma": "$a^m:a^n=a^{m-n}$."
+        },
+        {
+          "id": "taban-carpildi",
+          "ad": "Çarpmada tabanları da çarpmak",
+          "neden": "Aynı tabanlı sayılarda taban değiştirilmiş.",
+          "hatirlatma": "Taban aynı kalır, yalnız üsler toplanır."
+        },
+        {
+          "id": "taban-esitlenmedi",
+          "ad": "Tabanları eşitlemeden üslerle işlem yapmak",
+          "neden": "Farklı tabanlı sayıların üsleri doğrudan toplanmış.",
+          "hatirlatma": "Önce hepsini aynı tabanda yaz: $4=2^2$, $8=2^3$."
+        },
+        {
+          "id": "negatif-us",
+          "ad": "Negatif üssü eksi işareti sanmak",
+          "neden": "Sayı ters çevrilecek yerde işareti değiştirilmiş ya da hiç çevrilmemiş.",
+          "hatirlatma": "$a^{-n}=\\frac{1}{a^n}$: negatif üs ters çevirir, işareti değiştirmez."
+        },
+        {
+          "id": "sifir-us",
+          "ad": "Sıfırıncı kuvveti $0$ almak",
+          "neden": "$a^0=1$ kuralı unutulmuş.",
+          "hatirlatma": "Sıfırdan farklı her sayının sıfırıncı kuvveti $1$'dir."
+        },
+        {
+          "id": "toplamda-us",
+          "ad": "Toplamada ya da çıkarmada üs kuralı kullanmak",
+          "neden": "Terimler çarpılıyormuş gibi üsler işleme sokulmuş.",
+          "hatirlatma": "Toplamada ortak çarpanı paranteze al: $3^5+3^5+3^5=3\\cdot3^5$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$2^3\\cdot2^4$ işleminin sonucu hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$2^{12}$",
+              "yanilgi": "usler-carpildi"
+            },
+            {
+              "metin": "$2^{7}$"
+            },
+            {
+              "metin": "$4^{7}$",
+              "yanilgi": "taban-carpildi"
+            },
+            {
+              "metin": "$4^{12}$",
+              "yanilgi": "taban-carpildi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Tabanlar aynı: üsler toplanır.",
+            "$2^{3+4}=2^7$."
+          ]
+        },
+        {
+          "soru": "$2^{-3}$ sayısının değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{1}{8}$"
+            },
+            {
+              "metin": "$-8$",
+              "yanilgi": "negatif-us"
+            },
+            {
+              "metin": "$-6$",
+              "yanilgi": "negatif-us"
+            },
+            {
+              "metin": "$-\\dfrac{1}{8}$",
+              "yanilgi": "negatif-us"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Negatif üs ters çevirir: $2^{-3}=\\frac{1}{2^3}$.",
+            "$\\frac{1}{8}$."
+          ]
+        },
+        {
+          "soru": "$5^0+(-5)^0-5^1$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-5$",
+              "yanilgi": "sifir-us"
+            },
+            {
+              "metin": "$-4$",
+              "yanilgi": "sifir-us"
+            },
+            {
+              "metin": "$-6$",
+              "yanilgi": "sifir-us"
+            },
+            {
+              "metin": "$-3$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$5^0=1$ ve $(-5)^0=1$.",
+            "$1+1-5=-3$."
+          ]
+        },
+        {
+          "soru": "$\\left(3^2\\right)^3:3^4$ işleminin sonucu hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$3$",
+              "yanilgi": "us-ussu-toplandi"
+            },
+            {
+              "metin": "$3^{10}$",
+              "yanilgi": "bolmede-toplandi"
+            },
+            {
+              "metin": "$3^{2}$"
+            },
+            {
+              "metin": "$3^{9}$",
+              "yanilgi": "us-ussu-toplandi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$(3^2)^3=3^6$.",
+            "$3^6:3^4=3^2$."
+          ]
+        },
+        {
+          "soru": "$\\left(\\dfrac{2}{3}\\right)^{-2}$ sayısının değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{4}{9}$",
+              "yanilgi": "negatif-us"
+            },
+            {
+              "metin": "$\\dfrac{9}{4}$"
+            },
+            {
+              "metin": "$-\\dfrac{4}{9}$",
+              "yanilgi": "negatif-us"
+            },
+            {
+              "metin": "$-\\dfrac{9}{4}$",
+              "yanilgi": "negatif-us"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Kesri ters çeviririz: $\\left(\\frac{3}{2}\\right)^2$.",
+            "$\\frac{9}{4}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{4^3\\cdot8^2}{2^5}$ işleminin sonucu hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$2^{7}$"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "taban-esitlenmedi"
+            },
+            {
+              "metin": "$2^{17}$",
+              "yanilgi": "bolmede-toplandi"
+            },
+            {
+              "metin": "$2^{31}$",
+              "yanilgi": "usler-carpildi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$4^3=2^6$ ve $8^2=2^6$; pay $2^{12}$ olur.",
+            "$2^{12-5}=2^7$."
+          ]
+        },
+        {
+          "soru": "$3^5+3^5+3^5$ toplamı hangisine eşittir?",
+          "secenekler": [
+            {
+              "metin": "$3^{15}$",
+              "yanilgi": "toplamda-us"
+            },
+            {
+              "metin": "$9^{5}$",
+              "yanilgi": "toplamda-us"
+            },
+            {
+              "metin": "$9^{15}$",
+              "yanilgi": "toplamda-us"
+            },
+            {
+              "metin": "$3^{6}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Aynı terimden üç tane var: $3\\cdot3^5$.",
+            "$3^{1+5}=3^6$."
+          ]
+        },
+        {
+          "soru": "$2^{10}-2^9$ işleminin sonucu hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "toplamda-us"
+            },
+            {
+              "metin": "$2^{19}$",
+              "yanilgi": "toplamda-us"
+            },
+            {
+              "metin": "$2^{9}$"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "toplamda-us"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Ortak paranteze alırız: $2^9\\cdot(2-1)$.",
+            "$2^9$."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "uslu-islem",
+          "zorluk": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uslu-denklemler",
+      "ad": "Üslü denklemler ve basamak sayısı",
+      "onkosullar": [
+        "uslu-sayilarda-islemler",
+        "birinci-dereceden-denklemler"
+      ],
+      "ozet": "$a\\neq-1,0,1$ iken $a^x=a^y$ ise $x=y$ olur; bu yüzden önce tabanlar eşitlenir.\nÜsler aynı ve çiftse taban hem pozitif hem negatif olabilir: $x^4=16$ ise $x=2$ veya $x=-2$.\n$a^{x+2}=a^x\\cdot a^2$ ve $a^{2x}=(a^x)^2$ yazımı, bilinen $a^x$ değerini kullanmayı sağlar.",
+      "anlatim": [
+        {
+          "baslik": "Tabanları eşitleme",
+          "metin": "İki tarafı aynı tabanda yazar, sonra üsleri eşitleriz. Üs bir ifadeyse parantezle çarparız.",
+          "ornek": "$4^{x-1}=8$ ise $2^{2(x-1)}=2^3$, $2x-2=3$, $x=\\frac{5}{2}$."
+        },
+        {
+          "baslik": "Bilinen kuvveti kullanma",
+          "metin": "$2^x$ biliniyorsa $2^{x+2}$ için üsteki toplamı çarpmaya çeviririz; üsteki çarpımı ise kuvvete.",
+          "ornek": "$2^x=3$ ise $2^{x+2}=3\\cdot4=12$ ve $4^x=(2^x)^2=9$."
+        },
+        {
+          "baslik": "Çift kuvvet ve iki kök",
+          "metin": "Çift kuvveti aynı olan iki sayı vardır: biri diğerinin ters işaretlisi. Tek kuvvette ise tek kök vardır.",
+          "ornek": "$(x-1)^4=16$ ise $x-1=2$ veya $x-1=-2$; $x=3$ veya $x=-1$."
+        },
+        {
+          "baslik": "Basamak sayısı",
+          "metin": "$2$ ve $5$'leri eşleştirip $10$'un kuvvetini ayırırız. Basamak sayısı, kalan sayının basamak sayısı ile sıfır sayısının toplamıdır.",
+          "ornek": "$2^8\\cdot5^6=2^2\\cdot10^6=4\\cdot10^6$: $7$ basamaklı."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$3^{2x-1}=27$ ise $x$ kaçtır?",
+          "adimlar": [
+            "$27=3^3$, $2x-1=3$.",
+            "$x=2$."
+          ],
+          "cevap": "$2$"
+        },
+        {
+          "soru": "$5^x=2$ ise $25^x$ kaçtır?",
+          "adimlar": [
+            "$25^x=(5^2)^x=(5^x)^2$.",
+            "$2^2=4$."
+          ],
+          "cevap": "$4$"
+        },
+        {
+          "soru": "$2^x+2^{x+3}=72$ ise $x$ kaçtır?",
+          "adimlar": [
+            "$2^x\\cdot(1+8)=72$.",
+            "$2^x=8$, $x=3$."
+          ],
+          "cevap": "$3$"
+        }
+      ],
+      "ipuclari": [
+        "İki tarafı aynı tabanda yazabiliyor musun? Üssü parantezle çarpmayı unutma.",
+        "$a^{x+n}=a^x\\cdot a^n$ ve $(a^x)^2=a^{2x}$ yazımlarını kullan; çift kuvvette negatif kökü de ara."
+      ],
+      "yanilgilar": [
+        {
+          "id": "taban-esitlenmedi",
+          "ad": "Tabanları eşitlemeden üsleri eşitlemek",
+          "neden": "Farklı tabanlı sayıların üsleri doğrudan karşılaştırılmış.",
+          "hatirlatma": "Üsler ancak tabanlar aynıyken eşitlenir."
+        },
+        {
+          "id": "us-dagitma",
+          "ad": "Üssü yanlış genişletmek",
+          "neden": "Taban değiştirilirken üs parantezle çarpılmamış ya da üsler toplanmış.",
+          "hatirlatma": "$4^{x-1}=2^{2(x-1)}=2^{2x-2}$: üssün tamamı çarpılır."
+        },
+        {
+          "id": "us-esitleme",
+          "ad": "Üsteki sabiti yanlış geçirmek",
+          "neden": "$x+1=5$ eşitliği yanlış çözülmüş.",
+          "hatirlatma": "Üsler eşitlendikten sonra kalan, sıradan bir denklemdir."
+        },
+        {
+          "id": "us-toplam",
+          "ad": "$a^{x+n}$ ifadesini toplam sanmak",
+          "neden": "Üsteki toplama, sonuçta da toplama yapılmış ya da kuvvet yanlış alınmış.",
+          "hatirlatma": "Üsteki toplama, çarpma demektir: $a^{x+n}=a^x\\cdot a^n$. $a^{2x}$ ise $(a^x)^2$'dir."
+        },
+        {
+          "id": "tum-kokler",
+          "ad": "Çift kuvvette negatif kökü unutmak",
+          "neden": "Yalnız pozitif taban düşünülmüş.",
+          "hatirlatma": "$A^4=16$ ise $A=2$ ya da $A=-2$'dir."
+        },
+        {
+          "id": "basamak-sayisi",
+          "ad": "Basamak sayısını yanlış saymak",
+          "neden": "Yalnız sıfırlar sayılmış ya da üsler toplanmış.",
+          "hatirlatma": "Basamak sayısı $=$ sıfır sayısı $+$ baştaki sayının basamak sayısı."
+        },
+        {
+          "id": "istenen-karisti",
+          "ad": "Ara sonucu cevap vermek",
+          "neden": "$2^x$ bulunup $x$ sanılmış ya da çarpan yanlış toplanmış.",
+          "hatirlatma": "$2^x=8$ bulduysan bir adım daha var: $x=3$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$2^{x+1}=32$ ise $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "us-esitleme"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "us-esitleme"
+            },
+            {
+              "metin": "$15$",
+              "yanilgi": "taban-esitlenmedi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$32=2^5$ olduğundan $x+1=5$.",
+            "$x=4$."
+          ]
+        },
+        {
+          "soru": "$9^x=27^2$ ise $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "taban-esitlenmedi"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "taban-esitlenmedi"
+            },
+            {
+              "metin": "$\\dfrac{5}{2}$",
+              "yanilgi": "us-dagitma"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$9^x=3^{2x}$ ve $27^2=3^6$.",
+            "$2x=6$, $x=3$."
+          ]
+        },
+        {
+          "soru": "$4^{x-1}=8$ ise $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "us-dagitma"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "taban-esitlenmedi"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "taban-esitlenmedi"
+            },
+            {
+              "metin": "$\\dfrac{5}{2}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$2^{2(x-1)}=2^3$.",
+            "$2x-2=3$, $x=\\frac{5}{2}$."
+          ]
+        },
+        {
+          "soru": "$2^x=3$ ise $2^{x+2}$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "us-toplam"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "us-toplam"
+            },
+            {
+              "metin": "$12$"
+            },
+            {
+              "metin": "$9$",
+              "yanilgi": "us-toplam"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$2^{x+2}=2^x\\cdot2^2$.",
+            "$3\\cdot4=12$."
+          ]
+        },
+        {
+          "soru": "$3^x=5$ ise $9^x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$15$",
+              "yanilgi": "us-toplam"
+            },
+            {
+              "metin": "$25$"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "us-toplam"
+            },
+            {
+              "metin": "$45$",
+              "yanilgi": "us-toplam"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$9^x=(3^2)^x=(3^x)^2$.",
+            "$5^2=25$."
+          ]
+        },
+        {
+          "soru": "$(x-1)^4=16$ denklemini sağlayan $x$ gerçek sayılarının toplamı kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "tum-kokler"
+            },
+            {
+              "metin": "$-1$",
+              "yanilgi": "tum-kokler"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "taban-esitlenmedi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$x-1=2$ ise $x=3$; $x-1=-2$ ise $x=-1$.",
+            "$3+(-1)=2$."
+          ]
+        },
+        {
+          "soru": "$2^8\\cdot5^6$ sayısı kaç basamaklıdır?",
+          "secenekler": [
+            {
+              "metin": "$6$",
+              "yanilgi": "basamak-sayisi"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "basamak-sayisi"
+            },
+            {
+              "metin": "$14$",
+              "yanilgi": "basamak-sayisi"
+            },
+            {
+              "metin": "$7$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$2^8\\cdot5^6=2^2\\cdot(2\\cdot5)^6=4\\cdot10^6$.",
+            "$4$ ve arkasında $6$ sıfır: $7$ basamak."
+          ]
+        },
+        {
+          "soru": "$2^x+2^{x+1}+2^{x+2}=56$ ise $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$8$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "us-toplam"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$2^x\\cdot(1+2+4)=7\\cdot2^x=56$.",
+            "$2^x=8$, $x=3$."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "uslu-islem",
+          "zorluk": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "koklu-sayilar",
+      "ad": "Köklü sayılar: sadeleştirme ve toplama",
+      "onkosullar": [
+        "uslu-sayilarda-islemler"
+      ],
+      "ozet": "$a\\ge0$ için $\\sqrt{a}$, karesi $a$ olan negatif olmayan sayıdır. $\\sqrt{a^2}=|a|$ olur.\nTam kare çarpan kökten karekökü alınarak çıkar: $\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt{2}$.\nYalnızca kök içleri aynı olan sayılar toplanır; $\\sqrt{a}+\\sqrt{b}$, $\\sqrt{a+b}$ değildir.",
+      "anlatim": [
+        {
+          "baslik": "Karekök nedir?",
+          "metin": "$\\sqrt{a}$, karesi $a$ olan ve negatif olmayan sayıdır. Kök içi negatif olamaz. $\\sqrt{(-5)^2}$ de pozitiftir, çünkü önce kare alınır.",
+          "ornek": "$\\sqrt{(-5)^2}=\\sqrt{25}=5$."
+        },
+        {
+          "baslik": "Kök dışına çıkarma",
+          "metin": "Kök içini, biri en büyük tam kare olan iki çarpana ayırırız. Tam karenin karekökü dışarı çıkar.",
+          "ornek": "$\\sqrt{50}=\\sqrt{25\\cdot2}=5\\sqrt{2}$."
+        },
+        {
+          "baslik": "Toplama ve çıkarma",
+          "metin": "Kök içleri aynı olunca katsayılar toplanır, tıpkı $5x+3x$ gibi. Kök içleri farklıysa önce sadeleştirmeyi deneriz.",
+          "ornek": "$\\sqrt{50}+\\sqrt{18}=5\\sqrt{2}+3\\sqrt{2}=8\\sqrt{2}$."
+        },
+        {
+          "baslik": "Sıralama",
+          "metin": "Kök dışındaki sayının karesi alınarak kök içine sokulur; sonra kök içleri karşılaştırılır.",
+          "ornek": "$2\\sqrt{3}=\\sqrt{12}$ ve $3\\sqrt{2}=\\sqrt{18}$ olduğundan $3\\sqrt{2}$ büyüktür."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\sqrt{48}$ sayısını sadeleştirelim.",
+          "adimlar": [
+            "$48=16\\cdot3$.",
+            "$\\sqrt{48}=4\\sqrt{3}$."
+          ],
+          "cevap": "$4\\sqrt{3}$"
+        },
+        {
+          "soru": "$\\sqrt{27}-\\sqrt{12}$ işleminin sonucu kaçtır?",
+          "adimlar": [
+            "$3\\sqrt{3}-2\\sqrt{3}$.",
+            "$\\sqrt{3}$."
+          ],
+          "cevap": "$\\sqrt{3}$"
+        },
+        {
+          "soru": "$\\sqrt{0{,}25}$ kaçtır?",
+          "adimlar": [
+            "$0{,}25=\\frac{25}{100}$.",
+            "$\\frac{5}{10}=0{,}5$."
+          ],
+          "cevap": "$0{,}5$"
+        }
+      ],
+      "ipuclari": [
+        "Kök içinde en büyük tam kare çarpanı ara ($4,9,16,25,36,\\dots$).",
+        "Kök dışına çarpanın karekökü çıkar. Toplama için kök içleri aynı olmalı."
+      ],
+      "yanilgilar": [
+        {
+          "id": "kare-cikti",
+          "ad": "Tam karenin kendisini dışarı çıkarmak",
+          "neden": "Çarpanın karekökü alınmamış.",
+          "hatirlatma": "$\\sqrt{36\\cdot2}=6\\sqrt{2}$: dışarı $36$ değil $6$ çıkar."
+        },
+        {
+          "id": "kok-toplama",
+          "ad": "Kökleri kök içinde toplamak",
+          "neden": "$\\sqrt{a}+\\sqrt{b}=\\sqrt{a+b}$ sanılmış ya da toplamın kökü parçalanmış.",
+          "hatirlatma": "$\\sqrt{9}+\\sqrt{16}=7$ ama $\\sqrt{9+16}=5$."
+        },
+        {
+          "id": "katsayi-unutuldu",
+          "ad": "Kök dışındaki katsayıyı işleme katmamak",
+          "neden": "Çıkan sayı katsayıyla çarpılmamış ya da toplanmış.",
+          "hatirlatma": "Kökten çıkan sayı, öndeki katsayıyla çarpılır."
+        },
+        {
+          "id": "isaret-hatasi",
+          "ad": "Çıkarma işaretini atlamak",
+          "neden": "Çıkarılması gereken terim toplanmış.",
+          "hatirlatma": "Her terimi önündeki işaretle birlikte al."
+        },
+        {
+          "id": "mutlak-deger",
+          "ad": "$\\sqrt{a^2}$ ifadesini negatif bırakmak",
+          "neden": "Karekökün negatif olamayacağı unutulmuş.",
+          "hatirlatma": "$\\sqrt{a^2}=|a|$: sonuç hiçbir zaman negatif değildir."
+        },
+        {
+          "id": "tanim",
+          "ad": "Kök içi koşulunu yanlış kurmak",
+          "neden": "Kök içinin en az $0$ olması gerektiği kullanılmamış.",
+          "hatirlatma": "Karekökün tanımlı olması için kök içi $\\ge0$ olmalıdır."
+        },
+        {
+          "id": "kok-alinmadi",
+          "ad": "Ondalık sayının karekökünü yanlış almak",
+          "neden": "Kök yarım bırakılmış ya da virgül kaydırılmış.",
+          "hatirlatma": "Ondalığı kesre çevir: $\\sqrt{0{,}09}=\\frac{3}{10}$."
+        },
+        {
+          "id": "icine-alma",
+          "ad": "Katsayıyı kök içine karesiyle almamak",
+          "neden": "Yalnız kök içleri karşılaştırılmış.",
+          "hatirlatma": "$a\\sqrt{b}=\\sqrt{a^2\\cdot b}$: katsayı içeri karesiyle girer."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\sqrt{72}$ sayısının sadeleşmiş biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$36\\sqrt{2}$",
+              "yanilgi": "kare-cikti"
+            },
+            {
+              "metin": "$6\\sqrt{2}$"
+            },
+            {
+              "metin": "$2\\sqrt{6}$",
+              "yanilgi": "kare-cikti"
+            },
+            {
+              "metin": "$9\\sqrt{8}$",
+              "yanilgi": "kare-cikti"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$72=36\\cdot2$.",
+            "$\\sqrt{36}\\cdot\\sqrt{2}=6\\sqrt{2}$."
+          ]
+        },
+        {
+          "soru": "$\\sqrt{50}+\\sqrt{18}-\\sqrt{8}$ işleminin sonucu hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$6\\sqrt{2}$"
+            },
+            {
+              "metin": "$\\sqrt{60}$",
+              "yanilgi": "kok-toplama"
+            },
+            {
+              "metin": "$10\\sqrt{2}$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$30\\sqrt{2}$",
+              "yanilgi": "kare-cikti"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$5\\sqrt{2}+3\\sqrt{2}-2\\sqrt{2}$.",
+            "$(5+3-2)\\sqrt{2}=6\\sqrt{2}$."
+          ]
+        },
+        {
+          "soru": "$\\sqrt{(-5)^2}$ ifadesinin değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$-5$",
+              "yanilgi": "mutlak-deger"
+            },
+            {
+              "metin": "$25$",
+              "yanilgi": "kok-alinmadi"
+            },
+            {
+              "metin": "$-25$",
+              "yanilgi": "mutlak-deger"
+            },
+            {
+              "metin": "$5$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$(-5)^2=25$.",
+            "$\\sqrt{25}=5$."
+          ]
+        },
+        {
+          "soru": "$\\sqrt{2x-6}$ ifadesinin bir gerçek sayı olması için $x$ en az kaç olmalıdır?",
+          "secenekler": [
+            {
+              "metin": "$0$",
+              "yanilgi": "tanim"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "tanim"
+            },
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$-3$",
+              "yanilgi": "tanim"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Kök içi negatif olamaz: $2x-6\\ge0$.",
+            "$x\\ge3$; en küçük değer $3$'tür."
+          ]
+        },
+        {
+          "soru": "$3\\sqrt{12}=a\\sqrt{3}$ ise $a$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2$",
+              "yanilgi": "katsayi-unutuldu"
+            },
+            {
+              "metin": "$6$"
+            },
+            {
+              "metin": "$5$",
+              "yanilgi": "katsayi-unutuldu"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "kare-cikti"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$\\sqrt{12}=2\\sqrt{3}$.",
+            "$3\\cdot2\\sqrt{3}=6\\sqrt{3}$, $a=6$."
+          ]
+        },
+        {
+          "soru": "$\\sqrt{0{,}09}+\\sqrt{0{,}16}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$0{,}7$"
+            },
+            {
+              "metin": "$0{,}5$",
+              "yanilgi": "kok-toplama"
+            },
+            {
+              "metin": "$0{,}25$",
+              "yanilgi": "kok-alinmadi"
+            },
+            {
+              "metin": "$0{,}07$",
+              "yanilgi": "kok-alinmadi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$\\sqrt{\\frac{9}{100}}=0{,}3$ ve $\\sqrt{\\frac{16}{100}}=0{,}4$.",
+            "$0{,}3+0{,}4=0{,}7$."
+          ]
+        },
+        {
+          "soru": "$\\sqrt{9+16}$ ifadesinin değeri kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "kok-toplama"
+            },
+            {
+              "metin": "$25$",
+              "yanilgi": "kok-alinmadi"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "kok-toplama"
+            },
+            {
+              "metin": "$5$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Önce kök içi: $9+16=25$.",
+            "$\\sqrt{25}=5$; $3+4$ yazmak yanlıştır."
+          ]
+        },
+        {
+          "soru": "Aşağıdaki sayılardan hangisi en büyüktür?",
+          "secenekler": [
+            {
+              "metin": "$2\\sqrt{3}$",
+              "yanilgi": "icine-alma"
+            },
+            {
+              "metin": "$\\sqrt{15}$",
+              "yanilgi": "icine-alma"
+            },
+            {
+              "metin": "$3\\sqrt{2}$"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "icine-alma"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Hepsini kök içine alırız: $\\sqrt{18}$, $\\sqrt{12}$, $\\sqrt{15}$, $\\sqrt{16}$.",
+            "En büyüğü $\\sqrt{18}=3\\sqrt{2}$'dir."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "koklu-islem",
+          "zorluk": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "koklu-sayilarda-carpma-eslenik",
+      "ad": "Köklü sayılarda çarpma, bölme ve eşlenik",
+      "onkosullar": [
+        "koklu-sayilar",
+        "paranteze-dagilim"
+      ],
+      "ozet": "$\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{a\\cdot b}$ ve $\\sqrt{a}:\\sqrt{b}=\\sqrt{a:b}$ ($a\\ge0$, $b>0$).\nPaydada tek kök varsa pay ve payda o kökle genişletilir; $\\sqrt{a}-\\sqrt{b}$ varsa eşleniği $\\sqrt{a}+\\sqrt{b}$ ile genişletilir.\n$(\\sqrt{a}-\\sqrt{b})(\\sqrt{a}+\\sqrt{b})=a-b$; $(\\sqrt{a}+\\sqrt{b})^2=a+b+2\\sqrt{ab}$.",
+      "anlatim": [
+        {
+          "baslik": "Çarpma ve bölme",
+          "metin": "Kök dereceleri aynıysa kök içleri çarpılır ya da bölünür. Katsayılar kendi arasında çarpılır.",
+          "ornek": "$\\sqrt{6}\\cdot\\sqrt{24}=\\sqrt{144}=12$."
+        },
+        {
+          "baslik": "Paydayı kökten kurtarma",
+          "metin": "Paydadaki kökle pay ve paydayı çarparız; kesrin değeri değişmez.",
+          "ornek": "$\\frac{6}{\\sqrt{3}}=\\frac{6\\sqrt{3}}{3}=2\\sqrt{3}$."
+        },
+        {
+          "baslik": "Eşlenik",
+          "metin": "Paydada iki terimli köklü ifade varsa ortadaki işareti değiştirip çarparız. Böylece payda iki kare farkı olur ve kök kalmaz.",
+          "ornek": "$\\frac{4}{\\sqrt{5}-1}=\\frac{4(\\sqrt{5}+1)}{5-1}=\\sqrt{5}+1$."
+        },
+        {
+          "baslik": "Kare açılımı ve iç içe kök",
+          "metin": "$(\\sqrt{a}+\\sqrt{b})^2$ açılırken ortadaki $2\\sqrt{ab}$ terimi unutulmaz. Tersinden, $\\sqrt{(a+b)+2\\sqrt{ab}}=\\sqrt{a}+\\sqrt{b}$ olur.",
+          "ornek": "$\\sqrt{7+4\\sqrt{3}}=\\sqrt{7+2\\sqrt{12}}=\\sqrt{4}+\\sqrt{3}=2+\\sqrt{3}$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\dfrac{10}{\\sqrt{5}}$ ifadesini sadeleştirelim.",
+          "adimlar": [
+            "$\\frac{10\\sqrt{5}}{5}$.",
+            "$2\\sqrt{5}$."
+          ],
+          "cevap": "$2\\sqrt{5}$"
+        },
+        {
+          "soru": "$\\dfrac{1}{\\sqrt{2}-1}$ ifadesini sadeleştirelim.",
+          "adimlar": [
+            "Eşlenik $\\sqrt{2}+1$ ile genişletiriz.",
+            "$\\frac{\\sqrt{2}+1}{2-1}=\\sqrt{2}+1$."
+          ],
+          "cevap": "$\\sqrt{2}+1$"
+        },
+        {
+          "soru": "$(\\sqrt{7}-2)(\\sqrt{7}+2)$ çarpımı kaçtır?",
+          "adimlar": [
+            "İki kare farkı: $7-4$.",
+            "$3$."
+          ],
+          "cevap": "$3$"
+        }
+      ],
+      "ipuclari": [
+        "Çarpma ve bölmede kök içlerini tek kök altında birleştir, sonra tam kare ara.",
+        "Paydadaki iki terimli ifadeyi, ortasındaki işareti değiştirilmiş hâliyle (eşleniğiyle) çarp."
+      ],
+      "yanilgilar": [
+        {
+          "id": "kok-alinmadi",
+          "ad": "Çarpımın karekökünü almamak",
+          "neden": "Kök içleri çarpılmış ama sonuç kökten çıkarılmamış.",
+          "hatirlatma": "$\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{ab}$: sonucun karekökü alınır."
+        },
+        {
+          "id": "kok-toplama",
+          "ad": "Çarpma yerine toplama ya da çıkarma yapmak",
+          "neden": "Kök içleri toplanmış ya da çıkarılmış.",
+          "hatirlatma": "Çarpmada kök içleri çarpılır, bölmede bölünür."
+        },
+        {
+          "id": "payda-koklu",
+          "ad": "Paydayı kökten kurtarırken sadeleştirmeyi yanlış yapmak",
+          "neden": "Yalnız pay ya da yalnız payda çarpılmış, ya da son bölme atlanmış.",
+          "hatirlatma": "Pay ve paydayı aynı sayıyla çarp, sonra kalan paydaya böl."
+        },
+        {
+          "id": "eslenik-isareti",
+          "ad": "Eşlenikte işareti yanlış almak",
+          "neden": "Eşlenikle çarpınca payda ya da pay yanlış hesaplanmış.",
+          "hatirlatma": "$(a-b)(a+b)=a^2-b^2$: sonuç kareler farkıdır; paya eşleniğin kendisi yazılır."
+        },
+        {
+          "id": "kare-acma",
+          "ad": "Karede ortadaki terimi unutmak",
+          "neden": "$(a+b)^2=a^2+b^2$ sanılmış.",
+          "hatirlatma": "$(\\sqrt{a}+\\sqrt{b})^2=a+b+2\\sqrt{ab}$."
+        },
+        {
+          "id": "ic-ice-kok",
+          "ad": "İç içe kökte kökü terimlere dağıtmak",
+          "neden": "Toplamın karekökü terim terim alınmış ya da işaret yanlış seçilmiş.",
+          "hatirlatma": "Kök içini tam kare yap: çarpımı ve toplamı uyan iki sayı ara."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\sqrt{6}\\cdot\\sqrt{24}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$144$",
+              "yanilgi": "kok-alinmadi"
+            },
+            {
+              "metin": "$12$"
+            },
+            {
+              "metin": "$\\sqrt{30}$",
+              "yanilgi": "kok-toplama"
+            },
+            {
+              "metin": "$72$",
+              "yanilgi": "kok-alinmadi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$\\sqrt{6\\cdot24}=\\sqrt{144}$.",
+            "$12$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{6}{\\sqrt{3}}$ ifadesinin sadeleşmiş biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$2\\sqrt{3}$"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "payda-koklu"
+            },
+            {
+              "metin": "$6\\sqrt{3}$",
+              "yanilgi": "payda-koklu"
+            },
+            {
+              "metin": "$3\\sqrt{2}$",
+              "yanilgi": "payda-koklu"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Pay ve paydayı $\\sqrt{3}$ ile çarparız: $\\frac{6\\sqrt{3}}{3}$.",
+            "$2\\sqrt{3}$."
+          ]
+        },
+        {
+          "soru": "$\\left(\\sqrt{5}-\\sqrt{2}\\right)\\cdot\\left(\\sqrt{5}+\\sqrt{2}\\right)$ çarpımının sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$7$",
+              "yanilgi": "eslenik-isareti"
+            },
+            {
+              "metin": "$\\sqrt{3}$",
+              "yanilgi": "kok-toplama"
+            },
+            {
+              "metin": "$21$",
+              "yanilgi": "kok-alinmadi"
+            },
+            {
+              "metin": "$3$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "İki kare farkı: $(\\sqrt{5})^2-(\\sqrt{2})^2$.",
+            "$5-2=3$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{4}{\\sqrt{5}-1}$ ifadesinin eşiti hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$\\sqrt{5}-1$",
+              "yanilgi": "eslenik-isareti"
+            },
+            {
+              "metin": "$4\\sqrt{5}+4$",
+              "yanilgi": "payda-koklu"
+            },
+            {
+              "metin": "$\\sqrt{5}+1$"
+            },
+            {
+              "metin": "$2\\sqrt{5}+2$",
+              "yanilgi": "payda-koklu"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Eşlenikle genişletiriz: $\\frac{4(\\sqrt{5}+1)}{(\\sqrt{5}-1)(\\sqrt{5}+1)}=\\frac{4(\\sqrt{5}+1)}{4}$.",
+            "$\\sqrt{5}+1$."
+          ]
+        },
+        {
+          "soru": "$\\left(\\sqrt{3}+\\sqrt{2}\\right)^2$ ifadesinin eşiti hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$5$",
+              "yanilgi": "kare-acma"
+            },
+            {
+              "metin": "$5+2\\sqrt{6}$"
+            },
+            {
+              "metin": "$5+\\sqrt{6}$",
+              "yanilgi": "kare-acma"
+            },
+            {
+              "metin": "$25$",
+              "yanilgi": "kok-alinmadi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$(\\sqrt{3})^2+2\\cdot\\sqrt{3}\\cdot\\sqrt{2}+(\\sqrt{2})^2$.",
+            "$3+2\\sqrt{6}+2=5+2\\sqrt{6}$."
+          ]
+        },
+        {
+          "soru": "$\\sqrt{12}:\\sqrt{3}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "kok-alinmadi"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "kok-toplama"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "kok-toplama"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$\\sqrt{12:3}=\\sqrt{4}$.",
+            "$2$."
+          ]
+        },
+        {
+          "soru": "$\\sqrt{7+4\\sqrt{3}}$ ifadesinin eşiti hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$4+\\sqrt{3}$",
+              "yanilgi": "ic-ice-kok"
+            },
+            {
+              "metin": "$2-\\sqrt{3}$",
+              "yanilgi": "ic-ice-kok"
+            },
+            {
+              "metin": "$\\sqrt{7}+2\\sqrt{3}$",
+              "yanilgi": "ic-ice-kok"
+            },
+            {
+              "metin": "$2+\\sqrt{3}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$4\\sqrt{3}=2\\sqrt{12}$; toplamı $7$, çarpımı $12$ olan sayılar $4$ ve $3$'tür.",
+            "$\\sqrt{4}+\\sqrt{3}=2+\\sqrt{3}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{1}{\\sqrt{3}+\\sqrt{2}}+\\dfrac{1}{\\sqrt{3}-\\sqrt{2}}$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2\\sqrt{2}$",
+              "yanilgi": "eslenik-isareti"
+            },
+            {
+              "metin": "$0$",
+              "yanilgi": "eslenik-isareti"
+            },
+            {
+              "metin": "$2\\sqrt{3}$"
+            },
+            {
+              "metin": "$\\dfrac{2\\sqrt{3}}{5}$",
+              "yanilgi": "payda-koklu"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Paydalar eşlenik; ortak payda $3-2=1$.",
+            "Pay: $(\\sqrt{3}-\\sqrt{2})+(\\sqrt{3}+\\sqrt{2})=2\\sqrt{3}$."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "koklu-islem",
+          "zorluk": [
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ozdeslikler",
+      "ad": "Özdeşlikler: tam kare ve iki kare farkı",
+      "onkosullar": [
+        "us-alma",
+        "paranteze-dagilim",
+        "uslu-sayilarda-islemler"
+      ],
+      "ozet": "Tam kare: $(a+b)^2=a^2+2ab+b^2$ ve $(a-b)^2=a^2-2ab+b^2$.\nİki kare farkı: $a^2-b^2=(a-b)(a+b)$.\nToplam ve çarpım biliniyorsa $a^2+b^2=(a+b)^2-2ab$; fark ve çarpım biliniyorsa $a^2+b^2=(a-b)^2+2ab$.",
+      "anlatim": [
+        {
+          "baslik": "Tam kare özdeşliği",
+          "metin": "$(a+b)^2$, $(a+b)(a+b)$ demektir. Dağıtınca $ab$ terimi iki kez gelir; bu yüzden ortada $2ab$ vardır.",
+          "ornek": "$(x+3)^2=x^2+6x+9$."
+        },
+        {
+          "baslik": "Farkın karesi",
+          "metin": "Ortadaki terimin işareti eksi olur, son terim yine artıdır.",
+          "ornek": "$(2x-5)^2=4x^2-20x+25$."
+        },
+        {
+          "baslik": "İki kare farkı",
+          "metin": "Toplam ile farkın çarpımında ortadaki terimler birbirini götürür. Büyük sayıların kareleri farkını kısa yoldan verir.",
+          "ornek": "$101^2-99^2=(101-99)(101+99)=2\\cdot200=400$."
+        },
+        {
+          "baslik": "Verilen değerlerle hesap",
+          "metin": "$a$ ve $b$ tek tek bulunmadan $a^2+b^2$ hesaplanabilir: toplamın karesinden $2ab$ çıkarılır.",
+          "ornek": "$x+\\frac{1}{x}=4$ ise $x^2+\\frac{1}{x^2}=4^2-2=14$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$(3x+2)^2$ ifadesini açalım.",
+          "adimlar": [
+            "$(3x)^2+2\\cdot3x\\cdot2+2^2$.",
+            "$9x^2+12x+4$."
+          ],
+          "cevap": "$9x^2+12x+4$"
+        },
+        {
+          "soru": "$a+b=7$ ve $a\\cdot b=10$ ise $a^2+b^2$ kaçtır?",
+          "adimlar": [
+            "$7^2-2\\cdot10$.",
+            "$49-20=29$."
+          ],
+          "cevap": "$29$"
+        },
+        {
+          "soru": "$98\\cdot102$ işlemini özdeşlikle yapalım.",
+          "adimlar": [
+            "$(100-2)(100+2)=100^2-2^2$.",
+            "$10000-4=9996$."
+          ],
+          "cevap": "$9996$"
+        }
+      ],
+      "ipuclari": [
+        "İfade toplamın karesi mi, farkın karesi mi, yoksa iki kare farkı mı?",
+        "Kareyi açınca ortadaki $2ab$ terimini unutma; $a^2+b^2$ isteniyorsa bu terimi çıkar ya da ekle."
+      ],
+      "yanilgilar": [
+        {
+          "id": "capraz-terim",
+          "ad": "Ortadaki $2ab$ terimini unutmak ya da eksik yazmak",
+          "neden": "Kare, terimlere ayrı ayrı uygulanmış ya da $2$ çarpanı atlanmış.",
+          "hatirlatma": "$(a+b)^2=a^2+2ab+b^2$: ortada iki tane $ab$ vardır."
+        },
+        {
+          "id": "isaret-hatasi",
+          "ad": "Ortadaki ya da eklenen terimin işaretini ters almak",
+          "neden": "Toplam yerine fark özdeşliği (ya da tersi) kullanılmış.",
+          "hatirlatma": "$(a-b)^2$'de ortadaki terim eksidir; $a^2+b^2$ için $(a+b)^2$'den $2ab$ çıkarılır."
+        },
+        {
+          "id": "fark-kare",
+          "ad": "Kareler farkını farkın karesi sanmak",
+          "neden": "$a^2-b^2$ yerine $(a-b)^2$ hesaplanmış ya da toplam çarpanı atlanmış.",
+          "hatirlatma": "$a^2-b^2=(a-b)(a+b)$; iki çarpan da gerekir."
+        },
+        {
+          "id": "istenen-karisti",
+          "ad": "Ara sonucu cevap vermek",
+          "neden": "Farkı ya da iki katı bulup durulmuş.",
+          "hatirlatma": "Soruda istenen değere dönmeyi unutma."
+        },
+        {
+          "id": "ortak-carpan",
+          "ad": "Ortak çarpanı yanlış ayırmak",
+          "neden": "Toplam ve çarpım yanlış biçimde birleştirilmiş.",
+          "hatirlatma": "$a^2b+ab^2=ab(a+b)$."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$(x+3)^2$ ifadesinin açılımı hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$x^2+9$",
+              "yanilgi": "capraz-terim"
+            },
+            {
+              "metin": "$x^2+6x+9$"
+            },
+            {
+              "metin": "$x^2+3x+9$",
+              "yanilgi": "capraz-terim"
+            },
+            {
+              "metin": "$x^2-6x+9$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$x^2+2\\cdot x\\cdot3+3^2$.",
+            "$x^2+6x+9$."
+          ]
+        },
+        {
+          "soru": "$(2x-5)^2$ ifadesinin açılımı hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$4x^2-20x+25$"
+            },
+            {
+              "metin": "$4x^2-25$",
+              "yanilgi": "fark-kare"
+            },
+            {
+              "metin": "$4x^2-10x+25$",
+              "yanilgi": "capraz-terim"
+            },
+            {
+              "metin": "$4x^2+20x+25$",
+              "yanilgi": "isaret-hatasi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$(2x)^2-2\\cdot2x\\cdot5+5^2$.",
+            "$4x^2-20x+25$."
+          ]
+        },
+        {
+          "soru": "$101^2-99^2$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "fark-kare"
+            },
+            {
+              "metin": "$200$",
+              "yanilgi": "fark-kare"
+            },
+            {
+              "metin": "$2$",
+              "yanilgi": "fark-kare"
+            },
+            {
+              "metin": "$400$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$(101-99)(101+99)$.",
+            "$2\\cdot200=400$."
+          ]
+        },
+        {
+          "soru": "$x+\\dfrac{1}{x}=4$ ise $x^2+\\dfrac{1}{x^2}$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$16$",
+              "yanilgi": "capraz-terim"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$14$"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "capraz-terim"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$\\left(x+\\frac{1}{x}\\right)^2=x^2+2+\\frac{1}{x^2}=16$.",
+            "$x^2+\\frac{1}{x^2}=16-2=14$."
+          ]
+        },
+        {
+          "soru": "$x-y=3$ ve $x\\cdot y=10$ ise $x^2+y^2$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "capraz-terim"
+            },
+            {
+              "metin": "$29$"
+            },
+            {
+              "metin": "$-11$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$19$",
+              "yanilgi": "capraz-terim"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$x^2+y^2=(x-y)^2+2xy$.",
+            "$9+20=29$."
+          ]
+        },
+        {
+          "soru": "$a^2-b^2=48$ ve $a+b=12$ ise $a$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$16$",
+              "yanilgi": "istenen-karisti"
+            },
+            {
+              "metin": "$36$",
+              "yanilgi": "fark-kare"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$(a-b)\\cdot12=48$, $a-b=4$.",
+            "$a+b=12$ ile toplarız: $2a=16$, $a=8$."
+          ]
+        },
+        {
+          "soru": "$49\\cdot51$ işleminin sonucu kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$2500$",
+              "yanilgi": "fark-kare"
+            },
+            {
+              "metin": "$2501$",
+              "yanilgi": "isaret-hatasi"
+            },
+            {
+              "metin": "$2401$",
+              "yanilgi": "fark-kare"
+            },
+            {
+              "metin": "$2499$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$(50-1)(50+1)=50^2-1^2$.",
+            "$2500-1=2499$."
+          ]
+        },
+        {
+          "soru": "$a+b=5$ ve $a\\cdot b=6$ ise $a^2b+ab^2$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$11$",
+              "yanilgi": "ortak-carpan"
+            },
+            {
+              "metin": "$150$",
+              "yanilgi": "ortak-carpan"
+            },
+            {
+              "metin": "$30$"
+            },
+            {
+              "metin": "$36$",
+              "yanilgi": "ortak-carpan"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Ortak çarpan: $a^2b+ab^2=ab(a+b)$.",
+            "$6\\cdot5=30$."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "ozdeslik",
+          "zorluk": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carpanlara-ayirma",
+      "ad": "Çarpanlara ayırma ve sadeleştirme",
+      "onkosullar": [
+        "ozdeslikler",
+        "ortak-paranteze-alma"
+      ],
+      "ozet": "Önce ortak çarpan paranteze alınır; sonra iki kare farkı, tam kare ya da $x^2+bx+c$ biçimi aranır.\n$x^2+bx+c=(x+m)(x+n)$ için $m+n=b$ ve $m\\cdot n=c$ olan iki sayı bulunur.\nKesirlerde sadeleştirme ancak çarpanlara ayrıldıktan sonra yapılır; toplanan terimler birbirini götürmez.",
+      "anlatim": [
+        {
+          "baslik": "Ortak çarpan ve gruplandırma",
+          "metin": "Her terimde ortak olanı paranteze alırız. Dört terimliyse ikişerli gruplayıp aynı parantezi ortak çarpan yaparız.",
+          "ornek": "$ax+ay+bx+by=a(x+y)+b(x+y)=(a+b)(x+y)$."
+        },
+        {
+          "baslik": "Üç terimliyi ayırma",
+          "metin": "Çarpımı sabit terimi, toplamı $x$'in katsayısını veren iki sayı ararız. Sabit terim negatifse sayılar ters işaretlidir.",
+          "ornek": "$x^2-2x-15$: çarpım $-15$, toplam $-2$ olan sayılar $-5$ ve $3$; $(x-5)(x+3)$."
+        },
+        {
+          "baslik": "Önce ortak çarpan",
+          "metin": "Ortak çarpan varken doğrudan özdeşlik aramak hataya yol açar.",
+          "ornek": "$3x^2-12=3(x^2-4)=3(x-2)(x+2)$."
+        },
+        {
+          "baslik": "Kesirleri sadeleştirme",
+          "metin": "Pay ve payda çarpanlara ayrılır; ortak çarpan sadeleşir. $x^2$'yi $x^2$ ile götürmek yanlıştır.",
+          "ornek": "$\\frac{x^2-9}{x+3}=\\frac{(x-3)(x+3)}{x+3}=x-3$."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$x^2+7x+10$ ifadesini çarpanlarına ayıralım.",
+          "adimlar": [
+            "Çarpımı $10$, toplamı $7$: $2$ ve $5$.",
+            "$(x+2)(x+5)$."
+          ],
+          "cevap": "$(x+2)(x+5)$"
+        },
+        {
+          "soru": "$2x^2-18$ ifadesini çarpanlarına ayıralım.",
+          "adimlar": [
+            "$2(x^2-9)$.",
+            "$2(x-3)(x+3)$."
+          ],
+          "cevap": "$2(x-3)(x+3)$"
+        },
+        {
+          "soru": "$\\dfrac{x^2+2x}{x^2-4}$ ifadesini sadeleştirelim.",
+          "adimlar": [
+            "$\\frac{x(x+2)}{(x-2)(x+2)}$.",
+            "$\\frac{x}{x-2}$."
+          ],
+          "cevap": "$\\dfrac{x}{x-2}$"
+        }
+      ],
+      "ipuclari": [
+        "İlk iş ortak çarpan var mı diye bakmaktır.",
+        "$x^2+bx+c$ için çarpımı $c$, toplamı $b$ olan iki sayı ara; sonucu dağıtarak kontrol et."
+      ],
+      "yanilgilar": [
+        {
+          "id": "isaret-secimi",
+          "ad": "Çarpanların işaretini yanlış seçmek",
+          "neden": "Çarpım tutmuş ama toplamın işareti kontrol edilmemiş.",
+          "hatirlatma": "Bulduğun iki sayının toplamı, $x$'in katsayısını işaretiyle vermeli."
+        },
+        {
+          "id": "sayi-secimi",
+          "ad": "Yanlış sayı çiftini seçmek",
+          "neden": "Yalnız çarpım ya da yalnız toplam koşuluna bakılmış.",
+          "hatirlatma": "İki koşul birlikte sağlanmalı: çarpım $c$, toplam $b$."
+        },
+        {
+          "id": "eksik-ortak",
+          "ad": "Ortak çarpanı ayırırken hata yapmak",
+          "neden": "Ortak çarpan eksik alınmış ya da içerideki terim yanlış bölünmüş.",
+          "hatirlatma": "Ortak çarpanı dağıtınca ilk ifadeyi elde etmelisin."
+        },
+        {
+          "id": "terim-sadelestirme",
+          "ad": "Toplanan terimleri sadeleştirmek",
+          "neden": "Çarpan olmayan terimler pay ve paydadan götürülmüş.",
+          "hatirlatma": "Yalnız çarpanlar sadeleşir; önce çarpanlara ayır."
+        },
+        {
+          "id": "fark-kare",
+          "ad": "İki kare farkını yanlış ayırmak",
+          "neden": "İki çarpan aynı işaretle yazılmış.",
+          "hatirlatma": "$a^2-b^2=(a-b)(a+b)$: biri eksi, biri artı."
+        },
+        {
+          "id": "tam-kare",
+          "ad": "Tam kare koşulunu yanlış kurmak",
+          "neden": "Ortadaki katsayının yarısının karesi alınmamış.",
+          "hatirlatma": "$x^2+bx+c$ tam kare ise $c=\\left(\\frac{b}{2}\\right)^2$'dir."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$x^2+5x+6$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$(x+1)(x+6)$",
+              "yanilgi": "sayi-secimi"
+            },
+            {
+              "metin": "$(x+2)(x+3)$"
+            },
+            {
+              "metin": "$(x-2)(x-3)$",
+              "yanilgi": "isaret-secimi"
+            },
+            {
+              "metin": "$(x+1)(x+5)$",
+              "yanilgi": "sayi-secimi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çarpımı $6$, toplamı $5$ olan sayılar $2$ ve $3$'tür.",
+            "$(x+2)(x+3)$."
+          ]
+        },
+        {
+          "soru": "$x^2-2x-15$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$(x-5)(x+3)$"
+            },
+            {
+              "metin": "$(x+5)(x-3)$",
+              "yanilgi": "isaret-secimi"
+            },
+            {
+              "metin": "$(x-5)(x-3)$",
+              "yanilgi": "isaret-secimi"
+            },
+            {
+              "metin": "$(x-15)(x+1)$",
+              "yanilgi": "sayi-secimi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Çarpımı $-15$, toplamı $-2$ olan sayılar $-5$ ve $3$'tür.",
+            "$(x-5)(x+3)$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x^2-9}{x+3}$ ifadesinin sadeleşmiş biçimi hangisidir? ($x\\neq-3$)",
+          "secenekler": [
+            {
+              "metin": "$x+3$",
+              "yanilgi": "fark-kare"
+            },
+            {
+              "metin": "$x-9$",
+              "yanilgi": "terim-sadelestirme"
+            },
+            {
+              "metin": "$x^2-3$",
+              "yanilgi": "terim-sadelestirme"
+            },
+            {
+              "metin": "$x-3$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Pay: $x^2-9=(x-3)(x+3)$.",
+            "$x+3$ çarpanı sadeleşir: $x-3$."
+          ]
+        },
+        {
+          "soru": "$3x^2-12$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$3(x-4)(x+4)$",
+              "yanilgi": "eksik-ortak"
+            },
+            {
+              "metin": "$3(x-2)(x-2)$",
+              "yanilgi": "fark-kare"
+            },
+            {
+              "metin": "$3(x-2)(x+2)$"
+            },
+            {
+              "metin": "$(3x-2)(x+6)$",
+              "yanilgi": "eksik-ortak"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Ortak çarpan: $3(x^2-4)$.",
+            "$x^2-4=(x-2)(x+2)$; sonuç $3(x-2)(x+2)$."
+          ]
+        },
+        {
+          "soru": "$ax+ay+bx+by$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$(a+x)(b+y)$",
+              "yanilgi": "eksik-ortak"
+            },
+            {
+              "metin": "$(a+b)(x+y)$"
+            },
+            {
+              "metin": "$(a+y)(b+x)$",
+              "yanilgi": "eksik-ortak"
+            },
+            {
+              "metin": "$(a-b)(x-y)$",
+              "yanilgi": "isaret-secimi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Gruplarız: $a(x+y)+b(x+y)$.",
+            "$(x+y)$ ortak çarpandır: $(a+b)(x+y)$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x^2-x-6}{x^2-9}$ ifadesinin sadeleşmiş biçimi hangisidir? ($x\\neq3$, $x\\neq-3$)",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{x+2}{x+3}$"
+            },
+            {
+              "metin": "$\\dfrac{x+6}{9}$",
+              "yanilgi": "terim-sadelestirme"
+            },
+            {
+              "metin": "$\\dfrac{x-2}{x-3}$",
+              "yanilgi": "isaret-secimi"
+            },
+            {
+              "metin": "$\\dfrac{x+2}{x-3}$",
+              "yanilgi": "fark-kare"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Pay: $(x-3)(x+2)$. Payda: $(x-3)(x+3)$.",
+            "$x-3$ sadeleşir: $\\frac{x+2}{x+3}$."
+          ]
+        },
+        {
+          "soru": "$x^2-6x+k$ ifadesi bir tam kare ise $k$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$36$",
+              "yanilgi": "tam-kare"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "tam-kare"
+            },
+            {
+              "metin": "$-9$",
+              "yanilgi": "isaret-secimi"
+            },
+            {
+              "metin": "$9$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Ortadaki katsayının yarısı $-3$'tür.",
+            "$k=(-3)^2=9$ ve $x^2-6x+9=(x-3)^2$."
+          ]
+        },
+        {
+          "soru": "$2x^2+7x+3$ ifadesinin çarpanlarına ayrılmış biçimi hangisidir?",
+          "secenekler": [
+            {
+              "metin": "$(2x+3)(x+1)$",
+              "yanilgi": "sayi-secimi"
+            },
+            {
+              "metin": "$(2x-1)(x-3)$",
+              "yanilgi": "isaret-secimi"
+            },
+            {
+              "metin": "$(2x+1)(x+3)$"
+            },
+            {
+              "metin": "$(2x+1)(x+2)$",
+              "yanilgi": "sayi-secimi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$2x^2$ için $2x$ ve $x$; $3$ için $1$ ve $3$ denenir.",
+            "$(2x+1)(x+3)=2x^2+6x+x+3=2x^2+7x+3$."
+          ]
+        }
+      ],
+      "soruTipleri": []
+    },
+    {
+      "id": "oran-ve-oranti",
+      "ad": "Oran ve orantı",
+      "onkosullar": [
+        "icler-disler-carpimi",
+        "birinci-dereceden-denklemler"
+      ],
+      "ozet": "Oran iki çokluğun bölümüdür; orantı iki oranın eşitliğidir: $\\frac{a}{b}=\\frac{c}{d}$ ise $a\\cdot d=b\\cdot c$.\n$\\frac{a}{b}=\\frac{2}{3}$ ise $a=2k$, $b=3k$ yazılır; $k$ bulunup istenen değere dönülür.\n$\\frac{a}{b}=\\frac{c}{d}=k$ ise $\\frac{a+c}{b+d}=k$ olur.",
+      "anlatim": [
+        {
+          "baslik": "Oran ve orantı",
+          "metin": "Oranda sıra önemlidir: $a$'nın $b$'ye oranı $\\frac{a}{b}$'dir. İki oran eşitse çapraz çarpımlar da eşittir.",
+          "ornek": "$\\frac{x}{6}=\\frac{10}{15}$ ise $15x=60$ ve $x=4$."
+        },
+        {
+          "baslik": "$k$ yöntemi",
+          "metin": "Oran verildiğinde çoklukları aynı $k$ ile yazarız. Toplam ya da fark verilirse $k$ bulunur.",
+          "ornek": "$\\frac{a}{b}=\\frac{2}{3}$ ve $a+b=40$ ise $5k=40$, $k=8$; $a=16$, $b=24$."
+        },
+        {
+          "baslik": "Oranları birleştirme",
+          "metin": "Ortak çokluğu aynı sayıya eşitleriz ya da oranları çarparız: ortadaki çokluk sadeleşir.",
+          "ornek": "$\\frac{a}{b}=\\frac{3}{4}$ ve $\\frac{b}{c}=\\frac{2}{5}$ ise $\\frac{a}{c}=\\frac{3}{4}\\cdot\\frac{2}{5}=\\frac{3}{10}$."
+        },
+        {
+          "baslik": "Ölçek",
+          "metin": "Ölçek, haritadaki uzunluğun gerçek uzunluğa oranıdır; iki uzunluk aynı birimde yazılır.",
+          "ornek": "$\\frac{1}{50000}$ ölçekte $6$ cm, gerçekte $300000$ cm, yani $3$ km'dir."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$\\dfrac{4}{x}=\\dfrac{6}{9}$ ise $x$ kaçtır?",
+          "adimlar": [
+            "$6x=36$.",
+            "$x=6$."
+          ],
+          "cevap": "$6$"
+        },
+        {
+          "soru": "$\\dfrac{x}{2}=\\dfrac{y}{5}$ ve $y-x=12$ ise $x$ kaçtır?",
+          "adimlar": [
+            "$x=2k$, $y=5k$; $3k=12$, $k=4$.",
+            "$x=8$."
+          ],
+          "cevap": "$8$"
+        },
+        {
+          "soru": "Bir sınıfta kızların erkeklere oranı $\\dfrac{3}{2}$ ve sınıf mevcudu $30$ ise kaç erkek vardır?",
+          "adimlar": [
+            "$3k+2k=30$, $k=6$.",
+            "Erkek sayısı $2\\cdot6=12$."
+          ],
+          "cevap": "$12$"
+        }
+      ],
+      "ipuclari": [
+        "Oranı $k$ ile yaz: her çokluk, oran sayısı ile $k$'nin çarpımıdır.",
+        "$k$'yi bulunca durma; istenen çokluğa geri dön. Oranın sırasına da dikkat et."
+      ],
+      "yanilgilar": [
+        {
+          "id": "capraz-hatasi",
+          "ad": "Çapraz çarpımı yanlış kurmak",
+          "neden": "Yan yana ya da üst üste duran sayılar çarpılmış.",
+          "hatirlatma": "$\\frac{a}{b}=\\frac{c}{d}$ ise $a\\cdot d=b\\cdot c$."
+        },
+        {
+          "id": "farkla-oran",
+          "ad": "Oranı fark sanmak",
+          "neden": "Aradaki fark korunmuş, bölüm korunmamış.",
+          "hatirlatma": "Oran bölmeyle ilgilidir: iki taraf aynı sayıyla çarpılır, aynı sayı eklenmez."
+        },
+        {
+          "id": "oran-sirasi",
+          "ad": "Oranın sırasını ters almak",
+          "neden": "Başka çokluğun değeri cevap verilmiş ya da oran ters çevrilmiş.",
+          "hatirlatma": "\"Kızların erkeklere oranı\" için önce kızlar yazılır: $\\frac{K}{E}$."
+        },
+        {
+          "id": "kat-verildi",
+          "ad": "$k$ değerini cevap vermek",
+          "neden": "Orantı sabiti istenen çokluk sanılmış.",
+          "hatirlatma": "$k$ bir kattır; istenen çokluk için oran sayısıyla çarp."
+        },
+        {
+          "id": "esit-bolundu",
+          "ad": "Toplamı eşit paylaştırmak",
+          "neden": "Oranlar kullanılmadan parça sayısına bölünmüş.",
+          "hatirlatma": "Toplam, oran sayılarının toplamına bölünür."
+        },
+        {
+          "id": "oran-birlestirme",
+          "ad": "Oranları birleştirirken ortak çokluğu eşitlememek",
+          "neden": "$b$'nin iki orandaki değeri farklıyken doğrudan yazılmış.",
+          "hatirlatma": "Oranları çarp; ortadaki çokluk sadeleşir."
+        },
+        {
+          "id": "toplam-orani",
+          "ad": "Orantıda toplam özelliğini karıştırmak",
+          "neden": "Paylar toplanınca oranın da toplandığı sanılmış.",
+          "hatirlatma": "Eşit oranların payları ve paydaları toplanınca oran değişmez."
+        },
+        {
+          "id": "birim",
+          "ad": "Birimi yanlış çevirmek",
+          "neden": "cm ile km arasındaki sıfırlar yanlış sayılmış.",
+          "hatirlatma": "$1$ km $=100000$ cm'dir."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$\\dfrac{x}{6}=\\dfrac{10}{15}$ ise $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "capraz-hatasi"
+            },
+            {
+              "metin": "$4$"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "farkla-oran"
+            },
+            {
+              "metin": "$25$",
+              "yanilgi": "capraz-hatasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Çapraz çarparız: $15x=60$.",
+            "$x=4$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{a}{b}=\\dfrac{2}{3}$ ve $a+b=40$ ise $b$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$24$"
+            },
+            {
+              "metin": "$16$",
+              "yanilgi": "oran-sirasi"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "kat-verildi"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "esit-bolundu"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "$a=2k$, $b=3k$; $5k=40$, $k=8$.",
+            "$b=3\\cdot8=24$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{a}{b}=\\dfrac{3}{4}$ ve $\\dfrac{b}{c}=\\dfrac{2}{5}$ ise $\\dfrac{a}{c}$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{3}{5}$",
+              "yanilgi": "oran-birlestirme"
+            },
+            {
+              "metin": "$\\dfrac{15}{8}$",
+              "yanilgi": "capraz-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{10}{3}$",
+              "yanilgi": "oran-sirasi"
+            },
+            {
+              "metin": "$\\dfrac{3}{10}$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Oranları çarparız: $\\frac{a}{b}\\cdot\\frac{b}{c}=\\frac{a}{c}$.",
+            "$\\frac{3}{4}\\cdot\\frac{2}{5}=\\frac{6}{20}=\\frac{3}{10}$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{7}$ ve $x+y+z=60$ ise $z$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "kat-verildi"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "esit-bolundu"
+            },
+            {
+              "metin": "$28$"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "oran-sirasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$3k+5k+7k=60$, $15k=60$, $k=4$.",
+            "$z=7\\cdot4=28$."
+          ]
+        },
+        {
+          "soru": "$\\dfrac{a}{b}=\\dfrac{c}{d}=2$ ise $\\dfrac{a+c}{b+d}$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$4$",
+              "yanilgi": "toplam-orani"
+            },
+            {
+              "metin": "$2$"
+            },
+            {
+              "metin": "$1$",
+              "yanilgi": "toplam-orani"
+            },
+            {
+              "metin": "$\\dfrac{1}{2}$",
+              "yanilgi": "oran-sirasi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "$a=2b$ ve $c=2d$.",
+            "$\\frac{2b+2d}{b+d}=2$."
+          ]
+        },
+        {
+          "soru": "Ölçeği $\\dfrac{1}{50000}$ olan haritada $6$ cm ile gösterilen yol gerçekte kaç km'dir?",
+          "secenekler": [
+            {
+              "metin": "$3$"
+            },
+            {
+              "metin": "$30$",
+              "yanilgi": "birim"
+            },
+            {
+              "metin": "$0{,}3$",
+              "yanilgi": "birim"
+            },
+            {
+              "metin": "$300$",
+              "yanilgi": "birim"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Gerçek uzunluk: $6\\cdot50000=300000$ cm.",
+            "$1$ km $=100000$ cm olduğundan $3$ km."
+          ]
+        },
+        {
+          "soru": "Bir sınıfta kızların sayısının erkeklerin sayısına oranı $\\dfrac{4}{5}$'tir. Sınıfta $36$ öğrenci olduğuna göre kaç kız vardır?",
+          "secenekler": [
+            {
+              "metin": "$20$",
+              "yanilgi": "oran-sirasi"
+            },
+            {
+              "metin": "$4$",
+              "yanilgi": "kat-verildi"
+            },
+            {
+              "metin": "$18$",
+              "yanilgi": "esit-bolundu"
+            },
+            {
+              "metin": "$16$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$4k+5k=36$, $k=4$.",
+            "Kız sayısı $4\\cdot4=16$."
+          ]
+        },
+        {
+          "soru": "$a$ ve $b$ sıfırdan farklı olmak üzere $3a=5b$ ise $\\dfrac{a}{b}$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{3}{5}$",
+              "yanilgi": "oran-sirasi"
+            },
+            {
+              "metin": "$15$",
+              "yanilgi": "capraz-hatasi"
+            },
+            {
+              "metin": "$\\dfrac{5}{3}$"
+            },
+            {
+              "metin": "$\\dfrac{1}{15}$",
+              "yanilgi": "capraz-hatasi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "İki tarafı $3b$'ye böleriz.",
+            "$\\frac{a}{b}=\\frac{5}{3}$ (örneğin $a=5$, $b=3$ için $15=15$)."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "oran-oranti",
+          "zorluk": [
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dogru-ve-ters-oranti",
+      "ad": "Doğru, ters ve bileşik orantı",
+      "onkosullar": [
+        "oran-ve-oranti"
+      ],
+      "ozet": "Doğru orantıda biri artınca öteki aynı oranda artar; bölüm sabittir: $\\frac{y}{x}=k$.\nTers orantıda biri artınca öteki aynı oranda azalır; çarpım sabittir: $x\\cdot y=k$.\nİşçi-gün gibi bileşik sorularda (işçi · saat · gün) çarpımı aynı iş için sabittir.",
+      "anlatim": [
+        {
+          "baslik": "Doğru orantı",
+          "metin": "Çokluklar birlikte aynı katla değişir. Bölümleri sabittir, çapraz çarpım yapılır.",
+          "ornek": "$5$ kalem $40$ TL ise $8$ kalem $\\frac{40\\cdot8}{5}=64$ TL'dir."
+        },
+        {
+          "baslik": "Ters orantı",
+          "metin": "Biri katlanınca öteki aynı kata bölünür. Çarpımları sabittir, yan yana çarpılır.",
+          "ornek": "$6$ işçi işi $10$ günde bitiriyorsa toplam iş $60$ işçi-gündür; $4$ işçi $60:4=15$ günde bitirir."
+        },
+        {
+          "baslik": "Paylaştırma",
+          "metin": "Doğru orantılı paylar $mk,nk,\\dots$; ters orantılı paylar $\\frac{k}{m},\\frac{k}{n},\\dots$ biçiminde yazılır. Ters orantıda küçük sayıya büyük pay düşer.",
+          "ornek": "$2,3,4$ ile ters orantılı paylar $\\frac{k}{2},\\frac{k}{3},\\frac{k}{4}$, yani $6,4,3$ ile doğru orantılıdır."
+        },
+        {
+          "baslik": "Bileşik orantı",
+          "metin": "Aynı iş için işçi, günlük saat ve gün çarpımı değişmez. İki durumu yazıp eşitleriz.",
+          "ornek": "$3$ işçi günde $8$ saatten $10$ günde: $240$ işçi-saat. $5$ işçi günde $6$ saat çalışırsa $240:30=8$ gün."
+        }
+      ],
+      "calisilmisOrnekler": [
+        {
+          "soru": "$4$ musluk havuzu $6$ saatte dolduruyorsa $3$ musluk kaç saatte doldurur?",
+          "adimlar": [
+            "Ters orantı: $4\\cdot6=24$.",
+            "$24:3=8$."
+          ],
+          "cevap": "$8$"
+        },
+        {
+          "soru": "$72$ sayısını $1$ ve $5$ ile doğru orantılı iki parçaya ayıralım.",
+          "adimlar": [
+            "$k+5k=72$, $k=12$.",
+            "Parçalar $12$ ve $60$."
+          ],
+          "cevap": "$12$ ve $60$"
+        },
+        {
+          "soru": "$x$, $y$ ile doğru, $z$ ile ters orantılı; $x=6$, $y=3$, $z=2$ ise orantı sabiti kaçtır?",
+          "adimlar": [
+            "$x=\\frac{k\\cdot y}{z}$.",
+            "$6=\\frac{3k}{2}$, $k=4$."
+          ],
+          "cevap": "$4$"
+        }
+      ],
+      "ipuclari": [
+        "Biri artınca öteki artıyor mu, azalıyor mu? Önce bunu söyle.",
+        "Doğru orantıda bölüm, ters orantıda çarpım sabit. Ters paylaştırmada küçük sayıya büyük pay düşer."
+      ],
+      "yanilgilar": [
+        {
+          "id": "ters-dogru-karisti",
+          "ad": "Ters orantı ile doğru orantıyı karıştırmak",
+          "neden": "Çarpım sabitken bölüm (ya da tersi) sabit alınmış.",
+          "hatirlatma": "İşçi artarsa gün azalır: ters. Kalem artarsa ücret artar: doğru."
+        },
+        {
+          "id": "farkla-oran",
+          "ad": "Farkı eklemek ya da çıkarmak",
+          "neden": "Çokluklar katla değil farkla değiştirilmiş.",
+          "hatirlatma": "Orantıda çarpma ve bölme vardır; \"$2$ işçi eksik, $2$ gün fazla\" denemez."
+        },
+        {
+          "id": "kat-verildi",
+          "ad": "Sabiti cevap vermek",
+          "neden": "$k$ ya da birim değer bulunup durulmuş.",
+          "hatirlatma": "Bulduğun sabiti istenen çokluğa çevir."
+        },
+        {
+          "id": "carpim-verildi",
+          "ad": "Sabit çarpımı cevap vermek",
+          "neden": "Toplam iş, gün ya da saat sanılmış.",
+          "hatirlatma": "Toplam işi yeni işçi (ya da musluk) sayısına bölmeyi unutma."
+        },
+        {
+          "id": "oran-sirasi",
+          "ad": "Payları yanlış sayılarla eşlemek",
+          "neden": "Başka bir sayıya düşen pay verilmiş.",
+          "hatirlatma": "Ters orantıda en küçük sayıya en büyük pay düşer."
+        },
+        {
+          "id": "eksik-etken",
+          "ad": "Bileşik orantıda bir etkeni atlamak",
+          "neden": "Günlük saat ya da işçi sayısındaki değişim kullanılmamış.",
+          "hatirlatma": "Bütün etkenleri çarpıp iki durumu eşitle."
+        }
+      ],
+      "sorular": [
+        {
+          "soru": "$5$ kalem $40$ TL ise aynı kalemden $8$ tanesi kaç TL'dir?",
+          "secenekler": [
+            {
+              "metin": "$25$",
+              "yanilgi": "ters-dogru-karisti"
+            },
+            {
+              "metin": "$64$"
+            },
+            {
+              "metin": "$43$",
+              "yanilgi": "farkla-oran"
+            },
+            {
+              "metin": "$8$",
+              "yanilgi": "kat-verildi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Doğru orantı: bir kalem $40:5=8$ TL.",
+            "$8\\cdot8=64$ TL."
+          ]
+        },
+        {
+          "soru": "Bir işi $6$ işçi $10$ günde bitiriyor. Aynı işi $4$ işçi kaç günde bitirir?",
+          "secenekler": [
+            {
+              "metin": "$15$"
+            },
+            {
+              "metin": "$\\dfrac{20}{3}$",
+              "yanilgi": "ters-dogru-karisti"
+            },
+            {
+              "metin": "$12$",
+              "yanilgi": "farkla-oran"
+            },
+            {
+              "metin": "$60$",
+              "yanilgi": "carpim-verildi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Ters orantı: toplam iş $6\\cdot10=60$ işçi-gün.",
+            "$60:4=15$ gün."
+          ]
+        },
+        {
+          "soru": "$130$ TL, $2$, $3$ ve $4$ sayılarıyla ters orantılı olarak üç kişiye paylaştırılıyor. $2$'ye karşılık gelen pay kaç TL'dir?",
+          "secenekler": [
+            {
+              "metin": "$30$",
+              "yanilgi": "oran-sirasi"
+            },
+            {
+              "metin": "$40$",
+              "yanilgi": "oran-sirasi"
+            },
+            {
+              "metin": "$10$",
+              "yanilgi": "kat-verildi"
+            },
+            {
+              "metin": "$60$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "Paylar $\\frac{k}{2},\\frac{k}{3},\\frac{k}{4}$; $12$ ile genişletince $6m,4m,3m$ olur.",
+            "$13m=130$, $m=10$; $2$'ye düşen pay $6\\cdot10=60$."
+          ]
+        },
+        {
+          "soru": "$y$, $x$ ile doğru orantılıdır. $x=4$ iken $y=14$ ise $x=10$ iken $y$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{28}{5}$",
+              "yanilgi": "ters-dogru-karisti"
+            },
+            {
+              "metin": "$20$",
+              "yanilgi": "farkla-oran"
+            },
+            {
+              "metin": "$35$"
+            },
+            {
+              "metin": "$140$",
+              "yanilgi": "carpim-verildi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "$\\frac{y}{x}=\\frac{14}{4}=\\frac{7}{2}$.",
+            "$y=10\\cdot\\frac{7}{2}=35$."
+          ]
+        },
+        {
+          "soru": "Bir işi $3$ işçi günde $8$ saat çalışarak $10$ günde bitiriyor. Aynı işi $5$ işçi günde $6$ saat çalışarak kaç günde bitirir?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{9}{2}$",
+              "yanilgi": "ters-dogru-karisti"
+            },
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$6$",
+              "yanilgi": "eksik-etken"
+            },
+            {
+              "metin": "$240$",
+              "yanilgi": "carpim-verildi"
+            }
+          ],
+          "dogru": 1,
+          "cozum": [
+            "Toplam iş: $3\\cdot8\\cdot10=240$ işçi-saat.",
+            "$240:(5\\cdot6)=8$ gün."
+          ]
+        },
+        {
+          "soru": "Eş $4$ musluk bir havuzu $6$ saatte dolduruyor. $3$ musluk aynı havuzu kaç saatte doldurur?",
+          "secenekler": [
+            {
+              "metin": "$8$"
+            },
+            {
+              "metin": "$\\dfrac{9}{2}$",
+              "yanilgi": "ters-dogru-karisti"
+            },
+            {
+              "metin": "$7$",
+              "yanilgi": "farkla-oran"
+            },
+            {
+              "metin": "$24$",
+              "yanilgi": "carpim-verildi"
+            }
+          ],
+          "dogru": 0,
+          "cozum": [
+            "Ters orantı: $4\\cdot6=24$.",
+            "$24:3=8$ saat."
+          ]
+        },
+        {
+          "soru": "$x$, $y$ ile doğru ve $z$ ile ters orantılıdır. $y=6$, $z=2$ iken $x=9$ ise $y=4$, $z=3$ iken $x$ kaçtır?",
+          "secenekler": [
+            {
+              "metin": "$9$",
+              "yanilgi": "ters-dogru-karisti"
+            },
+            {
+              "metin": "$3$",
+              "yanilgi": "kat-verildi"
+            },
+            {
+              "metin": "$36$",
+              "yanilgi": "carpim-verildi"
+            },
+            {
+              "metin": "$4$"
+            }
+          ],
+          "dogru": 3,
+          "cozum": [
+            "$x=\\frac{k\\cdot y}{z}$: $9=\\frac{6k}{2}$, $k=3$.",
+            "$x=\\frac{3\\cdot4}{3}=4$."
+          ]
+        },
+        {
+          "soru": "Sabit hızla giden bir araç $240$ km yolu $3$ saatte alıyor. $400$ km yolu kaç saatte alır?",
+          "secenekler": [
+            {
+              "metin": "$\\dfrac{9}{5}$",
+              "yanilgi": "ters-dogru-karisti"
+            },
+            {
+              "metin": "$163$",
+              "yanilgi": "farkla-oran"
+            },
+            {
+              "metin": "$5$"
+            },
+            {
+              "metin": "$80$",
+              "yanilgi": "kat-verildi"
+            }
+          ],
+          "dogru": 2,
+          "cozum": [
+            "Hız $240:3=80$ km/sa.",
+            "$400:80=5$ saat."
+          ]
+        }
+      ],
+      "soruTipleri": [
+        {
+          "sablon": "oran-oranti",
+          "zorluk": [
+            2,
+            3
+          ]
+        }
+      ]
     }
   ]
 };

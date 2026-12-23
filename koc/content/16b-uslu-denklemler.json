@@ -1,0 +1,316 @@
+{
+  "id": "uslu-denklemler",
+  "ad": "Üslü denklemler ve basamak sayısı",
+  "onkosullar": [
+    "uslu-sayilarda-islemler",
+    "birinci-dereceden-denklemler"
+  ],
+  "ozet": "$a\\neq-1,0,1$ iken $a^x=a^y$ ise $x=y$ olur; bu yüzden önce tabanlar eşitlenir.\nÜsler aynı ve çiftse taban hem pozitif hem negatif olabilir: $x^4=16$ ise $x=2$ veya $x=-2$.\n$a^{x+2}=a^x\\cdot a^2$ ve $a^{2x}=(a^x)^2$ yazımı, bilinen $a^x$ değerini kullanmayı sağlar.",
+  "anlatim": [
+    {
+      "baslik": "Tabanları eşitleme",
+      "metin": "İki tarafı aynı tabanda yazar, sonra üsleri eşitleriz. Üs bir ifadeyse parantezle çarparız.",
+      "ornek": "$4^{x-1}=8$ ise $2^{2(x-1)}=2^3$, $2x-2=3$, $x=\\frac{5}{2}$."
+    },
+    {
+      "baslik": "Bilinen kuvveti kullanma",
+      "metin": "$2^x$ biliniyorsa $2^{x+2}$ için üsteki toplamı çarpmaya çeviririz; üsteki çarpımı ise kuvvete.",
+      "ornek": "$2^x=3$ ise $2^{x+2}=3\\cdot4=12$ ve $4^x=(2^x)^2=9$."
+    },
+    {
+      "baslik": "Çift kuvvet ve iki kök",
+      "metin": "Çift kuvveti aynı olan iki sayı vardır: biri diğerinin ters işaretlisi. Tek kuvvette ise tek kök vardır.",
+      "ornek": "$(x-1)^4=16$ ise $x-1=2$ veya $x-1=-2$; $x=3$ veya $x=-1$."
+    },
+    {
+      "baslik": "Basamak sayısı",
+      "metin": "$2$ ve $5$'leri eşleştirip $10$'un kuvvetini ayırırız. Basamak sayısı, kalan sayının basamak sayısı ile sıfır sayısının toplamıdır.",
+      "ornek": "$2^8\\cdot5^6=2^2\\cdot10^6=4\\cdot10^6$: $7$ basamaklı."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$3^{2x-1}=27$ ise $x$ kaçtır?",
+      "adimlar": [
+        "$27=3^3$, $2x-1=3$.",
+        "$x=2$."
+      ],
+      "cevap": "$2$"
+    },
+    {
+      "soru": "$5^x=2$ ise $25^x$ kaçtır?",
+      "adimlar": [
+        "$25^x=(5^2)^x=(5^x)^2$.",
+        "$2^2=4$."
+      ],
+      "cevap": "$4$"
+    },
+    {
+      "soru": "$2^x+2^{x+3}=72$ ise $x$ kaçtır?",
+      "adimlar": [
+        "$2^x\\cdot(1+8)=72$.",
+        "$2^x=8$, $x=3$."
+      ],
+      "cevap": "$3$"
+    }
+  ],
+  "ipuclari": [
+    "İki tarafı aynı tabanda yazabiliyor musun? Üssü parantezle çarpmayı unutma.",
+    "$a^{x+n}=a^x\\cdot a^n$ ve $(a^x)^2=a^{2x}$ yazımlarını kullan; çift kuvvette negatif kökü de ara."
+  ],
+  "yanilgilar": [
+    {
+      "id": "taban-esitlenmedi",
+      "ad": "Tabanları eşitlemeden üsleri eşitlemek",
+      "neden": "Farklı tabanlı sayıların üsleri doğrudan karşılaştırılmış.",
+      "hatirlatma": "Üsler ancak tabanlar aynıyken eşitlenir."
+    },
+    {
+      "id": "us-dagitma",
+      "ad": "Üssü yanlış genişletmek",
+      "neden": "Taban değiştirilirken üs parantezle çarpılmamış ya da üsler toplanmış.",
+      "hatirlatma": "$4^{x-1}=2^{2(x-1)}=2^{2x-2}$: üssün tamamı çarpılır."
+    },
+    {
+      "id": "us-esitleme",
+      "ad": "Üsteki sabiti yanlış geçirmek",
+      "neden": "$x+1=5$ eşitliği yanlış çözülmüş.",
+      "hatirlatma": "Üsler eşitlendikten sonra kalan, sıradan bir denklemdir."
+    },
+    {
+      "id": "us-toplam",
+      "ad": "$a^{x+n}$ ifadesini toplam sanmak",
+      "neden": "Üsteki toplama, sonuçta da toplama yapılmış ya da kuvvet yanlış alınmış.",
+      "hatirlatma": "Üsteki toplama, çarpma demektir: $a^{x+n}=a^x\\cdot a^n$. $a^{2x}$ ise $(a^x)^2$'dir."
+    },
+    {
+      "id": "tum-kokler",
+      "ad": "Çift kuvvette negatif kökü unutmak",
+      "neden": "Yalnız pozitif taban düşünülmüş.",
+      "hatirlatma": "$A^4=16$ ise $A=2$ ya da $A=-2$'dir."
+    },
+    {
+      "id": "basamak-sayisi",
+      "ad": "Basamak sayısını yanlış saymak",
+      "neden": "Yalnız sıfırlar sayılmış ya da üsler toplanmış.",
+      "hatirlatma": "Basamak sayısı $=$ sıfır sayısı $+$ baştaki sayının basamak sayısı."
+    },
+    {
+      "id": "istenen-karisti",
+      "ad": "Ara sonucu cevap vermek",
+      "neden": "$2^x$ bulunup $x$ sanılmış ya da çarpan yanlış toplanmış.",
+      "hatirlatma": "$2^x=8$ bulduysan bir adım daha var: $x=3$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$2^{x+1}=32$ ise $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "us-esitleme"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "us-esitleme"
+        },
+        {
+          "metin": "$15$",
+          "yanilgi": "taban-esitlenmedi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$32=2^5$ olduğundan $x+1=5$.",
+        "$x=4$."
+      ]
+    },
+    {
+      "soru": "$9^x=27^2$ ise $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "taban-esitlenmedi"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "taban-esitlenmedi"
+        },
+        {
+          "metin": "$\\dfrac{5}{2}$",
+          "yanilgi": "us-dagitma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$9^x=3^{2x}$ ve $27^2=3^6$.",
+        "$2x=6$, $x=3$."
+      ]
+    },
+    {
+      "soru": "$4^{x-1}=8$ ise $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "us-dagitma"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "taban-esitlenmedi"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "taban-esitlenmedi"
+        },
+        {
+          "metin": "$\\dfrac{5}{2}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$2^{2(x-1)}=2^3$.",
+        "$2x-2=3$, $x=\\frac{5}{2}$."
+      ]
+    },
+    {
+      "soru": "$2^x=3$ ise $2^{x+2}$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "us-toplam"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "us-toplam"
+        },
+        {
+          "metin": "$12$"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "us-toplam"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$2^{x+2}=2^x\\cdot2^2$.",
+        "$3\\cdot4=12$."
+      ]
+    },
+    {
+      "soru": "$3^x=5$ ise $9^x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$15$",
+          "yanilgi": "us-toplam"
+        },
+        {
+          "metin": "$25$"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "us-toplam"
+        },
+        {
+          "metin": "$45$",
+          "yanilgi": "us-toplam"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$9^x=(3^2)^x=(3^x)^2$.",
+        "$5^2=25$."
+      ]
+    },
+    {
+      "soru": "$(x-1)^4=16$ denklemini sağlayan $x$ gerçek sayılarının toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "tum-kokler"
+        },
+        {
+          "metin": "$-1$",
+          "yanilgi": "tum-kokler"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "taban-esitlenmedi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$x-1=2$ ise $x=3$; $x-1=-2$ ise $x=-1$.",
+        "$3+(-1)=2$."
+      ]
+    },
+    {
+      "soru": "$2^8\\cdot5^6$ sayısı kaç basamaklıdır?",
+      "secenekler": [
+        {
+          "metin": "$6$",
+          "yanilgi": "basamak-sayisi"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "basamak-sayisi"
+        },
+        {
+          "metin": "$14$",
+          "yanilgi": "basamak-sayisi"
+        },
+        {
+          "metin": "$7$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$2^8\\cdot5^6=2^2\\cdot(2\\cdot5)^6=4\\cdot10^6$.",
+        "$4$ ve arkasında $6$ sıfır: $7$ basamak."
+      ]
+    },
+    {
+      "soru": "$2^x+2^{x+1}+2^{x+2}=56$ ise $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$8$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "us-toplam"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$2^x\\cdot(1+2+4)=7\\cdot2^x=56$.",
+        "$2^x=8$, $x=3$."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "uslu-islem",
+      "zorluk": [
+        3,
+        3
+      ]
+    }
+  ]
+}

@@ -42,6 +42,7 @@
           id: 'egitim', renk: 'mor', baslik: 'Eğitim · Öğrenme, Gelişim, Rehberlik',
           aylikHedef: 'Öğrenme, Gelişim ve Rehberlik videolarını not tutarak + 1-3-7 tekrar ve 1 soru bankasıyla bitir.',
           tip: 'topic', dersId: 'egitim-bilimleri', gunluk: 1,
+          kocDersleri: ['ogrenme-psikolojisi', 'gelisim-psikolojisi', 'rehberlik-ve-ozel-egitim'],
           placeholder: 'Örn: Gelişim Psikolojisi · Temel Kavramlar'
         }
       ]
@@ -74,6 +75,7 @@
           id: 'egitim', renk: 'mor', baslik: 'Eğitim · ÖYT, Sınıf, Program, Ölçme',
           aylikHedef: 'ÖYT, Sınıf Yönetimi, Program Okuryazarlığı ve Ölçme-Değerlendirme derslerini bitir.',
           tip: 'topic', dersId: 'egitim-bilimleri', gunluk: 1,
+          kocDersleri: ['ogretim-yontem-ve-teknikleri', 'egitimde-program-gelistirme', 'olcme-ve-degerlendirme'],
           placeholder: 'Örn: Ölçme ve Değerlendirme · Güvenirlik'
         }
       ]
@@ -247,7 +249,38 @@
     ]
   };
 
+  // Müfredat konusu ↔ Eğitim Koçu alt konuları: hepsi 1-3-7 takvimine girince müfredat konusu işlenmiş sayılır
+  const KOC_KARSILIK = {
+    'Anayasa · Genel Esaslar': ['eb-any-genel-esaslar-ve-temel-haklar'],
+    'Anayasa · Temel Hak ve Ödevler': ['eb-any-genel-esaslar-ve-temel-haklar'],
+    'Anayasa · Yasama': ['eb-any-yasama-tbmm'],
+    'Anayasa · Yürütme': ['eb-any-yurutme-cumhurbaskani-idare'],
+    'Anayasa · Yargı ve Anayasa Değişikliği': ['eb-any-yargi-ve-anayasa-degisikligi'],
+    '1739 Milli Eğitim Temel Kanunu': ['eb-k1739-amaclar-ve-temel-ilkeler', 'eb-k1739-orgun-ve-yaygin-egitim-yapisi', 'eb-k1739-ogretmenlik-bina-arac-gorevler'],
+    '222 İlköğretim ve Eğitim Kanunu': ['eb-k222-kurumlar-gorevliler-ve-mecburi-cag', 'eb-k222-devam-cezalar-arsa-ve-gelirler'],
+    '7528 Öğretmenlik Meslek Kanunu': ['eb-k7528-kapsam-hak-odev-ve-kariyer', 'eb-k7528-atama-disiplin-ve-gorevden-alinma', 'eb-k7528-milli-egitim-akademisi']
+  };
+
   const norm = x => String(x || '').toLocaleLowerCase('tr').replace(/\s+/g, ' ').trim();
+
+  const hazirKonu = (dersler, dersId, ad) => {
+    const d = dersler.find(x => x.id === dersId);
+    return (d && d.konular.find(k => norm(k.ad) === norm(ad))) || null;
+  };
+
+  // Elle eklenmiş konunun adı sonradan data.js'e gelen hazır konuyla aynıysa ilerleme hazır konuya taşınır. Yerinde, idempotent.
+  function ozelKonulariTasi(st, dersler) {
+    const yeniId = {};
+    st.customTopics = st.customTopics.filter(t => {
+      const k = t && hazirKonu(dersler, t.dersId, t.ad);
+      if (!k) return true;
+      if (st.topics[t.id] && !st.topics[k.id]) st.topics[k.id] = st.topics[t.id];
+      delete st.topics[t.id];
+      yeniId[t.id] = k.id;
+      return false;
+    });
+    (st.exams || []).forEach(e => (e.items || []).forEach(i => { if (yeniId[i.konu]) i.konu = yeniId[i.konu]; }));
+  }
 
   // Bir kulvarın konu tempo planı: kalan konular kalan günlere bölünür (faz bitişine göre)
   function topicPlan(k, day, st, allTopics, phase) {
@@ -258,7 +291,8 @@
     const tState = (st && st.topics) || {};
     const own = allTopics.filter(t => t.ders.id === k.dersId && tState[t.konu.id]);
     const names = new Set(own.map(t => norm(t.konu.ad)));
-    const kalan = pool.filter(x => !names.has(norm(x)));
+    const kocBitti = x => !!KOC_KARSILIK[x] && KOC_KARSILIK[x].every(id => tState[id]);
+    const kalan = pool.filter(x => !names.has(norm(x)) && !kocBitti(x));
     const bugunDone = own.filter(t => tState[t.konu.id].studiedOn === day).length;
     const kalanGun = Math.max(1, dayDiff(day < phase.baslangic ? phase.baslangic : day, phase.bitis) + 1);
     const hedef = kalan.length + bugunDone === 0 ? 0 : Math.max(1, Math.ceil((kalan.length + bugunDone) / kalanGun));
@@ -407,8 +441,8 @@
   }
 
   const api = {
-    DEFAULT_START, DEFAULT_EXAM_DATE, MUFREDAT, EXAM_TARGET, PHASES, CYCLE_STEPS,
-    dayDiff, phaseForDay, examInfo, topicPlan, bankStats, dailyMissions, monthlyProgress
+    DEFAULT_START, DEFAULT_EXAM_DATE, MUFREDAT, KOC_KARSILIK, EXAM_TARGET, PHASES, CYCLE_STEPS,
+    hazirKonu, ozelKonulariTasi, dayDiff, phaseForDay, examInfo, topicPlan, bankStats, dailyMissions, monthlyProgress
   };
   root.AGS_PLAN = api;
   if (typeof module !== 'undefined') module.exports = api;

@@ -405,4 +405,45 @@ assert.doesNotThrow(() => U.view({ aktif: { sablon: 'yok' } }, esc));
   assert.ok(kuYeni.konu && kuYeni.konu.id === 'tam-sayilar');
 }
 
+// SRS olayları: ustalıkta konuTamam, yanlış şıkta yanlisSoru, tekrarlanan yanılgıda zayifKavram
+{
+  const konu = {
+    id: 'k', ad: 'Konu', ozet: 'Özet', onkosullar: [], ipuclari: ['a', 'b'], anlatim: [{ baslik: 'b', metin: 'm' }], calisilmisOrnekler: [],
+    yanilgilar: [{ id: 'y', ad: 'Hata', neden: 'N', hatirlatma: 'H' }],
+    sorular: [{ soru: 'S', secenekler: [{ metin: 'D' }, { metin: 'Y1', yanilgi: 'y' }, { metin: 'Y2', yanilgi: 'y' }], dogru: 0, cozum: ['c'] }]
+  };
+  const L = [konu];
+  const sec = (s, asil) => U.actWithEvents(s, 'sec', { index: s.konu.soru.siralama.indexOf(asil) }, L);
+  let s = U.act(U.act({}, 'konuAc', { id: 'k' }, L), 'alistirma', {}, L);
+  let r = sec(s, 1);
+  assert.deepStrictEqual(r.srsEvents.map((e) => e.tur), ['yanlisSoru']);
+  assert.strictEqual(r.srsEvents[0].key, 'mat|k|0');
+  assert.strictEqual(r.srsEvents[0].bilgi, 'Doğru cevap: D');
+  assert.deepStrictEqual(sec(r.state, 1).srsEvents, [], 'elenen şık yeniden olay üretmez');
+  r = sec(r.state, 2);
+  assert.strictEqual(r.srsEvents[1].card.id, 'mat-y|k:k|y');
+  assert.deepStrictEqual(U.actWithEvents(r.state, 'ozetGoster', {}, L).srsEvents, []);
+
+  s = U.act(U.act({}, 'konuAc', { id: 'k' }, L), 'alistirma', {}, L);
+  for (let i = 0; i < 5; i++) {
+    r = sec(s, 0);
+    assert.strictEqual(r.srsEvents.length, i === 4 ? 1 : 0);
+    s = U.act(r.state, 'sonraki', {}, L);
+  }
+  assert.deepStrictEqual(r.srsEvents[0], { tur: 'konuTamam', konuId: 'mat-k', dersId: 'matematik', ad: 'Konu' });
+
+  // Şablonlu serbest alıştırma: aynı yanılgı ikinci kez gelince kart, konu olmadığı için konuTamam yok
+  let t = U.act({}, 'basla', { sablon: 'tam-sayi-toplama' }, L);
+  t.ustalik['s:tam-sayi-toplama'] = { son: [{ ok: false, yanilgiId: 'isaret-hatasi' }] };
+  const soru = require('./engine/generate.js').generate(t.aktif.sablon, t.aktif.tohum, t.aktif.zorluk);
+  let bulundu = null;
+  for (let n = -99; n <= 99 && bulundu === null; n++) if (soru.yanilgiAyirt({ n: BigInt(n), d: 1n }) === 'isaret-hatasi') bulundu = n;
+  assert.notStrictEqual(bulundu, null);
+  const c = U.actWithEvents(t, 'cevapla', { girdi: String(bulundu) }, L);
+  assert.deepStrictEqual(c.srsEvents.map((e) => e.card.id), ['mat-y|s:tam-sayi-toplama|isaret-hatasi']);
+
+  assert.strictEqual(U.siradakiKonu({}, L).id, 'k');
+  assert.strictEqual(U.siradakiKonu({ 'mat-k': {} }, L), null);
+}
+
 console.log('ui.test.js tamam');

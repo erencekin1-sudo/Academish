@@ -2,6 +2,7 @@
 (function (root) {
   'use strict';
   const RNG = typeof module !== 'undefined' ? require('./rng.js') : root.AGS_KOC_RNG;
+  const R = typeof module !== 'undefined' ? require('./rational.js') : root.AGS_KOC_RATIONAL;
 
   const sablonlar = new Map();
   const EN_COK_DENEME = 20;
@@ -30,7 +31,22 @@
 
   function get(templateId) { return sablonlar.get(templateId) || null; }
 
-  const api = { register, list, get, generate };
+  // Şablon yardımcısı: ek(rng, zorluk) bir soru taslağı ({ anahtar, soruMetin, cevap, adimlar, hatalar }) döndürür.
+  // hatalar: { yanilgiId: o yanılgının vereceği sonuç }. Doğruyla ya da birbiriyle çakışan taslak atılır, yenisi çekilir.
+  function taslaktan(rng, zorluk, ek) {
+    for (let i = 0; i < 1000; i++) {
+      const t = ek(rng, zorluk);
+      if (!t) continue;
+      const liste = Object.keys(t.hatalar).map((id) => [id, t.hatalar[id]]);
+      const gorulen = new Set([R.toString(t.cevap)]);
+      if (liste.some(([, v]) => gorulen.size === gorulen.add(R.toString(v)).size)) continue;
+      const yanilgiAyirt = (g) => { const h = liste.find(([, v]) => R.eq(v, g)); return h ? h[0] : null; };
+      return Object.assign({}, t, { yanilgiAyirt });
+    }
+    throw new Error('Uygun soru bulunamadı');
+  }
+
+  const api = { register, list, get, generate, taslaktan };
   root.AGS_KOC_GENERATE = api;
   if (typeof module !== 'undefined') module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

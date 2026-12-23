@@ -1,0 +1,304 @@
+{
+  "id": "mutlak-degerli-denklemler",
+  "ad": "Mutlak değerli denklem ve eşitsizlikler",
+  "onkosullar": [
+    "mutlak-deger-tanimi",
+    "birinci-dereceden-denklemler"
+  ],
+  "ozet": "$|A|=c$ denkleminde $c>0$ ise $A=c$ ve $A=-c$ çözülür; $c=0$ ise tek denklem kalır; $c<0$ ise çözüm yoktur.\n$|A|<c$ ise $-c<A<c$ (tek aralık); $|A|>c$ ise $A<-c$ veya $A>c$ (iki ayrı bölge) olur.\n$|A|=|B|$ ise $A=B$ veya $A=-B$ olur.",
+  "anlatim": [
+    {
+      "baslik": "Mutlak değerli denklem",
+      "metin": "Sıfıra uzaklığı $c$ olan iki sayı vardır: $c$ ve $-c$. Bu yüzden iki ayrı denklem yazarız.",
+      "ornek": "$|x-3|=5$ ise $x-3=5$ veya $x-3=-5$; $x=8$ veya $x=-2$."
+    },
+    {
+      "baslik": "Sağ tarafın işareti",
+      "metin": "Mutlak değer negatif olamaz. Sağ taraf negatifse çözüm yoktur, $0$ ise tek çözüm vardır.",
+      "ornek": "$|x+2|=-3$ çözümsüzdür; $|x+2|=0$ için $x=-2$."
+    },
+    {
+      "baslik": "Küçüktür eşitsizliği",
+      "metin": "Sıfıra uzaklığı $c$'den küçük olan sayılar $-c$ ile $c$ arasındadır: tek aralık.",
+      "ornek": "$|x-1|<4$ ise $-4<x-1<4$, yani $-3<x<5$."
+    },
+    {
+      "baslik": "Büyüktür eşitsizliği",
+      "metin": "Sıfıra uzaklığı $c$'den büyük olanlar iki yandadır; \"veya\" ile yazılır.",
+      "ornek": "$|x+3|\\ge2$ ise $x+3\\le-2$ veya $x+3\\ge2$, yani $x\\le-5$ veya $x\\ge-1$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$|2x-3|=9$ denklemini çözelim.",
+      "adimlar": [
+        "$2x-3=9$ ise $x=6$.",
+        "$2x-3=-9$ ise $x=-3$."
+      ],
+      "cevap": "$6$ ve $-3$"
+    },
+    {
+      "soru": "$|x-5|\\le2$ eşitsizliğini sağlayan kaç tam sayı vardır?",
+      "adimlar": [
+        "$-2\\le x-5\\le2$, $3\\le x\\le7$.",
+        "$3,4,5,6,7$: $5$ tane."
+      ],
+      "cevap": "$5$"
+    },
+    {
+      "soru": "$|x|=|x-6|$ denklemini çözelim.",
+      "adimlar": [
+        "$x=x-6$ olamaz.",
+        "$x=-(x-6)$ ise $2x=6$, $x=3$."
+      ],
+      "cevap": "$3$"
+    }
+  ],
+  "ipuclari": [
+    "$|A|=c$ için iki denklem yaz; önce $c$'nin negatif olmadığına bak.",
+    "Küçüktür işareti tek aralık, büyüktür işareti iki ayrı bölge verir."
+  ],
+  "yanilgilar": [
+    {
+      "id": "tek-cozum",
+      "ad": "Yalnız pozitif durumu çözmek",
+      "neden": "$A=-c$ denklemi yazılmamış ya da negatif çözümler sayılmamış.",
+      "hatirlatma": "Sıfıra uzaklığı $c$ olan iki sayı vardır; ikisini de çöz."
+    },
+    {
+      "id": "isaret-hatasi",
+      "ad": "İkinci denklemde işareti yanlış almak",
+      "neden": "Eksi yalnız bir terime uygulanmış ya da çözümün işareti ters yazılmış.",
+      "hatirlatma": "$A=-c$ yazarken $A$'yı aynen bırak, yalnız sağ tarafın işaretini değiştir."
+    },
+    {
+      "id": "negatif-sonuc",
+      "ad": "Mutlak değeri negatif bir sayıya eşit saymak",
+      "neden": "Sağ tarafın negatif olduğu görülmemiş.",
+      "hatirlatma": "$|A|$ negatif olamaz; sağ taraf negatifse çözüm yoktur."
+    },
+    {
+      "id": "aralik-karisti",
+      "ad": "Küçüktür ile büyüktür biçimlerini karıştırmak",
+      "neden": "İki bölge yerine tek aralık (ya da tersi) yazılmış.",
+      "hatirlatma": "$|A|<c$ tek aralık; $|A|>c$ iki ayrı bölgedir."
+    },
+    {
+      "id": "sinir-hatasi",
+      "ad": "Uçları yanlış saymak",
+      "neden": "Dâhil olmayan uçlar sayılmış ya da dâhil olanlar atılmış.",
+      "hatirlatma": "$<$ uçları dışarıda bırakır, $\\le$ içeri alır."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$|x-3|=5$ denkleminin çözüm kümesi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$\\{8\\}$",
+          "yanilgi": "tek-cozum"
+        },
+        {
+          "metin": "$\\{-2,\\ 8\\}$"
+        },
+        {
+          "metin": "$\\{2,\\ 8\\}$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$\\{-8,\\ 2\\}$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$x-3=5$ ise $x=8$.",
+        "$x-3=-5$ ise $x=-2$."
+      ]
+    },
+    {
+      "soru": "$|2x+1|=7$ denklemini sağlayan $x$ değerlerinin toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-1$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "tek-cozum"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$2x+1=7$ ise $x=3$; $2x+1=-7$ ise $x=-4$.",
+        "$3+(-4)=-1$."
+      ]
+    },
+    {
+      "soru": "$|x+2|=-3$ denkleminin kaç çözümü vardır?",
+      "secenekler": [
+        {
+          "metin": "$1$",
+          "yanilgi": "negatif-sonuc"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "negatif-sonuc"
+        },
+        {
+          "metin": "Sonsuz çoklukta",
+          "yanilgi": "negatif-sonuc"
+        },
+        {
+          "metin": "$0$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Mutlak değer en az $0$'dır, $-3$'e eşit olamaz.",
+        "Çözüm yoktur; çözüm sayısı $0$'dır."
+      ]
+    },
+    {
+      "soru": "$|x-1|<4$ eşitsizliğini sağlayan kaç tane $x$ tam sayısı vardır?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "tek-cozum"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$7$"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "sinir-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$-4<x-1<4$, yani $-3<x<5$.",
+        "Tam sayılar $-2,-1,0,1,2,3,4$; $7$ tane."
+      ]
+    },
+    {
+      "soru": "$|x+3|\\ge2$ eşitsizliğinin çözümü hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$-5\\le x\\le-1$",
+          "yanilgi": "aralik-karisti"
+        },
+        {
+          "metin": "$x\\le-5$ veya $x\\ge-1$"
+        },
+        {
+          "metin": "$x\\ge-1$",
+          "yanilgi": "tek-cozum"
+        },
+        {
+          "metin": "$x\\le1$ veya $x\\ge5$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$x+3\\le-2$ veya $x+3\\ge2$.",
+        "$x\\le-5$ veya $x\\ge-1$."
+      ]
+    },
+    {
+      "soru": "$|x-2|=|x+4|$ denklemini sağlayan $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-1$"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$-3$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$x-2=x+4$ olamaz. Öteki durum: $x-2=-(x+4)$.",
+        "$2x=-2$, $x=-1$ ($|-3|=|3|$ sağlanır)."
+      ]
+    },
+    {
+      "soru": "$|3-x|\\le1$ eşitsizliğini sağlayan $x$ tam sayılarının toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "tek-cozum"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "tek-cozum"
+        },
+        {
+          "metin": "$9$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$-1\\le3-x\\le1$, yani $2\\le x\\le4$.",
+        "$2+3+4=9$."
+      ]
+    },
+    {
+      "soru": "$\\big||x|-2\\big|=3$ denkleminin kaç farklı gerçek kökü vardır?",
+      "secenekler": [
+        {
+          "metin": "$4$",
+          "yanilgi": "negatif-sonuc"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "negatif-sonuc"
+        },
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "tek-cozum"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$|x|-2=3$ ise $|x|=5$, $x=\\pm5$.",
+        "$|x|-2=-3$ ise $|x|=-1$ olur; bu olamaz. Toplam $2$ kök."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "mutlak-deger",
+      "zorluk": [
+        2,
+        3
+      ]
+    }
+  ]
+}

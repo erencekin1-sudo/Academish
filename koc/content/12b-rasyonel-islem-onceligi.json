@@ -1,0 +1,322 @@
+{
+  "id": "rasyonel-islem-onceligi",
+  "ad": "Rasyonel sayılarda işlem önceliği ve merdiven kesirler",
+  "onkosullar": [
+    "rasyonel-siralama-ve-ondalik",
+    "islem-sirasi"
+  ],
+  "ozet": "Rasyonel sayılarda da sıra aynıdır: parantez, çarpma-bölme (soldan sağa), toplama-çıkarma.\nKesre bölmek tersiyle çarpmaktır; yalnızca bölen ters çevrilir. Ana kesir çizgisi bölme demektir ve hangi çizginin uzun olduğuna dikkat edilir.\nMerdiven kesirlerde en alttaki işlemden başlanıp yukarı çıkılır.",
+  "anlatim": [
+    {
+      "baslik": "İşlem önceliği",
+      "metin": "Parantez yoksa önce çarpma ve bölmeleri soldan sağa yaparız, sonra toplama ve çıkarmaları. Toplama yanındaki kesirle hemen birleştirilmez.",
+      "ornek": "$\\frac{1}{2}+\\frac{1}{3}\\cdot\\frac{3}{4}=\\frac{1}{2}+\\frac{1}{4}=\\frac{3}{4}$."
+    },
+    {
+      "baslik": "Ana kesir çizgisi",
+      "metin": "Kesir içinde kesir varsa uzun çizgi ana bölmedir. Üstteki ifadeyi alttakine böleriz.",
+      "ornek": "$\\frac{3}{\\frac{1}{4}}=3\\cdot4=12$, ama $\\frac{\\frac{3}{4}}{3}=\\frac{3}{4}\\cdot\\frac{1}{3}=\\frac{1}{4}$."
+    },
+    {
+      "baslik": "Merdiven kesir",
+      "metin": "En alttaki toplamdan başlarız, her basamakta sonucu ters çevirip bir üst satıra taşırız.",
+      "ornek": "$1+\\frac{1}{1+\\frac{1}{2}}=1+\\frac{1}{\\frac{3}{2}}=1+\\frac{2}{3}=\\frac{5}{3}$."
+    },
+    {
+      "baslik": "Teleskopik çarpım",
+      "metin": "$(1-\\frac{1}{n})$ biçimindeki çarpanları tek kesir yapınca ardışık pay ve paydalar sadeleşir.",
+      "ornek": "$\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{3}{4}=\\frac{1}{4}$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\dfrac{3}{4}-\\dfrac{1}{2}:\\dfrac{4}{3}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Önce bölme: $\\frac{1}{2}\\cdot\\frac{3}{4}=\\frac{3}{8}$.",
+        "$\\frac{6}{8}-\\frac{3}{8}=\\frac{3}{8}$."
+      ],
+      "cevap": "$\\dfrac{3}{8}$"
+    },
+    {
+      "soru": "$2-\\dfrac{1}{1-\\frac{1}{3}}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Payda: $1-\\frac{1}{3}=\\frac{2}{3}$.",
+        "$2-\\frac{3}{2}=\\frac{1}{2}$."
+      ],
+      "cevap": "$\\dfrac{1}{2}$"
+    },
+    {
+      "soru": "Bir sayının $\\dfrac{3}{4}$'ünün $\\dfrac{2}{3}$'ü $20$ ise bu sayı kaçtır?",
+      "adimlar": [
+        "$\\frac{3}{4}\\cdot\\frac{2}{3}=\\frac{1}{2}$, yani sayının yarısı $20$'dir.",
+        "Sayı $40$'tır."
+      ],
+      "cevap": "$40$"
+    }
+  ],
+  "ipuclari": [
+    "Önce parantezi, sonra çarpma-bölmeyi, en son toplama-çıkarmayı yap.",
+    "Bölmede yalnız ikinci kesri ters çevir. Merdiven kesirde en alttan başla."
+  ],
+  "yanilgilar": [
+    {
+      "id": "islem-sirasi",
+      "ad": "Toplamayı çarpma ya da bölmeden önce yapmak",
+      "neden": "İşlemler soldan sağa körlemesine yapılmış.",
+      "hatirlatma": "Parantez yoksa çarpma ve bölme önce gelir."
+    },
+    {
+      "id": "ters-cevirmeme",
+      "ad": "Bölmede yanlış kesri ters çevirmek",
+      "neden": "Bölen ters çevrilmeden çarpılmış ya da iki kesir de ters çevrilmiş.",
+      "hatirlatma": "Yalnızca ikinci kesir (bölen) ters çevrilir."
+    },
+    {
+      "id": "capraz-carpildi",
+      "ad": "Çarpmada içler dışlar çarpımı yapmak",
+      "neden": "Eşitlik çözme yöntemi çarpmaya uygulanmış.",
+      "hatirlatma": "Kesir çarpmada pay ile pay, payda ile payda çarpılır."
+    },
+    {
+      "id": "payda-toplama",
+      "ad": "Paydaları da toplamak ya da çıkarmak",
+      "neden": "Payda eşitlemeden pay ve paydalar ayrı ayrı işleme girmiş.",
+      "hatirlatma": "Toplama ve çıkarmada önce payda eşitlenir; payda toplanmaz."
+    },
+    {
+      "id": "carpimda-sadelestirme",
+      "ad": "Zincir çarpımda sadeleştirmeyi yanlış yapmak",
+      "neden": "Ardışık çarpanlardaki eş pay ve paydalar götürülmemiş ya da fazladan götürülmüş.",
+      "hatirlatma": "Her çarpanı tek kesir yap; ilk pay ve son payda kalır."
+    },
+    {
+      "id": "merdiven-kesir",
+      "ad": "Merdiven kesirde ters çevirmeyi unutmak",
+      "neden": "Alttaki sonuç ters çevrilmeden üste taşınmış ya da baştaki terim atlanmış.",
+      "hatirlatma": "$\\frac{1}{\\frac{3}{2}}=\\frac{2}{3}$: alttaki kesir ters döner, baştaki sayıyı da eklemeyi unutma."
+    },
+    {
+      "id": "kesir-cizgisi",
+      "ad": "Ana kesir çizgisini yanlış okumak",
+      "neden": "Hangi sayının bölünen, hangisinin bölen olduğu karışmış.",
+      "hatirlatma": "Uzun çizginin üstündeki, altındakine bölünür."
+    },
+    {
+      "id": "ters-islem",
+      "ad": "Sayıyı bulurken ters işlem yapmamak",
+      "neden": "Parçadan bütüne giderken bölmek yerine çarpılmış ya da adımlardan biri atlanmış.",
+      "hatirlatma": "Parça biliniyorsa bütün, parçanın kesre bölümüdür."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\dfrac{1}{2}+\\dfrac{1}{3}\\cdot\\dfrac{3}{4}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{5}{8}$",
+          "yanilgi": "islem-sirasi"
+        },
+        {
+          "metin": "$\\dfrac{3}{4}$"
+        },
+        {
+          "metin": "$\\dfrac{17}{18}$",
+          "yanilgi": "capraz-carpildi"
+        },
+        {
+          "metin": "$\\dfrac{1}{3}$",
+          "yanilgi": "payda-toplama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Önce çarpma: $\\frac{1}{3}\\cdot\\frac{3}{4}=\\frac{1}{4}$.",
+        "$\\frac{1}{2}+\\frac{1}{4}=\\frac{3}{4}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{2}{3}:\\dfrac{4}{9}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{3}{2}$"
+        },
+        {
+          "metin": "$\\dfrac{8}{27}$",
+          "yanilgi": "ters-cevirmeme"
+        },
+        {
+          "metin": "$\\dfrac{2}{3}$",
+          "yanilgi": "ters-cevirmeme"
+        },
+        {
+          "metin": "$\\dfrac{27}{8}$",
+          "yanilgi": "ters-cevirmeme"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İkinci kesri ters çevirip çarparız: $\\frac{2}{3}\\cdot\\frac{9}{4}=\\frac{18}{12}$.",
+        "Sadeleştirince $\\frac{3}{2}$ bulunur."
+      ]
+    },
+    {
+      "soru": "$\\left(1-\\dfrac{1}{2}\\right)\\cdot\\left(1-\\dfrac{1}{3}\\right)\\cdot\\left(1-\\dfrac{1}{4}\\right)\\cdot\\left(1-\\dfrac{1}{5}\\right)$ çarpımının sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{1}{120}$",
+          "yanilgi": "carpimda-sadelestirme"
+        },
+        {
+          "metin": "$\\dfrac{4}{5}$",
+          "yanilgi": "carpimda-sadelestirme"
+        },
+        {
+          "metin": "$\\dfrac{2}{5}$",
+          "yanilgi": "carpimda-sadelestirme"
+        },
+        {
+          "metin": "$\\dfrac{1}{5}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Çarpanlar: $\\frac{1}{2}\\cdot\\frac{2}{3}\\cdot\\frac{3}{4}\\cdot\\frac{4}{5}$.",
+        "Ardışık sayılar sadeleşir; ilk pay ve son payda kalır: $\\frac{1}{5}$."
+      ]
+    },
+    {
+      "soru": "$1+\\dfrac{1}{1+\\dfrac{1}{2}}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{5}{2}$",
+          "yanilgi": "merdiven-kesir"
+        },
+        {
+          "metin": "$\\dfrac{2}{3}$",
+          "yanilgi": "merdiven-kesir"
+        },
+        {
+          "metin": "$\\dfrac{5}{3}$"
+        },
+        {
+          "metin": "$\\dfrac{4}{3}$",
+          "yanilgi": "payda-toplama"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Alttan başlarız: $1+\\frac{1}{2}=\\frac{3}{2}$.",
+        "$\\frac{1}{\\frac{3}{2}}=\\frac{2}{3}$ ve $1+\\frac{2}{3}=\\frac{5}{3}$."
+      ]
+    },
+    {
+      "soru": "$\\left(\\dfrac{1}{2}-\\dfrac{1}{3}\\right):\\dfrac{1}{6}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{1}{36}$",
+          "yanilgi": "ters-cevirmeme"
+        },
+        {
+          "metin": "$1$"
+        },
+        {
+          "metin": "$-\\dfrac{3}{2}$",
+          "yanilgi": "islem-sirasi"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "payda-toplama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Parantez: $\\frac{3}{6}-\\frac{2}{6}=\\frac{1}{6}$.",
+        "$\\frac{1}{6}:\\frac{1}{6}=1$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{3}{\\frac{1}{4}}+\\dfrac{\\frac{3}{4}}{3}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{49}{4}$"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "kesir-cizgisi"
+        },
+        {
+          "metin": "$\\dfrac{57}{4}$",
+          "yanilgi": "kesir-cizgisi"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "kesir-cizgisi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Birinci kesir: $3:\\frac{1}{4}=3\\cdot4=12$. İkinci kesir: $\\frac{3}{4}:3=\\frac{3}{4}\\cdot\\frac{1}{3}=\\frac{1}{4}$.",
+        "$12+\\frac{1}{4}=\\frac{49}{4}$."
+      ]
+    },
+    {
+      "soru": "$2-\\dfrac{1}{2}:\\dfrac{1}{4}+1$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "islem-sirasi"
+        },
+        {
+          "metin": "$-1$",
+          "yanilgi": "islem-sirasi"
+        },
+        {
+          "metin": "$\\dfrac{23}{8}$",
+          "yanilgi": "ters-cevirmeme"
+        },
+        {
+          "metin": "$1$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Önce bölme: $\\frac{1}{2}\\cdot4=2$.",
+        "Soldan sağa: $2-2+1=1$."
+      ]
+    },
+    {
+      "soru": "Bir sayının $\\dfrac{2}{3}$'sinin $\\dfrac{3}{5}$'i $24$ ise bu sayı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{48}{5}$",
+          "yanilgi": "ters-islem"
+        },
+        {
+          "metin": "$36$",
+          "yanilgi": "ters-islem"
+        },
+        {
+          "metin": "$60$"
+        },
+        {
+          "metin": "$40$",
+          "yanilgi": "ters-islem"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$\\frac{2}{3}\\cdot\\frac{3}{5}=\\frac{2}{5}$; sayının $\\frac{2}{5}$'i $24$'tür.",
+        "Sayı $=24:\\frac{2}{5}=24\\cdot\\frac{5}{2}=60$."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "rasyonel-islem",
+      "zorluk": [
+        1,
+        3
+      ]
+    }
+  ]
+}

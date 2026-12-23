@@ -302,7 +302,7 @@
         }
         const bitti = !s.yardimli && M.ustalik(ust) === 'usta';
         const mesaj = bitti
-          ? { tur: 'konuTamam', metin: 'Tebrikler, ' + konu.ad + ' konusunda ustalaştın!' }
+          ? { tur: 'konuTamam', metin: 'Tebrikler, ' + konu.ad + ' konusunda ustalaştın! Konu 1-3-7 tekrar takvimine eklendi.' }
           : {
               tur: 'yeniSoru',
               metin: s.yardimli
@@ -408,7 +408,7 @@
     return k;
   }
 
-  const api = { normalizeKonu, onkosulEksik, act, kKey };
+  const api = { normalizeKonu, onkosulEksik, act, kKey, mcIndeks };
   root.AGS_KOC_TOPIC = api;
   if (node) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

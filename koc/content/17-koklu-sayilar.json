@@ -1,0 +1,321 @@
+{
+  "id": "koklu-sayilar",
+  "ad": "Köklü sayılar: sadeleştirme ve toplama",
+  "onkosullar": [
+    "uslu-sayilarda-islemler"
+  ],
+  "ozet": "$a\\ge0$ için $\\sqrt{a}$, karesi $a$ olan negatif olmayan sayıdır. $\\sqrt{a^2}=|a|$ olur.\nTam kare çarpan kökten karekökü alınarak çıkar: $\\sqrt{72}=\\sqrt{36\\cdot2}=6\\sqrt{2}$.\nYalnızca kök içleri aynı olan sayılar toplanır; $\\sqrt{a}+\\sqrt{b}$, $\\sqrt{a+b}$ değildir.",
+  "anlatim": [
+    {
+      "baslik": "Karekök nedir?",
+      "metin": "$\\sqrt{a}$, karesi $a$ olan ve negatif olmayan sayıdır. Kök içi negatif olamaz. $\\sqrt{(-5)^2}$ de pozitiftir, çünkü önce kare alınır.",
+      "ornek": "$\\sqrt{(-5)^2}=\\sqrt{25}=5$."
+    },
+    {
+      "baslik": "Kök dışına çıkarma",
+      "metin": "Kök içini, biri en büyük tam kare olan iki çarpana ayırırız. Tam karenin karekökü dışarı çıkar.",
+      "ornek": "$\\sqrt{50}=\\sqrt{25\\cdot2}=5\\sqrt{2}$."
+    },
+    {
+      "baslik": "Toplama ve çıkarma",
+      "metin": "Kök içleri aynı olunca katsayılar toplanır, tıpkı $5x+3x$ gibi. Kök içleri farklıysa önce sadeleştirmeyi deneriz.",
+      "ornek": "$\\sqrt{50}+\\sqrt{18}=5\\sqrt{2}+3\\sqrt{2}=8\\sqrt{2}$."
+    },
+    {
+      "baslik": "Sıralama",
+      "metin": "Kök dışındaki sayının karesi alınarak kök içine sokulur; sonra kök içleri karşılaştırılır.",
+      "ornek": "$2\\sqrt{3}=\\sqrt{12}$ ve $3\\sqrt{2}=\\sqrt{18}$ olduğundan $3\\sqrt{2}$ büyüktür."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\sqrt{48}$ sayısını sadeleştirelim.",
+      "adimlar": [
+        "$48=16\\cdot3$.",
+        "$\\sqrt{48}=4\\sqrt{3}$."
+      ],
+      "cevap": "$4\\sqrt{3}$"
+    },
+    {
+      "soru": "$\\sqrt{27}-\\sqrt{12}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "$3\\sqrt{3}-2\\sqrt{3}$.",
+        "$\\sqrt{3}$."
+      ],
+      "cevap": "$\\sqrt{3}$"
+    },
+    {
+      "soru": "$\\sqrt{0{,}25}$ kaçtır?",
+      "adimlar": [
+        "$0{,}25=\\frac{25}{100}$.",
+        "$\\frac{5}{10}=0{,}5$."
+      ],
+      "cevap": "$0{,}5$"
+    }
+  ],
+  "ipuclari": [
+    "Kök içinde en büyük tam kare çarpanı ara ($4,9,16,25,36,\\dots$).",
+    "Kök dışına çarpanın karekökü çıkar. Toplama için kök içleri aynı olmalı."
+  ],
+  "yanilgilar": [
+    {
+      "id": "kare-cikti",
+      "ad": "Tam karenin kendisini dışarı çıkarmak",
+      "neden": "Çarpanın karekökü alınmamış.",
+      "hatirlatma": "$\\sqrt{36\\cdot2}=6\\sqrt{2}$: dışarı $36$ değil $6$ çıkar."
+    },
+    {
+      "id": "kok-toplama",
+      "ad": "Kökleri kök içinde toplamak",
+      "neden": "$\\sqrt{a}+\\sqrt{b}=\\sqrt{a+b}$ sanılmış ya da toplamın kökü parçalanmış.",
+      "hatirlatma": "$\\sqrt{9}+\\sqrt{16}=7$ ama $\\sqrt{9+16}=5$."
+    },
+    {
+      "id": "katsayi-unutuldu",
+      "ad": "Kök dışındaki katsayıyı işleme katmamak",
+      "neden": "Çıkan sayı katsayıyla çarpılmamış ya da toplanmış.",
+      "hatirlatma": "Kökten çıkan sayı, öndeki katsayıyla çarpılır."
+    },
+    {
+      "id": "isaret-hatasi",
+      "ad": "Çıkarma işaretini atlamak",
+      "neden": "Çıkarılması gereken terim toplanmış.",
+      "hatirlatma": "Her terimi önündeki işaretle birlikte al."
+    },
+    {
+      "id": "mutlak-deger",
+      "ad": "$\\sqrt{a^2}$ ifadesini negatif bırakmak",
+      "neden": "Karekökün negatif olamayacağı unutulmuş.",
+      "hatirlatma": "$\\sqrt{a^2}=|a|$: sonuç hiçbir zaman negatif değildir."
+    },
+    {
+      "id": "tanim",
+      "ad": "Kök içi koşulunu yanlış kurmak",
+      "neden": "Kök içinin en az $0$ olması gerektiği kullanılmamış.",
+      "hatirlatma": "Karekökün tanımlı olması için kök içi $\\ge0$ olmalıdır."
+    },
+    {
+      "id": "kok-alinmadi",
+      "ad": "Ondalık sayının karekökünü yanlış almak",
+      "neden": "Kök yarım bırakılmış ya da virgül kaydırılmış.",
+      "hatirlatma": "Ondalığı kesre çevir: $\\sqrt{0{,}09}=\\frac{3}{10}$."
+    },
+    {
+      "id": "icine-alma",
+      "ad": "Katsayıyı kök içine karesiyle almamak",
+      "neden": "Yalnız kök içleri karşılaştırılmış.",
+      "hatirlatma": "$a\\sqrt{b}=\\sqrt{a^2\\cdot b}$: katsayı içeri karesiyle girer."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\sqrt{72}$ sayısının sadeleşmiş biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$36\\sqrt{2}$",
+          "yanilgi": "kare-cikti"
+        },
+        {
+          "metin": "$6\\sqrt{2}$"
+        },
+        {
+          "metin": "$2\\sqrt{6}$",
+          "yanilgi": "kare-cikti"
+        },
+        {
+          "metin": "$9\\sqrt{8}$",
+          "yanilgi": "kare-cikti"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$72=36\\cdot2$.",
+        "$\\sqrt{36}\\cdot\\sqrt{2}=6\\sqrt{2}$."
+      ]
+    },
+    {
+      "soru": "$\\sqrt{50}+\\sqrt{18}-\\sqrt{8}$ işleminin sonucu hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$6\\sqrt{2}$"
+        },
+        {
+          "metin": "$\\sqrt{60}$",
+          "yanilgi": "kok-toplama"
+        },
+        {
+          "metin": "$10\\sqrt{2}$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$30\\sqrt{2}$",
+          "yanilgi": "kare-cikti"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$5\\sqrt{2}+3\\sqrt{2}-2\\sqrt{2}$.",
+        "$(5+3-2)\\sqrt{2}=6\\sqrt{2}$."
+      ]
+    },
+    {
+      "soru": "$\\sqrt{(-5)^2}$ ifadesinin değeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-5$",
+          "yanilgi": "mutlak-deger"
+        },
+        {
+          "metin": "$25$",
+          "yanilgi": "kok-alinmadi"
+        },
+        {
+          "metin": "$-25$",
+          "yanilgi": "mutlak-deger"
+        },
+        {
+          "metin": "$5$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$(-5)^2=25$.",
+        "$\\sqrt{25}=5$."
+      ]
+    },
+    {
+      "soru": "$\\sqrt{2x-6}$ ifadesinin bir gerçek sayı olması için $x$ en az kaç olmalıdır?",
+      "secenekler": [
+        {
+          "metin": "$0$",
+          "yanilgi": "tanim"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "tanim"
+        },
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$-3$",
+          "yanilgi": "tanim"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Kök içi negatif olamaz: $2x-6\\ge0$.",
+        "$x\\ge3$; en küçük değer $3$'tür."
+      ]
+    },
+    {
+      "soru": "$3\\sqrt{12}=a\\sqrt{3}$ ise $a$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "katsayi-unutuldu"
+        },
+        {
+          "metin": "$6$"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "katsayi-unutuldu"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "kare-cikti"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$\\sqrt{12}=2\\sqrt{3}$.",
+        "$3\\cdot2\\sqrt{3}=6\\sqrt{3}$, $a=6$."
+      ]
+    },
+    {
+      "soru": "$\\sqrt{0{,}09}+\\sqrt{0{,}16}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$0{,}7$"
+        },
+        {
+          "metin": "$0{,}5$",
+          "yanilgi": "kok-toplama"
+        },
+        {
+          "metin": "$0{,}25$",
+          "yanilgi": "kok-alinmadi"
+        },
+        {
+          "metin": "$0{,}07$",
+          "yanilgi": "kok-alinmadi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$\\sqrt{\\frac{9}{100}}=0{,}3$ ve $\\sqrt{\\frac{16}{100}}=0{,}4$.",
+        "$0{,}3+0{,}4=0{,}7$."
+      ]
+    },
+    {
+      "soru": "$\\sqrt{9+16}$ ifadesinin değeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "kok-toplama"
+        },
+        {
+          "metin": "$25$",
+          "yanilgi": "kok-alinmadi"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "kok-toplama"
+        },
+        {
+          "metin": "$5$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Önce kök içi: $9+16=25$.",
+        "$\\sqrt{25}=5$; $3+4$ yazmak yanlıştır."
+      ]
+    },
+    {
+      "soru": "Aşağıdaki sayılardan hangisi en büyüktür?",
+      "secenekler": [
+        {
+          "metin": "$2\\sqrt{3}$",
+          "yanilgi": "icine-alma"
+        },
+        {
+          "metin": "$\\sqrt{15}$",
+          "yanilgi": "icine-alma"
+        },
+        {
+          "metin": "$3\\sqrt{2}$"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "icine-alma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Hepsini kök içine alırız: $\\sqrt{18}$, $\\sqrt{12}$, $\\sqrt{15}$, $\\sqrt{16}$.",
+        "En büyüğü $\\sqrt{18}=3\\sqrt{2}$'dir."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "koklu-islem",
+      "zorluk": [
+        1,
+        2
+      ]
+    }
+  ]
+}

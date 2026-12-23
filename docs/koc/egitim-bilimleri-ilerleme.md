@@ -170,3 +170,10 @@ Q73–80 Mevzuat yer tutucuları (`8 × 5 = 40` soru) `tc-anayasasi`, `kanun-173
 - **222 s.K. (17):** `MEVZUAT-CS` Teşkilat Q9 anahtarı `C` (*özel eğitim isteğe bağlı*) çelişkisi (`k222a-kt-10` → `dogrulanmadi: true`); KITAP KT Q4 para cezası (`250/400/100 TL`) çelişkisi (`k222b-kt-9` → `dogrulanmadi: true`); s. 610 yarım cümle dizgi hatası.
 - **7528 s.K. (18):** `p-622` sonunda *Anahtar Notlar* bitiyor (Konu Testi `p-616..619`'da tam 20 soru); KT S5 anahtar hatası (`A` yerine *yalnız II*); KT S19 başlık/ifade hatası; tablo başlığında `"AKADEMİK İZLEME VE YÖNLENDİRME KURULU"` / `"Baknın"` dizgi hataları.
 - **Deneme Q73–80 notları:** D1 Q80 bent atfı `(b)` yerine `(a)`; D2 Q74 *hükümeti denetleme* (eski ibare), Q75 *"okullar"* düşmüş; D4 Q79 `(ç)` bendi atlanmış, Q77 *özel idare/köy tüzel kişiliği*; D5 Q75 `"Mili"`, Q79 `23. 310` boşluk.
+
+## Ek Soru Havuzu (23 Aralık 2026)
+
+- Kullanıcı onayıyla, bekleyen 110 dayanaksız SB sorusu `koc/content-eb/ek-havuz/` altına ayrı havuz olarak eklendi: 66 öğretim teknolojisi (6 test) + 44 öğretim yaklaşımı/TYMM (4 test).
+- Havuz yalnız "Ek Soru Havuzu" sekmesinde, "yayınevi anahtarı, kitapla doğrulanmadı" notuyla görünür. Konu testlerine, denemelere ve doğrulanmış soru sayısına (849) karışmaz; `dogrulama` alanı taşıması doğrulayıcıda yasaktır.
+- 110 soru kaynak sayfalarla ve anahtar tablosuyla (PDF 106–109) yeniden karşılaştırıldı. Taramada `MAA T5 S7 → D` diye geçen soru sayfada 8. sorudur, anahtarı C'dir (`sb-maa-t5-s8`). Küçük kelime hataları düzeltildi, 5 soru görseli `quiz/sb-ek/` altındadır.
+- `BELIRSIZ` / çelişkili 4 soru (`KK T5 S5`, `KK T6 S8`, `EOT T4 S2`, `EOT T4 S6`) alınmadı.

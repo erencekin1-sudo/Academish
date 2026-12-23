@@ -1,3 +1,13 @@
+/* Yerel yazı tipleri (SIL OFL, Google Fonts; değişken ağırlık, latin + latin-ext) — çevrimdışı açılışta da aynı görünüm */
+@font-face { font-family: "Caveat"; font-weight: 500 700; font-display: swap; src: url("fonts/caveat-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Caveat"; font-weight: 500 700; font-display: swap; src: url("fonts/caveat-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400 600; font-display: swap; src: url("fonts/jetbrains-mono-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400 600; font-display: swap; src: url("fonts/jetbrains-mono-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Newsreader"; font-weight: 400 600; font-display: swap; src: url("fonts/newsreader-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Newsreader"; font-weight: 400 600; font-display: swap; src: url("fonts/newsreader-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 400 700; font-display: swap; src: url("fonts/schibsted-grotesk-latin-ext.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Schibsted Grotesk"; font-weight: 400 700; font-display: swap; src: url("fonts/schibsted-grotesk-latin.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
 /* =========================================================
    AGS DEFTER TASARIM SİSTEMİ — DESIGN TOKENS
    ========================================================= */
@@ -55,7 +65,7 @@
 
   /* --- Tipografi & Satır Ritmi --- */
   --font-sans: "Schibsted Grotesk", system-ui, sans-serif;
-  --font-editorial: "Literata", Georgia, serif;
+  --font-editorial: "Newsreader", Georgia, serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
   --ruled-step: 28px;
 
@@ -408,7 +418,7 @@ header {
   padding: 6px 11px;
   font-size: 0.82rem;
   font-weight: 500;
-  min-block-size: 34px;
+  min-block-size: 44px;
   border-radius: 999px;
   background: var(--paper-elevated);
   color: var(--ink-muted);
@@ -452,7 +462,7 @@ nav button {
   font-weight: 500;
   font-size: 0.88rem;
   white-space: nowrap;
-  min-block-size: 38px;
+  min-block-size: 44px;
   transition: background-color 140ms ease, color 140ms ease;
 }
 
@@ -625,7 +635,7 @@ button {
   border: 1px solid transparent;
   border-radius: 8px;
   padding: 8px 14px;
-  min-block-size: 40px;
+  min-block-size: 44px;
   cursor: pointer;
   transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
 }
@@ -650,7 +660,7 @@ input, select, textarea {
   width: 100%;
   margin: 5px 0;
   padding: 9px 11px;
-  min-block-size: 42px;
+  min-block-size: 44px;
   background: var(--paper);
   color: var(--ink);
   border: 1px solid var(--border-paper);
@@ -703,6 +713,7 @@ details.ders[data-ders="turkce"] { --ders-color: var(--tab-yetenek); }
 
 a.yt-link {
   display: inline-flex;
+  min-block-size: 44px;
   align-items: center;
   gap: 6px;
   color: var(--ribbon);
@@ -808,7 +819,7 @@ a.yt-link:hover { color: var(--ribbon-hover); border-color: var(--ribbon); }
   font-family: var(--font-mono);
   font-variant-numeric: tabular-nums;
   padding: 4px 8px;
-  min-block-size: 32px;
+  min-block-size: 44px;
   font-size: 0.82rem;
   background: var(--paper-elevated);
   color: var(--ink-muted);
@@ -861,7 +872,7 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
 
 .day-bar { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
 .day-nav { display: flex; gap: 6px; align-items: center; }
-.day-nav button { padding: 5px 11px; min-block-size: 36px; font-size: 0.86rem; }
+.day-nav button { min-inline-size: 44px; padding: 5px 11px; font-size: 0.86rem; }
 
 .mission {
   background: var(--paper-elevated);
@@ -1025,7 +1036,7 @@ footer label {
   border: 1px solid var(--border-paper);
   border-radius: 8px;
   padding: 8px 14px;
-  min-block-size: 40px;
+  min-block-size: 44px;
   font-weight: 500;
 }
 footer label:hover { background: var(--paper); border-color: var(--ink-muted); }
@@ -1147,7 +1158,7 @@ nav button.on::before { background: var(--tab-color, var(--ribbon)); }
   .nb-brand { font-size: 1.6rem; }
   nav { flex-direction: column; gap: 2px; padding: 0; overflow: visible; -webkit-mask-image: none; mask-image: none; }
   nav button {
-    text-align: left; padding: 10px 14px; border-radius: 10px; min-block-size: 42px; font-size: 0.95rem;
+    text-align: left; padding: 10px 14px; border-radius: 10px; min-block-size: 44px; font-size: 0.95rem;
     border: 0; display: flex; align-items: center; justify-content: space-between;
   }
   nav button:hover { background: color-mix(in srgb, var(--paper-elevated) 70%, transparent); }
@@ -1163,7 +1174,7 @@ section details.ders, section details.card {
   box-shadow: none; padding: 12px 2px; margin: 0;
 }
 section details.ders:first-of-type { margin-top: 10px; }
-details.ders > summary { list-style: none; display: flex; align-items: center; font-size: 1.02rem; }
+details.ders > summary { list-style: none; display: flex; align-items: center; min-block-size: 44px; font-size: 1.02rem; }
 details.ders > summary::-webkit-details-marker { display: none; }
 details.ders > summary::after {
   content: ""; margin-left: auto; inline-size: 8px; block-size: 8px; flex: none;
@@ -1242,9 +1253,9 @@ details.ders > summary small { margin-left: 8px; }
 .opts button:disabled:not(.ok):not(.no) { opacity: 0.45; }
 
 .q-steps { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
-.q-nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(26px, 1fr)); gap: 4px; margin: 0; }
+.q-nav { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 4px; margin: 0; }
 .q-nav button {
-  min-block-size: 26px; padding: 0; border-radius: 999px; font-size: 0.68rem; font-family: var(--font-mono);
+  min-block-size: 44px; padding: 0; border-radius: 999px; font-size: 0.68rem; font-family: var(--font-mono);
   background: transparent; color: var(--ink-muted); border: 1px solid var(--border-paper);
 }
 .q-nav button.cur { border: 2px solid var(--ribbon); color: var(--ribbon); font-weight: 700; }
@@ -1401,7 +1412,6 @@ details.card[open] > summary { margin-bottom: 8px; }
   --hl-yellow: rgba(255, 222, 89, 0.6);
   --ribbon: #2A3A9C; --ribbon-hover: #1F2D7E;
   --accent: #1F6F4A; --warn: #8A5200; --bad: #B4233A;
-  --font-editorial: "Newsreader", Georgia, serif;
   --font-hand: "Caveat", "Segoe Print", "Bradley Hand", cursive;
   --ruled-step: 32px;
   --shadow-book: 0 24px 46px -20px rgba(40, 50, 60, 0.4), 0 2px 6px rgba(40, 50, 60, 0.1);
@@ -1500,7 +1510,7 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
 .q-no span { font-family: var(--font-hand); font-size: 1.5rem; color: var(--ink-muted); }
 .opts button { font-family: var(--font-hand); font-size: 1.7rem; font-weight: 700; border-radius: 50% 46% 52% 48%; box-shadow: none; line-height: 1; }
 .opts button.sel { border-radius: 46% 52% 48% 50%; transform: rotate(-3deg) scale(1.05); }
-.q-nav button { font-family: var(--font-hand); font-size: 1.05rem; font-weight: 600; min-block-size: 28px; box-shadow: none; }
+.q-nav button { font-family: var(--font-hand); font-size: 1.05rem; font-weight: 600; box-shadow: none; }
 .q-main { border-radius: 6px 12px 8px 12px; }
 
 /* ---------- Eğitim Koçu test ekranı: cevap kâğıdı + el yazısı şıklar ---------- */
@@ -1550,6 +1560,8 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
 
 @media (prefers-reduced-motion: reduce) {
   .lanes i::after { animation: none; }
+  *, ::before, ::after { transition-duration: 0.01ms !important; }
+  button:hover:not([disabled]), button:active:not([disabled]) { transform: none; }
   * { scroll-behavior: auto !important; }
 }
 
@@ -1565,3 +1577,26 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
 .defter-bek .inline { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 8px; }
 .defter-bek .inline input { flex: 1 1 240px; }
 .note-img { display: block; max-width: min(100%, 560px); height: auto; margin: 8px 0; border-radius: 6px; }
+
+/* ---------- Onay penceresi ve durum bildirimi ---------- */
+#onay {
+  max-inline-size: min(440px, calc(100vw - 32px)); padding: 22px 24px 18px;
+  color: var(--ink); background: var(--paper-elevated);
+  border: 1.5px solid var(--ink-muted); border-radius: 6px 12px 8px 14px; box-shadow: var(--shadow-book);
+}
+#onay:modal { overscroll-behavior: contain; }
+#onay::backdrop { background: rgba(11, 16, 32, 0.5); overflow: hidden; overscroll-behavior: contain; }
+#onay h1 { margin: 0 0 18px; font-size: 1.2rem; font-weight: 600; line-height: 1.45; }
+#onay form { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+#durum {
+  position: fixed; inset-inline: 0; inset-block-end: 16px; z-index: 20; inline-size: fit-content; max-inline-size: min(560px, calc(100vw - 32px));
+  margin: 0 auto; padding: 11px 16px; font-size: 0.98rem; pointer-events: none;
+  color: var(--ink); background: var(--paper-elevated); border: 1.5px solid var(--ink-muted); border-radius: 6px 12px 8px 14px; box-shadow: var(--shadow-book);
+}
+#durum.hata { border-color: var(--bad); color: var(--bad); }
+#durum:empty { padding: 0; border: 0; box-shadow: none; }
+
+/* ---------- Süre doldu, klavye ipucu, sekme odağı ---------- */
+.koc .q-no #eb-timer.doldu { background: var(--bad); color: var(--on-bad); font-weight: 600; }
+@media (hover: none) { .klavye { display: none; } }
+nav button:focus-visible { outline-offset: -3px; }

@@ -10,6 +10,15 @@
   if (node) {
     require('./templates/kesir-toplama.js');
     require('./templates/tam-sayi-toplama.js');
+    require('./templates/ebob-ekok.js');
+    require('./templates/rasyonel-islem.js');
+    require('./templates/birinci-derece-denklem.js');
+    require('./templates/esitsizlik-tam-sayi.js');
+    require('./templates/mutlak-deger.js');
+    require('./templates/uslu-islem.js');
+    require('./templates/koklu-islem.js');
+    require('./templates/ozdeslik.js');
+    require('./templates/oran-oranti.js');
   }
   const TOPIC = node ? require('./topic.js') : root.AGS_KOC_TOPIC;
   const TOPIC_VIEW = node ? require('./topic-view.js') : root.AGS_KOC_TOPIC_VIEW;
@@ -307,6 +316,64 @@
     }
   }
 
+  // Durumu ilerletir ve önceki/sonraki farktan SRS olaylarını türetir (Eğitim Koçu ile aynı olay biçimi).
+  function actWithEvents(koc, eylem, veri, konular) {
+    const liste = konularAl(konular);
+    const once = normalize(koc, liste);
+    const state = act(once, eylem, veri, liste);
+    const srsEvents = [];
+    const mc = eylem === 'sec';
+    if (!mc && eylem !== 'cevapla') return { state, srsEvents };
+
+    const o = mc ? once.konu && once.konu.soru : once.aktif;
+    const s = mc ? state.konu && state.konu.soru : state.aktif;
+    if (!o || !s) return { state, srsEvents };
+    const konu = konuBul(liste, mc ? once.konu.id : o.konu);
+    const key = mc ? 'k:' + konu.id : uygKey(o);
+    const ust = state.ustalik[key];
+
+    if (s.cozuldu && !o.cozuldu) {
+      if (konu && !o.yardimli && M.ustalik(ust) === 'usta') {
+        srsEvents.push({ tur: 'konuTamam', konuId: 'mat-' + konu.id, dersId: 'matematik', ad: konu.ad });
+      }
+      return { state, srsEvents };
+    }
+    if (s.yanlis <= o.yanlis) return { state, srsEvents };
+
+    if (mc) {
+      const i = TOPIC.mcIndeks(konu, o.no);
+      const q = konu.sorular[i];
+      srsEvents.push({
+        tur: 'yanlisSoru',
+        key: 'mat|' + konu.id + '|' + i,
+        ders: 'Matematik',
+        soru: '[' + konu.ad + '] ' + q.soru,
+        bilgi: 'Doğru cevap: ' + q.secenekler[q.dogru].metin
+      });
+    }
+    const yid = o.yardimli ? null : ust.son[ust.son.length - 1].yanilgiId;
+    if (yid && M.yanilgiSayisi(ust, yid) >= 2) {
+      const t = mc ? null : G.get(o.sablon);
+      const y = (konu && konu.yanilgilar.find((x) => x.id === yid)) || (t && t.yanilgilar && t.yanilgilar[yid]);
+      const ad = konu ? konu.ad : t.ad;
+      if (y) srsEvents.push({
+        tur: 'zayifKavram',
+        card: {
+          id: 'mat-y|' + key + '|' + yid,
+          on: '[' + ad + '] Şu hatayı önlemek için neye dikkat etmelisin: ' + y.ad + '?',
+          arka: y.hatirlatma + (y.neden ? ' (Neden yanlış: ' + y.neden + ')' : ''),
+          etiket: 'Matematik Koçu · ' + ad
+        }
+      });
+    }
+    return { state, srsEvents };
+  }
+
+  // 1-3-7 takvimine henüz girmemiş ilk konu
+  function siradakiKonu(topics, konular) {
+    return konularAl(konular).find((k) => !(duz(topics) && topics['mat-' + k.id])) || null;
+  }
+
   // ---- HTML ----
   // Düz metindeki $…$ matematik parçalarını KaTeX'e verir; yoksa ham \frac kalıbını destekler.
   function satir(metin, esc) {
@@ -330,7 +397,7 @@
       ? esc(konuObj.ad) + ' <small>' + (konuObj.ad !== t.ad ? esc(t.ad) + ' · ' : '') + 'zorluk ' + esc(a.zorluk) + '</small>'
       : esc(t.ad) + ' <small>zorluk ' + esc(a.zorluk) + '</small>';
     let html = '<section class="koc"><h3>' + baslik + '</h3>' +
-      '<div class="koc-soru">' + MATH.html(soru.soruLatex) + '</div>';
+      (soru.soruMetin ? '<div class="koc-soru-metin">' + satirlar(soru.soruMetin, esc) + '</div>' : '<div class="koc-soru">' + MATH.html(soru.soruLatex) + '</div>');
     if (!a.cozuldu) {
       html += '<input type="text" inputmode="text" autocomplete="off" id="koc-girdi" placeholder="Cevabın (ör. ' + esc(ornek) + ')" aria-label="Cevap">' +
         '<div class="koc-btns"><button data-koc="cevapla">Cevapla</button>' +
@@ -386,7 +453,7 @@
     return html;
   }
 
-  const api = { normalize, view, act };
+  const api = { normalize, view, act, actWithEvents, siradakiKonu };
   root.AGS_KOC_UI = api;
   if (node) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

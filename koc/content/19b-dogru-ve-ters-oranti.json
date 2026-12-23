@@ -1,0 +1,309 @@
+{
+  "id": "dogru-ve-ters-oranti",
+  "ad": "Doğru, ters ve bileşik orantı",
+  "onkosullar": [
+    "oran-ve-oranti"
+  ],
+  "ozet": "Doğru orantıda biri artınca öteki aynı oranda artar; bölüm sabittir: $\\frac{y}{x}=k$.\nTers orantıda biri artınca öteki aynı oranda azalır; çarpım sabittir: $x\\cdot y=k$.\nİşçi-gün gibi bileşik sorularda (işçi · saat · gün) çarpımı aynı iş için sabittir.",
+  "anlatim": [
+    {
+      "baslik": "Doğru orantı",
+      "metin": "Çokluklar birlikte aynı katla değişir. Bölümleri sabittir, çapraz çarpım yapılır.",
+      "ornek": "$5$ kalem $40$ TL ise $8$ kalem $\\frac{40\\cdot8}{5}=64$ TL'dir."
+    },
+    {
+      "baslik": "Ters orantı",
+      "metin": "Biri katlanınca öteki aynı kata bölünür. Çarpımları sabittir, yan yana çarpılır.",
+      "ornek": "$6$ işçi işi $10$ günde bitiriyorsa toplam iş $60$ işçi-gündür; $4$ işçi $60:4=15$ günde bitirir."
+    },
+    {
+      "baslik": "Paylaştırma",
+      "metin": "Doğru orantılı paylar $mk,nk,\\dots$; ters orantılı paylar $\\frac{k}{m},\\frac{k}{n},\\dots$ biçiminde yazılır. Ters orantıda küçük sayıya büyük pay düşer.",
+      "ornek": "$2,3,4$ ile ters orantılı paylar $\\frac{k}{2},\\frac{k}{3},\\frac{k}{4}$, yani $6,4,3$ ile doğru orantılıdır."
+    },
+    {
+      "baslik": "Bileşik orantı",
+      "metin": "Aynı iş için işçi, günlük saat ve gün çarpımı değişmez. İki durumu yazıp eşitleriz.",
+      "ornek": "$3$ işçi günde $8$ saatten $10$ günde: $240$ işçi-saat. $5$ işçi günde $6$ saat çalışırsa $240:30=8$ gün."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$4$ musluk havuzu $6$ saatte dolduruyorsa $3$ musluk kaç saatte doldurur?",
+      "adimlar": [
+        "Ters orantı: $4\\cdot6=24$.",
+        "$24:3=8$."
+      ],
+      "cevap": "$8$"
+    },
+    {
+      "soru": "$72$ sayısını $1$ ve $5$ ile doğru orantılı iki parçaya ayıralım.",
+      "adimlar": [
+        "$k+5k=72$, $k=12$.",
+        "Parçalar $12$ ve $60$."
+      ],
+      "cevap": "$12$ ve $60$"
+    },
+    {
+      "soru": "$x$, $y$ ile doğru, $z$ ile ters orantılı; $x=6$, $y=3$, $z=2$ ise orantı sabiti kaçtır?",
+      "adimlar": [
+        "$x=\\frac{k\\cdot y}{z}$.",
+        "$6=\\frac{3k}{2}$, $k=4$."
+      ],
+      "cevap": "$4$"
+    }
+  ],
+  "ipuclari": [
+    "Biri artınca öteki artıyor mu, azalıyor mu? Önce bunu söyle.",
+    "Doğru orantıda bölüm, ters orantıda çarpım sabit. Ters paylaştırmada küçük sayıya büyük pay düşer."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ters-dogru-karisti",
+      "ad": "Ters orantı ile doğru orantıyı karıştırmak",
+      "neden": "Çarpım sabitken bölüm (ya da tersi) sabit alınmış.",
+      "hatirlatma": "İşçi artarsa gün azalır: ters. Kalem artarsa ücret artar: doğru."
+    },
+    {
+      "id": "farkla-oran",
+      "ad": "Farkı eklemek ya da çıkarmak",
+      "neden": "Çokluklar katla değil farkla değiştirilmiş.",
+      "hatirlatma": "Orantıda çarpma ve bölme vardır; \"$2$ işçi eksik, $2$ gün fazla\" denemez."
+    },
+    {
+      "id": "kat-verildi",
+      "ad": "Sabiti cevap vermek",
+      "neden": "$k$ ya da birim değer bulunup durulmuş.",
+      "hatirlatma": "Bulduğun sabiti istenen çokluğa çevir."
+    },
+    {
+      "id": "carpim-verildi",
+      "ad": "Sabit çarpımı cevap vermek",
+      "neden": "Toplam iş, gün ya da saat sanılmış.",
+      "hatirlatma": "Toplam işi yeni işçi (ya da musluk) sayısına bölmeyi unutma."
+    },
+    {
+      "id": "oran-sirasi",
+      "ad": "Payları yanlış sayılarla eşlemek",
+      "neden": "Başka bir sayıya düşen pay verilmiş.",
+      "hatirlatma": "Ters orantıda en küçük sayıya en büyük pay düşer."
+    },
+    {
+      "id": "eksik-etken",
+      "ad": "Bileşik orantıda bir etkeni atlamak",
+      "neden": "Günlük saat ya da işçi sayısındaki değişim kullanılmamış.",
+      "hatirlatma": "Bütün etkenleri çarpıp iki durumu eşitle."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$5$ kalem $40$ TL ise aynı kalemden $8$ tanesi kaç TL'dir?",
+      "secenekler": [
+        {
+          "metin": "$25$",
+          "yanilgi": "ters-dogru-karisti"
+        },
+        {
+          "metin": "$64$"
+        },
+        {
+          "metin": "$43$",
+          "yanilgi": "farkla-oran"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "kat-verildi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Doğru orantı: bir kalem $40:5=8$ TL.",
+        "$8\\cdot8=64$ TL."
+      ]
+    },
+    {
+      "soru": "Bir işi $6$ işçi $10$ günde bitiriyor. Aynı işi $4$ işçi kaç günde bitirir?",
+      "secenekler": [
+        {
+          "metin": "$15$"
+        },
+        {
+          "metin": "$\\dfrac{20}{3}$",
+          "yanilgi": "ters-dogru-karisti"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "farkla-oran"
+        },
+        {
+          "metin": "$60$",
+          "yanilgi": "carpim-verildi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ters orantı: toplam iş $6\\cdot10=60$ işçi-gün.",
+        "$60:4=15$ gün."
+      ]
+    },
+    {
+      "soru": "$130$ TL, $2$, $3$ ve $4$ sayılarıyla ters orantılı olarak üç kişiye paylaştırılıyor. $2$'ye karşılık gelen pay kaç TL'dir?",
+      "secenekler": [
+        {
+          "metin": "$30$",
+          "yanilgi": "oran-sirasi"
+        },
+        {
+          "metin": "$40$",
+          "yanilgi": "oran-sirasi"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "kat-verildi"
+        },
+        {
+          "metin": "$60$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Paylar $\\frac{k}{2},\\frac{k}{3},\\frac{k}{4}$; $12$ ile genişletince $6m,4m,3m$ olur.",
+        "$13m=130$, $m=10$; $2$'ye düşen pay $6\\cdot10=60$."
+      ]
+    },
+    {
+      "soru": "$y$, $x$ ile doğru orantılıdır. $x=4$ iken $y=14$ ise $x=10$ iken $y$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{28}{5}$",
+          "yanilgi": "ters-dogru-karisti"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "farkla-oran"
+        },
+        {
+          "metin": "$35$"
+        },
+        {
+          "metin": "$140$",
+          "yanilgi": "carpim-verildi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$\\frac{y}{x}=\\frac{14}{4}=\\frac{7}{2}$.",
+        "$y=10\\cdot\\frac{7}{2}=35$."
+      ]
+    },
+    {
+      "soru": "Bir işi $3$ işçi günde $8$ saat çalışarak $10$ günde bitiriyor. Aynı işi $5$ işçi günde $6$ saat çalışarak kaç günde bitirir?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{9}{2}$",
+          "yanilgi": "ters-dogru-karisti"
+        },
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "eksik-etken"
+        },
+        {
+          "metin": "$240$",
+          "yanilgi": "carpim-verildi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Toplam iş: $3\\cdot8\\cdot10=240$ işçi-saat.",
+        "$240:(5\\cdot6)=8$ gün."
+      ]
+    },
+    {
+      "soru": "Eş $4$ musluk bir havuzu $6$ saatte dolduruyor. $3$ musluk aynı havuzu kaç saatte doldurur?",
+      "secenekler": [
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$\\dfrac{9}{2}$",
+          "yanilgi": "ters-dogru-karisti"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "farkla-oran"
+        },
+        {
+          "metin": "$24$",
+          "yanilgi": "carpim-verildi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Ters orantı: $4\\cdot6=24$.",
+        "$24:3=8$ saat."
+      ]
+    },
+    {
+      "soru": "$x$, $y$ ile doğru ve $z$ ile ters orantılıdır. $y=6$, $z=2$ iken $x=9$ ise $y=4$, $z=3$ iken $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "ters-dogru-karisti"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "kat-verildi"
+        },
+        {
+          "metin": "$36$",
+          "yanilgi": "carpim-verildi"
+        },
+        {
+          "metin": "$4$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$x=\\frac{k\\cdot y}{z}$: $9=\\frac{6k}{2}$, $k=3$.",
+        "$x=\\frac{3\\cdot4}{3}=4$."
+      ]
+    },
+    {
+      "soru": "Sabit hızla giden bir araç $240$ km yolu $3$ saatte alıyor. $400$ km yolu kaç saatte alır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{9}{5}$",
+          "yanilgi": "ters-dogru-karisti"
+        },
+        {
+          "metin": "$163$",
+          "yanilgi": "farkla-oran"
+        },
+        {
+          "metin": "$5$"
+        },
+        {
+          "metin": "$80$",
+          "yanilgi": "kat-verildi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Hız $240:3=80$ km/sa.",
+        "$400:80=5$ saat."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "oran-oranti",
+      "zorluk": [
+        2,
+        3
+      ]
+    }
+  ]
+}

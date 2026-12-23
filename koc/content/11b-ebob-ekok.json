@@ -1,0 +1,315 @@
+{
+  "id": "ebob-ekok",
+  "ad": "EBOB ve EKOK",
+  "onkosullar": [
+    "asal-carpanlara-ayirma"
+  ],
+  "ozet": "EBOB, sayıları ortak bölen en büyük sayıdır: ortak asalların küçük üslüleri çarpılır. EKOK, sayıların ortak katlarının en küçüğüdür: bütün asalların büyük üslüleri çarpılır.\nİki pozitif tam sayı için $\\text{EBOB}\\cdot\\text{EKOK}=a\\cdot b$ olur. Sayılar aralarında asalsa EBOB $1$, EKOK $a\\cdot b$'dir.\nBir bütünü eş parçalara bölmek EBOB, aynı anda yeniden buluşmak ya da küçük parçaları birleştirmek EKOK sorusudur.",
+  "anlatim": [
+    {
+      "baslik": "EBOB nasıl bulunur?",
+      "metin": "Sayıları asal çarpanlarına ayırırız. Yalnızca ikisinde de bulunan asalları, küçük üsleriyle alıp çarparız.",
+      "ornek": "$48=2^4\\cdot3$ ve $72=2^3\\cdot3^2$ için EBOB $=2^3\\cdot3=24$."
+    },
+    {
+      "baslik": "EKOK nasıl bulunur?",
+      "metin": "Sayılarda geçen bütün asalları, büyük üsleriyle alıp çarparız.",
+      "ornek": "$12=2^2\\cdot3$ ve $18=2\\cdot3^2$ için EKOK $=2^2\\cdot3^2=36$."
+    },
+    {
+      "baslik": "Çarpım bağıntısı",
+      "metin": "İki sayının EBOB'u ile EKOK'unun çarpımı, sayıların çarpımına eşittir. Bu bağıntı yalnız iki sayı için geçerlidir.",
+      "ornek": "$12\\cdot18=216$ ve $6\\cdot36=216$."
+    },
+    {
+      "baslik": "Hangi soruda hangisi?",
+      "metin": "Elimizdeki miktarı eş ve en büyük parçalara ayırıyorsak sonuç miktarlardan küçüktür: EBOB. Olayların yeniden aynı ana denk gelmesini arıyorsak sonuç sürelerden büyüktür: EKOK.",
+      "ornek": "$36$ L ile $60$ L yağı karıştırmadan eş şişelere koymak EBOB; $6$ ve $8$ dakikada bir çalan zillerin birlikte çalması EKOK sorusudur."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$24$ ile $36$ sayılarının EBOB ve EKOK'unu bulalım.",
+      "adimlar": [
+        "$24=2^3\\cdot3$ ve $36=2^2\\cdot3^2$.",
+        "EBOB: $2^2\\cdot3=12$; EKOK: $2^3\\cdot3^2=72$."
+      ],
+      "cevap": "$12$ ve $72$"
+    },
+    {
+      "soru": "İki zil $8$ ve $10$ dakikada bir çalıyor. Birlikte çaldıktan kaç dakika sonra yeniden birlikte çalarlar?",
+      "adimlar": [
+        "Ortak kat arıyoruz: EKOK.",
+        "$8=2^3$, $10=2\\cdot5$, EKOK $=2^3\\cdot5=40$."
+      ],
+      "cevap": "$40$"
+    },
+    {
+      "soru": "$4$ ve $6$ ile bölündüğünde $1$ kalanını veren, $1$'den büyük en küçük sayı kaçtır?",
+      "adimlar": [
+        "Sayının $1$ eksiği hem $4$ hem $6$ ile bölünür: EKOK $=12$.",
+        "$12+1=13$."
+      ],
+      "cevap": "$13$"
+    }
+  ],
+  "ipuclari": [
+    "Soru büyük bir bütünü eş parçalara mı bölüyor (EBOB), yoksa ortak bir buluşma mı arıyor (EKOK)?",
+    "EBOB: ortak asalların küçük üslüleri. EKOK: bütün asalların büyük üslüleri. Bulduğun sayı istenen şey mi, yoksa parça sayısı mı isteniyor, kontrol et."
+  ],
+  "yanilgilar": [
+    {
+      "id": "ebob-ekok-karisti",
+      "ad": "EBOB ile EKOK'u karıştırmak",
+      "neden": "Bölme sorusunda kat, buluşma sorusunda bölen aranmış.",
+      "hatirlatma": "EBOB küçük sayıdan büyük olamaz; EKOK büyük sayıdan küçük olamaz."
+    },
+    {
+      "id": "carpim-alindi",
+      "ad": "EKOK yerine çarpımı almak",
+      "neden": "Ortak bölenler iki kez sayılmış.",
+      "hatirlatma": "Çarpım her zaman ortak kattır, ama sayılar aralarında asal değilse en küçüğü değildir."
+    },
+    {
+      "id": "kenar-verildi",
+      "ad": "Parça boyunu parça sayısı sanmak",
+      "neden": "Bulunan EBOB sonuç olarak bırakılmış.",
+      "hatirlatma": "EBOB bir parçanın büyüklüğüdür. Parça sayısı için toplam miktarı buna böl."
+    },
+    {
+      "id": "us-secimi",
+      "ad": "Üsleri yanlış seçmek",
+      "neden": "EBOB'da büyük, EKOK'ta küçük üs alınmış ya da bir çarpan eksik/fazla yazılmış.",
+      "hatirlatma": "EBOB'da küçük üs, EKOK'ta büyük üs alınır."
+    },
+    {
+      "id": "carpim-bagintisi",
+      "ad": "Çarpım bağıntısını eksik kullanmak",
+      "neden": "$a\\cdot b=\\text{EBOB}\\cdot\\text{EKOK}$ eşitliğindeki çarpanlardan biri atlanmış.",
+      "hatirlatma": "Bilinmeyen sayı $=\\text{EBOB}\\cdot\\text{EKOK}:$ bilinen sayı."
+    },
+    {
+      "id": "kalan-unutma",
+      "ad": "Kalanı eklemeyi unutmak",
+      "neden": "EKOK bulunmuş ama istenen kalan eklenmemiş ya da çıkarılmış.",
+      "hatirlatma": "Sayı eksi kalan, bölenlerin ortak katıdır; en sonda kalanı ekle."
+    },
+    {
+      "id": "cevre-alan",
+      "ad": "Çevre ile alanı ya da yarım çevreyi karıştırmak",
+      "neden": "Aralık sayısı bulunurken yanlış uzunluk kullanılmış.",
+      "hatirlatma": "Çevreye dikilen ağaç sayısı, bütün çevrenin aralığa bölümüdür."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$48$ ve $72$ sayılarının EBOB'u kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$144$",
+          "yanilgi": "ebob-ekok-karisti"
+        },
+        {
+          "metin": "$24$"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "us-secimi"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "us-secimi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$48=2^4\\cdot3$ ve $72=2^3\\cdot3^2$.",
+        "Ortak asalların küçük üslüleri: $2^3\\cdot3=24$."
+      ]
+    },
+    {
+      "soru": "$12$ ve $18$ sayılarının EKOK'u kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$36$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "ebob-ekok-karisti"
+        },
+        {
+          "metin": "$216$",
+          "yanilgi": "carpim-alindi"
+        },
+        {
+          "metin": "$72$",
+          "yanilgi": "us-secimi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$12=2^2\\cdot3$ ve $18=2\\cdot3^2$.",
+        "Bütün asalların büyük üslüleri: $2^2\\cdot3^2=36$."
+      ]
+    },
+    {
+      "soru": "EBOB'u $6$, EKOK'u $90$ olan iki sayıdan biri $18$ ise diğeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "carpim-bagintisi"
+        },
+        {
+          "metin": "$15$",
+          "yanilgi": "carpim-bagintisi"
+        },
+        {
+          "metin": "$84$",
+          "yanilgi": "carpim-bagintisi"
+        },
+        {
+          "metin": "$30$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$18\\cdot b=6\\cdot90=540$.",
+        "$b=540:18=30$."
+      ]
+    },
+    {
+      "soru": "Üç zil sırasıyla $6$, $8$ ve $12$ dakikada bir çalıyor. Birlikte çaldıktan en az kaç dakika sonra yeniden birlikte çalarlar?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "ebob-ekok-karisti"
+        },
+        {
+          "metin": "$576$",
+          "yanilgi": "carpim-alindi"
+        },
+        {
+          "metin": "$24$"
+        },
+        {
+          "metin": "$48$",
+          "yanilgi": "us-secimi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ortak kat arıyoruz: $6=2\\cdot3$, $8=2^3$, $12=2^2\\cdot3$.",
+        "EKOK $=2^3\\cdot3=24$ dakika."
+      ]
+    },
+    {
+      "soru": "$36$ litre zeytinyağı ile $60$ litre ayçiçek yağı, birbirine karıştırılmadan ve hiç artmadan eşit hacimli şişelere doldurulacaktır. En az kaç şişe gerekir?",
+      "secenekler": [
+        {
+          "metin": "$12$",
+          "yanilgi": "kenar-verildi"
+        },
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$15$",
+          "yanilgi": "cevre-alan"
+        },
+        {
+          "metin": "$180$",
+          "yanilgi": "ebob-ekok-karisti"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Şişe sayısı en az olsun diye şişe en büyük seçilir: EBOB$(36,60)=12$ litre.",
+        "$36:12+60:12=3+5=8$ şişe."
+      ]
+    },
+    {
+      "soru": "$5$, $6$ ve $8$ ile bölündüğünde $3$ kalanını veren, $3$'ten büyük en küçük doğal sayı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$123$"
+        },
+        {
+          "metin": "$120$",
+          "yanilgi": "kalan-unutma"
+        },
+        {
+          "metin": "$117$",
+          "yanilgi": "kalan-unutma"
+        },
+        {
+          "metin": "$243$",
+          "yanilgi": "carpim-alindi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Sayının $3$ eksiği $5$, $6$ ve $8$'in ortak katıdır: EKOK $=120$.",
+        "$120+3=123$."
+      ]
+    },
+    {
+      "soru": "Aralarında asal iki sayının çarpımı $84$ ise EKOK'ları kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$1$",
+          "yanilgi": "ebob-ekok-karisti"
+        },
+        {
+          "metin": "$42$",
+          "yanilgi": "carpim-bagintisi"
+        },
+        {
+          "metin": "$168$",
+          "yanilgi": "carpim-bagintisi"
+        },
+        {
+          "metin": "$84$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Aralarında asal sayıların EBOB'u $1$'dir.",
+        "$1\\cdot\\text{EKOK}=84$, yani EKOK $84$ olur."
+      ]
+    },
+    {
+      "soru": "Kenarları $24$ m ve $36$ m olan dikdörtgen bir bahçenin çevresine, köşelere de gelecek şekilde eşit aralıklarla ağaç dikilecektir. En az kaç ağaç gerekir?",
+      "secenekler": [
+        {
+          "metin": "$12$",
+          "yanilgi": "kenar-verildi"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "cevre-alan"
+        },
+        {
+          "metin": "$10$"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "cevre-alan"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Aralık en büyük seçilir: EBOB$(24,36)=12$ m.",
+        "Çevre $2\\cdot(24+36)=120$ m; $120:12=10$ ağaç."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "ebob-ekok",
+      "zorluk": [
+        1,
+        3
+      ]
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "id": "asal-carpanlara-ayirma",
+  "ad": "Asal çarpanlara ayırma ve bölen sayısı",
+  "onkosullar": [
+    "us-alma",
+    "tek-cift-asal",
+    "bolunebilme-11-ve-bilesik"
+  ],
+  "ozet": "Her doğal sayı ($1$'den büyük) asal çarpanların kuvvetlerinin çarpımı olarak tek biçimde yazılır: $360=2^3\\cdot3^2\\cdot5$.\n$A=a^m\\cdot b^n$ biçimindeyse ($a$, $b$ farklı asallar) pozitif bölen sayısı $(m+1)(n+1)$, tam sayı bölen sayısı bunun $2$ katıdır.\nBir sayının tam kare olması için bütün asal çarpanlarının üsleri çift olmalıdır.",
+  "anlatim": [
+    {
+      "baslik": "Asal çarpanlara ayırma",
+      "metin": "Sayıyı en küçük asaldan başlayarak bölünebildiği sürece böleriz: önce $2$, sonra $3$, $5$, $7$… Bölüm $1$ olunca dururuz ve aynı asalları üslü biçimde toplarız.",
+      "ornek": "$360:2=180$, $180:2=90$, $90:2=45$, $45:3=15$, $15:3=5$, $5:5=1$. Demek ki $360=2^3\\cdot3^2\\cdot5$."
+    },
+    {
+      "baslik": "Pozitif bölen sayısı",
+      "metin": "Bir bölen kurarken her asalın üssünü $0$'dan kendi üssüne kadar seçebiliriz. Üs $m$ ise $m+1$ seçenek vardır; bu yüzden üslere $1$ ekleyip çarparız.",
+      "ornek": "$72=2^3\\cdot3^2$ için $(3+1)\\cdot(2+1)=12$ pozitif bölen vardır."
+    },
+    {
+      "baslik": "Negatif bölenler ve asal bölenler",
+      "metin": "Her pozitif bölenin negatifi de tam sayı bölendir, bu yüzden tam sayı bölen sayısı iki katıdır. Asal bölen sayısı ise yalnızca tabandaki farklı asalların sayısıdır.",
+      "ornek": "$72$'nin $24$ tam sayı böleni, ama yalnız $2$ asal böleni ($2$ ve $3$) vardır."
+    },
+    {
+      "baslik": "Tam kareye tamamlama",
+      "metin": "Tam karede bütün üsler çifttir. Üssü tek olan asalları birer kez daha çarparsak en küçük tam kareyi elde ederiz.",
+      "ornek": "$60=2^2\\cdot3\\cdot5$ sayısında $3$ ve $5$'in üssü tektir; $60\\cdot15=900=30^2$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$72$ sayısının kaç tane pozitif tam sayı böleni vardır?",
+      "adimlar": [
+        "$72=2^3\\cdot3^2$.",
+        "Üslere $1$ ekleyip çarparız: $4\\cdot3=12$."
+      ],
+      "cevap": "$12$"
+    },
+    {
+      "soru": "$50$ sayısının kaç tane tam sayı böleni vardır?",
+      "adimlar": [
+        "$50=2\\cdot5^2$, pozitif bölen sayısı $2\\cdot3=6$.",
+        "Negatiflerle birlikte $2\\cdot6=12$."
+      ],
+      "cevap": "$12$"
+    },
+    {
+      "soru": "$18\\cdot n$ çarpımı tam kare ise $n$ pozitif tam sayısı en az kaçtır?",
+      "adimlar": [
+        "$18=2\\cdot3^2$; yalnız $2$'nin üssü tektir.",
+        "$n=2$ olursa $36=6^2$ elde edilir."
+      ],
+      "cevap": "$2$"
+    }
+  ],
+  "ipuclari": [
+    "Önce sayıyı asal çarpanlarının kuvvetleri biçiminde yaz.",
+    "Bölen sayısında üslere $1$ ekleyip çarp; tam sayı böleni soruluyorsa negatifleri de say. Tam karede bütün üsler çift olmalı."
+  ],
+  "yanilgilar": [
+    {
+      "id": "us-artirmama",
+      "ad": "Üslere $1$ eklemeden çarpmak",
+      "neden": "Üssün $0$ seçilebileceği (o asalın hiç alınmayabileceği) unutulmuş.",
+      "hatirlatma": "Üs $m$ ise $m+1$ seçenek vardır: $0,1,\\dots,m$. Önce $1$ ekle, sonra çarp."
+    },
+    {
+      "id": "negatif-bolen",
+      "ad": "Pozitif bölen ile tam sayı böleni karıştırmak",
+      "neden": "Negatif bölenler unutulmuş ya da istenmediği hâlde sayılmış.",
+      "hatirlatma": "Pozitif bölen sayısı $(m+1)(n+1)$; tam sayı bölen sayısı bunun $2$ katıdır."
+    },
+    {
+      "id": "us-toplama",
+      "ad": "Çarpmak yerine toplamak",
+      "neden": "Her asal için seçenek sayıları çarpılacağına toplanmış.",
+      "hatirlatma": "Seçimler birlikte yapılır, bu yüzden seçenek sayıları çarpılır."
+    },
+    {
+      "id": "asal-bolen-karisti",
+      "ad": "Asal bölen sayısı ile bölen sayısını karıştırmak",
+      "neden": "Farklı asallar yerine bütün bölenler ya da tekrar eden asallar sayılmış.",
+      "hatirlatma": "Asal bölenler tabandaki farklı asallardır; üssü ne olursa olsun her biri bir kez sayılır."
+    },
+    {
+      "id": "asal-tanimi",
+      "ad": "Asal sayıları yanlış belirlemek",
+      "neden": "$1$ asal sayılmış ya da $2$ asal sayılmamış.",
+      "hatirlatma": "En küçük asal $2$'dir ve tek çift asaldır; $1$ asal değildir."
+    },
+    {
+      "id": "tam-kare-us",
+      "ad": "Tam kare için üsleri çift yapmamak",
+      "neden": "Üssü tek kalan bir asal gözden kaçmış ya da gereksiz çarpan eklenmiş.",
+      "hatirlatma": "Yalnızca üssü tek olan asalları birer kez daha çarp."
+    },
+    {
+      "id": "tek-cift-ayirmama",
+      "ad": "Tek bölen istenirken $2$ çarpanını da saymak",
+      "neden": "$2$'nin kuvvetleri de seçeneklere katılmış.",
+      "hatirlatma": "Tek bölende $2$ bulunmaz; yalnız tek asalların üsleriyle sayılır."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$360$ sayısının asal çarpanlarına ayrılmış biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$4\\cdot9\\cdot10$",
+          "yanilgi": "asal-tanimi"
+        },
+        {
+          "metin": "$2^3\\cdot3^2\\cdot5$"
+        },
+        {
+          "metin": "$2^2\\cdot3^2\\cdot5$",
+          "yanilgi": "tam-kare-us"
+        },
+        {
+          "metin": "$1\\cdot2^3\\cdot5\\cdot9$",
+          "yanilgi": "asal-tanimi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$360$'ı sırayla böleriz: üç kez $2$, iki kez $3$, bir kez $5$.",
+        "$2^3\\cdot3^2\\cdot5=8\\cdot9\\cdot5=360$; bütün çarpanlar asaldır."
+      ]
+    },
+    {
+      "soru": "$72$ sayısının kaç tane pozitif tam sayı böleni vardır?",
+      "secenekler": [
+        {
+          "metin": "$12$"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "us-artirmama"
+        },
+        {
+          "metin": "$24$",
+          "yanilgi": "negatif-bolen"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "us-toplama"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$72=2^3\\cdot3^2$.",
+        "$(3+1)\\cdot(2+1)=12$."
+      ]
+    },
+    {
+      "soru": "$90$ sayısının kaç tane tam sayı böleni vardır?",
+      "secenekler": [
+        {
+          "metin": "$12$",
+          "yanilgi": "negatif-bolen"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "us-artirmama"
+        },
+        {
+          "metin": "$14$",
+          "yanilgi": "us-toplama"
+        },
+        {
+          "metin": "$24$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$90=2\\cdot3^2\\cdot5$, pozitif bölen sayısı $2\\cdot3\\cdot2=12$.",
+        "Negatif bölenlerle birlikte $2\\cdot12=24$."
+      ]
+    },
+    {
+      "soru": "$84$ sayısının kaç farklı asal böleni vardır?",
+      "secenekler": [
+        {
+          "metin": "$4$",
+          "yanilgi": "asal-bolen-karisti"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "asal-bolen-karisti"
+        },
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "asal-tanimi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$84=2^2\\cdot3\\cdot7$.",
+        "Farklı asallar $2$, $3$ ve $7$'dir; toplam $3$ tane."
+      ]
+    },
+    {
+      "soru": "$2^3\\cdot3^a$ sayısının $20$ tane pozitif tam sayı böleni varsa $a$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "us-artirmama"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$15$",
+          "yanilgi": "us-toplama"
+        },
+        {
+          "metin": "$17$",
+          "yanilgi": "us-toplama"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Pozitif bölen sayısı $(3+1)(a+1)=20$.",
+        "$a+1=5$, yani $a=4$."
+      ]
+    },
+    {
+      "soru": "$60\\cdot n$ çarpımı bir tam kare ise $n$ pozitif tam sayısı en az kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$15$"
+        },
+        {
+          "metin": "$60$",
+          "yanilgi": "tam-kare-us"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "tam-kare-us"
+        },
+        {
+          "metin": "$30$",
+          "yanilgi": "tam-kare-us"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$60=2^2\\cdot3\\cdot5$; $3$ ve $5$'in üsleri tektir.",
+        "Her birini bir kez daha çarparız: $n=3\\cdot5=15$ ve $60\\cdot15=900=30^2$."
+      ]
+    },
+    {
+      "soru": "$120$ sayısının farklı asal bölenlerinin toplamı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$14$",
+          "yanilgi": "asal-bolen-karisti"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "asal-tanimi"
+        },
+        {
+          "metin": "$11$",
+          "yanilgi": "asal-tanimi"
+        },
+        {
+          "metin": "$10$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$120=2^3\\cdot3\\cdot5$; farklı asal bölenler $2$, $3$, $5$.",
+        "$2+3+5=10$."
+      ]
+    },
+    {
+      "soru": "$48$ sayısının kaç tane pozitif tek tam sayı böleni vardır?",
+      "secenekler": [
+        {
+          "metin": "$10$",
+          "yanilgi": "tek-cift-ayirmama"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "tek-cift-ayirmama"
+        },
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "us-artirmama"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$48=2^4\\cdot3$. Tek bölende $2$ çarpanı bulunmaz.",
+        "Yalnız $3^1$ ile sayarız: $1+1=2$ (bölenler $1$ ve $3$)."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

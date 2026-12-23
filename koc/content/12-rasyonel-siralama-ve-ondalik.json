@@ -1,0 +1,297 @@
+{
+  "id": "rasyonel-siralama-ve-ondalik",
+  "ad": "Rasyonel sayılarda sıralama ve ondalık gösterim",
+  "onkosullar": [
+    "kesirlerde-toplama-cikarma",
+    "kesirlerde-carpma-bolme",
+    "ebob-ekok"
+  ],
+  "ozet": "Paydalar eşitse payı büyük olan, paylar eşitse paydası küçük olan pozitif kesir büyüktür. Negatif kesirlerde sıra tersine döner.\nOndalık gösterimde virgülden sonraki basamak sayısı kadar sıfır paydaya yazılır: $0{,}35=\\frac{35}{100}$.\nDevirli ondalıkta pay \"sayının tamamı eksi devretmeyen kısım\", payda ise devreden basamak kadar $9$, devretmeyen ondalık basamak kadar $0$'dır.",
+  "anlatim": [
+    {
+      "baslik": "Kesirleri sıralama",
+      "metin": "Paydaları (ya da payları) eşitleriz. Paydalar eşitken payı büyük olan büyüktür; paylar eşitken paydası küçük olan büyüktür, çünkü bütün daha az parçaya bölünmüştür.",
+      "ornek": "$\\frac{2}{3}=\\frac{16}{24}$, $\\frac{3}{4}=\\frac{18}{24}$, $\\frac{5}{8}=\\frac{15}{24}$; öyleyse $\\frac{5}{8}<\\frac{2}{3}<\\frac{3}{4}$."
+    },
+    {
+      "baslik": "Negatif kesirler",
+      "metin": "Önce işaretsiz sıralarız, sonra sırayı ters çeviririz. Sıfıra yakın olan negatif sayı daha büyüktür.",
+      "ornek": "$\\frac{1}{2}<\\frac{2}{3}$ olduğundan $-\\frac{1}{2}>-\\frac{2}{3}$."
+    },
+    {
+      "baslik": "Ondalık sayıyı kesre çevirme",
+      "metin": "Virgülü yok sayıp paya yazarız; paydaya $1$ ve virgülden sonraki basamak kadar $0$ yazıp sadeleştiririz.",
+      "ornek": "$0{,}35=\\frac{35}{100}=\\frac{7}{20}$."
+    },
+    {
+      "baslik": "Devirli ondalık sayılar",
+      "metin": "Paya sayının tamamı (virgülsüz) eksi devretmeyen kısım yazılır. Paydaya devreden her basamak için $9$, virgülden sonra devretmeyen her basamak için $0$ yazılır.",
+      "ornek": "$1{,}2\\overline{3}=\\frac{123-12}{90}=\\frac{111}{90}=\\frac{37}{30}$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$0{,}\\overline{45}$ sayısını kesir olarak yazalım.",
+      "adimlar": [
+        "Devreden iki basamak var: payda $99$.",
+        "$\\frac{45}{99}=\\frac{5}{11}$."
+      ],
+      "cevap": "$\\dfrac{5}{11}$"
+    },
+    {
+      "soru": "$\\dfrac{3}{5}$ ile $\\dfrac{5}{8}$ kesirlerinden hangisi büyüktür?",
+      "adimlar": [
+        "Ortak payda $40$: $\\frac{24}{40}$ ve $\\frac{25}{40}$.",
+        "$25>24$ olduğundan $\\frac{5}{8}$ büyüktür."
+      ],
+      "cevap": "$\\dfrac{5}{8}$"
+    },
+    {
+      "soru": "$1{,}5:0{,}05$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "İki sayıyı da $100$ ile genişletiriz: $150:5$.",
+        "$150:5=30$."
+      ],
+      "cevap": "$30$"
+    }
+  ],
+  "ipuclari": [
+    "Kesirleri aynı paydada yaz ya da hepsini ondalığa çevir; negatifse sırayı ters çevir.",
+    "Ondalıkta virgülden sonraki basamakları say. Devirli sayıda paydaya $9$, devretmeyen basamak için $0$ yaz; paydan devretmeyen kısmı çıkar."
+  ],
+  "yanilgilar": [
+    {
+      "id": "payda-buyukse-buyuk",
+      "ad": "Paydası büyük kesri büyük sanmak",
+      "neden": "Paylar ve paydalar tek tek karşılaştırılmış.",
+      "hatirlatma": "Payda büyüdükçe parçalar küçülür: $\\frac{1}{8}<\\frac{1}{4}$."
+    },
+    {
+      "id": "negatif-sira",
+      "ad": "Negatif sayılarda sırayı çevirmemek",
+      "neden": "Mutlak değerce büyük olan, büyük sayılmış.",
+      "hatirlatma": "Negatif sayılarda sıfıra yakın olan büyüktür: $-\\frac{1}{2}>-\\frac{3}{4}$."
+    },
+    {
+      "id": "basamak-hatasi",
+      "ad": "Virgülün yerini yanlış almak",
+      "neden": "Virgülden sonraki basamak sayısı eksik ya da fazla sayılmış.",
+      "hatirlatma": "Çarpmada ondalık basamaklar toplanır; bölmede iki sayı da aynı $10$ kuvvetiyle genişletilir."
+    },
+    {
+      "id": "devirli-payda",
+      "ad": "Devirli sayıyı sıradan ondalık gibi yazmak",
+      "neden": "Paydaya $9$ yerine $10$'un kuvveti yazılmış ya da devretmeyen kısım paydan çıkarılmamış.",
+      "hatirlatma": "Devreden basamak için $9$, virgülden sonra devretmeyen basamak için $0$; paydan devretmeyen kısmı çıkar."
+    },
+    {
+      "id": "sinir-sayma",
+      "ad": "Aradaki tam sayıları yanlış saymak",
+      "neden": "Sınırlar da sayılmış ya da sınıra komşu bir değer atlanmış.",
+      "hatirlatma": "$<$ işaretinde uçlar sayılmaz. Değerleri tek tek yazarak say."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$a=\\dfrac{2}{3}$, $b=\\dfrac{3}{4}$ ve $c=\\dfrac{5}{8}$ ise doğru sıralama hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$a<b<c$",
+          "yanilgi": "payda-buyukse-buyuk"
+        },
+        {
+          "metin": "$c<a<b$"
+        },
+        {
+          "metin": "$b<a<c$",
+          "yanilgi": "payda-buyukse-buyuk"
+        },
+        {
+          "metin": "$a<c<b$",
+          "yanilgi": "payda-buyukse-buyuk"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Ortak payda $24$: $a=\\frac{16}{24}$, $b=\\frac{18}{24}$, $c=\\frac{15}{24}$.",
+        "Paylara bakarız: $15<16<18$, yani $c<a<b$."
+      ]
+    },
+    {
+      "soru": "Aşağıdaki sayılardan hangisi en büyüktür?",
+      "secenekler": [
+        {
+          "metin": "$-\\dfrac{1}{2}$"
+        },
+        {
+          "metin": "$-\\dfrac{3}{4}$",
+          "yanilgi": "negatif-sira"
+        },
+        {
+          "metin": "$-\\dfrac{2}{3}$",
+          "yanilgi": "negatif-sira"
+        },
+        {
+          "metin": "$-\\dfrac{5}{8}$",
+          "yanilgi": "negatif-sira"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "İşaretsiz sıralama: $\\frac{1}{2}<\\frac{5}{8}<\\frac{2}{3}<\\frac{3}{4}$.",
+        "Negatiflerde sıra ters döner; en büyük olan $-\\frac{1}{2}$'dir."
+      ]
+    },
+    {
+      "soru": "$0{,}35$ sayısının kesir olarak en sade biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{7}{2}$",
+          "yanilgi": "basamak-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{7}{200}$",
+          "yanilgi": "basamak-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{35}{99}$",
+          "yanilgi": "devirli-payda"
+        },
+        {
+          "metin": "$\\dfrac{7}{20}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Virgülden sonra iki basamak var: $\\frac{35}{100}$.",
+        "$5$ ile sadeleştiririz: $\\frac{7}{20}$."
+      ]
+    },
+    {
+      "soru": "$0{,}\\overline{6}$ sayısı hangi kesre eşittir?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{3}{5}$",
+          "yanilgi": "devirli-payda"
+        },
+        {
+          "metin": "$\\dfrac{2}{33}$",
+          "yanilgi": "devirli-payda"
+        },
+        {
+          "metin": "$\\dfrac{2}{3}$"
+        },
+        {
+          "metin": "$\\dfrac{3}{50}$",
+          "yanilgi": "basamak-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Bir basamak devrediyor: payda $9$.",
+        "$\\frac{6}{9}=\\frac{2}{3}$."
+      ]
+    },
+    {
+      "soru": "$1{,}2\\overline{3}$ sayısı hangi kesre eşittir?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{41}{30}$",
+          "yanilgi": "devirli-payda"
+        },
+        {
+          "metin": "$\\dfrac{37}{30}$"
+        },
+        {
+          "metin": "$\\dfrac{41}{33}$",
+          "yanilgi": "devirli-payda"
+        },
+        {
+          "metin": "$\\dfrac{123}{100}$",
+          "yanilgi": "devirli-payda"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Pay: $123-12=111$. Payda: bir devreden için $9$, bir devretmeyen için $0$, yani $90$.",
+        "$\\frac{111}{90}=\\frac{37}{30}$."
+      ]
+    },
+    {
+      "soru": "$0{,}4\\cdot0{,}05$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$0{,}02$"
+        },
+        {
+          "metin": "$0{,}2$",
+          "yanilgi": "basamak-hatasi"
+        },
+        {
+          "metin": "$0{,}002$",
+          "yanilgi": "basamak-hatasi"
+        },
+        {
+          "metin": "$0{,}45$",
+          "yanilgi": "basamak-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Virgülsüz çarparız: $4\\cdot5=20$.",
+        "Toplam $1+2=3$ ondalık basamak var: $0{,}020=0{,}02$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{1}{3}<\\dfrac{x}{12}<\\dfrac{3}{4}$ eşitsizliğini sağlayan kaç tane $x$ tam sayısı vardır?",
+      "secenekler": [
+        {
+          "metin": "$6$",
+          "yanilgi": "sinir-sayma"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "sinir-sayma"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "sinir-sayma"
+        },
+        {
+          "metin": "$4$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Paydaları $12$ yaparız: $\\frac{4}{12}<\\frac{x}{12}<\\frac{9}{12}$.",
+        "$4<x<9$ için $x$: $5,6,7,8$; toplam $4$ tane."
+      ]
+    },
+    {
+      "soru": "$0{,}12:0{,}3$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$4$",
+          "yanilgi": "basamak-hatasi"
+        },
+        {
+          "metin": "$0{,}04$",
+          "yanilgi": "basamak-hatasi"
+        },
+        {
+          "metin": "$0{,}4$"
+        },
+        {
+          "metin": "$0{,}036$",
+          "yanilgi": "basamak-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İki sayıyı da $100$ ile genişletiriz: $12:30$.",
+        "$\\frac{12}{30}=\\frac{4}{10}=0{,}4$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

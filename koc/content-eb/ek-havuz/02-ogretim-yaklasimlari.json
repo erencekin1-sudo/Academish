@@ -1,0 +1,1347 @@
+[
+  {
+    "id": "ek-yaklasim-1",
+    "ad": "Öğretim Yaklaşımları ve Maarif Modeli 1",
+    "sorular": [
+      {
+        "id": "sb-kk-t4-s11",
+        "konu": "Gagne öğretim olayları",
+        "soru": "Yelda Öğretmen öğrencilerine ilginç bir soru sorarak derse başlamıştır. Daha sonra o günkü işleyecekleri konunun sonunda öğrenecekleri durumları açıklamıştır. Bazı öğrencilerin eksik öğrenmeleri olduğunu hissedince öncelikle geçen haftaki konuyu tekrar etmiş ve öğrencilerin öğrenme eksikliklerini gidermiştir. Ardından derse başlayan Yelda Öğretmen, o günkü üniteyi ana hatlarıyla açıklayarak derse giriş yapmıştır. Aynı zamanda da konuyu işlerken kullanacakları yöntemleri tanıtmış ve öğrencileri yönlendirerek etkinlik yapmalarını istemiştir. Etkinliği yaparken bazı yönlendirmeler yapan Yelda Öğretmen, son olarak da bazı kaynak tavsiyelerinde bulunarak derse devam etmiştir. Gagne'nin Öğretim Durumları Modeli'ne göre, Yelda Öğretmen dersine aşağıdaki aşamalardan hangisi ile devam etmelidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T4",
+          "soruNo": 11,
+          "basiliSayfa": 15,
+          "pdfSayfa": 13
+        },
+        "secenekler": [
+          {
+            "metin": "Uyarıcıları sunma"
+          },
+          {
+            "metin": "Kalıcılığı ve transferi sağlama"
+          },
+          {
+            "metin": "Hedeften haberdar etme"
+          },
+          {
+            "metin": "Öğrenciye rehberlik etme"
+          },
+          {
+            "metin": "Performansı ortaya çıkarma"
+          }
+        ],
+        "dogru": 4
+      },
+      {
+        "id": "sb-kk-t5-s2",
+        "konu": "Farklılaştırılmış öğretim",
+        "soru": "I. Birden fazla yöntem kullanmak\nII. Öğrenciye sunum tercihi vermek\nIII. Öğrenme kanıtlarını zenginleştirmek\nIV. Seviye grupları oluşturmak\nV. Basamaklı öğretim uygulamalarında her seviyeden bir etkinlik planlamak\nYukarıda verilen farklılaştırılmış öğretim uygulamalarından hangisi yanlıştır?",
+        "siralamaSabit": true,
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T5",
+          "soruNo": 2,
+          "basiliSayfa": 16,
+          "pdfSayfa": 14
+        },
+        "secenekler": [
+          {
+            "metin": "IV"
+          },
+          {
+            "metin": "II"
+          },
+          {
+            "metin": "V"
+          },
+          {
+            "metin": "I"
+          },
+          {
+            "metin": "III"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-kk-t5-s4",
+        "konu": "Gagne zihinsel beceriler",
+        "soru": "Gagne'nin Öğretim Durumları Modeli'ne göre bir öğrencinin derste öğrendiği ısı iletkenliği konusunu yaşamındaki diğer durumlarda da kullanmaya başlaması aşağıdaki zihinsel (entelektüel) becerilerden hangisi ile ilgilidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T5",
+          "soruNo": 4,
+          "basiliSayfa": 16,
+          "pdfSayfa": 14
+        },
+        "secenekler": [
+          {
+            "metin": "Zincirleme"
+          },
+          {
+            "metin": "Ayırt etme"
+          },
+          {
+            "metin": "Kavram"
+          },
+          {
+            "metin": "Problem çözme"
+          },
+          {
+            "metin": "İlke (Kural)"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-kk-t5-s6",
+        "konu": "Aktif öğrenme ilkeleri",
+        "soru": "Öğrencilerine aktif öğrenme kapsamında etkinlikler yaptıran Berivan Öğretmen bazı ilkeleri dikkate alarak dersini işlemektedir. Buna göre aşağıdakilerden hangisi aktif öğrenme kapsamında bu ilkelerden biri olamaz?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T5",
+          "soruNo": 6,
+          "basiliSayfa": 16,
+          "pdfSayfa": 14
+        },
+        "secenekler": [
+          {
+            "metin": "Enerji"
+          },
+          {
+            "metin": "Öz denetim"
+          },
+          {
+            "metin": "Gruba ait olma"
+          },
+          {
+            "metin": "Bireysel hız"
+          },
+          {
+            "metin": "Farkındalık"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-kk-t5-s8",
+        "konu": "İş birlikli öğrenme teknikleri",
+        "soru": "Bir okul müdürü, öğretmenlere gelecek ay okullar arası bilgi yarışması yapılacağını duyurmuştur. Bunu duyan Derya Öğretmen sınıfındaki öğrencileri hemen heterojen gruplara ayırmıştır. Turnuvadaki kurallara göre her hafta her gruptan bir öğrenci yarışacak ve aldığı puan takımına yazılacaktır. Buna göre Derya Öğretmen'in hangi iş birlikli öğrenme tekniğini daha çok kullanması gerekir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T5",
+          "soruNo": 8,
+          "basiliSayfa": 17,
+          "pdfSayfa": 15
+        },
+        "secenekler": [
+          {
+            "metin": "Takım-oyun-turnuva"
+          },
+          {
+            "metin": "Karşılıklı sorgulama"
+          },
+          {
+            "metin": "Takım destekli bireyselleştirme"
+          },
+          {
+            "metin": "Ayrılıp birleşme"
+          },
+          {
+            "metin": "Öğrenci takımları – Başarı grupları"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-kk-t5-s10",
+        "konu": "Bilişsel çıraklık aşamaları",
+        "soru": "Dersinde bilişsel çıraklık yöntemini kullanarak zor bir konuyu öğretmek isteyen bir öğretmen, yöntemin aşağıda verilen aşamalarından hangisinde öğrencilerin hiçbir destek almadan kendilerinin yapmasını ister?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T5",
+          "soruNo": 10,
+          "basiliSayfa": 17,
+          "pdfSayfa": 15
+        },
+        "secenekler": [
+          {
+            "metin": "Yansıtma"
+          },
+          {
+            "metin": "Destekleme"
+          },
+          {
+            "metin": "Koçluk yapma"
+          },
+          {
+            "metin": "Öteleme"
+          },
+          {
+            "metin": "Model olma"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-kk-t5-s12",
+        "konu": "Buluş stratejisi",
+        "soru": "Buluş stratejisiyle ders işleyen bir öğretmen ilk önce kendisi örnek vermiş ve öğrencilerin bu örneği açıklamalarını istemiştir. Daha sonra ek örnekler vererek öğrencilerin bunu da açıklamalarını istemiştir. Buna göre öğretmenin sürece aşağıdaki uygulamalardan hangisi ile devam etmesi gerekir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T5",
+          "soruNo": 12,
+          "basiliSayfa": 17,
+          "pdfSayfa": 15
+        },
+        "secenekler": [
+          {
+            "metin": "Öğrencilerine kavramın tanımını yaptırtarak"
+          },
+          {
+            "metin": "Öğrencilerin örnek vermesini isteyerek"
+          },
+          {
+            "metin": "Örnek olan ve olmayan durumları kendisi vererek"
+          },
+          {
+            "metin": "Kendisi kavramın tanımını yaparak"
+          },
+          {
+            "metin": "Dersi bu şekilde bitirerek"
+          }
+        ],
+        "dogru": 2
+      },
+      {
+        "id": "sb-kk-t6-s2",
+        "konu": "Tam öğrenme / içerik düzenleme ilkeleri",
+        "soru": "Öğrencilerinin bir şeyi öğrenmeden diğer konuya geçmelerini istemeyen bir öğretmen, hangi öğretim ilkesi, hangi içerik biçimi ve hangi içerik düzenleme ilkesini dikkate almalıdır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T6",
+          "soruNo": 2,
+          "basiliSayfa": 18,
+          "pdfSayfa": 16
+        },
+        "secenekler": [
+          {
+            "metin": "Bilinenden bilinmeyene, doğrusal, düzey"
+          },
+          {
+            "metin": "Yakından uzağa, doğrusal, sarmal"
+          },
+          {
+            "metin": "Somuttan soyuta, modüler, soyutlama"
+          },
+          {
+            "metin": "Kolaydan zora, sarmal, vardama"
+          },
+          {
+            "metin": "Ayanilik, sarmal, alıştırma"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-kk-t6-s3",
+        "konu": "5E ve Gagne eşleştirme",
+        "soru": "5E Modelinin hangi aşaması ile Gagne'nin Öğretim Durumları Modeli'nde bulunan zihinsel becerileri içerisinde yer alan hangi öğrenme türü benzer özellikler göstermektedir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T6",
+          "soruNo": 3,
+          "basiliSayfa": 18,
+          "pdfSayfa": 16
+        },
+        "secenekler": [
+          {
+            "metin": "Giriş – Sözel bilgi"
+          },
+          {
+            "metin": "Keşfetme – İlke (Kural)"
+          },
+          {
+            "metin": "Açıklama – Ayırt etme"
+          },
+          {
+            "metin": "Derinleştirme – Problem çözme"
+          },
+          {
+            "metin": "Değerlendirme – Kavram"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-kk-t6-s4",
+        "konu": "Öğrenme model/yaklaşım eşleştirme",
+        "soru": "Aşağıdaki öğrenme eşleştirmelerinden hangisi paralellik göstermektedir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T6",
+          "soruNo": 4,
+          "basiliSayfa": 18,
+          "pdfSayfa": 16
+        },
+        "secenekler": [
+          {
+            "metin": "Otantik öğrenme – Bağlam temelli öğrenme"
+          },
+          {
+            "metin": "Tutor – Kuantum öğrenme"
+          },
+          {
+            "metin": "Anlamlı – Harmanlanmış"
+          },
+          {
+            "metin": "Farklılaştırılmış – Yaşam boyu"
+          },
+          {
+            "metin": "Ters yüz – Proje"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-kk-t6-s6",
+        "konu": "Farklılaştırılmış öğretim / modeller",
+        "soru": "Eğitimde bireysel farklılıkları dikkate alarak farklılaştırılmış öğretim uygulamalarına yer vermek günümüzde oldukça önemli bir hâle gelmiştir. Yukarıdaki düşünceye sahip olan bir öğretmen aşağıdakilerden hangisini seçerse kendi düşüncesiyle çelişmiş olur?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T6",
+          "soruNo": 6,
+          "basiliSayfa": 18,
+          "pdfSayfa": 16
+        },
+        "secenekler": [
+          {
+            "metin": "Bireyselleştirilmiş öğretim modeli (Keller planı)"
+          },
+          {
+            "metin": "Basamaklı öğretim modeli"
+          },
+          {
+            "metin": "İş birlikçi öğrenme modeli"
+          },
+          {
+            "metin": "Çoklu zekâ kuramı"
+          },
+          {
+            "metin": "Yaşantı temelli öğrenme modeli"
+          }
+        ],
+        "dogru": 0
+      }
+    ]
+  },
+  {
+    "id": "ek-yaklasim-2",
+    "ad": "Öğretim Yaklaşımları ve Maarif Modeli 2",
+    "sorular": [
+      {
+        "id": "sb-kk-t6-s10",
+        "konu": "Bloom yenilenmiş taksonomi",
+        "soru": "Mevlüt Öğretmen'in öğrencilerine Bloom'un yenilenmiş taksonomisi kapsamında, bilişsel alan basamaklarına uygun olarak eğitime yönelik yaptırdığı aşağıdaki uygulamalardan hangisi yanlıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T6",
+          "soruNo": 10,
+          "basiliSayfa": 19,
+          "pdfSayfa": 17
+        },
+        "secenekler": [
+          {
+            "metin": "Eğitim sistemimizi, Finlandiya sisteminin ölçütlerine göre eleştirmelerini isterse – Analiz"
+          },
+          {
+            "metin": "Formal eğitimi tanımlamalarını isterse – Hatırlama"
+          },
+          {
+            "metin": "Özgün bir eğitim sistemi önermelerini isterse – Yaratma"
+          },
+          {
+            "metin": "İnformal eğitime örnek vermelerini isterse – Anlama"
+          },
+          {
+            "metin": "Derste öğrendikleri bilgileri stajda kullanmalarını isterse – Uygulama"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-kk-t6-s11",
+        "konu": "Psikomotor alan basamakları",
+        "soru": "Din kültürü dersinde öğrencilerine ezanı doğru bir şekilde okumayı öğreten Şekibe Hanım, daha sonra öğrencilere ezanı farklı makamlarda da okutarak iyice konuyu içselleştirmelerini sağlamıştır. Buna göre Şekibe Hanım, bu uygulamalarıyla psikomotor alan basamaklarından hangisine katkı sağlamıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T6",
+          "soruNo": 11,
+          "basiliSayfa": 19,
+          "pdfSayfa": 17
+        },
+        "secenekler": [
+          {
+            "metin": "Yaratma"
+          },
+          {
+            "metin": "Duruma uydurma"
+          },
+          {
+            "metin": "Beceri hâline getirme"
+          },
+          {
+            "metin": "Kurulum"
+          },
+          {
+            "metin": "Mekanikleşme"
+          }
+        ],
+        "dogru": 1
+      },
+      {
+        "id": "sb-et-t6-s11",
+        "konu": "Öğretim sistemleri",
+        "soru": "Ders çalışmaktan çok yorulan bir öğrenci şöyle bir hayal kurmuştur: \"Bence, çocuklar doğanın içinde yaşayarak, gözleyerek, yaparak öğrenmelidir. Sistemin bir ders programı olmamalıdır. Çocukların ilgisine göre birtakım konular seçilmelidir. Burada önce gözlem yapılmalı, sonra kaynak kitaplardan bilgiler toplanmalı, deneyler yapılmalıdır. Toplanan bilgi ve tecrübeler yazı, söz veya resimlerle anlatılmalıdır. Ayrıca bu sistemde sınav ve not da olmamalıdır.\" Bu öğrencinin hayaline kavuşması için hangi öğretim sistemini önermek yerinde olacaktır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET T6",
+          "soruNo": 11,
+          "basiliSayfa": 32,
+          "pdfSayfa": 30
+        },
+        "secenekler": [
+          {
+            "metin": "Dalton"
+          },
+          {
+            "metin": "Winnetka"
+          },
+          {
+            "metin": "Decroly"
+          },
+          {
+            "metin": "Jena"
+          },
+          {
+            "metin": "Platoon"
+          }
+        ],
+        "dogru": 2
+      },
+      {
+        "id": "sb-kk-t3-s3",
+        "konu": "iş birlikli öğrenme teknikleri",
+        "soru": "Selçuk Öğretmen; öğrencilerini, sınıfın ve okulun yeniden düzenlenmesiyle ilgili yaratıcı fikirler geliştirmeleri için heterojen gruplara ayırır. Grupların kendi içinde veya birbirine sorular yöneltmesini ister. Öğrencilerin soru sormakta zorlandıklarını görünce kendisi de nasıl sorular sorulması gerektiğiyle ilgili ipuçları vermiştir. Buna göre öğretmenin kullanmış olduğu iş birliğine dayalı öğrenme tekniği aşağıdakilerden hangisidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T3",
+          "soruNo": 3,
+          "basiliSayfa": 10,
+          "pdfSayfa": 8
+        },
+        "secenekler": [
+          {
+            "metin": "Öğrenci takımları-başarı bölümleri"
+          },
+          {
+            "metin": "Takım-oyun-turnuva"
+          },
+          {
+            "metin": "Ayrılıp birleşme"
+          },
+          {
+            "metin": "Karşılıklı sorgulama"
+          },
+          {
+            "metin": "Takım destekli bireyselleştirme"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-kk-t3-s4",
+        "konu": "Gagne öğretim durumları",
+        "soru": "Mustafa Öğretmen, sınıfa kafasında motor kaskı ile girmiştir. Öğrencilerin gülerek ve şaşkınlıkla karşılamasından bir süre sonra, \"Arkadaşlar, sizce kafamdaki bu kask olmadan motor kazası geçirirsem neler olabilir?\" diye bir soru yöneltmiştir. Cevapları aldıktan sonra öğrencilere bu derste kendi sağlıklarını korumak için alabilecekleri önlemleri öğreneceklerini söylemiş ve bu konuyla ilgili neler bildiklerini sormuştur. Mustafa Öğretmen, Gagne'nin Öğretim Durumları Modeli'ne göre aşağıdaki aşamalardan hangisi ile dersine devam etmelidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T3",
+          "soruNo": 4,
+          "basiliSayfa": 10,
+          "pdfSayfa": 8
+        },
+        "secenekler": [
+          {
+            "metin": "Performansı ortaya çıkarma"
+          },
+          {
+            "metin": "Dönüt sağlama"
+          },
+          {
+            "metin": "Öğrencilere rehberlik etme"
+          },
+          {
+            "metin": "Uyarıcı materyalleri sunma"
+          },
+          {
+            "metin": "Kalıcılığı ve transferi sağlama"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-kk-t3-s5",
+        "konu": "farklılaştırılmış öğretim",
+        "soru": "Eğitim-öğretim sürecinde, etkililiği ve verimliliği arttırabilmek için bireysel farklılıkları dikkate alan bir ortam yaratılmalıdır. Öğrenciler bu ortamda kendi ilgi ve ihtiyaçlarına göre istediği yöntem veya materyali seçebilmelidir. Ancak bu yolla farklı yeteneklere sahip öğrencilerin gereksinimleri karşılanabilir. Yukarıda verilen ifade aşağıdaki öğrenme-öğretme model veya yaklaşımlarından hangisi ile yakından ilgilidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T3",
+          "soruNo": 5,
+          "basiliSayfa": 11,
+          "pdfSayfa": 9
+        },
+        "secenekler": [
+          {
+            "metin": "Harmanlanmış öğrenme"
+          },
+          {
+            "metin": "Tam öğrenme"
+          },
+          {
+            "metin": "Probleme dayalı öğrenme"
+          },
+          {
+            "metin": "Farklılaştırılmış öğretim"
+          },
+          {
+            "metin": "Programlı öğretim"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-kk-t3-s7",
+        "konu": "otantik/proje-problem temelli öğrenme",
+        "soru": "Bir öğretmen öğrencilerine: \"Eğitim kurumlarında görülen şiddet olaylarını araştırmanızı istiyorum.\" demiştir. Gerekli bilgileri verdikten sonra, öğrencilerin problemi tespit edip ve probleme çözüm üretmelerini sağlamak için gerekli yönlendirmeleri yapmıştır. Öğrenciler gerçek hayatta çok karşılaşılan bu konuda problemin çözümüne yönelik istekli bir şekilde araştırmaya başlamışlardır. Dersin sonunda da öğrenciler rapor hazırlayarak öğretmenlerine teslim etmişlerdir. Yukarıda kullanılan öğrenme-öğretme model veya yaklaşımı aşağıdakilerden hangisi ile daha çok ilişkilendirilebilir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T3",
+          "soruNo": 7,
+          "basiliSayfa": 11,
+          "pdfSayfa": 9
+        },
+        "secenekler": [
+          {
+            "metin": "Öykü temelli öğrenme"
+          },
+          {
+            "metin": "Otantik öğrenme"
+          },
+          {
+            "metin": "Programlı öğretim"
+          },
+          {
+            "metin": "Kuantum öğrenme"
+          },
+          {
+            "metin": "Tam öğrenme"
+          }
+        ],
+        "dogru": 1
+      },
+      {
+        "id": "sb-kk-t3-s8",
+        "konu": "harmanlanmış öğrenme",
+        "soru": "Tolga Öğretmen ve öğrencisi Arzu arasında geçen bir konuşma şu şekildedir:\nArzu: Öğretmenim ben harmanlanmış öğrenmeyi karıştırıyorum. Şimdi biz burada yüz yüze eğitim yapıyoruz ya harmanlanmış olması için başka ne yapmamız gerekiyor?\nTolga Öğretmen: ----\nTolga Öğretmen aşağıdaki cevaplardan hangisini vermiş olabilir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T3",
+          "soruNo": 8,
+          "basiliSayfa": 11,
+          "pdfSayfa": 9
+        },
+        "secenekler": [
+          {
+            "metin": "Evde benim attığım ders materyallerine çalışıp gelirsen ve burada uygulama yaparsak"
+          },
+          {
+            "metin": "Her sınıfın ayrı bir laboratuvarını oluşturursak"
+          },
+          {
+            "metin": "Burada yaptığımız yüz yüze eğitimi çevrim içi olarak devam ettirirsek"
+          },
+          {
+            "metin": "Sadece on-line eğitim ile derslerimizi işlersek"
+          },
+          {
+            "metin": "Zoom üzerinden ders yapıp sanal bir sınıf oluşturursak"
+          }
+        ],
+        "dogru": 2
+      },
+      {
+        "id": "sb-kk-t4-s2",
+        "konu": "kuantum öğrenme",
+        "soru": "Öğrencilerine hızlı okuma teknikleri konusunda etkinlikler yaptıran, etkili dinleme yapabilmeleri için stratejiler veren, kavram ve zihin haritaları kullanmalarını isteyen, aktif öğrenme konusunda sürekli yönlendiren ve bilgiye şüpheyle bakmalarını isteyen bir öğretmen, öğrencilerinin hangi öğrenme becerilerini geliştirmeye çalışmaktadır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T4",
+          "soruNo": 2,
+          "basiliSayfa": 13,
+          "pdfSayfa": 11
+        },
+        "secenekler": [
+          {
+            "metin": "Tutor"
+          },
+          {
+            "metin": "Kuantum"
+          },
+          {
+            "metin": "Tam"
+          },
+          {
+            "metin": "Otantik"
+          },
+          {
+            "metin": "Ters yüz"
+          }
+        ],
+        "dogru": 1
+      },
+      {
+        "id": "sb-kk-t4-s7",
+        "konu": "beyin temelli öğrenme ilkeleri",
+        "soru": "Beyin temelli öğrenme ilkelerine göre ders işleyen bir öğretmen, öğrencilerin derste karşılaştıkları yeni bilgileri, kendilerinde daha önce var olan şemalarla açıklatmaya çalışmakta ve böylelikle de öğrencilerin bilgiyi özümsediklerini düşünmektedir. Buna göre öğretmenin bu uygulamaları aşağıdaki beyin temelli öğrenme ilkelerinden hangisinin kapsamındadır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "ET-KK T4",
+          "soruNo": 7,
+          "basiliSayfa": 14,
+          "pdfSayfa": 12
+        },
+        "secenekler": [
+          {
+            "metin": "Beyin paralel bir işlemcidir."
+          },
+          {
+            "metin": "Duygular örüntülemede önemlidir."
+          },
+          {
+            "metin": "Anlam arayışı doğuştandır."
+          },
+          {
+            "metin": "Öğrenme bilinçli ve bilinç dışı süreçleri içerir."
+          },
+          {
+            "metin": "Beyin parça ile bütünü aynı anda işler."
+          }
+        ],
+        "dogru": 2
+      },
+      {
+        "id": "sb-maa-t2-s7",
+        "konu": "Farklılaştırılmış öğretim",
+        "soru": "Her öğrencinin eğitimden en üst düzeyde faydalanabilmesi için öğretim süreçlerine bireyselleştirme ve esneklik sağlamayı amaçlayan kapsamlı bir yaklaşımdır. Öğretimde öğrencilerin bireysel öğrenme yollarını keşfetmelerine yardımcı olacak stratejiler geliştirilerek potansiyellerini en iyi şekilde gerçekleştirebilmelerine olanak sağlayan öğrenme ortamları oluşturulur. Öğretmen içerik, süreç ve ürün boyutlarını çeşitlendirirken öğrencilerin ne öğrendiklerini, nasıl öğrendiklerini ve öğrendiklerini nasıl yansıttıklarını dikkate alır. Burada amaç, tüm öğrencilerin öğrenmelerine katkı sağlamaktır. Türkiye Yüzyılı Maarif Modeli'nde de özellikle vurgulanan bu yaklaşım aşağıdakilerden hangisidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T2",
+          "soruNo": 7,
+          "basiliSayfa": 56,
+          "pdfSayfa": 54
+        },
+        "secenekler": [
+          {
+            "metin": "İş birlikli öğretim"
+          },
+          {
+            "metin": "Bağlam temelli öğretim"
+          },
+          {
+            "metin": "Yaşantı temelli öğretim"
+          },
+          {
+            "metin": "Farklılaştırılmış öğretim"
+          },
+          {
+            "metin": "Harmanlanmış öğretim"
+          }
+        ],
+        "dogru": 3
+      }
+    ]
+  },
+  {
+    "id": "ek-yaklasim-3",
+    "ad": "Öğretim Yaklaşımları ve Maarif Modeli 3",
+    "sorular": [
+      {
+        "id": "sb-maa-t2-s8",
+        "konu": "Farklılaştırılmış öğretim ilkeleri",
+        "soru": "Farklılaştırılmış öğretim, öğrencilerin bireysel farklılıklarını dikkate alarak oluşturulan ve her öğrencinin öğrenebileceği uygun öğrenme ortamları oluşturan bir uygulamadır. Farklılaştırılmış öğretim uygulanırken bazı ilkeler dikkate alınır. Aşağıdakilerden hangisi bu ilkelerden biri değildir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T2",
+          "soruNo": 8,
+          "basiliSayfa": 56,
+          "pdfSayfa": 54
+        },
+        "secenekler": [
+          {
+            "metin": "Değişime açıklık"
+          },
+          {
+            "metin": "Öğrencinin kendi hızında ilerlemesi"
+          },
+          {
+            "metin": "Sürekli, geliştirici (biçimlendirici) değerlendirme"
+          },
+          {
+            "metin": "Esneklik"
+          },
+          {
+            "metin": "Öğrencileri düşük, orta ve iyi şeklinde gruplara ayırma"
+          }
+        ],
+        "dogru": 4
+      },
+      {
+        "id": "sb-maa-t3-s10",
+        "konu": "Maarif bütüncül yaklaşım / Keller planı",
+        "soru": "Türkiye Yüzyılı Maarif Modeli'nde geçen bütüncül eğitim yaklaşımı kapsamında aşağıdakilerden hangisine yer verilmemiştir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T3",
+          "soruNo": 10,
+          "basiliSayfa": 58,
+          "pdfSayfa": 56
+        },
+        "secenekler": [
+          {
+            "metin": "Okul Temelli Planlama"
+          },
+          {
+            "metin": "Öğrenme Yaşantıları"
+          },
+          {
+            "metin": "Keller Planı"
+          },
+          {
+            "metin": "Farklılaştırılmış Öğretim"
+          },
+          {
+            "metin": "Öğretmen Yansıtmaları"
+          }
+        ],
+        "dogru": 2
+      },
+      {
+        "id": "sb-maa-t4-s5",
+        "konu": "Kavram haritası / sunuş stratejisi",
+        "soru": "Dersini sunuş stratejisine göre işlemek isteyen Banu Öğretmen kavram haritalarına yer vererek anlamlı ve kalıcı öğrenmeler sağlamayı hedeflemektedir. Banu Öğretmen, kavram haritalarını kullanarak aşağıda verilen hangi bütünleşik becerinin gelişmesine daha az katkı yapar?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T4",
+          "soruNo": 5,
+          "basiliSayfa": 59,
+          "pdfSayfa": 57
+        },
+        "secenekler": [
+          {
+            "metin": "Yapılandırma"
+          },
+          {
+            "metin": "Özetleme"
+          },
+          {
+            "metin": "Sınıflandırma"
+          },
+          {
+            "metin": "Muhakeme"
+          },
+          {
+            "metin": "Karşılaştırma"
+          }
+        ],
+        "dogru": 1
+      },
+      {
+        "id": "sb-maa-t4-s6",
+        "konu": "Yenilenmiş Bloom taksonomisi",
+        "soru": "Aşağıda verilen bütünleşik beceriler ile yenilenmiş Bloom taksonomisinin bilişsel alan basamağı eşleştirmelerinden hangisi yanlıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T4",
+          "soruNo": 6,
+          "basiliSayfa": 59,
+          "pdfSayfa": 57
+        },
+        "secenekler": [
+          {
+            "metin": "Çözümleme - analiz"
+          },
+          {
+            "metin": "Sınıflandırma - hatırlama"
+          },
+          {
+            "metin": "Tahmin etme - uygulama"
+          },
+          {
+            "metin": "Yorumlama - anlama"
+          },
+          {
+            "metin": "Sentezleme - yaratma"
+          }
+        ],
+        "dogru": 2
+      },
+      {
+        "id": "sb-maa-t4-s7",
+        "konu": "Yöntem/teknik seçimi",
+        "soru": "Kanıta dayalı sorgulama ve araştırma becerisi; tarihçilerin araştırma, sorgulama, analiz ve yorumlama süreçlerinin öğrenciye tanıtılmasını ve öğrencide bu süreçlere ilişkin deneyim ve becerilerin oluşturulmasını ve bu süreçlerde tarihsel kaynakların nasıl kullanılacağını ifade eder. Bu beceriyi öğrencilere kazandırmak isteyen sosyal bilgiler öğretmeni aşağıdaki hangi yöntemi daha çok tercih etmelidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T4",
+          "soruNo": 7,
+          "basiliSayfa": 60,
+          "pdfSayfa": 58
+        },
+        "secenekler": [
+          {
+            "metin": "Çalıştay"
+          },
+          {
+            "metin": "Argümantasyon"
+          },
+          {
+            "metin": "Örnek olay"
+          },
+          {
+            "metin": "Altı şapka"
+          },
+          {
+            "metin": "Tarihsel empati"
+          }
+        ],
+        "dogru": 1
+      },
+      {
+        "id": "sb-maa-t5-s3",
+        "konu": "değer eğitiminde yöntem-teknik eşleştirme",
+        "soru": "Türkiye Yüzyılı Maarif Modeli'nde, erdem-değer-eylem çerçevesi kapsamında öğrencilere değerleri kazandırmaya çalışan Berkay Öğretmen aşağıdaki hangi yöntemi değere uygun seçememiştir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T5",
+          "soruNo": 3,
+          "basiliSayfa": 62,
+          "pdfSayfa": 60
+        },
+        "secenekler": [
+          {
+            "metin": "Sabır - beyin fırtınası"
+          },
+          {
+            "metin": "Vatanseverlik - gezi-gözlem"
+          },
+          {
+            "metin": "Sorumluluk - eğitsel oyun"
+          },
+          {
+            "metin": "Yardımseverlik - drama"
+          },
+          {
+            "metin": "Duyarlılık - örnek olay"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-maa-t5-s8",
+        "konu": "farklılaştırılmış öğretim",
+        "soru": "Farklılaştırılmış öğretim ile ilgili olarak aşağıda verilen ifadelerden hangisi yanlıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T5",
+          "soruNo": 8,
+          "basiliSayfa": 63,
+          "pdfSayfa": 61
+        },
+        "secenekler": [
+          {
+            "metin": "Tüm öğrencilerin ilgi, yetenek ve ihtiyaçlarını göz önünde bulundurarak kapsayıcı bir eğitim ortamı oluşturur."
+          },
+          {
+            "metin": "Etkili farklılaştırma, öğrenilenlerin ön öğrenmeler üzerine kurulduğunu ve her öğrencinin öğrenmeyi aynı düzeyde gerçekleştirmediğini kabul eder."
+          },
+          {
+            "metin": "Destekleme, akranlarına göre daha ileri düzeyde olan öğrenciler için tasarlanmış bir stratejidir."
+          },
+          {
+            "metin": "Farklılaştırılmış öğretimde tüm öğrencilerle, iki ya da daha fazla kişilik gruplar hâlinde veya bireysel olarak çalışılan etkinlikler yapılabilir."
+          },
+          {
+            "metin": "Yer, zaman, materyal, gruplama ve öğretim açısından uyumlu ve esnek yaklaşımlar kullanmak gerekmektedir."
+          }
+        ],
+        "dogru": 2
+      },
+      {
+        "id": "sb-maa-t5-s9",
+        "konu": "öğrenme-öğretme uygulamaları / yaklaşımlar",
+        "soru": "Türkiye Yüzyılı Maarif Modeli'nde programın öğelerinden biri olan öğrenme-öğretme uygulamaları ile ilgili olarak aşağıda verilenlerden hangisi yanlıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T5",
+          "soruNo": 9,
+          "basiliSayfa": 63,
+          "pdfSayfa": 61
+        },
+        "secenekler": [
+          {
+            "metin": "Öğrenme yaşantılarında gerçekleştirilen etkinlikler öğrenme kanıtları göz önünde bulundurularak somut yaşantılara bağlı olarak hazırlanır."
+          },
+          {
+            "metin": "Öğrenciler; farklı ön bilgi ve deneyimlere sahip, farklı biçim ve hızlarda öğrenen, öğrenme sürecinin aktif ve yansıtıcı katılımcıları olarak görülür."
+          },
+          {
+            "metin": "Öğrencilerin bütüncül gelişimini destekleyecek şekilde disiplinler arası ilişkilere; yaşantı temelli, bağlam temelli ve sorgulamaya dayalı bir öğrenmeyi destekleyecek öğretim yöntemlerine yer verilir."
+          },
+          {
+            "metin": "Öğrenme-öğretme süreçlerinde öğrencilerin çelişki içeren durumlar hakkında düşünmelerini, çıkarım yapmalarını sağlayacak örnek olaylar, problemler ve açık uçlu sorular kullanılması önerilmektedir."
+          },
+          {
+            "metin": "Öğrenme-öğretme uygulamalarında öğrencilerin aktif katılımını sağlayacak; onları sorgulamaya, derin ve anlamlı öğrenmeye yönlendirecek etkinlikler ile bilgi ve becerilerin birlikte kullanılması esas alınır."
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-maa-t5-s10",
+        "konu": "iş birlikli öğrenme teknikleri",
+        "soru": "Mevlüt Öğretmen iş birlikli öğrenme kapsamında öğrencilere bazı etkinlikler yaptırmayı planlamaktadır. Bu bağlamda yapacağı etkinliğe uygun olarak da iş birlikli öğrenmenin alt tekniklerini seçmek istemektedir. Mevlüt Öğretmen aşağıdaki iş birlikli öğrenme tekniklerinden hangisini amaç bağlamında yanlış belirlemiştir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T5",
+          "soruNo": 10,
+          "basiliSayfa": 64,
+          "pdfSayfa": 62
+        },
+        "secenekler": [
+          {
+            "metin": "Öğrencilerin gruplara ayrılıp her hafta gruptan birinin yarışmaya hazırlanmasını, diğer öğrencilerin de ona okul içi ve dışı kaynaklardan destek olmalarını istediği için öğrenci takımları başarı grupları (öğrenci timleri)"
+          },
+          {
+            "metin": "Gruplara ayrıldıktan sonra kendi içlerinde konulara çalışıp daha sonra birbirlerine soru sormalarını sağlamak ayrıca nasıl soru sorulacağı noktasında da kendisi ipuçları vermek istediğinde karşılıklı sorgulama"
+          },
+          {
+            "metin": "Olumlu bağlılık duygularını geliştirmek için her gruptan aynı konuyu alanların bir araya gelip birlikte çalışmalarını ve daha sonra kendi gruplarına geri dönmelerini isterse ayrılıp birleşme"
+          },
+          {
+            "metin": "Öğrencilerden dörder ya da altışar kişilik karma gruplar oluşturup önce bunların kendi aralarında çalışıp daha sonra her öğrencinin bir öğrenci ile eşleşip birbirlerine yardım etmelerini isterse takım destekli bireyselleştirme"
+          },
+          {
+            "metin": "Her bir grup üyesinin ilgi duyduğu konu üzerinde çalışmasını sağlamak ve öğrencilerin güçlü yönlerini geliştirmek istiyorsa birlikte öğrenme tekniği"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-maa-t5-s12",
+        "konu": "bağlam temelli öğrenme",
+        "soru": "Bağlam temelli öğrenmenin en önemli özelliği aşağıdakilerden hangisidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T5",
+          "soruNo": 12,
+          "basiliSayfa": 64,
+          "pdfSayfa": 62
+        },
+        "secenekler": [
+          {
+            "metin": "Yaşantılara dayalı olması"
+          },
+          {
+            "metin": "Üst düzey düşünme becerisi gerektirmesi"
+          },
+          {
+            "metin": "Birincil veri kaynaklarını kullanması"
+          },
+          {
+            "metin": "Öğrencinin aktif katılım sağlaması"
+          },
+          {
+            "metin": "Gerçek yaşam ile bağ kurması"
+          }
+        ],
+        "dogru": 4
+      },
+      {
+        "id": "sb-maa-t7-s2",
+        "konu": "öğrenme-öğretme yaşantıları / farklılaştırma",
+        "soru": "Öğrenme-öğretme yaşantılarında bir öğretmen kendisine aşağıdaki sorulardan hangisini sormaz?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T7",
+          "soruNo": 2,
+          "basiliSayfa": 67,
+          "pdfSayfa": 65
+        },
+        "secenekler": [
+          {
+            "metin": "Farklılaştırılmış öğretim yapıyor muyum?"
+          },
+          {
+            "metin": "Hangi materyali kullanmam daha iyi olur?"
+          },
+          {
+            "metin": "Öğrenme kanıtlarına baktım mı?"
+          },
+          {
+            "metin": "Öğrencilerin hazırbulunuşluklarına göre hareket ediyor muyum?"
+          },
+          {
+            "metin": "Vereceğim örnek öğrencinin gelişim seviyesine uygun mu?"
+          }
+        ],
+        "dogru": 2
+      }
+    ]
+  },
+  {
+    "id": "ek-yaklasim-4",
+    "ad": "Öğretim Yaklaşımları ve Maarif Modeli 4",
+    "sorular": [
+      {
+        "id": "sb-maa-t7-s6",
+        "konu": "yöntem-teknik ve bütünleşik beceri eşleştirme",
+        "soru": "Aşağıdaki yöntem ve bütünleşik beceri eşleştirmelerinden hangisi yanlıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T7",
+          "soruNo": 6,
+          "basiliSayfa": 67,
+          "pdfSayfa": 65
+        },
+        "secenekler": [
+          {
+            "metin": "Yansıtma - Mikro öğretim"
+          },
+          {
+            "metin": "Çözümleme - Balık kılçığı"
+          },
+          {
+            "metin": "Sorgulama - Münazara"
+          },
+          {
+            "metin": "Çıkarım yapma - Benzetim"
+          },
+          {
+            "metin": "Sentezleme - Proje"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-maa-t7-s7",
+        "konu": "sunuş stratejisi / tümdengelim",
+        "soru": "Sunuş stratejisi ile ders işleyen bir öğretmen daha çok tümdengelim yaklaşımını kullanarak öğrencilerin hangi bütünleşik becerisini geliştirmesine katkı sağlar?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T7",
+          "soruNo": 7,
+          "basiliSayfa": 67,
+          "pdfSayfa": 65
+        },
+        "secenekler": [
+          {
+            "metin": "Çıkarım yapma"
+          },
+          {
+            "metin": "Sorgulama"
+          },
+          {
+            "metin": "Çelişki giderme"
+          },
+          {
+            "metin": "Muhakeme"
+          },
+          {
+            "metin": "Sentezleme"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-maa-t8-s6",
+        "konu": "örnek olay yöntemi / bağlam temelli öğrenme",
+        "soru": "Örnek olay yöntemi ile sınıfa bir problem durumu getiren öğretmen, öğrencilerin o günkü işlenen konuyla ilgili gerçek yaşam durumlarını ilişkilendirmelerini ve böylelikle de anlamlı öğrenmeler sağlamalarını istiyorsa aşağıdaki öğrenmelerden hangisini sağlamaya çalışmaktadır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T8",
+          "soruNo": 6,
+          "basiliSayfa": 69,
+          "pdfSayfa": 67
+        },
+        "secenekler": [
+          {
+            "metin": "Yaşantı temelli"
+          },
+          {
+            "metin": "Bağlam temelli"
+          },
+          {
+            "metin": "Proje temelli"
+          },
+          {
+            "metin": "Sorgulama temelli"
+          },
+          {
+            "metin": "İş birlikli temelli"
+          }
+        ],
+        "dogru": 1
+      },
+      {
+        "id": "sb-maa-t8-s7",
+        "konu": "farklılaştırılmış öğretim ilkeleri",
+        "soru": "Farklılaştırılmış öğretim; tüm öğrencilerin ilgi, yetenek ve ihtiyaçlarını göz önünde bulundurarak kapsayıcı bir eğitim ortamı oluşturur. Farklılaştırılmış öğretim, öğrencilerin her birinin benzersiz öğrenme ihtiyaçlarını karşılamaya yönelik bir stratejidir. Türkiye Yüzyılı Maarif Modeli, öğrencilerin bireysel farklılıklarını, esnek gruplandırmayı, sürekli değerlendirme ve uyarlama yaklaşımlarını ön plana çıkarır. Bu yaklaşım ile eğitim süreçleri ve öğretim programlarında önemli bir yer tutan içerik, süreç ve ürün boyutları özelleştirilir. Yapılan bu özelleştirmenin de öğrencilerin hazırbulunuşluk seviyeleri, ilgi alanları ve öğrenme profillerine uygun düzenlemelerle yapılması gerekir. Bu bağlamda aşağıdakilerden hangisi farklılaştırılmış öğretimin ilkelerinden biri olarak düşünülemez?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T8",
+          "soruNo": 7,
+          "basiliSayfa": 69,
+          "pdfSayfa": 67
+        },
+        "secenekler": [
+          {
+            "metin": "Seviye grupları oluşturma"
+          },
+          {
+            "metin": "Bireysel farklılıklara saygı"
+          },
+          {
+            "metin": "Her öğrencinin kendi hızında ilerlemesi"
+          },
+          {
+            "metin": "Değişime açıklık"
+          },
+          {
+            "metin": "Esneklik"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-maa-t9-s4",
+        "konu": "yöntem-teknik / ontolojik bütünlük",
+        "soru": "Bir öğretmen aşağıdaki yöntem ve tekniklerden hangisini kullanırsa öğrencilerin ontolojik bütünlüğüne çok fazla katkı sağlamaz?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T9",
+          "soruNo": 4,
+          "basiliSayfa": 71,
+          "pdfSayfa": 69
+        },
+        "secenekler": [
+          {
+            "metin": "Drama"
+          },
+          {
+            "metin": "Rol oynama"
+          },
+          {
+            "metin": "Eğitsel oyun"
+          },
+          {
+            "metin": "İstasyon"
+          },
+          {
+            "metin": "Beyin fırtınası"
+          }
+        ],
+        "dogru": 4
+      },
+      {
+        "id": "sb-maa-t9-s6",
+        "konu": "istasyon tekniği",
+        "soru": "İstasyon tekniğini derslerinde çok kullanan Sevgi Öğretmen ile ilgili aşağıdakilerden hangisi yanlıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T9",
+          "soruNo": 6,
+          "basiliSayfa": 71,
+          "pdfSayfa": 69
+        },
+        "secenekler": [
+          {
+            "metin": "Öğrencilerin ontolojik bütünlüğünü dikkate almıştır."
+          },
+          {
+            "metin": "Farklılaştırılmış öğretim bağlamında bir etkinliktir."
+          },
+          {
+            "metin": "Öğrencilerine çoklu zekâ kuramı bağlamında öğrenme ortamı düzenlemiştir."
+          },
+          {
+            "metin": "Iraksak düşünme becerilerine katkı sağlamıştır."
+          },
+          {
+            "metin": "Yapılandırmacılık bağlamında yeniden kurmacılık felsefesine uygun bir etkinlik tasarlamıştır."
+          }
+        ],
+        "dogru": 4
+      },
+      {
+        "id": "sb-maa-t10-s3",
+        "konu": "bağlam temelli öğrenme",
+        "soru": "Bilginin anlamlı ve gerçek yaşam durumlarını içeren bir yapı etrafında öğrenilmesini sağlamak üzere geliştirilmiş bir yaklaşımdır. Öğrenme sürecinde öğrencilerin ilgi ve deneyimleriyle ilişkili olarak ortaya konan bir senaryo ya da örnek olay, öğrencinin bilgiyi yapılandırması için bir arayüz olarak kullanılır. Yaklaşımda, öğrenilenler öğrencilerin kendi deneyimlerinin gerçekliğiyle bağlantılıdır ve bu durum, öğrenmenin öğrencinin doğrudan içinde yer aldığı bir süreçte gerçekleşmesini sağlar. Burada ifade edilen öğrenme türü, Türkiye Yüzyılı Maarif Modeli'nde geçen hangi öğrenme türüne daha çok vurgu yapmıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T10",
+          "soruNo": 3,
+          "basiliSayfa": 73,
+          "pdfSayfa": 71
+        },
+        "secenekler": [
+          {
+            "metin": "Bağlam temelli öğrenme"
+          },
+          {
+            "metin": "Yaşantı temelli öğrenme"
+          },
+          {
+            "metin": "Proje temelli öğrenme"
+          },
+          {
+            "metin": "Sorgulamaya dayalı öğrenme"
+          },
+          {
+            "metin": "İş birlikli öğrenme"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-maa-t10-s4",
+        "konu": "yöntem/teknik seçimi",
+        "soru": "Sosyal bilgiler dersinde öğrencilerin sosyal katılım becerisini geliştirmek isteyen bir öğretmen aşağıdaki yöntemlerden hangisini daha az tercih eder?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T10",
+          "soruNo": 4,
+          "basiliSayfa": 73,
+          "pdfSayfa": 71
+        },
+        "secenekler": [
+          {
+            "metin": "İstasyon"
+          },
+          {
+            "metin": "Drama"
+          },
+          {
+            "metin": "Proje"
+          },
+          {
+            "metin": "Beyin fırtınası"
+          },
+          {
+            "metin": "Eğitsel oyun"
+          }
+        ],
+        "dogru": 3
+      },
+      {
+        "id": "sb-maa-t10-s5",
+        "konu": "argümantasyon",
+        "soru": "Kanıt kullanma becerisini kazandırmak isteyen bir öğretmen aşağıdaki hangi yöntemi daha çok tercih etmelidir?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "TYMM T10",
+          "soruNo": 5,
+          "basiliSayfa": 73,
+          "pdfSayfa": 71
+        },
+        "secenekler": [
+          {
+            "metin": "Argümantasyon"
+          },
+          {
+            "metin": "Balık kılçığı"
+          },
+          {
+            "metin": "Örnek olay"
+          },
+          {
+            "metin": "Münazara"
+          },
+          {
+            "metin": "Sokratik tartışma"
+          }
+        ],
+        "dogru": 0
+      },
+      {
+        "id": "sb-eot-t4-s5",
+        "konu": "Beyin fırtınası / zihin haritası / KWL",
+        "soru": "Bir öğretmen öğrencilerinden bir konuda akıllarına gelen her bilgiyi yazmalarını ya da söylemelerini istiyorsa aşağıdaki yöntem ve materyallerden hangisini tercih etmez?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "EOT T4",
+          "soruNo": 5,
+          "basiliSayfa": 98,
+          "pdfSayfa": 96
+        },
+        "secenekler": [
+          {
+            "metin": "Beyin fırtınası"
+          },
+          {
+            "metin": "Zihin haritası"
+          },
+          {
+            "metin": "Kelime ilişkilendirme testi"
+          },
+          {
+            "metin": "KWL (Bil iste öğren)"
+          },
+          {
+            "metin": "Tanımlayıcı dallanmış ağaç"
+          }
+        ],
+        "dogru": 4
+      },
+      {
+        "id": "sb-eot-t5-s9",
+        "konu": "Yaşantı",
+        "soru": "Yaşantı temelli öğrenme ile ilgili olarak aşağıda verilen bilgilerden hangisi yanlıştır?",
+        "kaynak": {
+          "kod": "SB",
+          "test": "EOT T5",
+          "soruNo": 9,
+          "basiliSayfa": 102,
+          "pdfSayfa": 100
+        },
+        "secenekler": [
+          {
+            "metin": "Öğrenmeyi deneyimlerle şekillenen bir süreç olarak görür."
+          },
+          {
+            "metin": "Bilgi; değiştirilir, dönüştürülür ve deneyimlerle bağlantılı olarak yeniden yapılandırılır."
+          },
+          {
+            "metin": "Öğrenme, döngüsel bir süreç içinde deneyimlerin kavramsallaştırılması ve dönüştürülmesi yoluyla gerçekleşir."
+          },
+          {
+            "metin": "Öğrenci, bu döngünün kendisine uygun aşamasından başlayarak öğrenme sürecini istediği adımlar üzerinde yapılandırabilir."
+          },
+          {
+            "metin": "Öğrenme sürecinde öğrencilerin ilgi ve deneyimleriyle ilişkili olarak ortaya konan bir senaryo ya da örnek olay, öğrencinin bilgiyi yapılandırması için bir arayüz olarak kullanılır."
+          }
+        ],
+        "dogru": 4
+      }
+    ]
+  }
+]

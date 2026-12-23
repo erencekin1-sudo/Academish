@@ -4,7 +4,7 @@ Bu belge, koçun öğreteceği konuların sırasını ve ön koşul ilişkilerin
 içindekiler sayfasından alındı; kitabın anlatımı, örnekleri ve soruları bu depoya **kopyalanmaz**. Koçun içeriği (anlatım, ipucu, yanılgı hatırlatması,
 şablonlu sorular) özgün olarak yazılır. Matematiksel kurallar ve yöntemler telif konusu değildir.
 
-Durum: **Ünite 1–4 yazıldı** (22 konu, `koc/content/`). Kalan ünitelerin ön koşulları, içerik yazılırken kesinleştirilir; aşağıdaki tablo o zamana kadar taslaktır.
+Durum: **Ünite 1–13 yazıldı** (40 konu, `koc/content/`). Kalan ünitelerin ön koşulları, içerik yazılırken kesinleştirilir; aşağıdaki tablo o zamana kadar taslaktır.
 
 | Ünite | Kapsam | Konu sayısı | Dosyalar |
 |-------|--------|-------------|----------|
@@ -12,7 +12,16 @@ Durum: **Ünite 1–4 yazıldı** (22 konu, `koc/content/`). Kalan ünitelerin �
 | 2 | Temel Kavramlar | 3 | `02`, `03`, `04` |
 | 3 | Sayıların Çözümlenmesi | 4 | `05*.json` (faktöriyel dâhil) |
 | 4 | Doğal Sayılarda Bölme ve Bölünebilme | 5 | `06`–`10` |
-| 5–29 | — | henüz yok | — |
+| 5 | Asal Çarpanlara Ayırma, EBOB - EKOK | 2 | `11*.json` |
+| 6 | Rasyonel Sayılar | 2 | `12*.json` |
+| 7 | Birinci Dereceden Denklemler | 2 | `13*.json` |
+| 8 | Basit Eşitsizlikler | 2 | `14*.json` |
+| 9 | Mutlak Değer | 2 | `15*.json` |
+| 10 | Üslü Sayılar | 2 | `16*.json` |
+| 11 | Köklü Sayılar | 2 | `17*.json` |
+| 12 | Çarpanlara Ayırma | 2 | `18*.json` |
+| 13 | Oran - Orantı | 2 | `19*.json` |
+| 14–29 | — | henüz yok | — |
 
 | # | Ünite | Ön koşul (taslak) | Hesaplamalı soru şablonu uygun mu? |
 |---|-------|-------------------|------------------------------------|
@@ -49,10 +58,9 @@ Durum: **Ünite 1–4 yazıldı** (22 konu, `koc/content/`). Kalan ünitelerin �
 ## Önerilen işleme sırası
 
 1. ~~Ünite 1 (Temel İşlemler)~~ — tamamlandı.
-2. Ünite 2-4 tamamlandı; sıradaki: Ünite 5-6 (EBOB-EKOK ve rasyonel sayılar). Kesir motoru hazır olduğu için hızlı ilerler.
-3. Ünite 7-12: denklem, eşitsizlik, mutlak değer, üs-kök, çarpanlara ayırma.
-4. Ünite 13-21: problemler. Sözel içerik, elle yazılmış sorularla ve yanılgıya bağlı şıklarla.
-5. Ünite 22-29: kümeler, fonksiyonlar, kombinatorik ve geometri.
+2. ~~Ünite 2-13~~ — tamamlandı (cebir; her ünitede bir hesaplamalı şablon).
+3. Sıradaki: Ünite 14-21, problemler. Sözel içerik, elle yazılmış sorularla ve yanılgıya bağlı şıklarla.
+4. Ünite 22-29: kümeler, fonksiyonlar, kombinatorik ve geometri.
 
 ## Ünite 1'den çıkan öğrenme hedefleri (özgün ifadeyle)
 

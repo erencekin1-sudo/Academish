@@ -69,6 +69,22 @@ for (const bad of [null, undefined, [], 'x', 5, { aktifKonu: { id: 'yok' }, akti
   assert.doesNotThrow(() => JSON.stringify(n));
 }
 
+// 1b) Soru verisi tembel yüklenir: veri gelmeden yapılan normalize yarım test ve konuyu silmez, veri gelince doğrular
+{
+  let yarim = EB.act(EB.normalize(null, D), 'testBasla', { tur: 'konuTesti', hedef: 'k-1', nowMs: 1 }, D).state;
+  yarim = EB.act(yarim, 'testSec', { opt: 0 }, D).state;
+  assert.strictEqual(Object.keys(yarim.aktifTest.cevaplar).length, 1);
+  const konulu = EB.act(EB.normalize(null, D), 'konuBasla', { id: 'k-1' }, D).state;
+  for (const once of [yarim, konulu]) {
+    const acilis = EB.normalize(JSON.parse(JSON.stringify(once)));
+    assert.deepStrictEqual(EB.normalize(acilis, D), once, 'yenileme yarım işi korur');
+  }
+  const gecersiz = EB.normalize({ aktifKonu: { id: 'yok' }, aktifTest: { tur: 'x' } });
+  assert.strictEqual(EB.normalize(gecersiz, D).aktifTest, null);
+  assert.strictEqual(EB.normalize(gecersiz, D).aktifKonu, null);
+  assert.strictEqual(EB.normalize({ aktifTest: 'x', aktifKonu: [] }).aktifTest, null);
+}
+
 // 2) Anlatım gezintisi, tablo ve karıştırılan kavramlar
 let st = EB.normalize(null, D);
 st = EB.act(st, 'konuBasla', { id: 'k-1' }, D).state;
@@ -199,7 +215,50 @@ console.log('eb-ui.test.js geçti');
   V.konular.forEach((k) => k.sorular.forEach((q) => kontrol(q, q.rol === 'konuTesti' ? 'konuTesti' : null)));
   V.uniteTestleri.forEach((u) => u.sorular.forEach((q) => kontrol(q, 'unite')));
   assert(sayi >= 372, 'beklenen soru sayısı');
-  if (process.env.EB_DAGILIM) console.log('doğru şık harf dağılımı', JSON.stringify(dagilim), 'soru', sayi);
+  if (process.env.EB_DAGILIM) // Mevzuat dersleri 'mevzuat' olarak işaretlenir; sıradaki konu biteni atlar ve öncelikli dersten başlar
+{
+  const d = ornekData();
+  d.dersler[0].id = d.konular[0].dersId = 'tc-anayasasi';
+  const testte = EB.act({}, 'testBasla', { tur: 'konuTesti', hedef: 'k-1', nowMs: 1 }, d).state;
+  testte.aktifTest.cevaplar = { 0: 0, 1: 0, 2: 0, 3: 1 };
+  const olay = EB.act(testte, 'testBitir', { nowMs: 2, tarih: '2026-12-23' }, d).srsEvents;
+  assert.strictEqual(olay.find((e) => e.tur === 'konuTamam').dersId, 'mevzuat');
+  assert.strictEqual(olay.find((e) => e.tur === 'yanlisSoru').ders, 'Mevzuat');
+
+  const v = {
+    dersler: [{ id: 'a', sira: 1 }, { id: 'b', sira: 2 }, { id: 'tc-anayasasi', sira: 3 }],
+    konular: [{ id: 'b1', dersId: 'b', sira: 1 }, { id: 'a2', dersId: 'a', sira: 2 }, { id: 'a1', dersId: 'a', sira: 1 }, { id: 'any', dersId: 'tc-anayasasi', sira: 1 }]
+  };
+  const sirada = (t, ders, on) => { const k = EB.siradakiKonu(t, ders, v, on); return k && k.id; };
+  assert.strictEqual(sirada({}, 'egitim-bilimleri'), 'a1');
+  assert.strictEqual(sirada({ 'eb-a1': {} }, 'egitim-bilimleri'), 'a2');
+  assert.strictEqual(sirada({}, 'egitim-bilimleri', ['b']), 'b1');
+  assert.strictEqual(sirada({}, 'mevzuat'), 'any');
+  assert.strictEqual(sirada({ 'eb-any': {} }, 'mevzuat'), null);
+}
+
+// Ek havuz: etiketli gösterilir, yanlışı görseliyle ve anahtar uyarısıyla deftere gider, konu/kart üretmez
+{
+  const d = ornekData();
+  assert(!EB.view({}, esc, d).includes('data-sekme="ek"'), 'havuz yoksa sekme de yok');
+  d.ekHavuz = [{ id: 'ek-t-1', ad: 'Ek 1', sorular: [{
+    id: 'sb-x', soru: 'Kök', img: 'quiz/sb-ek/x.png', siralamaSabit: true, dogru: 1,
+    kaynak: { kod: 'SB', test: 'EOT T1', soruNo: 1, basiliSayfa: 90, pdfSayfa: 88 },
+    secenekler: ['a', 'b', 'c', 'd', 'e'].map((metin) => ({ metin }))
+  }] }];
+  let t = EB.act({}, 'sekme', { sekme: 'ek' }, d).state;
+  assert(EB.view(t, esc, d).includes('data-hedef="ek-t-1"'));
+  t = EB.act(t, 'testBasla', { tur: 'ek', hedef: 'ek-t-1', nowMs: 1 }, d).state;
+  const ekran = EB.view(t, esc, d);
+  assert(ekran.includes('kitabıyla doğrulanmadı') && ekran.includes('src="quiz/sb-ek/x.png"'));
+  t = EB.act(t, 'testSec', { opt: 0 }, d).state;
+  const son = EB.act(t, 'testBitir', { nowMs: 2, tarih: '2026-12-23' }, d);
+  assert.deepStrictEqual(son.srsEvents, [{ tur: 'yanlisSoru', key: 'eb|sb-x', ders: 'Eğitim Bilimleri', soru: '[Ek 1] Kök', img: 'quiz/sb-ek/x.png', bilgi: 'Doğru cevap: b (yayınevi anahtarı)' }]);
+  assert.strictEqual(son.state.uniteTestSonuc['ek-t-1'].yanlis, 1);
+  assert(EB.view(son.state, esc, d).includes('Karne'));
+}
+
+console.log('doğru şık harf dağılımı', JSON.stringify(dagilim), 'soru', sayi);
 }
 
 // 8) Deneme: 24 ET + 8 Mevzuat yer tutucu, #eb-timer, yedek ders etiketi, geçen süre ve yanilgiNotu SRS kartı
@@ -239,6 +298,10 @@ console.log('eb-ui.test.js geçti');
   t = EB.act(t, 'testSec', { opt: 1 }, Ddn).state; // yanilgiNotu-only yanlış
   const bitis = EB.act(t, 'testBitir', { nowMs: 126000, tarih: '2026-12-19' }, Ddn);
   assert.strictEqual(bitis.state.denemeSonuc['yargi-deneme-1'].sureSn, 125);
+  assert.strictEqual(bitis.state.denemeSonuc['yargi-deneme-1'].asimSn, 0);
+  const gec = EB.act(t, 'testBitir', { nowMs: 1000 + 41 * 60000, tarih: '2026-12-19' }, Ddn).state;
+  assert.strictEqual(gec.denemeSonuc['yargi-deneme-1'].asimSn, 60);
+  assert(EB.view(gec, esc, Ddn).includes('1 dk 0 sn aşıldı'));
   assert(bitis.srsEvents.some((ev) => ev.tur === 'zayifKavram' && ev.card.id === 'eb-dn|dn-t-20'));
   const karneHtml = EB.view(bitis.state, esc, Ddn);
   assert(karneHtml.includes('2 dk 5 sn') && karneHtml.includes('Türk Millî Eğitim Sistemi') && karneHtml.includes('8 Mevzuat sorusu'));

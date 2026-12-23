@@ -1,0 +1,322 @@
+{
+  "id": "oran-ve-oranti",
+  "ad": "Oran ve orantı",
+  "onkosullar": [
+    "icler-disler-carpimi",
+    "birinci-dereceden-denklemler"
+  ],
+  "ozet": "Oran iki çokluğun bölümüdür; orantı iki oranın eşitliğidir: $\\frac{a}{b}=\\frac{c}{d}$ ise $a\\cdot d=b\\cdot c$.\n$\\frac{a}{b}=\\frac{2}{3}$ ise $a=2k$, $b=3k$ yazılır; $k$ bulunup istenen değere dönülür.\n$\\frac{a}{b}=\\frac{c}{d}=k$ ise $\\frac{a+c}{b+d}=k$ olur.",
+  "anlatim": [
+    {
+      "baslik": "Oran ve orantı",
+      "metin": "Oranda sıra önemlidir: $a$'nın $b$'ye oranı $\\frac{a}{b}$'dir. İki oran eşitse çapraz çarpımlar da eşittir.",
+      "ornek": "$\\frac{x}{6}=\\frac{10}{15}$ ise $15x=60$ ve $x=4$."
+    },
+    {
+      "baslik": "$k$ yöntemi",
+      "metin": "Oran verildiğinde çoklukları aynı $k$ ile yazarız. Toplam ya da fark verilirse $k$ bulunur.",
+      "ornek": "$\\frac{a}{b}=\\frac{2}{3}$ ve $a+b=40$ ise $5k=40$, $k=8$; $a=16$, $b=24$."
+    },
+    {
+      "baslik": "Oranları birleştirme",
+      "metin": "Ortak çokluğu aynı sayıya eşitleriz ya da oranları çarparız: ortadaki çokluk sadeleşir.",
+      "ornek": "$\\frac{a}{b}=\\frac{3}{4}$ ve $\\frac{b}{c}=\\frac{2}{5}$ ise $\\frac{a}{c}=\\frac{3}{4}\\cdot\\frac{2}{5}=\\frac{3}{10}$."
+    },
+    {
+      "baslik": "Ölçek",
+      "metin": "Ölçek, haritadaki uzunluğun gerçek uzunluğa oranıdır; iki uzunluk aynı birimde yazılır.",
+      "ornek": "$\\frac{1}{50000}$ ölçekte $6$ cm, gerçekte $300000$ cm, yani $3$ km'dir."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\dfrac{4}{x}=\\dfrac{6}{9}$ ise $x$ kaçtır?",
+      "adimlar": [
+        "$6x=36$.",
+        "$x=6$."
+      ],
+      "cevap": "$6$"
+    },
+    {
+      "soru": "$\\dfrac{x}{2}=\\dfrac{y}{5}$ ve $y-x=12$ ise $x$ kaçtır?",
+      "adimlar": [
+        "$x=2k$, $y=5k$; $3k=12$, $k=4$.",
+        "$x=8$."
+      ],
+      "cevap": "$8$"
+    },
+    {
+      "soru": "Bir sınıfta kızların erkeklere oranı $\\dfrac{3}{2}$ ve sınıf mevcudu $30$ ise kaç erkek vardır?",
+      "adimlar": [
+        "$3k+2k=30$, $k=6$.",
+        "Erkek sayısı $2\\cdot6=12$."
+      ],
+      "cevap": "$12$"
+    }
+  ],
+  "ipuclari": [
+    "Oranı $k$ ile yaz: her çokluk, oran sayısı ile $k$'nin çarpımıdır.",
+    "$k$'yi bulunca durma; istenen çokluğa geri dön. Oranın sırasına da dikkat et."
+  ],
+  "yanilgilar": [
+    {
+      "id": "capraz-hatasi",
+      "ad": "Çapraz çarpımı yanlış kurmak",
+      "neden": "Yan yana ya da üst üste duran sayılar çarpılmış.",
+      "hatirlatma": "$\\frac{a}{b}=\\frac{c}{d}$ ise $a\\cdot d=b\\cdot c$."
+    },
+    {
+      "id": "farkla-oran",
+      "ad": "Oranı fark sanmak",
+      "neden": "Aradaki fark korunmuş, bölüm korunmamış.",
+      "hatirlatma": "Oran bölmeyle ilgilidir: iki taraf aynı sayıyla çarpılır, aynı sayı eklenmez."
+    },
+    {
+      "id": "oran-sirasi",
+      "ad": "Oranın sırasını ters almak",
+      "neden": "Başka çokluğun değeri cevap verilmiş ya da oran ters çevrilmiş.",
+      "hatirlatma": "\"Kızların erkeklere oranı\" için önce kızlar yazılır: $\\frac{K}{E}$."
+    },
+    {
+      "id": "kat-verildi",
+      "ad": "$k$ değerini cevap vermek",
+      "neden": "Orantı sabiti istenen çokluk sanılmış.",
+      "hatirlatma": "$k$ bir kattır; istenen çokluk için oran sayısıyla çarp."
+    },
+    {
+      "id": "esit-bolundu",
+      "ad": "Toplamı eşit paylaştırmak",
+      "neden": "Oranlar kullanılmadan parça sayısına bölünmüş.",
+      "hatirlatma": "Toplam, oran sayılarının toplamına bölünür."
+    },
+    {
+      "id": "oran-birlestirme",
+      "ad": "Oranları birleştirirken ortak çokluğu eşitlememek",
+      "neden": "$b$'nin iki orandaki değeri farklıyken doğrudan yazılmış.",
+      "hatirlatma": "Oranları çarp; ortadaki çokluk sadeleşir."
+    },
+    {
+      "id": "toplam-orani",
+      "ad": "Orantıda toplam özelliğini karıştırmak",
+      "neden": "Paylar toplanınca oranın da toplandığı sanılmış.",
+      "hatirlatma": "Eşit oranların payları ve paydaları toplanınca oran değişmez."
+    },
+    {
+      "id": "birim",
+      "ad": "Birimi yanlış çevirmek",
+      "neden": "cm ile km arasındaki sıfırlar yanlış sayılmış.",
+      "hatirlatma": "$1$ km $=100000$ cm'dir."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\dfrac{x}{6}=\\dfrac{10}{15}$ ise $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "capraz-hatasi"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "farkla-oran"
+        },
+        {
+          "metin": "$25$",
+          "yanilgi": "capraz-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çapraz çarparız: $15x=60$.",
+        "$x=4$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{a}{b}=\\dfrac{2}{3}$ ve $a+b=40$ ise $b$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$24$"
+        },
+        {
+          "metin": "$16$",
+          "yanilgi": "oran-sirasi"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "kat-verildi"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "esit-bolundu"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$a=2k$, $b=3k$; $5k=40$, $k=8$.",
+        "$b=3\\cdot8=24$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{a}{b}=\\dfrac{3}{4}$ ve $\\dfrac{b}{c}=\\dfrac{2}{5}$ ise $\\dfrac{a}{c}$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{3}{5}$",
+          "yanilgi": "oran-birlestirme"
+        },
+        {
+          "metin": "$\\dfrac{15}{8}$",
+          "yanilgi": "capraz-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{10}{3}$",
+          "yanilgi": "oran-sirasi"
+        },
+        {
+          "metin": "$\\dfrac{3}{10}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Oranları çarparız: $\\frac{a}{b}\\cdot\\frac{b}{c}=\\frac{a}{c}$.",
+        "$\\frac{3}{4}\\cdot\\frac{2}{5}=\\frac{6}{20}=\\frac{3}{10}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{x}{3}=\\dfrac{y}{5}=\\dfrac{z}{7}$ ve $x+y+z=60$ ise $z$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$4$",
+          "yanilgi": "kat-verildi"
+        },
+        {
+          "metin": "$20$",
+          "yanilgi": "esit-bolundu"
+        },
+        {
+          "metin": "$28$"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "oran-sirasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$3k+5k+7k=60$, $15k=60$, $k=4$.",
+        "$z=7\\cdot4=28$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{a}{b}=\\dfrac{c}{d}=2$ ise $\\dfrac{a+c}{b+d}$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$4$",
+          "yanilgi": "toplam-orani"
+        },
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "toplam-orani"
+        },
+        {
+          "metin": "$\\dfrac{1}{2}$",
+          "yanilgi": "oran-sirasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$a=2b$ ve $c=2d$.",
+        "$\\frac{2b+2d}{b+d}=2$."
+      ]
+    },
+    {
+      "soru": "Ölçeği $\\dfrac{1}{50000}$ olan haritada $6$ cm ile gösterilen yol gerçekte kaç km'dir?",
+      "secenekler": [
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$30$",
+          "yanilgi": "birim"
+        },
+        {
+          "metin": "$0{,}3$",
+          "yanilgi": "birim"
+        },
+        {
+          "metin": "$300$",
+          "yanilgi": "birim"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Gerçek uzunluk: $6\\cdot50000=300000$ cm.",
+        "$1$ km $=100000$ cm olduğundan $3$ km."
+      ]
+    },
+    {
+      "soru": "Bir sınıfta kızların sayısının erkeklerin sayısına oranı $\\dfrac{4}{5}$'tir. Sınıfta $36$ öğrenci olduğuna göre kaç kız vardır?",
+      "secenekler": [
+        {
+          "metin": "$20$",
+          "yanilgi": "oran-sirasi"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "kat-verildi"
+        },
+        {
+          "metin": "$18$",
+          "yanilgi": "esit-bolundu"
+        },
+        {
+          "metin": "$16$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$4k+5k=36$, $k=4$.",
+        "Kız sayısı $4\\cdot4=16$."
+      ]
+    },
+    {
+      "soru": "$a$ ve $b$ sıfırdan farklı olmak üzere $3a=5b$ ise $\\dfrac{a}{b}$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{3}{5}$",
+          "yanilgi": "oran-sirasi"
+        },
+        {
+          "metin": "$15$",
+          "yanilgi": "capraz-hatasi"
+        },
+        {
+          "metin": "$\\dfrac{5}{3}$"
+        },
+        {
+          "metin": "$\\dfrac{1}{15}$",
+          "yanilgi": "capraz-hatasi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "İki tarafı $3b$'ye böleriz.",
+        "$\\frac{a}{b}=\\frac{5}{3}$ (örneğin $a=5$, $b=3$ için $15=15$)."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "oran-oranti",
+      "zorluk": [
+        1,
+        1
+      ]
+    }
+  ]
+}

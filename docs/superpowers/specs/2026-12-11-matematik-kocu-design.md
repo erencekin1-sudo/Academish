@@ -132,7 +132,8 @@ Veri küçüktür, IndexedDB gerekmez.
 - `sorular[]` için çoktan seçmeli çözücü ve konu bazlı alıştırma karıştırıcı.
 - Düz metinde `$…$` matematik kuralı ve `validate.js` içinde KaTeX ayrıştırma denetimi.
 
+- 1-3-7 / SM-2 bağlantısı: `ui.js` `actWithEvents`, Eğitim Koçu ile aynı olay biçimini üretir; `app.js` `applyKocSrsEvents` uygular.
+
 ### Henüz yapılmadı
 
-- Konu tamamlanınca 1-3-7 / SM-2 sistemine (`srs.js`) bağlama.
-- Ünite 5–29 içeriği.
+- Ünite 14–29 içeriği.

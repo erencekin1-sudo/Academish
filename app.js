@@ -12,6 +12,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   let view = 'bugun';
   let ebLoading = false;
   let ebError = false;
+  let ebBekleyen = null; // koç verisi inince açılacak kulvar: { dersId, oncelik }
   let activeDay = null; // null = bugün; kullanıcı yarını/geçmişi inceleyebilir
   let session = null; // { queue: [kart], shown: bool }
   let quiz = null; // { bankId, testId, idx, startedAt, mode: 'solve' | 'review', filterWrong: false }
@@ -27,6 +28,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       Object.keys(parsed.topics || {}).forEach(k => { if (k.startsWith('tar-')) delete parsed.topics[k]; });
       Object.keys(parsed.cards || {}).forEach(k => { if (k.startsWith('tar-')) delete parsed.cards[k]; });
       parsed.customTopics = parsed.customTopics.filter(t => t.dersId !== 'tarih');
+      P.ozelKonulariTasi(parsed, D.dersler);
       if (!Array.isArray(parsed.ebTopics)) parsed.ebTopics = [];
       if (!parsed.ebCards || typeof parsed.ebCards !== 'object' || Array.isArray(parsed.ebCards)) parsed.ebCards = {};
       parsed.settings = Object.assign({ startDate: P ? P.DEFAULT_START : '2026-12-09' }, parsed.settings || {});
@@ -39,9 +41,26 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   }
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(st)); }
-    catch (e) { alert('Kayıt yapılamadı (depolama dolu olabilir). Yedeği indirip saklayın.'); }
+    catch (e) { bildir('Kayıt yapılamadı (depolama dolu olabilir). Yedeği indirip saklayın.', true); }
+  }
+  // Durum bildirimi: sonraki tıklamaya kadar ekranda kalır, sayfayı kilitlemez
+  function bildir(metin, hata) {
+    const el = document.getElementById('durum');
+    el.textContent = metin;
+    el.classList.toggle('hata', !!hata);
+  }
+  document.addEventListener('click', () => bildir(''), true);
+  // Onay penceresi; Esc ve Vazgeç false döndürür
+  function onay(metin, evet) {
+    const d = document.getElementById('onay');
+    document.getElementById('onay-metin').textContent = metin;
+    document.getElementById('onay-evet').textContent = evet;
+    d.returnValue = '';
+    d.showModal();
+    return new Promise(r => d.addEventListener('close', () => r(d.returnValue === 'evet'), { once: true }));
   }
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const rich = s => (window.AGS_KOC_MATH ? window.AGS_KOC_MATH.rich(s, esc) : esc(s)); // Matematik Koçu'ndan gelen $…$ metinleri
   const today = () => S.today();
   const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
   const fmt = day => day ? new Date(day + 'T00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
@@ -55,6 +74,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     sc.onload = () => {
       ebLoading = false;
       if (KOC_EB) st.kocEb = KOC_EB.normalize(st.kocEb, window.AGS_KOC_EB_DATA);
+      if (ebBekleyen) { ebSiradakiniAc(ebBekleyen); save(); }
       render();
     };
     sc.onerror = () => {
@@ -64,13 +84,29 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     };
     document.head.appendChild(sc);
   }
+  // Bu kulvarda yarım kalan iş: bitmemiş test ya da aynı dersten henüz tamamlanmamış açık konu
+  function ebSuren(dersId) {
+    const s = st.kocEb, data = window.AGS_KOC_EB_DATA;
+    if (s.aktifTest && !s.aktifTest.bitti) return true;
+    const k = s.aktifKonu && !st.topics['eb-' + s.aktifKonu.id] && data && data.konular.find(x => x.id === s.aktifKonu.id);
+    return !!k && KOC_EB.anaDers(k.dersId) === dersId;
+  }
+  const matSuren = () => !!st.koc.konu && !st.topics['mat-' + st.koc.konu.id];
+  // Eğitim Koçu'nda ilgili dersin sıradaki alt konusunu açar; yarım kalan iş varsa ona dokunmaz
+  function ebSiradakiniAc(istek) {
+    ebBekleyen = null;
+    if (ebSuren(istek.dersId)) return;
+    const k = KOC_EB.siradakiKonu(st.topics, istek.dersId, window.AGS_KOC_EB_DATA, istek.oncelik);
+    if (k) st.kocEb = KOC_EB.act(st.kocEb, 'konuAc', { id: k.id }, window.AGS_KOC_EB_DATA).state;
+  }
   // Yanlış yapılan soruyu deftere ekler (aynı soru bir kez); metin yoksa tek cümlelik not sonra yazılır
   function addWrongNote(key, n) {
     if (!key || st.notes.some(x => x.key === key)) return;
     st.notes.push({ id: uid(), key, otomatik: true, created: today(), bilgi: '', ...n });
   }
 
-  function applyEbSrsEvents(events) {
+  // Eğitim ve Matematik Koçu olayları; iki koçun konu ve kartları da ebTopics/ebCards içinde tutulur
+  function applyKocSrsEvents(events) {
     if (!Array.isArray(events) || !events.length) return;
     if (!Array.isArray(st.ebTopics)) st.ebTopics = [];
     if (!st.ebCards || typeof st.ebCards !== 'object' || Array.isArray(st.ebCards)) st.ebCards = {};
@@ -83,7 +119,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         }
         if (!st.topics[ev.konuId]) st.topics[ev.konuId] = S.startTopic(day);
       } else if (ev.tur === 'yanlisSoru' && ev.key) {
-        addWrongNote(ev.key, { ders: ev.ders || 'Eğitim Bilimleri', soru: ev.soru, bilgi: ev.bilgi || '' });
+        addWrongNote(ev.key, { ders: ev.ders || 'Eğitim Bilimleri', soru: ev.soru, bilgi: ev.bilgi || '', img: ev.img });
       } else if (ev.tur === 'zayifKavram' && ev.card && ev.card.id) {
         st.ebCards[ev.card.id] = ev.card;
         if (!st.cards[ev.card.id]) st.cards[ev.card.id] = S.rateCard(null, 1, day);
@@ -94,10 +130,8 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   function dersListWithCustom() {
     return D.dersler.map(d => {
       const base = d.konular.concat((st.customTopics || []).filter(ct => ct.dersId === d.id));
-      if (d.id === 'egitim-bilimleri' && Array.isArray(st.ebTopics)) {
-        const ids = new Set(base.map(x => x.id));
-        st.ebTopics.forEach(et => { if (et && et.id && !ids.has(et.id)) { base.push(et); ids.add(et.id); } });
-      }
+      const ids = new Set(base.map(x => x.id));
+      (st.ebTopics || []).forEach(et => { if (et && et.id && (et.dersId || 'egitim-bilimleri') === d.id && !ids.has(et.id)) { base.push(et); ids.add(et.id); } });
       return { ...d, konular: base };
     });
   }
@@ -135,6 +169,20 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   const dueCards = (day = today()) => allCards().filter(c => !st.cards[c.id] || S.isDue(st.cards[c.id], day));
   const dueTopics = (day = today()) => allTopics().filter(t => S.isDue(st.topics[t.konu.id], day));
 
+  // Kulvarın koç kısayolu: süren bir konu varsa ona döner, yoksa sıradaki konuyu açar
+  function kocKisayolu(m) {
+    if (m.id === 'mat' && KOC) {
+      const k = matSuren() ? null : KOC.siradakiKonu(st.topics);
+      return `<div class="m-acts"><button class="ghost" data-act="koc-ac">Matematik Koçu: ${matSuren() ? 'kaldığın yerden devam' : k ? esc(k.ad) : 'aç'} →</button></div>`;
+    }
+    if (m.tip === 'topic' && KOC_EB && (m.dersId === 'egitim-bilimleri' || m.dersId === 'mevzuat')) {
+      const suren = ebSuren(m.dersId);
+      const k = suren || !window.AGS_KOC_EB_DATA ? null : KOC_EB.siradakiKonu(st.topics, m.dersId, window.AGS_KOC_EB_DATA, m.kocDersleri);
+      return `<div class="m-acts"><button data-act="koc-eb-ac" data-id="${esc(m.dersId)}" data-oncelik="${esc((m.kocDersleri || []).join(','))}">Eğitim Koçu: ${suren ? 'kaldığın yerden devam' : k ? esc(k.ad) : 'sıradaki alt konu'} →</button></div>`;
+    }
+    return '';
+  }
+
   function renderMissionCard(m, viewDay, isFuture) {
     const badge = m.completed ? '✓ Tamamlandı' : `${m.done}/${m.target}`;
     let actHtml = '';
@@ -164,7 +212,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       <div class="m-head"><b>${esc(m.baslik)}</b><span class="m-badge">${badge}</span></div>
       <small class="muted">${esc(m.durumMetni)}</small>
       <progress value="${m.done}" max="${Math.max(1, m.target)}" aria-label="${esc(m.baslik)}"></progress>
-      ${isFuture ? '<small class="muted">Önizleme: bu gün geldiğinde çözülen testler otomatik sayılır.</small>' : actHtml}
+      ${isFuture ? '<small class="muted">Önizleme: bu gün geldiğinde çözülen testler otomatik sayılır.</small>' : actHtml + kocKisayolu(m)}
     </div>`;
   }
 
@@ -336,7 +384,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
             <form data-form="note-fill" data-id="${esc(n.id)}" class="inline"><input name="bilgi" required placeholder="Eksik bilgi (tek cümle)"><button>Kaydet</button>
             <button type="button" class="ghost" data-act="note-del" data-id="${esc(n.id)}">Sil</button></form></div>`).join('')}</section>` : ''}
         ${written.slice().reverse().map(n => `<div class="row defter-not"><div><small class="muted">${esc(n.ders)} · ${fmt(n.created)}</small><br>
-          ${n.soru ? `<b>${esc(n.soru)}</b><br>` : ''}${n.img ? `<img class="q-img note-img" loading="lazy" src="${esc(n.img)}" alt="${esc(n.soru)}"><br>` : ''}<span class="hl-mark hl-yellow">${esc(n.bilgi)}</span></div>
+          ${n.soru ? `<b>${rich(n.soru)}</b><br>` : ''}${n.img ? `<img class="q-img note-img" loading="lazy" src="${esc(n.img)}" alt="${esc(n.soru)}"><br>` : ''}<span class="hl-mark hl-yellow">${rich(n.bilgi)}</span></div>
           <button class="ghost" data-act="note-del" data-id="${esc(n.id)}">Sil</button></div>`).join('')}`;
     },
 
@@ -495,7 +543,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     if (choices) {
       if (chosen === null) {
         choicesHTML = `<div class="mc-opts">${choices.map((ch, i) =>
-          `<button class="mc-btn" data-act="choose" data-id="${i}"><span class="mc-letter">${letters[i]}</span><span class="mc-text">${esc(ch.text)}</span></button>`
+          `<button class="mc-btn" data-act="choose" data-id="${i}"><span class="mc-letter">${letters[i]}</span><span class="mc-text">${rich(ch.text)}</span></button>`
         ).join('')}</div>`;
       } else {
         const result = choices[chosen].correct
@@ -505,16 +553,16 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           let cls = 'mc-btn';
           if (ch.correct) cls += ' mc-ok';
           else if (i === chosen) cls += ' mc-no';
-          return `<button class="${cls}" disabled><span class="mc-letter">${letters[i]}</span><span class="mc-text">${esc(ch.text)}</span></button>`;
+          return `<button class="${cls}" disabled><span class="mc-letter">${letters[i]}</span><span class="mc-text">${rich(ch.text)}</span></button>`;
         }).join('')}</div>
         <p style="margin:4px 0 0">${result}</p>
-        <div class="mc-answer">${esc(c.arka.replace(/\s*\[\d+(?:[–\-,]\s*\d+)*\]/g, '').trim())}</div>`;
+        <div class="mc-answer">${rich(c.arka.replace(/\s*\[\d+(?:[–\-,]\s*\d+)*\]/g, '').trim())}</div>`;
       }
     }
 
     const showRating = !choices || chosen !== null;
     return `<h2>Kart tekrarı <small>(${session.queue.length} kaldı)</small></h2>
-      <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${esc(c.on)}</p>${c.img ? `<img class="q-img" src="${esc(c.img)}" alt="Soru görseli">` : ''}</div>
+      <div class="flash"><small class="muted">${esc(c.etiket)}</small><p class="front">${rich(c.on)}</p>${c.img ? `<img class="q-img" src="${esc(c.img)}" alt="Soru görseli">` : ''}</div>
       ${choicesHTML}
       ${showRating ? `<div class="rates">
           <button class="easy" data-act="rate" data-q="5">Kolay</button>
@@ -614,8 +662,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
             <button class="ghost" data-act="quiz-step" data-d="-1" ${pos <= 0 ? 'disabled' : ''}>← Önceki</button>
             <button data-act="quiz-step" data-d="1" ${pos >= indices.length - 1 ? 'disabled' : ''}>Sonraki →</button>
           </div>
-          ${nav}
           ${!isRev ? `<button class="easy q-finish" data-act="quiz-finish">Testi bitir (${Object.keys(rec.answers).length}/${total})</button>` : ''}
+          ${nav}
+          <small class="muted klavye">Klavye: ${isRev ? '' : isSelf ? 'D / Y cevap, ' : 'A–E veya 1–5 şık, '}← → soru</small>
         </aside>
       </div>`;
   }
@@ -623,8 +672,8 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   // ---- olaylar ----
   const actions = {
     'topic-start': id => { st.topics[id] = S.startTopic(today()); },
-    'topic-reset': id => {
-      if (!confirm('Konu 1-3-7 takvimi ve kart tekrar ilerlemesi sıfırlansın mı?')) return;
+    'topic-reset': async id => {
+      if (!await onay('Konu 1-3-7 takvimi ve kart tekrar ilerlemesi sıfırlansın mı?', 'Sıfırla')) return;
       st.topics[id] = S.startTopic(today());
       // Konuya ait tüm kartların SM-2 verisini de temizle
       const t = topicById(id);
@@ -638,7 +687,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       if (!st.topics[id]) st.topics[id] = S.startTopic(today());
       save();
       const cards = (t.konu.kartlar || []).map(k => ({ id: id + '|' + k.on, on: k.on, arka: k.arka, dogru: k.dogru, distractors: k.distractors, etiket: t.ders.ad + ' · ' + t.konu.ad, youtubeId: t.konu.youtubeId, startSec: k.startSec != null ? k.startSec : t.konu.startSec }));
-      if (!cards.length) { if (!silent) alert('Bu konuda çalışılacak kart yok.'); return; }
+      if (!cards.length) { if (!silent) bildir('Bu konuda çalışılacak kart yok.'); return; }
       const firstCard = cards[0];
       session = { queue: cards, shown: false, choices: firstCard && firstCard.arka ? makeChoices(firstCard) : null, chosen: null };
       view = 'bugun';
@@ -666,12 +715,22 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const next = session.queue[0];
       session.choices = next && next.arka ? makeChoices(next) : null;
     },
-    'note-del': id => { if (confirm('Not silinsin mi?')) { st.notes = st.notes.filter(n => n.id !== id); delete st.cards['not|' + id]; } },
-    'exam-del': id => { if (confirm('Deneme silinsin mi?')) st.exams = st.exams.filter(e => e.id !== id); },
+    'note-del': async id => { if (await onay('Not silinsin mi?', 'Sil')) { st.notes = st.notes.filter(n => n.id !== id); delete st.cards['not|' + id]; } },
+    'exam-del': async id => { if (await onay('Deneme silinsin mi?', 'Sil')) st.exams = st.exams.filter(e => e.id !== id); },
     'plan': (id, el) => { if (el.checked) st.plan[id] = true; else delete st.plan[id]; },
     'day-step': (_, el) => { activeDay = S.addDays(activeDay || today(), +el.dataset.d); },
     'day-set': id => { activeDay = id || null; },
     'go-view': id => { view = id; },
+    'koc-ac': () => {
+      view = 'koc';
+      const k = matSuren() ? null : KOC.siradakiKonu(st.topics);
+      if (k) st.koc = KOC.act(st.koc, 'konuAc', { id: k.id });
+    },
+    'koc-eb-ac': (id, el) => {
+      view = 'koc-eb';
+      ebBekleyen = { dersId: id, oncelik: el.dataset.oncelik.split(',') };
+      if (window.AGS_KOC_EB_DATA) ebSiradakiniAc(ebBekleyen);
+    },
     'mission-quiz': id => {
       const found = findQuiz(id);
       if (!found) return;
@@ -689,8 +748,8 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     'quiz-review': id => {
       quiz = { testId: id, idx: 0, startedAt: 0, mode: 'review', filterWrong: false, shownSol: {} };
     },
-    'quiz-restart': id => {
-      if (st.quizzes[id] && st.quizzes[id].done && !confirm('Bu testi baştan çözmek istiyor musun? (Önceki sonuç sıfırlanır)')) return;
+    'quiz-restart': async id => {
+      if (st.quizzes[id] && st.quizzes[id].done && !await onay('Bu testi baştan çözmek istiyor musun? Önceki sonuç sıfırlanır.', 'Baştan çöz')) return;
       st.quizzes[id] = { answers: {}, done: false };
       quiz = { testId: id, idx: 0, startedAt: Date.now(), mode: 'solve', filterWrong: false, shownSol: {} };
     },
@@ -718,13 +777,13 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       if (rec.answers[quiz.idx] === opt) delete rec.answers[quiz.idx];
       else rec.answers[quiz.idx] = opt;
     },
-    'quiz-finish': () => {
+    'quiz-finish': async () => {
       const found = findQuiz(quiz.testId);
       if (!found) return;
       const rec = st.quizzes[quiz.testId];
       const total = found.test.sorular.length;
       const bos = total - Object.keys(rec.answers).length;
-      if (bos > 0 && !confirm(`${bos} soru boş kaldı. Testi bitirip sonucu kaydedelim mi?`)) return;
+      if (bos > 0 && !await onay(`${bos} soru boş kaldı. Testi bitirip sonucu kaydedelim mi?`, 'Testi bitir')) return;
       const isSelf = found.bank.mod === 'cozumlu';
       let dogru = 0, yanlis = 0;
       found.test.sorular.forEach((s, i) => {
@@ -771,12 +830,14 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         bilgi: f.bilgi.trim(),
         created: today()
       });
-      alert('Yanlış defterine eklendi (kart olarak tekrar takvimine girdi).');
+      bildir('Yanlış defterine eklendi (kart olarak tekrar takvimine girdi).');
     },
     'mission-topic': (f, dersId) => {
       const ad = (f.ad || '').trim();
       if (!ad) return;
       const day = f.day || today();
+      const hazir = P.hazirKonu(D.dersler, dersId, ad);
+      if (hazir) { if (!st.topics[hazir.id]) st.topics[hazir.id] = S.startTopic(day); return; }
       const id = 'ct-' + dersId + '-' + uid();
       st.customTopics.push({ id, dersId, ad, notlar: '', kartlar: [] });
       st.topics[id] = S.startTopic(day);
@@ -797,6 +858,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       : 0;
     const n = dueTopics().length + dueCards().length + remMissions;
     document.getElementById('badge').textContent = n ? n : '';
+    ebSayac();
   }
 
   document.querySelector('nav').addEventListener('click', e => {
@@ -816,7 +878,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         index: kocEl.dataset.index != null ? Number(kocEl.dataset.index) : undefined,
         girdi: girdi ? girdi.value : ''
       };
-      st.koc = KOC.act(st.koc, kocEl.dataset.koc, veri);
+      const res = KOC.actWithEvents(st.koc, kocEl.dataset.koc, veri);
+      st.koc = res.state;
+      applyKocSrsEvents(res.srsEvents);
       save(); render();
       const yeni = document.getElementById('koc-girdi');
       if (yeni) yeni.focus();
@@ -839,7 +903,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       };
       const res = KOC_EB.act(st.kocEb, ebEl.dataset.eb, veri, window.AGS_KOC_EB_DATA);
       st.kocEb = res.state;
-      applyEbSrsEvents(res.srsEvents);
+      applyKocSrsEvents(res.srsEvents);
       save(); render();
       return;
     }
@@ -847,8 +911,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     if (!el || el.type === 'checkbox') return;
     const act = actions[el.dataset.act];
     if (!act) return;
-    act(el.dataset.id, el);
-    save(); render();
+    const son = act(el.dataset.id, el);
+    if (son instanceof Promise) son.then(() => { save(); render(); });
+    else { save(); render(); }
   });
   main.addEventListener('keydown', e => {
     if (e.key === 'Enter' && e.target.id === 'koc-girdi') {
@@ -856,6 +921,23 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const b = main.querySelector('[data-koc="cevapla"]');
       if (b) b.click();
     }
+  });
+  // Klavye: A–E / 1–5 şık, D/Y (çözümlü testte doğru/yanlış), ← → soru. Ekrandaki düğmeye basmakla aynıdır.
+  document.addEventListener('keydown', e => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select') || document.querySelector('dialog[open]')) return;
+    let b = null;
+    if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+      const yon = e.key === 'ArrowLeft' ? '-1' : '1';
+      b = main.querySelector(`[data-act="quiz-step"][data-d="${yon}"], [data-eb="testAdim"][data-yon="${yon}"]`);
+    } else if (/^[a-ey1-5]$/i.test(e.key)) {
+      const harf = e.key.toUpperCase(), i = /\d/.test(harf) ? harf - 1 : 'ABCDE'.indexOf(harf);
+      b = main.querySelector('.bub, .mc-opts')
+        ? main.querySelectorAll('.bub, .mc-opts button')[i]
+        : main.querySelector(`[data-act="quiz-ans"][data-opt="${harf}"]`);
+    }
+    if (!b || b.disabled) return;
+    e.preventDefault();
+    b.click();
   });
   main.addEventListener('change', e => {
     if (e.target.dataset.act === 'plan') { actions.plan(e.target.dataset.id, e.target); save(); render(); }
@@ -884,9 +966,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     try {
       const data = JSON.parse(await file.text());
       if (!data || typeof data !== 'object' || !data.topics || !data.cards) throw new Error('AGS yedeği değil');
-      if (!confirm('Mevcut ilerlemenin yerine bu yedek yüklensin mi?')) return;
-      st = Object.assign(blank(), data); if (!Array.isArray(st.ebTopics)) st.ebTopics = []; if (!st.ebCards || typeof st.ebCards !== 'object' || Array.isArray(st.ebCards)) st.ebCards = {}; if (KOC) st.koc = KOC.normalize(st.koc); if (KOC_EB) st.kocEb = KOC_EB.normalize(st.kocEb, window.AGS_KOC_EB_DATA); if (window.AGS_KOC_EB_MIGRATE) window.AGS_KOC_EB_MIGRATE.migrate(st); session = null; save(); render();
-    } catch (err) { alert('Yedek okunamadı: ' + err.message); }
+      if (!await onay('Mevcut ilerlemenin yerine bu yedek yüklensin mi?', 'Yedeği yükle')) return;
+      st = Object.assign(blank(), data); if (!Array.isArray(st.customTopics)) st.customTopics = []; P.ozelKonulariTasi(st, D.dersler); if (!Array.isArray(st.ebTopics)) st.ebTopics = []; if (!st.ebCards || typeof st.ebCards !== 'object' || Array.isArray(st.ebCards)) st.ebCards = {}; if (KOC) st.koc = KOC.normalize(st.koc); if (KOC_EB) st.kocEb = KOC_EB.normalize(st.kocEb, window.AGS_KOC_EB_DATA); if (window.AGS_KOC_EB_MIGRATE) window.AGS_KOC_EB_MIGRATE.migrate(st); session = null; save(); render();
+    } catch (err) { bildir('Yedek okunamadı: ' + err.message, true); }
   };
 
   // ---- gündüz / gece defteri teması ----
@@ -925,18 +1007,25 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   // Gün değişince (uygulama açık kalmışsa) bugünkü tekrarlar güncellensin
   document.addEventListener('visibilitychange', () => { if (!document.hidden && !session) render(); });
 
-  // Eğitim Koçu deneme geri sayım sayacı (yalnızca #eb-timer metnini günceller, render() çağırmaz)
-  setInterval(() => {
+  // Eğitim Koçu deneme sayacı (yalnızca #eb-timer'ı günceller, render() çağırmaz); süre dolunca aşan süreyi sayar
+  let ebDolan = 0; // süre doldu bildirimi verilen denemenin başlangıcı
+  function ebSayac() {
     const el = document.getElementById('eb-timer');
     if (!el) return;
     const bas = Number(el.dataset.baslangic || 0);
     const dk = Number(el.dataset.sureDk || 0);
     if (!bas || !dk) return;
-    const kalan = Math.max(0, Math.floor((bas + dk * 60000 - Date.now()) / 1000));
-    const mm = String(Math.floor(kalan / 60)).padStart(2, '0');
-    const ss = String(kalan % 60).padStart(2, '0');
-    el.textContent = kalan > 0 ? mm + ':' + ss : '00:00 (Süre doldu)';
-  }, 1000);
+    const kalan = Math.floor((bas + dk * 60000 - Date.now()) / 1000);
+    const sn = Math.abs(kalan);
+    const saat = String(Math.floor(sn / 60)).padStart(2, '0') + ':' + String(sn % 60).padStart(2, '0');
+    el.textContent = kalan > 0 ? saat : 'Süre doldu · +' + saat;
+    el.classList.toggle('doldu', kalan <= 0);
+    if (kalan <= 0 && ebDolan !== bas) {
+      ebDolan = bas;
+      bildir(`${dk} dakikalık süre doldu. Devam edebilirsin; aşan süre sonuca yazılır.`, true);
+    }
+  }
+  setInterval(ebSayac, 1000);
 
   render();
 })();
