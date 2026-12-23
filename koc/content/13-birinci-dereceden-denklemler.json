@@ -1,0 +1,312 @@
+{
+  "id": "birinci-dereceden-denklemler",
+  "ad": "Birinci dereceden bir bilinmeyenli denklemler",
+  "onkosullar": [
+    "terim-ve-karsiya-gecirme",
+    "paranteze-dagilim",
+    "icler-disler-carpimi",
+    "rasyonel-islem-onceligi"
+  ],
+  "ozet": "Önce parantez açılır ve paydalar yok edilir; sonra bilinmeyenler bir tarafta, sayılar diğer tarafta toplanır; en son katsayıya bölünür.\n$ax=b$ denkleminde $a\\neq0$ ise tek çözüm $x=\\frac{b}{a}$'dır. $a=0$, $b\\neq0$ ise çözüm yoktur; $a=0$, $b=0$ ise her sayı çözümdür.\nBulunan değeri denklemde yerine yazmak en güvenli kontroldür.",
+  "anlatim": [
+    {
+      "baslik": "Temel çözüm sırası",
+      "metin": "Bilinmeyenli terimleri bir tarafa, sayıları diğer tarafa geçiririz; karşıya geçen terimin işareti değişir. Sonunda $x$'in katsayısına böleriz.",
+      "ornek": "$3x-5=7$ ise $3x=12$ ve $x=4$."
+    },
+    {
+      "baslik": "Parantezli denklemler",
+      "metin": "Parantezin önündeki çarpan içerideki her terime dağıtılır. Önünde eksi varsa içerideki bütün işaretler değişir.",
+      "ornek": "$5-(2x-3)=4$ ise $5-2x+3=4$, yani $x=2$."
+    },
+    {
+      "baslik": "Kesirli denklemler",
+      "metin": "Her terimi paydaların EKOK'uyla çarparsak paydalar kalkar. Kesir olmayan terimleri de çarpmayı unutmayız.",
+      "ornek": "$\\frac{x}{2}+\\frac{x}{3}=10$ denkleminin iki yanını $6$ ile çarparız: $3x+2x=60$, $x=12$."
+    },
+    {
+      "baslik": "Çözüm sayısı",
+      "metin": "Düzenlenince $ax=b$ kalır. $a=0$ iken $b$ de $0$ ise eşitlik her $x$ için doğrudur; $b\\neq0$ ise hiçbir $x$ için doğru olmaz.",
+      "ornek": "$0\\cdot x=5$ çözümsüz, $0\\cdot x=0$ sonsuz çözümlüdür."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$4x+3=2x-9$ denklemini çözelim.",
+      "adimlar": [
+        "$4x-2x=-9-3$.",
+        "$2x=-12$, $x=-6$."
+      ],
+      "cevap": "$-6$"
+    },
+    {
+      "soru": "$\\dfrac{x+1}{2}=\\dfrac{x-2}{3}$ denklemini çözelim.",
+      "adimlar": [
+        "İçler dışlar: $3(x+1)=2(x-2)$.",
+        "$3x+3=2x-4$, $x=-7$."
+      ],
+      "cevap": "$-7$"
+    },
+    {
+      "soru": "$(m-1)x=4$ denkleminin çözümü yoksa $m$ kaçtır?",
+      "adimlar": [
+        "Çözüm olmaması için $x$'in katsayısı $0$ olmalı, sağ taraf $0$ olmamalı.",
+        "$m-1=0$, $m=1$."
+      ],
+      "cevap": "$1$"
+    }
+  ],
+  "ipuclari": [
+    "Önce parantezleri aç, paydaları yok et; sonra $x$'leri bir tarafta topla.",
+    "Karşıya geçen terimin işareti değişir. Paydaları yok ederken eşitliğin her terimini aynı sayıyla çarp."
+  ],
+  "yanilgilar": [
+    {
+      "id": "isaret-degistirmeme",
+      "ad": "Karşıya geçen terimin işaretini değiştirmemek",
+      "neden": "Terim eşitliğin öbür tarafına aynı işaretle yazılmış.",
+      "hatirlatma": "Karşıya geçen her terim işaret değiştirir: $3x-5=7$ ise $3x=7+5$."
+    },
+    {
+      "id": "x-isaret",
+      "ad": "$x$'li terimin işaretini değiştirmemek",
+      "neden": "$x$'li terim karşıya aynı işaretle geçirilmiş.",
+      "hatirlatma": "$x$'li terimler de sayılar gibi işaret değiştirir."
+    },
+    {
+      "id": "eksik-dagitma",
+      "ad": "Çarpanı ya da eksiyi parantezin tamamına dağıtmamak",
+      "neden": "Yalnız ilk terim çarpılmış ya da ikinci terimin işareti değişmemiş.",
+      "hatirlatma": "Parantezin önündeki sayı ve işaret, içerideki her terime uygulanır."
+    },
+    {
+      "id": "katsayi-bolmeme",
+      "ad": "Katsayıya bölmeyi yanlış yapmak",
+      "neden": "$3x=12$ eşitliğinde $x$ için $12$ alınmış ya da bölmek yerine çıkarılmış.",
+      "hatirlatma": "$3x$, $3$ ile $x$'in çarpımıdır; yalnız bırakmak için $3$'e bölünür."
+    },
+    {
+      "id": "payda-esitleme",
+      "ad": "Paydaları yok ederken terim atlamak",
+      "neden": "Terimler farklı sayılarla çarpılmış ya da kesir olmayan terim çarpılmamış.",
+      "hatirlatma": "Eşitliğin iki yanındaki her terim, paydaların EKOK'uyla çarpılır."
+    },
+    {
+      "id": "cozum-durumu",
+      "ad": "Çözüm sayısı koşullarını karıştırmak",
+      "neden": "$x$'in katsayısının sıfır olması gerektiği gözden kaçmış.",
+      "hatirlatma": "Çözümsüzlük: $0\\cdot x=b$, $b\\neq0$. Sonsuz çözüm: $0\\cdot x=0$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$3x-5=7$ denkleminde $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{2}{3}$",
+          "yanilgi": "isaret-degistirmeme"
+        },
+        {
+          "metin": "$4$"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "katsayi-bolmeme"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "katsayi-bolmeme"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$-5$ karşıya $+5$ olarak geçer: $3x=12$.",
+        "$x=12:3=4$."
+      ]
+    },
+    {
+      "soru": "$2(x-3)=x+4$ denkleminde $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$10$"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "eksik-dagitma"
+        },
+        {
+          "metin": "$-2$",
+          "yanilgi": "isaret-degistirmeme"
+        },
+        {
+          "metin": "$\\dfrac{10}{3}$",
+          "yanilgi": "x-isaret"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Dağıtırız: $2x-6=x+4$.",
+        "$2x-x=4+6$, $x=10$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{x}{2}+\\dfrac{x}{3}=10$ denkleminde $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$25$",
+          "yanilgi": "payda-esitleme"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "payda-esitleme"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "payda-esitleme"
+        },
+        {
+          "metin": "$12$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Her terimi $6$ ile çarparız: $3x+2x=60$.",
+        "$5x=60$, $x=12$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{x-1}{2}-\\dfrac{x+1}{3}=1$ denkleminde $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "eksik-dagitma"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "payda-esitleme"
+        },
+        {
+          "metin": "$11$"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "eksik-dagitma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Her terimi $6$ ile çarparız: $3(x-1)-2(x+1)=6$.",
+        "$3x-3-2x-2=6$, yani $x-5=6$ ve $x=11$."
+      ]
+    },
+    {
+      "soru": "$(a-2)x=5$ denkleminin çözümü yoksa $a$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$0$",
+          "yanilgi": "cozum-durumu"
+        },
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "cozum-durumu"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "cozum-durumu"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Çözüm olmaması için $x$'in katsayısı $0$ olmalıdır: $a-2=0$.",
+        "$a=2$ için $0\\cdot x=5$ kalır; bunu sağlayan $x$ yoktur."
+      ]
+    },
+    {
+      "soru": "$ax+6=3x+b$ eşitliği her $x$ gerçek sayısı için doğru ise $a+b$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "cozum-durumu"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "cozum-durumu"
+        },
+        {
+          "metin": "$-3$",
+          "yanilgi": "cozum-durumu"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$(a-3)x=b-6$ eşitliği her $x$ için doğruysa iki taraf da $0$'dır.",
+        "$a=3$ ve $b=6$; $a+b=9$."
+      ]
+    },
+    {
+      "soru": "$3x-m=2m$ denkleminin çözümü $x=2$ ise $m$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$6$",
+          "yanilgi": "isaret-degistirmeme"
+        },
+        {
+          "metin": "$-6$",
+          "yanilgi": "isaret-degistirmeme"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "katsayi-bolmeme"
+        },
+        {
+          "metin": "$2$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$x=2$ yazarız: $6-m=2m$.",
+        "$6=3m$, $m=2$."
+      ]
+    },
+    {
+      "soru": "$5-(2x-3)=4$ denkleminde $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-1$",
+          "yanilgi": "eksik-dagitma"
+        },
+        {
+          "metin": "$-2$",
+          "yanilgi": "isaret-degistirmeme"
+        },
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "katsayi-bolmeme"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Eksi, parantezdeki bütün işaretleri değiştirir: $5-2x+3=4$.",
+        "$8-2x=4$, $2x=4$, $x=2$."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "birinci-derece-denklem",
+      "zorluk": [
+        1,
+        3
+      ]
+    }
+  ]
+}

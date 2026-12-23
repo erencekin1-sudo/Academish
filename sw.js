@@ -1,9 +1,22 @@
-const CACHE = 'academish-v43';
+const CACHE = 'academish-v47';
 const ASSETS = [
   '/',
   '/index.html',
   '/styles.css',
   '/manifest.json',
+  '/icons/logo.svg',
+  '/icons/icon-192.png',
+  '/icons/icon-512.png',
+  '/icons/icon-maskable-512.png',
+  '/icons/apple-touch-icon.png',
+  '/fonts/caveat-latin-ext.woff2',
+  '/fonts/caveat-latin.woff2',
+  '/fonts/jetbrains-mono-latin-ext.woff2',
+  '/fonts/jetbrains-mono-latin.woff2',
+  '/fonts/newsreader-latin-ext.woff2',
+  '/fonts/newsreader-latin.woff2',
+  '/fonts/schibsted-grotesk-latin-ext.woff2',
+  '/fonts/schibsted-grotesk-latin.woff2',
   '/app.js',
   '/data.js',
   '/plan.js',
@@ -20,6 +33,11 @@ const ASSETS = [
   '/koc/eb-ui.js',
   '/koc/eb-migrate.js',
   '/koc/koc-eb-data.js',
+  '/quiz/sb-ek/sb-eot-t1-s12.png',
+  '/quiz/sb-ek/sb-eot-t1-s4.png',
+  '/quiz/sb-ek/sb-eot-t1-s8.png',
+  '/quiz/sb-ek/sb-eot-t2-s2.png',
+  '/quiz/sb-ek/sb-eot-t2-s5.png',
   '/koc/engine/rational.js',
   '/koc/engine/rng.js',
   '/koc/engine/check.js',
@@ -28,6 +46,15 @@ const ASSETS = [
   '/koc/engine/coach.js',
   '/koc/templates/kesir-toplama.js',
   '/koc/templates/tam-sayi-toplama.js',
+  '/koc/templates/ebob-ekok.js',
+  '/koc/templates/rasyonel-islem.js',
+  '/koc/templates/birinci-derece-denklem.js',
+  '/koc/templates/esitsizlik-tam-sayi.js',
+  '/koc/templates/mutlak-deger.js',
+  '/koc/templates/uslu-islem.js',
+  '/koc/templates/koklu-islem.js',
+  '/koc/templates/ozdeslik.js',
+  '/koc/templates/oran-oranti.js',
   '/koc/vendor/katex/katex.min.js',
   '/koc/vendor/katex/katex.min.css',
   '/koc/vendor/katex/fonts/KaTeX_AMS-Regular.woff2',
@@ -68,17 +95,18 @@ self.addEventListener('activate', e => {
   self.clients.claim();
 });
 
+// Önce önbellek, arkada tazeleme: sayfa ağı beklemez. Tazeleme koşullu istektir; dosya değişmediyse sunucu 304 döner, gövde ne iner ne yeniden yazılır.
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== self.location.origin) return;
-  e.respondWith(
-    fetch(e.request)
-      .then(res => {
-        if (res && res.ok) {
-          const copy = res.clone();
-          caches.open(CACHE).then(c => c.put(e.request, copy));
-        }
-        return res;
-      })
-      .catch(() => caches.match(e.request).then(r => r || (e.request.mode === 'navigate' ? caches.match('/index.html') : undefined)))
-  );
+  e.respondWith(caches.open(CACHE).then(async c => {
+    const hit = await c.match(e.request);
+    const etag = hit && hit.headers.get('etag'), tarih = hit && hit.headers.get('last-modified');
+    const kosul = etag ? { 'If-None-Match': etag } : tarih ? { 'If-Modified-Since': tarih } : null;
+    const net = (kosul ? fetch(e.request.url, { headers: kosul }) : fetch(e.request)).then(async res => {
+      if (res.status === 200) await c.put(e.request, res.clone()).catch(() => {}); // depolama doluysa yanıt yine de döner
+      return res;
+    });
+    if (hit) { e.waitUntil(net.catch(() => {})); return hit; }
+    return net.catch(async () => (e.request.mode === 'navigate' && await c.match('/index.html')) || Response.error());
+  }));
 });

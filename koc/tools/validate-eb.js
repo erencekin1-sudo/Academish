@@ -243,6 +243,28 @@ function validateEb(paket) {
 
   const tumSoruIdleri = new Set();
 
+  // Ek havuz: cevabı yalnız yayınevi anahtarına dayanan sorular. "dogrulama" taşıyamaz; doğrulanmış sorularla karışmaz.
+  (Array.isArray(paket.ekHavuz) ? paket.ekHavuz : []).forEach((t, i) => {
+    const e = (m) => hata('[ek:' + (nesne(t) && dolu(t.id) ? t.id : i) + '] ' + m);
+    if (!nesne(t) || !dolu(t.id) || !/^ek-[a-z0-9-]+$/.test(t.id)) return e('"id" "ek-" ile başlamalı.');
+    if (!dolu(t.ad)) e('"ad" boş veya eksik.');
+    if (!Array.isArray(t.sorular) || !t.sorular.length) return e('"sorular" en az 1 soru içermeli.');
+    t.sorular.forEach((s, j) => {
+      const p = 'sorular[' + j + ']';
+      if (!nesne(s) || !dolu(s.id) || !ID_RE.test(s.id)) return e(p + '.id geçersiz.');
+      if (tumSoruIdleri.has(s.id)) e(p + ': soru id\'si "' + s.id + '" tekrar ediyor.');
+      tumSoruIdleri.add(s.id);
+      if (s.dogrulama !== undefined) e(p + ': ek havuz sorusu "dogrulama" taşıyamaz.');
+      if (!dolu(s.soru)) e(p + '.soru boş veya eksik.');
+      else metinDogrula(s.soru, p + '.soru', e);
+      if (s.img !== undefined && !/^quiz\/[\w./-]+\.png$/.test(s.img)) e(p + '.img geçersiz.');
+      kaynakNesnesiDogrula(s.kaynak, p, e);
+      if (!Array.isArray(s.secenekler) || s.secenekler.length !== 5 || !s.secenekler.every((o) => nesne(o) && dolu(o.metin))) return e(p + '.secenekler 5 dolu seçenek içermeli.');
+      if (!tamSayi(s.dogru, 0) || s.dogru > 4) e(p + '.dogru geçerli bir seçenek indeksi olmalı.');
+      if (!s.siralamaSabit && s.secenekler.some((o) => SIRA_BAGIMLI_RE.test(o.metin))) e(p + ': sıraya bağımlı şık var; siralamaSabit: true olmalı.');
+    });
+  });
+
   // 3) konular tam doğrulama
   konular.forEach((k, i) => {
     const etiket = nesne(k) && dolu(k.id) ? k.id : 'konular[' + i + ']';

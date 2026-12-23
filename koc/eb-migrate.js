@@ -1,4 +1,4 @@
-/* Eğitim Koçu: alt konu kimliği değişince SRS kart anahtarlarını yeniden eşler. Saf işlev; idempotent. */
+/* Eğitim Koçu kayıt düzeltmeleri: alt konu kimliği değişen SRS kartları ve Mevzuat konularının ders etiketi. Saf işlev; idempotent. */
 (function (root) {
   'use strict';
 
@@ -17,6 +17,9 @@
     }
   };
 
+  // Mevzuat derslerinin alt konu önekleri. Konu verisi tembel yüklendiği için kimlikten tanınır (test, veriyle eşleştiğini denetler).
+  const MEVZUAT_KONU = /^eb-(any|k1739|k222|k7528)-/;
+
   const duz = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
 
   function yenidenAdla(kart, eskiId, yeniId, eskiAd, yeniAd) {
@@ -28,11 +31,14 @@
     return k;
   }
 
-  // st: uygulama durumu (cards, ebCards alanları). Yerinde değiştirir, taşınan kart sayısını döndürür.
+  // st: uygulama durumu (cards, ebCards, ebTopics alanları). Yerinde değiştirir, düzeltilen kayıt sayısını döndürür.
   function migrate(st, tablo) {
     if (!duz(st)) return 0;
     const tab = duz(tablo) ? tablo : TASIMA;
     let n = 0;
+    if (Array.isArray(st.ebTopics)) st.ebTopics.forEach((t) => {
+      if (duz(t) && MEVZUAT_KONU.test(t.id) && t.dersId !== 'mevzuat') { t.dersId = 'mevzuat'; n++; }
+    });
     Object.keys(tab).forEach((eski) => {
       const t = tab[eski];
       Object.keys(t.tasinan).forEach((y) => {
@@ -55,7 +61,7 @@
     return n;
   }
 
-  const api = { migrate, TASIMA };
+  const api = { migrate, TASIMA, MEVZUAT_KONU };
   root.AGS_KOC_EB_MIGRATE = api;
   if (typeof module !== 'undefined') module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

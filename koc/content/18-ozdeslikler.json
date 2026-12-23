@@ -1,0 +1,305 @@
+{
+  "id": "ozdeslikler",
+  "ad": "Özdeşlikler: tam kare ve iki kare farkı",
+  "onkosullar": [
+    "us-alma",
+    "paranteze-dagilim",
+    "uslu-sayilarda-islemler"
+  ],
+  "ozet": "Tam kare: $(a+b)^2=a^2+2ab+b^2$ ve $(a-b)^2=a^2-2ab+b^2$.\nİki kare farkı: $a^2-b^2=(a-b)(a+b)$.\nToplam ve çarpım biliniyorsa $a^2+b^2=(a+b)^2-2ab$; fark ve çarpım biliniyorsa $a^2+b^2=(a-b)^2+2ab$.",
+  "anlatim": [
+    {
+      "baslik": "Tam kare özdeşliği",
+      "metin": "$(a+b)^2$, $(a+b)(a+b)$ demektir. Dağıtınca $ab$ terimi iki kez gelir; bu yüzden ortada $2ab$ vardır.",
+      "ornek": "$(x+3)^2=x^2+6x+9$."
+    },
+    {
+      "baslik": "Farkın karesi",
+      "metin": "Ortadaki terimin işareti eksi olur, son terim yine artıdır.",
+      "ornek": "$(2x-5)^2=4x^2-20x+25$."
+    },
+    {
+      "baslik": "İki kare farkı",
+      "metin": "Toplam ile farkın çarpımında ortadaki terimler birbirini götürür. Büyük sayıların kareleri farkını kısa yoldan verir.",
+      "ornek": "$101^2-99^2=(101-99)(101+99)=2\\cdot200=400$."
+    },
+    {
+      "baslik": "Verilen değerlerle hesap",
+      "metin": "$a$ ve $b$ tek tek bulunmadan $a^2+b^2$ hesaplanabilir: toplamın karesinden $2ab$ çıkarılır.",
+      "ornek": "$x+\\frac{1}{x}=4$ ise $x^2+\\frac{1}{x^2}=4^2-2=14$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$(3x+2)^2$ ifadesini açalım.",
+      "adimlar": [
+        "$(3x)^2+2\\cdot3x\\cdot2+2^2$.",
+        "$9x^2+12x+4$."
+      ],
+      "cevap": "$9x^2+12x+4$"
+    },
+    {
+      "soru": "$a+b=7$ ve $a\\cdot b=10$ ise $a^2+b^2$ kaçtır?",
+      "adimlar": [
+        "$7^2-2\\cdot10$.",
+        "$49-20=29$."
+      ],
+      "cevap": "$29$"
+    },
+    {
+      "soru": "$98\\cdot102$ işlemini özdeşlikle yapalım.",
+      "adimlar": [
+        "$(100-2)(100+2)=100^2-2^2$.",
+        "$10000-4=9996$."
+      ],
+      "cevap": "$9996$"
+    }
+  ],
+  "ipuclari": [
+    "İfade toplamın karesi mi, farkın karesi mi, yoksa iki kare farkı mı?",
+    "Kareyi açınca ortadaki $2ab$ terimini unutma; $a^2+b^2$ isteniyorsa bu terimi çıkar ya da ekle."
+  ],
+  "yanilgilar": [
+    {
+      "id": "capraz-terim",
+      "ad": "Ortadaki $2ab$ terimini unutmak ya da eksik yazmak",
+      "neden": "Kare, terimlere ayrı ayrı uygulanmış ya da $2$ çarpanı atlanmış.",
+      "hatirlatma": "$(a+b)^2=a^2+2ab+b^2$: ortada iki tane $ab$ vardır."
+    },
+    {
+      "id": "isaret-hatasi",
+      "ad": "Ortadaki ya da eklenen terimin işaretini ters almak",
+      "neden": "Toplam yerine fark özdeşliği (ya da tersi) kullanılmış.",
+      "hatirlatma": "$(a-b)^2$'de ortadaki terim eksidir; $a^2+b^2$ için $(a+b)^2$'den $2ab$ çıkarılır."
+    },
+    {
+      "id": "fark-kare",
+      "ad": "Kareler farkını farkın karesi sanmak",
+      "neden": "$a^2-b^2$ yerine $(a-b)^2$ hesaplanmış ya da toplam çarpanı atlanmış.",
+      "hatirlatma": "$a^2-b^2=(a-b)(a+b)$; iki çarpan da gerekir."
+    },
+    {
+      "id": "istenen-karisti",
+      "ad": "Ara sonucu cevap vermek",
+      "neden": "Farkı ya da iki katı bulup durulmuş.",
+      "hatirlatma": "Soruda istenen değere dönmeyi unutma."
+    },
+    {
+      "id": "ortak-carpan",
+      "ad": "Ortak çarpanı yanlış ayırmak",
+      "neden": "Toplam ve çarpım yanlış biçimde birleştirilmiş.",
+      "hatirlatma": "$a^2b+ab^2=ab(a+b)$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$(x+3)^2$ ifadesinin açılımı hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$x^2+9$",
+          "yanilgi": "capraz-terim"
+        },
+        {
+          "metin": "$x^2+6x+9$"
+        },
+        {
+          "metin": "$x^2+3x+9$",
+          "yanilgi": "capraz-terim"
+        },
+        {
+          "metin": "$x^2-6x+9$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$x^2+2\\cdot x\\cdot3+3^2$.",
+        "$x^2+6x+9$."
+      ]
+    },
+    {
+      "soru": "$(2x-5)^2$ ifadesinin açılımı hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$4x^2-20x+25$"
+        },
+        {
+          "metin": "$4x^2-25$",
+          "yanilgi": "fark-kare"
+        },
+        {
+          "metin": "$4x^2-10x+25$",
+          "yanilgi": "capraz-terim"
+        },
+        {
+          "metin": "$4x^2+20x+25$",
+          "yanilgi": "isaret-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$(2x)^2-2\\cdot2x\\cdot5+5^2$.",
+        "$4x^2-20x+25$."
+      ]
+    },
+    {
+      "soru": "$101^2-99^2$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$4$",
+          "yanilgi": "fark-kare"
+        },
+        {
+          "metin": "$200$",
+          "yanilgi": "fark-kare"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "fark-kare"
+        },
+        {
+          "metin": "$400$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$(101-99)(101+99)$.",
+        "$2\\cdot200=400$."
+      ]
+    },
+    {
+      "soru": "$x+\\dfrac{1}{x}=4$ ise $x^2+\\dfrac{1}{x^2}$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$16$",
+          "yanilgi": "capraz-terim"
+        },
+        {
+          "metin": "$18$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$14$"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "capraz-terim"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$\\left(x+\\frac{1}{x}\\right)^2=x^2+2+\\frac{1}{x^2}=16$.",
+        "$x^2+\\frac{1}{x^2}=16-2=14$."
+      ]
+    },
+    {
+      "soru": "$x-y=3$ ve $x\\cdot y=10$ ise $x^2+y^2$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$9$",
+          "yanilgi": "capraz-terim"
+        },
+        {
+          "metin": "$29$"
+        },
+        {
+          "metin": "$-11$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$19$",
+          "yanilgi": "capraz-terim"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$x^2+y^2=(x-y)^2+2xy$.",
+        "$9+20=29$."
+      ]
+    },
+    {
+      "soru": "$a^2-b^2=48$ ve $a+b=12$ ise $a$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$16$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$36$",
+          "yanilgi": "fark-kare"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$(a-b)\\cdot12=48$, $a-b=4$.",
+        "$a+b=12$ ile toplarız: $2a=16$, $a=8$."
+      ]
+    },
+    {
+      "soru": "$49\\cdot51$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2500$",
+          "yanilgi": "fark-kare"
+        },
+        {
+          "metin": "$2501$",
+          "yanilgi": "isaret-hatasi"
+        },
+        {
+          "metin": "$2401$",
+          "yanilgi": "fark-kare"
+        },
+        {
+          "metin": "$2499$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$(50-1)(50+1)=50^2-1^2$.",
+        "$2500-1=2499$."
+      ]
+    },
+    {
+      "soru": "$a+b=5$ ve $a\\cdot b=6$ ise $a^2b+ab^2$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$11$",
+          "yanilgi": "ortak-carpan"
+        },
+        {
+          "metin": "$150$",
+          "yanilgi": "ortak-carpan"
+        },
+        {
+          "metin": "$30$"
+        },
+        {
+          "metin": "$36$",
+          "yanilgi": "ortak-carpan"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ortak çarpan: $a^2b+ab^2=ab(a+b)$.",
+        "$6\\cdot5=30$."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "ozdeslik",
+      "zorluk": [
+        1,
+        3
+      ]
+    }
+  ]
+}

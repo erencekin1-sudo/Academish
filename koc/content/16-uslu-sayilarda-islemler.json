@@ -1,0 +1,322 @@
+{
+  "id": "uslu-sayilarda-islemler",
+  "ad": "Üslü sayılarda işlemler",
+  "onkosullar": [
+    "us-alma",
+    "kesirlerde-carpma-bolme"
+  ],
+  "ozet": "Tabanlar aynıysa: $a^m\\cdot a^n=a^{m+n}$, $a^m:a^n=a^{m-n}$, $(a^m)^n=a^{m\\cdot n}$.\n$a\\neq0$ için $a^0=1$ ve $a^{-n}=\\frac{1}{a^n}$; kesirde $\\left(\\frac{a}{b}\\right)^{-n}=\\left(\\frac{b}{a}\\right)^n$.\nToplamada üsler toplanmaz: $3^5+3^5+3^5=3\\cdot3^5=3^6$.",
+  "anlatim": [
+    {
+      "baslik": "Çarpma ve bölme",
+      "metin": "Aynı tabanlı sayılar çarpılırken üsler toplanır, bölünürken çıkarılır; taban değişmez. Tabanlar farklıysa önce aynı tabana çeviririz.",
+      "ornek": "$4^3\\cdot8^2=(2^2)^3\\cdot(2^3)^2=2^6\\cdot2^6=2^{12}$."
+    },
+    {
+      "baslik": "Üssün üssü",
+      "metin": "Üslü bir sayının kuvveti alınırken üsler çarpılır.",
+      "ornek": "$(3^2)^3=3^2\\cdot3^2\\cdot3^2=3^6$."
+    },
+    {
+      "baslik": "Sıfır ve negatif üs",
+      "metin": "Sıfırdan farklı her sayının sıfırıncı kuvveti $1$'dir. Negatif üs sayıyı negatif yapmaz, ters çevirir.",
+      "ornek": "$2^{-3}=\\frac{1}{2^3}=\\frac{1}{8}$ ve $\\left(\\frac{2}{3}\\right)^{-2}=\\left(\\frac{3}{2}\\right)^2=\\frac{9}{4}$."
+    },
+    {
+      "baslik": "Toplama ve çıkarma",
+      "metin": "Üs kuralları yalnız çarpma ve bölme içindir. Toplamada ortak çarpan paranteze alınır.",
+      "ornek": "$2^{10}-2^9=2^9\\cdot(2-1)=2^9$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\dfrac{5^7\\cdot5^{-2}}{5^3}$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "Pay: $5^{7-2}=5^5$.",
+        "$5^{5-3}=5^2=25$."
+      ],
+      "cevap": "$25$"
+    },
+    {
+      "soru": "$9^4\\cdot3^{-5}$ işlemini $3$'ün kuvveti olarak yazalım.",
+      "adimlar": [
+        "$9^4=(3^2)^4=3^8$.",
+        "$3^{8-5}=3^3$."
+      ],
+      "cevap": "$3^3$"
+    },
+    {
+      "soru": "$2^6+2^6$ toplamını $2$'nin kuvveti olarak yazalım.",
+      "adimlar": [
+        "$2\\cdot2^6$.",
+        "$2^{1+6}=2^7$."
+      ],
+      "cevap": "$2^7$"
+    }
+  ],
+  "ipuclari": [
+    "Bütün sayıları aynı tabanda yaz; sonra çarpma mı, bölme mi, üssün üssü mü olduğuna bak.",
+    "Çarpmada üsler toplanır, bölmede çıkarılır, üssün üssünde çarpılır. Toplamada ise ortak paranteze al."
+  ],
+  "yanilgilar": [
+    {
+      "id": "usler-carpildi",
+      "ad": "Çarpmada üsleri çarpmak",
+      "neden": "$a^m\\cdot a^n$ ile $(a^m)^n$ karıştırılmış.",
+      "hatirlatma": "Aynı tabanlı çarpmada üsler toplanır."
+    },
+    {
+      "id": "us-ussu-toplandi",
+      "ad": "Üssün üssünde üsleri toplamak",
+      "neden": "$(a^m)^n$ ile $a^m\\cdot a^n$ karıştırılmış.",
+      "hatirlatma": "$(a^m)^n=a^{m\\cdot n}$."
+    },
+    {
+      "id": "bolmede-toplandi",
+      "ad": "Bölmede üsleri toplamak",
+      "neden": "Paydadaki üs çıkarılacağına eklenmiş.",
+      "hatirlatma": "$a^m:a^n=a^{m-n}$."
+    },
+    {
+      "id": "taban-carpildi",
+      "ad": "Çarpmada tabanları da çarpmak",
+      "neden": "Aynı tabanlı sayılarda taban değiştirilmiş.",
+      "hatirlatma": "Taban aynı kalır, yalnız üsler toplanır."
+    },
+    {
+      "id": "taban-esitlenmedi",
+      "ad": "Tabanları eşitlemeden üslerle işlem yapmak",
+      "neden": "Farklı tabanlı sayıların üsleri doğrudan toplanmış.",
+      "hatirlatma": "Önce hepsini aynı tabanda yaz: $4=2^2$, $8=2^3$."
+    },
+    {
+      "id": "negatif-us",
+      "ad": "Negatif üssü eksi işareti sanmak",
+      "neden": "Sayı ters çevrilecek yerde işareti değiştirilmiş ya da hiç çevrilmemiş.",
+      "hatirlatma": "$a^{-n}=\\frac{1}{a^n}$: negatif üs ters çevirir, işareti değiştirmez."
+    },
+    {
+      "id": "sifir-us",
+      "ad": "Sıfırıncı kuvveti $0$ almak",
+      "neden": "$a^0=1$ kuralı unutulmuş.",
+      "hatirlatma": "Sıfırdan farklı her sayının sıfırıncı kuvveti $1$'dir."
+    },
+    {
+      "id": "toplamda-us",
+      "ad": "Toplamada ya da çıkarmada üs kuralı kullanmak",
+      "neden": "Terimler çarpılıyormuş gibi üsler işleme sokulmuş.",
+      "hatirlatma": "Toplamada ortak çarpanı paranteze al: $3^5+3^5+3^5=3\\cdot3^5$."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$2^3\\cdot2^4$ işleminin sonucu hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$2^{12}$",
+          "yanilgi": "usler-carpildi"
+        },
+        {
+          "metin": "$2^{7}$"
+        },
+        {
+          "metin": "$4^{7}$",
+          "yanilgi": "taban-carpildi"
+        },
+        {
+          "metin": "$4^{12}$",
+          "yanilgi": "taban-carpildi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Tabanlar aynı: üsler toplanır.",
+        "$2^{3+4}=2^7$."
+      ]
+    },
+    {
+      "soru": "$2^{-3}$ sayısının değeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{1}{8}$"
+        },
+        {
+          "metin": "$-8$",
+          "yanilgi": "negatif-us"
+        },
+        {
+          "metin": "$-6$",
+          "yanilgi": "negatif-us"
+        },
+        {
+          "metin": "$-\\dfrac{1}{8}$",
+          "yanilgi": "negatif-us"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Negatif üs ters çevirir: $2^{-3}=\\frac{1}{2^3}$.",
+        "$\\frac{1}{8}$."
+      ]
+    },
+    {
+      "soru": "$5^0+(-5)^0-5^1$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-5$",
+          "yanilgi": "sifir-us"
+        },
+        {
+          "metin": "$-4$",
+          "yanilgi": "sifir-us"
+        },
+        {
+          "metin": "$-6$",
+          "yanilgi": "sifir-us"
+        },
+        {
+          "metin": "$-3$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$5^0=1$ ve $(-5)^0=1$.",
+        "$1+1-5=-3$."
+      ]
+    },
+    {
+      "soru": "$\\left(3^2\\right)^3:3^4$ işleminin sonucu hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$3$",
+          "yanilgi": "us-ussu-toplandi"
+        },
+        {
+          "metin": "$3^{10}$",
+          "yanilgi": "bolmede-toplandi"
+        },
+        {
+          "metin": "$3^{2}$"
+        },
+        {
+          "metin": "$3^{9}$",
+          "yanilgi": "us-ussu-toplandi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$(3^2)^3=3^6$.",
+        "$3^6:3^4=3^2$."
+      ]
+    },
+    {
+      "soru": "$\\left(\\dfrac{2}{3}\\right)^{-2}$ sayısının değeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{4}{9}$",
+          "yanilgi": "negatif-us"
+        },
+        {
+          "metin": "$\\dfrac{9}{4}$"
+        },
+        {
+          "metin": "$-\\dfrac{4}{9}$",
+          "yanilgi": "negatif-us"
+        },
+        {
+          "metin": "$-\\dfrac{9}{4}$",
+          "yanilgi": "negatif-us"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Kesri ters çeviririz: $\\left(\\frac{3}{2}\\right)^2$.",
+        "$\\frac{9}{4}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{4^3\\cdot8^2}{2^5}$ işleminin sonucu hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$2^{7}$"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "taban-esitlenmedi"
+        },
+        {
+          "metin": "$2^{17}$",
+          "yanilgi": "bolmede-toplandi"
+        },
+        {
+          "metin": "$2^{31}$",
+          "yanilgi": "usler-carpildi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$4^3=2^6$ ve $8^2=2^6$; pay $2^{12}$ olur.",
+        "$2^{12-5}=2^7$."
+      ]
+    },
+    {
+      "soru": "$3^5+3^5+3^5$ toplamı hangisine eşittir?",
+      "secenekler": [
+        {
+          "metin": "$3^{15}$",
+          "yanilgi": "toplamda-us"
+        },
+        {
+          "metin": "$9^{5}$",
+          "yanilgi": "toplamda-us"
+        },
+        {
+          "metin": "$9^{15}$",
+          "yanilgi": "toplamda-us"
+        },
+        {
+          "metin": "$3^{6}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Aynı terimden üç tane var: $3\\cdot3^5$.",
+        "$3^{1+5}=3^6$."
+      ]
+    },
+    {
+      "soru": "$2^{10}-2^9$ işleminin sonucu hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "toplamda-us"
+        },
+        {
+          "metin": "$2^{19}$",
+          "yanilgi": "toplamda-us"
+        },
+        {
+          "metin": "$2^{9}$"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "toplamda-us"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Ortak paranteze alırız: $2^9\\cdot(2-1)$.",
+        "$2^9$."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "uslu-islem",
+      "zorluk": [
+        1,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "id": "esitsizliklerde-aralik",
+  "ad": "Eşitsizliklerde aralık işlemleri",
+  "onkosullar": [
+    "basit-esitsizlikler"
+  ],
+  "ozet": "Aynı yönlü iki eşitsizlik taraf tarafa toplanır ama taraf tarafa çıkarılmaz; çıkarma için ikinci eşitsizlik $-1$ ile çarpılıp toplanır.\nAralık $0$'ı içeriyorsa $x^2$'nin en küçük değeri $0$'dır; en büyük değer mutlak değerce büyük uçtan gelir.\nÇarpımın en büyük ve en küçük değeri uçların dört çarpımı arasından seçilir.",
+  "anlatim": [
+    {
+      "baslik": "Aralığı dönüştürme",
+      "metin": "$x$'in aralığından $ax+b$'nin aralığını bulmak için üç bölümü de önce $a$ ile çarpar, sonra $b$ ekleriz. $a$ negatifse uçlar yer değiştirir.",
+      "ornek": "$-3<x<4$ ise $-2x$ için $-8<-2x<6$."
+    },
+    {
+      "baslik": "Toplama ve çıkarma",
+      "metin": "Aynı yönlü eşitsizlikler taraf tarafa toplanır. Çıkarmak yerine ikincisini $-1$ ile çarpıp toplarız: en küçük fark, küçük uçtan büyük uç çıkarılarak bulunur.",
+      "ornek": "$1<x<4$ ve $2<y<7$ ise $-7<-y<-2$ ve $-6<x-y<2$."
+    },
+    {
+      "baslik": "Kare alma",
+      "metin": "Uçların karesini alıp aralarına yazmak yanlıştır. Aralık $0$'ı içeriyorsa en küçük kare $0$'dır.",
+      "ornek": "$-3<x<2$ ise $0\\le x^2<9$."
+    },
+    {
+      "baslik": "Çarpımın sınırları",
+      "metin": "$x\\cdot y$ için uçların dört çarpımını hesaplar, en küçüğünü ve en büyüğünü seçeriz.",
+      "ornek": "$-2\\le x\\le3$ ve $1\\le y\\le4$ için uç çarpımları $-2,-8,3,12$'dir; $-8\\le x\\cdot y\\le12$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$1\\le x\\le5$ ise $3-x$ hangi aralıktadır?",
+      "adimlar": [
+        "$-5\\le-x\\le-1$.",
+        "$3$ ekleriz: $-2\\le3-x\\le2$."
+      ],
+      "cevap": "$-2\\le3-x\\le2$"
+    },
+    {
+      "soru": "$2<a<6$ ve $1<b<3$ ise $a-b$ hangi aralıktadır?",
+      "adimlar": [
+        "$-3<-b<-1$.",
+        "Toplarız: $-1<a-b<5$."
+      ],
+      "cevap": "$-1<a-b<5$"
+    },
+    {
+      "soru": "$-1\\le x\\le4$ ise $x^2$ en az ve en çok kaçtır?",
+      "adimlar": [
+        "Aralık $0$'ı içerir: en az $0$.",
+        "$(-1)^2=1$, $4^2=16$: en çok $16$."
+      ],
+      "cevap": "$0$ ve $16$"
+    }
+  ],
+  "ipuclari": [
+    "Negatif sayıyla çarpınca uçların yer değiştirdiğini unutma.",
+    "Çıkarma yerine \"eksiyle çarp, sonra topla\" yolunu kullan. Karede aralığın $0$'ı içerip içermediğine bak."
+  ],
+  "yanilgilar": [
+    {
+      "id": "negatif-carpma",
+      "ad": "Negatifle çarpınca uçları değiştirmemek",
+      "neden": "Uçlar çarpılmış ama eşitsizlik yönü korunmuş.",
+      "hatirlatma": "Negatif sayıyla çarpınca küçük uç büyür: $2<5$ ama $-2>-5$."
+    },
+    {
+      "id": "taraf-cikarma",
+      "ad": "Eşitsizlikleri taraf tarafa çıkarmak",
+      "neden": "Küçük uçtan küçük uç, büyük uçtan büyük uç çıkarılmış.",
+      "hatirlatma": "Taraf tarafa çıkarma yapılmaz; ikinciyi $-1$ ile çarpıp topla."
+    },
+    {
+      "id": "kare-alma",
+      "ad": "Uçların karesini doğrudan aralık yapmak",
+      "neden": "Aralığın $0$'ı içerdiği görülmemiş.",
+      "hatirlatma": "Aralık $0$'dan geçiyorsa karenin en küçük değeri $0$'dır."
+    },
+    {
+      "id": "uc-secimi",
+      "ad": "Yanlış uçları kullanmak",
+      "neden": "Uçlardan yalnız biri dönüştürülmüş ya da en büyük değer yanlış uçtan alınmış.",
+      "hatirlatma": "Bütün uçlara aynı işlemi uygula; çarpımda dört uç çarpımını da hesapla."
+    },
+    {
+      "id": "sinir-hatasi",
+      "ad": "Uçların dâhil olup olmadığını karıştırmak",
+      "neden": "Dâhil olmayan bir uç alınmış ya da alınabilen bir değer dışarıda bırakılmış.",
+      "hatirlatma": "Tam sayılarda $x<4$ ise en büyük değer $3$'tür. Bir değere gerçekten ulaşılıyorsa $\\le$ yazılır."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$-2<x<5$ ise $2x-1$ ifadesi hangi aralıktadır?",
+      "secenekler": [
+        {
+          "metin": "$-5<2x-1<10$",
+          "yanilgi": "uc-secimi"
+        },
+        {
+          "metin": "$-5<2x-1<9$"
+        },
+        {
+          "metin": "$-4<2x-1<10$",
+          "yanilgi": "uc-secimi"
+        },
+        {
+          "metin": "$-3<2x-1<4$",
+          "yanilgi": "uc-secimi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$2$ ile çarparız: $-4<2x<10$.",
+        "$1$ çıkarırız: $-5<2x-1<9$."
+      ]
+    },
+    {
+      "soru": "$-3<x<4$ ise $-2x$ ifadesi hangi aralıktadır?",
+      "secenekler": [
+        {
+          "metin": "$-8<-2x<6$"
+        },
+        {
+          "metin": "$-6<-2x<8$",
+          "yanilgi": "negatif-carpma"
+        },
+        {
+          "metin": "$6<-2x<-8$",
+          "yanilgi": "negatif-carpma"
+        },
+        {
+          "metin": "$-4<-2x<3$",
+          "yanilgi": "uc-secimi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$-2$ ile çarpınca yön değişir: $6>-2x>-8$.",
+        "Küçükten büyüğe yazarız: $-8<-2x<6$."
+      ]
+    },
+    {
+      "soru": "$1<x<4$ ve $2<y<7$ ise $x-y$ ifadesinin en geniş aralığı hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$-1<x-y<-3$",
+          "yanilgi": "taraf-cikarma"
+        },
+        {
+          "metin": "$-3<x-y<-1$",
+          "yanilgi": "taraf-cikarma"
+        },
+        {
+          "metin": "$3<x-y<11$",
+          "yanilgi": "uc-secimi"
+        },
+        {
+          "metin": "$-6<x-y<2$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$y$'yi $-1$ ile çarparız: $-7<-y<-2$.",
+        "Taraf tarafa toplarız: $1-7<x-y<4-2$, yani $-6<x-y<2$."
+      ]
+    },
+    {
+      "soru": "$-3<x<2$ ise $x^2$ hangi aralıktadır?",
+      "secenekler": [
+        {
+          "metin": "$4<x^2<9$",
+          "yanilgi": "kare-alma"
+        },
+        {
+          "metin": "$0<x^2<9$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$0\\le x^2<9$"
+        },
+        {
+          "metin": "$0\\le x^2<4$",
+          "yanilgi": "uc-secimi"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Aralık $0$'ı içerir, bu yüzden $x^2$ en az $0$ olur ve $x=0$ için buna ulaşır.",
+        "Mutlak değerce büyük uç $-3$'tür: $x^2<9$."
+      ]
+    },
+    {
+      "soru": "$-2\\le x\\le3$ ve $1\\le y\\le4$ ise $x\\cdot y$ en çok kaç olur?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "uc-secimi"
+        },
+        {
+          "metin": "$12$"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "uc-secimi"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "negatif-carpma"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Uç çarpımları: $-2\\cdot1=-2$, $-2\\cdot4=-8$, $3\\cdot1=3$, $3\\cdot4=12$.",
+        "En büyüğü $12$'dir."
+      ]
+    },
+    {
+      "soru": "$x$ ve $y$ tam sayı, $-3<x<4$ ve $-2<y<5$ ise $x+y$ en çok kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "sinir-hatasi"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$x$ en çok $3$, $y$ en çok $4$ olabilir.",
+        "$3+4=7$."
+      ]
+    },
+    {
+      "soru": "$x$ bir gerçek sayı ve $-4\\le x<3$ ise $x^2$ kaç farklı tam sayı değeri alabilir?",
+      "secenekler": [
+        {
+          "metin": "$16$",
+          "yanilgi": "sinir-hatasi"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "kare-alma"
+        },
+        {
+          "metin": "$9$",
+          "yanilgi": "uc-secimi"
+        },
+        {
+          "metin": "$17$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Aralık $0$'ı içerir ve $-4$ dâhildir: $0\\le x^2\\le16$.",
+        "$0$'dan $16$'ya kadar $17$ tam sayı vardır."
+      ]
+    },
+    {
+      "soru": "$a<b<0$ ise aşağıdakilerden hangisi her zaman doğrudur?",
+      "secenekler": [
+        {
+          "metin": "$-a<-b$",
+          "yanilgi": "negatif-carpma"
+        },
+        {
+          "metin": "$\\dfrac{1}{a}<\\dfrac{1}{b}$",
+          "yanilgi": "negatif-carpma"
+        },
+        {
+          "metin": "$a^2>b^2$"
+        },
+        {
+          "metin": "$a\\cdot b<0$",
+          "yanilgi": "negatif-carpma"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$a$, $0$'a daha uzaktır; karesi daha büyüktür: örneğin $-3<-2$ ve $9>4$.",
+        "$-1$ ile çarpınca yön değişir ($-a>-b$); iki negatifin çarpımı pozitiftir; $\\frac{1}{-3}>\\frac{1}{-2}$ olduğundan üçüncü de yanlıştır."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

@@ -14,6 +14,7 @@ Sade JavaScript, derleme adımı ve sunucu yok; durum tarayıcıda `localStorage
 | Denemeler | Genel deneme sonuçları |
 | Plan | 6 aylık yol haritası ve günlük görev motoru (`plan.js`) |
 | Matematik Koçu | Konu anlatımı, şablonlu alıştırma ve ustalık takibi (`koc/`) |
+| Eğitim Koçu | Eğitim Bilimleri ve Mevzuat alt konuları, ünite testleri, süreli denemeler ve ayrı etiketli Ek Soru Havuzu (`koc/eb-ui.js`) |
 
 Ayrıca gündüz/gece tema düğmesi ve alt kısımda JSON yedek indirme/yükleme vardır.
 
@@ -36,12 +37,12 @@ Soru görselleri `quiz/<banka>/<test>/` altında PNG (az sayıda WebP) olarak du
 ## Matematik Koçu
 
 Çalışma anında yapay zekâ kullanmayan, tamamen deterministik bir koç. Konu başına anlatım, çalışılmış örnek, ipucu merdiveni, yanılgı etiketleri ve tohumlu şablonlu sorular içerir.
-Şu an Ünite 1–4 (22 konu) yazılıdır; harita: [`docs/koc/mufredat-haritasi.md`](docs/koc/mufredat-haritasi.md), tasarım: [`docs/superpowers/specs/2026-12-11-matematik-kocu-design.md`](docs/superpowers/specs/2026-12-11-matematik-kocu-design.md).
+Şu an Ünite 1–13 (40 konu) yazılıdır; ustalaşılan konu 1-3-7 takvimine, yanlış şık Yanlış Defteri'ne, tekrarlanan yanılgı karta dönüşür; harita: [`docs/koc/mufredat-haritasi.md`](docs/koc/mufredat-haritasi.md), tasarım: [`docs/superpowers/specs/2026-12-11-matematik-kocu-design.md`](docs/superpowers/specs/2026-12-11-matematik-kocu-design.md).
 
 ```
 koc/
   engine/      saf fonksiyonlar: BigInt kesir, tohumlu rng, cevap denetimi, soru üretici, ustalık, koç durum makinesi
-  templates/   hesaplamalı soru şablonları (tam sayı ve kesir toplama)
+  templates/   hesaplamalı soru şablonları (11 adet; yeni şablon `index.html`, `sw.js` ve `koc/ui.js`'e de eklenir)
   content/     konu başına bir JSON (elle düzenlenen kaynak)
   tools/       validate.js (içerik doğrulayıcı), build.js (content/ → koc-data.js)
   vendor/      KaTeX (çevrimdışı matematik gösterimi)
@@ -52,7 +53,7 @@ koc/
 
 1. `koc/content/` altına bir `.json` dosyası ekle (şema ve örnek için mevcut dosyalara ve `koc/tools/fixtures/gecerli-konu.json`'a bak).
 2. `node koc/tools/build.js` — içeriği doğrular ve `koc/koc-data.js` dosyasını üretir (elle düzenlenmez).
-3. `sw.js` içindeki `CACHE` sürümünü artır ki kullanıcılar yeni veriyi alsın.
+3. `sw.js` içindeki `CACHE` sürümünü artır ki kullanıcılar yeni veriyi alsın. Uygulama önce önbellekten açılır; geliştirirken değişikliği görmek için sayfayı iki kez yenile.
 
 ## Geliştirme
 
@@ -66,6 +67,7 @@ Testler:
 
 ```bash
 node srs.test.js        # aralıklı tekrar
+node plan.test.js       # plan motoru ve Coğrafya kartları
 node koc/test-all.js    # koç motoru, içerik doğrulayıcı ve arayüz (tüm *.test.js)
 ```
 

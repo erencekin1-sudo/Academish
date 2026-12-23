@@ -1,0 +1,310 @@
+{
+  "id": "mutlak-deger-tanimi",
+  "ad": "Mutlak değerin anlamı ve özellikleri",
+  "onkosullar": [
+    "tam-sayilar-toplama-cikarma",
+    "basit-esitsizlikler"
+  ],
+  "ozet": "$|x|$, $x$'in sayı doğrusunda sıfıra uzaklığıdır; hiçbir zaman negatif olmaz.\n$x\\ge0$ ise $|x|=x$, $x<0$ ise $|x|=-x$ (yani pozitif olan hâli) yazılır.\n$|a-b|$, $a$ ile $b$ arasındaki uzaklıktır ve $|a-b|=|b-a|$ olur.",
+  "anlatim": [
+    {
+      "baslik": "Uzaklık olarak mutlak değer",
+      "metin": "Mutlak değer bir sayının sıfıra uzaklığıdır. Uzaklık negatif olamayacağı için sonuç $0$ ya da pozitiftir.",
+      "ornek": "$|-7|=7$, $|3|=3$, $|0|=0$."
+    },
+    {
+      "baslik": "Mutlak değerin içi bir işlemse",
+      "metin": "Önce içerideki işlemi bitiririz, sonra mutlak değeri alırız. Terimlerin mutlak değerini ayrı ayrı alıp toplamak genellikle yanlış sonuç verir.",
+      "ornek": "$|3-8|=|-5|=5$; oysa $|3|+|8|=11$."
+    },
+    {
+      "baslik": "Harfli ifadeyi dışarı çıkarma",
+      "metin": "İçerisi pozitifse aynen, negatifse $-1$ ile çarpılarak çıkar. $-x$ ifadesi negatif demek değildir: $x<0$ ise $-x$ pozitiftir.",
+      "ornek": "$2<x<5$ ise $|x-5|=-(x-5)=5-x$."
+    },
+    {
+      "baslik": "En küçük değer ve sıfır toplam",
+      "metin": "Mutlak değer en az $0$ olabilir. İki mutlak değerin toplamı $0$ ise ikisi de $0$'dır.",
+      "ornek": "$|x-4|+6$ en az $6$ olur; $|x-3|+|y+2|=0$ ise $x=3$ ve $y=-2$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$|2-9|-|-3|$ işleminin sonucu kaçtır?",
+      "adimlar": [
+        "$|2-9|=|-7|=7$ ve $|-3|=3$.",
+        "$7-3=4$."
+      ],
+      "cevap": "$4$"
+    },
+    {
+      "soru": "$x<-1$ ise $|x+1|$ ifadesinin eşiti nedir?",
+      "adimlar": [
+        "$x+1$ negatiftir.",
+        "$|x+1|=-(x+1)=-x-1$."
+      ],
+      "cevap": "$-x-1$"
+    },
+    {
+      "soru": "$10-|x+2|$ ifadesinin en büyük değeri kaçtır?",
+      "adimlar": [
+        "$|x+2|$ en az $0$ olur.",
+        "$10-0=10$."
+      ],
+      "cevap": "$10$"
+    }
+  ],
+  "ipuclari": [
+    "Mutlak değerin içi pozitif mi negatif mi? Önce buna karar ver.",
+    "İçerisi negatifse ifadeyi $-1$ ile çarparak çıkar. Mutlak değerin kendisi en az $0$'dır."
+  ],
+  "yanilgilar": [
+    {
+      "id": "isaret-kaldi",
+      "ad": "Mutlak değerden negatif sonuç çıkarmak",
+      "neden": "İçerideki eksi işareti aynen dışarı taşınmış.",
+      "hatirlatma": "$|-5|=5$: mutlak değerin sonucu negatif olamaz."
+    },
+    {
+      "id": "icini-ayri-alma",
+      "ad": "İçerideki terimleri ayrı ayrı mutlak değere almak",
+      "neden": "İşlem bitirilmeden mutlak değer uygulanmış ya da uzaklıkta işaret hatası yapılmış.",
+      "hatirlatma": "Önce içerideki işlemi bitir; $a$ ile $b$ arasındaki uzaklık $|a-b|$'dir."
+    },
+    {
+      "id": "islem-isareti",
+      "ad": "Mutlak değerin önündeki işareti atlamak",
+      "neden": "Çıkarılması gereken terim toplanmış.",
+      "hatirlatma": "$-|-2|=-2$: önündeki eksi, mutlak değer alındıktan sonra da durur."
+    },
+    {
+      "id": "degisken-isareti",
+      "ad": "Harfli ifadeyi yanlış işaretle çıkarmak",
+      "neden": "İçerinin işareti incelenmeden ifade aynen yazılmış.",
+      "hatirlatma": "İçerisi negatifse $|A|=-A$ yazılır; örnek bir sayı deneyerek kontrol et."
+    },
+    {
+      "id": "sifir-toplam",
+      "ad": "Sıfır toplam koşulunu yanlış kullanmak",
+      "neden": "İçerideki ifadeyi sıfır yapan değerin işareti karışmış.",
+      "hatirlatma": "$|x-3|=0$ ise $x=3$, $|y+2|=0$ ise $y=-2$."
+    },
+    {
+      "id": "en-kucuk",
+      "ad": "En küçük değeri yanlış yerde aramak",
+      "neden": "Mutlak değerin en az $0$ olabileceği kullanılmamış.",
+      "hatirlatma": "İfadeyi en küçük yapmak için mutlak değeri $0$ al."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$|-7|+|3|-|-2|$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$-2$",
+          "yanilgi": "isaret-kaldi"
+        },
+        {
+          "metin": "$8$"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "islem-isareti"
+        },
+        {
+          "metin": "$-6$",
+          "yanilgi": "isaret-kaldi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$|-7|=7$, $|3|=3$, $|-2|=2$.",
+        "$7+3-2=8$."
+      ]
+    },
+    {
+      "soru": "$|3-8|$ ifadesinin değeri kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$5$"
+        },
+        {
+          "metin": "$-5$",
+          "yanilgi": "isaret-kaldi"
+        },
+        {
+          "metin": "$11$",
+          "yanilgi": "icini-ayri-alma"
+        },
+        {
+          "metin": "$-11$",
+          "yanilgi": "icini-ayri-alma"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Önce içerisi: $3-8=-5$.",
+        "$|-5|=5$."
+      ]
+    },
+    {
+      "soru": "$x<0$ ise $|x|+|-x|+x$ ifadesinin eşiti hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$x$",
+          "yanilgi": "degisken-isareti"
+        },
+        {
+          "metin": "$3x$",
+          "yanilgi": "degisken-isareti"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "degisken-isareti"
+        },
+        {
+          "metin": "$-x$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$x<0$ iken $|x|=-x$ ve $|-x|=-x$ olur.",
+        "$-x-x+x=-x$ (örneğin $x=-2$ için $2+2-2=2$)."
+      ]
+    },
+    {
+      "soru": "$2<x<5$ ise $|x-2|+|x-5|$ ifadesinin eşiti hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$2x-7$",
+          "yanilgi": "degisken-isareti"
+        },
+        {
+          "metin": "$-3$",
+          "yanilgi": "isaret-kaldi"
+        },
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$7-2x$",
+          "yanilgi": "degisken-isareti"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$x-2>0$ olduğundan $|x-2|=x-2$; $x-5<0$ olduğundan $|x-5|=5-x$.",
+        "$x-2+5-x=3$."
+      ]
+    },
+    {
+      "soru": "$a<b<0$ ise $|a-b|+|a|$ ifadesinin eşiti hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$2a-b$",
+          "yanilgi": "degisken-isareti"
+        },
+        {
+          "metin": "$b-2a$"
+        },
+        {
+          "metin": "$-b$",
+          "yanilgi": "degisken-isareti"
+        },
+        {
+          "metin": "$b$",
+          "yanilgi": "degisken-isareti"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$a-b<0$ olduğundan $|a-b|=b-a$; $a<0$ olduğundan $|a|=-a$.",
+        "$b-a-a=b-2a$."
+      ]
+    },
+    {
+      "soru": "$|x-3|+|y+2|=0$ ise $x+y$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$1$"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "sifir-toplam"
+        },
+        {
+          "metin": "$-1$",
+          "yanilgi": "sifir-toplam"
+        },
+        {
+          "metin": "$-5$",
+          "yanilgi": "sifir-toplam"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Toplamın $0$ olması için iki mutlak değer de $0$ olmalıdır: $x=3$, $y=-2$.",
+        "$3+(-2)=1$."
+      ]
+    },
+    {
+      "soru": "Sayı doğrusunda $-3$ ile $5$ arasındaki uzaklık kaç birimdir?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "icini-ayri-alma"
+        },
+        {
+          "metin": "$-8$",
+          "yanilgi": "isaret-kaldi"
+        },
+        {
+          "metin": "$-2$",
+          "yanilgi": "icini-ayri-alma"
+        },
+        {
+          "metin": "$8$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Uzaklık $|-3-5|$ ile bulunur.",
+        "$|-8|=8$."
+      ]
+    },
+    {
+      "soru": "$|x-4|+6$ ifadesinin alabileceği en küçük değer kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2$",
+          "yanilgi": "en-kucuk"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "en-kucuk"
+        },
+        {
+          "metin": "$6$"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "en-kucuk"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "$|x-4|$ en az $0$ olur ($x=4$ için).",
+        "$0+6=6$."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "mutlak-deger",
+      "zorluk": [
+        1,
+        1
+      ]
+    }
+  ]
+}

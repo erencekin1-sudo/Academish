@@ -1,11 +1,11 @@
 {
   "name": "Academish",
   "short_name": "Academish",
-  "description": "AGS (KPSS) çalışma uygulaması: günlük plan, aralıklı tekrar, soru bankaları ve Matematik Koçu",
+  "description": "MEB-AGS çalışma uygulaması: günlük plan, aralıklı tekrar, soru bankaları, Matematik Koçu ve Eğitim Koçu",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#F8F3E3",
-  "theme_color": "#F8F3E3",
+  "theme_color": "#EFE8D2",
   "lang": "tr",
   "icons": [
     {

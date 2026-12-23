@@ -51,6 +51,7 @@ function buildEb(rootDir) {
   const konular = dizinJsonOku(path.join(base, 'konular'), errors);
   const uniteTestleri = dizinJsonOku(path.join(base, 'unite-testleri'), errors);
   const denemeler = dizinJsonOku(path.join(base, 'denemeler'), errors);
+  const ekHavuz = dizinJsonOku(path.join(base, 'ek-havuz'), errors); // yayınevi anahtarlı, kitapla doğrulanmamış; ayrı sekmede gösterilir
 
   if (errors.length) return { data: null, stats: null, errors };
 
@@ -58,7 +59,8 @@ function buildEb(rootDir) {
     dersler: Array.isArray(dersler) ? dersler : dersler,
     konular,
     uniteTestleri,
-    denemeler
+    denemeler,
+    ekHavuz
   };
   const vErrors = validateEb(paket);
   if (vErrors.length) return { data: null, stats: null, errors: vErrors };
@@ -75,13 +77,15 @@ function buildEb(rootDir) {
     dersler: temizDersler,
     konular: temizKonular,
     uniteTestleri: temizUnite,
-    denemeler: temizDeneme
+    denemeler: temizDeneme,
+    ekHavuz
   };
   const stats = {
     dersSayisi: temizDersler.length,
     konuSayisi: temizKonular.length,
     uniteTestiSayisi: temizUnite.length,
     denemeSayisi: temizDeneme.length,
+    ekSoru: ekHavuz.reduce((n, t) => n + t.sorular.length, 0),
     dogrulananSoru: sayac.dogrulanan,
     dogrulanmayanSoru: sayac.dogrulanmayan
   };
@@ -103,7 +107,8 @@ if (require.main === module) {
     stats.uniteTestiSayisi + ' ünite testi, ' +
     stats.denemeSayisi + ' deneme derlendi (' +
     stats.dogrulananSoru + ' doğrulanmış, ' +
-    stats.dogrulanmayanSoru + ' doğrulanmamış filtrelendi)'
+    stats.dogrulanmayanSoru + ' doğrulanmamış filtrelendi) + ' +
+    stats.ekSoru + ' ek havuz sorusu'
   );
 }
 

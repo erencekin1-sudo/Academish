@@ -1,0 +1,307 @@
+{
+  "id": "iki-bilinmeyenli-denklemler",
+  "ad": "İki bilinmeyenli denklem sistemleri",
+  "onkosullar": [
+    "birinci-dereceden-denklemler"
+  ],
+  "ozet": "Yok etme: bir bilinmeyenin katsayıları zıt işaretli eşit yapılır, denklemler taraf tarafa toplanır.\nYerine koyma: bir bilinmeyen diğeri cinsinden yazılıp öteki denklemde yerine konur; ifade parantezle yazılır.\n$a_1x+b_1y=c_1$ ve $a_2x+b_2y=c_2$ sisteminde bütün oranlar eşitse sonsuz çözüm vardır.",
+  "anlatim": [
+    {
+      "baslik": "Yok etme yöntemi",
+      "metin": "Bir bilinmeyenin katsayıları birbirinin ters işaretlisi olacak biçimde denklemleri çarparız, sonra taraf tarafa toplarız. O bilinmeyen yok olur.",
+      "ornek": "$x+y=10$ ve $x-y=4$ toplanınca $2x=14$, $x=7$ ve $y=3$."
+    },
+    {
+      "baslik": "Yerine koyma yöntemi",
+      "metin": "Bilinmeyenlerden biri zaten yalnızsa ya da kolayca yalnız kalıyorsa onu öteki denklemde yerine yazarız. Yazdığımız ifadeyi paranteze alırız.",
+      "ornek": "$y=2x-1$ ve $3x+y=14$ ise $3x+(2x-1)=14$, $x=3$."
+    },
+    {
+      "baslik": "İstenen ifadeye doğrudan ulaşma",
+      "metin": "Bazen bilinmeyenleri tek tek bulmak gerekmez; denklemleri toplamak istenen ifadeyi verir.",
+      "ornek": "$x+y=5$, $y+z=7$, $x+z=8$ toplanınca $2(x+y+z)=20$, yani $x+y+z=10$."
+    },
+    {
+      "baslik": "Çözüm sayısı",
+      "metin": "Denklemlerden biri ötekinin katıysa sistemin sonsuz çözümü vardır. Yalnız sol taraflar katsa sağ taraf uymadığı için çözüm yoktur.",
+      "ornek": "$2x+3y=12$ ile $4x+6y=24$ aynı denklemin iki yazılışıdır."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$2x+y=7$ ve $x+y=4$ ise $x$ ve $y$ kaçtır?",
+      "adimlar": [
+        "İkinciyi birinciden çıkarırız: $x=3$.",
+        "$3+y=4$, $y=1$."
+      ],
+      "cevap": "$x=3$, $y=1$"
+    },
+    {
+      "soru": "$x=3y$ ve $x+2y=20$ ise $x$ kaçtır?",
+      "adimlar": [
+        "$3y+2y=20$, $y=4$.",
+        "$x=3\\cdot4=12$."
+      ],
+      "cevap": "$12$"
+    },
+    {
+      "soru": "$2$ defter ile $1$ kalem $40$ TL, $1$ defter ile $1$ kalem $25$ TL ise bir defter kaç TL'dir?",
+      "adimlar": [
+        "$2d+k=40$ ve $d+k=25$.",
+        "Çıkarınca $d=15$."
+      ],
+      "cevap": "$15$"
+    }
+  ],
+  "ipuclari": [
+    "Bir bilinmeyenin katsayıları zıt işaretli eşitse denklemleri topla, aynı işaretli eşitse çıkar.",
+    "Bulduğun bilinmeyen, sorulan bilinmeyen mi? Son adımda soruya geri dön."
+  ],
+  "yanilgilar": [
+    {
+      "id": "yok-etme-isaret",
+      "ad": "Toplama yerine çıkarma (ya da tersi) yapmak",
+      "neden": "Yok edilmek istenen bilinmeyen kalmış, sağ taraf yanlış hesaplanmış.",
+      "hatirlatma": "Zıt işaretli eşit katsayılarda topla, aynı işaretlilerde çıkar; sağ tarafa da aynı işlemi yap."
+    },
+    {
+      "id": "yerine-koyma-hatasi",
+      "ad": "Yerine yazılan ifadeyi parantezsiz kullanmak",
+      "neden": "İfadenin bir teriminin işareti ya da çarpanı bozulmuş.",
+      "hatirlatma": "Yerine koyduğun ifadeyi önce paranteze al, sonra aç."
+    },
+    {
+      "id": "istenen-karisti",
+      "ad": "Başka bilinmeyeni cevap vermek",
+      "neden": "Ara sonuç, istenen değer sanılmış.",
+      "hatirlatma": "Bitirmeden önce sorunun ne istediğini yeniden oku."
+    },
+    {
+      "id": "katsayi-bolmeme",
+      "ad": "Son adımda katsayıya bölmemek",
+      "neden": "$2x=14$ bulunup $x=14$ yazılmış.",
+      "hatirlatma": "Bilinmeyeni yalnız bırakmak için katsayısına böl."
+    },
+    {
+      "id": "taraf-tarafa",
+      "ad": "Taraf tarafa toplamayı eksik yorumlamak",
+      "neden": "Toplamda her bilinmeyenin iki kez geçtiği görülmemiş.",
+      "hatirlatma": "Toplam $2(x+y+z)$ ise sonucu $2$'ye böl."
+    },
+    {
+      "id": "cozum-durumu",
+      "ad": "Sonsuz çözüm koşulunu karıştırmak",
+      "neden": "Katsayı oranları eşitlenmemiş.",
+      "hatirlatma": "Denklemlerden biri ötekinin katı olmalı; aynı kat bütün terimlere uygulanır."
+    },
+    {
+      "id": "ters-unutma",
+      "ad": "$\\frac{1}{x}$ bulunup $x$ sanılması",
+      "neden": "Yardımcı bilinmeyenden asıl bilinmeyene dönülmemiş.",
+      "hatirlatma": "$\\frac{1}{x}=3$ ise $x=\\frac{1}{3}$'tür."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$x+y=10$ ve $x-y=4$ ise $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$3$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$7$"
+        },
+        {
+          "metin": "$14$",
+          "yanilgi": "katsayi-bolmeme"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "yok-etme-isaret"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Taraf tarafa toplarız: $2x=14$.",
+        "$x=7$ (ve $y=3$)."
+      ]
+    },
+    {
+      "soru": "$2x+y=11$ ve $x-y=1$ ise $x\\cdot y$ çarpımı kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$12$"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$7$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "istenen-karisti"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Toplarız: $3x=12$, $x=4$ ve $y=3$.",
+        "$x\\cdot y=12$."
+      ]
+    },
+    {
+      "soru": "$3x+2y=16$ ve $x+2y=8$ ise $y$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$4$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$1$",
+          "yanilgi": "yok-etme-isaret"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "yok-etme-isaret"
+        },
+        {
+          "metin": "$2$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "Taraf tarafa çıkarırız: $2x=8$, $x=4$.",
+        "$4+2y=8$, $y=2$."
+      ]
+    },
+    {
+      "soru": "$y=2x-1$ ve $3x+y=14$ ise $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$\\dfrac{13}{5}$",
+          "yanilgi": "yerine-koyma-hatasi"
+        },
+        {
+          "metin": "$5$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$3$"
+        },
+        {
+          "metin": "$15$",
+          "yanilgi": "katsayi-bolmeme"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Yerine yazarız: $3x+(2x-1)=14$.",
+        "$5x=15$, $x=3$."
+      ]
+    },
+    {
+      "soru": "$x+y=5$, $y+z=7$ ve $x+z=8$ ise $x+y+z$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$20$",
+          "yanilgi": "taraf-tarafa"
+        },
+        {
+          "metin": "$10$"
+        },
+        {
+          "metin": "$40$",
+          "yanilgi": "taraf-tarafa"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "taraf-tarafa"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "Üç denklemi toplarız: $2x+2y+2z=20$.",
+        "$x+y+z=10$."
+      ]
+    },
+    {
+      "soru": "$3$ kalem ile $2$ silgi $34$ TL, $1$ kalem ile $2$ silgi $18$ TL ise bir silgi kaç TL'dir?",
+      "secenekler": [
+        {
+          "metin": "$5$"
+        },
+        {
+          "metin": "$8$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$10$",
+          "yanilgi": "katsayi-bolmeme"
+        },
+        {
+          "metin": "$13$",
+          "yanilgi": "istenen-karisti"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$3k+2s=34$ ve $k+2s=18$ denklemlerini çıkarırız: $2k=16$, $k=8$.",
+        "$8+2s=18$, $s=5$."
+      ]
+    },
+    {
+      "soru": "$2x+3y=12$ ve $4x+ay=24$ sisteminin sonsuz çözümü varsa $a$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$3$",
+          "yanilgi": "cozum-durumu"
+        },
+        {
+          "metin": "$12$",
+          "yanilgi": "cozum-durumu"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "cozum-durumu"
+        },
+        {
+          "metin": "$6$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İkinci denklem birincinin $2$ katı olmalıdır: $2\\cdot(2x+3y)=2\\cdot12$.",
+        "$4x+6y=24$, yani $a=6$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{1}{x}+\\dfrac{1}{y}=5$ ve $\\dfrac{1}{x}-\\dfrac{1}{y}=1$ ise $x$ kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$3$",
+          "yanilgi": "ters-unutma"
+        },
+        {
+          "metin": "$\\dfrac{1}{2}$",
+          "yanilgi": "istenen-karisti"
+        },
+        {
+          "metin": "$\\dfrac{1}{3}$"
+        },
+        {
+          "metin": "$\\dfrac{1}{6}$",
+          "yanilgi": "katsayi-bolmeme"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Toplarız: $\\frac{2}{x}=6$, $\\frac{1}{x}=3$.",
+        "$x=\\frac{1}{3}$."
+      ]
+    }
+  ],
+  "soruTipleri": []
+}

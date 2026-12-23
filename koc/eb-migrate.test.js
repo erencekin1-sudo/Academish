@@ -46,4 +46,22 @@ assert(!st2.ebCards[eski] && !st2.cards[eski]);
 // tablo: tüm hedef konu kimlikleri yeni, eski kimlik kendi kendine taşınmaz
 Object.values(TASIMA['oyt-ilkeler-ve-stratejiler'].tasinan).forEach((h) => assert.notStrictEqual(h.konu, 'oyt-ilkeler-ve-stratejiler'));
 
+// Mevzuat konuları doğru derse taşınır; diğerlerine dokunulmaz, ikinci çalıştırma değişiklik yapmaz
+const st3 = { ebTopics: [
+  { id: 'eb-any-yasama-tbmm', dersId: 'egitim-bilimleri' }, { id: 'eb-k7528-milli-egitim-akademisi', dersId: 'egitim-bilimleri' },
+  { id: 'eb-gp-ahlak-gelisimi', dersId: 'egitim-bilimleri' }, { id: 'mat-us-alma', dersId: 'matematik' }, null] };
+assert.strictEqual(migrate(st3), 2);
+assert.deepStrictEqual(st3.ebTopics.map((t) => t && t.dersId), ['mevzuat', 'mevzuat', 'egitim-bilimleri', 'matematik', null]);
+assert.strictEqual(migrate(st3), 0);
+
+// kimlik önekleri gerçek veriyle ve koçun ders eşlemesiyle birebir aynı sonucu verir; plan karşılıkları da var olan konular
+globalThis.window = globalThis;
+require('./koc-eb-data.js');
+const EB = require('./eb-ui.js');
+const { MEVZUAT_KONU } = require('./eb-migrate.js');
+const konular = globalThis.AGS_KOC_EB_DATA.konular;
+konular.forEach((k) => assert.strictEqual(MEVZUAT_KONU.test('eb-' + k.id), EB.anaDers(k.dersId) === 'mevzuat', k.id));
+const planIds = new Set(Object.values(require('../plan.js').KOC_KARSILIK).flat());
+assert.deepStrictEqual([...planIds].sort(), konular.filter((k) => EB.anaDers(k.dersId) === 'mevzuat').map((k) => 'eb-' + k.id).sort());
+
 console.log('eb-migrate.test.js geçti');

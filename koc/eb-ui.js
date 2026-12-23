@@ -9,10 +9,14 @@
 
   const USTALIK_AD = { yeni: 'yeni', zayif: 'zayıf', orta: 'orta', usta: 'usta' };
   const HARFLER = ['A', 'B', 'C', 'D', 'E'];
-  const SEKMELER = ['dersler', 'unite', 'deneme'];
+  const SEKMELER = ['dersler', 'unite', 'deneme', 'ek'];
   const EVRELER = ['giris', 'anlatim', 'alistirma'];
-  const TEST_TURLERI = ['konuTesti', 'unite', 'deneme'];
+  const TEST_TURLERI = ['konuTesti', 'unite', 'deneme', 'ek'];
+  const EK_NOT = 'Ek soru: Cevap yayınevinin anahtarındandır, konu kitabıyla doğrulanmadı.';
   const DERS_ETIKET = { mevzuat: 'Mevzuat', 'turk-milli-egitim-sistemi': 'Türk Millî Eğitim Sistemi', diger: 'Diğer' };
+  // Koç dersi → uygulamadaki ana ders (Dersler sekmesi ve günlük plan kulvarı bununla eşleşir)
+  const MEVZUAT_DERSLERI = ['tc-anayasasi', 'kanun-1739-metk', 'kanun-222-ilkogretim', 'kanun-7528-omk'];
+  const anaDers = (dersId) => (dersId === 'mevzuat' || MEVZUAT_DERSLERI.includes(dersId) ? 'mevzuat' : 'egitim-bilimleri');
   const ebKey = (konuId) => 'eb:' + konuId;
   const sureMetni = (sn) => Math.floor(sn / 60) + ' dk ' + (sn % 60) + ' sn';
 
@@ -29,7 +33,8 @@
       dersler: Array.isArray(src.dersler) ? src.dersler : [],
       konular: Array.isArray(src.konular) ? src.konular : [],
       uniteTestleri: Array.isArray(src.uniteTestleri) ? src.uniteTestleri : [],
-      denemeler: Array.isArray(src.denemeler) ? src.denemeler : []
+      denemeler: Array.isArray(src.denemeler) ? src.denemeler : [],
+      ekHavuz: Array.isArray(src.ekHavuz) ? src.ekHavuz : []
     };
   }
 
@@ -63,6 +68,11 @@
       const u = uniteBul(d, hedefId);
       if (!u || !Array.isArray(u.sorular) || !u.sorular.length) return null;
       return { tur, id: u.id, ad: u.ad, dersId: u.dersId, konu: null, sorular: u.sorular, sureDk: null };
+    }
+    if (tur === 'ek') {
+      const t = d.ekHavuz.find((x) => duz(x) && x.id === hedefId);
+      if (!t || !Array.isArray(t.sorular) || !t.sorular.length) return null;
+      return { tur, id: t.id, ad: t.ad, dersId: null, konu: null, sorular: t.sorular, sureDk: null };
     }
     if (tur === 'deneme') {
       const dn = denemeBul(d, hedefId);
@@ -271,9 +281,20 @@
     return {
       tur: 'konuTamam',
       konuId: 'eb-' + konu.id,
-      dersId: 'egitim-bilimleri',
+      dersId: anaDers(konu.dersId),
       ad: (ders ? ders.ad + ' · ' : '') + konu.ad
     };
+  }
+
+  // Ana derste (ör. 'mevzuat') 1-3-7 takvimine henüz girmemiş ilk alt konu; oncelik: önce bakılacak koç dersleri
+  function siradakiKonu(topics, anaDersId, data, oncelik) {
+    const d = veriAl(data);
+    const biten = duz(topics) ? topics : {};
+    const once = Array.isArray(oncelik) ? oncelik : [];
+    const sira = (id) => { const x = dersBul(d, id); return (once.includes(id) ? 0 : 1000) + (x ? x.sira : 999); };
+    return d.konular
+      .filter((k) => anaDers(k.dersId) === anaDersId && !biten['eb-' + k.id])
+      .sort((a, b) => sira(a.dersId) - sira(b.dersId) || a.sira - b.sira)[0] || null;
   }
 
   function formatOrnek(o) {
@@ -332,10 +353,10 @@
     const srsEvents = [];
 
     hedef.sorular.forEach((q, idx) => {
-      const gKey = hedef.tur === 'deneme' ? (q.dersId || 'diger') : (q.konuId || hedef.konu.id);
+      const gKey = hedef.tur === 'deneme' ? (q.dersId || 'diger') : (q.konuId || (hedef.konu ? hedef.konu.id : hedef.id));
       const gAd = hedef.tur === 'deneme'
         ? ((dersBul(d, q.dersId) && dersBul(d, q.dersId).ad) || DERS_ETIKET[q.dersId] || q.dersId || 'Diğer')
-        : ((konuBul(d, gKey) && konuBul(d, gKey).ad) || gKey);
+        : ((konuBul(d, gKey) && konuBul(d, gKey).ad) || (hedef.tur === 'ek' ? hedef.ad : gKey));
       if (!gruplar[gKey]) gruplar[gKey] = { id: gKey, ad: gAd, dogru: 0, yanlis: 0, bos: 0, toplam: 0 };
       gruplar[gKey].toplam++;
 
@@ -358,9 +379,10 @@
         srsEvents.push({
           tur: 'yanlisSoru',
           key: 'eb|' + (q.id || hedef.id + '|' + idx),
-          ders: 'Eğitim Bilimleri',
+          ders: anaDers(q.dersId || hedef.dersId) === 'mevzuat' ? 'Mevzuat' : 'Eğitim Bilimleri',
           soru: '[' + (String(hedef.ad).indexOf(gAd) === 0 ? hedef.ad : gAd + ' · ' + hedef.ad) + '] ' + q.soru,
-          bilgi: 'Doğru cevap: ' + dm + (opt.yanilgiNotu ? ' — ' + opt.yanilgiNotu : '')
+          img: q.img,
+          bilgi: 'Doğru cevap: ' + dm + (opt.yanilgiNotu ? ' — ' + opt.yanilgiNotu : '') + (hedef.tur === 'ek' ? ' (yayınevi anahtarı)' : '')
         });
       }
       const kObj = konuBul(d, q.konuId || (hedef.konu ? hedef.konu.id : null));
@@ -529,10 +551,10 @@
           const tamam = sonuc.yuzde >= 75;
           yeni.konuTestSonuc[at.hedefId] = { dogru: sonuc.dogru, yanlis: sonuc.yanlis, bos: sonuc.bos, toplam: sonuc.toplam, yuzde: sonuc.yuzde, tamam };
           if (tamam && hedef.konu) srsEvents.push(konuTamamOlayi(d, hedef.konu));
-        } else if (at.tur === 'unite') {
+        } else if (at.tur === 'unite' || at.tur === 'ek') { // kimlikler ayrık (ut-… / ek-…), aynı kayıtta durur
           yeni.uniteTestSonuc[at.hedefId] = { dogru: sonuc.dogru, yanlis: sonuc.yanlis, bos: sonuc.bos, net: sonuc.net, toplam: sonuc.toplam, tarih };
         } else if (at.tur === 'deneme') {
-          yeni.denemeSonuc[at.hedefId] = { dogru: sonuc.dogru, yanlis: sonuc.yanlis, bos: sonuc.bos, net: sonuc.net, toplam: sonuc.toplam, sureSn, tarih };
+          yeni.denemeSonuc[at.hedefId] = { dogru: sonuc.dogru, yanlis: sonuc.yanlis, bos: sonuc.bos, net: sonuc.net, toplam: sonuc.toplam, sureSn, asimSn: Math.max(0, sureSn - hedef.sureDk * 60), tarih };
         }
         sonuc.srsEvents.forEach((ev) => srsEvents.push(ev));
         return ret(yeni);
@@ -770,6 +792,7 @@
       '<button class="ghost' + (st.sekme === 'dersler' ? ' on' : '') + '" data-eb="sekme" data-sekme="dersler">Dersler (' + d.dersler.length + ')</button>' +
       '<button class="ghost' + (st.sekme === 'unite' ? ' on' : '') + '" data-eb="sekme" data-sekme="unite">Ünite Testleri (' + uSay + ')</button>' +
       '<button class="ghost' + (st.sekme === 'deneme' ? ' on' : '') + '" data-eb="sekme" data-sekme="deneme">Denemeler (' + dnSay + ')</button>' +
+      (d.ekHavuz.length ? '<button class="ghost' + (st.sekme === 'ek' ? ' on' : '') + '" data-eb="sekme" data-sekme="ek">Ek Soru Havuzu (' + d.ekHavuz.length + ')</button>' : '') +
       '</div>';
   }
 
@@ -821,6 +844,20 @@
     }).join('') + '</section>';
   }
 
+  function ekSekmesiGorunumu(st, d, esc) {
+    return '<section class="koc"><h3>Ek Soru Havuzu</h3>' +
+      '<p class="muted">Bu sorular konu kitabında karşılığı bulunmayan başlıklardandır. Cevaplar yayınevinin anahtarından alındı, kitapla doğrulanmadı; tartışmalı görünen soruyu öğretmenine danış.</p>' +
+      d.ekHavuz.map((t) => {
+        const s = st.uniteTestSonuc[t.id];
+        const not = s ? s.dogru + 'D ' + s.yanlis + 'Y ' + s.bos + 'B · ' + s.net + ' net' : t.sorular.length + ' soru · çözülmedi';
+        return '<div class="row"><div><b>' + esc(t.ad) + '</b><br><small class="muted">' + esc(not) + '</small></div>' +
+          '<button data-eb="testBasla" data-tur="ek" data-hedef="' + esc(t.id) + '">' + (s ? 'Tekrar Çöz' : 'Başla') + '</button></div>';
+      }).join('') + '</section>';
+  }
+
+  // Soru görseli (yalnız ek havuzda var)
+  const gorselHtml = (q, esc) => (q.img ? '<img class="q-img" src="' + esc(q.img) + '" alt="Soru görseli">' : '');
+
   function denemeSekmesiGorunumu(st, d, esc) {
     if (!d.denemeler.length) {
       return '<section class="koc"><h3>Deneme Sınavları (32 Soru)</h3>' +
@@ -832,7 +869,7 @@
       const soruBilgi = mev > 0
         ? dn.sorular.length + ' Eğitimin Temelleri sorusu + ' + mev + ' Mevzuat yer tutucu · ' + dn.sureDk + ' dk'
         : dn.sorular.length + ' soru · ' + dn.sureDk + ' dk';
-      const not = ds ? ds.dogru + 'D ' + ds.yanlis + 'Y ' + ds.bos + 'B · ' + ds.net + ' net' : soruBilgi;
+      const not = ds ? ds.dogru + 'D ' + ds.yanlis + 'Y ' + ds.bos + 'B · ' + ds.net + ' net' + (ds.asimSn > 0 ? ' · süre ' + sureMetni(ds.asimSn) + ' aşıldı' : '') : soruBilgi;
       return '<div class="row"><div><b>' + esc(dn.ad) + '</b><br><small class="muted">' + esc(not) + '</small></div>' +
         '<button data-eb="testBasla" data-tur="deneme" data-hedef="' + esc(dn.id) + '">' + (ds ? 'Tekrar Çöz' : 'Başla') + '</button></div>';
     }).join('') + '</section>';
@@ -947,7 +984,7 @@
       const r = testDegerlendir(hedef, at.cevaplar, d);
       const tabloBaslik = hedef.tur === 'deneme' ? 'Ders' : 'Alt Konu';
       const ds = hedef.tur === 'deneme' ? st.denemeSonuc[at.hedefId] : null;
-      const sureBilgi = ds && ds.sureSn > 0 ? ' · Süre: ' + sureMetni(ds.sureSn) : '';
+      const sureBilgi = ds && ds.sureSn > 0 ? ' · Süre: ' + sureMetni(ds.sureSn) + (ds.asimSn > 0 ? ', ' + sureMetni(ds.asimSn) + ' aşıldı' : '') : '';
       let html = '<section class="koc"><div class="q-bar"><h3>' + esc(hedef.ad) + ' — Karne</h3>' +
         '<button class="ghost" data-eb="testKapat">Listeye dön</button></div>' +
         '<p><b>' + r.dogru + ' Doğru · ' + r.yanlis + ' Yanlış · ' + r.bos + ' Boş · ' + r.net + ' Net</b> (başarı: %' + r.yuzde + sureBilgi + ')</p>';
@@ -955,7 +992,8 @@
         html += '<p class="muted"><small>Not: ' + hedef.mevzuatSayisi + ' Mevzuat sorusu (73–80) Aşama 3\'te eklenecektir; puanlama ' + r.toplam + ' Eğitimin Temelleri sorusu üzerinden hesaplanmıştır.</small></p>';
       }
 
-      if (hedef.tur !== 'konuTesti' && r.gruplar.length) {
+      if (hedef.tur === 'ek') html += '<p class="muted"><small>' + EK_NOT + '</small></p>';
+      if (hedef.tur !== 'konuTesti' && hedef.tur !== 'ek' && r.gruplar.length) {
         html += '<div class="koc-tablo-wrap"><table><thead><tr><th>' + tabloBaslik + '</th><th>D</th><th>Y</th><th>B</th></tr></thead><tbody>' +
           r.gruplar.map((g) => '<tr><td>' + esc(g.ad) + '</td><td>' + g.dogru + '</td><td>' + g.yanlis + '</td><td>' + g.bos + '</td></tr>').join('') +
           '</tbody></table></div>';
@@ -965,7 +1003,7 @@
         html += '<h4>Yanlış Yapılan Sorular ve Karıştırılan Kavramlar (' + r.yanlisDetay.length + ')</h4>';
         r.yanlisDetay.forEach((item) => {
           html += '<div class="koc-mesaj">' +
-            '<p><b>Soru ' + (item.idx + 1) + ':</b> ' + richMetin(item.soru.soru, esc) + '</p>' +
+            '<p><b>Soru ' + (item.idx + 1) + ':</b> ' + richMetin(item.soru.soru, esc) + '</p>' + gorselHtml(item.soru, esc) +
             '<p><small>Senin cevabın: <b>' + esc(harfAl(item.soru, item.secilenIdx)) + ')</b> ' + richMetin(item.secilenMetin, esc) +
             ' · Doğru cevap: <b>' + esc(harfAl(item.soru, item.soru.dogru)) + ')</b> ' + richMetin(item.dogruMetin, esc) + '</small></p>';
           if (item.yanilgi) {
@@ -1014,7 +1052,9 @@
     let html = '<section class="koc"><div class="q-bar"><h3>' + esc(hedef.ad) + '</h3>' +
       '<button class="ghost" data-eb="testKapat">Çık</button></div>' +
       '<div class="q-layout"><div class="card q-main">' + mevNot +
+      (hedef.tur === 'ek' ? '<p class="muted" style="margin:0"><small>' + EK_NOT + '</small></p>' : '') +
       (kaynakNot ? '<p class="muted" style="margin:0"><small>' + esc(kaynakNot) + '</small></p>' : '') +
+      gorselHtml(q, esc) +
       '<div class="koc-soru-metin">' + satirlar(q.soru, esc) + '</div><div class="mc-opts">';
 
     siralamaUret(q).forEach((j, pos) => {
@@ -1028,8 +1068,8 @@
       '<div class="q-steps">' +
       '<button class="ghost" data-eb="testAdim" data-yon="-1"' + (at.idx <= 0 ? ' disabled' : '') + '>← Önceki</button>' +
       '<button data-eb="testAdim" data-yon="1"' + (at.idx >= total - 1 ? ' disabled' : '') + '>Sonraki →</button></div>' +
-      nav +
-      '<button class="easy q-finish" data-eb="testBitir">Testi bitir (' + yanitSay + '/' + total + ')</button></aside></div></section>';
+      '<button class="easy q-finish" data-eb="testBitir">Testi bitir (' + yanitSay + '/' + total + ')</button>' +
+      nav + '<small class="muted klavye">Klavye: A–E veya 1–5 şık, ← → soru</small></aside></div></section>';
     return html;
   }
 
@@ -1052,11 +1092,12 @@
     let icerik = '';
     if (st.sekme === 'unite') icerik = uniteSekmesiGorunumu(st, d, esc);
     else if (st.sekme === 'deneme') icerik = denemeSekmesiGorunumu(st, d, esc);
+    else if (st.sekme === 'ek' && d.ekHavuz.length) icerik = ekSekmesiGorunumu(st, d, esc);
     else icerik = derslerGorunumu(st, d, esc);
     return baslik + sekmeCubugu(st, d, esc) + icerik;
   }
 
-  const api = { normalize, act, view, onkosulEksik, ebKey, siralamaUret };
+  const api = { normalize, act, view, onkosulEksik, ebKey, siralamaUret, anaDers, siradakiKonu };
   root.AGS_KOC_EB = api;
   if (node) module.exports = api;
 })(typeof window !== 'undefined' ? window : globalThis);

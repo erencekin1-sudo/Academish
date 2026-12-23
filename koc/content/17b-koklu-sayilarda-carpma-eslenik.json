@@ -1,0 +1,310 @@
+{
+  "id": "koklu-sayilarda-carpma-eslenik",
+  "ad": "Köklü sayılarda çarpma, bölme ve eşlenik",
+  "onkosullar": [
+    "koklu-sayilar",
+    "paranteze-dagilim"
+  ],
+  "ozet": "$\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{a\\cdot b}$ ve $\\sqrt{a}:\\sqrt{b}=\\sqrt{a:b}$ ($a\\ge0$, $b>0$).\nPaydada tek kök varsa pay ve payda o kökle genişletilir; $\\sqrt{a}-\\sqrt{b}$ varsa eşleniği $\\sqrt{a}+\\sqrt{b}$ ile genişletilir.\n$(\\sqrt{a}-\\sqrt{b})(\\sqrt{a}+\\sqrt{b})=a-b$; $(\\sqrt{a}+\\sqrt{b})^2=a+b+2\\sqrt{ab}$.",
+  "anlatim": [
+    {
+      "baslik": "Çarpma ve bölme",
+      "metin": "Kök dereceleri aynıysa kök içleri çarpılır ya da bölünür. Katsayılar kendi arasında çarpılır.",
+      "ornek": "$\\sqrt{6}\\cdot\\sqrt{24}=\\sqrt{144}=12$."
+    },
+    {
+      "baslik": "Paydayı kökten kurtarma",
+      "metin": "Paydadaki kökle pay ve paydayı çarparız; kesrin değeri değişmez.",
+      "ornek": "$\\frac{6}{\\sqrt{3}}=\\frac{6\\sqrt{3}}{3}=2\\sqrt{3}$."
+    },
+    {
+      "baslik": "Eşlenik",
+      "metin": "Paydada iki terimli köklü ifade varsa ortadaki işareti değiştirip çarparız. Böylece payda iki kare farkı olur ve kök kalmaz.",
+      "ornek": "$\\frac{4}{\\sqrt{5}-1}=\\frac{4(\\sqrt{5}+1)}{5-1}=\\sqrt{5}+1$."
+    },
+    {
+      "baslik": "Kare açılımı ve iç içe kök",
+      "metin": "$(\\sqrt{a}+\\sqrt{b})^2$ açılırken ortadaki $2\\sqrt{ab}$ terimi unutulmaz. Tersinden, $\\sqrt{(a+b)+2\\sqrt{ab}}=\\sqrt{a}+\\sqrt{b}$ olur.",
+      "ornek": "$\\sqrt{7+4\\sqrt{3}}=\\sqrt{7+2\\sqrt{12}}=\\sqrt{4}+\\sqrt{3}=2+\\sqrt{3}$."
+    }
+  ],
+  "calisilmisOrnekler": [
+    {
+      "soru": "$\\dfrac{10}{\\sqrt{5}}$ ifadesini sadeleştirelim.",
+      "adimlar": [
+        "$\\frac{10\\sqrt{5}}{5}$.",
+        "$2\\sqrt{5}$."
+      ],
+      "cevap": "$2\\sqrt{5}$"
+    },
+    {
+      "soru": "$\\dfrac{1}{\\sqrt{2}-1}$ ifadesini sadeleştirelim.",
+      "adimlar": [
+        "Eşlenik $\\sqrt{2}+1$ ile genişletiriz.",
+        "$\\frac{\\sqrt{2}+1}{2-1}=\\sqrt{2}+1$."
+      ],
+      "cevap": "$\\sqrt{2}+1$"
+    },
+    {
+      "soru": "$(\\sqrt{7}-2)(\\sqrt{7}+2)$ çarpımı kaçtır?",
+      "adimlar": [
+        "İki kare farkı: $7-4$.",
+        "$3$."
+      ],
+      "cevap": "$3$"
+    }
+  ],
+  "ipuclari": [
+    "Çarpma ve bölmede kök içlerini tek kök altında birleştir, sonra tam kare ara.",
+    "Paydadaki iki terimli ifadeyi, ortasındaki işareti değiştirilmiş hâliyle (eşleniğiyle) çarp."
+  ],
+  "yanilgilar": [
+    {
+      "id": "kok-alinmadi",
+      "ad": "Çarpımın karekökünü almamak",
+      "neden": "Kök içleri çarpılmış ama sonuç kökten çıkarılmamış.",
+      "hatirlatma": "$\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{ab}$: sonucun karekökü alınır."
+    },
+    {
+      "id": "kok-toplama",
+      "ad": "Çarpma yerine toplama ya da çıkarma yapmak",
+      "neden": "Kök içleri toplanmış ya da çıkarılmış.",
+      "hatirlatma": "Çarpmada kök içleri çarpılır, bölmede bölünür."
+    },
+    {
+      "id": "payda-koklu",
+      "ad": "Paydayı kökten kurtarırken sadeleştirmeyi yanlış yapmak",
+      "neden": "Yalnız pay ya da yalnız payda çarpılmış, ya da son bölme atlanmış.",
+      "hatirlatma": "Pay ve paydayı aynı sayıyla çarp, sonra kalan paydaya böl."
+    },
+    {
+      "id": "eslenik-isareti",
+      "ad": "Eşlenikte işareti yanlış almak",
+      "neden": "Eşlenikle çarpınca payda ya da pay yanlış hesaplanmış.",
+      "hatirlatma": "$(a-b)(a+b)=a^2-b^2$: sonuç kareler farkıdır; paya eşleniğin kendisi yazılır."
+    },
+    {
+      "id": "kare-acma",
+      "ad": "Karede ortadaki terimi unutmak",
+      "neden": "$(a+b)^2=a^2+b^2$ sanılmış.",
+      "hatirlatma": "$(\\sqrt{a}+\\sqrt{b})^2=a+b+2\\sqrt{ab}$."
+    },
+    {
+      "id": "ic-ice-kok",
+      "ad": "İç içe kökte kökü terimlere dağıtmak",
+      "neden": "Toplamın karekökü terim terim alınmış ya da işaret yanlış seçilmiş.",
+      "hatirlatma": "Kök içini tam kare yap: çarpımı ve toplamı uyan iki sayı ara."
+    }
+  ],
+  "sorular": [
+    {
+      "soru": "$\\sqrt{6}\\cdot\\sqrt{24}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$144$",
+          "yanilgi": "kok-alinmadi"
+        },
+        {
+          "metin": "$12$"
+        },
+        {
+          "metin": "$\\sqrt{30}$",
+          "yanilgi": "kok-toplama"
+        },
+        {
+          "metin": "$72$",
+          "yanilgi": "kok-alinmadi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$\\sqrt{6\\cdot24}=\\sqrt{144}$.",
+        "$12$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{6}{\\sqrt{3}}$ ifadesinin sadeleşmiş biçimi hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$2\\sqrt{3}$"
+        },
+        {
+          "metin": "$2$",
+          "yanilgi": "payda-koklu"
+        },
+        {
+          "metin": "$6\\sqrt{3}$",
+          "yanilgi": "payda-koklu"
+        },
+        {
+          "metin": "$3\\sqrt{2}$",
+          "yanilgi": "payda-koklu"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "Pay ve paydayı $\\sqrt{3}$ ile çarparız: $\\frac{6\\sqrt{3}}{3}$.",
+        "$2\\sqrt{3}$."
+      ]
+    },
+    {
+      "soru": "$\\left(\\sqrt{5}-\\sqrt{2}\\right)\\cdot\\left(\\sqrt{5}+\\sqrt{2}\\right)$ çarpımının sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$7$",
+          "yanilgi": "eslenik-isareti"
+        },
+        {
+          "metin": "$\\sqrt{3}$",
+          "yanilgi": "kok-toplama"
+        },
+        {
+          "metin": "$21$",
+          "yanilgi": "kok-alinmadi"
+        },
+        {
+          "metin": "$3$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "İki kare farkı: $(\\sqrt{5})^2-(\\sqrt{2})^2$.",
+        "$5-2=3$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{4}{\\sqrt{5}-1}$ ifadesinin eşiti hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$\\sqrt{5}-1$",
+          "yanilgi": "eslenik-isareti"
+        },
+        {
+          "metin": "$4\\sqrt{5}+4$",
+          "yanilgi": "payda-koklu"
+        },
+        {
+          "metin": "$\\sqrt{5}+1$"
+        },
+        {
+          "metin": "$2\\sqrt{5}+2$",
+          "yanilgi": "payda-koklu"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Eşlenikle genişletiriz: $\\frac{4(\\sqrt{5}+1)}{(\\sqrt{5}-1)(\\sqrt{5}+1)}=\\frac{4(\\sqrt{5}+1)}{4}$.",
+        "$\\sqrt{5}+1$."
+      ]
+    },
+    {
+      "soru": "$\\left(\\sqrt{3}+\\sqrt{2}\\right)^2$ ifadesinin eşiti hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$5$",
+          "yanilgi": "kare-acma"
+        },
+        {
+          "metin": "$5+2\\sqrt{6}$"
+        },
+        {
+          "metin": "$5+\\sqrt{6}$",
+          "yanilgi": "kare-acma"
+        },
+        {
+          "metin": "$25$",
+          "yanilgi": "kok-alinmadi"
+        }
+      ],
+      "dogru": 1,
+      "cozum": [
+        "$(\\sqrt{3})^2+2\\cdot\\sqrt{3}\\cdot\\sqrt{2}+(\\sqrt{2})^2$.",
+        "$3+2\\sqrt{6}+2=5+2\\sqrt{6}$."
+      ]
+    },
+    {
+      "soru": "$\\sqrt{12}:\\sqrt{3}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2$"
+        },
+        {
+          "metin": "$4$",
+          "yanilgi": "kok-alinmadi"
+        },
+        {
+          "metin": "$3$",
+          "yanilgi": "kok-toplama"
+        },
+        {
+          "metin": "$6$",
+          "yanilgi": "kok-toplama"
+        }
+      ],
+      "dogru": 0,
+      "cozum": [
+        "$\\sqrt{12:3}=\\sqrt{4}$.",
+        "$2$."
+      ]
+    },
+    {
+      "soru": "$\\sqrt{7+4\\sqrt{3}}$ ifadesinin eşiti hangisidir?",
+      "secenekler": [
+        {
+          "metin": "$4+\\sqrt{3}$",
+          "yanilgi": "ic-ice-kok"
+        },
+        {
+          "metin": "$2-\\sqrt{3}$",
+          "yanilgi": "ic-ice-kok"
+        },
+        {
+          "metin": "$\\sqrt{7}+2\\sqrt{3}$",
+          "yanilgi": "ic-ice-kok"
+        },
+        {
+          "metin": "$2+\\sqrt{3}$"
+        }
+      ],
+      "dogru": 3,
+      "cozum": [
+        "$4\\sqrt{3}=2\\sqrt{12}$; toplamı $7$, çarpımı $12$ olan sayılar $4$ ve $3$'tür.",
+        "$\\sqrt{4}+\\sqrt{3}=2+\\sqrt{3}$."
+      ]
+    },
+    {
+      "soru": "$\\dfrac{1}{\\sqrt{3}+\\sqrt{2}}+\\dfrac{1}{\\sqrt{3}-\\sqrt{2}}$ işleminin sonucu kaçtır?",
+      "secenekler": [
+        {
+          "metin": "$2\\sqrt{2}$",
+          "yanilgi": "eslenik-isareti"
+        },
+        {
+          "metin": "$0$",
+          "yanilgi": "eslenik-isareti"
+        },
+        {
+          "metin": "$2\\sqrt{3}$"
+        },
+        {
+          "metin": "$\\dfrac{2\\sqrt{3}}{5}$",
+          "yanilgi": "payda-koklu"
+        }
+      ],
+      "dogru": 2,
+      "cozum": [
+        "Paydalar eşlenik; ortak payda $3-2=1$.",
+        "Pay: $(\\sqrt{3}-\\sqrt{2})+(\\sqrt{3}+\\sqrt{2})=2\\sqrt{3}$."
+      ]
+    }
+  ],
+  "soruTipleri": [
+    {
+      "sablon": "koklu-islem",
+      "zorluk": [
+        3,
+        3
+      ]
+    }
+  ]
+}
