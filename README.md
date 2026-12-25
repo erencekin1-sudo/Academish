@@ -34,6 +34,13 @@ Soru görselleri `quiz/<banka>/<test>/` altında PNG (az sayıda WebP) olarak du
 | Türkçenin Kara Kutusu Dil Bilgisi (Çıkmış) | 43 | 447 |
 | ÖSYM 2025 AGS GY-GK (`quiz-ags.js`; 4. soru anahtarda "?" → puanlanmaz) | 1 | 80 |
 
+## İşlem kâğıdı
+
+Matematik testlerinde, 2025 AGS sınavında ve Matematik Koçu sorularında "İşlem kâğıdı" düğmesi soruyu tam ekran bir çizim sayfasına taşır (`kagit.js`): kalem, silgi, geri al, temizle. Tek parmak çizer, iki parmak kaydırır; kalem algılanınca parmak ve avuç içi çizmez.
+Çizimler soru başına tarayıcının IndexedDB'sinde (`academish-kagit`) saklanır; yalnızca o cihazda kalır, JSON yedeğine girmez.
+
+Testler > Matematik ekranındaki düğme matematik görsellerini çevrimdışına indirir (yaklaşık 21 MB). Soru görselleri `academish-gorsel` önbelleğinde durur ve `CACHE` sürümü artınca silinmez.
+
 ## Matematik Koçu
 
 Çalışma anında yapay zekâ kullanmayan, tamamen deterministik bir koç. Konu başına anlatım, çalışılmış örnek, ipucu merdiveni, yanılgı etiketleri ve tohumlu şablonlu sorular içerir.
@@ -68,6 +75,7 @@ Testler:
 ```bash
 node srs.test.js        # aralıklı tekrar
 node plan.test.js       # plan motoru ve Coğrafya kartları
+node kagit.test.js      # işlem kâğıdı silgisi
 node koc/test-all.js    # koç motoru, içerik doğrulayıcı ve arayüz (tüm *.test.js)
 ```
 

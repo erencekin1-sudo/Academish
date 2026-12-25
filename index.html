@@ -53,6 +53,21 @@
       <button id="onay-evet" value="evet"></button>
     </form>
   </dialog>
+  <dialog id="kagit" aria-labelledby="kagit-baslik">
+    <div class="kagit-arac">
+      <h1 id="kagit-baslik"></h1>
+      <span id="kagit-durum" role="status"></span>
+      <button type="button" class="ghost" data-kagit="kalem" aria-pressed="true">Kalem</button>
+      <button type="button" class="ghost" data-kagit="silgi" aria-pressed="false">Silgi</button>
+      <button type="button" class="ghost" data-kagit="geri">Geri al</button>
+      <button type="button" class="ghost" data-kagit="temizle">Temizle</button>
+      <button type="button" data-kagit="kapat">Kapat</button>
+    </div>
+    <div id="kagit-kaydir" tabindex="0" role="region" aria-labelledby="kagit-baslik"><div><div class="kagit-sayfa">
+      <div id="kagit-soru"></div>
+      <canvas role="img" aria-label="Çizim alanı"></canvas>
+    </div></div></div>
+  </dialog>
   <script src="srs.js"></script>
   <script src="data.js"></script>
   <script src="quiz-data.js"></script>
@@ -85,6 +100,7 @@
   <script src="koc/ui.js"></script>
   <script src="koc/eb-ui.js"></script>
   <script src="koc/eb-migrate.js"></script>
+  <script src="kagit.js"></script>
   <script src="app.js"></script>
 </body>
 </html>

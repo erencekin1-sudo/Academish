@@ -6,6 +6,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   const KEY = 'ags_v1';
   const KOC = window.AGS_KOC_UI; // koc/*.js yüklenemezse null kalır; uygulamanın geri kalanı çalışmaya devam eder
   const KOC_EB = window.AGS_KOC_EB;
+  const KAGIT = window.AGS_KAGIT;
   const blank = () => ({ topics: {}, cards: {}, notes: [], exams: [], plan: {}, quizzes: {}, customTopics: [], ebTopics: [], ebCards: {}, koc: KOC ? KOC.normalize(null) : {}, kocEb: KOC_EB ? KOC_EB.normalize(null) : {}, settings: { startDate: P ? P.DEFAULT_START : '2026-12-09' } });
 
   let st = load();
@@ -149,6 +150,53 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       if (t) return { bank: b, test: t };
     }
     return null;
+  }
+  // ---- matematik görsellerini çevrimdışına indirme ----
+  const GORSEL = 'academish-gorsel'; // sw.js ile aynı ad; sürüm güncellemesinde silinmez
+  let inen = null; // cihazda bulunan görsel yolları; ilk gösterimde önbellekten okunur
+  let iniyor = false, inmeHatasi = '';
+  const matGorselleri = () => [...new Set(Q.bankalar.filter(b => b.dersId === 'matematik')
+    .flatMap(b => b.testler.flatMap(t => t.sorular.flatMap(s => [s.parca, s.img, s.cozum]))).filter(Boolean))];
+  async function inenleriOku() {
+    const c = await caches.open(GORSEL);
+    inen = new Set((await c.keys()).map(r => decodeURI(new URL(r.url).pathname).slice(1)));
+    return c;
+  }
+  function cevrimdisi() {
+    const el = document.getElementById('cevrimdisi');
+    if (!el) return;
+    if (!inen) { inenleriOku().then(cevrimdisi, () => {}); return; }
+    const hepsi = matGorselleri(), n = hepsi.filter(u => inen.has(u)).length;
+    if (n === hepsi.length) el.innerHTML = '<small class="muted">✓ Matematik soruları bu cihazda, internetsiz de açılır.</small>';
+    else if (iniyor) el.innerHTML = `<label>Matematik soruları indiriliyor: ${n} / ${hepsi.length} <progress value="${n}" max="${hepsi.length}"></progress></label>`;
+    else el.innerHTML = `<button class="ghost" data-act="mat-indir">Matematik sorularını çevrimdışına indir</button>
+      <small class="${inmeHatasi ? 'hata' : 'muted'}" role="status">${inmeHatasi || (n ? `${n} / ${hepsi.length} görsel cihazda` : 'Yaklaşık 21 MB')}</small>`;
+  }
+  async function matIndir() {
+    if (iniyor) return;
+    iniyor = true; inmeHatasi = '';
+    try {
+      const c = await inenleriOku();
+      cevrimdisi();
+      if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+      const sira = matGorselleri().filter(u => !inen.has(u));
+      const isci = async () => {
+        while (sira.length && !inmeHatasi) {
+          const u = sira.shift(), r = await fetch(u);
+          if (!r.ok) throw new Error(u + ' ' + r.status);
+          if (!await c.match(u)) await c.put(u, r); // service worker isteği geçirirken yazmış olabilir
+          inen.add(u);
+          if (inen.size % 25 === 0) cevrimdisi();
+        }
+      };
+      const hataYaz = e => {
+        console.warn('[AGS] görsel indirilemedi', e);
+        inmeHatasi = e.name === 'QuotaExceededError' ? 'Cihazda yer kalmadı.' : 'İndirme yarıda kaldı. Bağlantını kontrol edip yeniden dene, kaldığı yerden sürer.';
+      };
+      await Promise.all(Array.from({ length: 8 }, () => isci().catch(hataYaz)));
+    } catch (e) { inmeHatasi = 'Tarayıcı çevrimdışı depolamaya izin vermedi.'; }
+    iniyor = false;
+    cevrimdisi();
   }
   const fmtDur = sec => {
     const m = Math.floor((sec || 0) / 60), s = Math.floor((sec || 0) % 60);
@@ -334,7 +382,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         const cnt = k === 'hepsi' ? inDers.length : inDers.filter(b => (b.seviyeKod || 'kolay') === k).length;
         return `<button class="ghost${quizLevel === k ? ' on' : ''}" data-act="quiz-lvl" data-id="${k}">${lbl} (${cnt})</button>`;
       }).join('')}</div>`;
-      return `<h2>Testler</h2>${dersBar}${bar}` + (filtered.length ? filtered.map(b => {
+      return `<h2>Testler</h2>${dersBar}${bar}${quizDers === 'matematik' && 'caches' in window ? '<div id="cevrimdisi"></div>' : ''}` + (filtered.length ? filtered.map(b => {
         const doneAll = b.testler.filter(t => st.quizzes[t.id] && st.quizzes[t.id].done).length;
         const totQ = b.testler.reduce((s, t) => s + t.sorular.length, 0);
         const groups = [];
@@ -609,7 +657,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     if (isSelf) {
       const solOpen = isRev || (quiz.shownSol && quiz.shownSol[quiz.idx]);
       solHtml = `${!isRev && q.cozum ? `<p><button class="ghost" data-act="quiz-showsol">${solOpen ? 'Çözümü gizle' : 'Çözümü gör & kontrol et'}</button></p>` : ''}
-        ${solOpen && q.cozum ? `<img class="q-img" src="${esc(q.cozum)}" alt="Çözüm ${quiz.idx + 1}">` : ''}`;
+        ${solOpen && q.cozum ? `<img class="q-img" data-cozum src="${esc(q.cozum)}" alt="Çözüm ${quiz.idx + 1}">` : ''}`;
       optsHtml = `${!isRev ? `<div class="opts" role="group" aria-label="Cevap">
           <button class="${chosen === 'D' ? 'ok' : ''}" data-act="quiz-ans" data-opt="D">✓ Doğru</button>
           <button class="${chosen === 'Y' ? 'no' : ''}" data-act="quiz-ans" data-opt="Y">✗ Yanlış</button>
@@ -637,7 +685,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       ? `<p>${isCorrect(quiz.idx)
           ? `<b style="color:var(--accent)">✓ Doğru${q.cevap ? ' (' + q.cevap + ')' : ''}</b>`
           : `<b style="color:var(--bad)">✗ ${isSelf ? (chosen === 'Y' ? 'Yanlış' : 'Boş') : (chosen ? 'Senin cevabın: ' + chosen : 'Boş')}</b>${q.cevap ? ` · <b>Doğru cevap: ${q.cevap}</b>` : ''}`}</p>
-        ${!isSelf && q.cozum ? `<details style="margin:8px 0"><summary>Çözümü gör</summary><img class="q-img" src="${esc(q.cozum)}" alt="Çözüm"></details>` : ''}
+        ${!isSelf && q.cozum ? `<details style="margin:8px 0"><summary>Çözümü gör</summary><img class="q-img" data-cozum src="${esc(q.cozum)}" alt="Çözüm"></details>` : ''}
         ${!isCorrect(quiz.idx) ? `<form data-form="quiz-note" class="inline">
           <input name="bilgi" required placeholder="Bu sorudan çıkan eksik bilgi / dikkat notu (tek cümle)" style="flex:1;width:auto">
           <button>Yanlış defterine ekle</button></form>` : ''}`
@@ -652,6 +700,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         <div class="card q-main">
           ${q.parca ? `<img class="q-img" src="${esc(q.parca)}" alt="Ortak parça">` : ''}
           <img class="q-img" src="${esc(q.img)}" alt="Soru ${quiz.idx + 1}">
+          ${KAGIT && (bank.dersId === 'matematik' || bank.dersId === 'ags-cikmis') ? `<p><button class="ghost" data-act="kagit" data-id="${esc('q|' + test.id + '|' + quiz.idx)}" data-baslik="${esc(test.ad)} · Soru ${quiz.idx + 1}">İşlem kâğıdı</button></p>` : ''}
           ${solHtml}
           ${revInfo}
         </div>
@@ -807,6 +856,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       quiz.mode = 'review';
       quiz.idx = 0;
     },
+    'mat-indir': () => { matIndir(); },
     'quiz-filter': () => { quiz.filterWrong = !quiz.filterWrong; quiz.idx = 0; }
   };
 
@@ -847,6 +897,14 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     }
   };
 
+  // Düğmenin durduğu karttaki soruyu (varsa şıklarıyla) işlem kâğıdına taşır
+  function kagitAc(el) {
+    const kart = el.closest('.q-main, .koc');
+    const html = [...kart.querySelectorAll('.q-img:not([data-cozum]), .koc-soru, .koc-soru-metin, .mc-opts')]
+      .map(x => x.outerHTML.replace(/<(\/?)button/g, '<$1div')).join('');
+    KAGIT.ac({ anahtar: el.dataset.id, baslik: el.dataset.baslik || kart.querySelector('h3').firstChild.textContent, html });
+  }
+
   const main = document.getElementById('main');
   function render() {
     main.dataset.view = view;
@@ -859,6 +917,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const n = dueTopics().length + dueCards().length + remMissions;
     document.getElementById('badge').textContent = n ? n : '';
     ebSayac();
+    cevrimdisi();
   }
 
   document.querySelector('nav').addEventListener('click', e => {
@@ -909,6 +968,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     }
     const el = e.target.closest('[data-act]');
     if (!el || el.type === 'checkbox') return;
+    if (el.dataset.act === 'kagit') { kagitAc(el); return; } // ekran yeniden çizilmez: yazılmış cevap ve odak yerinde kalır
     const act = actions[el.dataset.act];
     if (!act) return;
     const son = act(el.dataset.id, el);

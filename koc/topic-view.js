@@ -92,7 +92,9 @@
     const durum = USTALIK_AD[M.ustalik((koc.ustalik || {})[TOPIC.kKey(konu.id)])];
 
     let html = '<section class="koc"><h3>' + esc(konu.ad) + ' <small>' + esc(durum) + '</small></h3>' +
-      '<div class="koc-soru-metin">' + satirlar(q.soru, esc) + '</div><div class="mc-opts">';
+      '<div class="koc-soru-metin">' + satirlar(q.soru, esc) + '</div>' +
+      '<div class="koc-btns"><button class="ghost" data-act="kagit" data-id="' + esc(['k', konu.id, s.no, s.siralama.join('')].join('|')) + '">İşlem kâğıdı</button></div>' +
+      '<div class="mc-opts">';
 
     s.siralama.forEach((secIdx, pos) => {
       const opt = q.secenekler[secIdx];

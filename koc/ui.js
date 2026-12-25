@@ -397,7 +397,8 @@
       ? esc(konuObj.ad) + ' <small>' + (konuObj.ad !== t.ad ? esc(t.ad) + ' · ' : '') + 'zorluk ' + esc(a.zorluk) + '</small>'
       : esc(t.ad) + ' <small>zorluk ' + esc(a.zorluk) + '</small>';
     let html = '<section class="koc"><h3>' + baslik + '</h3>' +
-      (soru.soruMetin ? '<div class="koc-soru-metin">' + satirlar(soru.soruMetin, esc) + '</div>' : '<div class="koc-soru">' + MATH.html(soru.soruLatex) + '</div>');
+      (soru.soruMetin ? '<div class="koc-soru-metin">' + satirlar(soru.soruMetin, esc) + '</div>' : '<div class="koc-soru">' + MATH.html(soru.soruLatex) + '</div>') +
+      '<div class="koc-btns"><button class="ghost" data-act="kagit" data-id="' + esc(['s', a.sablon, a.zorluk, a.tohum].join('|')) + '">İşlem kâğıdı</button></div>';
     if (!a.cozuldu) {
       html += '<input type="text" inputmode="text" autocomplete="off" id="koc-girdi" placeholder="Cevabın (ör. ' + esc(ornek) + ')" aria-label="Cevap">' +
         '<div class="koc-btns"><button data-koc="cevapla">Cevapla</button>' +

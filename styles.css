@@ -1600,3 +1600,38 @@ progress::-moz-progress-bar { background: var(--progress-bar-fill, var(--ribbon)
 .koc .q-no #eb-timer.doldu { background: var(--bad); color: var(--on-bad); font-weight: 600; }
 @media (hover: none) { .klavye { display: none; } }
 nav button:focus-visible { outline-offset: -3px; }
+
+/* ---------- İşlem kâğıdı ---------- */
+#kagit {
+  --kalem: #3B74EE; /* beyaz soru görselinde de gece kâğıdında da okunur */
+  inline-size: 100%; block-size: 100dvh; max-inline-size: none; max-block-size: none; margin: 0; padding: 0; border: 0;
+  color: var(--ink); background: var(--paper); overflow: hidden;
+}
+#kagit[open] { display: flex; flex-direction: column; }
+#kagit:modal { overscroll-behavior: contain; }
+.kagit-arac { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 12px; background: var(--paper-elevated); border-bottom: 1.5px solid var(--ink-muted); }
+.kagit-arac h1 { margin: 0; font-size: 1.05rem; font-weight: 600; line-height: 1.3; }
+.kagit-arac button { min-block-size: 44px; }
+.kagit-arac [aria-pressed="true"] { background: var(--hl-yellow); border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink) inset; }
+#kagit-durum { flex: 1; color: var(--bad); font-size: 0.92rem; }
+#kagit-kaydir { flex: 1; min-block-size: 0; overflow: hidden scroll; overscroll-behavior: contain; }
+#kagit-kaydir:focus-visible { outline-offset: -3px; }
+.kagit-sayfa {
+  position: relative; transform-origin: 0 0; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+  background: repeating-linear-gradient(to bottom, transparent 0 calc(var(--ruled-step) - 1px), var(--paper-line) calc(var(--ruled-step) - 1px) var(--ruled-step));
+}
+.kagit-sayfa canvas { position: absolute; inset: 0; inline-size: 100%; block-size: 100%; touch-action: none; cursor: crosshair; color: var(--kalem); }
+#kagit-soru { max-inline-size: 640px; padding: 16px; box-sizing: border-box; }
+#kagit-soru .q-img { margin: 0 0 12px; }
+#kagit-soru .koc-soru { border: 0; padding: 0; }
+@media (max-width: 640px) {
+  .kagit-arac { gap: 6px; padding: 6px 8px; }
+  .kagit-arac h1 { flex: 1 1 100%; }
+  #kagit-durum:empty { display: none; }
+  .kagit-arac button { flex: 1 1 auto; padding-inline: 6px; white-space: nowrap; }
+}
+
+#cevrimdisi { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; min-block-size: 44px; margin: 12px 0; }
+#cevrimdisi label { flex: 1; }
+#cevrimdisi progress { display: block; inline-size: 100%; margin-top: 6px; }
+#cevrimdisi .hata { color: var(--bad); }
