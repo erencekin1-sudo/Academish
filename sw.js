@@ -1,4 +1,5 @@
-const CACHE = 'academish-v47';
+const CACHE = 'academish-v48';
+const GORSEL = 'academish-gorsel'; // soru görselleri; sürüm değişince silinmez (app.js aynı adla indirir)
 const ASSETS = [
   '/',
   '/index.html',
@@ -18,6 +19,7 @@ const ASSETS = [
   '/fonts/schibsted-grotesk-latin-ext.woff2',
   '/fonts/schibsted-grotesk-latin.woff2',
   '/app.js',
+  '/kagit.js',
   '/data.js',
   '/plan.js',
   '/srs.js',
@@ -90,7 +92,7 @@ self.addEventListener('install', e => {
 
 self.addEventListener('activate', e => {
   e.waitUntil(caches.keys().then(keys =>
-    Promise.all(keys.filter(k => k !== CACHE).map(k => caches.delete(k)))
+    Promise.all(keys.filter(k => k !== CACHE && k !== GORSEL).map(k => caches.delete(k)))
   ));
   self.clients.claim();
 });
@@ -98,7 +100,8 @@ self.addEventListener('activate', e => {
 // Önce önbellek, arkada tazeleme: sayfa ağı beklemez. Tazeleme koşullu istektir; dosya değişmediyse sunucu 304 döner, gövde ne iner ne yeniden yazılır.
 self.addEventListener('fetch', e => {
   if (e.request.method !== 'GET' || new URL(e.request.url).origin !== self.location.origin) return;
-  e.respondWith(caches.open(CACHE).then(async c => {
+  const yol = new URL(e.request.url).pathname;
+  e.respondWith(caches.open(yol.startsWith('/quiz/') && !ASSETS.includes(yol) ? GORSEL : CACHE).then(async c => {
     const hit = await c.match(e.request);
     const etag = hit && hit.headers.get('etag'), tarih = hit && hit.headers.get('last-modified');
     const kosul = etag ? { 'If-None-Match': etag } : tarih ? { 'If-Modified-Since': tarih } : null;
