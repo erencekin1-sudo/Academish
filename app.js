@@ -3,6 +3,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 (function () {
   'use strict';
   const S = window.AGS_SRS, D = window.AGS_DATA, Q = window.AGS_QUIZZES || { bankalar: [] }, P = window.AGS_PLAN;
+  Q.bankalar.forEach(b => { b.testler = b.testler.filter(t => !t.gizli); }); // görseli bozuk, doğrulanmamış testler gösterilmez
   const KEY = 'ags_v1';
   const KOC = window.AGS_KOC_UI; // koc/*.js yüklenemezse null kalır; uygulamanın geri kalanı çalışmaya devam eder
   const KOC_EB = window.AGS_KOC_EB;
@@ -21,24 +22,31 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   let quizLevel = 'hepsi'; // 'hepsi' | 'kolay' | 'orta' | 'zor'
   let openExam = null; // kayıt eklenen deneme açık kalsın
 
+  // Kayıttan ve yedekten gelen durumu aynı kurallarla tamamlar ve taşır (idempotent)
+  function duzenle(ham) {
+    const p = Object.assign(blank(), ham);
+    ['topics', 'cards', 'plan', 'quizzes', 'ebCards'].forEach(k => { if (!p[k] || typeof p[k] !== 'object' || Array.isArray(p[k])) p[k] = {}; });
+    ['notes', 'exams', 'customTopics', 'ebTopics'].forEach(k => { if (!Array.isArray(p[k])) p[k] = []; });
+    // Tarih dersi plandan kaldırıldı: eski ilerleme, kart ve özel konular silinir
+    Object.keys(p.topics).forEach(k => { if (k.startsWith('tar-')) delete p.topics[k]; });
+    Object.keys(p.cards).forEach(k => { if (k.startsWith('tar-')) delete p.cards[k]; });
+    p.customTopics = p.customTopics.filter(t => t.dersId !== 'tarih');
+    P.ozelKonulariTasi(p, D.dersler);
+    p.settings = Object.assign({ startDate: P.DEFAULT_START }, p.settings || {});
+    P.bankaTasi(p, Q.bankalar, window.AGS_QUIZ_GOC); // düzeltilen soru bankalarına taşı ve yeniden puanla
+    if (KOC) p.koc = KOC.normalize(p.koc);
+    if (KOC_EB) p.kocEb = KOC_EB.normalize(p.kocEb, window.AGS_KOC_EB_DATA);
+    if (window.AGS_KOC_EB_MIGRATE) window.AGS_KOC_EB_MIGRATE.migrate(p); // alt konu kimliği değişen SRS kartlarını yeniden eşler
+    return p;
+  }
   function load() {
-    try {
-      const parsed = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY)) || {});
-      if (!Array.isArray(parsed.customTopics)) parsed.customTopics = [];
-      // Tarih dersi plandan kaldırıldı: eski ilerleme, kart ve özel konular silinir (idempotent)
-      Object.keys(parsed.topics || {}).forEach(k => { if (k.startsWith('tar-')) delete parsed.topics[k]; });
-      Object.keys(parsed.cards || {}).forEach(k => { if (k.startsWith('tar-')) delete parsed.cards[k]; });
-      parsed.customTopics = parsed.customTopics.filter(t => t.dersId !== 'tarih');
-      P.ozelKonulariTasi(parsed, D.dersler);
-      if (!Array.isArray(parsed.ebTopics)) parsed.ebTopics = [];
-      if (!parsed.ebCards || typeof parsed.ebCards !== 'object' || Array.isArray(parsed.ebCards)) parsed.ebCards = {};
-      parsed.settings = Object.assign({ startDate: P ? P.DEFAULT_START : '2026-12-09' }, parsed.settings || {});
-      if (KOC) parsed.koc = KOC.normalize(parsed.koc);
-      if (KOC_EB) parsed.kocEb = KOC_EB.normalize(parsed.kocEb, window.AGS_KOC_EB_DATA);
-      if (window.AGS_KOC_EB_MIGRATE) window.AGS_KOC_EB_MIGRATE.migrate(parsed); // alt konu kimliği değişen SRS kartlarını yeniden eşler (idempotent)
-      return parsed;
+    let ham = null;
+    try { ham = localStorage.getItem(KEY); return duzenle(JSON.parse(ham)); }
+    catch (e) {
+      console.warn('[AGS] kayıt okunamadı, boş başlıyor', e);
+      try { if (ham) localStorage.setItem(KEY + '_bozuk', ham); } catch (_) {} // sonraki kayıt eskisini ezmeden kopyası kalsın
+      return blank();
     }
-    catch (e) { console.warn('[AGS] kayıt okunamadı, boş başlıyor', e); return blank(); }
   }
   function save() {
     try { localStorage.setItem(KEY, JSON.stringify(st)); }
@@ -170,7 +178,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     if (n === hepsi.length) el.innerHTML = '<small class="muted">✓ Matematik soruları bu cihazda, internetsiz de açılır.</small>';
     else if (iniyor) el.innerHTML = `<label>Matematik soruları indiriliyor: ${n} / ${hepsi.length} <progress value="${n}" max="${hepsi.length}"></progress></label>`;
     else el.innerHTML = `<button class="ghost" data-act="mat-indir">Matematik sorularını çevrimdışına indir</button>
-      <small class="${inmeHatasi ? 'hata' : 'muted'}" role="status">${inmeHatasi || (n ? `${n} / ${hepsi.length} görsel cihazda` : 'Yaklaşık 21 MB')}</small>`;
+      <small class="${inmeHatasi ? 'hata' : 'muted'}" role="status">${inmeHatasi || (n ? `${n} / ${hepsi.length} görsel cihazda` : 'Yaklaşık 20 MB')}</small>`;
   }
   async function matIndir() {
     if (iniyor) return;
@@ -298,8 +306,8 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
 
       const startBanner = isBeforeStart
         ? `<section style="border-color:var(--warn)"><b>Program ${fmt(startDate)} tarihinde başlıyor.</b>
-            <p class="muted" style="margin:6px 0">Yarından itibaren günlük görevler çözdüğün testler ve işlediğin konularla otomatik tamamlanacak. Şimdiden yarının şemasını görebilirsin.</p>
-            <button data-act="day-set" data-id="${esc(startDate)}">Yarının görevlerini gör (${fmt(startDate)}) →</button></section>`
+            <p class="muted" style="margin:6px 0">O günden itibaren günlük görevler çözdüğün testler ve işlediğin konularla otomatik tamamlanacak. İlk günün şemasını şimdiden görebilirsin.</p>
+            <button data-act="day-set" data-id="${esc(startDate)}">İlk günün görevlerini gör →</button></section>`
         : '';
 
       return `<div class="day-bar">
@@ -330,11 +338,11 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
             const late = r.nextReview < viewDay ? ` <span class="late">(${fmt(r.nextReview)} idi)</span>` : '';
             return `<div class="row"><div><b>${esc(ders.ad)} · ${esc(konu.ad)}</b><br><small>${stepLabel(r.step)}: notları oku + birkaç test çöz${late}</small>
               ${konu.notlar ? `<details><summary>Notlar</summary><pre>${esc(konu.notlar)}</pre></details>` : ''}</div>
-              <button data-act="topic-done" data-id="${esc(konu.id)}">Tekrarı yaptım</button></div>`;
+              ${isFuture ? '' : `<button data-act="topic-done" data-id="${esc(konu.id)}">Tekrarı yaptım</button>`}</div>`;
           }).join('') : '<p class="muted">Bugün vadesi gelen 1-3-7 konu tekrarı yok. Yeni konu işlediğinde +1, +3, +7. günlerde burada belirir.</p>'}
         </section>
         <section class="due"><div class="due-head"><b class="due-n">${dc.length}</b><h3>Kart ve yanlış defteri tekrarı</h3></div>
-          ${dc.length ? `<p class="muted">${dc.length} kart bekliyor.</p><button data-act="session-start">Tekrara başla</button>` : '<p class="muted">Bugünlük kart kalmadı.</p>'}
+          ${dc.length ? `<p class="muted">${dc.length} kart bekliyor.</p>${viewDay === realToday ? '<button data-act="session-start">Tekrara başla</button>' : '<small class="muted">Kartlar "Bugün" ekranından çözülür.</small>'}` : '<p class="muted">Bugünlük kart kalmadı.</p>'}
         </section>
         </div>
         <section><h3>Önümüzdeki 7 gün</h3>${upcoming(viewDay)}</section>`;
@@ -644,11 +652,12 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     const pos = indices.indexOf(quiz.idx);
     const q = test.sorular[quiz.idx];
     const chosen = rec.answers[quiz.idx] || '';
+    const anahtarsiz = !isSelf && !q.cevap;
 
     const nav = `<div class="q-nav">${indices.map(i => {
       const a = rec.answers[i];
       let cls = i === quiz.idx ? 'cur' : '';
-      if (isRev) cls += isCorrect(i) ? ' ok' : (a ? ' no' : '');
+      if (isRev) cls += isCorrect(i) ? ' ok' : (a && (isSelf || test.sorular[i].cevap) ? ' no' : '');
       else if (a) cls += ' ans';
       return `<button class="${cls.trim()}" data-act="quiz-jump" data-idx="${i}">${i + 1}</button>`;
     }).join('')}</div>`;
@@ -668,7 +677,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
         let cls = '';
         if (isRev) {
           if (lettr === q.cevap) cls = 'ok';
-          else if (lettr === chosen) cls = 'no';
+          else if (lettr === chosen) cls = anahtarsiz ? 'sel' : 'no';
         } else if (lettr === chosen) cls = 'sel';
         return `<button class="bub ${cls}" aria-label="Şık ${lettr}" ${isRev ? 'disabled' : `data-act="quiz-ans" data-opt="${lettr}"`}>${lettr}</button>`;
       }).join('');
@@ -681,7 +690,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           <button class="ghost" data-act="quiz-restart" data-id="${esc(test.id)}">Tekrar çöz</button></div></div></section>`
       : '';
 
-    const revInfo = isRev
+    const revInfo = isRev && anahtarsiz
+      ? '<p class="muted">Bu sorunun kaynakta doğrulanmış cevabı yok; puana katılmadı.</p>'
+      : isRev
       ? `<p>${isCorrect(quiz.idx)
           ? `<b style="color:var(--accent)">✓ Doğru${q.cevap ? ' (' + q.cevap + ')' : ''}</b>`
           : `<b style="color:var(--bad)">✗ ${isSelf ? (chosen === 'Y' ? 'Yanlış' : 'Boş') : (chosen ? 'Senin cevabın: ' + chosen : 'Boş')}</b>${q.cevap ? ` · <b>Doğru cevap: ${q.cevap}</b>` : ''}`}</p>
@@ -716,6 +727,14 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
           <small class="muted klavye">Klavye: ${isRev ? '' : isSelf ? 'D / Y cevap, ' : 'A–E veya 1–5 şık, '}← → soru</small>
         </aside>
       </div>`;
+  }
+
+  // Geçen süreyi testin kaydına ekler; yarım bırakılıp sürdürülen testte süre baştan başlamaz
+  function sureEkle() {
+    if (!quiz || quiz.mode !== 'solve') return;
+    const rec = st.quizzes[quiz.testId], simdi = Date.now();
+    rec.sure = (rec.sure || 0) + Math.round((simdi - quiz.startedAt) / 1000);
+    quiz.startedAt = simdi;
   }
 
   // ---- olaylar ----
@@ -802,7 +821,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       st.quizzes[id] = { answers: {}, done: false };
       quiz = { testId: id, idx: 0, startedAt: Date.now(), mode: 'solve', filterWrong: false, shownSol: {} };
     },
-    'quiz-close': () => { quiz = null; },
+    'quiz-close': () => { sureEkle(); quiz = null; },
     'quiz-showsol': () => { quiz.shownSol = quiz.shownSol || {}; quiz.shownSol[quiz.idx] = !quiz.shownSol[quiz.idx]; },
     'quiz-clear': () => { delete st.quizzes[quiz.testId].answers[quiz.idx]; },
     'quiz-jump': (_, el) => { quiz.idx = +el.dataset.idx; },
@@ -823,6 +842,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     'quiz-ans': (_, el) => {
       const rec = st.quizzes[quiz.testId];
       const opt = el.dataset.opt;
+      sureEkle();
       if (rec.answers[quiz.idx] === opt) delete rec.answers[quiz.idx];
       else rec.answers[quiz.idx] = opt;
     },
@@ -851,7 +871,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       rec.yanlis = yanlis;
       rec.bos = total - dogru - yanlis;
       rec.net = +(dogru - yanlis * 0.25).toFixed(2);
-      rec.sure = quiz.startedAt ? Math.round((Date.now() - quiz.startedAt) / 1000) : 0;
+      sureEkle();
       rec.date = today();
       quiz.mode = 'review';
       quiz.idx = 0;
@@ -873,10 +893,14 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
     'quiz-note': f => {
       const found = quiz && findQuiz(quiz.testId);
       if (!found || !f.bilgi.trim()) return;
-      st.notes.push({
+      // Test bitince otomatik düşen, cümlesi boş not varsa o doldurulur; aynı soru iki kez girmez
+      const bekleyen = st.notes.find(n => n.key === 'q|' + quiz.testId + '|' + quiz.idx && !n.bilgi);
+      if (bekleyen) bekleyen.bilgi = f.bilgi.trim();
+      else st.notes.push({
         id: uid(),
         ders: found.bank.dersAd,
         soru: `${found.test.ad} · Soru ${quiz.idx + 1}`,
+        img: found.test.sorular[quiz.idx].img,
         bilgi: f.bilgi.trim(),
         created: today()
       });
@@ -906,7 +930,9 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   }
 
   const main = document.getElementById('main');
+  let cizilenGun = '';
   function render() {
+    cizilenGun = today();
     main.dataset.view = view;
     main.innerHTML = views[view]();
     document.querySelectorAll('nav [data-view]').forEach(b => b.classList.toggle('on', b.dataset.view === view));
@@ -1027,7 +1053,7 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
       const data = JSON.parse(await file.text());
       if (!data || typeof data !== 'object' || !data.topics || !data.cards) throw new Error('AGS yedeği değil');
       if (!await onay('Mevcut ilerlemenin yerine bu yedek yüklensin mi?', 'Yedeği yükle')) return;
-      st = Object.assign(blank(), data); if (!Array.isArray(st.customTopics)) st.customTopics = []; P.ozelKonulariTasi(st, D.dersler); if (!Array.isArray(st.ebTopics)) st.ebTopics = []; if (!st.ebCards || typeof st.ebCards !== 'object' || Array.isArray(st.ebCards)) st.ebCards = {}; if (KOC) st.koc = KOC.normalize(st.koc); if (KOC_EB) st.kocEb = KOC_EB.normalize(st.kocEb, window.AGS_KOC_EB_DATA); if (window.AGS_KOC_EB_MIGRATE) window.AGS_KOC_EB_MIGRATE.migrate(st); session = null; save(); render();
+      st = duzenle(data); session = null; quiz = null; save(); render();
     } catch (err) { bildir('Yedek okunamadı: ' + err.message, true); }
   };
 
@@ -1065,7 +1091,8 @@ if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js');
   }
 
   // Gün değişince (uygulama açık kalmışsa) bugünkü tekrarlar güncellensin
-  document.addEventListener('visibilitychange', () => { if (!document.hidden && !session) render(); });
+  // Aynı günde yeniden çizilmez: yarım yazılmış cevap ve form silinirdi
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && !session && cizilenGun !== today()) render(); });
 
   // Eğitim Koçu deneme sayacı (yalnızca #eb-timer'ı günceller, render() çağırmaz); süre dolunca aşan süreyi sayar
   let ebDolan = 0; // süre doldu bildirimi verilen denemenin başlangıcı

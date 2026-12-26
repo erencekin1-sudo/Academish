@@ -27,19 +27,21 @@ Soru görselleri `quiz/<banka>/<test>/` altında PNG (az sayıda WebP) olarak du
 | Tonguç Paragrafik | 40 | 600 |
 | Yediiklim Paragraf Çıkmış Sorular | 26 | 609 |
 | Limit Kronometre Paragraf Denemeleri | 27 | 720 |
-| Benim Hocam Matematik (Çözümlü) | 122 | 848 |
-| Yediiklim Atölye Matematik | 115 | 1256 |
-| Pegem Ezberbozan Matematik | 114 | 1872 |
+| Benim Hocam Matematik (Çözümlü) | 120 | 783 |
+| Yediiklim Atölye Matematik | 115 | 1258 |
+| Pegem Ezberbozan Matematik | 114 | 1962 |
 | Pegem Ezberbozan Dil Bilgisi | 21 | 412 |
 | Türkçenin Kara Kutusu Dil Bilgisi (Çıkmış) | 43 | 447 |
 | ÖSYM 2025 AGS GY-GK (`quiz-ags.js`; 4. soru anahtarda "?" → puanlanmaz) | 1 | 80 |
+
+Görselleri bozuk olan testler verideki `"gizli":true` alanıyla ekrana gelmez (Pegem Dil Bilgisi 31; Kara Kutu 01, 05, 11, 21). Matematik bankalarının cevapları 27 Aralık 2026'da kitapların cevap anahtarlarıyla karşılaştırıldı; `plan.js` içindeki `bankaTasi` eski ilerlemeyi yeni sıraya taşır.
 
 ## İşlem kâğıdı
 
 Matematik testlerinde, 2025 AGS sınavında ve Matematik Koçu sorularında "İşlem kâğıdı" düğmesi soruyu tam ekran bir çizim sayfasına taşır (`kagit.js`): kalem, silgi, geri al, temizle. Tek parmak çizer, iki parmak kaydırır; kalem algılanınca parmak ve avuç içi çizmez.
 Çizimler soru başına tarayıcının IndexedDB'sinde (`academish-kagit`) saklanır; yalnızca o cihazda kalır, JSON yedeğine girmez.
 
-Testler > Matematik ekranındaki düğme matematik görsellerini çevrimdışına indirir (yaklaşık 21 MB). Soru görselleri `academish-gorsel` önbelleğinde durur ve `CACHE` sürümü artınca silinmez.
+Testler > Matematik ekranındaki düğme matematik görsellerini çevrimdışına indirir (yaklaşık 20 MB). Soru görselleri `academish-gorsel` önbelleğinde durur ve `CACHE` sürümü artınca silinmez.
 
 ## Matematik Koçu
 

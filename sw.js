@@ -1,4 +1,4 @@
-const CACHE = 'academish-v48';
+const CACHE = 'academish-v49';
 const GORSEL = 'academish-gorsel'; // soru görselleri; sürüm değişince silinmez (app.js aynı adla indirir)
 const ASSETS = [
   '/',
