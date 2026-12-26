@@ -29,7 +29,7 @@
         },
         {
           id: 'mat', renk: 'kirmizi', baslik: 'Matematik · Başlangıç Kaynağı',
-          aylikHedef: 'Matematik başlangıç seviyesi kaynağını (Benim Hocam · 122 test) Aralık ayı içinde bitir.',
+          aylikHedef: 'Matematik başlangıç seviyesi kaynağını (Benim Hocam · 120 test) Aralık ayı içinde bitir.',
           tip: 'quiz', bankId: 'mat-benim-hocam', gunluk: 5
         },
         {
@@ -282,6 +282,42 @@
     (st.exams || []).forEach(e => (e.items || []).forEach(i => { if (yeniId[i.konu]) i.konu = yeniId[i.konu]; }));
   }
 
+  // Soru bankası düzeltmesi (2026-12-27): cevaplar yeni soru sırasına taşınır, biten testler doğru anahtarla yeniden puanlanır. Yerinde; bir kez çalışır.
+  function bankaTasi(st, bankalar, goc) {
+    if (!goc || st.settings.bankaGoc) return;
+    const bul = {}, kay = new Set(goc.kay);
+    bankalar.forEach(b => b.testler.forEach(t => { bul[t.id] = { b, t }; }));
+    const yeniYer = (id, i) => (goc.tasi[id] ? goc.tasi[id][i] : i);
+    Object.keys(st.quizzes).forEach(id => {
+      const r = st.quizzes[id], x = bul[id];
+      if (!r || !r.answers) return;
+      if (kay.has(id)) { // eski parçalar gerçek sorularla eşlenemez: biten testin sonucu kalır, cevapları ve yarım test silinir
+        if (x && r.done) r.answers = {}; else delete st.quizzes[id];
+        return;
+      }
+      if (!x || x.b.mod === 'cozumlu') return;
+      const yeni = {};
+      Object.keys(r.answers).forEach(i => { const y = yeniYer(id, +i); if (y >= 0) yeni[y] = r.answers[i]; });
+      r.answers = yeni;
+      if (!r.done) return;
+      r.dogru = r.yanlis = 0;
+      x.t.sorular.forEach((s, i) => { if (s.cevap && yeni[i]) { if (yeni[i] === s.cevap) r.dogru++; else r.yanlis++; } });
+      r.bos = x.t.sorular.length - r.dogru - r.yanlis;
+      r.net = +(r.dogru - r.yanlis * 0.25).toFixed(2);
+    });
+    st.notes = st.notes.filter(n => {
+      const [tur, id, i] = String((n && n.key) || '').split('|');
+      if (tur !== 'q') return true;
+      const x = bul[id], y = kay.has(id) || !x ? -1 : yeniYer(id, +i);
+      if (y < 0) { if (kay.has(id)) { delete n.key; delete n.img; delete n.cozum; } return !!n.bilgi || !kay.has(id); }
+      const s = x.t.sorular[y];
+      Object.assign(n, { key: `q|${id}|${y}`, soru: `${x.t.ad} · Soru ${y + 1}`, img: s.img, cozum: s.cozum });
+      if (n.dogru) n.dogru = s.cevap;
+      return !!n.bilgi || !n.secilen || n.secilen !== s.cevap;
+    });
+    st.settings.bankaGoc = 1;
+  }
+
   // Bir kulvarın konu tempo planı: kalan konular kalan günlere bölünür (faz bitişine göre)
   function topicPlan(k, day, st, allTopics, phase) {
     const list = MUFREDAT[k.dersId];
@@ -430,6 +466,9 @@
         const inDers = allTopics.filter(t => t.ders.id === k.dersId);
         const started = inDers.filter(t => tState[t.konu.id]).length;
         const finished = inDers.filter(t => tState[t.konu.id] && tState[t.konu.id].done).length;
+        // Sabit müfredat dilimi olan kulvarda hedef gün sayısı değil, dilimdeki konu sayısıdır
+        const tp = k.dilim && topicPlan(k, '', st, allTopics, phase);
+        if (tp) return { ...k, done: tp.toplam - tp.kalan.length, total: tp.toplam, birim: 'konu', gunlukNot: `${started} konu başlandı · ${finished} konu 1-3-7 bitti` };
         return { ...k, done: started, total: Math.max(started, phase.gunSayisi), birim: 'konu', gunlukNot: `${started} konu başlandı · ${finished} konu 1-3-7 bitti` };
       }
       if (k.tip === 'exam') {
@@ -442,7 +481,7 @@
 
   const api = {
     DEFAULT_START, DEFAULT_EXAM_DATE, MUFREDAT, KOC_KARSILIK, EXAM_TARGET, PHASES, CYCLE_STEPS,
-    hazirKonu, ozelKonulariTasi, dayDiff, phaseForDay, examInfo, topicPlan, bankStats, dailyMissions, monthlyProgress
+    hazirKonu, ozelKonulariTasi, bankaTasi, dayDiff, phaseForDay, examInfo, topicPlan, bankStats, dailyMissions, monthlyProgress
   };
   root.AGS_PLAN = api;
   if (typeof module !== 'undefined') module.exports = api;

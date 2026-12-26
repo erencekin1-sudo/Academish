@@ -78,4 +78,36 @@ assert(m.siradaki.length >= 1 && /Kalan \d+\/7 konu/.test(m.durumMetni));
     assert.strictEqual(new Set(k.kartlar.map(c => c.on)).size, k.kartlar.length, 'kart kimliği soru metnidir, tekrar etmemeli');
   });
 }
+// Yol haritasında Coğrafya'nın iki yarısı kendi konu sayısını gösterir (gün sayısını değil)
+{
+  const satir = i => P.monthlyProgress(P.PHASES[i], { topics: { a: {} } }, null, [{ ders: { id: 'cografya' }, konu: { id: 'a', ad: 'Harita Bilgisi' } }]).find(r => r.id === 'gk');
+  assert.deepStrictEqual([satir(0).done, satir(0).total, satir(1).done, satir(1).total], [1, 7, 0, 7]);
+}
+// Soru bankaları: her görsel yerinde, cevaplar A–E, göç haritaları geçerli
+{
+  const fs = require('fs');
+  ['quiz-data', 'quiz-mat', 'quiz-dilbilgisi', 'quiz-ags'].forEach(f => require('./' + f + '.js'));
+  const goc = globalThis.AGS_QUIZ_GOC, testler = {};
+  globalThis.AGS_QUIZZES.bankalar.forEach(b => b.testler.forEach(t => {
+    assert(!testler[t.id], t.id); testler[t.id] = t;
+    t.sorular.forEach((s, i) => {
+      assert(b.mod === 'cozumlu' ? s.cozum : /^[A-E]?$/.test(s.cevap), t.id + ' ' + (i + 1));
+      [s.img, s.cozum, s.parca].filter(Boolean).forEach(p => assert(fs.existsSync(__dirname + '/' + p), p));
+    });
+  }));
+  Object.entries(goc.tasi).forEach(([id, m]) => m.forEach(y => assert(y === -1 || testler[id].sorular[y], id)));
+
+  const B = [{ id: 'b', testler: [{ id: 't', ad: 'T', sorular: [{ img: 'a', cevap: 'A' }, { img: 'b', cevap: 'B' }, { img: 'c', cevap: 'C' }] }] },
+    { id: 'h', mod: 'cozumlu', testler: [{ id: 'k', ad: 'K', sorular: [{ img: 'x', cozum: 'y' }] }] }];
+  const s = { settings: {}, quizzes: { t: { answers: { 0: 'D', 1: 'B', 2: 'A' }, done: true, net: 9 }, k: { answers: { 3: 'D' }, done: true, net: 4 }, yarim: { answers: { 0: 'D' } } },
+    notes: [{ id: 1, key: 'q|t|1', secilen: 'B', dogru: 'E' }, { id: 2, key: 'q|t|2', secilen: 'A', dogru: 'E' }, { id: 3, key: 'q|k|0' }, { id: 4, key: 'q|k|1', bilgi: 'yaz', img: 'eski' }, { id: 5, bilgi: 'elle' }] };
+  const G = { tasi: { t: [-1, 1, 2] }, kay: ['k', 'yarim'] };
+  P.bankaTasi(s, B, G);
+  assert.deepStrictEqual(s.quizzes.t, { answers: { 1: 'B', 2: 'A' }, done: true, net: 0.75, dogru: 1, yanlis: 1, bos: 1 });
+  assert.deepStrictEqual(s.quizzes.k, { answers: {}, done: true, net: 4 });
+  assert(!s.quizzes.yarim);
+  assert.deepStrictEqual(s.notes.map(n => n.id), [2, 4, 5]);
+  assert.deepStrictEqual([s.notes[0].dogru, s.notes[1].img], ['C', undefined]);
+  const bir = JSON.stringify(s); P.bankaTasi(s, B, G); assert.strictEqual(JSON.stringify(s), bir);
+}
 console.log('plan testleri geçti');
